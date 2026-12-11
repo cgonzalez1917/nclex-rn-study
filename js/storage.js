@@ -6,7 +6,8 @@
     exams: "harbor.v1.exams",
     activeExam: "harbor.v1.activeExam",
     cards: "harbor.v1.cards",
-    plan: "harbor.v1.plan"
+    plan: "harbor.v1.plan",
+    seen: "harbor.v1.seen"
   };
   const SESSION_PRACTICE = "harbor.v1.practiceSession";
 
@@ -163,6 +164,23 @@
     return writeJSON(sessionStorage, SESSION_PRACTICE, session);
   }
 
+  function loadSeen() {
+    const data = readJSON(localStorage, KEYS.seen, []);
+    return Array.isArray(data) ? data.filter(function (id) { return typeof id === "string" && id; }) : [];
+  }
+
+  function markSeen(id) {
+    if (!id) return false;
+    const seen = loadSeen();
+    if (seen.indexOf(id) !== -1) return true;
+    seen.push(id);
+    return writeJSON(localStorage, KEYS.seen, seen);
+  }
+
+  function resetSeen() {
+    return writeJSON(localStorage, KEYS.seen, []);
+  }
+
   function clearPracticeSession() {
     try {
       sessionStorage.removeItem(SESSION_PRACTICE);
@@ -199,5 +217,8 @@
   Harbor.loadPracticeSession = loadPracticeSession;
   Harbor.savePracticeSession = savePracticeSession;
   Harbor.clearPracticeSession = clearPracticeSession;
+  Harbor.loadSeen = loadSeen;
+  Harbor.markSeen = markSeen;
+  Harbor.resetSeen = resetSeen;
   Harbor.clearAllProgress = clearAllProgress;
 })(typeof window !== "undefined" ? window : globalThis);

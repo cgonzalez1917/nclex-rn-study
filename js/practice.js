@@ -131,7 +131,16 @@
       });
     }
     if (!pool.length) return { error: "No questions match those filters." };
-    pool = Harbor.shuffle(pool).slice(0, params.n || 10);
+    const wanted = params.n || 10;
+    const ordered = orderUnseenFirst(pool);
+    const noteParts = [];
+    if (!ordered.fresh) noteParts.push("You have seen every question in this filter. Missed ones come first, then the rest.");
+    const chosen = ordered.items.slice(0, wanted);
+    if (chosen.length < wanted) {
+      noteParts.push(ordered.fresh
+        ? "Only " + chosen.length + " new questions are left in this filter, so this set is shorter."
+        : "Only " + chosen.length + " questions matched, so this set is shorter.");
+    }
     const names = subs.map(function (id) {
       const sub = Harbor.subcategory(id);
       return sub ? sub.name : id;
@@ -139,9 +148,54 @@
     const specName = params.specialty && Harbor.specialty(params.specialty) ? Harbor.specialty(params.specialty).name : "";
     return {
       label: names.length ? "Weak areas: " + names.join(", ") : (specName ? specName + " practice" : "Practice set"),
-      note: pool.length < (params.n || 10) ? "Only " + pool.length + " questions matched, so this set is shorter." : "",
-      entries: pool.map(function (item) { return { id: item.id, caseId: null, caseIndex: null }; })
+      note: noteParts.join(" "),
+      entries: chosen.map(function (item) { return { id: item.id, caseId: null, caseIndex: null }; })
     };
+  }
+
+  function orderUnseenFirst(pool) {
+    const seen = new Set(Harbor.loadSeen());
+    const unseen = pool.filter(function (item) { return !seen.has(item.id); });
+    if (unseen.length) return { fresh: true, items: Harbor.shuffle(unseen) };
+    const missed = new Set(Harbor.missedItems(Harbor.loadAttempts()).map(function (item) { return item.itemId; }));
+    const wrong = Harbor.shuffle(pool.filter(function (item) { return missed.has(item.id); }));
+    const rest = Harbor.shuffle(pool.filter(function (item) { return !missed.has(item.id); }));
+    return { fresh: false, items: wrong.concat(rest) };
+  }
+
+  function filteredQuestions(bank, params) {
+    let subs = params.subs ? params.subs.slice() : [];
+    if (params.focus === "weak") {
+      const weak = Harbor.weakest(Harbor.loadAttempts(), 3);
+      subs = weak.map(function (item) { return item.id; });
+    }
+    let pool = bank.questions.slice();
+    if (subs.length) {
+      const allowed = new Set(subs);
+      pool = pool.filter(function (item) { return allowed.has(item.subcategory); });
+    } else if (params.sub) {
+      pool = pool.filter(function (item) { return item.subcategory === params.sub; });
+    } else if (params.category) {
+      pool = pool.filter(function (item) { return item.category === params.category; });
+    }
+    if (params.type) pool = pool.filter(function (item) { return item.type === params.type; });
+    if (params.specialty) pool = pool.filter(function (item) { return item.specialty === params.specialty; });
+    if (params.tag) {
+      pool = pool.filter(function (item) {
+        return Array.isArray(item.tags) && item.tags.indexOf(params.tag) !== -1;
+      });
+    }
+    return pool;
+  }
+
+  function updateSeenLine(bank) {
+    const line = document.getElementById("seen-line");
+    if (!line || !bank) return;
+    const pool = filteredQuestions(bank, paramsFromForm());
+    const seen = new Set(Harbor.loadSeen());
+    let count = 0;
+    pool.forEach(function (item) { if (seen.has(item.id)) count += 1; });
+    line.textContent = count + " of " + pool.length + " seen";
   }
 
   function startSession(bank, params) {
@@ -175,6 +229,8 @@
     }
     const entry = session.entries[session.index];
     const found = bank.find(entry.id);
+    if (found && !found.caseObj) Harbor.markSeen(found.item.id);
+    updateSeenLine(bank);
     if (!found) {
       session.index += 1;
       Harbor.savePracticeSession(session);
@@ -264,6 +320,7 @@
       run.hidden = true;
       Harbor.clear(run);
       Harbor.setStatus("Session ended. Answers you already checked stay in your progress.");
+      updateSeenLine(bank);
     });
     run.appendChild(need);
     run.appendChild(actions);
@@ -302,6 +359,7 @@
       setup.hidden = false;
       run.hidden = true;
       Harbor.clear(run);
+      updateSeenLine(bank);
     });
   }
 
@@ -319,6 +377,15 @@
       Harbor.setStatus("");
       startSession(bank, paramsFromForm());
     });
+    ["filter-category", "filter-sub", "filter-type", "filter-specialty"].forEach(function (id) {
+      document.getElementById(id).addEventListener("change", function () { updateSeenLine(bank); });
+    });
+    document.getElementById("reset-seen").addEventListener("click", function () {
+      if (!window.confirm("Clear the list of questions you have already seen?")) return;
+      Harbor.resetSeen();
+      updateSeenLine(bank);
+    });
+    updateSeenLine(bank);
     const saved = Harbor.loadPracticeSession();
     if (query.autostart) startSession(bank, query);
     else if (saved && saved.entries && saved.entries.length) {

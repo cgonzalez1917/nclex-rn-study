@@ -119,7 +119,15 @@
     });
     const bestGap = Math.abs(pool[0].difficulty - target);
     const tied = pool.filter(function (item) { return Math.abs(item.difficulty - target) === bestGap; });
-    return tied[Math.floor(rng() * tied.length)];
+    const seen = new Set(opts.seenIds || []);
+    const unseen = tied.filter(function (item) { return !seen.has(item.id); });
+    let choices = unseen;
+    if (!choices.length) {
+      const missed = new Set(opts.missedIds || []);
+      const missedFirst = tied.filter(function (item) { return missed.has(item.id); });
+      choices = missedFirst.length ? missedFirst : tied;
+    }
+    return choices[Math.floor(rng() * choices.length)];
   }
 
   Harbor.WEIGHTS = WEIGHTS;
