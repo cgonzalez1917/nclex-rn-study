@@ -1,0 +1,723 @@
+[
+  {
+    "id": "b3-bcc-01",
+    "category": "physiological",
+    "subcategory": "basic-care",
+    "difficulty": 3,
+    "specialty": "med-surg",
+    "tags": [
+      "ostomy"
+    ],
+    "stem": "A client has a new colostomy. Which finding is reported immediately?",
+    "rationale": "Pink and moist is healthy. Black or dusky is reported now. Gas and learning the pouch are expected.",
+    "type": "multiple-choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "The stoma is black.",
+        "rationale": "A black stoma may be dead tissue. It is an emergency."
+      },
+      {
+        "id": "b",
+        "text": "The stoma is pink and moist.",
+        "rationale": "Pink and moist is the expected look."
+      },
+      {
+        "id": "c",
+        "text": "A small amount of gas in the pouch.",
+        "rationale": "Gas is expected once the bowel works."
+      },
+      {
+        "id": "d",
+        "text": "The client is learning to empty the pouch.",
+        "rationale": "Learning to empty it is the goal, not a complication."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b3-bcc-02",
+    "category": "physiological",
+    "subcategory": "basic-care",
+    "difficulty": 3,
+    "specialty": "med-surg",
+    "tags": [
+      "ng"
+    ],
+    "stem": "A client with a new nasogastric tube for decompression has a sudden increase in bright red drainage. What should the nurse do?",
+    "rationale": "New bright-red output is assessed and reported. Do not force fluid in or pull the tube on your own.",
+    "type": "multiple-choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Stop assuming it is old coffee-ground fluid, check vital signs, and notify the provider.",
+        "rationale": "New bright blood is a change. Vital signs and a call come next."
+      },
+      {
+        "id": "b",
+        "text": "Irrigate the tube forcefully to clear the color.",
+        "rationale": "Forceful irrigation can worsen bleeding. It is not the first move."
+      },
+      {
+        "id": "c",
+        "text": "Lower the suction canister below the bed so it drains faster onto the floor.",
+        "rationale": "The canister is managed. It is not dropped on the floor."
+      },
+      {
+        "id": "d",
+        "text": "Remove the tube and tell the client to drink water.",
+        "rationale": "The nurse does not pull a decompression tube and give water without an order."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b3-bcc-03",
+    "category": "physiological",
+    "subcategory": "basic-care",
+    "difficulty": 2,
+    "specialty": "community",
+    "tags": [
+      "incontinence"
+    ],
+    "stem": "An older client at home leaks urine on the way to the bathroom. Which plan is best?",
+    "rationale": "Prompted voiding, a clear path, and easy clothing are the first plan. Fluid restriction and a catheter are not.",
+    "type": "multiple-choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Prompted voiding on a schedule, a clear path, and clothing that is easy to open.",
+        "rationale": "A schedule and an easy path prevent the rush that causes leaks."
+      },
+      {
+        "id": "b",
+        "text": "Drink nothing after breakfast so the bladder stays empty.",
+        "rationale": "Dehydration causes other harm and does not fix the pattern."
+      },
+      {
+        "id": "c",
+        "text": "A permanent catheter as the first idea.",
+        "rationale": "A catheter is not the first step for urge or functional leaking."
+      },
+      {
+        "id": "d",
+        "text": "Tell the client leaking is normal and not to mention it.",
+        "rationale": "It is common and still worth a plan. Shame keeps people from asking."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b3-bcc-04",
+    "category": "physiological",
+    "subcategory": "basic-care",
+    "difficulty": 3,
+    "specialty": "med-surg",
+    "tags": [
+      "diet"
+    ],
+    "stem": "A client is a few hours after abdominal surgery and is nauseated, with no bowel sounds. The tray that arrives is a regular diet. What should the nurse do?",
+    "rationale": "A silent nauseated abdomen does not get a regular tray. Follow the order and advance when the gut is working.",
+    "type": "multiple-choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Hold the regular tray and follow the ordered diet advance. Do not push food on a nauseated client whose gut is not working.",
+        "rationale": "Diet advance follows the gut and the order, not the tray that happened to arrive."
+      },
+      {
+        "id": "b",
+        "text": "Insist the client eat the regular tray to prevent hunger.",
+        "rationale": "Forcing a full tray on nausea risks vomiting and aspiration."
+      },
+      {
+        "id": "c",
+        "text": "Start a tube feed without an order because the tray was wrong.",
+        "rationale": "A tube feed needs an order and a confirmed tube."
+      },
+      {
+        "id": "d",
+        "text": "Give the client water in large gulps while they are vomiting.",
+        "rationale": "Large gulps during vomiting are not hydration. Treat the nausea."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b3-bcc-05",
+    "category": "physiological",
+    "subcategory": "basic-care",
+    "difficulty": 2,
+    "specialty": "maternity",
+    "tags": [
+      "hemorrhoid"
+    ],
+    "stem": "A client on the first postpartum day has hemorrhoid pain. Which teaching is best?",
+    "rationale": "Fiber, fluid, soaks, and no straining. Straining and dehydration make the pain worse.",
+    "type": "multiple-choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Fiber, fluids, a sitz soak if it helps, and do not strain on the toilet.",
+        "rationale": "Soft stool and less straining are the comfort plan."
+      },
+      {
+        "id": "b",
+        "text": "Strain harder so the bowel empties in one push.",
+        "rationale": "Straining worsens hemorrhoids."
+      },
+      {
+        "id": "c",
+        "text": "Stop all fluids so stools are smaller.",
+        "rationale": "Low fluid makes hard stool and more pain."
+      },
+      {
+        "id": "d",
+        "text": "Use a leftover steroid cream from a friend indefinitely.",
+        "rationale": "A friend's cream and an open-ended steroid are not the plan."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b3-bcc-06",
+    "category": "physiological",
+    "subcategory": "basic-care",
+    "difficulty": 3,
+    "specialty": "med-surg",
+    "tags": [
+      "herbal"
+    ],
+    "stem": "A client on warfarin wants to start ginkgo and a large garlic supplement. What should the nurse do?",
+    "rationale": "Bleeding risk goes up when those supplements are added to warfarin. The client asks the prescriber. The nurse does not adjust the dose.",
+    "type": "multiple-choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Tell the client these can add to bleeding risk and to check with the prescriber before starting them.",
+        "rationale": "Ginkgo and garlic supplements can increase bleeding with warfarin. The prescriber decides."
+      },
+      {
+        "id": "b",
+        "text": "Say supplements are natural so they cannot affect warfarin.",
+        "rationale": "Natural does not mean safe with an anticoagulant."
+      },
+      {
+        "id": "c",
+        "text": "Double the warfarin so the supplements are covered.",
+        "rationale": "The nurse does not change the warfarin dose."
+      },
+      {
+        "id": "d",
+        "text": "Stop the warfarin today so the supplements can start.",
+        "rationale": "Stopping warfarin without the prescriber can clot a client who needs it."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b3-bcc-07",
+    "category": "physiological",
+    "subcategory": "basic-care",
+    "difficulty": 2,
+    "specialty": "community",
+    "tags": [
+      "hydration"
+    ],
+    "stem": "A client asks how to watch hydration at home. Which teaching is best?",
+    "rationale": "Thirst, urine color, and dizziness are home clues. Follow a fluid limit when one exists. A sudden weight change is reported.",
+    "type": "multiple-choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Notice thirst, a dry mouth, darker urine, and dizziness on standing, and drink unless a fluid limit was ordered.",
+        "rationale": "Those are practical signs. A fluid limit, if ordered, still wins."
+      },
+      {
+        "id": "b",
+        "text": "Drink nothing unless a laboratory number is in hand.",
+        "rationale": "Waiting for a lab at home is not how ordinary hydration works."
+      },
+      {
+        "id": "c",
+        "text": "A fluid limit for heart failure means drink as much as possible.",
+        "rationale": "A limit means the opposite."
+      },
+      {
+        "id": "d",
+        "text": "Weight does not matter if the client feels thirsty.",
+        "rationale": "A sudden weight jump can be fluid, not thirst. Heart-failure clients were taught to report it."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b3-bcc-08",
+    "category": "physiological",
+    "subcategory": "basic-care",
+    "difficulty": 3,
+    "specialty": "psych",
+    "tags": [
+      "comfort"
+    ],
+    "stem": "A client is anxious and in pain after a procedure. The ordered analgesic is not due for an hour. What else can the nurse do?",
+    "rationale": "Position, bladder, linens, quiet, and breathing are real interventions. They do not replace the next dose, and they do not justify an early dose or a restraint.",
+    "type": "multiple-choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Reposition, treat a full bladder or a wrinkled sheet, dim the room, and breathe with the client.",
+        "rationale": "Non-drug comfort still counts and may lower the pain enough to wait safely."
+      },
+      {
+        "id": "b",
+        "text": "Give the next dose early without an order.",
+        "rationale": "The clock and the order still bind."
+      },
+      {
+        "id": "c",
+        "text": "Tell the client the pain is not real.",
+        "rationale": "Pain is what the client says. Denying it is not care."
+      },
+      {
+        "id": "d",
+        "text": "Restrain the client so they cannot feel restless.",
+        "rationale": "Restlessness is not a reason for restraints."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b3-bcc-09",
+    "category": "physiological",
+    "subcategory": "basic-care",
+    "difficulty": 4,
+    "specialty": "med-surg",
+    "tags": [
+      "tube-feed"
+    ],
+    "stem": "A feeding tube was just inserted. Which actions are required before the first formula? Select all that apply.",
+    "rationale": "Confirm placement, keep the head up, and stop for respiratory distress. Do not feed flat and do not crush a sustained-release drug into the formula. Residual checks follow the order, not one universal volume.",
+    "type": "sata",
+    "options": [
+      {
+        "id": "a",
+        "text": "Confirm placement the way the policy requires, often an x-ray for a new nasal tube.",
+        "rationale": "The first formula waits for confirmation."
+      },
+      {
+        "id": "b",
+        "text": "Keep the head of the bed up when the feed runs.",
+        "rationale": "Upright reduces aspiration."
+      },
+      {
+        "id": "c",
+        "text": "Start the feed at a sprint rate while the client is flat, to test tolerance.",
+        "rationale": "Flat and fast is how formula enters the lung."
+      },
+      {
+        "id": "d",
+        "text": "Hold the feed and call if the client is in respiratory distress.",
+        "rationale": "Distress is a stop."
+      },
+      {
+        "id": "e",
+        "text": "Crush a sustained-release tablet into the first formula without checking.",
+        "rationale": "Sustained-release drugs are not crushed into a tube."
+      }
+    ],
+    "correct": [
+      "a",
+      "b",
+      "d"
+    ]
+  },
+  {
+    "id": "b3-bcc-10",
+    "category": "physiological",
+    "subcategory": "basic-care",
+    "difficulty": 3,
+    "specialty": "peds",
+    "tags": [
+      "feeding"
+    ],
+    "stem": "A toddler is recovering from gastroenteritis and will drink. Which fluid is the best first choice unless an order says otherwise?",
+    "rationale": "Small frequent sips of oral rehydration solution are the first step when the child will drink. Juice as the only fluid and a bottle in a sleepy flat child are the errors.",
+    "type": "multiple-choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "An oral rehydration solution in small frequent sips.",
+        "rationale": "Small sips of a rehydration solution replace salts and water."
+      },
+      {
+        "id": "b",
+        "text": "Only apple juice in large amounts.",
+        "rationale": "Juice can worsen diarrhea."
+      },
+      {
+        "id": "c",
+        "text": "No fluids, so the vomiting urge stays quiet.",
+        "rationale": "A child who will drink needs fluid. Withholding it prolongs dehydration."
+      },
+      {
+        "id": "d",
+        "text": "A bottle of water given while the child is lying flat and sleepy.",
+        "rationale": "A sleepy child lying flat should not be given a bottle. Aspiration is the risk."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b3-bcc-11",
+    "category": "physiological",
+    "subcategory": "basic-care",
+    "difficulty": 2,
+    "specialty": "peds",
+    "tags": [
+      "sleep-comfort"
+    ],
+    "stem": "A hospitalized toddler will not settle at bedtime. Which action fits?",
+    "rationale": "A familiar object and a short routine help. Lectures, false promises, and a disabled call light do not.",
+    "type": "multiple-choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Offer a familiar blanket or a short parent routine if infection rules allow it.",
+        "rationale": "Familiar comfort settles a toddler better than a new explanation."
+      },
+      {
+        "id": "b",
+        "text": "Explain the unit schedule in detail for twenty minutes.",
+        "rationale": "A long explanation does not settle a toddler."
+      },
+      {
+        "id": "c",
+        "text": "Promise the IV will be removed if the child sleeps.",
+        "rationale": "A false promise breaks trust."
+      },
+      {
+        "id": "d",
+        "text": "Turn off the call light so the crying is not heard.",
+        "rationale": "The call light stays available. Crying is assessed, not silenced by disabling the light."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b3-bcc-12",
+    "category": "physiological",
+    "subcategory": "basic-care",
+    "difficulty": 4,
+    "specialty": "peds",
+    "tags": [
+      "dehydration"
+    ],
+    "stem": "A toddler with diarrhea has a dry mouth, no tears, and no wet diaper for many hours. What is the priority?",
+    "rationale": "Dry mouth, no tears, and hours without urine are treated now with the ordered rehydration. Do not send this child home on juice.",
+    "type": "multiple-choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Start the ordered rehydration and stay with the child. This is not a wait-until-morning finding.",
+        "rationale": "No urine for many hours plus dry signs is dehydration that is treated now."
+      },
+      {
+        "id": "b",
+        "text": "Offer only crackers and wait overnight.",
+        "rationale": "Solids do not replace the fluid deficit in a child with no urine."
+      },
+      {
+        "id": "c",
+        "text": "Give an anti-diarrheal from home without an order.",
+        "rationale": "A leftover drug is not the plan, and some of those drugs are wrong in children."
+      },
+      {
+        "id": "d",
+        "text": "Encourage apple juice until the next clinic day.",
+        "rationale": "Juice can worsen the stool, and this child should not wait."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b3-bcc-13",
+    "category": "physiological",
+    "subcategory": "basic-care",
+    "difficulty": 3,
+    "specialty": "maternity",
+    "tags": [
+      "breast"
+    ],
+    "stem": "A postpartum client says breastfeeding hurts and wants to stop on the sore side. The breast is full, not red, and she has no fever. What should the nurse teach?",
+    "rationale": "Fix the latch and keep emptying the breast. Mastitis is a different picture: fever and a red painful wedge.",
+    "type": "multiple-choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Check the latch, keep emptying the breast, and use comfort measures. Stopping that side will make engorgement worse.",
+        "rationale": "A painful latch is fixed. Emptying continues when there is no fever or red wedge."
+      },
+      {
+        "id": "b",
+        "text": "Bind both breasts and drink nothing.",
+        "rationale": "Binding and dehydration worsen engorgement."
+      },
+      {
+        "id": "c",
+        "text": "Assume mastitis and stop all feeding.",
+        "rationale": "No fever and no red wedge is not mastitis. Stopping all feeding is the wrong first step."
+      },
+      {
+        "id": "d",
+        "text": "Give the baby only water for two days.",
+        "rationale": "Water is not nutrition for a newborn, and it does not fix the latch."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b3-bcc-14",
+    "category": "physiological",
+    "subcategory": "basic-care",
+    "difficulty": 3,
+    "specialty": "maternity",
+    "tags": [
+      "perineum"
+    ],
+    "stem": "A client after a vaginal birth has perineal pain and swelling, no heavy bleeding, and a firm fundus. Which comfort measure fits?",
+    "rationale": "Ice, a sitz bath when it is time, and a peri bottle are the comfort measures. Keep massaging only if the fundus is boggy or bleeding is heavy.",
+    "type": "multiple-choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ice early if the unit uses it, a sitz soak later, and a peri bottle with warm water during urination.",
+        "rationale": "Those measures ease swelling and the sting of urine. The fundus is already firm."
+      },
+      {
+        "id": "b",
+        "text": "Fundal massage every five minutes even though the uterus is firm and bleeding is light.",
+        "rationale": "Massage of a firm uterus with light bleeding is unnecessary and painful."
+      },
+      {
+        "id": "c",
+        "text": "A heating pad on the highest setting directly on the stitches in the first hour.",
+        "rationale": "High heat on fresh stitches is not the early plan."
+      },
+      {
+        "id": "d",
+        "text": "Tell her pain means she is not trying hard enough.",
+        "rationale": "Pain is treated. It is not a character flaw."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b3-bcc-15",
+    "category": "physiological",
+    "subcategory": "basic-care",
+    "difficulty": 4,
+    "specialty": "peds",
+    "tags": [
+      "cane"
+    ],
+    "stem": "The nurse is teaching an older sibling how a child with a weak right leg uses a cane. The teaching is for the child, who is old enough to walk with a cane. Place the steps in order.",
+    "rationale": "Cane on the strong side, cane and weak leg together, then the strong leg. Looking down at the feet the whole time throws the child off balance.",
+    "type": "ordered-response",
+    "options": [
+      {
+        "id": "hold",
+        "text": "Hold the cane on the strong side.",
+        "rationale": "The cane and the weak leg share the load. The cane is on the strong side."
+      },
+      {
+        "id": "move",
+        "text": "Move the cane and the weak leg together.",
+        "rationale": "They move as a pair."
+      },
+      {
+        "id": "strong",
+        "text": "Then move the strong leg.",
+        "rationale": "The strong leg follows."
+      },
+      {
+        "id": "look",
+        "text": "Look ahead, not down at the feet the whole time.",
+        "rationale": "Looking down throws balance."
+      }
+    ],
+    "correct": [
+      "hold",
+      "move",
+      "strong",
+      "look"
+    ]
+  },
+  {
+    "id": "b3-bcc-16",
+    "category": "physiological",
+    "subcategory": "basic-care",
+    "difficulty": 5,
+    "specialty": "peds",
+    "tags": [
+      "pressure"
+    ],
+    "stem": "A child who cannot turn has a bony red area that does not blanch. How should the nurse respond?",
+    "rationale": "Nonblanchable intact redness is stage 1. Offload it. Do not massage it and do not keep the child lying on it.",
+    "type": "multiple-choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Call it a stage 1 pressure injury, offload it, and do not massage the red spot.",
+        "rationale": "Intact nonblanchable redness is stage 1. Massage is not the treatment."
+      },
+      {
+        "id": "b",
+        "text": "Massage the red spot firmly to bring blood back.",
+        "rationale": "Massage of a pressure injury worsens the damage."
+      },
+      {
+        "id": "c",
+        "text": "Stage it as full thickness because it is red.",
+        "rationale": "Color alone does not make it full thickness. The skin is intact."
+      },
+      {
+        "id": "d",
+        "text": "Leave the child on that side so the spot can 'toughen.'",
+        "rationale": "Continued pressure deepens the injury."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b3-bcc-17",
+    "category": "physiological",
+    "subcategory": "basic-care",
+    "difficulty": 4,
+    "specialty": "psych",
+    "tags": [
+      "elimination"
+    ],
+    "stem": "A client on a psychiatric unit has not voided for 10 hours, has a firm bulge above the pubic bone, and is uncomfortable. Which actions fit? Select all that apply.",
+    "rationale": "A firm suprapubic bulge and hours without urine are a full bladder. Try a safe private position, then scan or catheterize as allowed. Do not dismiss it as behavior.",
+    "type": "sata",
+    "options": [
+      {
+        "id": "a",
+        "text": "Help the client to a private toilet position if it is safe.",
+        "rationale": "Position and privacy often start the stream."
+      },
+      {
+        "id": "b",
+        "text": "Assess the bulge and the discomfort instead of offering more water as the only action.",
+        "rationale": "A full bladder is the problem. More water without emptying it adds pain."
+      },
+      {
+        "id": "c",
+        "text": "Ignore it because psychiatric clients do not get urinary retention.",
+        "rationale": "Retention happens on every unit, including after some medications."
+      },
+      {
+        "id": "d",
+        "text": "Catheterize or scan as the order and policy allow if the client still cannot void.",
+        "rationale": "If position fails, the bladder is measured or emptied as ordered."
+      },
+      {
+        "id": "e",
+        "text": "Tell the client discomfort is attention-seeking and walk away.",
+        "rationale": "Pain and a full bladder are not a personality problem."
+      }
+    ],
+    "correct": [
+      "a",
+      "b",
+      "d"
+    ]
+  },
+  {
+    "id": "b3-bcc-18",
+    "category": "physiological",
+    "subcategory": "basic-care",
+    "difficulty": 5,
+    "specialty": "peds",
+    "tags": [
+      "intake"
+    ],
+    "stem": "A toddler's flowsheet is shown. Select the findings that mean the child is not keeping up with fluid loss.",
+    "rationale": "Refusing drinks, no urine for hours, a dry mouth, and no tears are the dehydration findings. A short nap with a child who wakes, pink and warm, is not the danger by itself.",
+    "type": "highlight-table",
+    "columns": [
+      "Time",
+      "Intake",
+      "Urine",
+      "Note"
+    ],
+    "rows": [
+      {
+        "cells": [
+          {
+            "text": "0800"
+          },
+          {
+            "text": "60 mL oral rehydration"
+          },
+          {
+            "text": "wet diaper"
+          },
+          {
+            "text": "playing"
+          }
+        ]
+      },
+      {
+        "cells": [
+          {
+            "text": "1200"
+          },
+          {
+            "id": "no-po",
+            "text": "refused all drinks",
+            "selectable": true,
+            "rationale": "Refusing all drinks while diarrhea continues is a fluid problem."
+          },
+          {
+            "id": "no-urine",
+            "text": "no wet diaper since 0800",
+            "selectable": true,
+            "rationale": "Hours without urine in a toddler is a dehydration sign."
+          },
+          {
+            "id": "dry",
+            "text": "dry mouth, no tears",
+            "selectable": true,
+            "rationale": "Dry mouth and no tears support dehydration."
+          }
+        ]
+      },
+      {
+        "cells": [
+          {
+            "text": "1200"
+          },
+          {
+            "id": "nap",
+            "text": "asleep after a short nap",
+            "selectable": true,
+            "rationale": "A short nap in a child who wakes, pink and warm, is not by itself a sign of failing hydration."
+          },
+          {
+            "text": "wakes to a parent's voice"
+          },
+          {
+            "text": "pink and warm"
+          }
+        ]
+      }
+    ],
+    "correct": [
+      "no-po",
+      "no-urine",
+      "dry"
+    ]
+  }
+]

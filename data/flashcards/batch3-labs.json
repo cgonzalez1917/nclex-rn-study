@@ -1,0 +1,377 @@
+[
+  {
+    "id": "b3-lab-ckmb",
+    "deck": "labs",
+    "title": "CK-MB",
+    "lines": [
+      {
+        "label": "Reference",
+        "text": "The reference range is the one printed on the report. Do not memorize one cutoff."
+      },
+      {
+        "label": "Nursing notes",
+        "text": "CK-MB rises after heart-muscle injury and also after other muscle injury. Troponin is the marker most plans prefer now. Timing of the rise and fall is read with the story, not as a single number."
+      }
+    ]
+  },
+  {
+    "id": "b3-lab-ddimer",
+    "deck": "labs",
+    "title": "D-dimer",
+    "lines": [
+      {
+        "label": "Reference",
+        "text": "The cutoff is assay-specific. Use the flag on the report."
+      },
+      {
+        "label": "Nursing notes",
+        "text": "A normal result makes a new clot less likely when the clinical chance is low. A high result is not a diagnosis of a clot. Many illnesses raise it."
+      }
+    ]
+  },
+  {
+    "id": "b3-lab-amylase",
+    "deck": "labs",
+    "title": "Amylase",
+    "lines": [
+      {
+        "label": "Reference",
+        "text": "Follow the printed range. Laboratories differ."
+      },
+      {
+        "label": "Nursing notes",
+        "text": "Amylase can rise in pancreatitis and in other abdominal problems. It is read with lipase and the pain story, not alone."
+      }
+    ]
+  },
+  {
+    "id": "b3-lab-lipase",
+    "deck": "labs",
+    "title": "Lipase",
+    "lines": [
+      {
+        "label": "Reference",
+        "text": "Follow the printed range."
+      },
+      {
+        "label": "Nursing notes",
+        "text": "Lipase is more specific for pancreatic injury than amylase. A high lipase with epigastric pain to the back fits pancreatitis. It does not set the treatment by itself."
+      }
+    ]
+  },
+  {
+    "id": "b3-lab-ammonia",
+    "deck": "labs",
+    "title": "Ammonia",
+    "lines": [
+      {
+        "label": "Reference",
+        "text": "Follow the printed range. The sample is handled promptly."
+      },
+      {
+        "label": "Nursing notes",
+        "text": "A high ammonia supports the idea that confusion in liver disease is hepatic encephalopathy. Lactulose is judged by the mental status and the stools, not by chasing one number."
+      }
+    ]
+  },
+  {
+    "id": "b3-lab-bili-total",
+    "deck": "labs",
+    "title": "Total bilirubin",
+    "lines": [
+      {
+        "label": "Reference",
+        "text": "Follow the printed range. Newborn and adult ranges are not the same."
+      },
+      {
+        "label": "Nursing notes",
+        "text": "Total bilirubin rises with liver disease, bile blockage, or breakdown of red cells. Jaundice is the visible clue. A newborn value is read on the newborn chart, not the adult range."
+      }
+    ]
+  },
+  {
+    "id": "b3-lab-bili-direct",
+    "deck": "labs",
+    "title": "Direct bilirubin",
+    "lines": [
+      {
+        "label": "Reference",
+        "text": "Follow the printed range."
+      },
+      {
+        "label": "Nursing notes",
+        "text": "Direct, or conjugated, bilirubin rises when the liver has processed bilirubin but cannot excrete it, as in blockage or some liver injury. It is interpreted with the total."
+      }
+    ]
+  },
+  {
+    "id": "b3-lab-csf-glucose",
+    "deck": "labs",
+    "title": "CSF glucose",
+    "lines": [
+      {
+        "label": "Reference",
+        "text": "The report gives the reference. It is read next to a blood glucose drawn around the same time."
+      },
+      {
+        "label": "Nursing notes",
+        "text": "CSF glucose is normally a portion of the blood glucose. A very low CSF glucose suggests bacteria in the spinal fluid. Do not quote one number for every lab."
+      }
+    ]
+  },
+  {
+    "id": "b3-lab-csf-protein",
+    "deck": "labs",
+    "title": "CSF protein",
+    "lines": [
+      {
+        "label": "Reference",
+        "text": "Follow the printed range."
+      },
+      {
+        "label": "Nursing notes",
+        "text": "Protein in the spinal fluid rises with inflammation, bleeding, and some infections. A high protein with a low glucose is more concerning than either alone."
+      }
+    ]
+  },
+  {
+    "id": "b3-lab-sg",
+    "deck": "labs",
+    "title": "Urine specific gravity",
+    "lines": [
+      {
+        "label": "Reference",
+        "text": "A commonly taught range is about 1.005 to 1.030. The report wins if it differs."
+      },
+      {
+        "label": "Nursing notes",
+        "text": "High gravity means concentrated urine, as in dehydration. Low gravity means dilute urine, as in diabetes insipidus or overhydration. Read it with the sodium and the intake."
+      }
+    ]
+  },
+  {
+    "id": "b3-lab-uketone",
+    "deck": "labs",
+    "title": "Urine ketones",
+    "lines": [
+      {
+        "label": "Reference",
+        "text": "Negative is the usual finding in a person who is eating. The report states the scale."
+      },
+      {
+        "label": "Nursing notes",
+        "text": "Ketones appear when fat is burned, including in diabetic ketoacidosis and in starvation. In type 1 diabetes with a high glucose, ketones change the urgency."
+      }
+    ]
+  },
+  {
+    "id": "b3-lab-le",
+    "deck": "labs",
+    "title": "Leukocyte esterase",
+    "lines": [
+      {
+        "label": "Reference",
+        "text": "Negative is the usual reference. A positive dipstick is a clue, not a culture."
+      },
+      {
+        "label": "Nursing notes",
+        "text": "Leukocyte esterase suggests white cells in the urine. Nitrite suggests some bacteria. A culture decides the drug. Do not start a leftover antibiotic from the dipstick alone."
+      }
+    ]
+  },
+  {
+    "id": "b3-lab-pct",
+    "deck": "labs",
+    "title": "Procalcitonin",
+    "lines": [
+      {
+        "label": "Reference",
+        "text": "The cutoff depends on the assay and the reason it was ordered. Use the report."
+      },
+      {
+        "label": "Nursing notes",
+        "text": "It rises more with many bacterial infections than with viruses. It does not replace the exam. A low value does not rule out a local infection."
+      }
+    ]
+  },
+  {
+    "id": "b3-lab-osm",
+    "deck": "labs",
+    "title": "Serum osmolality",
+    "lines": [
+      {
+        "label": "Reference",
+        "text": "A commonly taught adult range is about 275 to 295 mOsm/kg. Follow the report."
+      },
+      {
+        "label": "Nursing notes",
+        "text": "Low osmolality with low sodium fits too much free water, as in SIADH. High osmolality fits dehydration or a very high glucose. Calculate only if the order asks. Trust the measured value."
+      }
+    ]
+  },
+  {
+    "id": "b3-lab-ph",
+    "deck": "labs",
+    "title": "Arterial pH",
+    "lines": [
+      {
+        "label": "Reference",
+        "text": "Often taught as 7.35 to 7.45. Use the report if it differs."
+      },
+      {
+        "label": "Nursing notes",
+        "text": "Low is acidosis. High is alkalosis. Read it with carbon dioxide and bicarbonate before you name the cause."
+      }
+    ]
+  },
+  {
+    "id": "b3-lab-paco2",
+    "deck": "labs",
+    "title": "PaCO2",
+    "lines": [
+      {
+        "label": "Reference",
+        "text": "Often taught as 35 to 45 mm Hg. Use the report if it differs."
+      },
+      {
+        "label": "Nursing notes",
+        "text": "High carbon dioxide means ventilation is not clearing it. Low means the client is blowing off too much. It is the respiratory side of the gas."
+      }
+    ]
+  },
+  {
+    "id": "b3-lab-hco3",
+    "deck": "labs",
+    "title": "Bicarbonate",
+    "lines": [
+      {
+        "label": "Reference",
+        "text": "Often taught as 22 to 26 mEq/L. Use the report if it differs."
+      },
+      {
+        "label": "Nursing notes",
+        "text": "Bicarbonate is the metabolic side of the gas. Low with a low pH is metabolic acidosis. High with a high pH is metabolic alkalosis."
+      }
+    ]
+  },
+  {
+    "id": "b3-lab-bnp",
+    "deck": "labs",
+    "title": "BNP, what the test suggests",
+    "lines": [
+      {
+        "label": "Reference",
+        "text": "Do not memorize 100 or 400. Cutoffs differ for BNP and NT-proBNP and by the setting."
+      },
+      {
+        "label": "Nursing notes",
+        "text": "A higher value supports heart failure when the story fits. Kidney failure can raise it and obesity can lower it. Use it with the exam, not alone."
+      }
+    ]
+  },
+  {
+    "id": "b3-lab-trop",
+    "deck": "labs",
+    "title": "Troponin",
+    "lines": [
+      {
+        "label": "Reference",
+        "text": "The cutoff is assay-specific. Do not memorize one number."
+      },
+      {
+        "label": "Nursing notes",
+        "text": "A rising troponin means heart-muscle injury. One value is less useful than the trend and the story. A normal first value does not end the workup if the pain just started."
+      }
+    ]
+  },
+  {
+    "id": "b3-lab-aptt",
+    "deck": "labs",
+    "title": "aPTT",
+    "lines": [
+      {
+        "label": "Reference",
+        "text": "There is no single therapeutic target on this site. Use the heparin protocol."
+      },
+      {
+        "label": "Nursing notes",
+        "text": "aPTT is used to watch unfractionated heparin. The therapeutic band is the lab's band, not a number from memory. Bleeding is assessed in the client, not only on the slip."
+      }
+    ]
+  },
+  {
+    "id": "b3-lab-mg",
+    "deck": "labs",
+    "title": "Magnesium",
+    "lines": [
+      {
+        "label": "Reference",
+        "text": "1.5 to 2.5 mEq/L is a commonly taught adult range. Some labs report mg/dL. Follow the printed unit."
+      },
+      {
+        "label": "Nursing notes",
+        "text": "Low magnesium makes low potassium hard to fix and irritates the heart. High magnesium from an obstetric infusion is judged by reflexes, breathing, and urine."
+      }
+    ]
+  },
+  {
+    "id": "b3-lab-ca",
+    "deck": "labs",
+    "title": "Calcium",
+    "lines": [
+      {
+        "label": "Reference",
+        "text": "8.5 to 10.5 mg/dL is a commonly taught total calcium. Follow the report and the unit."
+      },
+      {
+        "label": "Nursing notes",
+        "text": "Low calcium causes tingling and cramps and is a risk after neck surgery. High calcium causes stones, bones, groans, and psychiatric overtones. Confirm which calcium the lab measured."
+      }
+    ]
+  },
+  {
+    "id": "b3-lab-phos",
+    "deck": "labs",
+    "title": "Phosphate",
+    "lines": [
+      {
+        "label": "Reference",
+        "text": "About 2.5 to 4.5 mg/dL is a commonly taught adult range. Follow the report."
+      },
+      {
+        "label": "Nursing notes",
+        "text": "Phosphate often moves opposite calcium. It falls with refeeding and some respiratory alkalosis, and it rises in kidney failure. Treat the ordered replacement, not a guessed dose."
+      }
+    ]
+  },
+  {
+    "id": "b3-lab-inr",
+    "deck": "labs",
+    "title": "INR",
+    "lines": [
+      {
+        "label": "Reference",
+        "text": "About 1.0 when the client is not on warfarin. The goal on warfarin is the one the prescriber set."
+      },
+      {
+        "label": "Nursing notes",
+        "text": "A higher INR means blood takes longer to clot. Do not use one goal for every client. Direct oral anticoagulants are not managed with an INR."
+      }
+    ]
+  },
+  {
+    "id": "b3-lab-hgb",
+    "deck": "labs",
+    "title": "Hemoglobin",
+    "lines": [
+      {
+        "label": "Reference",
+        "text": "Often about 12 to 16 g/dL in adult women and 13 to 17 g/dL in adult men. The report wins."
+      },
+      {
+        "label": "Nursing notes",
+        "text": "A falling hemoglobin with a fast pulse is bleeding until proven otherwise. A stable chronic anemia is a different urgency than a sudden drop."
+      }
+    ]
+  }
+]

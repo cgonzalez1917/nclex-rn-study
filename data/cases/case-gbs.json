@@ -1,0 +1,311 @@
+{
+  "id": "case-gbs",
+  "title": "Andre Brooks, 34: weakness moving up the legs",
+  "specialty": "med-surg",
+  "tabs": [
+    {
+      "id": "history",
+      "title": "History",
+      "body": "Andre Brooks, 34, had a stomach illness two weeks ago. Over three days his feet, then his legs, became weak. He came to the unit because he stumbled. His cough is weaker than this morning."
+    },
+    {
+      "id": "now",
+      "title": "Now",
+      "columns": [
+        "Finding",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Weakness",
+          "feet to thighs"
+        ],
+        [
+          "Cough",
+          "weak"
+        ],
+        [
+          "Speech",
+          "full sentences"
+        ],
+        [
+          "Oxygen",
+          "95 percent"
+        ]
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "case-gbs-1",
+      "category": "physiological",
+      "subcategory": "reduction-of-risk",
+      "difficulty": 4,
+      "specialty": "med-surg",
+      "tags": [
+        "gbs"
+      ],
+      "stem": "Which findings matter? Select all that apply.",
+      "rationale": "Ascending weakness, a weaker cough, and the recent illness are the cues.",
+      "type": "sata",
+      "options": [
+        {
+          "id": "a",
+          "text": "Weakness that has climbed from the feet.",
+          "rationale": "Ascending weakness is the pattern."
+        },
+        {
+          "id": "b",
+          "text": "A cough that is getting weaker.",
+          "rationale": "The breathing muscles may be next."
+        },
+        {
+          "id": "c",
+          "text": "He can still speak in sentences.",
+          "rationale": "Speech now does not cancel the weak cough."
+        },
+        {
+          "id": "d",
+          "text": "A stomach illness two weeks ago.",
+          "rationale": "A recent illness often comes before Guillain-Barr\u00e9."
+        },
+        {
+          "id": "e",
+          "text": "His shoe size.",
+          "rationale": "Shoe size is not a cue."
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "d"
+      ],
+      "step": "recognize-cues"
+    },
+    {
+      "id": "case-gbs-2",
+      "category": "physiological",
+      "subcategory": "physiological-adaptation",
+      "difficulty": 5,
+      "specialty": "med-surg",
+      "tags": [
+        "gbs"
+      ],
+      "stem": "What is the most likely meaning? Use the record in front of you.",
+      "rationale": "This pattern fits Guillain-Barr\u00e9. The danger is respiratory failure, not a one-sided stroke.",
+      "type": "multiple-choice",
+      "options": [
+        {
+          "id": "a",
+          "text": "Guillain-Barr\u00e9 syndrome, which can reach the muscles of breathing.",
+          "rationale": "The ascent after an illness is the picture. Airway failure is the risk."
+        },
+        {
+          "id": "b",
+          "text": "A stroke in one brain side.",
+          "rationale": "A stroke is usually one-sided and sudden, not a symmetric climb up both legs."
+        },
+        {
+          "id": "c",
+          "text": "Ordinary fatigue from poor sleep.",
+          "rationale": "Fatigue does not climb from the feet with a weaker cough."
+        },
+        {
+          "id": "d",
+          "text": "A need for immediate amputation.",
+          "rationale": "Nothing in the story suggests amputation."
+        }
+      ],
+      "correct": "a",
+      "step": "analyze-cues"
+    },
+    {
+      "id": "case-gbs-3",
+      "category": "safe-effective-care",
+      "subcategory": "management-of-care",
+      "difficulty": 4,
+      "specialty": "med-surg",
+      "tags": [
+        "priority"
+      ],
+      "stem": "What is the priority? Use the record in front of you.",
+      "rationale": "Priority is breathing. A weak cough is reported now.",
+      "type": "multiple-choice",
+      "options": [
+        {
+          "id": "a",
+          "text": "The airway and calling for help before the oxygen number looks terrible.",
+          "rationale": "The weak cough is the priority."
+        },
+        {
+          "id": "b",
+          "text": "A walk to prove the legs still work.",
+          "rationale": "Walking a rapidly weakening client is unsafe."
+        },
+        {
+          "id": "c",
+          "text": "Lunch.",
+          "rationale": "Lunch waits That choice does not fit this client."
+        },
+        {
+          "id": "d",
+          "text": "A detailed family history before any respiratory check.",
+          "rationale": "History can wait behind the cough."
+        }
+      ],
+      "correct": "a",
+      "step": "prioritize-hypotheses"
+    },
+    {
+      "id": "case-gbs-4",
+      "category": "physiological",
+      "subcategory": "pharmacology",
+      "difficulty": 3,
+      "specialty": "med-surg",
+      "tags": [
+        "gbs"
+      ],
+      "stem": "Which actions could help while the provider confirms the plan? Select all that apply. Do not invent a dose.",
+      "rationale": "Airway support, a call, and no large meal. No paralytic and no dismissal.",
+      "type": "sata",
+      "options": [
+        {
+          "id": "a",
+          "text": "Support the airway and have suction ready.",
+          "rationale": "Airway tools are ready."
+        },
+        {
+          "id": "b",
+          "text": "Notify the provider of the weaker cough.",
+          "rationale": "The change is reported."
+        },
+        {
+          "id": "c",
+          "text": "Start a random paralytic so the legs stop shaking.",
+          "rationale": "A paralytic would remove the remaining breathing. The legs are weak, not shaking from a seizure."
+        },
+        {
+          "id": "d",
+          "text": "Keep him from eating a large meal while the cough is weak.",
+          "rationale": "Aspiration risk is real."
+        },
+        {
+          "id": "e",
+          "text": "Tell him the weakness is imaginary.",
+          "rationale": "The weakness is real."
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "d"
+      ],
+      "step": "generate-solutions"
+    },
+    {
+      "id": "case-gbs-5",
+      "category": "safe-effective-care",
+      "subcategory": "safety-infection",
+      "difficulty": 4,
+      "specialty": "med-surg",
+      "tags": [
+        "airway"
+      ],
+      "stem": "Andre can no longer cough up secretions and his voice is quieter. What should the nurse do?",
+      "rationale": "Escalate now. Do not send him alone and do not wait for the end of the shift.",
+      "type": "multiple-choice",
+      "options": [
+        {
+          "id": "a",
+          "text": "Stay, call the rapid response or provider now, and prepare for airway support.",
+          "rationale": "A lost cough is the moment to escalate."
+        },
+        {
+          "id": "b",
+          "text": "Offer a cough drop and recheck in four hours.",
+          "rationale": "Four hours is too long."
+        },
+        {
+          "id": "c",
+          "text": "Send him to radiology alone.",
+          "rationale": "He should not travel alone while the airway is failing."
+        },
+        {
+          "id": "d",
+          "text": "Document the voice change at the end of the shift only.",
+          "rationale": "The change is reported now."
+        }
+      ],
+      "correct": "a",
+      "step": "take-action"
+    },
+    {
+      "id": "case-gbs-6",
+      "category": "physiological",
+      "subcategory": "reduction-of-risk",
+      "difficulty": 3,
+      "specialty": "med-surg",
+      "tags": [
+        "airway"
+      ],
+      "stem": "After the team arrives he is on oxygen and can clear a small cough with help. What is the best evaluation?",
+      "rationale": "He is a little safer and still watched Stay with the client and recheck.",
+      "type": "multiple-choice",
+      "options": [
+        {
+          "id": "a",
+          "text": "He is safer for this moment and still needs close watching. One better cough does not end the admission.",
+          "rationale": "Improvement is partial. Surveillance continues."
+        },
+        {
+          "id": "b",
+          "text": "He can be discharged now.",
+          "rationale": "A single assisted cough is not discharge."
+        },
+        {
+          "id": "c",
+          "text": "Airway checks can stop.",
+          "rationale": "Checks continue."
+        },
+        {
+          "id": "d",
+          "text": "The diagnosis was wrong because he coughed once.",
+          "rationale": "One cough does not erase the pattern."
+        }
+      ],
+      "correct": "a",
+      "step": "evaluate-outcomes",
+      "update": {
+        "note": "The rapid response team is present. He is on oxygen and coughs weakly with coaching.",
+        "tabs": [
+          {
+            "id": "now",
+            "title": "After help",
+            "columns": [
+              "Finding",
+              "Detail"
+            ],
+            "rows": [
+              [
+                "Cough",
+                "weak but present with help"
+              ],
+              [
+                "Oxygen",
+                "on"
+              ],
+              [
+                "Voice",
+                "quiet"
+              ],
+              [
+                "Team",
+                "at bedside"
+              ]
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

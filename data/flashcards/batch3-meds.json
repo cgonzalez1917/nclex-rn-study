@@ -1,0 +1,1178 @@
+[
+  {
+    "id": "b3-med-oxycodone",
+    "deck": "meds",
+    "title": "Oxycodone",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Opioid analgesic."
+      },
+      {
+        "label": "Key use",
+        "text": "Moderate to severe pain."
+      },
+      {
+        "label": "Nursing care",
+        "text": "Count the respiratory rate and watch sedation. Constipation is expected, so a bowel plan starts with the drug. Only the client presses a demand dose if one is ordered."
+      },
+      {
+        "label": "Antidote or rescue",
+        "text": "Naloxone reverses life-threatening opioid sedation. Stay, because the opioid can outlast the reversal."
+      }
+    ]
+  },
+  {
+    "id": "b3-med-codeine",
+    "deck": "meds",
+    "title": "Codeine",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Opioid analgesic and cough suppressant."
+      },
+      {
+        "label": "Key use",
+        "text": "Mild to moderate pain and some coughs."
+      },
+      {
+        "label": "Nursing care",
+        "text": "The same sedation and constipation risks apply as with other opioids. Some people convert it poorly or too quickly. Do not treat a slow respiratory rate as a cough to suppress."
+      },
+      {
+        "label": "Antidote or rescue",
+        "text": "Naloxone is the reversal agent if breathing is dangerously slow and the client cannot be awakened."
+      }
+    ]
+  },
+  {
+    "id": "b3-med-methadone",
+    "deck": "meds",
+    "title": "Methadone",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Long-acting opioid."
+      },
+      {
+        "label": "Key use",
+        "text": "Opioid use disorder and some chronic pain plans."
+      },
+      {
+        "label": "Nursing care",
+        "text": "The effect lasts a long time, so extra doses stack. Watch breathing for many hours, not only right after a dose. QT prolongation is a prescriber concern. Do not invent an ECG cutoff."
+      },
+      {
+        "label": "Antidote or rescue",
+        "text": "Naloxone can reverse sedation, but the methadone outlasts it. Repeat monitoring is required."
+      }
+    ]
+  },
+  {
+    "id": "b3-med-buprenorphine",
+    "deck": "meds",
+    "title": "Buprenorphine",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Partial opioid agonist."
+      },
+      {
+        "label": "Key use",
+        "text": "Opioid use disorder and some pain plans."
+      },
+      {
+        "label": "Nursing care",
+        "text": "It can precipitate withdrawal if a full agonist is still on board. Do not stop it for ordinary postoperative pain without the prescriber. Sedation still matters when other depressants are added."
+      },
+      {
+        "label": "Antidote or rescue",
+        "text": "Naloxone may only partly reverse it. Support the airway and get help."
+      }
+    ]
+  },
+  {
+    "id": "b3-med-lidocaine",
+    "deck": "meds",
+    "title": "Lidocaine",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Local anesthetic and a class Ib antiarrhythmic."
+      },
+      {
+        "label": "Key use",
+        "text": "Local numbing and some ventricular rhythm plans."
+      },
+      {
+        "label": "Nursing care",
+        "text": "Toxic signs include tongue numbness, tinnitus, seizures, and a slow heart. Do not inject a numbing dose into a vein by mistake. An infusion follows a pump and a cardiac monitor."
+      },
+      {
+        "label": "Antidote or rescue",
+        "text": "There is no simple bedside antidote. Stop the source and support airway and circulation."
+      }
+    ]
+  },
+  {
+    "id": "b3-med-methylprednisolone",
+    "deck": "meds",
+    "title": "Methylprednisolone",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Glucocorticoid."
+      },
+      {
+        "label": "Key use",
+        "text": "Inflammation, asthma flares, and some immune problems."
+      },
+      {
+        "label": "Nursing care",
+        "text": "Short bursts raise glucose and mood. Long courses need a taper, infection watch, and bone and stomach protection as ordered. Do not stop a long course the day the client feels better."
+      }
+    ]
+  },
+  {
+    "id": "b3-med-infliximab",
+    "deck": "meds",
+    "title": "Infliximab",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Tumor necrosis factor inhibitor."
+      },
+      {
+        "label": "Key use",
+        "text": "Inflammatory bowel disease, rheumatoid arthritis, and related diseases."
+      },
+      {
+        "label": "Nursing care",
+        "text": "Infection, including reactivation of tuberculosis, is the main risk. Screen and report fever. Infusion reactions can include chest tightness. It is not a drug for a client with an untreated serious infection."
+      }
+    ]
+  },
+  {
+    "id": "b3-med-rhod",
+    "deck": "meds",
+    "title": "Rho(D) immune globulin",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Immune globulin."
+      },
+      {
+        "label": "Key use",
+        "text": "Prevents an Rh-negative client from forming antibodies after exposure to Rh-positive blood."
+      },
+      {
+        "label": "Nursing care",
+        "text": "It is for a client who is Rh-negative and not already sensitized. Give it when it is ordered in pregnancy and after birth or a sensitizing event. It is not a treatment for a client who already has the antibody. Check the blood type before you give it."
+      }
+    ]
+  },
+  {
+    "id": "b3-med-bumetanide",
+    "deck": "meds",
+    "title": "Bumetanide",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Loop diuretic."
+      },
+      {
+        "label": "Key use",
+        "text": "Fluid overload from heart failure or other edema."
+      },
+      {
+        "label": "Nursing care",
+        "text": "It wastes potassium and fluid, like furosemide, but it is more potent milligram for milligram. Do not swap the dose. Watch weight, blood pressure, potassium, and hearing with large doses."
+      }
+    ]
+  },
+  {
+    "id": "b3-med-enalapril",
+    "deck": "meds",
+    "title": "Enalapril",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "ACE inhibitor."
+      },
+      {
+        "label": "Key use",
+        "text": "High blood pressure and heart failure."
+      },
+      {
+        "label": "Nursing care",
+        "text": "The same cautions as lisinopril: cough, high potassium, rising creatinine, and angioedema as an airway emergency. Do not use it in pregnancy."
+      }
+    ]
+  },
+  {
+    "id": "b3-med-valsartan",
+    "deck": "meds",
+    "title": "Valsartan",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Angiotensin receptor blocker."
+      },
+      {
+        "label": "Key use",
+        "text": "High blood pressure and heart failure."
+      },
+      {
+        "label": "Nursing care",
+        "text": "Cough is less common than with an ACE inhibitor. Potassium, creatinine, and pregnancy risk remain. Angioedema is uncommon but serious. Do not combine it casually with an ACE inhibitor."
+      }
+    ]
+  },
+  {
+    "id": "b3-med-nitroprusside",
+    "deck": "meds",
+    "title": "Nitroprusside",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Intravenous arterial and venous vasodilator."
+      },
+      {
+        "label": "Key use",
+        "text": "Hypertensive emergencies when a rapid, titrated drop is ordered."
+      },
+      {
+        "label": "Nursing care",
+        "text": "It is a pump drug with continuous pressure monitoring. A long or high infusion can cause cyanide toxicity. Protect the infusion from light if the label says so. Do not stop and start it without the order."
+      }
+    ]
+  },
+  {
+    "id": "b3-med-rivaroxaban",
+    "deck": "meds",
+    "title": "Rivaroxaban",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Direct oral anticoagulant, factor Xa inhibitor."
+      },
+      {
+        "label": "Key use",
+        "text": "Clot prevention and treatment, including some atrial fibrillation plans."
+      },
+      {
+        "label": "Nursing care",
+        "text": "Bleeding is the risk. It is not adjusted with an INR. Do not stop it for a procedure without the prescriber. Kidney function changes the dose the prescriber chooses."
+      }
+    ]
+  },
+  {
+    "id": "b3-med-phenylephrine",
+    "deck": "meds",
+    "title": "Phenylephrine",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Alpha agonist vasopressor."
+      },
+      {
+        "label": "Key use",
+        "text": "Raises blood pressure when vessels need to be tightened, often in a monitored setting."
+      },
+      {
+        "label": "Nursing care",
+        "text": "Watch for reflex bradycardia and for tissue injury if it extravasates. It is not a substitute for volume if the client is simply dry. An arterial line is common but follows the unit's plan."
+      }
+    ]
+  },
+  {
+    "id": "b3-med-sitagliptin",
+    "deck": "meds",
+    "title": "Sitagliptin",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "DPP-4 inhibitor."
+      },
+      {
+        "label": "Key use",
+        "text": "Type 2 diabetes."
+      },
+      {
+        "label": "Nursing care",
+        "text": "Hypoglycemia is uncommon when it is used alone. Report severe abdominal pain, which can be pancreatitis. Dose changes follow kidney function and the prescriber, not a nurse-chosen cutoff."
+      }
+    ]
+  },
+  {
+    "id": "b3-med-empagliflozin",
+    "deck": "meds",
+    "title": "Empagliflozin",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "SGLT2 inhibitor."
+      },
+      {
+        "label": "Key use",
+        "text": "Type 2 diabetes, and some heart-failure and kidney plans."
+      },
+      {
+        "label": "Nursing care",
+        "text": "It causes glucose in the urine, so genital yeast infections and dehydration are common. Hold it when the client is acutely ill or not eating, because ketoacidosis can occur even when the glucose is not extremely high. Teach perineal hygiene."
+      }
+    ]
+  },
+  {
+    "id": "b3-med-glimepiride",
+    "deck": "meds",
+    "title": "Glimepiride",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Sulfonylurea."
+      },
+      {
+        "label": "Key use",
+        "text": "Type 2 diabetes."
+      },
+      {
+        "label": "Nursing care",
+        "text": "It can cause hypoglycemia, including in an older adult who skips a meal. Teach the signs and a fast sugar if the client can swallow. It is not a drug to double after a missed dose."
+      }
+    ]
+  },
+  {
+    "id": "b3-med-lamotrigine",
+    "deck": "meds",
+    "title": "Lamotrigine",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Antiseizure drug, also used in bipolar disorder."
+      },
+      {
+        "label": "Key use",
+        "text": "Seizures and some mood stabilization."
+      },
+      {
+        "label": "Nursing care",
+        "text": "Any new rash is reported at once because a severe skin reaction can follow, especially if the dose was raised quickly. Do not stop it suddenly. Hormonal contraception can change the level."
+      }
+    ]
+  },
+  {
+    "id": "b3-med-topiramate",
+    "deck": "meds",
+    "title": "Topiramate",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Antiseizure drug."
+      },
+      {
+        "label": "Key use",
+        "text": "Seizures and migraine prevention."
+      },
+      {
+        "label": "Nursing care",
+        "text": "Word-finding trouble, tingling, and kidney stones are the teaching points. Do not stop it suddenly. Adequate fluid is part of the stone prevention. Report vision pain or sudden vision change."
+      }
+    ]
+  },
+  {
+    "id": "b3-med-olanzapine",
+    "deck": "meds",
+    "title": "Olanzapine",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Second-generation antipsychotic."
+      },
+      {
+        "label": "Key use",
+        "text": "Schizophrenia and some bipolar episodes."
+      },
+      {
+        "label": "Nursing care",
+        "text": "Weight, glucose, and lipids drift up. Watch for stiffness and fever that could be neuroleptic malignant syndrome. Sedation is common. Do not stop it abruptly."
+      }
+    ]
+  },
+  {
+    "id": "b3-med-clonazepam",
+    "deck": "meds",
+    "title": "Clonazepam",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Benzodiazepine."
+      },
+      {
+        "label": "Key use",
+        "text": "Some seizure and anxiety plans."
+      },
+      {
+        "label": "Nursing care",
+        "text": "Sedation and slowed breathing worsen with alcohol or opioids. Do not stop a long course suddenly. Falls matter in older adults."
+      },
+      {
+        "label": "Antidote or rescue",
+        "text": "Flumazenil can reverse benzodiazepine sedation in an acute overdose, with airway support. It is not a home remedy and can provoke seizures in a dependent client."
+      }
+    ]
+  },
+  {
+    "id": "b3-med-venlafaxine",
+    "deck": "meds",
+    "title": "Venlafaxine",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Serotonin-norepinephrine reuptake inhibitor."
+      },
+      {
+        "label": "Key use",
+        "text": "Depression and some anxiety disorders."
+      },
+      {
+        "label": "Nursing care",
+        "text": "Blood pressure can rise. Do not stop it suddenly, or the client may feel electric-shock sensations and dizziness. Do not combine it with an MAOI. The label sets the gap. Watch mood early in treatment."
+      }
+    ]
+  },
+  {
+    "id": "b3-med-tranylcypromine",
+    "deck": "meds",
+    "title": "Tranylcypromine",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Monoamine oxidase inhibitor."
+      },
+      {
+        "label": "Key use",
+        "text": "Depression that has not responded to other drugs."
+      },
+      {
+        "label": "Nursing care",
+        "text": "Tyramine in aged cheese, cured meats, and tap beer can cause a hypertensive crisis. A sudden severe headache is an emergency. Do not overlap it with an SSRI. The prescriber sets the washout."
+      }
+    ]
+  },
+  {
+    "id": "b3-med-acamprosate",
+    "deck": "meds",
+    "title": "Acamprosate",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "A drug used to support abstinence."
+      },
+      {
+        "label": "Key use",
+        "text": "Alcohol use disorder, after detox, to reduce the urge to drink."
+      },
+      {
+        "label": "Nursing care",
+        "text": "It does not treat acute withdrawal and it does not make the client sick if they drink. Diarrhea is common. The dose follows kidney function. It is not a substitute for counseling."
+      }
+    ]
+  },
+  {
+    "id": "b3-med-penicillin",
+    "deck": "meds",
+    "title": "Penicillin G",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Beta-lactam antibiotic."
+      },
+      {
+        "label": "Key use",
+        "text": "Susceptible bacterial infections, depending on the culture and the order."
+      },
+      {
+        "label": "Nursing care",
+        "text": "Ask about penicillin allergy and what the reaction was. A rash is different from nausea. Finish the ordered course. A few related drugs cross-react. Do not give a cephalosporin to a client with anaphylaxis to penicillin without the prescriber."
+      }
+    ]
+  },
+  {
+    "id": "b3-med-tobramycin",
+    "deck": "meds",
+    "title": "Tobramycin",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Aminoglycoside antibiotic."
+      },
+      {
+        "label": "Key use",
+        "text": "Serious gram-negative infections."
+      },
+      {
+        "label": "Nursing care",
+        "text": "Kidney injury and hearing loss are the toxicities. Levels and creatinine follow the protocol. Do not memorize one trough for every hospital. Hydration and avoiding other kidney toxins matter."
+      }
+    ]
+  },
+  {
+    "id": "b3-med-valacyclovir",
+    "deck": "meds",
+    "title": "Valacyclovir",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Antiviral, a prodrug of acyclovir."
+      },
+      {
+        "label": "Key use",
+        "text": "Herpes simplex and varicella-zoster."
+      },
+      {
+        "label": "Nursing care",
+        "text": "Start when ordered, often early in an outbreak. Encourage fluids. Kidney function matters at higher doses. It does not cure the virus. It shortens or suppresses outbreaks."
+      }
+    ]
+  },
+  {
+    "id": "b3-med-sucralfate",
+    "deck": "meds",
+    "title": "Sucralfate",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Mucosal protectant."
+      },
+      {
+        "label": "Key use",
+        "text": "Duodenal ulcers."
+      },
+      {
+        "label": "Nursing care",
+        "text": "It coats the ulcer. Give it on an empty stomach and separate it from other drugs by the interval pharmacy recommends, because it binds them. Constipation is common. It is not an acid reducer."
+      }
+    ]
+  },
+  {
+    "id": "b3-med-misoprostol",
+    "deck": "meds",
+    "title": "Misoprostol",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Prostaglandin analog."
+      },
+      {
+        "label": "Key use",
+        "text": "Protects the stomach when an NSAID must continue, and it has obstetric uses when that is the order."
+      },
+      {
+        "label": "Nursing care",
+        "text": "It can start uterine contractions and is not a casual stomach drug in pregnancy. Diarrhea is common. Confirm why it was ordered before you give it."
+      }
+    ]
+  },
+  {
+    "id": "b3-med-pancrelipase",
+    "deck": "meds",
+    "title": "Pancrelipase",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Pancreatic enzyme replacement."
+      },
+      {
+        "label": "Key use",
+        "text": "Cystic fibrosis and other causes of pancreatic insufficiency."
+      },
+      {
+        "label": "Nursing care",
+        "text": "Give it with meals and snacks so fat is absorbed. Do not crush enteric-coated beads. The dose is individualized. Watch stools and weight, not a single lab."
+      }
+    ]
+  },
+  {
+    "id": "b3-med-sulfasalazine",
+    "deck": "meds",
+    "title": "Sulfasalazine",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Aminosalicylate."
+      },
+      {
+        "label": "Key use",
+        "text": "Ulcerative colitis and some inflammatory arthritis."
+      },
+      {
+        "label": "Nursing care",
+        "text": "Urine and skin can turn orange-yellow. Ask about sulfa allergy. Report rash, sore throat, or unusual bruising. Folate intake is part of many plans. Take it with food."
+      }
+    ]
+  },
+  {
+    "id": "b3-med-cyclophosphamide",
+    "deck": "meds",
+    "title": "Cyclophosphamide",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Alkylating chemotherapy."
+      },
+      {
+        "label": "Key use",
+        "text": "Some cancers and severe autoimmune disease."
+      },
+      {
+        "label": "Nursing care",
+        "text": "Hemorrhagic cystitis is the classic toxicity. Hydrate as ordered and report blood in the urine. Infection risk is high. Handling follows the hazardous-drug policy."
+      }
+    ]
+  },
+  {
+    "id": "b3-med-vincristine",
+    "deck": "meds",
+    "title": "Vincristine",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Vinca alkaloid chemotherapy."
+      },
+      {
+        "label": "Key use",
+        "text": "Some leukemias and lymphomas."
+      },
+      {
+        "label": "Nursing care",
+        "text": "It is a vesicant. Stop the infusion for burning and follow the extravasation plan. Constipation and nerve pain or foot drop are expected toxicities to report. It is never given into the spinal fluid."
+      }
+    ]
+  },
+  {
+    "id": "b3-med-pembrolizumab",
+    "deck": "meds",
+    "title": "Pembrolizumab",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Immune checkpoint inhibitor."
+      },
+      {
+        "label": "Key use",
+        "text": "Several cancers, by waking the immune system against the tumor."
+      },
+      {
+        "label": "Nursing care",
+        "text": "Immune attacks on normal organs are the danger: colitis, pneumonitis, hepatitis, and endocrine failure. Report new diarrhea, cough, or severe fatigue. Do not treat those as ordinary side effects."
+      }
+    ]
+  },
+  {
+    "id": "b3-med-amoxicillin",
+    "deck": "meds",
+    "title": "Amoxicillin",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Aminopenicillin."
+      },
+      {
+        "label": "Key use",
+        "text": "Common susceptible bacterial infections."
+      },
+      {
+        "label": "Nursing care",
+        "text": "Finish the course. A rash needs a look, especially with mono-like illness. Diarrhea can be the drug or, if severe, a reason to call. It is not a treatment for a virus."
+      }
+    ]
+  },
+  {
+    "id": "b3-med-ciprofloxacin",
+    "deck": "meds",
+    "title": "Ciprofloxacin",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Fluoroquinolone."
+      },
+      {
+        "label": "Key use",
+        "text": "Selected bacterial infections."
+      },
+      {
+        "label": "Nursing care",
+        "text": "Report tendon pain and stop bearing weight on that limb until the prescriber is reached. Separate it from antacids and iron. Older adults have a higher tendon risk. It is not a first casual antibiotic."
+      }
+    ]
+  },
+  {
+    "id": "b3-med-azithromycin",
+    "deck": "meds",
+    "title": "Azithromycin",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Macrolide antibiotic."
+      },
+      {
+        "label": "Key use",
+        "text": "Selected respiratory and other bacterial infections."
+      },
+      {
+        "label": "Nursing care",
+        "text": "Finish the ordered days, which are often short. Stomach upset is common. Heart-rhythm risk is a prescriber decision. Do not invent a QTc cutoff. It does not treat a cold."
+      }
+    ]
+  },
+  {
+    "id": "b3-med-nitrofurantoin",
+    "deck": "meds",
+    "title": "Nitrofurantoin",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Urinary antiseptic."
+      },
+      {
+        "label": "Key use",
+        "text": "Uncomplicated lower urinary tract infection."
+      },
+      {
+        "label": "Nursing care",
+        "text": "Take it with food. Urine can darken. It is a poor choice when kidney function is low because it will not reach the urine and can harm the lungs or nerves. Do not use letter pregnancy categories. Avoid it late in pregnancy unless the prescriber has a specific reason."
+      }
+    ]
+  },
+  {
+    "id": "b3-med-acyclovir",
+    "deck": "meds",
+    "title": "Acyclovir",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Antiviral."
+      },
+      {
+        "label": "Key use",
+        "text": "Herpes simplex and varicella-zoster."
+      },
+      {
+        "label": "Nursing care",
+        "text": "Encourage fluids, especially with intravenous doses, to protect the kidneys. It does not cure the virus. Start when ordered. Report confusion or a big drop in urine."
+      }
+    ]
+  },
+  {
+    "id": "b3-med-oseltamivir",
+    "deck": "meds",
+    "title": "Oseltamivir",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Neuraminidase inhibitor."
+      },
+      {
+        "label": "Key use",
+        "text": "Influenza treatment and some prevention."
+      },
+      {
+        "label": "Nursing care",
+        "text": "It works best when started early. Nausea is common. It is not an antibiotic and it does not replace the influenza vaccine. Finish the ordered days."
+      }
+    ]
+  },
+  {
+    "id": "b3-med-methotrexate",
+    "deck": "meds",
+    "title": "Methotrexate",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Antimetabolite."
+      },
+      {
+        "label": "Key use",
+        "text": "Some cancers, and lower doses for rheumatoid arthritis and ectopic pregnancy plans."
+      },
+      {
+        "label": "Nursing care",
+        "text": "Infection, mouth sores, and liver and blood-count changes are the watch. The dose schedule is often weekly for arthritis. A daily-by-mistake dose is an emergency. Leucovorin is a rescue when ordered. No live vaccines."
+      },
+      {
+        "label": "Antidote or rescue",
+        "text": "Leucovorin is the rescue used with some methotrexate plans. It is not an everyday vitamin."
+      }
+    ]
+  },
+  {
+    "id": "b3-med-ferrous",
+    "deck": "meds",
+    "title": "Ferrous sulfate",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Oral iron."
+      },
+      {
+        "label": "Key use",
+        "text": "Iron-deficiency anemia."
+      },
+      {
+        "label": "Nursing care",
+        "text": "Black stool is expected. Constipation is common. Liquid iron stains teeth, so a straw and a rinse help. Separate it from antacids and some antibiotics. Keep bottles away from children."
+      }
+    ]
+  },
+  {
+    "id": "b3-med-phenazopyridine",
+    "deck": "meds",
+    "title": "Phenazopyridine",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Urinary analgesic."
+      },
+      {
+        "label": "Key use",
+        "text": "Pain and burning from a lower urinary tract irritation."
+      },
+      {
+        "label": "Nursing care",
+        "text": "It turns urine orange and can stain contacts and clothes. It is not an antibiotic and it does not treat the infection. It is for a short time. Report yellow skin, which can mean the drug is building up."
+      }
+    ]
+  },
+  {
+    "id": "b3-med-tramadol",
+    "deck": "meds",
+    "title": "Tramadol",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Opioid-like analgesic that also affects serotonin."
+      },
+      {
+        "label": "Key use",
+        "text": "Moderate pain."
+      },
+      {
+        "label": "Nursing care",
+        "text": "Sedation and a seizure risk are the teaching points, especially with other serotonin drugs or in a client with a seizure history. Do not combine it casually with an SSRI. Respiratory depression is still possible."
+      },
+      {
+        "label": "Antidote or rescue",
+        "text": "Naloxone may help opioid effects but will not fix a seizure. Support the airway."
+      }
+    ]
+  },
+  {
+    "id": "b3-med-hydromorphone",
+    "deck": "meds",
+    "title": "Hydromorphone",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Opioid analgesic."
+      },
+      {
+        "label": "Key use",
+        "text": "Severe pain."
+      },
+      {
+        "label": "Nursing care",
+        "text": "It is more potent than morphine milligram for milligram. Do not convert the dose yourself. Count the respiratory rate. A client who is hard to awaken with a very slow rate needs stimulation, oxygen, and naloxone if that is the emergency plan."
+      },
+      {
+        "label": "Antidote or rescue",
+        "text": "Naloxone is the reversal agent. Stay, because sedation can return."
+      }
+    ]
+  },
+  {
+    "id": "b3-med-pantoprazole",
+    "deck": "meds",
+    "title": "Pantoprazole",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Proton pump inhibitor."
+      },
+      {
+        "label": "Key use",
+        "text": "Ulcer disease, reflux, and stress-ulcer prevention when ordered."
+      },
+      {
+        "label": "Nursing care",
+        "text": "One dose is not instant heartburn relief. Long courses are linked with low magnesium and fracture risk. Do not invent a year cutoff. Question a continued hospital dose that no longer has a reason."
+      }
+    ]
+  },
+  {
+    "id": "b3-med-fluticasone",
+    "deck": "meds",
+    "title": "Fluticasone, inhaled",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Inhaled corticosteroid."
+      },
+      {
+        "label": "Key use",
+        "text": "Controller therapy for asthma and some COPD plans."
+      },
+      {
+        "label": "Nursing care",
+        "text": "It is not the rescue inhaler. Rinse and spit after use to lower the chance of thrush. Use the bronchodilator first when both are due, then this drug. Do not stop it the day the client feels well."
+      }
+    ]
+  },
+  {
+    "id": "b3-med-methimazole",
+    "deck": "meds",
+    "title": "Methimazole",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Antithyroid drug."
+      },
+      {
+        "label": "Key use",
+        "text": "Hyperthyroidism."
+      },
+      {
+        "label": "Nursing care",
+        "text": "Report fever and sore throat at once. Those can be agranulocytosis. It is not a drug to double after a missed dose. Pregnancy use is a prescriber decision. Do not use letter categories."
+      }
+    ]
+  },
+  {
+    "id": "b3-med-alendronate",
+    "deck": "meds",
+    "title": "Alendronate",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Bisphosphonate."
+      },
+      {
+        "label": "Key use",
+        "text": "Osteoporosis prevention and treatment."
+      },
+      {
+        "label": "Nursing care",
+        "text": "Take it in the morning with a full glass of water, on an empty stomach, and stay upright for the time the label says, often about half an hour. Do not lie down. Stop and report chest pain or trouble swallowing."
+      }
+    ]
+  },
+  {
+    "id": "b3-med-losartan",
+    "deck": "meds",
+    "title": "Losartan",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Angiotensin receptor blocker."
+      },
+      {
+        "label": "Key use",
+        "text": "High blood pressure and diabetic kidney protection in some plans."
+      },
+      {
+        "label": "Nursing care",
+        "text": "Do not use it in pregnancy. Potassium and creatinine still need a look. Cough is less common than with an ACE inhibitor. Face swelling is an emergency."
+      }
+    ]
+  },
+  {
+    "id": "b3-med-apixaban",
+    "deck": "meds",
+    "title": "Apixaban",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Direct oral anticoagulant."
+      },
+      {
+        "label": "Key use",
+        "text": "Stroke prevention in some atrial fibrillation and treatment of clots."
+      },
+      {
+        "label": "Nursing care",
+        "text": "Bleeding is the risk. An INR does not manage it. Do not stop it because a dentist visit is next week without calling the prescriber. Andexanet is a reversal used in some hospitals for life-threatening bleeding. It is not a bedside routine."
+      }
+    ]
+  },
+  {
+    "id": "b3-med-clopidogrel",
+    "deck": "meds",
+    "title": "Clopidogrel",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Antiplatelet."
+      },
+      {
+        "label": "Key use",
+        "text": "Prevents arterial clots after a stent and in some vascular disease."
+      },
+      {
+        "label": "Nursing care",
+        "text": "Bleeding and bruising increase. Do not stop it before a procedure unless the prescriber says so. A stent can clot if it is stopped early. Report black stool or a new severe headache."
+      }
+    ]
+  },
+  {
+    "id": "b3-med-glipizide",
+    "deck": "meds",
+    "title": "Glipizide",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Sulfonylurea."
+      },
+      {
+        "label": "Key use",
+        "text": "Type 2 diabetes."
+      },
+      {
+        "label": "Nursing care",
+        "text": "Hypoglycemia is the main risk, especially if a meal is skipped. Teach a fast sugar if the client can swallow. It is often taken with a meal. Do not confuse it with metformin, which rarely causes lows alone."
+      }
+    ]
+  },
+  {
+    "id": "b3-med-varenicline",
+    "deck": "meds",
+    "title": "Varenicline",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "A nicotinic partial agonist."
+      },
+      {
+        "label": "Key use",
+        "text": "Smoking cessation."
+      },
+      {
+        "label": "Nursing care",
+        "text": "Vivid dreams and nausea are common. Report a serious change in mood or behavior. It is started before the quit date on the plan the prescriber wrote. It is not nicotine replacement."
+      }
+    ]
+  },
+  {
+    "id": "b3-med-donepezil",
+    "deck": "meds",
+    "title": "Donepezil",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Cholinesterase inhibitor."
+      },
+      {
+        "label": "Key use",
+        "text": "Symptoms of Alzheimer disease."
+      },
+      {
+        "label": "Nursing care",
+        "text": "It does not cure dementia. Nausea, slow heart rate, and fainting are reasons to call. Give it as scheduled. A sudden stop can worsen cognition. Watch weight."
+      }
+    ]
+  },
+  {
+    "id": "b3-med-memantine",
+    "deck": "meds",
+    "title": "Memantine",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "NMDA receptor antagonist."
+      },
+      {
+        "label": "Key use",
+        "text": "Moderate to severe Alzheimer symptoms."
+      },
+      {
+        "label": "Nursing care",
+        "text": "Dizziness and confusion can worsen at the start. It does not restore memory. The dose is titrated by the prescriber. Report a big increase in agitation."
+      }
+    ]
+  },
+  {
+    "id": "b3-med-risperidone",
+    "deck": "meds",
+    "title": "Risperidone",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Second-generation antipsychotic."
+      },
+      {
+        "label": "Key use",
+        "text": "Schizophrenia, some bipolar mania, and some irritability plans."
+      },
+      {
+        "label": "Nursing care",
+        "text": "Watch glucose, weight, and movement side effects. In older adults with dementia, antipsychotics raise the risk of death and are not a sleep aid. Report stiffness and fever."
+      }
+    ]
+  },
+  {
+    "id": "b3-med-aripiprazole",
+    "deck": "meds",
+    "title": "Aripiprazole",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Second-generation antipsychotic."
+      },
+      {
+        "label": "Key use",
+        "text": "Schizophrenia, bipolar disorder, and some adjunct depression plans."
+      },
+      {
+        "label": "Nursing care",
+        "text": "Restlessness is common and is not always anxiety. Watch mood early when it is added for depression. It is less sedating than some others. Do not stop it suddenly."
+      }
+    ]
+  },
+  {
+    "id": "b3-med-gabapentin",
+    "deck": "meds",
+    "title": "Gabapentin",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Antiseizure drug used for nerve pain."
+      },
+      {
+        "label": "Key use",
+        "text": "Some seizures and neuropathic pain."
+      },
+      {
+        "label": "Nursing care",
+        "text": "Dizziness and sedation are common, worse with opioids. Do not stop it suddenly. The dose follows kidney function. It is not a benign sleep medicine."
+      }
+    ]
+  },
+  {
+    "id": "b3-med-pregabalin",
+    "deck": "meds",
+    "title": "Pregabalin",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Antiseizure drug used for nerve pain."
+      },
+      {
+        "label": "Key use",
+        "text": "Neuropathic pain, some seizures, and fibromyalgia."
+      },
+      {
+        "label": "Nursing care",
+        "text": "Sedation, swelling, and weight gain are the teaching points. Do not stop it suddenly. It adds to opioid sedation. Report vision change or severe swelling."
+      }
+    ]
+  }
+]

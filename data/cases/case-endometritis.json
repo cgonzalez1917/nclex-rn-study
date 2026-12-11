@@ -1,0 +1,302 @@
+{
+  "id": "case-endometritis",
+  "title": "Alicia Nguyen, 29: fever on postpartum day 2",
+  "specialty": "maternity",
+  "tabs": [
+    {
+      "id": "history",
+      "title": "History",
+      "body": "Alicia Nguyen, 29, had a cesarean birth two days ago. This morning she has a fever, uterine tenderness, and foul-smelling lochia. The fundus is firm. She is breastfeeding and worried she must stop."
+    },
+    {
+      "id": "now",
+      "title": "Assessment",
+      "columns": [
+        "Finding",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Temperature",
+          "38.6 C"
+        ],
+        [
+          "Fundus",
+          "firm, tender"
+        ],
+        [
+          "Lochia",
+          "foul"
+        ],
+        [
+          "Incision",
+          "closed, not red"
+        ]
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "case-endometritis-1",
+      "category": "health-promotion",
+      "subcategory": "health-promotion",
+      "difficulty": 3,
+      "specialty": "maternity",
+      "tags": [
+        "postpartum"
+      ],
+      "stem": "Which findings matter? Select all that apply.",
+      "rationale": "Fever, tenderness, and foul lochia are the infection cues. Her feeding goal matters. A quiet incision tells you where the infection is not.",
+      "type": "sata",
+      "options": [
+        {
+          "id": "a",
+          "text": "Fever.",
+          "rationale": "Fever on day 2 is not ordinary afterpains."
+        },
+        {
+          "id": "b",
+          "text": "Uterine tenderness with foul lochia.",
+          "rationale": "Those point at a uterine infection."
+        },
+        {
+          "id": "c",
+          "text": "A firm fundus.",
+          "rationale": "Firm means the bleeding problem is not atony. It does not cancel the infection signs."
+        },
+        {
+          "id": "d",
+          "text": "A wish to keep breastfeeding.",
+          "rationale": "Feeding support is part of the plan and is a cue about her goal."
+        },
+        {
+          "id": "e",
+          "text": "The incision being closed and not red.",
+          "rationale": "A quiet incision means the infection sign is uterine, not the skin."
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "d"
+      ],
+      "step": "recognize-cues"
+    },
+    {
+      "id": "case-endometritis-2",
+      "category": "physiological",
+      "subcategory": "physiological-adaptation",
+      "difficulty": 4,
+      "specialty": "maternity",
+      "tags": [
+        "endometritis"
+      ],
+      "stem": "What is the most likely meaning of fever, a tender uterus, and foul lochia?",
+      "rationale": "This is endometritis until the provider says otherwise. It is not mastitis and it is not ordinary cramps.",
+      "type": "multiple-choice",
+      "options": [
+        {
+          "id": "a",
+          "text": "Endometritis, a uterine infection.",
+          "rationale": "That trio is the classic picture."
+        },
+        {
+          "id": "b",
+          "text": "Ordinary afterpains.",
+          "rationale": "Afterpains do not cause fever and foul lochia."
+        },
+        {
+          "id": "c",
+          "text": "Mastitis, because she is breastfeeding.",
+          "rationale": "Mastitis is a red painful breast. This story is the uterus."
+        },
+        {
+          "id": "d",
+          "text": "A normal day-2 increase in milk only.",
+          "rationale": "Milk coming in does not make lochia foul."
+        }
+      ],
+      "correct": "a",
+      "step": "analyze-cues"
+    },
+    {
+      "id": "case-endometritis-3",
+      "category": "safe-effective-care",
+      "subcategory": "safety-infection",
+      "difficulty": 3,
+      "specialty": "maternity",
+      "tags": [
+        "infection"
+      ],
+      "stem": "What is the priority? Use the record in front of you.",
+      "rationale": "Treat the uterine infection. Support feeding. Do not ignore the fever because the skin incision is quiet.",
+      "type": "multiple-choice",
+      "options": [
+        {
+          "id": "a",
+          "text": "The uterine infection and getting treatment started, while she stays hydrated and supported to feed if she wishes.",
+          "rationale": "Infection is the priority. Feeding support continues."
+        },
+        {
+          "id": "b",
+          "text": "A walk outside the hospital before any assessment.",
+          "rationale": "She is febrile. Treatment comes before an outing."
+        },
+        {
+          "id": "c",
+          "text": "Stopping all contact with the baby permanently.",
+          "rationale": "Infection of the uterus does not mean permanent separation."
+        },
+        {
+          "id": "d",
+          "text": "Ignoring the fever because the incision looks clean.",
+          "rationale": "A clean incision does not explain the uterus and the fever."
+        }
+      ],
+      "correct": "a",
+      "step": "prioritize-hypotheses"
+    },
+    {
+      "id": "case-endometritis-4",
+      "category": "physiological",
+      "subcategory": "pharmacology",
+      "difficulty": 3,
+      "specialty": "maternity",
+      "tags": [
+        "antibiotic"
+      ],
+      "stem": "Antibiotics are ordered. Which nursing action is correct? No dose is stated here.",
+      "rationale": "Give the ordered antibiotic and watch for a reaction. Do not delay, substitute, or double it.",
+      "type": "multiple-choice",
+      "options": [
+        {
+          "id": "a",
+          "text": "Give the antibiotic on time and watch for rash or trouble breathing.",
+          "rationale": "The drug is given as ordered and allergy signs are watched."
+        },
+        {
+          "id": "b",
+          "text": "Delay the first dose until tomorrow so she can rest.",
+          "rationale": "A uterine infection is not delayed a day for convenience."
+        },
+        {
+          "id": "c",
+          "text": "Ask her to take a leftover antibiotic from home instead.",
+          "rationale": "Home leftovers are not this order."
+        },
+        {
+          "id": "d",
+          "text": "Double the dose if she still feels warm after one hour.",
+          "rationale": "The nurse does not double the dose."
+        }
+      ],
+      "correct": "a",
+      "step": "generate-solutions"
+    },
+    {
+      "id": "case-endometritis-5",
+      "category": "safe-effective-care",
+      "subcategory": "management-of-care",
+      "difficulty": 3,
+      "specialty": "maternity",
+      "tags": [
+        "feeding"
+      ],
+      "stem": "She asks if she must stop breastfeeding because of the infection. What should the nurse say?",
+      "rationale": "Support feeding and let the teams confirm the specific drug. Do not stop breastfeeding as the automatic first instruction.",
+      "type": "multiple-choice",
+      "options": [
+        {
+          "id": "a",
+          "text": "Most of the time she can keep feeding or pumping. The pediatric and obstetric teams confirm any drug concern. Do not tell her to stop as the first step.",
+          "rationale": "Stopping is not the automatic first move. The teams check the specific drug."
+        },
+        {
+          "id": "b",
+          "text": "Stop forever.",
+          "rationale": "Forever is not the teaching."
+        },
+        {
+          "id": "c",
+          "text": "Feed only water to the baby for two days.",
+          "rationale": "Water is not newborn nutrition."
+        },
+        {
+          "id": "d",
+          "text": "Hide the antibiotic so she is not worried.",
+          "rationale": "She needs the drug and an honest explanation."
+        }
+      ],
+      "correct": "a",
+      "step": "take-action"
+    },
+    {
+      "id": "case-endometritis-6",
+      "category": "health-promotion",
+      "subcategory": "health-promotion",
+      "difficulty": 3,
+      "specialty": "maternity",
+      "tags": [
+        "postpartum"
+      ],
+      "stem": "The next morning her temperature is lower and the lochia is less foul. What is the best evaluation?",
+      "rationale": "She is improving. Finish the ordered course and keep watching.",
+      "type": "multiple-choice",
+      "options": [
+        {
+          "id": "a",
+          "text": "The infection treatment is starting to help. Continue the antibiotic course and keep watching.",
+          "rationale": "Improvement does not mean she stops the course early."
+        },
+        {
+          "id": "b",
+          "text": "She is cured and the antibiotic can stop today.",
+          "rationale": "One better morning is not the end of the course."
+        },
+        {
+          "id": "c",
+          "text": "The improvement means the diagnosis was wrong.",
+          "rationale": "A response to treatment supports the diagnosis."
+        },
+        {
+          "id": "d",
+          "text": "Foul lochia should be ignored from now on.",
+          "rationale": "A return of foul lochia would be reported again."
+        }
+      ],
+      "correct": "a",
+      "step": "evaluate-outcomes",
+      "update": {
+        "note": "The next morning the fever is lower and the lochia smells less strong.",
+        "tabs": [
+          {
+            "id": "now",
+            "title": "Next morning",
+            "columns": [
+              "Finding",
+              "Detail"
+            ],
+            "rows": [
+              [
+                "Temperature",
+                "37.6 C"
+              ],
+              [
+                "Lochia",
+                "lighter odor"
+              ],
+              [
+                "Fundus",
+                "firm, less tender"
+              ],
+              [
+                "Feeding",
+                "continuing"
+              ]
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,360 @@
+{
+  "id": "case-assignment",
+  "title": "Charge nurse: five clients at the start of the shift",
+  "specialty": "fundamentals",
+  "tabs": [
+    {
+      "id": "board",
+      "title": "Assignment board",
+      "columns": [
+        "Client",
+        "Situation"
+      ],
+      "rows": [
+        [
+          "Client A",
+          "new chest pain, sweating"
+        ],
+        [
+          "Client B",
+          "stable, needs a bath"
+        ],
+        [
+          "Client C",
+          "ready for discharge teaching already started yesterday, needs a reminder"
+        ],
+        [
+          "Client D",
+          "day 2 after hip repair, stable, oral medicines due"
+        ],
+        [
+          "Client E",
+          "asking for a blanket"
+        ]
+      ]
+    },
+    {
+      "id": "staff",
+      "title": "Staff",
+      "body": "The charge nurse has one other RN, one LPN, and one assistive person. State and facility rules allow the LPN to give oral medicines to stable clients. They do not allow the LPN to take a new unstable assessment. Assistive personnel may bathe a stable client."
+    }
+  ],
+  "items": [
+    {
+      "id": "case-assignment-1",
+      "category": "safe-effective-care",
+      "subcategory": "management-of-care",
+      "difficulty": 4,
+      "specialty": "fundamentals",
+      "tags": [
+        "priority"
+      ],
+      "stem": "Which client does the RN see first? Use the record in front of you.",
+      "rationale": "The RN sees the chest pain first. The other needs are real and not immediate.",
+      "type": "multiple-choice",
+      "options": [
+        {
+          "id": "a",
+          "text": "Client A, with new chest pain and sweating.",
+          "rationale": "New chest pain is unstable."
+        },
+        {
+          "id": "b",
+          "text": "Client B, who needs a bath.",
+          "rationale": "A bath can be delegated."
+        },
+        {
+          "id": "c",
+          "text": "Client E, who wants a blanket.",
+          "rationale": "A blanket waits."
+        },
+        {
+          "id": "d",
+          "text": "Client C, who needs a reminder of yesterday's teaching.",
+          "rationale": "A reminder is not first."
+        }
+      ],
+      "correct": "a",
+      "step": "recognize-cues"
+    },
+    {
+      "id": "case-assignment-2",
+      "category": "psychosocial",
+      "subcategory": "psychosocial",
+      "difficulty": 2,
+      "specialty": "fundamentals",
+      "tags": [
+        "communication"
+      ],
+      "stem": "Client E is angry about waiting for a blanket. What should the charge nurse do?",
+      "rationale": "Acknowledge the anger and still see the unstable client first. Do not promise a false priority.",
+      "type": "multiple-choice",
+      "options": [
+        {
+          "id": "a",
+          "text": "Acknowledge the wait and send help for the blanket after the chest-pain client is covered.",
+          "rationale": "The feeling is real. The order of work still stands."
+        },
+        {
+          "id": "b",
+          "text": "Tell Client E they are selfish.",
+          "rationale": "Shame is not needed."
+        },
+        {
+          "id": "c",
+          "text": "Leave Client A to sit with Client E until the anger fades.",
+          "rationale": "Chest pain is not abandoned."
+        },
+        {
+          "id": "d",
+          "text": "Promise Client E they will always be seen first.",
+          "rationale": "That promise is false and unsafe."
+        }
+      ],
+      "correct": "a",
+      "step": "analyze-cues"
+    },
+    {
+      "id": "case-assignment-3",
+      "category": "safe-effective-care",
+      "subcategory": "management-of-care",
+      "difficulty": 5,
+      "specialty": "fundamentals",
+      "tags": [
+        "assignment"
+      ],
+      "stem": "Who is the best assignment for the LPN, given the rules in the staff tab?",
+      "rationale": "The LPN takes the stable oral medicines. The RN keeps the chest pain and the care plan. The stricter rule in the tab wins.",
+      "type": "multiple-choice",
+      "options": [
+        {
+          "id": "a",
+          "text": "Client D, stable, for the oral medicines.",
+          "rationale": "Stable oral medicines fit the rules stated in the tab."
+        },
+        {
+          "id": "b",
+          "text": "Client A, for the first chest-pain assessment.",
+          "rationale": "A new unstable assessment stays with the RN under these rules."
+        },
+        {
+          "id": "c",
+          "text": "A new vasoactive drip, because another state allows it.",
+          "rationale": "This facility's stricter rule is the one in the tab. The drip is not assigned here."
+        },
+        {
+          "id": "d",
+          "text": "The care plan for a new diagnosis.",
+          "rationale": "Care planning stays with the RN."
+        }
+      ],
+      "correct": "a",
+      "step": "prioritize-hypotheses"
+    },
+    {
+      "id": "case-assignment-4",
+      "category": "physiological",
+      "subcategory": "pharmacology",
+      "difficulty": 3,
+      "specialty": "fundamentals",
+      "tags": [
+        "delegation"
+      ],
+      "stem": "Which directions make a safe handoff of Client B's bath to the assistive person? Select all that apply.",
+      "rationale": "Name the task, the stop points, and the report back. Do not delegate dose changes or triage.",
+      "type": "sata",
+      "options": [
+        {
+          "id": "a",
+          "text": "The client is stable and a bath is the task.",
+          "rationale": "The task and the circumstance are named."
+        },
+        {
+          "id": "b",
+          "text": "Stop and get the nurse if the client has chest pain or dizziness.",
+          "rationale": "The stop point is the direction."
+        },
+        {
+          "id": "c",
+          "text": "Change any medicine doses you think are wrong.",
+          "rationale": "Dose changes are not delegated."
+        },
+        {
+          "id": "d",
+          "text": "Tell the nurse when the bath is done and how the client tolerated it.",
+          "rationale": "Supervision includes a report back."
+        },
+        {
+          "id": "e",
+          "text": "Decide alone whether a new chest-pain client can wait.",
+          "rationale": "Triage is not delegated."
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "d"
+      ],
+      "step": "generate-solutions"
+    },
+    {
+      "id": "case-assignment-5",
+      "category": "safe-effective-care",
+      "subcategory": "management-of-care",
+      "difficulty": 4,
+      "specialty": "fundamentals",
+      "tags": [
+        "priority"
+      ],
+      "stem": "Place the charge nurse's actions in order.",
+      "rationale": "Unstable first, then the assignments that others can do, then the blanket.",
+      "type": "ordered-response",
+      "options": [
+        {
+          "id": "a",
+          "text": "See Client A and start the chest-pain response.",
+          "rationale": "The unstable client is first."
+        },
+        {
+          "id": "b",
+          "text": "Assign Client D's oral medicines to the LPN with the rules in the tab.",
+          "rationale": "The stable medicines are assigned next."
+        },
+        {
+          "id": "c",
+          "text": "Ask the assistive person to bathe Client B with stop points.",
+          "rationale": "Hygiene is delegated with direction."
+        },
+        {
+          "id": "d",
+          "text": "Have someone bring Client E a blanket.",
+          "rationale": "Comfort follows the unstable work."
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "step": "take-action"
+    },
+    {
+      "id": "case-assignment-6",
+      "category": "safe-effective-care",
+      "subcategory": "management-of-care",
+      "difficulty": 5,
+      "specialty": "fundamentals",
+      "tags": [
+        "priority"
+      ],
+      "stem": "Client A is now pain-free and the ECG is unchanged from a prior tracing the provider has accepted. Complete the bowtie about the next priority on the original board.",
+      "rationale": "Once Client A is comfortable, finish the stable work within the rules and keep watching Client A. Do not leave the unit empty and do not hand triage to another client.",
+      "type": "bowtie",
+      "actions": [
+        {
+          "id": "a1",
+          "text": "Send the LPN to give Client D's oral medicines if not yet given.",
+          "rationale": "Stable medicines are the remaining licensed task."
+        },
+        {
+          "id": "a2",
+          "text": "Have the assistive person check Client B if the bath is not done.",
+          "rationale": "The bath can still be finished by the right person."
+        },
+        {
+          "id": "a3",
+          "text": "Leave the unit with no one watching Client A.",
+          "rationale": "A client who just had chest pain is not abandoned."
+        },
+        {
+          "id": "a4",
+          "text": "Ask Client E to triage the board.",
+          "rationale": "The client does not assign the unit."
+        }
+      ],
+      "conditions": [
+        {
+          "id": "c1",
+          "text": "The unstable client has improved and the remaining work is stable care.",
+          "rationale": "Pain-free with an accepted tracing changes the priority."
+        },
+        {
+          "id": "c2",
+          "text": "Client A is in cardiac arrest.",
+          "rationale": "The update says pain-free, not pulseless."
+        },
+        {
+          "id": "c3",
+          "text": "No clients remain.",
+          "rationale": "Four other needs were on the board."
+        }
+      ],
+      "parameters": [
+        {
+          "id": "p1",
+          "text": "Client A's pain and vital signs stay acceptable.",
+          "rationale": "You still watch the person who had pain."
+        },
+        {
+          "id": "p2",
+          "text": "Client D receives the oral medicines.",
+          "rationale": "That task gets done."
+        },
+        {
+          "id": "p3",
+          "text": "The television channel.",
+          "rationale": "The channel is not a safety parameter."
+        },
+        {
+          "id": "p4",
+          "text": "Whether anyone was assigned a task outside the rules in the staff tab.",
+          "rationale": "Scope is still monitored."
+        }
+      ],
+      "correct": {
+        "actions": [
+          "a1",
+          "a2"
+        ],
+        "condition": "c1",
+        "parameters": [
+          "p1",
+          "p2"
+        ]
+      },
+      "step": "evaluate-outcomes",
+      "update": {
+        "note": "Client A's pain has resolved and the provider has accepted the tracing.",
+        "tabs": [
+          {
+            "id": "board",
+            "title": "Update",
+            "columns": [
+              "Client",
+              "Situation"
+            ],
+            "rows": [
+              [
+                "Client A",
+                "pain-free, tracing accepted"
+              ],
+              [
+                "Client B",
+                "bath not yet done"
+              ],
+              [
+                "Client D",
+                "oral medicines not yet given"
+              ],
+              [
+                "Client E",
+                "still wants a blanket"
+              ]
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

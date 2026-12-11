@@ -1,0 +1,311 @@
+{
+  "id": "case-toddler",
+  "title": "Luis Garcia, 2: gastroenteritis and dry diapers",
+  "specialty": "peds",
+  "tabs": [
+    {
+      "id": "history",
+      "title": "History",
+      "body": "Luis Garcia, 2, has had watery diarrhea for two days. He arrived with his father. He last had a wet diaper early this morning. He will take small sips."
+    },
+    {
+      "id": "now",
+      "title": "Exam",
+      "columns": [
+        "Finding",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Mouth",
+          "dry"
+        ],
+        [
+          "Tears",
+          "none"
+        ],
+        [
+          "Urine",
+          "no wet diaper for many hours"
+        ],
+        [
+          "Behavior",
+          "irritable, then quiet"
+        ]
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "case-toddler-1",
+      "category": "health-promotion",
+      "subcategory": "health-promotion",
+      "difficulty": 3,
+      "specialty": "peds",
+      "tags": [
+        "dehydration"
+      ],
+      "stem": "Which findings matter? Select all that apply.",
+      "rationale": "Urine, mouth, tears, the ability to sip, and a change to quiet are the cues. Shirt color is not.",
+      "type": "sata",
+      "options": [
+        {
+          "id": "a",
+          "text": "No wet diaper for many hours.",
+          "rationale": "Oliguria is a dehydration cue in a toddler."
+        },
+        {
+          "id": "b",
+          "text": "Dry mouth and no tears.",
+          "rationale": "Those signs support a fluid deficit."
+        },
+        {
+          "id": "c",
+          "text": "He will take small sips.",
+          "rationale": "The ability to drink changes the plan toward oral rehydration."
+        },
+        {
+          "id": "d",
+          "text": "His shirt color.",
+          "rationale": "Clothing color is not a cue."
+        },
+        {
+          "id": "e",
+          "text": "A quiet period after being irritable.",
+          "rationale": "A child who becomes quiet can be getting worse, so it is noticed."
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "c",
+        "e"
+      ],
+      "step": "recognize-cues"
+    },
+    {
+      "id": "case-toddler-2",
+      "category": "physiological",
+      "subcategory": "reduction-of-risk",
+      "difficulty": 4,
+      "specialty": "peds",
+      "tags": [
+        "dehydration"
+      ],
+      "stem": "What do the dry mouth, absent tears, and hours without urine mean?",
+      "rationale": "This is dehydration. Replace fluid. Do not use juice as the only drink and do not withhold fluid from a child who will sip.",
+      "type": "multiple-choice",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dehydration that needs replacement now, not at the next clinic day.",
+          "rationale": "Those signs are not mild waiting."
+        },
+        {
+          "id": "b",
+          "text": "A healthy toddler who is saving urine.",
+          "rationale": "Toddlers do not safely 'save' urine for hours."
+        },
+        {
+          "id": "c",
+          "text": "A reason to give only juice.",
+          "rationale": "Juice can worsen diarrhea."
+        },
+        {
+          "id": "d",
+          "text": "A reason to give nothing by mouth because he is quiet.",
+          "rationale": "A child who will sip needs fluid. Quiet can mean he is tiring."
+        }
+      ],
+      "correct": "a",
+      "step": "analyze-cues"
+    },
+    {
+      "id": "case-toddler-3",
+      "category": "safe-effective-care",
+      "subcategory": "management-of-care",
+      "difficulty": 3,
+      "specialty": "peds",
+      "tags": [
+        "priority"
+      ],
+      "stem": "The father asks for a snack and the nurse has not started fluid. What is the priority?",
+      "rationale": "Rehydration is the priority. The snack and the bath wait.",
+      "type": "multiple-choice",
+      "options": [
+        {
+          "id": "a",
+          "text": "Start the ordered rehydration before the snack.",
+          "rationale": "Fluid replaces the deficit. A snack can follow."
+        },
+        {
+          "id": "b",
+          "text": "The snack, because the father asked first.",
+          "rationale": "The request order is not the clinical order."
+        },
+        {
+          "id": "c",
+          "text": "Discharge so he can snack at home.",
+          "rationale": "He has not had urine for hours. He is not ready to leave."
+        },
+        {
+          "id": "d",
+          "text": "A bath, so he looks comfortable.",
+          "rationale": "A bath does not replace fluid."
+        }
+      ],
+      "correct": "a",
+      "step": "prioritize-hypotheses"
+    },
+    {
+      "id": "case-toddler-4",
+      "category": "physiological",
+      "subcategory": "basic-care",
+      "difficulty": 3,
+      "specialty": "peds",
+      "tags": [
+        "hydration"
+      ],
+      "stem": "Which plans could help? Select all that apply.",
+      "rationale": "Sips of rehydration solution, warmth, and diaper checks. Not juice-only, not a bottle while flat, not a home anti-diarrheal.",
+      "type": "sata",
+      "options": [
+        {
+          "id": "a",
+          "text": "Small frequent sips of oral rehydration solution.",
+          "rationale": "Small sips are tolerated better than a large cup."
+        },
+        {
+          "id": "b",
+          "text": "Apple juice as the only fluid.",
+          "rationale": "Juice can worsen the stool."
+        },
+        {
+          "id": "c",
+          "text": "A bottle given while he is flat and sleepy.",
+          "rationale": "Flat and sleepy is an aspiration risk."
+        },
+        {
+          "id": "d",
+          "text": "Keep him warm and recheck diapers.",
+          "rationale": "Warmth and urine output are part of the evaluation."
+        },
+        {
+          "id": "e",
+          "text": "An anti-diarrheal from home without an order.",
+          "rationale": "A leftover drug is not the plan."
+        }
+      ],
+      "correct": [
+        "a",
+        "d"
+      ],
+      "step": "generate-solutions"
+    },
+    {
+      "id": "case-toddler-5",
+      "category": "health-promotion",
+      "subcategory": "health-promotion",
+      "difficulty": 3,
+      "specialty": "peds",
+      "tags": [
+        "hydration"
+      ],
+      "stem": "Luis takes 30 mL and then pushes the cup away. What should the nurse do?",
+      "rationale": "Offer again in small sips. Do not force and do not switch to a large juice bottle.",
+      "type": "multiple-choice",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pause, then offer another small sip soon. Do not force a large volume at once.",
+          "rationale": "Frequent small offers beat one forced cup."
+        },
+        {
+          "id": "b",
+          "text": "Pin him down and pour the cup in.",
+          "rationale": "Force is unsafe and unkind."
+        },
+        {
+          "id": "c",
+          "text": "Stop all fluid for the rest of the day.",
+          "rationale": "One pause is not the end of rehydration."
+        },
+        {
+          "id": "d",
+          "text": "Give a bottle of juice instead, all at once.",
+          "rationale": "Juice in a large amount is the wrong swap."
+        }
+      ],
+      "correct": "a",
+      "step": "take-action"
+    },
+    {
+      "id": "case-toddler-6",
+      "category": "safe-effective-care",
+      "subcategory": "safety-infection",
+      "difficulty": 3,
+      "specialty": "peds",
+      "tags": [
+        "dehydration"
+      ],
+      "stem": "Two hours later he has a wet diaper and a moist mouth. Which evaluation is correct?",
+      "rationale": "Moist mouth and urine mean the plan is working. Continue it.",
+      "type": "multiple-choice",
+      "options": [
+        {
+          "id": "a",
+          "text": "Fluid is reaching him. Keep the sips and keep checking diapers.",
+          "rationale": "A wet diaper and a moist mouth are the outcomes you wanted."
+        },
+        {
+          "id": "b",
+          "text": "He is cured and can drink only juice now.",
+          "rationale": "One wet diaper does not end the plan or make juice the only fluid."
+        },
+        {
+          "id": "c",
+          "text": "Stop all drinking so he does not vomit later.",
+          "rationale": "Stopping fluid undoes the gain."
+        },
+        {
+          "id": "d",
+          "text": "The wet diaper is a problem to restrict.",
+          "rationale": "Urine is the goal, not a problem."
+        }
+      ],
+      "correct": "a",
+      "step": "evaluate-outcomes",
+      "update": {
+        "note": "Two hours later Luis has a wet diaper and saliva is present.",
+        "tabs": [
+          {
+            "id": "now",
+            "title": "Recheck",
+            "columns": [
+              "Finding",
+              "Detail"
+            ],
+            "rows": [
+              [
+                "Mouth",
+                "moist"
+              ],
+              [
+                "Urine",
+                "wet diaper"
+              ],
+              [
+                "Sips",
+                "taking small amounts"
+              ],
+              [
+                "Behavior",
+                "more playful"
+              ]
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

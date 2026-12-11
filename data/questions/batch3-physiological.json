@@ -1,0 +1,525 @@
+[
+  {
+    "id": "b3-phys-01",
+    "category": "physiological",
+    "subcategory": "physiological-adaptation",
+    "difficulty": 3,
+    "specialty": "med-surg",
+    "tags": [
+      "ms"
+    ],
+    "stem": "A client with multiple sclerosis says a hot shower left them unable to walk for an hour, then the strength returned. What should the nurse teach?",
+    "rationale": "Heat and infection worsen multiple sclerosis symptoms for a time. Cool, prevent infection, and report deficits that stay.",
+    "type": "multiple-choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Heat can temporarily worsen symptoms. Cool down, prevent infection, and report a change that does not fade.",
+        "rationale": "Uhthoff-type worsening with heat is temporary. A lasting change is reported."
+      },
+      {
+        "id": "b",
+        "text": "The disease is cured if strength returns.",
+        "rationale": "Return of strength is not a cure."
+      },
+      {
+        "id": "c",
+        "text": "Exercise in a hot room to build tolerance.",
+        "rationale": "Heat is the trigger. A hot room is the wrong training."
+      },
+      {
+        "id": "d",
+        "text": "Stop all mobility forever after one hot shower.",
+        "rationale": "Temporary worsening is not a reason to stop all movement once cooled."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b3-phys-02",
+    "category": "physiological",
+    "subcategory": "physiological-adaptation",
+    "difficulty": 5,
+    "specialty": "critical-care",
+    "tags": [
+      "gbs"
+    ],
+    "stem": "A client has weakness that started in the feet and has reached the thighs after a recent illness. The cough is weak. What is the priority?",
+    "rationale": "Guillain-Barr\u00e9 can climb to the breathing muscles. A weak cough is a call. Saturation drops late.",
+    "type": "multiple-choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Watch the airway and get help. In Guillain-Barr\u00e9 the breathing muscles can fail before the oxygen number looks terrible.",
+        "rationale": "A weak cough is the warning. Do not wait for a low saturation."
+      },
+      {
+        "id": "b",
+        "text": "Send the client to physical therapy to walk it off.",
+        "rationale": "Ascending weakness with a weak cough is not a walk."
+      },
+      {
+        "id": "c",
+        "text": "Offer a large meal and leave.",
+        "rationale": "A weak cough plus a meal is an aspiration risk, and leaving is wrong."
+      },
+      {
+        "id": "d",
+        "text": "Diagnose a stroke and give nothing else.",
+        "rationale": "The pattern is ascending after an illness, which fits Guillain-Barr\u00e9. Airway still comes first either way."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b3-phys-03",
+    "category": "physiological",
+    "subcategory": "physiological-adaptation",
+    "difficulty": 4,
+    "specialty": "med-surg",
+    "tags": [
+      "craniotomy"
+    ],
+    "stem": "After a craniotomy a client is less awake than an hour ago. What should the nurse do?",
+    "rationale": "New sleepiness after cranial surgery is reported immediately. Keep the neck neutral and use the ordered head height.",
+    "type": "multiple-choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Compare with the last neuro check, keep the neck midline, and notify the provider now. Follow the ordered head position. Do not flex the neck.",
+        "rationale": "A decrease in wakefulness is reported. Neck flexion is avoided. The degree of head elevation follows the order."
+      },
+      {
+        "id": "b",
+        "text": "Flex the neck with a thick pillow so the client looks comfortable.",
+        "rationale": "Neck flexion can raise intracranial pressure."
+      },
+      {
+        "id": "c",
+        "text": "Wait until the next shift to mention it.",
+        "rationale": "A drop in wakefulness is not a shift-change item."
+      },
+      {
+        "id": "d",
+        "text": "Lower the head of the bed flat without an order and go to lunch.",
+        "rationale": "Position changes follow the order, and the nurse does not leave."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b3-phys-04",
+    "category": "physiological",
+    "subcategory": "physiological-adaptation",
+    "difficulty": 3,
+    "specialty": "med-surg",
+    "tags": [
+      "pericarditis"
+    ],
+    "stem": "A client has chest pain that is worse when lying flat and better when sitting and leaning forward. A rub is heard. Which problem fits best?",
+    "rationale": "Pain worse flat and better leaning forward, with a rub, fits pericarditis. Report it and follow the ordered treatment.",
+    "type": "multiple-choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Pericarditis. Sitting up and forward often eases the pain. The provider is told, and the ordered anti-inflammatory plan is followed.",
+        "rationale": "The position clue and the rub point to the pericardium."
+      },
+      {
+        "id": "b",
+        "text": "Hunger. Give a large meal and discharge.",
+        "rationale": "Hunger is not positional with a rub."
+      },
+      {
+        "id": "c",
+        "text": "A desire for attention. Offer a magazine only.",
+        "rationale": "Positional pain and a rub are physical findings."
+      },
+      {
+        "id": "d",
+        "text": "Asthma. Start only a steroid inhaler and ignore the pain.",
+        "rationale": "The pain story is not bronchospasm."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b3-phys-05",
+    "category": "physiological",
+    "subcategory": "physiological-adaptation",
+    "difficulty": 4,
+    "specialty": "med-surg",
+    "tags": [
+      "endocarditis"
+    ],
+    "stem": "A client being treated for infective endocarditis asks about dental work next month. Which teaching is best?",
+    "rationale": "Dental care is coordinated with the heart team. The nurse does not invent a prophylaxis dose or tell the client to pull a tooth.",
+    "type": "multiple-choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Tell the dentist and the heart team before the visit. Any antibiotic plan is the prescriber's, not a dose the nurse invents.",
+        "rationale": "The teams coordinate. No invented prophylaxis dose."
+      },
+      {
+        "id": "b",
+        "text": "Dental work never matters once an infection has been treated.",
+        "rationale": "Mouth bacteria still matter. The prescriber decides."
+      },
+      {
+        "id": "c",
+        "text": "The client should pull an infected tooth at home.",
+        "rationale": "Home extraction is dangerous."
+      },
+      {
+        "id": "d",
+        "text": "Stop the antibiotics the day of the dental visit no matter the plan.",
+        "rationale": "Stopping antibiotics is the prescriber's decision."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b3-phys-06",
+    "category": "physiological",
+    "subcategory": "physiological-adaptation",
+    "difficulty": 4,
+    "specialty": "med-surg",
+    "tags": [
+      "ibd"
+    ],
+    "stem": "Which statements correctly separate ulcerative colitis and Crohn disease for teaching? Select all that apply.",
+    "rationale": "Colitis is colonic and often bloody. Crohn can skip along the whole tract. Either can perforate. Heat and a skipped meal are not the treatment of a rigid abdomen.",
+    "type": "sata",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ulcerative colitis involves the colon and often causes bloody diarrhea.",
+        "rationale": "That is the usual teaching contrast."
+      },
+      {
+        "id": "b",
+        "text": "Crohn disease can occur in patches anywhere from mouth to anus.",
+        "rationale": "Skip lesions along the tract are the Crohn picture."
+      },
+      {
+        "id": "c",
+        "text": "Both can flare, and a rigid silent abdomen with fever is reported as possible perforation.",
+        "rationale": "Perforation is an emergency in either disease."
+      },
+      {
+        "id": "d",
+        "text": "A heating pad is the only treatment for a rigid abdomen.",
+        "rationale": "A rigid silent abdomen needs a surgical evaluation, not only heat."
+      },
+      {
+        "id": "e",
+        "text": "Both are cured by skipping one meal.",
+        "rationale": "A skipped meal is not a cure."
+      }
+    ],
+    "correct": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "b3-phys-07",
+    "category": "physiological",
+    "subcategory": "physiological-adaptation",
+    "difficulty": 3,
+    "specialty": "psych",
+    "tags": [
+      "diverticulitis"
+    ],
+    "stem": "A client on a medical unit, who also has an anxiety diagnosis, has left lower abdominal pain, fever, and a known diverticular history. What should the nurse expect in the acute phase?",
+    "rationale": "Acute diverticulitis: rest the bowel as ordered, no laxative, no enema. Anxiety does not explain the fever.",
+    "type": "multiple-choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Rest the gut as ordered. Do not give a laxative or an enema for acute diverticulitis pain.",
+        "rationale": "Acute inflammation is rested. A laxative or enema can perforate."
+      },
+      {
+        "id": "b",
+        "text": "Give a strong laxative so the colon empties today.",
+        "rationale": "That is the wrong acute move."
+      },
+      {
+        "id": "c",
+        "text": "Attribute the fever to anxiety and skip an abdominal exam.",
+        "rationale": "Anxiety does not cause this fever and focal pain."
+      },
+      {
+        "id": "d",
+        "text": "Feed a high-fiber meal during the acute pain.",
+        "rationale": "Fiber is a later teaching, not the acute inflamed phase."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b3-phys-08",
+    "category": "physiological",
+    "subcategory": "physiological-adaptation",
+    "difficulty": 3,
+    "specialty": "peds",
+    "tags": [
+      "glomerulonephritis"
+    ],
+    "stem": "A child has tea-colored urine, a puffy face, and a high blood pressure two weeks after a sore throat. Which problem fits?",
+    "rationale": "Tea-colored urine, puffiness, and high pressure after a throat infection fit glomerulonephritis. Watch pressure and fluid.",
+    "type": "multiple-choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Acute glomerulonephritis. Watch blood pressure, urine, and swelling.",
+        "rationale": "The timing after a throat infection and the tea-colored urine are the picture."
+      },
+      {
+        "id": "b",
+        "text": "Ordinary dehydration. Push unlimited water and ignore the pressure.",
+        "rationale": "Unlimited water with high pressure and low urine output can overload the child."
+      },
+      {
+        "id": "c",
+        "text": "A need for an immediate high-protein bodybuilding diet.",
+        "rationale": "Diet follows the prescriber. A fad diet is not the treatment."
+      },
+      {
+        "id": "d",
+        "text": "A rash that only needs lotion.",
+        "rationale": "The urine and the pressure are the illness."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b3-phys-09",
+    "category": "physiological",
+    "subcategory": "physiological-adaptation",
+    "difficulty": 4,
+    "specialty": "peds",
+    "tags": [
+      "nephrotic"
+    ],
+    "stem": "A child has massive swelling, dark concentrated urine is not the main finding, and the urine is very foamy. The albumin is low. Which risk should the nurse include in teaching?",
+    "rationale": "Nephrotic syndrome is protein loss, edema, and a higher clot and infection risk. It is not the same as post-strep glomerulonephritis.",
+    "type": "multiple-choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Nephrotic syndrome loses protein, including proteins that limit clotting, so clots are a risk along with infection and swelling.",
+        "rationale": "Foamy urine, low albumin, and edema are the nephrotic picture. Clots are part of the risk."
+      },
+      {
+        "id": "b",
+        "text": "This is the same disease as glomerulonephritis, so tea-colored urine is required.",
+        "rationale": "They are not the same. Tea-colored urine is the nephritic picture."
+      },
+      {
+        "id": "c",
+        "text": "Swelling means the child should stop all protein forever without a dietitian.",
+        "rationale": "Protein plans are individualized. A forever ban is not the teaching."
+      },
+      {
+        "id": "d",
+        "text": "Foamy urine is always from soap on the skin.",
+        "rationale": "Foam that persists with low albumin is protein in the urine."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b3-phys-10",
+    "category": "physiological",
+    "subcategory": "physiological-adaptation",
+    "difficulty": 3,
+    "specialty": "med-surg",
+    "tags": [
+      "cushing"
+    ],
+    "stem": "A client on long-term prednisone has a round face, thin skin, a high glucose, and no fever with a new cough. What should the nurse remember?",
+    "rationale": "Long steroids change appearance, raise glucose, hide infection, and must not be stopped abruptly.",
+    "type": "multiple-choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Steroids can hide infection. A new cough is still reported. The drug is not stopped suddenly.",
+        "rationale": "Cushingoid changes and masked infection are the teaching. Taper, do not stop."
+      },
+      {
+        "id": "b",
+        "text": "No fever means infection is impossible.",
+        "rationale": "Steroids blunt fever. The cough still counts."
+      },
+      {
+        "id": "c",
+        "text": "Stop the prednisone today because the face is round.",
+        "rationale": "A sudden stop can cause adrenal crisis."
+      },
+      {
+        "id": "d",
+        "text": "The round face means the dose should be doubled.",
+        "rationale": "The nurse does not double a steroid."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b3-phys-11",
+    "category": "physiological",
+    "subcategory": "physiological-adaptation",
+    "difficulty": 5,
+    "specialty": "critical-care",
+    "tags": [
+      "dic"
+    ],
+    "stem": "A client in septic shock starts oozing from every puncture site and has new purple patches. What should the nurse suspect?",
+    "rationale": "Oozing plus patches in sepsis fits DIC. Treat the cause, replace as ordered, and limit needless sticks.",
+    "type": "multiple-choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Disseminated intravascular coagulation. Treat the sepsis and give products only as ordered. Do not keep sticking the client without a plan.",
+        "rationale": "Clotting and bleeding together in sepsis is DIC."
+      },
+      {
+        "id": "b",
+        "text": "A need for more needle sticks so the lab can be curious.",
+        "rationale": "Extra sticks worsen bleeding."
+      },
+      {
+        "id": "c",
+        "text": "Ordinary bruising from a blood pressure cuff only.",
+        "rationale": "Oozing from every site is not a cuff mark."
+      },
+      {
+        "id": "d",
+        "text": "A reason to stop all sepsis treatment.",
+        "rationale": "The cause is still treated. Products are added as ordered."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b3-phys-12",
+    "category": "physiological",
+    "subcategory": "physiological-adaptation",
+    "difficulty": 4,
+    "specialty": "peds",
+    "tags": [
+      "cf"
+    ],
+    "stem": "A child with cystic fibrosis is admitted with a worse cough. Which actions fit? Select all that apply.",
+    "rationale": "Clear the airway, give enzymes with food, do not share equipment, and report harder breathing. Nutrition follows the dietitian.",
+    "type": "sata",
+    "options": [
+      {
+        "id": "a",
+        "text": "Airway clearance is not skipped because the child is tired of it.",
+        "rationale": "Clearance is the treatment, not an optional extra."
+      },
+      {
+        "id": "b",
+        "text": "Enzymes are given with meals.",
+        "rationale": "Enzymes match the food."
+      },
+      {
+        "id": "c",
+        "text": "The child can share a nebulizer with a roommate who has an infection.",
+        "rationale": "Respiratory equipment is not shared."
+      },
+      {
+        "id": "d",
+        "text": "A sudden increase in work of breathing is reported.",
+        "rationale": "Breathing effort is the priority finding."
+      },
+      {
+        "id": "e",
+        "text": "Salt and calories are often higher than for other children, as the dietitian planned.",
+        "rationale": "CF nutrition is usually high calorie. Follow the plan, do not invent a gram target."
+      }
+    ],
+    "correct": [
+      "a",
+      "b",
+      "d",
+      "e"
+    ]
+  },
+  {
+    "id": "b3-phys-13",
+    "category": "physiological",
+    "subcategory": "physiological-adaptation",
+    "difficulty": 4,
+    "specialty": "peds",
+    "tags": [
+      "sickle"
+    ],
+    "stem": "A teenager with sickle cell disease has severe limb pain and has not been drinking. What is the priority nursing plan?",
+    "rationale": "Hydration, warmth, and ordered analgesia. No meperidine, no ice as the treatment, and no dismissal of the pain.",
+    "type": "multiple-choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Give the ordered pain medicine and the ordered fluids, and keep the teen warm. Do not use meperidine.",
+        "rationale": "Pain, hydration, and warmth. Meperidine is not the drug."
+      },
+      {
+        "id": "b",
+        "text": "Withhold fluids so the blood stays thick.",
+        "rationale": "Dehydration worsens sickling. Fluids are part of the plan."
+      },
+      {
+        "id": "c",
+        "text": "Apply ice packs to the painful limb for an hour.",
+        "rationale": "Cold can worsen sickling. Warmth is preferred."
+      },
+      {
+        "id": "d",
+        "text": "Tell the teen the pain is not real.",
+        "rationale": "Sickle pain is real and is treated."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b3-phys-14",
+    "category": "physiological",
+    "subcategory": "physiological-adaptation",
+    "difficulty": 5,
+    "specialty": "maternity",
+    "tags": [
+      "pph"
+    ],
+    "stem": "An hour after birth the uterus is soft and the pad is soaked. What is the first nursing action?",
+    "rationale": "Fundal massage is the first nursing action for a boggy, bleeding uterus. Then the ordered uterotonic and a provider if it does not firm.",
+    "type": "multiple-choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Massage the fundus and call for help. Give the ordered uterotonic if massage does not firm it.",
+        "rationale": "A boggy uterus is massaged. Help and the ordered drug follow."
+      },
+      {
+        "id": "b",
+        "text": "Leave to warm a blanket first.",
+        "rationale": "A soaked pad and a soft uterus are not left."
+      },
+      {
+        "id": "c",
+        "text": "Give the baby a bottle and recheck in an hour.",
+        "rationale": "An hour is too long."
+      },
+      {
+        "id": "d",
+        "text": "Ask the client to walk to the bathroom to see if the bleeding stops.",
+        "rationale": "Walking a hemorrhaging client is unsafe."
+      }
+    ],
+    "correct": "a"
+  }
+]

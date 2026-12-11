@@ -1,0 +1,674 @@
+[
+  {
+    "id": "b3-hpm-01",
+    "category": "health-promotion",
+    "subcategory": "health-promotion",
+    "difficulty": 2,
+    "specialty": "maternity",
+    "tags": [
+      "newborn"
+    ],
+    "stem": "A parent asks why a newborn is given eye ointment and a vitamin K injection before going home. Which explanation is best?",
+    "rationale": "Eye prophylaxis and vitamin K are routine newborn medications given by order. Explain the purpose. A refusal needs counseling, not a silent skip.",
+    "type": "multiple-choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "They are routine ordered protections: the ointment against certain infections from the birth canal, and vitamin K because the newborn's clotting is not mature yet.",
+        "rationale": "That is the purpose. The nurse does not invent a dose."
+      },
+      {
+        "id": "b",
+        "text": "They replace the need for any later checkup.",
+        "rationale": "They are not a substitute for follow-up."
+      },
+      {
+        "id": "c",
+        "text": "They are optional cosmetics and can be skipped without a conversation.",
+        "rationale": "Skipping them without a counseled refusal leaves real risks."
+      },
+      {
+        "id": "d",
+        "text": "Vitamin K is an antibiotic, and the ointment is a vaccine.",
+        "rationale": "Those are the wrong jobs for each product."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b3-hpm-02",
+    "category": "health-promotion",
+    "subcategory": "health-promotion",
+    "difficulty": 3,
+    "specialty": "maternity",
+    "tags": [
+      "cesarean"
+    ],
+    "stem": "A client had a cesarean birth this morning. Which teaching is the best early plan?",
+    "rationale": "After a cesarean, early assisted walking, lung expansion, and watching the incision are the priorities. Prolonged stillness is not protection.",
+    "type": "multiple-choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Walk with help when it is safe, use the incentive spirometer, and report increasing incision redness, separation, or a fever.",
+        "rationale": "Early movement, breathing, and incision watch are the postoperative basics."
+      },
+      {
+        "id": "b",
+        "text": "Stay flat and still for three days so the incision can seal.",
+        "rationale": "Stillness raises clot and lung risks. Walking with help is the plan when it is safe."
+      },
+      {
+        "id": "c",
+        "text": "Remove the dressing in the first hour and leave the incision open to air even if it is draining.",
+        "rationale": "The dressing follows the order. An open draining incision is not a home remedy."
+      },
+      {
+        "id": "d",
+        "text": "Ignore calf pain because it is expected after every birth.",
+        "rationale": "New calf pain is reported. It is not dismissed."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b3-hpm-03",
+    "category": "health-promotion",
+    "subcategory": "health-promotion",
+    "difficulty": 3,
+    "specialty": "maternity",
+    "tags": [
+      "postpartum"
+    ],
+    "stem": "On postpartum day 3 a client has a fever, uterine tenderness, and foul-smelling lochia. Which problem should the nurse suspect?",
+    "rationale": "Endometritis shows up as fever, uterine tenderness, and foul lochia. It is reported. Mastitis is a painful red breast, which is a different picture.",
+    "type": "multiple-choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "A uterine infection such as endometritis.",
+        "rationale": "Fever plus a tender uterus and foul lochia is the picture of endometritis."
+      },
+      {
+        "id": "b",
+        "text": "Ordinary afterpains that need no report.",
+        "rationale": "Afterpains are cramps. They do not bring fever and foul lochia."
+      },
+      {
+        "id": "c",
+        "text": "A normal increase in breast milk only.",
+        "rationale": "Milk coming in does not make the lochia foul or the uterus tender with a fever."
+      },
+      {
+        "id": "d",
+        "text": "A urinary tract infection only, so the uterus can be ignored.",
+        "rationale": "The uterine findings matter. A urine infection can coexist, but these signs point at the uterus."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b3-hpm-04",
+    "category": "health-promotion",
+    "subcategory": "health-promotion",
+    "difficulty": 3,
+    "specialty": "maternity",
+    "tags": [
+      "mastitis"
+    ],
+    "stem": "A breastfeeding client has a red, painful wedge of one breast and a fever. What should the nurse teach?",
+    "rationale": "Mastitis is a painful red area with fever. Keep emptying the breast and get care. Do not stop feeding on that side as the first move.",
+    "type": "multiple-choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Keep emptying that breast and be seen promptly. Stopping milk removal usually makes the problem worse.",
+        "rationale": "Emptying continues unless a provider says otherwise. Infection is assessed."
+      },
+      {
+        "id": "b",
+        "text": "Stop feeding on that side until the breast is soft again in a week.",
+        "rationale": "Stopping removal worsens engorgement and abscess risk."
+      },
+      {
+        "id": "c",
+        "text": "Bind the breast tightly and take no fluids.",
+        "rationale": "Tight binding and dehydration are not the plan."
+      },
+      {
+        "id": "d",
+        "text": "Assume it is only a blocked duct and never call if there is a fever.",
+        "rationale": "A fever means this is more than a simple plug. She needs to be seen."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b3-hpm-05",
+    "category": "health-promotion",
+    "subcategory": "health-promotion",
+    "difficulty": 3,
+    "specialty": "maternity",
+    "tags": [
+      "amniocentesis"
+    ],
+    "stem": "A client at 18 weeks asks what an amniocentesis does. Which explanation is best?",
+    "rationale": "Amniocentesis samples fluid for information. It is not a therapy. The client still needs the rest of prenatal care, and risks of the procedure are the provider's counseling.",
+    "type": "multiple-choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "It takes a sample of fluid so tests can be done. It does not treat the fetus.",
+        "rationale": "Amniocentesis is diagnostic. It is not a treatment."
+      },
+      {
+        "id": "b",
+        "text": "It is a treatment that corrects genetic conditions in the womb.",
+        "rationale": "The needle does not repair genes."
+      },
+      {
+        "id": "c",
+        "text": "It is the same test as a bedside ultrasound photo.",
+        "rationale": "Ultrasound and amniocentesis are different."
+      },
+      {
+        "id": "d",
+        "text": "It replaces all later prenatal visits.",
+        "rationale": "One procedure does not end prenatal care."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b3-hpm-06",
+    "category": "health-promotion",
+    "subcategory": "health-promotion",
+    "difficulty": 2,
+    "specialty": "maternity",
+    "tags": [
+      "nutrition"
+    ],
+    "stem": "A client in early pregnancy asks about food. Which teaching is best?",
+    "rationale": "Folic acid and avoiding unpasteurized soft cheese and unheated deli meat are practical teaching. Do not invent one weight target or use old letter categories.",
+    "type": "multiple-choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Take folic acid, and skip unpasteurized soft cheeses and deli meat that has not been heated.",
+        "rationale": "Folic acid and those food cautions are standard early-pregnancy teaching."
+      },
+      {
+        "id": "b",
+        "text": "Stop all dairy and all protein until delivery.",
+        "rationale": "Cutting out protein and dairy is not the plan."
+      },
+      {
+        "id": "c",
+        "text": "A single required weight-gain number fits every body.",
+        "rationale": "Gain is individual. One number is not a rule for every client."
+      },
+      {
+        "id": "d",
+        "text": "Letter categories decide which foods are allowed.",
+        "rationale": "Letter pregnancy categories are outdated and are not a food system."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b3-hpm-07",
+    "category": "health-promotion",
+    "subcategory": "health-promotion",
+    "difficulty": 4,
+    "specialty": "maternity",
+    "tags": [
+      "prenatal"
+    ],
+    "stem": "A client at 32 weeks asks what to report right away. Which warnings should the nurse include? Select all that apply.",
+    "rationale": "Bleeding, fluid, a severe headache with vision changes, preterm contractions, and fewer movements are reported now. A brief ligament pull that resolves is different.",
+    "type": "sata",
+    "options": [
+      {
+        "id": "a",
+        "text": "Vaginal bleeding or a gush of fluid.",
+        "rationale": "Bleeding and ruptured membranes are reported now."
+      },
+      {
+        "id": "b",
+        "text": "A severe headache with visual changes.",
+        "rationale": "That combination can be preeclampsia."
+      },
+      {
+        "id": "c",
+        "text": "A mild stretch of the round ligament after a long walk, gone with rest.",
+        "rationale": "A brief stretch that leaves with rest is not the emergency list."
+      },
+      {
+        "id": "d",
+        "text": "Regular contractions before term.",
+        "rationale": "Preterm contractions are reported."
+      },
+      {
+        "id": "e",
+        "text": "A sudden decrease in the baby's usual movements.",
+        "rationale": "A real drop in movement is reported. Do not invent a kick-count number."
+      }
+    ],
+    "correct": [
+      "a",
+      "b",
+      "d",
+      "e"
+    ]
+  },
+  {
+    "id": "b3-hpm-08",
+    "category": "health-promotion",
+    "subcategory": "health-promotion",
+    "difficulty": 3,
+    "specialty": "maternity",
+    "tags": [
+      "vaccines"
+    ],
+    "stem": "A client at 14 weeks asks which vaccines are appropriate now. Which statement is best?",
+    "rationale": "Live vaccines wait. Inactivated influenza is generally given. The current schedule and the product in hand still get checked.",
+    "type": "multiple-choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Inactivated influenza vaccine is generally given in pregnancy. Live vaccines such as measles-mumps-rubella and varicella wait until after birth.",
+        "rationale": "Live vaccines are deferred. Inactivated influenza is the usual yes."
+      },
+      {
+        "id": "b",
+        "text": "All live vaccines should be given today, and influenza should wait until after delivery.",
+        "rationale": "That reverses the rule."
+      },
+      {
+        "id": "c",
+        "text": "No vaccine is ever given in pregnancy.",
+        "rationale": "Some inactivated vaccines are recommended."
+      },
+      {
+        "id": "d",
+        "text": "Letter categories on the vial decide the vaccine.",
+        "rationale": "Letter categories are not how vaccines are chosen."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b3-hpm-09",
+    "category": "health-promotion",
+    "subcategory": "health-promotion",
+    "difficulty": 2,
+    "specialty": "peds",
+    "tags": [
+      "obesity"
+    ],
+    "stem": "A school-age child has a rising weight for height. The parent asks for a crash diet. Which teaching is best?",
+    "rationale": "Childhood weight work is activity, drinks, and family meals. Crash diets, skipped meals, shame, and adult pills are the wrong tools.",
+    "type": "multiple-choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Build family activity and swap sugary drinks for water. Do not put a child on a crash diet.",
+        "rationale": "The change is the household pattern, not starvation."
+      },
+      {
+        "id": "b",
+        "text": "Skip breakfast and lunch so dinner can be larger.",
+        "rationale": "Skipping meals is not the plan."
+      },
+      {
+        "id": "c",
+        "text": "Tell the child they are lazy in front of siblings.",
+        "rationale": "Shame does not change health and it harms the child."
+      },
+      {
+        "id": "d",
+        "text": "Adult diet pills are safe if the dose is split.",
+        "rationale": "Adult pills are not a child's plan."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b3-hpm-10",
+    "category": "health-promotion",
+    "subcategory": "health-promotion",
+    "difficulty": 3,
+    "specialty": "peds",
+    "tags": [
+      "development"
+    ],
+    "stem": "A 4-year-old says a shot will make all their blood fall out. Which response fits this age?",
+    "rationale": "Preschoolers think magically. Correct the one fear in a short true sentence. Do not promise a painless shot.",
+    "type": "multiple-choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "The shot stays in a small place. Your blood will not fall out. You can hold my hand.",
+        "rationale": "A short true sentence answers magical thinking. It does not mock the child."
+      },
+      {
+        "id": "b",
+        "text": "A long lecture on blood volume and needles.",
+        "rationale": "A preschooler cannot use a lecture."
+      },
+      {
+        "id": "c",
+        "text": "The shot will not hurt at all.",
+        "rationale": "A promise of zero pain is a lie and breaks trust."
+      },
+      {
+        "id": "d",
+        "text": "Ignore the sentence and hold the child down without words.",
+        "rationale": "The fear needs a true short answer, not silence and force."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b3-hpm-11",
+    "category": "health-promotion",
+    "subcategory": "health-promotion",
+    "difficulty": 3,
+    "specialty": "peds",
+    "tags": [
+      "safety"
+    ],
+    "stem": "Which home teaching best matches a toddler?",
+    "rationale": "Toddler safety is poisons, falls, and never alone in water. Small batteries and magnets are not toys.",
+    "type": "multiple-choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Lock up medicines and cleaners, and watch for climbs off furniture.",
+        "rationale": "Toddlers poison themselves with pretty bottles and fall from furniture."
+      },
+      {
+        "id": "b",
+        "text": "The toddler can be left alone in the bath if the parent can hear the water.",
+        "rationale": "A toddler is never left alone in water."
+      },
+      {
+        "id": "c",
+        "text": "Small magnets and button batteries are safe toys.",
+        "rationale": "Those are surgical emergencies if swallowed."
+      },
+      {
+        "id": "d",
+        "text": "A car seat is optional if the trip is short.",
+        "rationale": "A proper seat is every trip."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b3-hpm-12",
+    "category": "health-promotion",
+    "subcategory": "health-promotion",
+    "difficulty": 2,
+    "specialty": "peds",
+    "tags": [
+      "sleep"
+    ],
+    "stem": "A parent asks how a new baby should sleep at home. Which answer is best?",
+    "rationale": "Safe sleep is on the back, in a bare crib, ideally in the parent's room. Stomach, soft bedding, and an adult bed are the risks.",
+    "type": "multiple-choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "On the back, in a bare crib, in the parent's room, with no pillows or loose blankets.",
+        "rationale": "Back, alone, bare surface. That is the safe-sleep teaching."
+      },
+      {
+        "id": "b",
+        "text": "On the stomach, because babies like it.",
+        "rationale": "Stomach sleep raises the risk. Liking it is not the rule."
+      },
+      {
+        "id": "c",
+        "text": "In the parents' bed with a quilt every night.",
+        "rationale": "A soft adult bed with loose bedding is not the safe place."
+      },
+      {
+        "id": "d",
+        "text": "In a car seat for all overnight sleep.",
+        "rationale": "A car seat is for travel, not the all-night sleep surface."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b3-hpm-13",
+    "category": "health-promotion",
+    "subcategory": "health-promotion",
+    "difficulty": 3,
+    "specialty": "peds",
+    "tags": [
+      "inhaler"
+    ],
+    "stem": "A school-age child uses a reliever inhaler and an inhaled steroid. Which teaching is correct?",
+    "rationale": "Reliever first, steroid second, rinse after. Do not swap their jobs or stop the controller on a good day.",
+    "type": "multiple-choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Use the reliever first when both are due, then the steroid, and rinse the mouth after the steroid.",
+        "rationale": "The airway opens, then the steroid lands, and the mouth is rinsed to limit thrush."
+      },
+      {
+        "id": "b",
+        "text": "Use the steroid for sudden wheezing and skip the reliever.",
+        "rationale": "The steroid is not the rescue drug."
+      },
+      {
+        "id": "c",
+        "text": "Share the inhaler with a sibling who coughs.",
+        "rationale": "Inhalers are not shared."
+      },
+      {
+        "id": "d",
+        "text": "Stop both drugs the first day the child feels well.",
+        "rationale": "Controller medicine is not stopped on a good morning."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b3-hpm-14",
+    "category": "health-promotion",
+    "subcategory": "health-promotion",
+    "difficulty": 4,
+    "specialty": "peds",
+    "tags": [
+      "development"
+    ],
+    "stem": "A 15-year-old is in clinic with a parent. Which actions fit this age? Select all that apply.",
+    "rationale": "Talk to the adolescent, allow private time, and ask about real risks. Do not use preschool language or promise secrecy you cannot keep.",
+    "type": "sata",
+    "options": [
+      {
+        "id": "a",
+        "text": "Speak to the adolescent, not only to the parent.",
+        "rationale": "Identity and privacy matter. The adolescent is the client too."
+      },
+      {
+        "id": "b",
+        "text": "Offer private time for questions the adolescent may not ask in front of a parent.",
+        "rationale": "Some topics need the parent to step out, within the law."
+      },
+      {
+        "id": "c",
+        "text": "Use the same words you would use for a 4-year-old.",
+        "rationale": "The language has to match a teenager."
+      },
+      {
+        "id": "d",
+        "text": "Promise that nothing they say will ever be shared, including a plan to die.",
+        "rationale": "You cannot promise secrecy about danger."
+      },
+      {
+        "id": "e",
+        "text": "Ask about mood, driving, and substances without a speech that shuts them down.",
+        "rationale": "Those are the risks of this age, asked with respect."
+      }
+    ],
+    "correct": [
+      "a",
+      "b",
+      "e"
+    ]
+  },
+  {
+    "id": "b3-hpm-15",
+    "category": "health-promotion",
+    "subcategory": "health-promotion",
+    "difficulty": 3,
+    "specialty": "peds",
+    "tags": [
+      "play"
+    ],
+    "stem": "A hospitalized toddler will not sit for a long explanation of an IV. Which approach fits?",
+    "rationale": "Toddlers learn in play and in short truths. They do not sign consents or absorb lectures.",
+    "type": "multiple-choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Use a short truthful sentence and let the child handle a similar safe object in play.",
+        "rationale": "Play and a short truth match a toddler. A lecture does not."
+      },
+      {
+        "id": "b",
+        "text": "Explain cellular fluid shifts for ten minutes.",
+        "rationale": "That explanation is for an adult."
+      },
+      {
+        "id": "c",
+        "text": "Tell the child the IV is a punishment for crying.",
+        "rationale": "An IV is not a punishment."
+      },
+      {
+        "id": "d",
+        "text": "Ask the toddler to sign the consent.",
+        "rationale": "A toddler does not consent. The guardian does, unless it is an emergency with no guardian."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b3-hpm-16",
+    "category": "health-promotion",
+    "subcategory": "health-promotion",
+    "difficulty": 2,
+    "specialty": "community",
+    "tags": [
+      "culture"
+    ],
+    "stem": "A client says a traditional food is part of healing. The food is not dangerous with the current plan. What should the nurse do?",
+    "rationale": "Ask first. If the practice is safe, support it. Forbid only what actually conflicts with the plan, and explain that part.",
+    "type": "multiple-choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ask how the food is used and support it if it does not conflict with the treatment.",
+        "rationale": "Curiosity comes before a ban. A safe practice can stay."
+      },
+      {
+        "id": "b",
+        "text": "Forbid every traditional food on principle.",
+        "rationale": "A blanket ban is not care."
+      },
+      {
+        "id": "c",
+        "text": "Laugh and tell the client the belief is silly.",
+        "rationale": "Mocking a belief breaks trust."
+      },
+      {
+        "id": "d",
+        "text": "Hide the usual hospital meal and say nothing.",
+        "rationale": "Silence is not a cultural assessment."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b3-hpm-17",
+    "category": "health-promotion",
+    "subcategory": "health-promotion",
+    "difficulty": 3,
+    "specialty": "community",
+    "tags": [
+      "activity"
+    ],
+    "stem": "An independent 78-year-old asks how to lower the chance of a broken hip. Which teaching is best?",
+    "rationale": "Hip-fracture prevention in an older adult is strength, vision, and a safer house. Immobility and unsupervised drug stops are not the plan.",
+    "type": "multiple-choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Strength and balance work, a vision check, and removing throw rugs and poor lighting.",
+        "rationale": "Falls break hips. Strength, vision, and the house are the levers."
+      },
+      {
+        "id": "b",
+        "text": "Stay in a chair all day so walking cannot cause a fall.",
+        "rationale": "Not walking makes weakness and falls more likely."
+      },
+      {
+        "id": "c",
+        "text": "Stop all prescribed blood pressure medicine without calling.",
+        "rationale": "Stopping medicine unsupervised can cause a stroke or a spike. The prescriber adjusts it."
+      },
+      {
+        "id": "d",
+        "text": "A crash diet so the bones weigh less.",
+        "rationale": "Starving an older adult harms bone and muscle."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b3-hpm-18",
+    "category": "health-promotion",
+    "subcategory": "health-promotion",
+    "difficulty": 4,
+    "specialty": "peds",
+    "tags": [
+      "safety"
+    ],
+    "stem": "A nurse is teaching a parent to give a liquid medicine with an oral syringe. Place the steps in a safe order.",
+    "rationale": "Read, measure at eye level, give upright along the cheek, and store it out of reach. A syringe left full on a table is a poisoning.",
+    "type": "ordered-response",
+    "options": [
+      {
+        "id": "read",
+        "text": "Read the label and the ordered dose.",
+        "rationale": "The right drug and dose come before the syringe is filled."
+      },
+      {
+        "id": "draw",
+        "text": "Draw the dose to the line, at eye level.",
+        "rationale": "Eye level avoids a wrong volume."
+      },
+      {
+        "id": "child",
+        "text": "Give it slowly along the side of the cheek, with the child upright.",
+        "rationale": "Upright and along the cheek lowers choking."
+      },
+      {
+        "id": "store",
+        "text": "Recap and store it where a child cannot reach, not in a cup that looks like juice.",
+        "rationale": "Pretty liquids are a poisoning risk."
+      }
+    ],
+    "correct": [
+      "read",
+      "draw",
+      "child",
+      "store"
+    ]
+  }
+]

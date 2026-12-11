@@ -1,0 +1,311 @@
+{
+  "id": "case-borderline",
+  "title": "Jordan Hale, 22: after an impulsive overdose, now medically stable",
+  "specialty": "psych",
+  "tabs": [
+    {
+      "id": "history",
+      "title": "History",
+      "body": "Jordan Hale, 22, was admitted after swallowing a handful of household tablets during an argument. The toxicology plan is complete and Jordan is medically stable. Jordan has a diagnosis of borderline personality disorder, has superficial arm scratches, and tells the day nurse that the night nurse was cruel. Jordan told the night nurse the opposite."
+    },
+    {
+      "id": "now",
+      "title": "This hour",
+      "columns": [
+        "Finding",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Speech",
+          "calm, then suddenly angry"
+        ],
+        [
+          "Scratches",
+          "superficial, not bleeding"
+        ],
+        [
+          "Vitals",
+          "stable"
+        ],
+        [
+          "Statement",
+          "I might cut again if you leave"
+        ]
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "case-borderline-1",
+      "category": "psychosocial",
+      "subcategory": "psychosocial",
+      "difficulty": 4,
+      "specialty": "psych",
+      "tags": [
+        "personality"
+      ],
+      "stem": "Which findings need the nurse's attention on this stable medical unit? Select all that apply.",
+      "rationale": "The self-harm statement, the splitting, and the fresh scratches are the cues. Stable vitals do not erase them.",
+      "type": "sata",
+      "options": [
+        {
+          "id": "a",
+          "text": "The statement about cutting again if left alone.",
+          "rationale": "A stated plan to self-harm is a safety cue."
+        },
+        {
+          "id": "b",
+          "text": "Staff are being told opposite stories.",
+          "rationale": "Splitting is a cue for a consistent team plan."
+        },
+        {
+          "id": "c",
+          "text": "Vital signs are stable.",
+          "rationale": "Stable vitals matter as reassurance, but they are not the risk cue."
+        },
+        {
+          "id": "d",
+          "text": "Superficial scratches that are not bleeding.",
+          "rationale": "They show recent self-harm and are assessed, not ignored."
+        },
+        {
+          "id": "e",
+          "text": "Jordan's age being over 18.",
+          "rationale": "Age alone is not a cue."
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "d"
+      ],
+      "step": "recognize-cues"
+    },
+    {
+      "id": "case-borderline-2",
+      "category": "psychosocial",
+      "subcategory": "psychosocial",
+      "difficulty": 3,
+      "specialty": "psych",
+      "tags": [
+        "personality"
+      ],
+      "stem": "What do the opposite stories to two nurses most likely mean?",
+      "rationale": "The stories are splitting. The team keeps one message. The medical danger has passed. The safety danger has not.",
+      "type": "multiple-choice",
+      "options": [
+        {
+          "id": "a",
+          "text": "The client is splitting staff, which is a pattern in this personality disorder, not a fact about one nurse's cruelty.",
+          "rationale": "Splitting divides the team. The response is one consistent plan."
+        },
+        {
+          "id": "b",
+          "text": "One nurse must be fired before any care continues.",
+          "rationale": "Firing is not the clinical meaning of the stories."
+        },
+        {
+          "id": "c",
+          "text": "The overdose is still medically active.",
+          "rationale": "The case says the medical plan is complete and vitals are stable."
+        },
+        {
+          "id": "d",
+          "text": "The client should be ignored until the stories match.",
+          "rationale": "Ignoring a self-harm risk is unsafe."
+        }
+      ],
+      "correct": "a",
+      "step": "analyze-cues"
+    },
+    {
+      "id": "case-borderline-3",
+      "category": "safe-effective-care",
+      "subcategory": "safety-infection",
+      "difficulty": 4,
+      "specialty": "psych",
+      "tags": [
+        "suicide"
+      ],
+      "stem": "What is the priority problem? Use the record in front of you.",
+      "rationale": "The priority is self-harm risk. Staff disagreement is handled so that risk is not missed.",
+      "type": "multiple-choice",
+      "options": [
+        {
+          "id": "a",
+          "text": "Risk of further self-harm.",
+          "rationale": "The spoken plan to cut if left alone outranks comfort and staff feelings."
+        },
+        {
+          "id": "b",
+          "text": "Hunger.",
+          "rationale": "No cue says hunger is the danger."
+        },
+        {
+          "id": "c",
+          "text": "Boredom with the unit routine.",
+          "rationale": "Boredom is not the priority."
+        },
+        {
+          "id": "d",
+          "text": "A need for a new diagnosis today.",
+          "rationale": "The diagnosis is known. The risk is the action."
+        }
+      ],
+      "correct": "a",
+      "step": "prioritize-hypotheses"
+    },
+    {
+      "id": "case-borderline-4",
+      "category": "psychosocial",
+      "subcategory": "psychosocial",
+      "difficulty": 4,
+      "specialty": "psych",
+      "tags": [
+        "personality"
+      ],
+      "stem": "Which plans could help? Select all that apply.",
+      "rationale": "Consistent limits, presence, wound care, and fewer means. No private deals and no punishment.",
+      "type": "sata",
+      "options": [
+        {
+          "id": "a",
+          "text": "One set of limits that every nurse repeats.",
+          "rationale": "Consistency is the treatment for splitting."
+        },
+        {
+          "id": "b",
+          "text": "A staff member present when Jordan talks about cutting.",
+          "rationale": "Presence matches the stated risk."
+        },
+        {
+          "id": "c",
+          "text": "Private exceptions from whichever nurse Jordan prefers.",
+          "rationale": "Exceptions are the split."
+        },
+        {
+          "id": "d",
+          "text": "Withholding meals if Jordan criticizes a nurse.",
+          "rationale": "Punishment is not a limit."
+        },
+        {
+          "id": "e",
+          "text": "Treating the scratches and removing sharp objects the client can use.",
+          "rationale": "Means and wound care are part of safety."
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "e"
+      ],
+      "step": "generate-solutions"
+    },
+    {
+      "id": "case-borderline-5",
+      "category": "safe-effective-care",
+      "subcategory": "safety-infection",
+      "difficulty": 4,
+      "specialty": "psych",
+      "tags": [
+        "suicide"
+      ],
+      "stem": "Jordan picks up a plastic knife from the lunch tray and says, 'I told you I would cut.' What should the nurse do?",
+      "rationale": "Stay and remove the object. Get help. Do not leave and do not substitute a more dangerous item.",
+      "type": "multiple-choice",
+      "options": [
+        {
+          "id": "a",
+          "text": "Stay, remove the knife, and call for help. Do not leave to finish another task.",
+          "rationale": "Means come out of the hand and the nurse stays."
+        },
+        {
+          "id": "b",
+          "text": "Step out to chart the sentence and return later.",
+          "rationale": "Leaving is how the cut happens."
+        },
+        {
+          "id": "c",
+          "text": "Tell Jordan to stop being dramatic and walk away.",
+          "rationale": "The threat is acted on, not mocked."
+        },
+        {
+          "id": "d",
+          "text": "Give Jordan a metal utensil so the plastic one is returned.",
+          "rationale": "A sharper object is the wrong trade."
+        }
+      ],
+      "correct": "a",
+      "step": "take-action",
+      "update": {
+        "note": "Thirty minutes later Jordan is sitting with a staff member and the tray has been cleared.",
+        "tabs": [
+          {
+            "id": "now",
+            "title": "This hour",
+            "columns": [
+              "Finding",
+              "Detail"
+            ],
+            "rows": [
+              [
+                "Speech",
+                "quieter"
+              ],
+              [
+                "Objects",
+                "knife removed"
+              ],
+              [
+                "Staff",
+                "one person sitting with Jordan"
+              ],
+              [
+                "Scratches",
+                "cleaned, still superficial"
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "case-borderline-6",
+      "category": "psychosocial",
+      "subcategory": "psychosocial",
+      "difficulty": 3,
+      "specialty": "psych",
+      "tags": [
+        "personality"
+      ],
+      "stem": "Which finding shows the immediate risk has eased?",
+      "rationale": "The outcome is a person who is accompanied and no longer holding a weapon. Splitting can continue and is a separate problem.",
+      "type": "multiple-choice",
+      "options": [
+        {
+          "id": "a",
+          "text": "Jordan is with a staff member, the knife is gone, and Jordan is talking without reaching for an object.",
+          "rationale": "Presence and no means are the improvement."
+        },
+        {
+          "id": "b",
+          "text": "Jordan says the night nurse is wonderful and the day nurse is terrible.",
+          "rationale": "That is more splitting, not safety."
+        },
+        {
+          "id": "c",
+          "text": "Jordan refuses a meal.",
+          "rationale": "A refused meal is not the outcome being measured."
+        },
+        {
+          "id": "d",
+          "text": "The scratches look the same.",
+          "rationale": "Unchanged scratches do not show the acute risk has eased."
+        }
+      ],
+      "correct": "a",
+      "step": "evaluate-outcomes"
+    }
+  ]
+}

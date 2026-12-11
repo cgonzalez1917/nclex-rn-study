@@ -16,7 +16,15 @@
     "data/questions/batch2-pharmacology.json",
     "data/questions/batch2-reduction-of-risk.json",
     "data/questions/batch2-physiological-adaptation.json",
-    "data/questions/item-samples.json"
+    "data/questions/item-samples.json",
+    "data/questions/batch3-management.json",
+    "data/questions/batch3-safety.json",
+    "data/questions/batch3-health.json",
+    "data/questions/batch3-psychosocial.json",
+    "data/questions/batch3-basic.json",
+    "data/questions/batch3-pharmacology.json",
+    "data/questions/batch3-risk.json",
+    "data/questions/batch3-physiological.json"
   ],
   "cases": [
     "data/cases/case-dka.json",
@@ -37,7 +45,15 @@
     "data/cases/case-nas.json",
     "data/cases/case-si.json",
     "data/cases/case-mania.json",
-    "data/cases/case-home.json"
+    "data/cases/case-home.json",
+    "data/cases/case-borderline.json",
+    "data/cases/case-cf.json",
+    "data/cases/case-toddler.json",
+    "data/cases/case-endometritis.json",
+    "data/cases/case-gbs.json",
+    "data/cases/case-hyperk.json",
+    "data/cases/case-dementia.json",
+    "data/cases/case-assignment.json"
   ],
   "notes": [
     "data/notes/management.json",
@@ -51,6 +67,9 @@
     "data/flashcards/meds.json",
     "data/flashcards/meds-batch2.json",
     "data/flashcards/labs.json",
-    "data/flashcards/priority.json"
+    "data/flashcards/priority.json",
+    "data/flashcards/batch3-meds.json",
+    "data/flashcards/batch3-labs.json",
+    "data/flashcards/batch3-priority.json"
   ]
 }

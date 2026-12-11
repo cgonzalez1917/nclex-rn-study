@@ -1,0 +1,308 @@
+{
+  "id": "case-hyperk",
+  "title": "Ruth Feldman, 71: low urine and muscle weakness",
+  "specialty": "med-surg",
+  "tabs": [
+    {
+      "id": "history",
+      "title": "History",
+      "body": "Ruth Feldman, 71, has been vomiting for two days and has hardly urinated. She takes an ACE inhibitor at home. She feels weak. A basic metabolic panel is back."
+    },
+    {
+      "id": "labs",
+      "title": "Labs",
+      "columns": [
+        "Test",
+        "Result"
+      ],
+      "rows": [
+        [
+          "Potassium",
+          "6.4 mEq/L"
+        ],
+        [
+          "Creatinine",
+          "rising from her baseline"
+        ],
+        [
+          "Urine",
+          "very little this shift"
+        ]
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "case-hyperk-1",
+      "category": "physiological",
+      "subcategory": "reduction-of-risk",
+      "difficulty": 4,
+      "specialty": "med-surg",
+      "tags": [
+        "potassium"
+      ],
+      "stem": "Which findings matter? Select all that apply.",
+      "rationale": "The potassium, the low urine, the weakness, and the ACE inhibitor are the cues.",
+      "type": "sata",
+      "options": [
+        {
+          "id": "a",
+          "text": "Potassium 6.4 mEq/L.",
+          "rationale": "That level can affect the heart."
+        },
+        {
+          "id": "b",
+          "text": "Very little urine.",
+          "rationale": "The kidney is not clearing potassium."
+        },
+        {
+          "id": "c",
+          "text": "Muscle weakness.",
+          "rationale": "Weakness fits a high potassium and a sick client."
+        },
+        {
+          "id": "d",
+          "text": "She owns an ACE inhibitor bottle.",
+          "rationale": "That drug can raise potassium, so it is a cue, not a dose to repeat."
+        },
+        {
+          "id": "e",
+          "text": "The color of her socks.",
+          "rationale": "Socks are not a cue."
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "step": "recognize-cues"
+    },
+    {
+      "id": "case-hyperk-2",
+      "category": "physiological",
+      "subcategory": "pharmacology",
+      "difficulty": 4,
+      "specialty": "med-surg",
+      "tags": [
+        "potassium"
+      ],
+      "stem": "What is the danger of this potassium? Use the record in front of you.",
+      "rationale": "High potassium threatens the heart. Do not give potassium. Call and follow the ordered treatment.",
+      "type": "multiple-choice",
+      "options": [
+        {
+          "id": "a",
+          "text": "It can change the heart rhythm. It is not a result to file for later, and it is never treated with an intravenous push of potassium.",
+          "rationale": "High potassium is a cardiac risk. More potassium by push is the opposite of treatment."
+        },
+        {
+          "id": "b",
+          "text": "It means she needs a potassium infusion.",
+          "rationale": "She needs the opposite of a potassium infusion."
+        },
+        {
+          "id": "c",
+          "text": "It is harmless because she is awake.",
+          "rationale": "Awake does not make 6.4 safe."
+        },
+        {
+          "id": "d",
+          "text": "It should be corrected by a banana.",
+          "rationale": "A banana adds potassium."
+        }
+      ],
+      "correct": "a",
+      "step": "analyze-cues"
+    },
+    {
+      "id": "case-hyperk-3",
+      "category": "safe-effective-care",
+      "subcategory": "management-of-care",
+      "difficulty": 5,
+      "specialty": "med-surg",
+      "tags": [
+        "priority"
+      ],
+      "stem": "What is the priority action? Use the record in front of you.",
+      "rationale": "Monitor, hold the ACE inhibitor, and call. Do not give more of the drug and do not wait a day.",
+      "type": "multiple-choice",
+      "options": [
+        {
+          "id": "a",
+          "text": "Place her on a monitor if she is not already, hold the home ACE inhibitor, and notify the provider.",
+          "rationale": "The heart is watched, the drug that raises potassium is held, and the provider is told."
+        },
+        {
+          "id": "b",
+          "text": "Give the morning ACE inhibitor so her blood pressure stays perfect.",
+          "rationale": "The ACE inhibitor is part of the problem today."
+        },
+        {
+          "id": "c",
+          "text": "Send her to the cafeteria.",
+          "rationale": "She does not leave the unit with this potassium."
+        },
+        {
+          "id": "d",
+          "text": "Wait for the next routine lab tomorrow.",
+          "rationale": "Tomorrow is too late."
+        }
+      ],
+      "correct": "a",
+      "step": "prioritize-hypotheses"
+    },
+    {
+      "id": "case-hyperk-4",
+      "category": "physiological",
+      "subcategory": "pharmacology",
+      "difficulty": 4,
+      "specialty": "med-surg",
+      "tags": [
+        "potassium"
+      ],
+      "stem": "Which actions could help? Select all that apply. Do not invent a dose.",
+      "rationale": "Monitor, give the ordered treatment, and recheck. No potassium push and no high-potassium tray.",
+      "type": "sata",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cardiac monitoring.",
+          "rationale": "The rhythm is the risk."
+        },
+        {
+          "id": "b",
+          "text": "The ordered treatment for high potassium, which may include shifting it or removing it. The nurse does not choose the dose from memory.",
+          "rationale": "Treatment is ordered. The nurse does not invent it."
+        },
+        {
+          "id": "c",
+          "text": "An intravenous push of potassium.",
+          "rationale": "That is forbidden and harmful."
+        },
+        {
+          "id": "d",
+          "text": "A diet tray high in bananas and oranges.",
+          "rationale": "Those foods add potassium."
+        },
+        {
+          "id": "e",
+          "text": "A repeat level as ordered, drawn correctly.",
+          "rationale": "The trend confirms the first result."
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "e"
+      ],
+      "step": "generate-solutions"
+    },
+    {
+      "id": "case-hyperk-5",
+      "category": "safe-effective-care",
+      "subcategory": "safety-infection",
+      "difficulty": 4,
+      "specialty": "med-surg",
+      "tags": [
+        "potassium"
+      ],
+      "stem": "A new nurse draws potassium chloride into a syringe to 'push it quickly to balance her.' What should the charge nurse do?",
+      "rationale": "Stop the push. Potassium is infused only when ordered, diluted, on a pump, and this client does not need potassium at all.",
+      "type": "multiple-choice",
+      "options": [
+        {
+          "id": "a",
+          "text": "Stop the syringe before it is connected. Potassium is never given by intravenous push.",
+          "rationale": "The push is the emergency to prevent."
+        },
+        {
+          "id": "b",
+          "text": "Help by pushing faster.",
+          "rationale": "Faster is worse."
+        },
+        {
+          "id": "c",
+          "text": "Dilute it in the syringe and still push it.",
+          "rationale": "A push is still a push."
+        },
+        {
+          "id": "d",
+          "text": "Let her push a smaller amount.",
+          "rationale": "Any push is wrong."
+        }
+      ],
+      "correct": "a",
+      "step": "take-action"
+    },
+    {
+      "id": "case-hyperk-6",
+      "category": "physiological",
+      "subcategory": "reduction-of-risk",
+      "difficulty": 3,
+      "specialty": "med-surg",
+      "tags": [
+        "potassium"
+      ],
+      "stem": "After treatment her weakness is less and the monitor shows no peaked T waves. A repeat potassium is lower. What is the evaluation?",
+      "rationale": "She is safer and still monitored Stay with the client and recheck.",
+      "type": "multiple-choice",
+      "options": [
+        {
+          "id": "a",
+          "text": "The immediate cardiac risk is easing. Keep watching urine and the next level.",
+          "rationale": "Improvement is real and not a reason to stop watching."
+        },
+        {
+          "id": "b",
+          "text": "She can restart the ACE inhibitor on her own tonight.",
+          "rationale": "The prescriber restarts it, not the client tonight."
+        },
+        {
+          "id": "c",
+          "text": "Peaked waves are no longer a concept she needs.",
+          "rationale": "The team still knows what to watch."
+        },
+        {
+          "id": "d",
+          "text": "A banana is now required.",
+          "rationale": "Extra potassium food is still a poor idea today."
+        }
+      ],
+      "correct": "a",
+      "step": "evaluate-outcomes",
+      "update": {
+        "note": "After treatment the repeat potassium is lower and the weakness has eased.",
+        "tabs": [
+          {
+            "id": "labs",
+            "title": "Repeat",
+            "columns": [
+              "Test",
+              "Result"
+            ],
+            "rows": [
+              [
+                "Potassium",
+                "5.2 mEq/L"
+              ],
+              [
+                "Monitor",
+                "no peaked T waves"
+              ],
+              [
+                "Urine",
+                "small amount starting"
+              ],
+              [
+                "Weakness",
+                "less"
+              ]
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}
