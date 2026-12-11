@@ -123,7 +123,9 @@
       counts: state.counts,
       answered: state.answers.length,
       usedIds: state.usedIds,
-      questions: bank.questions
+      questions: bank.questions,
+      seenIds: Harbor.loadSeen(),
+      missedIds: Harbor.missedItems(Harbor.loadAttempts()).map(function (item) { return item.itemId; })
     });
     if (!question) return finish(state, bank, "bank");
     state.current = { itemId: question.id, caseId: null, caseIndex: null, draft: null };
@@ -155,6 +157,7 @@
     if (!state.current) serveNext(state, bank);
     if (state.status === "complete") return;
     const found = bank.find(state.current.itemId);
+    if (found && !found.caseObj) Harbor.markSeen(found.item.id);
     const bar = h("div", { class: "exam-bar" }, [
       h("span", { id: "exam-progress", text: "Item " + (state.answers.length + 1) + (state.mode === "full" ? " · full length" : " of " + state.limit) }),
       h("span", { id: "exam-timer", class: "timer", text: formatClock(state.deadline - Date.now()) })
