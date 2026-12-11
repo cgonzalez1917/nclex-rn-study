@@ -1,0 +1,306 @@
+{
+  "id": "case-pe",
+  "title": "Anita Shah, 46: sudden chest pain after surgery",
+  "specialty": "critical-care",
+  "tabs": [
+    {
+      "id": "history",
+      "title": "History",
+      "body": "Anita Shah, 46, had pelvic surgery 5 days ago. This morning she has sudden chest pain and shortness of breath. Her right calf has been swollen since yesterday. She is anxious and says she cannot get a full breath."
+    },
+    {
+      "id": "vitals",
+      "title": "Vital signs",
+      "columns": [
+        "Measure",
+        "Value"
+      ],
+      "rows": [
+        [
+          "Blood pressure",
+          "100/64"
+        ],
+        [
+          "Heart rate",
+          "124"
+        ],
+        [
+          "Respiratory rate",
+          "30"
+        ],
+        [
+          "Oxygen saturation",
+          "88 percent on room air"
+        ]
+      ]
+    },
+    {
+      "id": "exam",
+      "title": "Exam",
+      "body": "Lungs are clear. Heart sounds are fast. The right calf is larger than the left and tender. She is not coughing blood."
+    }
+  ],
+  "items": [
+    {
+      "id": "case-pe-1",
+      "type": "highlight-text",
+      "category": "physiological",
+      "subcategory": "physiological-adaptation",
+      "difficulty": 3,
+      "specialty": "critical-care",
+      "stem": "Select the findings that raise concern for a pulmonary embolus.",
+      "rationale": "Sudden chest pain, hypoxia, a fast heart rate, recent surgery, and a swollen calf are the pattern. Clear lungs do not rule it out. A wish for tea is not a cue.",
+      "segments": [
+        {
+          "id": "s1",
+          "text": "Sudden chest pain and a saturation of 88 percent. ",
+          "selectable": true,
+          "rationale": "Sudden pain with hypoxia is a clot until proven otherwise in this setting."
+        },
+        {
+          "id": "s2",
+          "text": "Heart rate 124 and respiratory rate 30. ",
+          "selectable": true,
+          "rationale": "The heart and the breathing are racing to compensate."
+        },
+        {
+          "id": "s3",
+          "text": "She would like tea later. ",
+          "selectable": true,
+          "rationale": "Tea is not a clinical cue."
+        },
+        {
+          "id": "s4",
+          "text": "Pelvic surgery 5 days ago and a newly swollen tender calf. ",
+          "selectable": true,
+          "rationale": "Recent surgery and a one-sided swollen calf are where the clot often starts."
+        }
+      ],
+      "correct": [
+        "s1",
+        "s2",
+        "s4"
+      ],
+      "step": "recognize-cues"
+    },
+    {
+      "id": "case-pe-2",
+      "type": "multiple-choice",
+      "category": "physiological",
+      "subcategory": "physiological-adaptation",
+      "difficulty": 4,
+      "specialty": "critical-care",
+      "stem": "The lungs are clear. A colleague says that means it cannot be a clot. What is the best response?",
+      "rationale": "Pulmonary embolus often has clear lungs because the problem is blood flow, not fluid in the airways. Clear lungs plus sudden hypoxia and a swollen calf still fit a clot. The colleague's reassurance is not a reason to walk her to the bathroom.",
+      "options": [
+        {
+          "id": "a",
+          "text": "A clot in the lung often leaves the lung sounds clear. The sudden hypoxia and the calf still fit.",
+          "rationale": "The blockage is vascular. Wheezes or crackles are not required."
+        },
+        {
+          "id": "b",
+          "text": "Clear lungs prove she is anxious only, so the oxygen can come off.",
+          "rationale": "Anxiety does not swell one calf or drop the saturation to 88 percent."
+        },
+        {
+          "id": "c",
+          "text": "Clear lungs mean the scan can wait until tomorrow.",
+          "rationale": "Sudden hypoxia after surgery is evaluated now."
+        },
+        {
+          "id": "d",
+          "text": "Clear lungs mean the calf should be massaged to finish the clot.",
+          "rationale": "Massage can send more clot to the lung."
+        }
+      ],
+      "correct": "a",
+      "step": "analyze-cues"
+    },
+    {
+      "id": "case-pe-3",
+      "type": "multiple-choice",
+      "category": "physiological",
+      "subcategory": "physiological-adaptation",
+      "difficulty": 4,
+      "specialty": "critical-care",
+      "stem": "Anita is hypoxic with sudden chest pain after surgery. What is the priority problem?",
+      "rationale": "Oxygenation is failing because blood is not reaching part of the lung. That leads over a tea request and over massaging the calf.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Thirst for tea.",
+          "rationale": "A drink can wait. It does not explain the hypoxia or the swollen calf."
+        },
+        {
+          "id": "b",
+          "text": "Impaired gas exchange from a likely pulmonary embolus.",
+          "rationale": "Sudden hypoxia, chest pain, tachycardia, and a clot source name the problem."
+        },
+        {
+          "id": "c",
+          "text": "A need for vigorous calf massage.",
+          "rationale": "Massage is harmful."
+        },
+        {
+          "id": "d",
+          "text": "Chronic lung disease, because the rate is 30.",
+          "rationale": "She has no chronic lung story. The onset was sudden after surgery."
+        }
+      ],
+      "correct": "b",
+      "step": "prioritize-hypotheses"
+    },
+    {
+      "id": "case-pe-4",
+      "type": "sata",
+      "category": "physiological",
+      "subcategory": "physiological-adaptation",
+      "difficulty": 3,
+      "specialty": "critical-care",
+      "stem": "Which actions should the nurse take now? Select all that apply.",
+      "rationale": "Oxygen, bed rest, a provider call, and not massaging the calf. Anticoagulation is given when it is ordered, after bleeding risk is considered. She is not sent to walk.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Apply oxygen and sit the head of the bed up.",
+          "rationale": "Hypoxia is treated while the workup happens."
+        },
+        {
+          "id": "b",
+          "text": "Massage the calf so the swelling goes down.",
+          "rationale": "Massage can break more clot loose."
+        },
+        {
+          "id": "c",
+          "text": "Keep her on bed rest and notify the provider immediately.",
+          "rationale": "Movement and delay both raise the risk. The provider orders the scan and the anticoagulant."
+        },
+        {
+          "id": "d",
+          "text": "Send her to walk to nuclear medicine alone.",
+          "rationale": "A hypoxic client is not walked alone."
+        },
+        {
+          "id": "e",
+          "text": "Ask about bleeding and recent surgery details before an anticoagulant is given.",
+          "rationale": "Anticoagulation is likely, and bleeding risk still has to be known. The nurse does not hide the recent surgery."
+        }
+      ],
+      "correct": [
+        "a",
+        "c",
+        "e"
+      ],
+      "step": "generate-solutions"
+    },
+    {
+      "id": "case-pe-5",
+      "type": "multiple-choice",
+      "category": "physiological",
+      "subcategory": "physiological-adaptation",
+      "difficulty": 4,
+      "specialty": "critical-care",
+      "stem": "Heparin is infusing. She becomes more short of breath and the blood pressure falls to 78/50. What should the nurse do?",
+      "rationale": "A falling pressure means the clot load may be causing obstructive shock. The nurse stays, supports oxygen and blood pressure as ordered, and calls for help. The heparin is not stopped without an order unless there is bleeding, and she is not walked.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Stop the heparin because any low pressure means bleeding, without looking at the client.",
+          "rationale": "Bleeding is one cause of low pressure. A bigger clot is another. The nurse assesses and calls rather than independently stopping the only anticoagulant."
+        },
+        {
+          "id": "b",
+          "text": "Have her walk to raise the pressure.",
+          "rationale": "Walking in shock is unsafe and can move more clot."
+        },
+        {
+          "id": "c",
+          "text": "Stay with her, give oxygen, call for help, and prepare for the ordered support of blood pressure.",
+          "rationale": "Obstructive shock from a large clot needs people, oxygen, and pressure support. Thrombolysis or a procedure is the provider's decision."
+        },
+        {
+          "id": "d",
+          "text": "Lower the head flat and give a sedative so she stops feeling short of breath.",
+          "rationale": "A sedative can remove her drive to breathe. The cause is the clot, not a feeling to medicate away."
+        }
+      ],
+      "correct": "c",
+      "update": {
+        "note": "After the team responds, her pressure is supported and a scan confirms clot in the lung.",
+        "tabs": [
+          {
+            "id": "vitals",
+            "title": "Vital signs",
+            "columns": [
+              "Measure",
+              "Value"
+            ],
+            "rows": [
+              [
+                "Blood pressure",
+                "104/68"
+              ],
+              [
+                "Heart rate",
+                "108"
+              ],
+              [
+                "Oxygen saturation",
+                "94 percent on oxygen"
+              ]
+            ]
+          },
+          {
+            "id": "notes",
+            "title": "Now",
+            "body": "She is awake. Chest pain is less. There is no bleeding from the surgical site. The heparin infusion continues on the protocol."
+          }
+        ]
+      },
+      "step": "take-action"
+    },
+    {
+      "id": "case-pe-6",
+      "type": "highlight-text",
+      "category": "physiological",
+      "subcategory": "physiological-adaptation",
+      "difficulty": 3,
+      "specialty": "critical-care",
+      "stem": "Select the findings that show she is safer than during the blood-pressure drop.",
+      "rationale": "Pressure restored, saturation up, less pain, and no surgical-site bleeding mean the immediate shock has eased and the anticoagulant is not obviously causing hemorrhage. A plan to massage the calf is not a safe outcome.",
+      "segments": [
+        {
+          "id": "s1",
+          "text": "Blood pressure 104/68, up from 78/50. ",
+          "selectable": true,
+          "rationale": "The pressure has recovered from the shock range."
+        },
+        {
+          "id": "s2",
+          "text": "Saturation 94 percent and chest pain is less. ",
+          "selectable": true,
+          "rationale": "Gas exchange and pain are moving the right way."
+        },
+        {
+          "id": "s3",
+          "text": "No bleeding at the surgical site while heparin runs. ",
+          "selectable": true,
+          "rationale": "Anticoagulation without hemorrhage is the balance being watched."
+        },
+        {
+          "id": "s4",
+          "text": "She asks the nurse to massage the calf now that she feels better.",
+          "selectable": true,
+          "rationale": "Massage is still unsafe. Feeling better does not make it a goal."
+        }
+      ],
+      "correct": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "step": "evaluate-outcomes"
+    }
+  ]
+}

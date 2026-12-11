@@ -11,6 +11,7 @@
       category: document.getElementById("filter-category").value,
       sub: document.getElementById("filter-sub").value,
       type: document.getElementById("filter-type").value,
+      specialty: document.getElementById("filter-specialty").value,
       n: Number(document.getElementById("filter-count").value) || 10
     };
   }
@@ -22,6 +23,7 @@
       sub: query.get("sub") || "",
       subs: (query.get("subs") || "").split(",").filter(Boolean),
       type: query.get("type") || "",
+      specialty: query.get("specialty") || "",
       n: Number(query.get("n")) || 10,
       focus: query.get("focus") || "",
       caseId: query.get("case") || "",
@@ -56,16 +58,21 @@
     Harbor.TYPES.forEach(function (item) {
       type.appendChild(h("option", { value: item.id, text: item.name }));
     });
+    const specialty = document.getElementById("filter-specialty");
+    Harbor.SPECIALTIES.forEach(function (item) {
+      specialty.appendChild(h("option", { value: item.id, text: item.name }));
+    });
     Harbor.clear(caseList);
     if (!bank.cases.length) {
       caseList.appendChild(h("p", { text: "No unfolding cases are in this copy yet." }));
       return;
     }
     bank.cases.forEach(function (caseObj) {
+      const spec = Harbor.specialty(caseObj.specialty);
       const link = h("a", {
         class: "btn btn-ghost",
         href: "practice.html?case=" + encodeURIComponent(caseObj.id) + "&autostart=1",
-        text: caseObj.title
+        text: caseObj.title + (spec ? " (" + spec.name + ")" : "")
       });
       caseList.appendChild(h("p", {}, [link]));
     });
@@ -116,14 +123,16 @@
       pool = pool.filter(function (item) { return item.category === params.category; });
     }
     if (params.type) pool = pool.filter(function (item) { return item.type === params.type; });
+    if (params.specialty) pool = pool.filter(function (item) { return item.specialty === params.specialty; });
     if (!pool.length) return { error: "No questions match those filters." };
     pool = Harbor.shuffle(pool).slice(0, params.n || 10);
     const names = subs.map(function (id) {
       const sub = Harbor.subcategory(id);
       return sub ? sub.name : id;
     });
+    const specName = params.specialty && Harbor.specialty(params.specialty) ? Harbor.specialty(params.specialty).name : "";
     return {
-      label: names.length ? "Weak areas: " + names.join(", ") : "Practice set",
+      label: names.length ? "Weak areas: " + names.join(", ") : (specName ? specName + " practice" : "Practice set"),
       note: pool.length < (params.n || 10) ? "Only " + pool.length + " questions matched, so this set is shorter." : "",
       entries: pool.map(function (item) { return { id: item.id, caseId: null, caseIndex: null }; })
     };
@@ -297,6 +306,7 @@
     document.getElementById("filter-category").dispatchEvent(new Event("change"));
     if (query.sub) document.getElementById("filter-sub").value = query.sub;
     if (query.type) document.getElementById("filter-type").value = query.type;
+    if (query.specialty) document.getElementById("filter-specialty").value = query.specialty;
     if (query.n) document.getElementById("filter-count").value = String([5, 10, 20, 30].indexOf(query.n) === -1 ? 10 : query.n);
     form.addEventListener("submit", function (event) {
       event.preventDefault();

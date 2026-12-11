@@ -1,0 +1,345 @@
+{
+  "id": "case-stemi",
+  "title": "Grace Adeyemi, 61: nausea and ST elevation",
+  "specialty": "critical-care",
+  "tabs": [
+    {
+      "id": "history",
+      "title": "History",
+      "body": "Grace Adeyemi, 61, has diabetes. She arrived with nausea, sudden shortness of breath, and sweating, but she denies sharp chest pain. She has not taken a drug like sildenafil. A 12-lead ECG shows ST-segment elevation. The catheterization lab has been called."
+    },
+    {
+      "id": "vitals",
+      "title": "Vital signs",
+      "columns": [
+        "Measure",
+        "Value"
+      ],
+      "rows": [
+        [
+          "Blood pressure",
+          "132/78"
+        ],
+        [
+          "Heart rate",
+          "96"
+        ],
+        [
+          "Respiratory rate",
+          "22"
+        ],
+        [
+          "Oxygen saturation",
+          "96 percent on room air"
+        ]
+      ]
+    },
+    {
+      "id": "labs",
+      "title": "Labs",
+      "body": "Troponin is above the reference range printed on this report. Glucose is 210 mg/dL. She is anxious and says she feels like she might vomit."
+    }
+  ],
+  "items": [
+    {
+      "id": "case-stemi-1",
+      "type": "highlight-text",
+      "category": "physiological",
+      "subcategory": "physiological-adaptation",
+      "difficulty": 3,
+      "specialty": "critical-care",
+      "stem": "Select the findings that fit an acute coronary syndrome even without sharp chest pain.",
+      "rationale": "Nausea, shortness of breath, sweating, ST elevation, and a troponin above the report range are the picture, especially in a person with diabetes. The saturation of 96 percent does not cancel the ECG.",
+      "segments": [
+        {
+          "id": "s1",
+          "text": "Nausea, sudden shortness of breath, and sweating. ",
+          "selectable": true,
+          "rationale": "Diabetes can change how ischemia feels. These symptoms can be the heart attack."
+        },
+        {
+          "id": "s2",
+          "text": "ST-segment elevation on the ECG. ",
+          "selectable": true,
+          "rationale": "ST elevation is a time-critical finding and is why the lab was called."
+        },
+        {
+          "id": "s3",
+          "text": "Oxygen saturation 96 percent on room air. ",
+          "selectable": true,
+          "rationale": "A reassuring saturation does not rule out a coronary occlusion."
+        },
+        {
+          "id": "s4",
+          "text": "Troponin above the reference range on this report. ",
+          "selectable": true,
+          "rationale": "A troponin above the lab's own range supports injury. The cutoff is the one printed, not a number from memory."
+        }
+      ],
+      "correct": [
+        "s1",
+        "s2",
+        "s4"
+      ],
+      "step": "recognize-cues"
+    },
+    {
+      "id": "case-stemi-2",
+      "type": "dropdown-cloze",
+      "category": "physiological",
+      "subcategory": "physiological-adaptation",
+      "difficulty": 4,
+      "specialty": "critical-care",
+      "stem": "Complete the interpretation of her symptoms.",
+      "rationale": "Absence of sharp pain does not exclude a coronary occlusion when the ECG and the troponin are abnormal. Women and people with diabetes often present with nausea and breathlessness.",
+      "parts": [
+        {
+          "kind": "text",
+          "text": "The lack of sharp chest pain "
+        },
+        {
+          "kind": "blank",
+          "id": "b1",
+          "aria": "pain",
+          "options": [
+            {
+              "id": "no",
+              "text": "does not rule out a coronary occlusion",
+              "rationale": "The ECG and the troponin are the evidence. Symptoms can be nausea and breathlessness."
+            },
+            {
+              "id": "yes",
+              "text": "proves the ECG must be a mistake",
+              "rationale": "An ECG with ST elevation is not cancelled because the pain is not classic."
+            },
+            {
+              "id": "hunger",
+              "text": "means she only needs a snack",
+              "rationale": "A snack does not treat ST elevation."
+            }
+          ]
+        },
+        {
+          "kind": "text",
+          "text": ", and the next destination the nurse expects is "
+        },
+        {
+          "kind": "blank",
+          "id": "b2",
+          "aria": "place",
+          "options": [
+            {
+              "id": "lab",
+              "text": "the catheterization lab without an elective delay",
+              "rationale": "ST elevation is treated by opening the artery. The lab has already been called."
+            },
+            {
+              "id": "home",
+              "text": "home with a clinic visit next week",
+              "rationale": "Next week is how heart muscle is lost."
+            },
+            {
+              "id": "walk",
+              "text": "a walk outside to see if the nausea passes",
+              "rationale": "Walking is not the test, and she should not leave the monitor."
+            }
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "."
+        }
+      ],
+      "correct": {
+        "b1": "no",
+        "b2": "lab"
+      },
+      "step": "analyze-cues"
+    },
+    {
+      "id": "case-stemi-3",
+      "type": "multiple-choice",
+      "category": "physiological",
+      "subcategory": "physiological-adaptation",
+      "difficulty": 4,
+      "specialty": "critical-care",
+      "stem": "Grace has ST elevation, a high troponin on this report, and the lab is ready. What is the priority?",
+      "rationale": "Opening the artery is the priority. Glucose of 210 matters and is not ignored, but it does not come before reperfusion. A long diabetes class waits.",
+      "options": [
+        {
+          "id": "a",
+          "text": "A two-hour diabetes class before she moves.",
+          "rationale": "Teaching waits. The artery does not."
+        },
+        {
+          "id": "b",
+          "text": "Sending her home because she has no sharp pain.",
+          "rationale": "The ECG defines the emergency. Pain quality does not."
+        },
+        {
+          "id": "c",
+          "text": "Rapid reperfusion in the catheterization lab, while she stays monitored.",
+          "rationale": "ST elevation is treated by restoring flow. Monitoring continues until she is handed off."
+        },
+        {
+          "id": "d",
+          "text": "A large meal so the nausea stops.",
+          "rationale": "She may vomit. A meal is not the treatment, and she is likely nothing by mouth for the procedure."
+        }
+      ],
+      "correct": "c",
+      "step": "prioritize-hypotheses"
+    },
+    {
+      "id": "case-stemi-4",
+      "type": "sata",
+      "category": "physiological",
+      "subcategory": "physiological-adaptation",
+      "difficulty": 3,
+      "specialty": "critical-care",
+      "stem": "Which actions are appropriate while she waits for the lab? Select all that apply.",
+      "rationale": "Aspirin if ordered and not contraindicated, monitoring, and nitroglycerin only because her pressure is adequate and she has not used a nitrate-interacting drug. Oxygen is not added to a saturation of 96 percent just as a habit. She is not walked.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Keep her on the monitor and give the ordered aspirin if she has no contraindication.",
+          "rationale": "Aspirin and a monitor are part of the wait. The nurse confirms the contraindication screen."
+        },
+        {
+          "id": "b",
+          "text": "Give the ordered nitroglycerin, because her pressure is 132/78 and she has not used a drug like sildenafil.",
+          "rationale": "Those are the conditions that make nitroglycerin reasonable. She should be sitting or lying down for it."
+        },
+        {
+          "id": "c",
+          "text": "Start oxygen at 10 liters because every heart attack gets it, even at 96 percent.",
+          "rationale": "Oxygen is for hypoxia or distress. 96 percent on room air does not need a high-flow habit."
+        },
+        {
+          "id": "d",
+          "text": "Keep her nothing by mouth and ready to leave for the lab.",
+          "rationale": "The procedure is imminent. Food waits."
+        },
+        {
+          "id": "e",
+          "text": "Ask her to walk to the bathroom alone to reduce anxiety.",
+          "rationale": "She can arrest or fall. She stays monitored."
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "d"
+      ],
+      "step": "generate-solutions"
+    },
+    {
+      "id": "case-stemi-5",
+      "type": "multiple-choice",
+      "category": "physiological",
+      "subcategory": "physiological-adaptation",
+      "difficulty": 4,
+      "specialty": "critical-care",
+      "stem": "After the first nitroglycerin tablet her blood pressure is 84/52 and she feels faint. What should the nurse do?",
+      "rationale": "Nitroglycerin dilated her vessels too much. The nurse holds the next tablet, lays her flat or raises her legs if breathing allows, and tells the provider. Another tablet would drop the pressure further.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Hold the next nitroglycerin, support the blood pressure as ordered, and notify the provider.",
+          "rationale": "The hold point has been crossed. More nitrate is unsafe."
+        },
+        {
+          "id": "b",
+          "text": "Give two more tablets quickly so the nausea resolves.",
+          "rationale": "More nitrate will deepen the hypotension."
+        },
+        {
+          "id": "c",
+          "text": "Have her stand and walk so the pressure rises.",
+          "rationale": "Standing while faint causes a fall."
+        },
+        {
+          "id": "d",
+          "text": "Ignore the pressure because nitroglycerin always does this and the lab can wait an hour.",
+          "rationale": "84/52 is acted on. The lab plan is updated, not forgotten."
+        }
+      ],
+      "correct": "a",
+      "update": {
+        "note": "Her pressure recovered after the nitroglycerin was held and a fluid bolus was given. She has returned from a successful catheterization.",
+        "tabs": [
+          {
+            "id": "vitals",
+            "title": "Vital signs",
+            "columns": [
+              "Measure",
+              "Value"
+            ],
+            "rows": [
+              [
+                "Blood pressure",
+                "118/70"
+              ],
+              [
+                "Heart rate",
+                "82"
+              ],
+              [
+                "Oxygen saturation",
+                "97 percent"
+              ]
+            ]
+          },
+          {
+            "id": "notes",
+            "title": "Now",
+            "body": "The artery was opened. Chest-equivalent symptoms are gone. The access site is soft, without a growing bruise. She can state why aspirin and the antiplatelet must not be stopped."
+          }
+        ]
+      },
+      "step": "take-action"
+    },
+    {
+      "id": "case-stemi-6",
+      "type": "highlight-text",
+      "category": "physiological",
+      "subcategory": "physiological-adaptation",
+      "difficulty": 3,
+      "specialty": "critical-care",
+      "stem": "Select the findings that show the immediate coronary emergency has eased.",
+      "rationale": "A restored pressure, an open artery, resolved symptoms, and a soft access site are the good direction. A plan to stop the antiplatelet tomorrow is not success.",
+      "segments": [
+        {
+          "id": "s1",
+          "text": "Blood pressure 118/70 and the nausea and breathlessness have resolved. ",
+          "selectable": true,
+          "rationale": "Pressure and symptoms have recovered."
+        },
+        {
+          "id": "s2",
+          "text": "The artery was opened and the access site is soft. ",
+          "selectable": true,
+          "rationale": "Reperfusion happened, and the puncture site is not bleeding into the tissue."
+        },
+        {
+          "id": "s3",
+          "text": "She can explain why the antiplatelet drug continues. ",
+          "selectable": true,
+          "rationale": "Understanding the drug prevents a clot in the fresh stent."
+        },
+        {
+          "id": "s4",
+          "text": "She plans to skip the antiplatelet tomorrow because she feels better.",
+          "selectable": true,
+          "rationale": "Stopping that drug early can close the stent. Feeling better is not a reason."
+        }
+      ],
+      "correct": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "step": "evaluate-outcomes"
+    }
+  ]
+}

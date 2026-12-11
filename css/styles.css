@@ -360,6 +360,12 @@ th { background: #f7f3eb; }
 .deck-switch { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 0.8rem; }
 .deck-switch .btn[aria-pressed="true"] { background: var(--accent); color: white; border-color: var(--accent); }
 
+.strategy h2 { margin-top: 1.7rem; }
+.strategy h3 { margin-top: 1rem; }
+.strategy ul, .strategy ol { margin: 0.2rem 0 0.9rem; padding-left: 1.25rem; }
+.strategy li { margin: 0.35rem 0; }
+.strategy .panel { margin: 0.8rem 0 1rem; }
+
 .plan-week { margin: 1rem 0; }
 .plan-day { border-top: 1px solid var(--line); padding: 0.7rem 0; }
 .task { display: flex; gap: 0.65rem; align-items: flex-start; margin: 0.35rem 0; }

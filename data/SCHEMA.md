@@ -21,6 +21,7 @@ Shared fields on every scored item:
 - `lead` (optional): a sentence shown above an exhibit.
 - `exhibit` (optional): `{ "title", "body" }` or `{ "title", "columns", "rows" }`.
 - `tags` (optional): lowercase words.
+- `specialty` (optional): one of `med-surg`, `critical-care`, `peds`, `maternity`, `psych`, `community`, `fundamentals`. Practice can filter on it. Leave it off when a question is not tied to one of these areas.
 
 Every choice needs its own `rationale` that says why it is right or wrong.
 
@@ -42,6 +43,7 @@ Type-specific shape:
 A case file is one object:
 
 - `id`, `title`
+- `specialty` (optional): same values as on a question. The practice case list shows it.
 - `tabs`: at least two of `{ id, title, body }` and/or `{ id, title, columns, rows }`
 - `items`: exactly six scored items, in this step order: `recognize-cues`, `analyze-cues`, `prioritize-hypotheses`, `generate-solutions`, `take-action`, `evaluate-outcomes`
 - An item may include `update`: `{ "note": "One hour later.", "tabs": [ replacement tabs ] }`. A tab id that already exists is replaced.

@@ -1,0 +1,311 @@
+{
+  "id": "case-asthma",
+  "title": "Jamal Wright, 8: quiet chest and asthma",
+  "specialty": "peds",
+  "tabs": [
+    {
+      "id": "history",
+      "title": "History",
+      "body": "Jamal Wright, 8 years old, has asthma. He has used his albuterol inhaler four times today. He can speak only one word at a time. His chest is quiet, with little wheeze, and he is sweaty."
+    },
+    {
+      "id": "vitals",
+      "title": "Vital signs",
+      "columns": [
+        "Measure",
+        "Value"
+      ],
+      "rows": [
+        [
+          "Heart rate",
+          "140"
+        ],
+        [
+          "Respiratory rate",
+          "36"
+        ],
+        [
+          "Oxygen saturation",
+          "89 percent"
+        ],
+        [
+          "Blood pressure",
+          "100/64"
+        ]
+      ]
+    },
+    {
+      "id": "exam",
+      "title": "Exam",
+      "body": "Sitting forward. Nasal flaring. Almost no wheeze. Sweaty and tired. Peak flow was not attempted because he cannot blow."
+    }
+  ],
+  "items": [
+    {
+      "id": "case-asthma-1",
+      "type": "highlight-text",
+      "category": "physiological",
+      "subcategory": "physiological-adaptation",
+      "difficulty": 4,
+      "specialty": "peds",
+      "stem": "Select the findings that mean this asthma attack is severe.",
+      "rationale": "One-word speech, a quiet chest, hypoxia, sweating, and fatigue mean air is barely moving. A loud wheeze would actually mean some air is still moving. Quiet is worse.",
+      "segments": [
+        {
+          "id": "s1",
+          "text": "He can speak only one word at a time. ",
+          "selectable": true,
+          "rationale": "Severe obstruction leaves no air for sentences."
+        },
+        {
+          "id": "s2",
+          "text": "The chest is quiet, with almost no wheeze. ",
+          "selectable": true,
+          "rationale": "A silent chest means so little air is moving that even the wheeze disappears."
+        },
+        {
+          "id": "s3",
+          "text": "He used a rescue inhaler earlier in the day. ",
+          "selectable": true,
+          "rationale": "The history matters, but the use itself is not the severe finding. The failure of those doses is."
+        },
+        {
+          "id": "s4",
+          "text": "Saturation 89 percent, sweating, and looking tired. ",
+          "selectable": true,
+          "rationale": "Hypoxia and fatigue mean he may stop breathing effectively."
+        }
+      ],
+      "correct": [
+        "s1",
+        "s2",
+        "s4"
+      ],
+      "step": "recognize-cues"
+    },
+    {
+      "id": "case-asthma-2",
+      "type": "multiple-choice",
+      "category": "physiological",
+      "subcategory": "physiological-adaptation",
+      "difficulty": 4,
+      "specialty": "peds",
+      "stem": "A classmate says the quiet chest means the wheeze is better. What is the best response?",
+      "rationale": "Losing the wheeze while he can barely speak is worsening, not improvement. Air is not moving. Treatment is escalated, not stopped.",
+      "options": [
+        {
+          "id": "a",
+          "text": "A quiet chest with one-word speech means air is barely moving. This is worse, not better.",
+          "rationale": "The wheeze went away because flow is too low to make the sound."
+        },
+        {
+          "id": "b",
+          "text": "You are right. Stop the treatments and send him back to class.",
+          "rationale": "Stopping treatment on a silent chest is how a child arrests."
+        },
+        {
+          "id": "c",
+          "text": "A quiet chest is expected and should be watched for a few hours at home.",
+          "rationale": "This cannot go home. He needs emergency treatment now."
+        },
+        {
+          "id": "d",
+          "text": "Have him run laps so the wheeze comes back.",
+          "rationale": "Exercise will worsen the obstruction."
+        }
+      ],
+      "correct": "a",
+      "step": "analyze-cues"
+    },
+    {
+      "id": "case-asthma-3",
+      "type": "multiple-choice",
+      "category": "physiological",
+      "subcategory": "physiological-adaptation",
+      "difficulty": 4,
+      "specialty": "peds",
+      "stem": "Jamal is hypoxic, tired, and barely moving air. What is the priority problem?",
+      "rationale": "Airway and breathing are failing. A discussion of trigger avoidance is for after he is moving air again.",
+      "options": [
+        {
+          "id": "a",
+          "text": "A need to review gym excuses for next month.",
+          "rationale": "Paperwork waits."
+        },
+        {
+          "id": "b",
+          "text": "Dehydration only.",
+          "rationale": "He may be dry, but the silent chest is the emergency."
+        },
+        {
+          "id": "c",
+          "text": "Severe asthma with impending respiratory failure.",
+          "rationale": "One-word speech, hypoxia, and a quiet chest are failure until treatment opens the airways."
+        },
+        {
+          "id": "d",
+          "text": "A calm child who no longer needs a nebulizer.",
+          "rationale": "He is not calm. He is tired, which is a warning."
+        }
+      ],
+      "correct": "c",
+      "step": "prioritize-hypotheses"
+    },
+    {
+      "id": "case-asthma-4",
+      "type": "sata",
+      "category": "physiological",
+      "subcategory": "physiological-adaptation",
+      "difficulty": 3,
+      "specialty": "peds",
+      "stem": "Which actions should the nurse take now? Select all that apply.",
+      "rationale": "Oxygen, continuous or back-to-back albuterol as ordered, a steroid as ordered, and a provider who can escalate to magnesium or ventilation. He is not left in the waiting room and he is not given a sedative to stop the anxiety.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Apply oxygen and keep him sitting up.",
+          "rationale": "Oxygen and the position he can breathe in come immediately."
+        },
+        {
+          "id": "b",
+          "text": "Start the ordered continuous or repeated albuterol nebulizer.",
+          "rationale": "The rescue drug is given in the severe regimen, not as a single home puff."
+        },
+        {
+          "id": "c",
+          "text": "Give a sedative so he stops looking anxious, and turn off the oxygen.",
+          "rationale": "A sedative can remove the drive to breathe. Oxygen stays."
+        },
+        {
+          "id": "d",
+          "text": "Notify the provider for possible escalation, including the ordered steroid.",
+          "rationale": "Severe attacks need more than one albuterol puff. The provider adds the next drugs."
+        },
+        {
+          "id": "e",
+          "text": "Send him to the waiting room to finish the nebulizer alone.",
+          "rationale": "A child this tight is not left alone."
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "d"
+      ],
+      "step": "generate-solutions"
+    },
+    {
+      "id": "case-asthma-5",
+      "type": "ordered-response",
+      "category": "physiological",
+      "subcategory": "physiological-adaptation",
+      "difficulty": 3,
+      "specialty": "peds",
+      "stem": "The nebulizer is ready and he is still hypoxic. Place the actions in order.",
+      "rationale": "Oxygen and the nebulizer happen while help is in the room. A peak flow that he cannot perform is not forced. Documentation follows.",
+      "options": [
+        {
+          "id": "ox",
+          "text": "Keep oxygen on and stay with him.",
+          "rationale": "He is not left, and the saturation of 89 percent still needs oxygen."
+        },
+        {
+          "id": "neb",
+          "text": "Start the ordered albuterol nebulizer while he sits up.",
+          "rationale": "The bronchodilator is the treatment. Upright is the position."
+        },
+        {
+          "id": "call",
+          "text": "Update the provider if the chest stays quiet or the saturation does not rise.",
+          "rationale": "Failure to improve is an escalation, not a reason to wait out the shift."
+        },
+        {
+          "id": "doc",
+          "text": "Document the treatments and the response.",
+          "rationale": "The note follows the care."
+        }
+      ],
+      "correct": [
+        "ox",
+        "neb",
+        "call",
+        "doc"
+      ],
+      "update": {
+        "note": "After continuous albuterol and a steroid.",
+        "tabs": [
+          {
+            "id": "vitals",
+            "title": "Vital signs",
+            "columns": [
+              "Measure",
+              "Value"
+            ],
+            "rows": [
+              [
+                "Heart rate",
+                "120"
+              ],
+              [
+                "Respiratory rate",
+                "24"
+              ],
+              [
+                "Oxygen saturation",
+                "95 percent on oxygen"
+              ]
+            ]
+          },
+          {
+            "id": "exam",
+            "title": "Exam",
+            "body": "Wheeze has returned and he can speak a short sentence. He is less sweaty. The provider is staying close."
+          }
+        ]
+      },
+      "step": "take-action"
+    },
+    {
+      "id": "case-asthma-6",
+      "type": "highlight-text",
+      "category": "physiological",
+      "subcategory": "physiological-adaptation",
+      "difficulty": 3,
+      "specialty": "peds",
+      "stem": "Select the findings that show air is moving better than at arrival.",
+      "rationale": "A returning wheeze, short sentences, a slower rate, and a higher saturation mean air is moving again. A quiet chest now would be a relapse, not the goal.",
+      "segments": [
+        {
+          "id": "s1",
+          "text": "He can speak a short sentence. ",
+          "selectable": true,
+          "rationale": "Air is available for words. That is a change from one word at a time."
+        },
+        {
+          "id": "s2",
+          "text": "A wheeze has returned and the rate is 24. ",
+          "selectable": true,
+          "rationale": "The return of wheeze means flow is back. The rate is lower."
+        },
+        {
+          "id": "s3",
+          "text": "Saturation 95 percent on oxygen. ",
+          "selectable": true,
+          "rationale": "Gas exchange has improved from 89 percent."
+        },
+        {
+          "id": "s4",
+          "text": "The chest is quiet again and he is too tired to speak.",
+          "selectable": true,
+          "rationale": "A silent tired chest would be deterioration, not recovery."
+        }
+      ],
+      "correct": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "step": "evaluate-outcomes"
+    }
+  ]
+}

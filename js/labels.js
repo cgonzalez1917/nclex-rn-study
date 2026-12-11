@@ -134,6 +134,16 @@
     }
   ];
 
+  const SPECIALTIES = [
+    { id: "med-surg", name: "Med-surg" },
+    { id: "critical-care", name: "Critical care" },
+    { id: "peds", name: "Pediatrics" },
+    { id: "maternity", name: "Maternity and newborn" },
+    { id: "psych", name: "Mental health" },
+    { id: "community", name: "Community and home" },
+    { id: "fundamentals", name: "Fundamentals" }
+  ];
+
   const STEPS = [
     { id: "recognize-cues", name: "Recognize cues", help: "Which findings matter?" },
     { id: "analyze-cues", name: "Analyze cues", help: "What do those findings mean?" },
@@ -155,6 +165,10 @@
     return STEPS.find(function (item) { return item.id === id; }) || null;
   }
 
+  function specialty(id) {
+    return SPECIALTIES.find(function (item) { return item.id === id; }) || null;
+  }
+
   function sizeWord(weight) {
     if (weight >= 15) return "This is usually one of the larger parts of the exam.";
     if (weight >= 11) return "This is usually a middle-sized part of the exam.";
@@ -163,10 +177,12 @@
 
   Harbor.SUBCATEGORIES = SUBCATEGORIES;
   Harbor.TYPES = TYPES;
+  Harbor.SPECIALTIES = SPECIALTIES;
   Harbor.STEPS = STEPS;
   Harbor.subcategory = subcategory;
   Harbor.typeInfo = typeInfo;
   Harbor.stepInfo = stepInfo;
+  Harbor.specialty = specialty;
   Harbor.sizeWord = sizeWord;
 
   if (typeof module !== "undefined" && module.exports) {

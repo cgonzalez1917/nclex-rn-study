@@ -1,0 +1,329 @@
+{
+  "id": "case-mania",
+  "title": "Priya Raman, 27: no sleep and three cars",
+  "specialty": "psych",
+  "tabs": [
+    {
+      "id": "history",
+      "title": "History",
+      "body": "Priya Raman, 27, has bipolar disorder and stopped lithium a week ago because she felt 'too well to need it.' She has not slept for two nights. She is talking without pausing, says she is buying three cars tonight, and snapped at another client."
+    },
+    {
+      "id": "exam",
+      "title": "Exam",
+      "body": "Speech is rapid. She paces. She refuses to sit for a meal. She is not hallucinating. Vital signs are stable. She has not drunk water that the nurse has seen."
+    },
+    {
+      "id": "quote",
+      "title": "Quote",
+      "body": "She says, 'Sleep is for people without vision. Do not offer me food. I am selling my apartment in the morning.'"
+    }
+  ],
+  "items": [
+    {
+      "id": "case-mania-1",
+      "type": "highlight-text",
+      "category": "psychosocial",
+      "subcategory": "psychosocial",
+      "difficulty": 3,
+      "specialty": "psych",
+      "stem": "Select the findings of a manic episode that put her at risk.",
+      "rationale": "No sleep, pressured speech, grandiose spending, irritability, and stopping lithium are the episode. Stable vital signs do not mean she can be left to sell her home. Refusing food and water is a physical risk.",
+      "segments": [
+        {
+          "id": "s1",
+          "text": "No sleep for two nights and speech she cannot pause. ",
+          "selectable": true,
+          "rationale": "Sleep loss and pressured speech are core manic findings."
+        },
+        {
+          "id": "s2",
+          "text": "She plans to buy three cars and sell her apartment. ",
+          "selectable": true,
+          "rationale": "Grandiose decisions can wreck finances. They are part of the illness, not a business plan to encourage."
+        },
+        {
+          "id": "s3",
+          "text": "Vital signs are stable. ",
+          "selectable": true,
+          "rationale": "A stable pulse does not make the mania safe."
+        },
+        {
+          "id": "s4",
+          "text": "She stopped lithium and is refusing food and fluids. ",
+          "selectable": true,
+          "rationale": "Stopping the mood stabilizer likely triggered this, and she is not replacing fluids."
+        }
+      ],
+      "correct": [
+        "s1",
+        "s2",
+        "s4"
+      ],
+      "step": "recognize-cues"
+    },
+    {
+      "id": "case-mania-2",
+      "type": "matrix-mc",
+      "category": "psychosocial",
+      "subcategory": "psychosocial",
+      "difficulty": 3,
+      "specialty": "psych",
+      "stem": "For each nursing idea, choose whether it helps a manic client.",
+      "rationale": "Low stimulation, offered fluids, and firm limits help. Arguing about the cars, and a crowded noisy group, do not. Lithium is not restarted at a random double dose.",
+      "columns": [
+        {
+          "id": "help",
+          "text": "Helpful"
+        },
+        {
+          "id": "no",
+          "text": "Not helpful"
+        }
+      ],
+      "rows": [
+        {
+          "id": "r1",
+          "text": "A quiet space, short sentences, and finger foods she can eat while pacing.",
+          "rationale": "Low stimulation and easy calories meet her where she is. A formal sit-down meal will fail."
+        },
+        {
+          "id": "r2",
+          "text": "A debate about why three cars are a bad investment.",
+          "rationale": "Arguing with grandiosity escalates her. Limits are set without a debate."
+        },
+        {
+          "id": "r3",
+          "text": "Offering water often and watching intake.",
+          "rationale": "She may not sit to drink. Dehydration is a real risk."
+        },
+        {
+          "id": "r4",
+          "text": "A double dose of lithium tonight because she skipped a week.",
+          "rationale": "Lithium is not doubled to catch up. The prescriber restarts it with the usual checks."
+        }
+      ],
+      "correct": {
+        "r1": "help",
+        "r2": "no",
+        "r3": "help",
+        "r4": "no"
+      },
+      "step": "analyze-cues"
+    },
+    {
+      "id": "case-mania-3",
+      "type": "multiple-choice",
+      "category": "psychosocial",
+      "subcategory": "psychosocial",
+      "difficulty": 3,
+      "specialty": "psych",
+      "stem": "Priya has not slept, is not drinking, and is making large purchases. What is the priority?",
+      "rationale": "Physical safety and limits come first: fluids, a calm space, and protection from harmful decisions. A long insight group will not land tonight. She is not left to complete the car purchase.",
+      "options": [
+        {
+          "id": "a",
+          "text": "A two-hour insight group about her childhood.",
+          "rationale": "She cannot use insight while speech is this pressured. The group can come later."
+        },
+        {
+          "id": "b",
+          "text": "Risk of exhaustion and dehydration, plus impulsive decisions that need limits.",
+          "rationale": "The body and the spending are the immediate harms. Sleep and fluids are nursing work."
+        },
+        {
+          "id": "c",
+          "text": "A need to encourage the car purchase so she feels respected.",
+          "rationale": "Respect does not include helping a manic client wreck her finances."
+        },
+        {
+          "id": "d",
+          "text": "Discharge, because vital signs are normal.",
+          "rationale": "Normal vital signs do not treat mania or the missed lithium."
+        }
+      ],
+      "correct": "b",
+      "step": "prioritize-hypotheses"
+    },
+    {
+      "id": "case-mania-4",
+      "type": "bowtie",
+      "category": "psychosocial",
+      "subcategory": "psychosocial",
+      "difficulty": 4,
+      "specialty": "psych",
+      "stem": "She is pacing, refusing fluids, and shouting at another client. Complete the bowtie.",
+      "rationale": "The nurse lowers stimulation, offers a drink in a way she can accept, and separates her from the other client without a power struggle. A crowded room and a double lithium dose are not the actions.",
+      "actions": [
+        {
+          "id": "a1",
+          "text": "Move her to a quieter area and speak in short, calm phrases.",
+          "rationale": "Less noise and fewer words reduce escalation. A lecture will speed her up."
+        },
+        {
+          "id": "a2",
+          "text": "Offer water and finger foods without insisting she sit for a full tray.",
+          "rationale": "Calories and fluid are accepted more easily while she paces."
+        },
+        {
+          "id": "a3",
+          "text": "Take her to the crowded day room so the group can debate the cars.",
+          "rationale": "A crowd and a debate are fuel."
+        },
+        {
+          "id": "a4",
+          "text": "Give a double dose of lithium on the nurse's own decision.",
+          "rationale": "Lithium changes belong to the prescriber, with levels and kidney checks. A double dose can be toxic."
+        },
+        {
+          "id": "a5",
+          "text": "Challenge her to prove she can stay awake another night.",
+          "rationale": "More sleep loss worsens mania."
+        }
+      ],
+      "conditions": [
+        {
+          "id": "c1",
+          "text": "Mania with risk of exhaustion and conflict",
+          "rationale": "No sleep, pressured speech, grandiosity, and shouting are mania, and the body is not being fed."
+        },
+        {
+          "id": "c2",
+          "text": "Ordinary ambition",
+          "rationale": "Ambition does not include two sleepless nights and an inability to stop talking."
+        },
+        {
+          "id": "c3",
+          "text": "Lithium toxicity",
+          "rationale": "She stopped the drug. Toxicity would be vomiting, coarse tremor, and confusion, which are not described."
+        }
+      ],
+      "parameters": [
+        {
+          "id": "p1",
+          "text": "Sleep, intake, and whether the shouting stops",
+          "rationale": "Minutes of rest, some fluid, and less conflict are the early outcomes."
+        },
+        {
+          "id": "p2",
+          "text": "Any order the prescriber writes to restart a mood stabilizer",
+          "rationale": "The drug plan is watched once it exists. The nurse does not invent the dose."
+        },
+        {
+          "id": "p3",
+          "text": "How many cars are advertised online",
+          "rationale": "The advertisements are not a clinical parameter."
+        },
+        {
+          "id": "p4",
+          "text": "The color of her shoes",
+          "rationale": "Shoes are unrelated."
+        },
+        {
+          "id": "p5",
+          "text": "The roommate's mail",
+          "rationale": "Mail is not the outcome."
+        }
+      ],
+      "correct": {
+        "actions": [
+          "a1",
+          "a2"
+        ],
+        "condition": "c1",
+        "parameters": [
+          "p1",
+          "p2"
+        ]
+      },
+      "step": "generate-solutions"
+    },
+    {
+      "id": "case-mania-5",
+      "type": "multiple-choice",
+      "category": "psychosocial",
+      "subcategory": "psychosocial",
+      "difficulty": 3,
+      "specialty": "psych",
+      "stem": "She calms slightly in the quiet room and drinks a cup of water, then tries to leave to buy the cars. What should the nurse do?",
+      "rationale": "The nurse keeps the limit: she is not discharged to make the purchase, and the calm is used to offer more fluid and rest. The door is not locked without a legal basis, and she is not shamed. Staff stay with the unit's observation plan.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Restate the limit that she stays tonight, offer more fluid, and tell the provider she is still trying to leave to spend money.",
+          "rationale": "The limit is clear and kind. The provider knows the elopement and spending risk."
+        },
+        {
+          "id": "b",
+          "text": "Drive her to the dealership so she does not feel controlled.",
+          "rationale": "Helping the purchase is not therapeutic."
+        },
+        {
+          "id": "c",
+          "text": "Ignore the leaving attempt because she drank water.",
+          "rationale": "One cup does not end the risk. Leaving is addressed."
+        },
+        {
+          "id": "d",
+          "text": "Tell the other clients she is ridiculous so they will laugh.",
+          "rationale": "Public shame escalates mania and is cruel."
+        }
+      ],
+      "correct": "a",
+      "update": {
+        "note": "The next morning, after a few hours of sleep and a restarted mood-stabilizer plan from the prescriber.",
+        "tabs": [
+          {
+            "id": "exam",
+            "title": "Exam",
+            "body": "She slept three hours. Speech is slower. She ate breakfast. She can say that buying three cars last night would have been a problem. Lithium was not doubled. A level is ordered before any dose, as the prescriber wrote."
+          }
+        ]
+      },
+      "step": "take-action"
+    },
+    {
+      "id": "case-mania-6",
+      "type": "sata",
+      "category": "psychosocial",
+      "subcategory": "psychosocial",
+      "difficulty": 3,
+      "specialty": "psych",
+      "stem": "Which findings show the mania is easing? Select all that apply.",
+      "rationale": "Some sleep, slower speech, a meal, and insight that the purchase was unsafe are improvement. A demand to leave for the dealership would not be.",
+      "options": [
+        {
+          "id": "a",
+          "text": "She slept three hours and her speech is slower.",
+          "rationale": "Sleep and a slower rate are the core change."
+        },
+        {
+          "id": "b",
+          "text": "She ate breakfast.",
+          "rationale": "She is accepting food, which she refused on arrival."
+        },
+        {
+          "id": "c",
+          "text": "She is at the door demanding the car keys.",
+          "rationale": "That is the impulsive plan continuing."
+        },
+        {
+          "id": "d",
+          "text": "She can say the car purchase would have been a problem.",
+          "rationale": "A little insight is returning. It is not required to be complete."
+        },
+        {
+          "id": "e",
+          "text": "The nurse doubled the lithium because she slept.",
+          "rationale": "Sleep does not justify a double dose. That action would be a problem, not an outcome."
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "d"
+      ],
+      "step": "evaluate-outcomes"
+    }
+  ]
+}

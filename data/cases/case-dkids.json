@@ -1,0 +1,341 @@
+{
+  "id": "case-dkids",
+  "title": "Maya Brooks, 9: deep breathing and high glucose",
+  "specialty": "peds",
+  "tabs": [
+    {
+      "id": "history",
+      "title": "History",
+      "body": "Maya Brooks, 9 years old, has new type 1 diabetes. She has been drinking constantly and lost weight. Today she is breathing deeply and vomited twice. Her parents thought it was a stomach bug."
+    },
+    {
+      "id": "vitals",
+      "title": "Vital signs",
+      "columns": [
+        "Measure",
+        "Value"
+      ],
+      "rows": [
+        [
+          "Blood pressure",
+          "98/60"
+        ],
+        [
+          "Heart rate",
+          "128"
+        ],
+        [
+          "Respiratory rate",
+          "32, deep"
+        ],
+        [
+          "Oxygen saturation",
+          "98 percent"
+        ]
+      ]
+    },
+    {
+      "id": "labs",
+      "title": "Labs on this report",
+      "columns": [
+        "Test",
+        "Result"
+      ],
+      "rows": [
+        [
+          "Glucose",
+          "430 mg/dL"
+        ],
+        [
+          "Potassium",
+          "5.2 mEq/L"
+        ],
+        [
+          "Venous pH",
+          "7.22"
+        ],
+        [
+          "Bicarbonate",
+          "12 mEq/L"
+        ],
+        [
+          "Urine ketones",
+          "Large"
+        ]
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "case-dkids-1",
+      "type": "highlight-text",
+      "category": "physiological",
+      "subcategory": "physiological-adaptation",
+      "difficulty": 3,
+      "specialty": "peds",
+      "stem": "Select the findings that suggest diabetic ketoacidosis rather than a simple stomach bug.",
+      "rationale": "Deep breathing, a glucose of 430, large ketones, and a low pH are ketoacidosis. A stomach bug does not produce large ketones and a pH of 7.22. The saturation of 98 percent does not make the acidosis safe.",
+      "segments": [
+        {
+          "id": "s1",
+          "text": "Deep breathing at 32 breaths per minute. ",
+          "selectable": true,
+          "rationale": "Deep, fast breathing is the body blowing off acid."
+        },
+        {
+          "id": "s2",
+          "text": "Glucose 430 mg/dL and large urine ketones. ",
+          "selectable": true,
+          "rationale": "High glucose plus ketones is the metabolic picture, not a mild illness."
+        },
+        {
+          "id": "s3",
+          "text": "Oxygen saturation 98 percent. ",
+          "selectable": true,
+          "rationale": "A normal saturation does not cancel the acidosis."
+        },
+        {
+          "id": "s4",
+          "text": "Venous pH 7.22 and bicarbonate 12 mEq/L. ",
+          "selectable": true,
+          "rationale": "The pH and bicarbonate show a metabolic acidosis."
+        }
+      ],
+      "correct": [
+        "s1",
+        "s2",
+        "s4"
+      ],
+      "step": "recognize-cues"
+    },
+    {
+      "id": "case-dkids-2",
+      "type": "multiple-choice",
+      "category": "physiological",
+      "subcategory": "physiological-adaptation",
+      "difficulty": 4,
+      "specialty": "peds",
+      "stem": "Her potassium is 5.2 mEq/L before insulin. What should the nurse remember?",
+      "rationale": "The potassium is high enough to start insulin, and it will fall as insulin and fluids work. The nurse does not add potassium while it is already high, and does not skip the rechecks. The exact replacement point follows the protocol.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Potassium never changes with insulin, so no recheck is needed.",
+          "rationale": "Insulin drives potassium into cells. The level falls and must be rechecked."
+        },
+        {
+          "id": "b",
+          "text": "Insulin may start because the potassium is not low, and the level will be rechecked because it will fall.",
+          "rationale": "A level of 5.2 is not a reason to delay insulin. The danger is the fall that comes next."
+        },
+        {
+          "id": "c",
+          "text": "Give a potassium infusion immediately, before any fluid, because 5.2 is low.",
+          "rationale": "5.2 is not low. Extra potassium now is unsafe."
+        },
+        {
+          "id": "d",
+          "text": "Give bicarbonate as the only drug and skip insulin.",
+          "rationale": "Bicarbonate is not routine first treatment. Insulin and fluids treat the cause."
+        }
+      ],
+      "correct": "b",
+      "step": "analyze-cues"
+    },
+    {
+      "id": "case-dkids-3",
+      "type": "multiple-choice",
+      "category": "physiological",
+      "subcategory": "physiological-adaptation",
+      "difficulty": 3,
+      "specialty": "peds",
+      "stem": "Maya is acidotic, dry, and vomiting. What is the priority problem?",
+      "rationale": "Dehydration and ketoacidosis come before a teaching session about school snacks. She is not hypoglycemic. Glucose is 430.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Diabetic ketoacidosis with dehydration.",
+          "rationale": "Acidosis, ketones, high glucose, vomiting, and a fast heart rate name it."
+        },
+        {
+          "id": "b",
+          "text": "Hypoglycemia, because she is a child with diabetes.",
+          "rationale": "The glucose is 430, not low."
+        },
+        {
+          "id": "c",
+          "text": "A school-snack lesson as the first action.",
+          "rationale": "Teaching waits until she is stable."
+        },
+        {
+          "id": "d",
+          "text": "Pneumonia, because the respiratory rate is 32.",
+          "rationale": "The breathing is deep and the pH is low. It is compensation, not the primary lung infection in this story."
+        }
+      ],
+      "correct": "a",
+      "step": "prioritize-hypotheses"
+    },
+    {
+      "id": "case-dkids-4",
+      "type": "sata",
+      "category": "physiological",
+      "subcategory": "physiological-adaptation",
+      "difficulty": 3,
+      "specialty": "peds",
+      "stem": "Which actions should the nurse expect? Select all that apply.",
+      "rationale": "Fluids first, insulin after the potassium is known not to be low, cardiac monitoring, and nothing by mouth while she is vomiting. She is not sent to run the halls.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Isotonic intravenous fluids first.",
+          "rationale": "She is dry. Fluids start the recovery and begin to lower the glucose."
+        },
+        {
+          "id": "b",
+          "text": "An intravenous regular insulin infusion after fluids, with frequent potassium checks.",
+          "rationale": "Insulin treats the ketoacidosis. Potassium is watched because it will drop."
+        },
+        {
+          "id": "c",
+          "text": "A hard run in the hallway so the glucose falls without insulin.",
+          "rationale": "She is volume depleted and acidotic. Exercise is unsafe."
+        },
+        {
+          "id": "d",
+          "text": "Nothing by mouth while she is vomiting, and cardiac monitoring.",
+          "rationale": "The stomach is not ready, and potassium shifts can change the rhythm."
+        },
+        {
+          "id": "e",
+          "text": "A large dose of insulin glargine as the only insulin, with no fluids.",
+          "rationale": "Long-acting insulin alone does not treat this emergency."
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "d"
+      ],
+      "step": "generate-solutions"
+    },
+    {
+      "id": "case-dkids-5",
+      "type": "ordered-response",
+      "category": "physiological",
+      "subcategory": "physiological-adaptation",
+      "difficulty": 4,
+      "specialty": "peds",
+      "stem": "An hour later the potassium is 3.0 mEq/L and the glucose is 250 mg/dL. The insulin infusion is still running. Place the actions in order.",
+      "rationale": "A potassium of 3.0 with insulin still running is the danger. The nurse tells the provider, holds or adjusts insulin as ordered, and replaces potassium. She does not speed the insulin.",
+      "options": [
+        {
+          "id": "tell",
+          "text": "Notify the provider of the potassium of 3.0 while insulin is still infusing.",
+          "rationale": "The level has fallen into a dangerous range. The provider adjusts the plan."
+        },
+        {
+          "id": "hold",
+          "text": "Hold or slow the insulin as the order now says, so potassium is not driven lower.",
+          "rationale": "More insulin will push potassium further into cells."
+        },
+        {
+          "id": "replace",
+          "text": "Give the ordered potassium replacement and keep the cardiac monitor on.",
+          "rationale": "Replacement follows the order. The heart is watched."
+        },
+        {
+          "id": "recheck",
+          "text": "Recheck potassium and glucose on the protocol schedule.",
+          "rationale": "Both numbers decide the next change. One check is not the end."
+        }
+      ],
+      "correct": [
+        "tell",
+        "hold",
+        "replace",
+        "recheck"
+      ],
+      "update": {
+        "note": "Later, after potassium replacement.",
+        "tabs": [
+          {
+            "id": "labs",
+            "title": "Labs",
+            "columns": [
+              "Test",
+              "Result"
+            ],
+            "rows": [
+              [
+                "Glucose",
+                "190 mg/dL"
+              ],
+              [
+                "Potassium",
+                "4.0 mEq/L"
+              ],
+              [
+                "Venous pH",
+                "7.34"
+              ],
+              [
+                "Urine ketones",
+                "Small"
+              ]
+            ]
+          },
+          {
+            "id": "history",
+            "title": "Now",
+            "body": "She is more awake, the deep breathing has eased, and she has not vomited again. The parents are asking what to watch at home."
+          }
+        ]
+      },
+      "step": "take-action"
+    },
+    {
+      "id": "case-dkids-6",
+      "type": "sata",
+      "category": "physiological",
+      "subcategory": "physiological-adaptation",
+      "difficulty": 2,
+      "specialty": "peds",
+      "stem": "Which findings show the ketoacidosis is improving? Select all that apply.",
+      "rationale": "A rising pH, falling ketones, a glucose that is coming down, and easier breathing are improvement. A plan to skip insulin at home is not.",
+      "options": [
+        {
+          "id": "a",
+          "text": "pH 7.34, up from 7.22, and ketones now small.",
+          "rationale": "The acid and the ketones are clearing."
+        },
+        {
+          "id": "b",
+          "text": "Potassium 4.0 mEq/L after replacement.",
+          "rationale": "The level that had fallen is back in a safer range."
+        },
+        {
+          "id": "c",
+          "text": "The parents plan to skip insulin whenever she is nauseated.",
+          "rationale": "Illness days need a sick-day plan, not skipped insulin. That plan would send her back."
+        },
+        {
+          "id": "d",
+          "text": "The deep breathing has eased and she is more awake.",
+          "rationale": "The compensation is no longer needed at the same intensity, and her brain is clearer."
+        },
+        {
+          "id": "e",
+          "text": "Glucose is still 430 and she is hard to wake.",
+          "rationale": "That would be the arrival picture, not recovery."
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "d"
+      ],
+      "step": "evaluate-outcomes"
+    }
+  ]
+}

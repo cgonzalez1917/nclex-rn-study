@@ -1,0 +1,1959 @@
+[
+  {
+    "id": "med-flumazenil",
+    "deck": "meds",
+    "title": "Flumazenil",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Benzodiazepine reversal agent."
+      },
+      {
+        "label": "Key use",
+        "text": "Reverses benzodiazepine sedation when a provider orders it."
+      },
+      {
+        "label": "Nursing care",
+        "text": "It can trigger seizures in people who depend on benzodiazepines or who mixed them with other drugs. Airway equipment stays ready. It is not given casually for every sleepy client."
+      }
+    ]
+  },
+  {
+    "id": "med-protamine",
+    "deck": "meds",
+    "title": "Protamine sulfate",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Heparin reversal agent."
+      },
+      {
+        "label": "Key use",
+        "text": "Reverses heparin when bleeding or overdose requires it."
+      },
+      {
+        "label": "Nursing care",
+        "text": "Give it slowly. It can cause hypotension and allergic reactions. Too much can itself interfere with clotting. It does not reverse every anticoagulant."
+      }
+    ]
+  },
+  {
+    "id": "med-phytonadione",
+    "deck": "meds",
+    "title": "Phytonadione",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Vitamin K."
+      },
+      {
+        "label": "Key use",
+        "text": "Reverses warfarin when the INR is high or bleeding requires it, and prevents bleeding in newborns."
+      },
+      {
+        "label": "Nursing care",
+        "text": "Intravenous doses are given slowly because reactions can occur. The INR does not fall in seconds. Newborns receive the ordered dose to prevent vitamin K deficiency bleeding."
+      }
+    ]
+  },
+  {
+    "id": "med-digoxin-fab",
+    "deck": "meds",
+    "title": "Digoxin immune fab",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Digoxin-binding antibody fragment."
+      },
+      {
+        "label": "Key use",
+        "text": "Treats serious digoxin toxicity with dangerous rhythms or very high levels."
+      },
+      {
+        "label": "Nursing care",
+        "text": "Potassium can fall after it is given. A digoxin level drawn afterward is hard to interpret because the assay may measure bound drug. The heart rhythm is watched."
+      }
+    ]
+  },
+  {
+    "id": "med-acetylcysteine",
+    "deck": "meds",
+    "title": "Acetylcysteine",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Acetaminophen antidote and a mucolytic."
+      },
+      {
+        "label": "Key use",
+        "text": "Limits liver injury after acetaminophen overdose, and thins mucus when inhaled."
+      },
+      {
+        "label": "Nursing care",
+        "text": "For overdose, the sooner it starts, the better. Timing follows poison-center or protocol guidance, not a single memorized hour. It smells like sulfur. The oral form is repeated on a schedule."
+      }
+    ]
+  },
+  {
+    "id": "med-glucagon",
+    "deck": "meds",
+    "title": "Glucagon",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Hormone that raises blood glucose."
+      },
+      {
+        "label": "Key use",
+        "text": "Treats severe hypoglycemia when the person cannot safely swallow."
+      },
+      {
+        "label": "Nursing care",
+        "text": "It uses liver glycogen, so it may fail if stores are gone. Vomiting is common, so the person is turned on the side. Give carbohydrate once swallowing is safe. It is not a daily insulin substitute."
+      }
+    ]
+  },
+  {
+    "id": "med-sps",
+    "deck": "meds",
+    "title": "Sodium polystyrene sulfonate",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Potassium-removing resin."
+      },
+      {
+        "label": "Key use",
+        "text": "Lowers potassium by exchanging sodium for potassium in the gut."
+      },
+      {
+        "label": "Nursing care",
+        "text": "It works slowly through the stool and does not protect the heart during ECG changes. Do not give it when the bowel is not moving. Sorbitol with it has been linked to bowel injury."
+      }
+    ]
+  },
+  {
+    "id": "med-leucovorin",
+    "deck": "meds",
+    "title": "Leucovorin",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Reduced folate, a rescue agent."
+      },
+      {
+        "label": "Key use",
+        "text": "Rescues normal cells after high-dose methotrexate and is used in some other drug plans."
+      },
+      {
+        "label": "Nursing care",
+        "text": "Give it on the exact schedule. It is not the same as prenatal folic acid, and it does not treat methotrexate toxicity if it is started too late for that protocol."
+      }
+    ]
+  },
+  {
+    "id": "med-propranolol",
+    "deck": "meds",
+    "title": "Propranolol",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Nonselective beta blocker."
+      },
+      {
+        "label": "Key use",
+        "text": "Used for high blood pressure, tremor, migraine prevention, and some rhythm problems."
+      },
+      {
+        "label": "Nursing care",
+        "text": "It can tighten airways. Question it in asthma. Check pulse and pressure. Do not stop it suddenly. It can hide a fast heartbeat during low blood sugar."
+      }
+    ]
+  },
+  {
+    "id": "med-diltiazem",
+    "deck": "meds",
+    "title": "Diltiazem",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Calcium channel blocker."
+      },
+      {
+        "label": "Key use",
+        "text": "Lowers blood pressure and slows the heart rate in some fast rhythms."
+      },
+      {
+        "label": "Nursing care",
+        "text": "Check pulse and pressure. It can worsen heart failure. Do not crush extended-release tablets. Have a plan if the rate or pressure falls too far."
+      }
+    ]
+  },
+  {
+    "id": "med-chlorthalidone",
+    "deck": "meds",
+    "title": "Chlorthalidone",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Thiazide-like diuretic."
+      },
+      {
+        "label": "Key use",
+        "text": "Treats high blood pressure."
+      },
+      {
+        "label": "Nursing care",
+        "text": "It can lower potassium and raise uric acid and glucose. Give it in the morning. Check pressure and electrolytes. Rise slowly."
+      }
+    ]
+  },
+  {
+    "id": "med-chlorothiazide",
+    "deck": "meds",
+    "title": "Chlorothiazide",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Thiazide diuretic."
+      },
+      {
+        "label": "Key use",
+        "text": "Treats high blood pressure and mild fluid retention."
+      },
+      {
+        "label": "Nursing care",
+        "text": "Watch potassium, glucose, and uric acid. Give doses early in the day so sleep is not broken by urination. It is not a strong drug for severe fluid overload."
+      }
+    ]
+  },
+  {
+    "id": "med-triamterene",
+    "deck": "meds",
+    "title": "Triamterene",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Potassium-sparing diuretic."
+      },
+      {
+        "label": "Key use",
+        "text": "Limits potassium loss, often combined with a thiazide."
+      },
+      {
+        "label": "Nursing care",
+        "text": "Watch for high potassium. Avoid extra potassium and salt substitutes unless ordered. It is not a powerful fluid-removal drug by itself."
+      }
+    ]
+  },
+  {
+    "id": "med-amiodarone",
+    "deck": "meds",
+    "title": "Amiodarone",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Antidysrhythmic."
+      },
+      {
+        "label": "Key use",
+        "text": "Treats serious ventricular and some atrial rhythm problems."
+      },
+      {
+        "label": "Nursing care",
+        "text": "It can injure lungs, thyroid, liver, and eyes, and it stays in the body a long time. Report cough or shortness of breath. It interacts with warfarin and digoxin. Avoid grapefruit."
+      }
+    ]
+  },
+  {
+    "id": "med-adenosine",
+    "deck": "meds",
+    "title": "Adenosine",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Antidysrhythmic for supervised use."
+      },
+      {
+        "label": "Key use",
+        "text": "Interrupts some regular narrow-complex fast rhythms."
+      },
+      {
+        "label": "Nursing care",
+        "text": "Give it as a rapid intravenous push with a rapid flush while the client is monitored. A brief pause in the rhythm can occur. It is not an intramuscular drug."
+      }
+    ]
+  },
+  {
+    "id": "med-dopamine",
+    "deck": "meds",
+    "title": "Dopamine",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Vasopressor and inotrope."
+      },
+      {
+        "label": "Key use",
+        "text": "Supports blood pressure and cardiac output in selected shock states."
+      },
+      {
+        "label": "Nursing care",
+        "text": "It is a vesicant. If it infiltrates, stop the infusion and leave the catheter so an antidote can be given if ordered. Effects change with the dose. The pump and the site are watched continuously."
+      }
+    ]
+  },
+  {
+    "id": "med-dobutamine",
+    "deck": "meds",
+    "title": "Dobutamine",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Inotrope used by infusion."
+      },
+      {
+        "label": "Key use",
+        "text": "Supports the heart's squeeze in some low-output states."
+      },
+      {
+        "label": "Nursing care",
+        "text": "It can cause a fast heart rate and chest pain. Blood pressure may rise or fall. It is an infusion, not a home tablet. The rhythm is monitored."
+      }
+    ]
+  },
+  {
+    "id": "med-tenecteplase",
+    "deck": "meds",
+    "title": "Tenecteplase",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Thrombolytic."
+      },
+      {
+        "label": "Key use",
+        "text": "Breaks down clot in selected heart attacks and some strokes, inside a strict time window."
+      },
+      {
+        "label": "Nursing care",
+        "text": "Bleeding, including in the brain, is the major risk. Recent surgery, active bleeding, and very high blood pressure are reasons to question it. The exact window follows the protocol, not one number for every situation."
+      }
+    ]
+  },
+  {
+    "id": "med-levalbuterol",
+    "deck": "meds",
+    "title": "Levalbuterol",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Short-acting beta agonist bronchodilator."
+      },
+      {
+        "label": "Key use",
+        "text": "Relieves acute bronchospasm."
+      },
+      {
+        "label": "Nursing care",
+        "text": "It is a rescue inhaler, related to albuterol. A fast heart rate and tremor can still occur. Increasing use means the asthma plan needs review."
+      }
+    ]
+  },
+  {
+    "id": "med-salmeterol",
+    "deck": "meds",
+    "title": "Salmeterol",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Long-acting beta agonist."
+      },
+      {
+        "label": "Key use",
+        "text": "Prevents bronchospasm when used with an inhaled corticosteroid in asthma."
+      },
+      {
+        "label": "Nursing care",
+        "text": "It is not a rescue inhaler and it is not used alone for asthma. Report worsening breathing. Rinse is not the main issue; the steroid partner is."
+      }
+    ]
+  },
+  {
+    "id": "med-formoterol",
+    "deck": "meds",
+    "title": "Formoterol",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Long-acting beta agonist."
+      },
+      {
+        "label": "Key use",
+        "text": "Prevents bronchospasm as part of a controller plan."
+      },
+      {
+        "label": "Nursing care",
+        "text": "Do not use it as the only asthma drug. A separate rescue inhaler is still needed unless the product is specifically the reliever the prescriber chose. Report more frequent symptoms."
+      }
+    ]
+  },
+  {
+    "id": "med-ipratropium",
+    "deck": "meds",
+    "title": "Ipratropium",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Inhaled anticholinergic."
+      },
+      {
+        "label": "Key use",
+        "text": "Opens airways in COPD and is often added in severe asthma attacks."
+      },
+      {
+        "label": "Nursing care",
+        "text": "It is not a substitute for a beta agonist in every sudden attack. Avoid getting the mist in the eyes. Dry mouth is common."
+      }
+    ]
+  },
+  {
+    "id": "med-theophylline",
+    "deck": "meds",
+    "title": "Theophylline",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Methylxanthine bronchodilator."
+      },
+      {
+        "label": "Key use",
+        "text": "Sometimes used for asthma or COPD when other drugs are not enough."
+      },
+      {
+        "label": "Nursing care",
+        "text": "The therapeutic window is narrow and the lab's range is the one to use. Nausea, a fast heart rate, and seizures suggest toxicity. Many drugs and caffeine change the level."
+      }
+    ]
+  },
+  {
+    "id": "med-montelukast",
+    "deck": "meds",
+    "title": "Montelukast",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Leukotriene modifier."
+      },
+      {
+        "label": "Key use",
+        "text": "Prevents asthma symptoms and treats allergic rhinitis."
+      },
+      {
+        "label": "Nursing care",
+        "text": "It is not a rescue inhaler. Report mood changes, agitation, or suicidal thoughts. It is taken on the schedule even when the person feels well."
+      }
+    ]
+  },
+  {
+    "id": "med-beclomethasone",
+    "deck": "meds",
+    "title": "Beclomethasone",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Inhaled corticosteroid."
+      },
+      {
+        "label": "Key use",
+        "text": "Controls airway inflammation in asthma."
+      },
+      {
+        "label": "Nursing care",
+        "text": "Rinse the mouth and spit after use to lower the chance of thrush. It is a controller, not a rescue drug. Do not stop it because a day feels good."
+      }
+    ]
+  },
+  {
+    "id": "med-budesonide-inh",
+    "deck": "meds",
+    "title": "Budesonide, inhaled",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Inhaled corticosteroid."
+      },
+      {
+        "label": "Key use",
+        "text": "Controls asthma and is used in some COPD plans."
+      },
+      {
+        "label": "Nursing care",
+        "text": "Rinse and spit after inhaling. It does not stop an attack that is happening now. Oral thrush and hoarseness are the local effects to watch."
+      }
+    ]
+  },
+  {
+    "id": "med-guaifenesin",
+    "deck": "meds",
+    "title": "Guaifenesin",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Expectorant."
+      },
+      {
+        "label": "Key use",
+        "text": "Loosens mucus in a cough so it can be cleared."
+      },
+      {
+        "label": "Nursing care",
+        "text": "Take it with water. It does not stop the cough reflex the way a suppressant does. It is not an antibiotic."
+      }
+    ]
+  },
+  {
+    "id": "med-dextromethorphan",
+    "deck": "meds",
+    "title": "Dextromethorphan",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Cough suppressant."
+      },
+      {
+        "label": "Key use",
+        "text": "Quiets a dry, nonproductive cough."
+      },
+      {
+        "label": "Nursing care",
+        "text": "Do not combine it with an MAOI. High doses are misused and can cause serotonin toxicity with other serotonergic drugs. It is not for a cough that is bringing up needed mucus in every case."
+      }
+    ]
+  },
+  {
+    "id": "med-benzonatate",
+    "deck": "meds",
+    "title": "Benzonatate",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Cough suppressant."
+      },
+      {
+        "label": "Key use",
+        "text": "Numbs stretch receptors to reduce cough."
+      },
+      {
+        "label": "Nursing care",
+        "text": "Swallow the capsules whole. Chewing them can numb the mouth and throat and choke the person. Keep them away from children. Even a few capsules can be dangerous to a child."
+      }
+    ]
+  },
+  {
+    "id": "med-diphenhydramine",
+    "deck": "meds",
+    "title": "Diphenhydramine",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "First-generation antihistamine."
+      },
+      {
+        "label": "Key use",
+        "text": "Treats allergic symptoms and is sometimes used for short-term sleep or acute dystonia."
+      },
+      {
+        "label": "Nursing care",
+        "text": "It causes sedation and anticholinergic effects: dry mouth, urinary retention, and confusion. It is a poor first choice for older adults. Do not mix it with other sedatives casually."
+      }
+    ]
+  },
+  {
+    "id": "med-loratadine",
+    "deck": "meds",
+    "title": "Loratadine",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Second-generation antihistamine."
+      },
+      {
+        "label": "Key use",
+        "text": "Relieves allergy symptoms with less sedation than diphenhydramine."
+      },
+      {
+        "label": "Nursing care",
+        "text": "It does not treat anaphylaxis. Swelling of the tongue or trouble breathing needs emergency care, not another antihistamine tablet at home."
+      }
+    ]
+  },
+  {
+    "id": "med-omeprazole",
+    "deck": "meds",
+    "title": "Omeprazole",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Proton pump inhibitor."
+      },
+      {
+        "label": "Key use",
+        "text": "Lowers stomach acid for ulcers, reflux, and some bleeding-prevention plans."
+      },
+      {
+        "label": "Nursing care",
+        "text": "Take it before a meal. Long-term use is linked with low magnesium, fractures, and higher infection risk including C. difficile. It is not an instant antacid."
+      }
+    ]
+  },
+  {
+    "id": "med-esomeprazole",
+    "deck": "meds",
+    "title": "Esomeprazole",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Proton pump inhibitor."
+      },
+      {
+        "label": "Key use",
+        "text": "Lowers stomach acid for reflux and ulcer healing."
+      },
+      {
+        "label": "Nursing care",
+        "text": "Take it before eating. Do not crush delayed-release pellets. Report black stools or persistent diarrhea. Long-term use has the same cautions as other drugs in this class."
+      }
+    ]
+  },
+  {
+    "id": "med-famotidine",
+    "deck": "meds",
+    "title": "Famotidine",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Histamine-2 blocker."
+      },
+      {
+        "label": "Key use",
+        "text": "Reduces stomach acid for reflux and ulcer symptoms."
+      },
+      {
+        "label": "Nursing care",
+        "text": "It works more slowly than an antacid and faster in onset thinking than people expect from a once-daily PPI. Kidney dosing may be lower. It does not replace emergency care for vomiting blood."
+      }
+    ]
+  },
+  {
+    "id": "med-aluminum-oh",
+    "deck": "meds",
+    "title": "Aluminum hydroxide",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Antacid and phosphate binder."
+      },
+      {
+        "label": "Key use",
+        "text": "Neutralizes acid and, in kidney disease, binds phosphate in the gut."
+      },
+      {
+        "label": "Nursing care",
+        "text": "It constipates. Separate it from other medicines by a couple of hours because it binds them. It is not a daily phosphate plan unless the kidney team ordered it."
+      }
+    ]
+  },
+  {
+    "id": "med-calcium-carb",
+    "deck": "meds",
+    "title": "Calcium carbonate",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Antacid and calcium supplement."
+      },
+      {
+        "label": "Key use",
+        "text": "Treats heartburn and supplies calcium."
+      },
+      {
+        "label": "Nursing care",
+        "text": "It constipates and can contribute to kidney stones. Separate it from iron, thyroid medicine, and some antibiotics. Chewable tablets need to be chewed."
+      }
+    ]
+  },
+  {
+    "id": "med-metoclopramide",
+    "deck": "meds",
+    "title": "Metoclopramide",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Prokinetic and antiemetic."
+      },
+      {
+        "label": "Key use",
+        "text": "Moves stomach contents forward and treats nausea, including some diabetic gastroparesis."
+      },
+      {
+        "label": "Nursing care",
+        "text": "It can cause uncontrolled movements, including tardive dyskinesia. Use is kept short when possible. Report twitching of the face or tongue. It is avoided when the bowel may be blocked."
+      }
+    ]
+  },
+  {
+    "id": "med-psyllium",
+    "deck": "meds",
+    "title": "Psyllium",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Bulk-forming fiber."
+      },
+      {
+        "label": "Key use",
+        "text": "Treats constipation and is sometimes used for loose stools by adding bulk."
+      },
+      {
+        "label": "Nursing care",
+        "text": "Mix it with a full glass of water and drink it promptly, or it can swell and obstruct. Separate it from other medicines. It is not a stimulant laxative."
+      }
+    ]
+  },
+  {
+    "id": "med-bisacodyl",
+    "deck": "meds",
+    "title": "Bisacodyl",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Stimulant laxative."
+      },
+      {
+        "label": "Key use",
+        "text": "Produces a bowel movement for short-term constipation."
+      },
+      {
+        "label": "Nursing care",
+        "text": "Do not crush enteric-coated tablets. Cramping is common. Daily long-term use can make the bowel depend on it. Hold it if there is severe abdominal pain of unknown cause."
+      }
+    ]
+  },
+  {
+    "id": "med-aspart",
+    "deck": "meds",
+    "title": "Insulin aspart",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Rapid-acting insulin."
+      },
+      {
+        "label": "Key use",
+        "text": "Covers meals and corrects high glucose."
+      },
+      {
+        "label": "Nursing care",
+        "text": "Give it with the meal, not long before, or hypoglycemia follows. It is clear. Do not mix it with insulin glargine. Know the person's hypoglycemia plan."
+      }
+    ]
+  },
+  {
+    "id": "med-detemir",
+    "deck": "meds",
+    "title": "Insulin detemir",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Long-acting insulin."
+      },
+      {
+        "label": "Key use",
+        "text": "Provides background insulin over many hours."
+      },
+      {
+        "label": "Nursing care",
+        "text": "It is usually given once or twice a day and is not mixed with other insulins. It does not cover a meal that is about to be eaten. Do not shake it into a foam."
+      }
+    ]
+  },
+  {
+    "id": "med-dexamethasone",
+    "deck": "meds",
+    "title": "Dexamethasone",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Corticosteroid."
+      },
+      {
+        "label": "Key use",
+        "text": "Reduces inflammation in many conditions, including some neurologic and chemotherapy plans."
+      },
+      {
+        "label": "Nursing care",
+        "text": "It raises glucose, can hide infection, and is not stopped abruptly after longer courses. Take it with food. Report black stools or mood changes."
+      }
+    ]
+  },
+  {
+    "id": "med-desmopressin",
+    "deck": "meds",
+    "title": "Desmopressin",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Synthetic antidiuretic hormone."
+      },
+      {
+        "label": "Key use",
+        "text": "Replaces antidiuretic hormone in diabetes insipidus and is used for some bleeding disorders and bedwetting."
+      },
+      {
+        "label": "Nursing care",
+        "text": "Watch sodium and fluid intake. Too much water causes low sodium and seizures. Limit evening fluids when it is used for bedwetting, as the plan directs."
+      }
+    ]
+  },
+  {
+    "id": "med-octreotide",
+    "deck": "meds",
+    "title": "Octreotide",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Somatostatin analogue."
+      },
+      {
+        "label": "Key use",
+        "text": "Lowers portal pressure in variceal bleeding and treats symptoms of some hormone-secreting tumors, including acromegaly."
+      },
+      {
+        "label": "Nursing care",
+        "text": "It can change blood glucose up or down. Abdominal cramping and gallstones occur. The heart rate can slow. For bleeding, it is an infusion ordered by the team, not a home remedy."
+      }
+    ]
+  },
+  {
+    "id": "med-risedronate",
+    "deck": "meds",
+    "title": "Risedronate",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Bisphosphonate."
+      },
+      {
+        "label": "Key use",
+        "text": "Treats and prevents osteoporosis."
+      },
+      {
+        "label": "Nursing care",
+        "text": "Take it in the morning with a full glass of water, on an empty stomach, and stay upright for at least 30 minutes. Do not lie down. Report jaw pain, thigh pain, or trouble swallowing."
+      }
+    ]
+  },
+  {
+    "id": "med-carbamazepine",
+    "deck": "meds",
+    "title": "Carbamazepine",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Antiseizure drug."
+      },
+      {
+        "label": "Key use",
+        "text": "Treats seizures and some nerve pain and mood conditions."
+      },
+      {
+        "label": "Nursing care",
+        "text": "Watch for rash, especially a serious skin reaction, and for low blood counts. The level on the report is the one to use. It interacts with many drugs and can make hormonal contraception less effective. Do not stop it suddenly."
+      }
+    ]
+  },
+  {
+    "id": "med-valproate",
+    "deck": "meds",
+    "title": "Valproic acid",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Antiseizure drug."
+      },
+      {
+        "label": "Key use",
+        "text": "Treats seizures and bipolar mania, and prevents some migraines."
+      },
+      {
+        "label": "Nursing care",
+        "text": "It is avoided in pregnancy because of neural tube and other fetal risks. Watch the liver, platelets, and ammonia if the person becomes confused. Do not crush every extended-release form."
+      }
+    ]
+  },
+  {
+    "id": "med-phenobarbital",
+    "deck": "meds",
+    "title": "Phenobarbital",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Barbiturate antiseizure drug."
+      },
+      {
+        "label": "Key use",
+        "text": "Treats seizures and is sometimes used for withdrawal protocols."
+      },
+      {
+        "label": "Nursing care",
+        "text": "It sedates and depresses breathing, especially with alcohol or opioids. Do not stop it suddenly. It induces liver enzymes and can lower the effect of many other drugs, including hormonal contraception."
+      }
+    ]
+  },
+  {
+    "id": "med-gabapentin",
+    "deck": "meds",
+    "title": "Gabapentin",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Antiseizure and nerve-pain drug."
+      },
+      {
+        "label": "Key use",
+        "text": "Treats nerve pain and some seizures."
+      },
+      {
+        "label": "Nursing care",
+        "text": "Dizziness and sedation are common. The dose is lower when kidneys are poor. Do not stop it suddenly. It is misused by some people, so quantities are watched."
+      }
+    ]
+  },
+  {
+    "id": "med-pregabalin",
+    "deck": "meds",
+    "title": "Pregabalin",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Nerve-pain and antiseizure drug."
+      },
+      {
+        "label": "Key use",
+        "text": "Treats nerve pain, fibromyalgia, and some seizures."
+      },
+      {
+        "label": "Nursing care",
+        "text": "Sedation, dizziness, and swelling occur. It is a controlled substance. The dose depends on kidney function. Do not stop it abruptly."
+      }
+    ]
+  },
+  {
+    "id": "med-diazepam",
+    "deck": "meds",
+    "title": "Diazepam",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Benzodiazepine."
+      },
+      {
+        "label": "Key use",
+        "text": "Treats anxiety, muscle spasm, and seizures, including status epilepticus by the ordered route."
+      },
+      {
+        "label": "Nursing care",
+        "text": "It depresses breathing, especially with opioids or alcohol. It lasts a long time and accumulates in older adults. Do not stop long-term use suddenly."
+      }
+    ]
+  },
+  {
+    "id": "med-midazolam",
+    "deck": "meds",
+    "title": "Midazolam",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Short-acting benzodiazepine."
+      },
+      {
+        "label": "Key use",
+        "text": "Sedates for procedures and treats some seizures."
+      },
+      {
+        "label": "Nursing care",
+        "text": "Airway equipment and monitoring are required. Flumazenil is not routine rescue, especially if the person uses benzodiazepines every day. Respiratory depression is the main risk."
+      }
+    ]
+  },
+  {
+    "id": "med-zolpidem",
+    "deck": "meds",
+    "title": "Zolpidem",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Sedative-hypnotic."
+      },
+      {
+        "label": "Key use",
+        "text": "Short-term treatment of insomnia."
+      },
+      {
+        "label": "Nursing care",
+        "text": "Take it when ready for a full night in bed. Complex sleep behaviors, such as walking or eating while not fully awake, can occur. It adds to other sedatives. Older adults are more sensitive."
+      }
+    ]
+  },
+  {
+    "id": "med-donepezil",
+    "deck": "meds",
+    "title": "Donepezil",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Cholinesterase inhibitor."
+      },
+      {
+        "label": "Key use",
+        "text": "Slows symptoms of Alzheimer disease. It does not cure it."
+      },
+      {
+        "label": "Nursing care",
+        "text": "Nausea, diarrhea, a slow heart rate, and fainting can occur. Give it at the time that limits side effects, often evening. It will not reverse advanced disease."
+      }
+    ]
+  },
+  {
+    "id": "med-memantine",
+    "deck": "meds",
+    "title": "Memantine",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "NMDA receptor antagonist."
+      },
+      {
+        "label": "Key use",
+        "text": "Treats moderate to severe Alzheimer symptoms."
+      },
+      {
+        "label": "Nursing care",
+        "text": "Dizziness and confusion can occur, which matters for fall risk. The dose is adjusted for kidney function. It does not cure dementia."
+      }
+    ]
+  },
+  {
+    "id": "med-amantadine",
+    "deck": "meds",
+    "title": "Amantadine",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Antiparkinson and antiviral drug."
+      },
+      {
+        "label": "Key use",
+        "text": "Helps mild Parkinson symptoms and drug-induced movement symptoms."
+      },
+      {
+        "label": "Nursing care",
+        "text": "Livedo, ankle swelling, and confusion can occur. Do not stop it suddenly. It is cleared by the kidneys, so the dose may be lower when kidneys are poor."
+      }
+    ]
+  },
+  {
+    "id": "med-apomorphine",
+    "deck": "meds",
+    "title": "Apomorphine",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Dopamine agonist."
+      },
+      {
+        "label": "Key use",
+        "text": "Treats sudden off episodes in advanced Parkinson disease."
+      },
+      {
+        "label": "Nursing care",
+        "text": "It causes severe nausea. Do not give it with ondansetron. That combination can cause a dangerous drop in blood pressure. The test dose is monitored."
+      }
+    ]
+  },
+  {
+    "id": "med-risperidone",
+    "deck": "meds",
+    "title": "Risperidone",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Atypical antipsychotic."
+      },
+      {
+        "label": "Key use",
+        "text": "Treats schizophrenia, bipolar mania, and some irritability symptoms."
+      },
+      {
+        "label": "Nursing care",
+        "text": "Watch for movement disorders, weight gain, high glucose, and a slow rise in prolactin. In older adults with dementia, antipsychotics raise the risk of death and are not routine. Report fever with rigid muscles."
+      }
+    ]
+  },
+  {
+    "id": "med-aripiprazole",
+    "deck": "meds",
+    "title": "Aripiprazole",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Atypical antipsychotic."
+      },
+      {
+        "label": "Key use",
+        "text": "Treats schizophrenia, bipolar disorder, and is added in some depression plans."
+      },
+      {
+        "label": "Nursing care",
+        "text": "Restlessness is common. It is less likely to raise prolactin than some others, but movement symptoms and impulse-control problems can occur. Do not stop it abruptly."
+      }
+    ]
+  },
+  {
+    "id": "med-clozapine",
+    "deck": "meds",
+    "title": "Clozapine",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Atypical antipsychotic."
+      },
+      {
+        "label": "Key use",
+        "text": "Treats schizophrenia that has not responded to other drugs."
+      },
+      {
+        "label": "Nursing care",
+        "text": "It can drop neutrophils to dangerous levels. Fever or a sore throat means hold the drug and check the blood count. It also causes constipation, seizures, and heavy salivation. The monitoring schedule is mandatory."
+      }
+    ]
+  },
+  {
+    "id": "med-fluoxetine",
+    "deck": "meds",
+    "title": "Fluoxetine",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "SSRI antidepressant."
+      },
+      {
+        "label": "Key use",
+        "text": "Treats depression, some anxiety disorders, and bulimia."
+      },
+      {
+        "label": "Nursing care",
+        "text": "It takes weeks to help mood. Watch for suicidal thoughts early in treatment, especially in young people. Do not combine it with an MAOI. It stays in the body a long time."
+      }
+    ]
+  },
+  {
+    "id": "med-amitriptyline",
+    "deck": "meds",
+    "title": "Amitriptyline",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Tricyclic antidepressant."
+      },
+      {
+        "label": "Key use",
+        "text": "Treats depression and some nerve pain and migraine prevention."
+      },
+      {
+        "label": "Nursing care",
+        "text": "Sedation, dry mouth, constipation, and urinary retention are common. Overdose affects the heart rhythm. It is dangerous in overdose and is used cautiously in older adults and people with heart disease."
+      }
+    ]
+  },
+  {
+    "id": "med-hydroxyzine",
+    "deck": "meds",
+    "title": "Hydroxyzine",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Antihistamine with sedating effects."
+      },
+      {
+        "label": "Key use",
+        "text": "Treats itching and short-term anxiety."
+      },
+      {
+        "label": "Nursing care",
+        "text": "It sedates and can prolong the QT interval. Do not mix it freely with other sedatives. It is not a treatment for ongoing major depression."
+      }
+    ]
+  },
+  {
+    "id": "med-methylphenidate",
+    "deck": "meds",
+    "title": "Methylphenidate",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Stimulant."
+      },
+      {
+        "label": "Key use",
+        "text": "Treats ADHD."
+      },
+      {
+        "label": "Nursing care",
+        "text": "Give it early in the day so sleep is preserved. It can lower appetite and slow growth, so height and weight are followed. It raises pulse and pressure. It is a controlled substance."
+      }
+    ]
+  },
+  {
+    "id": "med-varenicline",
+    "deck": "meds",
+    "title": "Varenicline",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Partial nicotine agonist."
+      },
+      {
+        "label": "Key use",
+        "text": "Helps adults stop smoking."
+      },
+      {
+        "label": "Nursing care",
+        "text": "Nausea is common. Take it with food and water. Report new depression, agitation, or suicidal thoughts. It is not combined casually with nicotine replacement unless the prescriber planned that."
+      }
+    ]
+  },
+  {
+    "id": "med-amoxicillin",
+    "deck": "meds",
+    "title": "Amoxicillin",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Aminopenicillin antibiotic."
+      },
+      {
+        "label": "Key use",
+        "text": "Treats many ear, sinus, throat, and some other infections."
+      },
+      {
+        "label": "Nursing care",
+        "text": "Ask about penicillin allergy. A rash is not always anaphylaxis, but breathing trouble or swelling is an emergency. Finish the course unless the prescriber stops it. Diarrhea can be the drug or, if severe, C. difficile."
+      }
+    ]
+  },
+  {
+    "id": "med-pip-tazo",
+    "deck": "meds",
+    "title": "Piperacillin-tazobactam",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Extended-spectrum penicillin with a beta-lactamase inhibitor."
+      },
+      {
+        "label": "Key use",
+        "text": "Treats serious hospital infections, including many abdominal and pneumonia infections."
+      },
+      {
+        "label": "Nursing care",
+        "text": "Ask about penicillin allergy. Watch for rash and diarrhea. Kidney function affects the dose. It is an intravenous drug, not a home capsule."
+      }
+    ]
+  },
+  {
+    "id": "med-cefazolin",
+    "deck": "meds",
+    "title": "Cefazolin",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "First-generation cephalosporin."
+      },
+      {
+        "label": "Key use",
+        "text": "Prevents surgical infection and treats some skin and bone infections."
+      },
+      {
+        "label": "Nursing care",
+        "text": "A history of anaphylaxis to penicillin is a reason to question a cephalosporin and tell the provider. Give the preoperative dose on the timing the protocol sets, usually within an hour before incision."
+      }
+    ]
+  },
+  {
+    "id": "med-doxycycline",
+    "deck": "meds",
+    "title": "Doxycycline",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Tetracycline antibiotic."
+      },
+      {
+        "label": "Key use",
+        "text": "Treats many infections, including some tick-borne illnesses and acne."
+      },
+      {
+        "label": "Nursing care",
+        "text": "Separate it from dairy, antacids, and iron. It increases sun sensitivity. Sit up with a full glass of water so it does not ulcerate the esophagus. Pregnancy use is a prescriber decision and is often avoided."
+      }
+    ]
+  },
+  {
+    "id": "med-ciprofloxacin",
+    "deck": "meds",
+    "title": "Ciprofloxacin",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Fluoroquinolone antibiotic."
+      },
+      {
+        "label": "Key use",
+        "text": "Treats selected serious infections, including some urinary and gastrointestinal infections."
+      },
+      {
+        "label": "Nursing care",
+        "text": "Report tendon pain and stop bearing weight until the provider is told. It can affect the heart rhythm and the nervous system. Separate it from antacids, iron, and dairy. It is avoided in some populations when safer drugs exist."
+      }
+    ]
+  },
+  {
+    "id": "med-azithromycin",
+    "deck": "meds",
+    "title": "Azithromycin",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Macrolide antibiotic."
+      },
+      {
+        "label": "Key use",
+        "text": "Treats respiratory and some sexually transmitted infections."
+      },
+      {
+        "label": "Nursing care",
+        "text": "It can prolong the QT interval. Report palpitations or fainting. A short course is still a full course. It interacts with fewer drugs than erythromycin, but warfarin may still need an INR check."
+      }
+    ]
+  },
+  {
+    "id": "med-metronidazole",
+    "deck": "meds",
+    "title": "Metronidazole",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Nitroimidazole antibiotic and antiprotozoal."
+      },
+      {
+        "label": "Key use",
+        "text": "Treats anaerobic and some parasitic infections, including bacterial vaginosis and C. difficile in selected plans."
+      },
+      {
+        "label": "Nursing care",
+        "text": "Avoid alcohol during treatment and for the interval on the label afterward, often a couple of days. A metallic taste and dark urine can occur. Report numbness in the hands or feet on longer courses."
+      }
+    ]
+  },
+  {
+    "id": "med-nitrofurantoin",
+    "deck": "meds",
+    "title": "Nitrofurantoin",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Urinary antibiotic."
+      },
+      {
+        "label": "Key use",
+        "text": "Treats uncomplicated lower urinary tract infections."
+      },
+      {
+        "label": "Nursing care",
+        "text": "Take it with food. It can turn urine brown. It does not work well when the kidneys are poor, and it is not the drug for a kidney infection with fever and flank pain. Report cough or numbness on long courses. It is avoided near term in pregnancy."
+      }
+    ]
+  },
+  {
+    "id": "med-isoniazid",
+    "deck": "meds",
+    "title": "Isoniazid",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Antitubercular drug."
+      },
+      {
+        "label": "Key use",
+        "text": "Treats and prevents tuberculosis."
+      },
+      {
+        "label": "Nursing care",
+        "text": "Avoid alcohol. Report numbness, tingling, yellow skin, or dark urine. Pyridoxine is often given to prevent nerve injury. Do not stop the course early."
+      }
+    ]
+  },
+  {
+    "id": "med-rifampin",
+    "deck": "meds",
+    "title": "Rifampin",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Antitubercular drug."
+      },
+      {
+        "label": "Key use",
+        "text": "Treats tuberculosis and some other infections, in combination."
+      },
+      {
+        "label": "Nursing care",
+        "text": "Body fluids turn orange and can stain contacts. It makes hormonal contraception less reliable, so a backup method is needed. Report signs of liver injury. Do not stop it early."
+      }
+    ]
+  },
+  {
+    "id": "med-ethambutol",
+    "deck": "meds",
+    "title": "Ethambutol",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Antitubercular drug."
+      },
+      {
+        "label": "Key use",
+        "text": "Treats tuberculosis in combination with other drugs."
+      },
+      {
+        "label": "Nursing care",
+        "text": "The key risk is optic nerve injury. Report blurred vision, loss of red-green color, or eye pain. Vision is checked during treatment. It is not a solo drug for active tuberculosis."
+      }
+    ]
+  },
+  {
+    "id": "med-pyrazinamide",
+    "deck": "meds",
+    "title": "Pyrazinamide",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Antitubercular drug."
+      },
+      {
+        "label": "Key use",
+        "text": "Treats active tuberculosis in combination."
+      },
+      {
+        "label": "Nursing care",
+        "text": "It can injure the liver and raise uric acid, causing gout. Report yellow skin or severe joint pain. It is part of a combination, not a drug to stop on one's own."
+      }
+    ]
+  },
+  {
+    "id": "med-fluconazole",
+    "deck": "meds",
+    "title": "Fluconazole",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Azole antifungal."
+      },
+      {
+        "label": "Key use",
+        "text": "Treats yeast infections and some serious fungal infections."
+      },
+      {
+        "label": "Nursing care",
+        "text": "It interacts with many drugs, including warfarin, and can affect the liver and the QT interval. A single dose for vaginal yeast is different from a long course. Report a rash."
+      }
+    ]
+  },
+  {
+    "id": "med-nystatin",
+    "deck": "meds",
+    "title": "Nystatin",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Topical and oral antifungal."
+      },
+      {
+        "label": "Key use",
+        "text": "Treats candida on the skin, in the mouth, or in the gut lining."
+      },
+      {
+        "label": "Nursing care",
+        "text": "Swish and swallow, or swish and spit, exactly as ordered for thrush. It is not absorbed as a systemic antifungal. Keep using it for the full local course."
+      }
+    ]
+  },
+  {
+    "id": "med-acyclovir",
+    "deck": "meds",
+    "title": "Acyclovir",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Antiviral."
+      },
+      {
+        "label": "Key use",
+        "text": "Treats herpes simplex and varicella-zoster infections."
+      },
+      {
+        "label": "Nursing care",
+        "text": "Drink fluids, especially with intravenous doses, to protect the kidneys. Start it as early as the order allows. It does not cure the virus. The dose is lower when kidneys are poor."
+      }
+    ]
+  },
+  {
+    "id": "med-oseltamivir",
+    "deck": "meds",
+    "title": "Oseltamivir",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Neuraminidase inhibitor."
+      },
+      {
+        "label": "Key use",
+        "text": "Treats and sometimes prevents influenza."
+      },
+      {
+        "label": "Nursing care",
+        "text": "It works best when started early, often within 48 hours of symptoms, but hospitalized or high-risk clients may still receive it later under a plan. Nausea is common. Take it with food. It is not an antibiotic."
+      }
+    ]
+  },
+  {
+    "id": "med-methylergonovine",
+    "deck": "meds",
+    "title": "Methylergonovine",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Ergot uterotonic."
+      },
+      {
+        "label": "Key use",
+        "text": "Contracts the uterus after birth to treat hemorrhage."
+      },
+      {
+        "label": "Nursing care",
+        "text": "It raises blood pressure. Do not give it when the pressure is already high. Check the pressure before the dose. It is not used to start labor."
+      }
+    ]
+  },
+  {
+    "id": "med-terbutaline",
+    "deck": "meds",
+    "title": "Terbutaline",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Beta agonist."
+      },
+      {
+        "label": "Key use",
+        "text": "Sometimes used briefly to relax the uterus."
+      },
+      {
+        "label": "Nursing care",
+        "text": "It causes a fast heart rate and can cause pulmonary edema and chest pain. Hold it for the pulse or symptoms named in the order. It is not a long-term preterm-labor drug."
+      }
+    ]
+  },
+  {
+    "id": "med-nifedipine",
+    "deck": "meds",
+    "title": "Nifedipine",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Calcium channel blocker."
+      },
+      {
+        "label": "Key use",
+        "text": "Lowers blood pressure and is sometimes used to slow preterm contractions."
+      },
+      {
+        "label": "Nursing care",
+        "text": "Watch for a drop in blood pressure and for headache. Immediate-release capsules are not bitten or chewed. Use caution if magnesium sulfate is also infusing, because the pressure can fall further."
+      }
+    ]
+  },
+  {
+    "id": "med-indomethacin",
+    "deck": "meds",
+    "title": "Indomethacin",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Nonsteroidal anti-inflammatory drug."
+      },
+      {
+        "label": "Key use",
+        "text": "Treats inflammatory pain and is sometimes used briefly as a tocolytic."
+      },
+      {
+        "label": "Nursing care",
+        "text": "It can close the fetal ductus and reduce amniotic fluid, so it is not used late in pregnancy for tocolysis. It also irritates the stomach and affects kidneys and platelets. Give it with food."
+      }
+    ]
+  },
+  {
+    "id": "med-rhogam",
+    "deck": "meds",
+    "title": "Rho(D) immune globulin",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Immune globulin."
+      },
+      {
+        "label": "Key use",
+        "text": "Prevents an Rh-negative person from forming antibodies after exposure to Rh-positive blood."
+      },
+      {
+        "label": "Nursing care",
+        "text": "It is given around 28 weeks and again after birth if the baby is Rh-positive, and after bleeding or certain procedures. The usual window after birth is within 72 hours. It is not a treatment for someone who is already sensitized."
+      }
+    ]
+  },
+  {
+    "id": "med-epoetin",
+    "deck": "meds",
+    "title": "Epoetin alfa",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Erythropoiesis-stimulating agent."
+      },
+      {
+        "label": "Key use",
+        "text": "Treats anemia from chronic kidney disease or some chemotherapy."
+      },
+      {
+        "label": "Nursing care",
+        "text": "It raises blood pressure and clot risk. The hemoglobin goal is not 'as high as possible.' Do not shake the vial. Report chest pain, sudden shortness of breath, or a severe headache."
+      }
+    ]
+  },
+  {
+    "id": "med-methotrexate",
+    "deck": "meds",
+    "title": "Methotrexate",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Antimetabolite and immunosuppressant."
+      },
+      {
+        "label": "Key use",
+        "text": "Treats some cancers, rheumatoid arthritis, and ectopic pregnancy in selected plans."
+      },
+      {
+        "label": "Nursing care",
+        "text": "It is teratogenic. Use effective contraception as directed. Infection, mouth sores, and liver injury are risks. High-dose plans use leucovorin rescue on a strict clock. Avoid alcohol."
+      }
+    ]
+  },
+  {
+    "id": "med-cyclosporine",
+    "deck": "meds",
+    "title": "Cyclosporine",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Calcineurin inhibitor."
+      },
+      {
+        "label": "Key use",
+        "text": "Prevents organ-transplant rejection and treats some autoimmune disease."
+      },
+      {
+        "label": "Nursing care",
+        "text": "It injures kidneys and raises blood pressure. Levels are drawn. Avoid grapefruit. Infection risk is high. Do not switch brands without the transplant team."
+      }
+    ]
+  },
+  {
+    "id": "med-ferrous",
+    "deck": "meds",
+    "title": "Ferrous sulfate",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Oral iron."
+      },
+      {
+        "label": "Key use",
+        "text": "Treats iron deficiency."
+      },
+      {
+        "label": "Nursing care",
+        "text": "Take it apart from calcium, antacids, and tea if possible. Vitamin C helps absorption. It darkens stools and constipates. Keep it away from children. Accidental overdose in a child is an emergency."
+      }
+    ]
+  },
+  {
+    "id": "med-folic",
+    "deck": "meds",
+    "title": "Folic acid",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "B vitamin."
+      },
+      {
+        "label": "Key use",
+        "text": "Prevents neural tube defects and treats folate deficiency."
+      },
+      {
+        "label": "Nursing care",
+        "text": "People who could become pregnant are usually taught 400 micrograms daily before conception, unless a higher dose was prescribed after a prior neural tube defect. It does not replace vitamin B12 in pernicious anemia."
+      }
+    ]
+  },
+  {
+    "id": "med-phenazopyridine",
+    "deck": "meds",
+    "title": "Phenazopyridine",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Urinary analgesic."
+      },
+      {
+        "label": "Key use",
+        "text": "Relieves burning with a urinary tract infection."
+      },
+      {
+        "label": "Nursing care",
+        "text": "It turns urine orange and can stain contacts and clothes. It is not an antibiotic and does not cure the infection. Use is short. It is avoided when kidneys are poor."
+      }
+    ]
+  },
+  {
+    "id": "med-sildenafil",
+    "deck": "meds",
+    "title": "Sildenafil",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Phosphodiesterase-5 inhibitor."
+      },
+      {
+        "label": "Key use",
+        "text": "Treats erectile dysfunction and, at different doses, some pulmonary hypertension."
+      },
+      {
+        "label": "Nursing care",
+        "text": "Do not combine it with nitrates. The combination can drop the blood pressure severely. Seek help for an erection that will not go down, sudden vision loss, or hearing loss."
+      }
+    ]
+  },
+  {
+    "id": "med-dutasteride",
+    "deck": "meds",
+    "title": "Dutasteride",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "5-alpha-reductase inhibitor."
+      },
+      {
+        "label": "Key use",
+        "text": "Shrinks the prostate in benign prostatic hyperplasia."
+      },
+      {
+        "label": "Nursing care",
+        "text": "It takes months to help. Pregnant people should not handle leaking capsules because the drug can affect a male fetus. It lowers PSA, so the lab result is interpreted with that in mind."
+      }
+    ]
+  },
+  {
+    "id": "med-tramadol",
+    "deck": "meds",
+    "title": "Tramadol",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Opioid-like analgesic."
+      },
+      {
+        "label": "Key use",
+        "text": "Treats moderate pain."
+      },
+      {
+        "label": "Nursing care",
+        "text": "It can cause seizures and serotonin syndrome, especially with antidepressants. It still depresses breathing and is misused. The dose is lower in older adults and when kidneys or liver are poor."
+      }
+    ]
+  },
+  {
+    "id": "med-stjohns",
+    "deck": "meds",
+    "title": "St. John's wort",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Herbal product."
+      },
+      {
+        "label": "Key use",
+        "text": "Sometimes taken for low mood. It is not a prescribed antidepressant."
+      },
+      {
+        "label": "Nursing care",
+        "text": "It induces liver enzymes and can make many drugs fail, including hormonal contraception, transplant drugs, and warfarin. Combined with an SSRI it can contribute to serotonin syndrome. Tell every prescriber it is being used."
+      }
+    ]
+  },
+  {
+    "id": "med-garlic",
+    "deck": "meds",
+    "title": "Garlic supplement",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Herbal product."
+      },
+      {
+        "label": "Key use",
+        "text": "Sometimes taken for cholesterol or blood pressure. Food amounts are different from concentrated pills."
+      },
+      {
+        "label": "Nursing care",
+        "text": "Concentrated garlic can increase bleeding, especially with warfarin, aspirin, or before surgery. Tell the surgeon and the prescriber. It is not a substitute for a prescribed statin."
+      }
+    ]
+  },
+  {
+    "id": "med-ginkgo",
+    "deck": "meds",
+    "title": "Ginkgo biloba",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Herbal product."
+      },
+      {
+        "label": "Key use",
+        "text": "Sometimes taken for memory. Evidence for that use is weak."
+      },
+      {
+        "label": "Nursing care",
+        "text": "It can increase bleeding with anticoagulants and antiplatelet drugs. Stop it before surgery as the surgeon directs. It is not a treatment for Alzheimer disease."
+      }
+    ]
+  },
+  {
+    "id": "med-echinacea",
+    "deck": "meds",
+    "title": "Echinacea",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Herbal product."
+      },
+      {
+        "label": "Key use",
+        "text": "Sometimes taken to shorten a cold."
+      },
+      {
+        "label": "Nursing care",
+        "text": "People with ragweed or daisy allergy can react to it. It is not a substitute for antibiotics when a bacterial infection is serious. Long-term immune effects are a reason transplant clients should ask before using it."
+      }
+    ]
+  },
+  {
+    "id": "med-ginger",
+    "deck": "meds",
+    "title": "Ginger",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Herbal product."
+      },
+      {
+        "label": "Key use",
+        "text": "Sometimes used for nausea, including in pregnancy in food-like amounts."
+      },
+      {
+        "label": "Nursing care",
+        "text": "Concentrated ginger can add to bleeding risk with anticoagulants. Large supplemental doses in pregnancy should be discussed with the prenatal provider. It does not treat hyperemesis by itself."
+      }
+    ]
+  },
+  {
+    "id": "med-blackcohosh",
+    "deck": "meds",
+    "title": "Black cohosh",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Herbal product."
+      },
+      {
+        "label": "Key use",
+        "text": "Sometimes taken for menopausal hot flashes."
+      },
+      {
+        "label": "Nursing care",
+        "text": "Liver injury has been reported. It is not a safe assumption in pregnancy or in someone with breast cancer history. Report yellow skin or dark urine. It does not replace evaluation of postmenopausal bleeding."
+      }
+    ]
+  },
+  {
+    "id": "med-kava",
+    "deck": "meds",
+    "title": "Kava",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Herbal product."
+      },
+      {
+        "label": "Key use",
+        "text": "Sometimes taken for anxiety."
+      },
+      {
+        "label": "Nursing care",
+        "text": "It can injure the liver and adds to other sedatives. It is a poor choice with alcohol, benzodiazepines, or liver disease. Report yellow skin."
+      }
+    ]
+  },
+  {
+    "id": "med-sawpalmetto",
+    "deck": "meds",
+    "title": "Saw palmetto",
+    "lines": [
+      {
+        "label": "Class",
+        "text": "Herbal product."
+      },
+      {
+        "label": "Key use",
+        "text": "Sometimes taken for urinary symptoms from an enlarged prostate."
+      },
+      {
+        "label": "Nursing care",
+        "text": "It can increase bleeding risk around surgery. It does not replace an evaluation for prostate cancer. Urinary retention, fever, or blood in the urine still needs a provider."
+      }
+    ]
+  }
+]

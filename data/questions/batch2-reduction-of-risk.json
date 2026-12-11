@@ -1,0 +1,1109 @@
+[
+  {
+    "id": "b2-risk-01",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "reduction-of-risk",
+    "difficulty": 3,
+    "specialty": "med-surg",
+    "stem": "A client is scheduled for a CT scan with intravenous iodinated contrast. Which action is the priority before the scan?",
+    "rationale": "A prior reaction to contrast and the client's kidney function are the safety checks. Metformin is held around iodinated contrast according to the plan because of the risk of lactic acidosis if the kidneys are injured. A shellfish allergy is not, by itself, the same thing as a contrast allergy.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cancel the scan because the client dislikes the taste of shellfish.",
+        "rationale": "A food dislike is not a contrast allergy. A real prior reaction to contrast is the history that matters."
+      },
+      {
+        "id": "b",
+        "text": "Ask about a prior contrast reaction, check kidney function, and follow the plan for holding metformin.",
+        "rationale": "Reaction history and kidneys are the risks. Metformin timing follows the facility plan, often holding it around the scan."
+      },
+      {
+        "id": "c",
+        "text": "Give an extra dose of metformin with the contrast so the blood sugar stays low.",
+        "rationale": "Metformin is not given to 'cover' contrast. The concern is lactic acidosis if kidney function falls."
+      },
+      {
+        "id": "d",
+        "text": "Tell the client that contrast never affects the kidneys, so no blood test is needed.",
+        "rationale": "Iodinated contrast can injure kidneys, especially when function is already low. The lab is part of the check."
+      }
+    ],
+    "correct": "b"
+  },
+  {
+    "id": "b2-risk-02",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "reduction-of-risk",
+    "difficulty": 2,
+    "specialty": "med-surg",
+    "stem": "A client with kidney disease has been taking large amounts of a magnesium laxative. Which finding fits hypermagnesemia?",
+    "rationale": "High magnesium slows reflexes and muscles, lowers blood pressure, and can slow breathing. Hyperactive reflexes fit low magnesium or low calcium, not high magnesium.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Weakness, flushed skin, blood pressure 88/54, and reflexes that are hard to obtain.",
+        "rationale": "Magnesium excess relaxes muscle and drops the pressure. Loss of reflexes is a warning."
+      },
+      {
+        "id": "b",
+        "text": "Tetany, a positive Chvostek sign, and hyperactive reflexes.",
+        "rationale": "Those findings fit low calcium or low magnesium, the opposite problem."
+      },
+      {
+        "id": "c",
+        "text": "A fine tremor, anxiety, and reflexes that are brisk.",
+        "rationale": "Brisk reflexes are not the picture of magnesium excess."
+      },
+      {
+        "id": "d",
+        "text": "Hunger, sweating, and a glucose of 52 mg/dL.",
+        "rationale": "That is low blood sugar, not a magnesium level."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b2-risk-03",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "reduction-of-risk",
+    "difficulty": 3,
+    "specialty": "med-surg",
+    "stem": "A client with a calcium of 13.2 mg/dL is lethargic and making little urine. Which order should the nurse expect to carry out first?",
+    "rationale": "High calcium is treated first with isotonic intravenous fluids if the client can tolerate volume, to restore filtration and help the kidneys excrete calcium. More calcium, a thiazide, or strict bed rest would work against that. Other drugs, such as a bisphosphonate or calcitonin, are provider decisions after fluids are addressed.",
+    "options": [
+      {
+        "id": "a",
+        "text": "A large oral calcium supplement with each meal.",
+        "rationale": "Adding calcium raises the level further."
+      },
+      {
+        "id": "b",
+        "text": "Strict bed rest so the bones do not release more calcium, with no fluids.",
+        "rationale": "Immobility can worsen high calcium. Fluids are the first move when the heart and lungs can handle them."
+      },
+      {
+        "id": "c",
+        "text": "Isotonic intravenous fluids, unless fluid overload makes that unsafe.",
+        "rationale": "Fluids dilute the calcium and increase urinary excretion. The nurse still watches for overload."
+      },
+      {
+        "id": "d",
+        "text": "A thiazide diuretic as the only treatment, because thiazides lower calcium.",
+        "rationale": "Thiazides tend to raise calcium, not lower it. They are not the treatment."
+      }
+    ],
+    "correct": "c"
+  },
+  {
+    "id": "b2-risk-04",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "reduction-of-risk",
+    "difficulty": 5,
+    "specialty": "med-surg",
+    "stem": "A client's potassium is 6.8 mEq/L with peaked T waves, and the only written order is sodium polystyrene sulfonate. What should the nurse do about that plan?",
+    "rationale": "Sodium polystyrene sulfonate exchanges sodium for potassium in the gut and removes potassium slowly in the stool. It does not protect the heart now. Peaked T waves need the provider's emergency plan, which usually includes intravenous calcium for the heart and a shift of potassium into cells. The resin is not the only treatment, and it is dangerous if the bowel is not moving.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Give only the resin and recheck the ECG in 6 hours.",
+        "rationale": "Six hours is too long when the ECG is already changing. The resin works slowly."
+      },
+      {
+        "id": "b",
+        "text": "Tell the client the resin will stop the peaked T waves within a minute.",
+        "rationale": "The resin does not act in a minute and does not stabilize the cardiac membrane."
+      },
+      {
+        "id": "c",
+        "text": "Give the resin as a retention enema even though the client has an ileus and severe abdominal pain.",
+        "rationale": "A nonworking bowel plus this resin risks bowel injury. Ileus is a reason not to give it."
+      },
+      {
+        "id": "d",
+        "text": "Tell the provider that the ECG changes need immediate treatment and that the resin alone is not enough.",
+        "rationale": "Cardiac protection and a shift of potassium are the emergency. The resin may be part of a later plan if the bowel is safe."
+      }
+    ],
+    "correct": "d"
+  },
+  {
+    "id": "b2-risk-05",
+    "type": "sata",
+    "category": "physiological",
+    "subcategory": "reduction-of-risk",
+    "difficulty": 2,
+    "specialty": "critical-care",
+    "stem": "Which conditions make third-spacing of fluid likely? Select all that apply.",
+    "rationale": "Third-spacing is fluid leaving the vessels and sitting where it does not perfuse. Burns, pancreatitis, sepsis, and major trauma do this. The client can look swollen and still have a low blood pressure. A simple ankle sprain does not.",
+    "options": [
+      {
+        "id": "a",
+        "text": "A large burn.",
+        "rationale": "Burned tissue pulls fluid out of the vessels in the first day."
+      },
+      {
+        "id": "b",
+        "text": "Acute pancreatitis.",
+        "rationale": "Inflamed tissue and low albumin let fluid leave the vessels and fill the abdomen."
+      },
+      {
+        "id": "c",
+        "text": "A mild ankle sprain with no other injury.",
+        "rationale": "A local sprain is not systemic third-spacing."
+      },
+      {
+        "id": "d",
+        "text": "Sepsis with a low blood pressure and generalized swelling.",
+        "rationale": "Leaky vessels in sepsis drop the pressure even while the tissues look full."
+      },
+      {
+        "id": "e",
+        "text": "A request for a larger meal tray.",
+        "rationale": "Appetite is not a cause of third-spacing."
+      }
+    ],
+    "correct": [
+      "a",
+      "b",
+      "d"
+    ]
+  },
+  {
+    "id": "b2-risk-06",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "reduction-of-risk",
+    "difficulty": 4,
+    "specialty": "med-surg",
+    "stem": "A client with Guillain-Barré syndrome has shallow breathing. pH is 7.28, PaCO2 is 58 mm Hg, and bicarbonate is 25 mEq/L. How should the nurse interpret the gas?",
+    "rationale": "A low pH with a high carbon dioxide and a bicarbonate that has not yet risen is acute respiratory acidosis. Weak respiratory muscles are not moving carbon dioxide out. This is not metabolic alkalosis.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Acute respiratory acidosis. The weak muscles are not clearing carbon dioxide.",
+        "rationale": "The pH is acid, the carbon dioxide is high, and the bicarbonate is still near a normal value. That is uncompensated respiratory acidosis."
+      },
+      {
+        "id": "b",
+        "text": "Metabolic alkalosis from too much bicarbonate.",
+        "rationale": "Bicarbonate is 25, not high, and the pH is acid, not alkaline."
+      },
+      {
+        "id": "c",
+        "text": "Respiratory alkalosis from breathing off too much carbon dioxide.",
+        "rationale": "The carbon dioxide is 58, which is high, not low. The client is underventilating."
+      },
+      {
+        "id": "d",
+        "text": "A normal gas, because bicarbonate is 25.",
+        "rationale": "A pH of 7.28 is not normal. One normal value does not cancel the others."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b2-risk-07",
+    "type": "dropdown-cloze",
+    "category": "physiological",
+    "subcategory": "reduction-of-risk",
+    "difficulty": 5,
+    "specialty": "med-surg",
+    "stem": "A client took a large amount of aspirin. The gas is pH 7.30, PaCO2 22 mm Hg, bicarbonate 14 mEq/L. Complete the interpretation.",
+    "rationale": "Later salicylate poisoning causes a metabolic acidosis and also stimulates breathing, so the carbon dioxide falls. A low pH, a low bicarbonate, and a very low carbon dioxide fit that pattern. It is not respiratory acidosis, which would show a high carbon dioxide.",
+    "parts": [
+      {
+        "kind": "text",
+        "text": "This gas shows "
+      },
+      {
+        "kind": "blank",
+        "id": "b1",
+        "aria": "pattern",
+        "options": [
+          {
+            "id": "mixed",
+            "text": "a metabolic acidosis with extra respiratory stimulation",
+            "rationale": "Bicarbonate is low and the pH is acid. The carbon dioxide is lower than a simple compensation often is, which fits salicylate-driven breathing."
+          },
+          {
+            "id": "resp",
+            "text": "pure respiratory acidosis",
+            "rationale": "Respiratory acidosis has a high carbon dioxide. Here it is 22, which is low."
+          },
+          {
+            "id": "alk",
+            "text": "metabolic alkalosis",
+            "rationale": "The pH is 7.30 and the bicarbonate is 14. Both are acid, not alkaline."
+          }
+        ]
+      },
+      {
+        "kind": "text",
+        "text": ", so the nurse "
+      },
+      {
+        "kind": "blank",
+        "id": "b2",
+        "aria": "action",
+        "options": [
+          {
+            "id": "call",
+            "text": "treats this as poisoning that needs urgent provider and poison-center guidance",
+            "rationale": "Salicylate toxicity is not watched from the hallway. The gas supports urgent care."
+          },
+          {
+            "id": "home",
+            "text": "sends the client home with advice to take more aspirin for the headache",
+            "rationale": "More aspirin deepens the poisoning."
+          },
+          {
+            "id": "paper",
+            "text": "files the gas as normal because the numbers are close to each other",
+            "rationale": "These numbers are far from a normal gas."
+          }
+        ]
+      },
+      {
+        "kind": "text",
+        "text": "."
+      }
+    ],
+    "correct": {
+      "b1": "mixed",
+      "b2": "call"
+    }
+  },
+  {
+    "id": "b2-risk-08",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "reduction-of-risk",
+    "difficulty": 4,
+    "specialty": "critical-care",
+    "stem": "A client was found lying on the floor for hours. The urine is tea-colored, the muscles are tender, and the creatine kinase is many times the upper limit on the report. What is the priority?",
+    "rationale": "Tea-colored urine and a very high creatine kinase after prolonged immobility fit rhabdomyolysis. Myoglobin can injure the kidney tubules. The priority is intravenous fluid as ordered to keep urine flowing, plus stopping further muscle injury. A diuretic is not the first instinct when the client is dry.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Restrict all fluids so the kidneys rest.",
+        "rationale": "A dry kidney trying to clear myoglobin is how acute tubular injury happens. Fluids are the protection."
+      },
+      {
+        "id": "b",
+        "text": "Give the client's scheduled ibuprofen for the muscle pain and offer no fluid.",
+        "rationale": "A nonsteroidal drug plus dehydration adds a kidney injury. It is not the plan."
+      },
+      {
+        "id": "c",
+        "text": "Start the ordered intravenous fluids and tell the provider about the dark urine and the creatine kinase.",
+        "rationale": "Flowing urine dilutes myoglobin. The provider needs the lab and the color of the urine."
+      },
+      {
+        "id": "d",
+        "text": "Reassure the client that tea-colored urine after lying down is always from food dye.",
+        "rationale": "Food dye is not the assumption when the muscles are tender and the creatine kinase is markedly high."
+      }
+    ],
+    "correct": "c"
+  },
+  {
+    "id": "b2-risk-09",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "reduction-of-risk",
+    "difficulty": 5,
+    "specialty": "critical-care",
+    "stem": "A dehydrated client arrived with a hematocrit of 58 percent, blood pressure 86/50, and almost no urine. After isotonic fluids the hematocrit is 44 percent, blood pressure is 112/70, and urine output has started. What does the hematocrit change most likely mean?",
+    "rationale": "A high hematocrit from dehydration falls toward normal when the volume is replaced, if the client is improving. That fall is dilution, not proof of bleeding. Bleeding would be suspected if the client were getting worse, the abdomen were expanding, or the hematocrit kept falling after the volume was restored.",
+    "options": [
+      {
+        "id": "a",
+        "text": "The client is bleeding out, so the fluids should be stopped immediately.",
+        "rationale": "The blood pressure rose and urine returned. That is improvement, not collapse from bleeding."
+      },
+      {
+        "id": "b",
+        "text": "The concentrated blood was diluted as volume returned. The fall toward a typical hematocrit fits resuscitation that is working.",
+        "rationale": "A hematocrit of 58 percent in a dry client is hemoconcentration. Fluids bring it down while perfusion gets better."
+      },
+      {
+        "id": "c",
+        "text": "The laboratory must be wrong because hematocrit never changes with fluids.",
+        "rationale": "Hematocrit does change with concentration and dilution. The clinical picture agrees with the lab."
+      },
+      {
+        "id": "d",
+        "text": "The client has too many red cells now and needs a phlebotomy.",
+        "rationale": "44 percent is not polycythemia. Phlebotomy would remove the volume that was just restored."
+      }
+    ],
+    "correct": "b"
+  },
+  {
+    "id": "b2-risk-10",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "reduction-of-risk",
+    "difficulty": 2,
+    "specialty": "med-surg",
+    "stem": "A client has pain at the point one-third of the way from the right anterior superior iliac spine to the umbilicus, plus a low fever and pain that worsened after a bumpy ride. Which problem does that location suggest?",
+    "rationale": "That spot is McBurney's point. Pain there, with fever and peritoneal irritation, suggests appendicitis until proven otherwise. The client stays nothing by mouth. A laxative or a heating pad can rupture an inflamed appendix.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Appendicitis. Keep the client nothing by mouth and tell the provider. Do not give a laxative.",
+        "rationale": "McBurney's point is the classic location. Stimulation of the bowel is avoided."
+      },
+      {
+        "id": "b",
+        "text": "Left-sided diverticulitis. Apply a heating pad and give a strong laxative.",
+        "rationale": "The point described is on the right, not the left. Heat and a laxative are dangerous if the appendix is inflamed."
+      },
+      {
+        "id": "c",
+        "text": "Ordinary hunger. Send the client to the cafeteria.",
+        "rationale": "Hunger is not fever plus localized right-lower-quadrant pain."
+      },
+      {
+        "id": "d",
+        "text": "A problem only in the left shoulder, so no abdominal exam is needed.",
+        "rationale": "The landmarks given are abdominal and on the right. The shoulder is not the site."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b2-risk-11",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "reduction-of-risk",
+    "difficulty": 2,
+    "specialty": "med-surg",
+    "stem": "How should the nurse position an adult client during a lumbar puncture?",
+    "rationale": "During the puncture the client is side-lying with the knees and chin flexed, or sitting and leaning forward, so the spaces between the vertebrae open. Afterward the nurse watches for headache, bleeding, and nerve symptoms and follows the activity order. A single required number of hours lying flat is not universal.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Prone, with the back extended and the head thrown back.",
+        "rationale": "Extension closes the spaces the needle must enter."
+      },
+      {
+        "id": "b",
+        "text": "Standing, leaning backward.",
+        "rationale": "Standing is unstable, and leaning back does not open the spine."
+      },
+      {
+        "id": "c",
+        "text": "Side-lying with the knees pulled toward the chest, or sitting and flexed forward.",
+        "rationale": "Flexion opens the vertebral spaces. The provider chooses which of these two positions to use."
+      },
+      {
+        "id": "d",
+        "text": "Trendelenburg for the entire procedure so spinal fluid cannot move.",
+        "rationale": "Head-down position is not how a lumbar puncture is performed."
+      }
+    ],
+    "correct": "c"
+  },
+  {
+    "id": "b2-risk-12",
+    "type": "matrix-mc",
+    "category": "physiological",
+    "subcategory": "reduction-of-risk",
+    "difficulty": 3,
+    "specialty": "critical-care",
+    "stem": "For each ventilator alarm, choose the first place the nurse looks.",
+    "rationale": "A low-pressure alarm often means a disconnect or a leak. A high-pressure alarm often means the tube is obstructed by a kink, a bite, secretions, or fighting the ventilator. The nurse looks at the client and the circuit before silencing the alarm and walking away.",
+    "columns": [
+      {
+        "id": "disc",
+        "text": "Disconnection or leak in the circuit"
+      },
+      {
+        "id": "block",
+        "text": "Obstruction, secretions, or a kink"
+      },
+      {
+        "id": "ignore",
+        "text": "An alarm that can be silenced for the rest of the shift"
+      }
+    ],
+    "rows": [
+      {
+        "id": "r1",
+        "text": "Low-pressure alarm. The client is talking around the tube and the waveform has flattened.",
+        "rationale": "Talking around the tube and a loss of pressure suggest a cuff leak or a disconnect. The circuit and the cuff are checked."
+      },
+      {
+        "id": "r2",
+        "text": "High-pressure alarm. The tubing is kinked under the mattress and the client is coughing.",
+        "rationale": "A kink or secretions raise pressure. The nurse unkinks the tube and suctions if secretions are the cause."
+      },
+      {
+        "id": "r3",
+        "text": "High-pressure alarm. The client is biting the tube and agitated.",
+        "rationale": "Biting obstructs the tube. The nurse protects the tube and addresses the agitation rather than ignoring the alarm."
+      },
+      {
+        "id": "r4",
+        "text": "Low-pressure alarm right after the client was turned, and the ventilator tubing is on the floor disconnected.",
+        "rationale": "A tube on the floor is a disconnect. It is reconnected with clean technique, and the client is assessed."
+      }
+    ],
+    "correct": {
+      "r1": "disc",
+      "r2": "block",
+      "r3": "block",
+      "r4": "disc"
+    }
+  },
+  {
+    "id": "b2-risk-13",
+    "type": "sata",
+    "category": "physiological",
+    "subcategory": "reduction-of-risk",
+    "difficulty": 4,
+    "specialty": "med-surg",
+    "stem": "A client with a femur fracture from this morning suddenly becomes confused and short of breath, and a fine rash is seen on the chest. Which actions should the nurse take? Select all that apply.",
+    "rationale": "Confusion, hypoxia, and a petechial rash after a long-bone fracture fit fat embolism. The nurse gives oxygen, stays with the client, and notifies the provider. The leg is immobilized, not exercised. This is not treated as anxiety.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Apply oxygen and stay with the client.",
+        "rationale": "Hypoxia and confusion are the emergency. Oxygen and a person at the bedside come first."
+      },
+      {
+        "id": "b",
+        "text": "Notify the provider of the sudden change and the rash.",
+        "rationale": "Fat embolism needs the provider. The rash plus the timing after a femur fracture is the clue."
+      },
+      {
+        "id": "c",
+        "text": "Have the client walk the hall to prove the breathing is anxiety.",
+        "rationale": "Walking a fresh femur fracture is unsafe, and this picture is not a proof test for anxiety."
+      },
+      {
+        "id": "d",
+        "text": "Massage the calf vigorously to move the clot.",
+        "rationale": "Massage can dislodge clot and does not treat fat globules in the lung. The leg stays still."
+      },
+      {
+        "id": "e",
+        "text": "Keep the fracture immobilized while help is coming.",
+        "rationale": "Movement of the fracture can send more fat into the bloodstream."
+      }
+    ],
+    "correct": [
+      "a",
+      "b",
+      "e"
+    ]
+  },
+  {
+    "id": "b2-risk-14",
+    "type": "highlight-text",
+    "category": "physiological",
+    "subcategory": "reduction-of-risk",
+    "difficulty": 3,
+    "specialty": "maternity",
+    "stem": "A parent calls about a 20-hour-old newborn. Select the reports that need same-day evaluation.",
+    "rationale": "Jaundice in the first 24 hours is not ordinary physiologic jaundice. A baby who is hard to wake and will not feed also needs to be seen. A single yellow tint limited to the face after day 2, in a baby who feeds well, is a different call and is not in this list. Here the age is 20 hours.",
+    "segments": [
+      {
+        "text": "The parent says: ",
+        "selectable": false
+      },
+      {
+        "id": "s1",
+        "text": "'The skin looks yellow on the chest and the baby is only 20 hours old.' ",
+        "selectable": true,
+        "rationale": "Jaundice appearing in the first day is reported. Physiologic jaundice shows up later."
+      },
+      {
+        "id": "s2",
+        "text": "'I can barely wake the baby to feed, and there have been no wet diapers.' ",
+        "selectable": true,
+        "rationale": "Poor waking plus no urine can mean illness, low glucose, or dehydration. It is not 'a good sleeper' story."
+      },
+      {
+        "id": "s3",
+        "text": "'The baby sneezed twice after a feed and then settled.' ",
+        "selectable": true,
+        "rationale": "A couple of sneezes are ordinary and do not need an emergency visit."
+      },
+      {
+        "id": "s4",
+        "text": "'There is a small amount of brick-dust color in one wet diaper.'",
+        "selectable": true,
+        "rationale": "Urate crystals can make an early diaper look brick-colored. One small episode, with a baby who is otherwise well, is often harmless. This statement is not the one to select beside the jaundice and the lethargy."
+      }
+    ],
+    "correct": [
+      "s1",
+      "s2"
+    ]
+  },
+  {
+    "id": "b2-risk-15",
+    "type": "drag-cloze",
+    "category": "physiological",
+    "subcategory": "reduction-of-risk",
+    "difficulty": 5,
+    "specialty": "maternity",
+    "stem": "A client in labor has a repetitive late deceleration pattern while oxytocin is running. Complete the immediate actions.",
+    "rationale": "Late decelerations suggest the placenta is not delivering enough oxygen during contractions. Oxytocin is stopped, the client is turned to the side, oxygen is applied, and the provider is notified. More oxytocin would make the contractions, and the decelerations, worse.",
+    "sentence": [
+      {
+        "kind": "text",
+        "text": "The nurse "
+      },
+      {
+        "kind": "blank",
+        "id": "b1",
+        "aria": "first action"
+      },
+      {
+        "kind": "text",
+        "text": " and "
+      },
+      {
+        "kind": "blank",
+        "id": "b2",
+        "aria": "next action"
+      },
+      {
+        "kind": "text",
+        "text": "."
+      }
+    ],
+    "options": [
+      {
+        "id": "stop",
+        "text": "stops the oxytocin",
+        "rationale": "Oxytocin is driving the contractions that are associated with the late decelerations. It stops first."
+      },
+      {
+        "id": "side",
+        "text": "turns the client to the side, gives oxygen, and notifies the provider",
+        "rationale": "Side-lying and oxygen improve delivery of oxygen. The provider needs to know."
+      },
+      {
+        "id": "more",
+        "text": "increases the oxytocin so labor ends sooner",
+        "rationale": "A higher rate can worsen the decelerations."
+      },
+      {
+        "id": "flat",
+        "text": "lays the client flat on the back and leaves the oxytocin running",
+        "rationale": "Supine pressure on the vena cava can worsen perfusion. The drug stays off."
+      },
+      {
+        "id": "walk",
+        "text": "sends the client to walk the hall without a monitor",
+        "rationale": "An unmonitored walk hides the tracing the nurse is trying to fix."
+      }
+    ],
+    "correct": {
+      "b1": "stop",
+      "b2": "side"
+    }
+  },
+  {
+    "id": "b2-risk-16",
+    "type": "bowtie",
+    "category": "physiological",
+    "subcategory": "reduction-of-risk",
+    "difficulty": 4,
+    "specialty": "peds",
+    "stem": "A 7-month-old has had vomiting and diarrhea for two days. The fontanelle is sunken, there are no tears, the mouth is dry, and there has been no wet diaper for 8 hours. Complete the bowtie.",
+    "rationale": "A sunken fontanelle, no tears, and a long dry diaper are dehydration. The nurse gets help, starts the ordered fluid, and checks glucose because infants use glucose stores quickly. A bulging fontanelle would suggest pressure, which is not this finding. Plain water in a bottle is not the rehydration plan.",
+    "actions": [
+      {
+        "id": "a1",
+        "text": "Notify the provider and prepare the ordered intravenous or oral rehydration fluid.",
+        "rationale": "This degree of dehydration needs a fluid plan now, not a wait-and-see visit tomorrow."
+      },
+      {
+        "id": "a2",
+        "text": "Check a glucose and stay with the infant.",
+        "rationale": "Infants become hypoglycemic when they are ill and not feeding. The nurse does not leave the baby unwatched."
+      },
+      {
+        "id": "a3",
+        "text": "Give a bottle of plain water as fast as the infant will take it.",
+        "rationale": "Plain water can drop the sodium. Rehydration fluid is the plan, not free water."
+      },
+      {
+        "id": "a4",
+        "text": "Offer a dose of adult loperamide from the parent's bag.",
+        "rationale": "Adult antidiarrheal doses are not for infants and can be harmful."
+      },
+      {
+        "id": "a5",
+        "text": "Lay the infant flat in a crib at the nurses' station and finish the chart first.",
+        "rationale": "A dry, sunken infant is not left for the chart. Assessment and fluids come first."
+      }
+    ],
+    "conditions": [
+      {
+        "id": "c1",
+        "text": "Dehydration",
+        "rationale": "Sunken fontanelle, absent tears, dry mouth, and no urine for 8 hours are dehydration."
+      },
+      {
+        "id": "c2",
+        "text": "Increased intracranial pressure",
+        "rationale": "Pressure in the skull bulges the fontanelle. This fontanelle is sunken."
+      },
+      {
+        "id": "c3",
+        "text": "Ordinary teething",
+        "rationale": "Teething does not empty the diapers for 8 hours or sink the fontanelle."
+      }
+    ],
+    "parameters": [
+      {
+        "id": "p1",
+        "text": "Fontanelle, tears, and wet diapers",
+        "rationale": "A softer return of moisture and urine shows the volume is coming back."
+      },
+      {
+        "id": "p2",
+        "text": "Heart rate, blood pressure, and glucose",
+        "rationale": "A very fast heart rate should ease. Glucose is watched because infants drop it when they are depleted."
+      },
+      {
+        "id": "p3",
+        "text": "The color of the onesie",
+        "rationale": "Clothing color is not a parameter."
+      },
+      {
+        "id": "p4",
+        "text": "How many toys are in the crib",
+        "rationale": "Toys do not measure hydration."
+      },
+      {
+        "id": "p5",
+        "text": "The brand of wipes",
+        "rationale": "Wipes are unrelated."
+      }
+    ],
+    "correct": {
+      "actions": [
+        "a1",
+        "a2"
+      ],
+      "condition": "c1",
+      "parameters": [
+        "p1",
+        "p2"
+      ]
+    }
+  },
+  {
+    "id": "b2-risk-17",
+    "type": "matrix-mr",
+    "category": "physiological",
+    "subcategory": "reduction-of-risk",
+    "difficulty": 4,
+    "specialty": "med-surg",
+    "stem": "For each electrolyte problem, select every finding that fits. More than one may apply.",
+    "rationale": "Low calcium irritates nerves: Chvostek's sign and tingling. Low sodium can cause headache and seizures. High potassium affects the heart muscle and the ECG more than the cheek. The columns are findings, and a problem can have more than one.",
+    "columns": [
+      {
+        "id": "chv",
+        "text": "Cheek twitch when the facial nerve is tapped"
+      },
+      {
+        "id": "tingle",
+        "text": "Tingling around the mouth"
+      },
+      {
+        "id": "seiz",
+        "text": "Headache and seizure risk"
+      },
+      {
+        "id": "peak",
+        "text": "Peaked T waves"
+      }
+    ],
+    "rows": [
+      {
+        "id": "ca",
+        "text": "Low calcium",
+        "rationale": "Low calcium makes nerves irritable. A facial twitch and tingling fit. Seizures are more the sodium story, and peaked T waves are potassium."
+      },
+      {
+        "id": "na",
+        "text": "Low sodium",
+        "rationale": "Low sodium swells brain cells. Headache and seizures are the danger. A cheek twitch is the calcium finding."
+      },
+      {
+        "id": "k",
+        "text": "High potassium",
+        "rationale": "High potassium changes the ECG. Peaked T waves are the classic early change. It does not cause Chvostek's sign."
+      }
+    ],
+    "correct": {
+      "ca": [
+        "chv",
+        "tingle"
+      ],
+      "na": [
+        "seiz"
+      ],
+      "k": [
+        "peak"
+      ]
+    }
+  },
+  {
+    "id": "b2-risk-18",
+    "type": "ordered-response",
+    "category": "physiological",
+    "subcategory": "reduction-of-risk",
+    "difficulty": 3,
+    "specialty": "critical-care",
+    "stem": "A ventilator low-pressure alarm is sounding and the client is in distress. Place the actions in order, first to last.",
+    "rationale": "The nurse looks at the client and the circuit before hunting through menus. A disconnected tube is reconnected. If the client is not getting breaths, the nurse bags with oxygen and calls for help. Silencing the alarm is not the first action.",
+    "options": [
+      {
+        "id": "look",
+        "text": "Look at the client's chest and the ventilator tubing.",
+        "rationale": "The alarm is a clue. The client and the circuit are the first look."
+      },
+      {
+        "id": "connect",
+        "text": "Reconnect any tubing that has pulled apart.",
+        "rationale": "A disconnect is a common cause of a low-pressure alarm and is fixed as soon as it is seen."
+      },
+      {
+        "id": "bag",
+        "text": "If the client is not ventilating, attach a bag and oxygen and ventilate.",
+        "rationale": "A client who is not getting breaths does not wait for a technician."
+      },
+      {
+        "id": "help",
+        "text": "Call for help and tell the provider if the alarm cause is not immediately fixed.",
+        "rationale": "Help comes after the airway is being supported, or at the same time if another person is there."
+      }
+    ],
+    "correct": [
+      "look",
+      "connect",
+      "bag",
+      "help"
+    ]
+  },
+  {
+    "id": "b2-risk-19",
+    "type": "dropdown-cloze",
+    "category": "physiological",
+    "subcategory": "reduction-of-risk",
+    "difficulty": 3,
+    "specialty": "med-surg",
+    "stem": "Complete the choice of oxygen device for these two clinical needs.",
+    "rationale": "A nasal cannula is for small increases in oxygen. A Venturi mask gives a more precise concentration and is useful when a client with chronic carbon dioxide retention needs a controlled dose. A nonrebreather is for a high concentration and the reservoir bag must stay inflated. The device follows the saturation goal on the order.",
+    "parts": [
+      {
+        "kind": "text",
+        "text": "For a precise oxygen concentration in a client who retains carbon dioxide, the nurse expects "
+      },
+      {
+        "kind": "blank",
+        "id": "b1",
+        "aria": "device",
+        "options": [
+          {
+            "id": "ven",
+            "text": "a Venturi mask set to the ordered concentration",
+            "rationale": "The Venturi device controls the concentration better than a cannula. The ordered number is used, not 'as much as possible.'"
+          },
+          {
+            "id": "nrb",
+            "text": "a nonrebreather at 2 liters with the bag collapsed",
+            "rationale": "A nonrebreather needs a higher flow so the bag stays inflated. Two liters with a flat bag is not a real nonrebreather."
+          },
+          {
+            "id": "room",
+            "text": "no oxygen ever, even if the saturation is far below the ordered goal",
+            "rationale": "The ordered saturation goal is followed. 'No oxygen' is not the rule."
+          }
+        ]
+      },
+      {
+        "kind": "text",
+        "text": ", and a nasal cannula is "
+      },
+      {
+        "kind": "blank",
+        "id": "b2",
+        "aria": "cannula",
+        "options": [
+          {
+            "id": "low",
+            "text": "a low-flow device for a client who needs only a small increase",
+            "rationale": "A cannula is comfortable and delivers a modest increase. It is not the precise high-flow choice."
+          },
+          {
+            "id": "precise",
+            "text": "the most precise high-concentration device in the hospital",
+            "rationale": "Precision at a set concentration is the Venturi or a high-flow system, not a standard cannula."
+          },
+          {
+            "id": "seal",
+            "text": "a sealed mask that provides all of the client's breathing",
+            "rationale": "A cannula does not seal the face and does not replace a ventilator."
+          }
+        ]
+      },
+      {
+        "kind": "text",
+        "text": "."
+      }
+    ],
+    "correct": {
+      "b1": "ven",
+      "b2": "low"
+    }
+  },
+  {
+    "id": "b2-risk-20",
+    "type": "highlight-text",
+    "category": "physiological",
+    "subcategory": "reduction-of-risk",
+    "difficulty": 3,
+    "specialty": "peds",
+    "stem": "Select the findings in a 4-month-old that suggest increased intracranial pressure.",
+    "rationale": "A bulging fontanelle when the baby is quiet, a high-pitched cry, vomiting, and eyes that look driven downward are pressure signs. A social smile and a soft flat fontanelle are not.",
+    "segments": [
+      {
+        "text": "The nurse sees ",
+        "selectable": false
+      },
+      {
+        "id": "s1",
+        "text": "a bulging fontanelle while the infant is quiet, ",
+        "selectable": true,
+        "rationale": "Bulging at rest suggests extra pressure. Crying can bulge a fontanelle briefly. Quiet bulging is different."
+      },
+      {
+        "id": "s2",
+        "text": "a high-pitched cry, ",
+        "selectable": true,
+        "rationale": "A neuro cry is a pressure sign in an infant and is reported."
+      },
+      {
+        "id": "s3",
+        "text": "and vomiting with the eyes rotated downward. ",
+        "selectable": true,
+        "rationale": "Vomiting plus sunset eyes fits rising pressure, not a simple spit-up."
+      },
+      {
+        "id": "s4",
+        "text": "The infant also has a social smile and a soft, flat fontanelle when calm.",
+        "selectable": true,
+        "rationale": "A smile and a flat fontanelle are reassuring and are not the findings to select."
+      }
+    ],
+    "correct": [
+      "s1",
+      "s2",
+      "s3"
+    ]
+  },
+  {
+    "id": "b2-risk-21",
+    "type": "highlight-table",
+    "category": "physiological",
+    "subcategory": "reduction-of-risk",
+    "difficulty": 3,
+    "specialty": "med-surg",
+    "stem": "It is the evening after abdominal surgery. Select the findings that are unexpected and need the provider.",
+    "rationale": "A small amount of serosanguineous drainage and pain that eases after the ordered analgesic can be expected. A rigid abdomen, a fever with a spreading red wound, or a sudden large bleed is not. Shoulder ache from leftover gas after laparoscopy can be expected and is not on this list.",
+    "columns": [
+      "Finding",
+      "Detail"
+    ],
+    "rows": [
+      {
+        "cells": [
+          {
+            "text": "Abdomen",
+            "selectable": false
+          },
+          {
+            "id": "c1",
+            "text": "Rigid and silent, with pain much worse than an hour ago",
+            "selectable": true,
+            "rationale": "A rigid, silent abdomen and escalating pain can be peritonitis or bleeding. It is not ordinary incisional pain."
+          }
+        ]
+      },
+      {
+        "cells": [
+          {
+            "text": "Dressing",
+            "selectable": false
+          },
+          {
+            "id": "c2",
+            "text": "A quarter-sized spot of pink drainage that has not grown",
+            "selectable": true,
+            "rationale": "A small, stable pink spot is expected drainage."
+          }
+        ]
+      },
+      {
+        "cells": [
+          {
+            "text": "Pain",
+            "selectable": false
+          },
+          {
+            "id": "c3",
+            "text": "Pain rated 8 out of 10 that falls to 3 after the ordered analgesic",
+            "selectable": true,
+            "rationale": "Relief after the ordered dose is the expected response."
+          }
+        ]
+      },
+      {
+        "cells": [
+          {
+            "text": "Vital signs",
+            "selectable": false
+          },
+          {
+            "id": "c4",
+            "text": "Blood pressure 82/48 and heart rate 132, with a rapidly soaking dressing",
+            "selectable": true,
+            "rationale": "Shock plus a soaking dressing is bleeding until proven otherwise."
+          }
+        ]
+      }
+    ],
+    "correct": [
+      "c1",
+      "c4"
+    ]
+  },
+  {
+    "id": "b2-risk-22",
+    "type": "sata",
+    "category": "physiological",
+    "subcategory": "reduction-of-risk",
+    "difficulty": 4,
+    "specialty": "med-surg",
+    "stem": "A severely malnourished client is about to start nutrition. Which actions reduce refeeding risk? Select all that apply.",
+    "rationale": "Refeeding can drop phosphate, potassium, and magnesium as the body starts to use glucose. Calories start cautiously, those electrolytes are checked, and a huge first meal is avoided. Thiamine is often given. The nurse does not push a double tray on the first day.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Start calories cautiously rather than with a very large first feeding.",
+        "rationale": "A sudden carbohydrate load is what drives the dangerous electrolyte shift."
+      },
+      {
+        "id": "b",
+        "text": "Give a double meal plus a liter of sweet juice before any labs are drawn.",
+        "rationale": "That is the load refeeding caution is meant to prevent."
+      },
+      {
+        "id": "c",
+        "text": "Check phosphate, potassium, and magnesium as the feeding plan starts.",
+        "rationale": "Those are the levels that fall. The nurse reports a drop."
+      },
+      {
+        "id": "d",
+        "text": "Give the ordered thiamine before a large amount of carbohydrate.",
+        "rationale": "Thiamine is often replaced in malnourished clients so carbohydrate can be used safely."
+      },
+      {
+        "id": "e",
+        "text": "Promise the client that electrolytes cannot change once eating resumes.",
+        "rationale": "They can change quickly. The promise is false."
+      }
+    ],
+    "correct": [
+      "a",
+      "c",
+      "d"
+    ]
+  },
+  {
+    "id": "b2-risk-23",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "reduction-of-risk",
+    "difficulty": 2,
+    "specialty": "med-surg",
+    "stem": "A client's Glasgow Coma Scale score was 14 an hour ago and is now 10. The eyes open to speech, the only sounds are moans, and the client localizes pain. What should the nurse do?",
+    "rationale": "A drop of this size means the brain is less responsive. The nurse assesses airway and breathing and notifies the provider. The score is not rounded back up to make the chart look stable. A coma scale runs from 3 to 15.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Record 14 again so the trend looks smooth.",
+        "rationale": "Inventing the old score hides a real decline."
+      },
+      {
+        "id": "b",
+        "text": "Assess the airway and breathing and notify the provider of the drop from 14 to 10.",
+        "rationale": "A four-point drop is a change in condition. The airway is checked while the provider is called."
+      },
+      {
+        "id": "c",
+        "text": "Lower the head of the bed flat and give a sedative so the moans stop.",
+        "rationale": "Sedation and a flat position can hide the exam and raise intracranial pressure."
+      },
+      {
+        "id": "d",
+        "text": "Wait until morning, because coma scores are only calculated once a day.",
+        "rationale": "A falling score is reported when it happens, not on a schedule."
+      }
+    ],
+    "correct": "b"
+  },
+  {
+    "id": "b2-risk-24",
+    "type": "ordered-response",
+    "category": "physiological",
+    "subcategory": "reduction-of-risk",
+    "difficulty": 3,
+    "specialty": "med-surg",
+    "stem": "A client has just had a liver biopsy. Place the nursing actions in order, first to last.",
+    "rationale": "Pressure and right-side positioning as ordered limit bleeding from the liver. The nurse checks vital signs and the site on a frequent schedule at first, watches for shoulder pain or a rigid abdomen, and tells the provider about bleeding. A walk to the cafeteria is not first.",
+    "options": [
+      {
+        "id": "pos",
+        "text": "Help the client lie on the right side as ordered, with a dressing in place.",
+        "rationale": "Right-side pressure is the usual position after a liver biopsy. The exact time follows the order."
+      },
+      {
+        "id": "vs",
+        "text": "Check vital signs and the dressing on the frequent early schedule.",
+        "rationale": "Bleeding shows up as a rising heart rate, a falling pressure, or a growing dressing."
+      },
+      {
+        "id": "watch",
+        "text": "Watch for worsening right-upper abdominal or shoulder pain and a rigid abdomen.",
+        "rationale": "Those findings can mean bleeding into the belly, not ordinary soreness."
+      },
+      {
+        "id": "call",
+        "text": "Notify the provider promptly if bleeding is suspected.",
+        "rationale": "The provider needs the change while the client is still being supported. Documentation follows the call."
+      }
+    ],
+    "correct": [
+      "pos",
+      "vs",
+      "watch",
+      "call"
+    ]
+  }
+]

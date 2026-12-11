@@ -23,6 +23,7 @@
         <a href="dashboard.html" data-nav="dashboard">Progress</a>
         <a href="review.html" data-nav="review">Missed</a>
         <a href="flashcards.html" data-nav="flashcards">Flashcards</a>
+        <a href="strategy.html" data-nav="strategy">Strategy</a>
         <a href="plan.html" data-nav="plan">Study plan</a>
       </nav>
     </div>
@@ -31,7 +32,7 @@
     <p id="app-status" class="status" role="status"></p>
     <section id="practice-setup">
       <h1>Practice</h1>
-      <p>Choose a topic, an item type, and how many questions you want. After you check an answer, you will see the points you earned and a rationale for every option. Multi-response items use partial credit.</p>
+      <p>Choose a topic, a specialty, an item type, and how many questions you want. After you check an answer, you will see the points you earned and a rationale for every option. Multi-response items use partial credit.</p>
       <p><a class="btn btn-ghost" href="practice.html?focus=weak&amp;autostart=1&amp;n=10">Practice my weakest areas</a></p>
       <button type="button" class="btn" id="resume-practice" hidden>Resume the set in this tab</button>
       <form id="practice-form" class="panel">
@@ -47,6 +48,10 @@
           <div class="field">
             <label for="filter-type">Item type</label>
             <select id="filter-type" name="type"><option value="">All types</option></select>
+          </div>
+          <div class="field">
+            <label for="filter-specialty">Specialty</label>
+            <select id="filter-specialty" name="specialty"><option value="">All specialties</option></select>
           </div>
           <div class="field">
             <label for="filter-count">How many</label>

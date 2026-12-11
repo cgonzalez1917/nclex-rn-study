@@ -1,0 +1,1613 @@
+[
+  {
+    "id": "b2-pharm-01",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "pharmacology",
+    "difficulty": 5,
+    "specialty": "med-surg",
+    "stem": "A client on heparin for 6 days has a platelet count that fell from 240,000 to 88,000 and a newly cool, painful foot. What should the nurse do?",
+    "rationale": "A sharp platelet drop plus a new clot while on heparin fits heparin-induced thrombocytopenia. All heparin products stop, including low-molecular-weight heparin, because they can cross-react. The provider chooses a non-heparin anticoagulant. Platelet counts this low are also a bleeding risk, so the nurse does not give an extra heparin bolus.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Give the scheduled heparin bolus so the new foot pain does not worsen.",
+        "rationale": "More heparin can extend the clotting reaction. The drug is stopped."
+      },
+      {
+        "id": "b",
+        "text": "Hold all heparin products, tell the provider about the platelet drop and the foot, and expect a non-heparin anticoagulant if one is needed.",
+        "rationale": "Stopping every heparin product and getting a different anticoagulant plan is the safe response."
+      },
+      {
+        "id": "c",
+        "text": "Replace the heparin infusion with enoxaparin, since it is a smaller heparin.",
+        "rationale": "Enoxaparin is still a heparin product and can continue the same reaction."
+      },
+      {
+        "id": "d",
+        "text": "Ignore the platelet change because only counts below 10,000 matter.",
+        "rationale": "A fall of this size, with a new ischemic foot, is not ignored. The exact cutoff is the trend and the symptoms, not a single tiny number."
+      }
+    ],
+    "correct": "b"
+  },
+  {
+    "id": "b2-pharm-02",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "pharmacology",
+    "difficulty": 3,
+    "specialty": "med-surg",
+    "stem": "A client with a fentanyl patch is hard to arouse, breathing 8 times a minute, and has a heating pad over the patch. What should the nurse do first?",
+    "rationale": "Heat increases fentanyl absorption from the patch and can cause overdose. The nurse removes the heat and the patch, supports breathing, and has naloxone available according to the emergency plan. The patch is not left in place.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Remove the heating pad and the patch, support breathing, and prepare naloxone per the emergency plan.",
+        "rationale": "Stopping the extra absorption and supporting breathing are the immediate actions. Naloxone reverses the opioid effect."
+      },
+      {
+        "id": "b",
+        "text": "Turn the heating pad up so the patch works better, and let the client sleep.",
+        "rationale": "Heat is the problem. More heat can deepen the overdose."
+      },
+      {
+        "id": "c",
+        "text": "Cut the patch in half and leave it on so the dose is smaller.",
+        "rationale": "Cutting a fentanyl patch damages the delivery system and can dump drug. It is not how the dose is reduced."
+      },
+      {
+        "id": "d",
+        "text": "Document the respiratory rate and recheck at the next shift.",
+        "rationale": "Eight breaths a minute cannot wait until the next shift."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b2-pharm-03",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "pharmacology",
+    "difficulty": 2,
+    "specialty": "med-surg",
+    "stem": "A client is starting metronidazole and asks about a wedding toast this weekend. What should the nurse teach?",
+    "rationale": "Metronidazole with alcohol can cause flushing, vomiting, and a fast heart rate. Alcohol is avoided during the course and for a couple of days after the last dose. The label gives the exact wait, which is often 48 to 72 hours.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Drink as usual. Metronidazole has no interaction with alcohol.",
+        "rationale": "The interaction is real. Flushing, nausea, vomiting, and a fast pulse can follow."
+      },
+      {
+        "id": "b",
+        "text": "Have the toast, then take an extra metronidazole tablet to offset it.",
+        "rationale": "An extra dose does not block the reaction and is not the prescription."
+      },
+      {
+        "id": "c",
+        "text": "Avoid alcohol during the prescription and for the interval on the label after the last dose, often a couple of days.",
+        "rationale": "That separation prevents the reaction. Mouthwash and some liquid medicines also contain alcohol and count."
+      },
+      {
+        "id": "d",
+        "text": "Stop the antibiotic for the weekend and restart on Monday.",
+        "rationale": "Stopping early can leave the infection undertreated. The alcohol is what should be skipped."
+      }
+    ],
+    "correct": "c"
+  },
+  {
+    "id": "b2-pharm-04",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "pharmacology",
+    "difficulty": 3,
+    "specialty": "med-surg",
+    "stem": "A client who has taken levofloxacin for 4 days reports a new painful, swollen Achilles tendon and cannot bear weight. What should the nurse do?",
+    "rationale": "Fluoroquinolones are associated with tendon injury, including rupture. The nurse has the client stop bearing weight, hold the next dose until the provider is told, and not 'walk it off.'",
+    "options": [
+      {
+        "id": "a",
+        "text": "Encourage a long walk to loosen the tendon, and give the next dose.",
+        "rationale": "Loading a painful tendon can complete a rupture. The drug is not continued without a new plan."
+      },
+      {
+        "id": "b",
+        "text": "Say tendon pain is impossible with this antibiotic and to stretch through it.",
+        "rationale": "Tendon injury is a known risk. Pain and swelling are a reason to stop and be seen."
+      },
+      {
+        "id": "c",
+        "text": "Apply a heating pad and double the next dose so the course ends sooner.",
+        "rationale": "Heat and a doubled dose do not treat a tendon injury and add risk."
+      },
+      {
+        "id": "d",
+        "text": "Have the client avoid weight on that leg, hold the drug, and notify the provider now.",
+        "rationale": "Offloading the tendon and a prompt provider call are the response to possible fluoroquinolone tendon injury."
+      }
+    ],
+    "correct": "d"
+  },
+  {
+    "id": "b2-pharm-05",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "pharmacology",
+    "difficulty": 4,
+    "specialty": "psych",
+    "stem": "A client on clozapine reports a fever and a severe sore throat. What should the nurse do?",
+    "rationale": "Clozapine can cause a dangerous drop in neutrophils. Fever and a sore throat are treated as possible agranulocytosis until the blood count says otherwise. The dose is not given while that is unknown.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Give the clozapine and schedule a routine blood count for next month.",
+        "rationale": "A month is too long. The count is needed now, and the dose waits."
+      },
+      {
+        "id": "b",
+        "text": "Hold the clozapine, check the neutrophil count urgently, and notify the prescriber.",
+        "rationale": "Infection symptoms on clozapine can be a low white count. The drug stops until the count is known."
+      },
+      {
+        "id": "c",
+        "text": "Offer lozenges only. Clozapine does not affect blood cells.",
+        "rationale": "Clozapine does affect neutrophils. Lozenges do not replace a count."
+      },
+      {
+        "id": "d",
+        "text": "Tell the client to double the dose so the sore throat passes faster.",
+        "rationale": "A higher dose raises the risk. It is not a treatment for this symptom."
+      }
+    ],
+    "correct": "b"
+  },
+  {
+    "id": "b2-pharm-06",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "pharmacology",
+    "difficulty": 3,
+    "specialty": "maternity",
+    "stem": "A client who is 14 weeks pregnant asks for tetracycline for acne. What should the nurse explain?",
+    "rationale": "Tetracycline is avoided in pregnancy because it can affect the fetus's teeth and bones. The nurse does not start a leftover bottle. The provider can choose an acne treatment that fits pregnancy.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Tetracycline is avoided in pregnancy because of effects on fetal teeth and bones. The provider should choose a different plan.",
+        "rationale": "This is a known reason to avoid the drug. A substitute is a prescriber decision."
+      },
+      {
+        "id": "b",
+        "text": "Tetracycline is the preferred acne drug throughout pregnancy.",
+        "rationale": "It is not preferred in pregnancy. The tooth and bone effect is the reason."
+      },
+      {
+        "id": "c",
+        "text": "Take it with a large glass of milk at the same moment so the baby gets calcium.",
+        "rationale": "Milk binds tetracycline and lowers absorption. It also does not make the drug safe in pregnancy."
+      },
+      {
+        "id": "d",
+        "text": "Use a family member's leftover tetracycline until delivery.",
+        "rationale": "Leftover antibiotics are the wrong drug, the wrong dose, and the wrong plan in pregnancy."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b2-pharm-07",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "pharmacology",
+    "difficulty": 2,
+    "specialty": "fundamentals",
+    "stem": "A client takes a prescribed opioid tablet that already contains acetaminophen and also takes two extra-strength acetaminophen tablets for a headache. What should the nurse teach?",
+    "rationale": "Acetaminophen hides in combination tablets. Adding more can injure the liver. The client should count every source and stay within the daily maximum on their plan. The nurse does not quote one maximum for every person, because liver disease and the product label change it.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Extra acetaminophen is fine because combination tablets do not really contain any.",
+        "rationale": "Many opioid combination tablets do contain acetaminophen. The label has to be read."
+      },
+      {
+        "id": "b",
+        "text": "Take as much extra acetaminophen as the headache needs. The liver can always keep up.",
+        "rationale": "The liver has a limit. Stacking products is a common way people pass it."
+      },
+      {
+        "id": "c",
+        "text": "Add up every product that contains acetaminophen, and do not go over the daily maximum on the plan.",
+        "rationale": "The teaching is to count all sources. The client's own maximum depends on the label and the prescriber."
+      },
+      {
+        "id": "d",
+        "text": "Stop the prescribed opioid forever and take only aspirin, even with a bleeding disorder.",
+        "rationale": "Stopping a prescribed drug without a plan is not the lesson. Aspirin is not automatically safer."
+      }
+    ],
+    "correct": "c"
+  },
+  {
+    "id": "b2-pharm-08",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "pharmacology",
+    "difficulty": 4,
+    "specialty": "critical-care",
+    "stem": "A provider orders adenosine for a monitored client with a regular narrow-complex tachycardia. How should the nurse give it?",
+    "rationale": "Adenosine is given as a rapid intravenous push followed immediately by a rapid flush, while the rhythm is monitored. A brief pause or asystole can occur and usually passes. It is not an intramuscular drug and it is not infused slowly over an hour.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Give it as a rapid intravenous push, follow it at once with a rapid flush, and watch the monitor.",
+        "rationale": "The drug leaves the blood in seconds. A slow push never reaches the heart in a useful amount. A short pause on the monitor can be expected."
+      },
+      {
+        "id": "b",
+        "text": "Infuse it slowly over 60 minutes so the client does not feel flushing.",
+        "rationale": "A slow infusion is the wrong method. The drug is gone before it can act."
+      },
+      {
+        "id": "c",
+        "text": "Inject it into a muscle and leave the client unmonitored.",
+        "rationale": "Adenosine is not an intramuscular drug, and the rhythm must be watched."
+      },
+      {
+        "id": "d",
+        "text": "Mix it into the client's tube feeding and give it over the afternoon.",
+        "rationale": "The gut is the wrong route. The effect would not treat the rhythm."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b2-pharm-09",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "pharmacology",
+    "difficulty": 3,
+    "specialty": "maternity",
+    "stem": "A client on terbutaline for preterm contractions has an order to hold the drug if the pulse is above 120 or if chest pain or shortness of breath appears. The pulse is 136 and the client is short of breath. What should the nurse do?",
+    "rationale": "The order already gives the hold point. A pulse of 136 plus shortness of breath means the dose is held and the provider is told. Terbutaline can cause a fast heart rate and pulmonary edema. The nurse does not speed the infusion to stop contractions faster.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Increase the infusion so the contractions stop before the pulse climbs more.",
+        "rationale": "A faster rate would push the pulse and the lungs further in the wrong direction."
+      },
+      {
+        "id": "b",
+        "text": "Hold the terbutaline and notify the provider about the pulse and the breathing.",
+        "rationale": "The order says to hold above 120 and for shortness of breath. Both are present."
+      },
+      {
+        "id": "c",
+        "text": "Give the dose because 136 is only a little above 120.",
+        "rationale": "The order does not say 'a little above is fine.' 136 is above the hold point."
+      },
+      {
+        "id": "d",
+        "text": "Have the client walk the hall to bring the pulse down, then give the dose.",
+        "rationale": "Exercise will not make this drug safer, and shortness of breath is a reason to stop."
+      }
+    ],
+    "correct": "b"
+  },
+  {
+    "id": "b2-pharm-10",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "pharmacology",
+    "difficulty": 5,
+    "specialty": "psych",
+    "stem": "A client on haloperidol has a temperature of 39.8 C, lead-pipe muscle stiffness, confusion, and a blood pressure that swings from 180/110 to 90/60. What should the nurse recognize?",
+    "rationale": "High fever, rigid muscles, confusion, and unstable vital signs after an antipsychotic fit neuroleptic malignant syndrome. The drug is stopped, the body is cooled, and the provider is called. It is not treated by giving more of the antipsychotic or by adding blankets.",
+    "options": [
+      {
+        "id": "a",
+        "text": "This is a mild expected stiffness. Give the next dose with a blanket to warm the client.",
+        "rationale": "Lead-pipe rigidity with a high fever is not mild. Warming a febrile client makes it worse."
+      },
+      {
+        "id": "b",
+        "text": "This is ordinary anxiety. Ask the client to relax the muscles without calling anyone.",
+        "rationale": "Unstable blood pressure and a temperature of 39.8 C are not anxiety."
+      },
+      {
+        "id": "c",
+        "text": "This fits neuroleptic malignant syndrome. Hold the antipsychotic, start cooling measures, and notify the provider now.",
+        "rationale": "Stopping the drug and supporting temperature and circulation are the emergency actions. The provider manages the rest."
+      },
+      {
+        "id": "d",
+        "text": "Double the haloperidol so the stiffness is overpowered.",
+        "rationale": "More of the drug that triggered the syndrome is harmful."
+      }
+    ],
+    "correct": "c"
+  },
+  {
+    "id": "b2-pharm-11",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "pharmacology",
+    "difficulty": 5,
+    "specialty": "maternity",
+    "stem": "A client with asthma is bleeding after birth. Carboprost is ordered. What should the nurse do?",
+    "rationale": "Carboprost can cause bronchospasm and is avoided in asthma. The nurse does not give it just because it is a uterotonic. The provider is told so another drug can be chosen. Oxytocin does not have this asthma warning.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Hold the carboprost and tell the provider about the asthma so a different uterotonic can be used.",
+        "rationale": "Bronchospasm is the risk. Another drug can contract the uterus without that warning."
+      },
+      {
+        "id": "b",
+        "text": "Give the carboprost quickly. Asthma is a reason to prefer it.",
+        "rationale": "Asthma is a reason to avoid it, not to prefer it."
+      },
+      {
+        "id": "c",
+        "text": "Give it and then ask the client to use a rescue inhaler only if they stop breathing.",
+        "rationale": "Waiting for apnea is not a safe trial of a drug that is contraindicated."
+      },
+      {
+        "id": "d",
+        "text": "Replace it with methylergonovine without an order, because all uterotonics are identical.",
+        "rationale": "The nurse does not swap uterotonics. Methylergonovine has its own problem in high blood pressure."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b2-pharm-12",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "pharmacology",
+    "difficulty": 3,
+    "specialty": "maternity",
+    "stem": "Ten minutes after a labor epidural the client feels faint. Blood pressure is 78/46, and the fetal heart rate has fallen. What should the nurse do first?",
+    "rationale": "Epidural anesthesia can dilate vessels and drop the blood pressure, which reduces blood flow to the uterus. The nurse turns the client to the side, gives oxygen, opens the intravenous fluid as ordered, and calls the anesthesia provider. Sitting the client upright is the wrong direction.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sit the client fully upright and slow the intravenous fluids.",
+        "rationale": "Upright position and less fluid worsen the low pressure."
+      },
+      {
+        "id": "b",
+        "text": "Document the pressure and wait 30 minutes, because epidurals always look like this.",
+        "rationale": "A pressure of 78/46 with a falling fetal heart rate is not a finding to watch for half an hour."
+      },
+      {
+        "id": "c",
+        "text": "Start the client walking to the bathroom to raise the pressure.",
+        "rationale": "Walking while faint after an epidural can cause a fall, and it does not restore uterine blood flow."
+      },
+      {
+        "id": "d",
+        "text": "Turn the client to the side, give oxygen, run the intravenous fluid as ordered, and notify anesthesia.",
+        "rationale": "Position, oxygen, fluid, and the anesthesia provider are the immediate response. A vasopressor is their decision."
+      }
+    ],
+    "correct": "d"
+  },
+  {
+    "id": "b2-pharm-13",
+    "type": "sata",
+    "category": "physiological",
+    "subcategory": "pharmacology",
+    "difficulty": 2,
+    "specialty": "psych",
+    "stem": "A client is taking phenelzine, an MAOI. Which teaching should the nurse include? Select all that apply.",
+    "rationale": "MAOIs plus tyramine can cause a hypertensive crisis. Aged cheeses, cured meats, and tap beer are classic sources. A sudden severe headache is a reason for emergency care. The drug is not stopped the day another antidepressant is started. A washout is required, and the prescriber manages that switch.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Avoid aged cheese, cured meats, and tap beer.",
+        "rationale": "These foods are high in tyramine and can trigger a dangerous rise in blood pressure."
+      },
+      {
+        "id": "b",
+        "text": "Go to emergency care for a sudden severe headache or a pounding heart.",
+        "rationale": "Those symptoms can be a hypertensive crisis, not a tension headache to sleep off."
+      },
+      {
+        "id": "c",
+        "text": "Start a second antidepressant the same morning and stop the MAOI at noon.",
+        "rationale": "Overlapping an MAOI with many antidepressants can cause serotonin syndrome. The prescriber sets a washout."
+      },
+      {
+        "id": "d",
+        "text": "Eat extra soy sauce and salami to keep the blood pressure from falling.",
+        "rationale": "Those foods add tyramine. They are not a blood-pressure treatment."
+      },
+      {
+        "id": "e",
+        "text": "Tell every new prescriber and the pharmacist that this drug is an MAOI.",
+        "rationale": "Drug interactions are the other half of the danger. The list has to travel with the client."
+      }
+    ],
+    "correct": [
+      "a",
+      "b",
+      "e"
+    ]
+  },
+  {
+    "id": "b2-pharm-14",
+    "type": "sata",
+    "category": "physiological",
+    "subcategory": "pharmacology",
+    "difficulty": 3,
+    "specialty": "med-surg",
+    "stem": "A client is starting rifampin for tuberculosis. Which teaching should the nurse include? Select all that apply.",
+    "rationale": "Rifampin turns body fluids orange and stains contacts and clothes. It induces liver enzymes, so hormonal contraception can fail and other drug levels can fall. The course is not stopped when the cough improves. Liver symptoms are reported.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Expect orange-red urine, sweat, and tears, and do not wear soft contact lenses that can stain.",
+        "rationale": "The color is harmless and startling. Soft lenses can be ruined."
+      },
+      {
+        "id": "b",
+        "text": "Stop the drug as soon as the cough is better, even if that is in 5 days.",
+        "rationale": "Stopping early breeds resistance. Tuberculosis treatment is a long planned course."
+      },
+      {
+        "id": "c",
+        "text": "Use a backup method of contraception if a hormonal method is the current plan.",
+        "rationale": "Rifampin lowers hormone levels. A backup method is needed. The exact method is chosen with the prescriber."
+      },
+      {
+        "id": "d",
+        "text": "Report yellow skin, dark urine, or unusual fatigue.",
+        "rationale": "Those can be liver injury. Rifampin is one of several tuberculosis drugs that affect the liver."
+      },
+      {
+        "id": "e",
+        "text": "Take an extra dose after a night of drinking to protect the liver.",
+        "rationale": "Alcohol adds liver risk. An extra dose is not protection."
+      }
+    ],
+    "correct": [
+      "a",
+      "c",
+      "d"
+    ]
+  },
+  {
+    "id": "b2-pharm-15",
+    "type": "sata",
+    "category": "physiological",
+    "subcategory": "pharmacology",
+    "difficulty": 3,
+    "specialty": "med-surg",
+    "stem": "A client is starting isoniazid. Which teaching should the nurse include? Select all that apply.",
+    "rationale": "Isoniazid can injure the liver and can cause nerve irritation that pyridoxine is often given to prevent. Alcohol is avoided. Numbness, tingling, and jaundice are reported. The drug is not stopped because the cough improved on day 3.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Avoid alcohol.",
+        "rationale": "Alcohol adds to the liver risk of isoniazid."
+      },
+      {
+        "id": "b",
+        "text": "Report numbness or tingling in the hands or feet.",
+        "rationale": "Peripheral neuropathy is a known effect. Pyridoxine is often prescribed to reduce it."
+      },
+      {
+        "id": "c",
+        "text": "Stop the drug when the fever leaves, and save the rest for a relative.",
+        "rationale": "Partial treatment breeds resistant tuberculosis. Sharing the bottle is unsafe."
+      },
+      {
+        "id": "d",
+        "text": "Report yellow skin, dark urine, or severe fatigue.",
+        "rationale": "These can be hepatitis and need a prompt call."
+      },
+      {
+        "id": "e",
+        "text": "Take it with a large amount of antacid at the same moment so the stomach is coated.",
+        "rationale": "Antacids can reduce absorption. The doses are separated if an antacid is needed."
+      }
+    ],
+    "correct": [
+      "a",
+      "b",
+      "d"
+    ]
+  },
+  {
+    "id": "b2-pharm-16",
+    "type": "sata",
+    "category": "physiological",
+    "subcategory": "pharmacology",
+    "difficulty": 2,
+    "specialty": "med-surg",
+    "stem": "A client is taking metoprolol. Which teaching should the nurse include? Select all that apply.",
+    "rationale": "The pulse and blood pressure are checked. The drug is not stopped suddenly. It can mask a fast heartbeat during low blood sugar, so people with diabetes watch other symptoms. Wheezing on a nonselective beta blocker is a reason to call. A missed dose is not doubled.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Check the pulse and blood pressure and hold the dose if they are below the numbers on the plan.",
+        "rationale": "The plan sets the hold points. The nurse does not invent a different pulse cutoff."
+      },
+      {
+        "id": "b",
+        "text": "Stop the drug today if the client feels well, with no taper.",
+        "rationale": "Stopping suddenly can cause rebound high blood pressure or chest pain."
+      },
+      {
+        "id": "c",
+        "text": "If the client has diabetes, do not rely on a fast heartbeat as the only sign of low blood sugar.",
+        "rationale": "Beta blockers can hide tachycardia. Sweating and shakiness may still occur and should be taught."
+      },
+      {
+        "id": "d",
+        "text": "Report new wheezing or trouble breathing.",
+        "rationale": "Beta blockade can tighten airways, especially with nonselective drugs or higher doses."
+      },
+      {
+        "id": "e",
+        "text": "If a dose is missed, take twice as much at the next time.",
+        "rationale": "Doubling can drop the heart rate and pressure too far."
+      }
+    ],
+    "correct": [
+      "a",
+      "c",
+      "d"
+    ]
+  },
+  {
+    "id": "b2-pharm-17",
+    "type": "matrix-mc",
+    "category": "physiological",
+    "subcategory": "pharmacology",
+    "difficulty": 4,
+    "specialty": "critical-care",
+    "stem": "For each overdose, choose the reversal agent the nurse expects when the provider orders one.",
+    "rationale": "Flumazenil reverses benzodiazepines but can trigger seizures in a person who depends on them, so it is not casual. Acetylcysteine is the antidote for acetaminophen. Digoxin immune fab is for serious digoxin toxicity. Protamine reverses heparin. Each agent is given only when it is ordered.",
+    "columns": [
+      {
+        "id": "flu",
+        "text": "Flumazenil"
+      },
+      {
+        "id": "ace",
+        "text": "Acetylcysteine"
+      },
+      {
+        "id": "fab",
+        "text": "Digoxin immune fab"
+      },
+      {
+        "id": "pro",
+        "text": "Protamine"
+      }
+    ],
+    "rows": [
+      {
+        "id": "r1",
+        "text": "Benzodiazepine sedation with slow breathing, in a client who does not take benzodiazepines chronically, and the provider orders reversal.",
+        "rationale": "Flumazenil is the specific reversal. It is avoided or used with great care if the client depends on benzodiazepines, because seizures can follow."
+      },
+      {
+        "id": "r2",
+        "text": "A large acetaminophen ingestion, with the poison center recommending antidote treatment.",
+        "rationale": "Acetylcysteine protects the liver after acetaminophen overdose. The timing follows the protocol, not a guess."
+      },
+      {
+        "id": "r3",
+        "text": "Severe digoxin toxicity with dangerous rhythm changes.",
+        "rationale": "Digoxin immune fab binds digoxin. After it is given, a digoxin level is hard to interpret."
+      },
+      {
+        "id": "r4",
+        "text": "Heparin infusion with serious bleeding and a decision to reverse.",
+        "rationale": "Protamine reverses heparin. It does not reverse every anticoagulant."
+      }
+    ],
+    "correct": {
+      "r1": "flu",
+      "r2": "ace",
+      "r3": "fab",
+      "r4": "pro"
+    }
+  },
+  {
+    "id": "b2-pharm-18",
+    "type": "matrix-mc",
+    "category": "physiological",
+    "subcategory": "pharmacology",
+    "difficulty": 1,
+    "specialty": "fundamentals",
+    "stem": "For each intravenous fluid, choose the tonicity the nurse uses to think about fluid shift.",
+    "rationale": "Isotonic fluid stays in the vessels. Hypotonic fluid shifts into cells. Hypertonic fluid pulls fluid out of cells. Lactated Ringer's and 0.9 percent sodium chloride are isotonic. 0.45 percent sodium chloride is hypotonic. 3 percent sodium chloride is hypertonic and is not a routine hydration fluid.",
+    "columns": [
+      {
+        "id": "iso",
+        "text": "Isotonic"
+      },
+      {
+        "id": "hypo",
+        "text": "Hypotonic"
+      },
+      {
+        "id": "hyper",
+        "text": "Hypertonic"
+      }
+    ],
+    "rows": [
+      {
+        "id": "r1",
+        "text": "Lactated Ringer's",
+        "rationale": "Lactated Ringer's is isotonic. It is used for volume, not for shrinking swollen cells."
+      },
+      {
+        "id": "r2",
+        "text": "0.9 percent sodium chloride",
+        "rationale": "Normal saline is isotonic. It expands vascular volume."
+      },
+      {
+        "id": "r3",
+        "text": "0.45 percent sodium chloride",
+        "rationale": "Half-strength saline is hypotonic and moves water into cells. It is not the fluid for a client with rising intracranial pressure."
+      },
+      {
+        "id": "r4",
+        "text": "3 percent sodium chloride",
+        "rationale": "Three percent saline is hypertonic. It is reserved for specific, closely watched problems such as severe symptomatic hyponatremia."
+      }
+    ],
+    "correct": {
+      "r1": "iso",
+      "r2": "iso",
+      "r3": "hypo",
+      "r4": "hyper"
+    }
+  },
+  {
+    "id": "b2-pharm-19",
+    "type": "matrix-mr",
+    "category": "physiological",
+    "subcategory": "pharmacology",
+    "difficulty": 4,
+    "specialty": "med-surg",
+    "stem": "For each drug, select every teaching point that applies. More than one may apply.",
+    "rationale": "Rifampin stains fluids and induces enzymes that lower contraceptive hormone levels. Metronidazole interacts with alcohol. A statin such as atorvastatin is a reason to report unexplained muscle pain. The points are not interchangeable.",
+    "columns": [
+      {
+        "id": "alc",
+        "text": "Avoid alcohol during treatment"
+      },
+      {
+        "id": "orange",
+        "text": "Expect orange body fluids"
+      },
+      {
+        "id": "backup",
+        "text": "Use backup contraception"
+      },
+      {
+        "id": "muscle",
+        "text": "Report unexplained muscle pain"
+      }
+    ],
+    "rows": [
+      {
+        "id": "rif",
+        "text": "Rifampin",
+        "rationale": "Rifampin turns fluids orange and can make hormonal contraception less effective. Alcohol is not its signature interaction, and muscle pain is the statin warning."
+      },
+      {
+        "id": "met",
+        "text": "Metronidazole",
+        "rationale": "Alcohol during metronidazole, and for the interval after it, can cause a severe reaction."
+      },
+      {
+        "id": "stat",
+        "text": "Atorvastatin",
+        "rationale": "Unexplained muscle pain on a statin is reported because of possible muscle injury."
+      }
+    ],
+    "correct": {
+      "rif": [
+        "orange",
+        "backup"
+      ],
+      "met": [
+        "alc"
+      ],
+      "stat": [
+        "muscle"
+      ]
+    }
+  },
+  {
+    "id": "b2-pharm-20",
+    "type": "matrix-mr",
+    "category": "physiological",
+    "subcategory": "pharmacology",
+    "difficulty": 2,
+    "specialty": "med-surg",
+    "stem": "For each drug, select every value the nurse monitors. More than one may apply.",
+    "rationale": "Gentamicin can harm hearing and kidneys, so both are watched. Furosemide lowers potassium. Heparin is watched for bleeding. Regular insulin is watched with glucose. The columns are not a menu to select for every drug.",
+    "columns": [
+      {
+        "id": "k",
+        "text": "Potassium"
+      },
+      {
+        "id": "bleed",
+        "text": "Bleeding"
+      },
+      {
+        "id": "glu",
+        "text": "Glucose"
+      },
+      {
+        "id": "ear",
+        "text": "Hearing and kidney function"
+      }
+    ],
+    "rows": [
+      {
+        "id": "gent",
+        "text": "Gentamicin",
+        "rationale": "Aminoglycosides are ototoxic and nephrotoxic. Both hearing changes and creatinine are part of the watch."
+      },
+      {
+        "id": "fur",
+        "text": "Furosemide",
+        "rationale": "Loop diuretics waste potassium. The level and the signs of a low level are monitored."
+      },
+      {
+        "id": "hep",
+        "text": "Heparin",
+        "rationale": "Bleeding is the major risk. The lab target on the report is used rather than one universal aPTT number."
+      },
+      {
+        "id": "ins",
+        "text": "Regular insulin",
+        "rationale": "Insulin lowers glucose and also shifts potassium into cells. Both are watched, especially with intravenous insulin or with a client whose potassium is already low."
+      }
+    ],
+    "correct": {
+      "gent": [
+        "ear"
+      ],
+      "fur": [
+        "k"
+      ],
+      "hep": [
+        "bleed"
+      ],
+      "ins": [
+        "glu",
+        "k"
+      ]
+    }
+  },
+  {
+    "id": "b2-pharm-21",
+    "type": "bowtie",
+    "category": "physiological",
+    "subcategory": "pharmacology",
+    "difficulty": 5,
+    "specialty": "psych",
+    "stem": "A client who takes sertraline was just given a dose of an MAOI by mistake. An hour later the client is agitated, febrile at 39.4 C, shivering, and has bilateral ankle clonus. Complete the bowtie.",
+    "rationale": "Agitation, high fever, shivering, and clonus after an SSRI plus an MAOI fit serotonin syndrome. The drugs are stopped, the provider is called, and cooling and support start. More sertraline is not the treatment. Lead-pipe rigidity without clonus would suggest a different emergency, and that is not this picture.",
+    "actions": [
+      {
+        "id": "a1",
+        "text": "Stop both serotonergic drugs and notify the provider now.",
+        "rationale": "The combination is the trigger. Neither drug is continued while the client is toxic."
+      },
+      {
+        "id": "a2",
+        "text": "Start cooling measures and support airway, breathing, and circulation.",
+        "rationale": "The fever and the autonomic storm are treated while help arrives. The client is not left alone."
+      },
+      {
+        "id": "a3",
+        "text": "Give an extra dose of sertraline so the MAOI is balanced.",
+        "rationale": "More serotonin drug worsens the syndrome."
+      },
+      {
+        "id": "a4",
+        "text": "Bundle the client in heavy blankets to stop the shivering.",
+        "rationale": "Shivering is part of the toxicity. Extra heat raises the temperature further."
+      },
+      {
+        "id": "a5",
+        "text": "Send the client to walk it off in the hallway.",
+        "rationale": "A febrile, agitated client with clonus is not safe to walk alone, and walking does not clear the drugs."
+      }
+    ],
+    "conditions": [
+      {
+        "id": "c1",
+        "text": "Serotonin syndrome",
+        "rationale": "The drug combination plus clonus, fever, shivering, and agitation is serotonin syndrome."
+      },
+      {
+        "id": "c2",
+        "text": "Ordinary flu",
+        "rationale": "A flu does not appear an hour after this drug error with bilateral clonus."
+      },
+      {
+        "id": "c3",
+        "text": "Opioid withdrawal",
+        "rationale": "Opioid withdrawal is yawning, tearing, and diarrhea, not clonus and a 39.4 C fever from an antidepressant mix-up."
+      }
+    ],
+    "parameters": [
+      {
+        "id": "p1",
+        "text": "Temperature and muscle activity, including clonus",
+        "rationale": "The fever and the clonus should ease if the syndrome is coming under control."
+      },
+      {
+        "id": "p2",
+        "text": "Blood pressure, heart rate, and mental status",
+        "rationale": "Autonomic swings and agitation are part of the danger and are rechecked."
+      },
+      {
+        "id": "p3",
+        "text": "Favorite television channel",
+        "rationale": "Entertainment is not a safety parameter."
+      },
+      {
+        "id": "p4",
+        "text": "Shoe size",
+        "rationale": "Shoe size is unrelated."
+      },
+      {
+        "id": "p5",
+        "text": "The color of the hospital socks",
+        "rationale": "Sock color does not measure serotonin toxicity."
+      }
+    ],
+    "correct": {
+      "actions": [
+        "a1",
+        "a2"
+      ],
+      "condition": "c1",
+      "parameters": [
+        "p1",
+        "p2"
+      ]
+    }
+  },
+  {
+    "id": "b2-pharm-22",
+    "type": "bowtie",
+    "category": "physiological",
+    "subcategory": "pharmacology",
+    "difficulty": 4,
+    "specialty": "critical-care",
+    "stem": "A dopamine infusion has infiltrated. The forearm is pale, cold, and swollen, and the client reports burning. Complete the bowtie.",
+    "rationale": "A vasopressor leaking into tissue is extravasation. The infusion stops. The catheter is left in place so an antidote can be given into the site if the provider orders it. The nurse does not flush more dopamine through the swollen site.",
+    "actions": [
+      {
+        "id": "a1",
+        "text": "Stop the infusion.",
+        "rationale": "More drug into the tissue extends the injury. The pump stops."
+      },
+      {
+        "id": "a2",
+        "text": "Leave the catheter in place, notify the provider, and prepare for the ordered antidote into the site.",
+        "rationale": "The line is the route for the antidote, often phentolamine, if the provider orders it. Pulling the line first throws that route away."
+      },
+      {
+        "id": "a3",
+        "text": "Flush the line hard with more dopamine to clear it.",
+        "rationale": "Flushing the vesicant deeper into the tissue worsens the damage."
+      },
+      {
+        "id": "a4",
+        "text": "Apply a heating pad and keep the infusion running.",
+        "rationale": "Heat and continued drug increase local injury."
+      },
+      {
+        "id": "a5",
+        "text": "Raise the rate so the blood pressure does not fall, even though the site is swollen.",
+        "rationale": "A rate increase through a blown site does not help the blood pressure and harms the arm."
+      }
+    ],
+    "conditions": [
+      {
+        "id": "c1",
+        "text": "Dopamine extravasation",
+        "rationale": "Pallor, cold, swelling, and burning at a dopamine site mean the drug is in the tissue."
+      },
+      {
+        "id": "c2",
+        "text": "A well-functioning intravenous line",
+        "rationale": "A working line is not pale, cold, and burning."
+      },
+      {
+        "id": "c3",
+        "text": "An allergic rash on the chest",
+        "rationale": "The findings are at the insertion site, not a chest rash."
+      }
+    ],
+    "parameters": [
+      {
+        "id": "p1",
+        "text": "Color, temperature, and pain at the site",
+        "rationale": "The tissue should not get paler or more painful after the infusion stops."
+      },
+      {
+        "id": "p2",
+        "text": "Blood pressure and the new, patent infusion if one is started",
+        "rationale": "The client still needs a blood pressure, through a line that is actually in the vein."
+      },
+      {
+        "id": "p3",
+        "text": "The brand of tape",
+        "rationale": "Tape brand is not a clinical parameter."
+      },
+      {
+        "id": "p4",
+        "text": "How many pumps are on the pole",
+        "rationale": "Pump count does not measure the tissue."
+      },
+      {
+        "id": "p5",
+        "text": "The roommate's blood pressure",
+        "rationale": "The roommate is not the parameter."
+      }
+    ],
+    "correct": {
+      "actions": [
+        "a1",
+        "a2"
+      ],
+      "condition": "c1",
+      "parameters": [
+        "p1",
+        "p2"
+      ]
+    }
+  },
+  {
+    "id": "b2-pharm-23",
+    "type": "dropdown-cloze",
+    "category": "physiological",
+    "subcategory": "pharmacology",
+    "difficulty": 4,
+    "specialty": "med-surg",
+    "stem": "A client who already takes warfarin is starting levothyroxine. Complete the teaching about how the two drugs interact.",
+    "rationale": "Starting or raising levothyroxine increases the effect of warfarin, so the INR can climb. The INR is checked more often. The client does not change either dose alone, and vitamin K foods are not suddenly banned or suddenly doubled.",
+    "parts": [
+      {
+        "kind": "text",
+        "text": "After levothyroxine is started, warfarin may "
+      },
+      {
+        "kind": "blank",
+        "id": "b1",
+        "aria": "effect",
+        "options": [
+          {
+            "id": "strong",
+            "text": "work more strongly, so the INR is checked more often",
+            "rationale": "Thyroid hormone raises warfarin effect. Bleeding risk goes up if the INR is not rechecked."
+          },
+          {
+            "id": "stop",
+            "text": "stop working, so the client should double the warfarin tonight",
+            "rationale": "The interaction is the other direction. Doubling warfarin without a plan is dangerous."
+          },
+          {
+            "id": "none",
+            "text": "be ignored, because the two drugs never interact",
+            "rationale": "They do interact. Ignoring the INR misses a rising level."
+          }
+        ]
+      },
+      {
+        "kind": "text",
+        "text": ", and the client should "
+      },
+      {
+        "kind": "blank",
+        "id": "b2",
+        "aria": "action",
+        "options": [
+          {
+            "id": "report",
+            "text": "report unusual bruising or bleeding and wait for the prescriber before changing either dose",
+            "rationale": "Bleeding is reported. Dose changes belong to the prescriber who can see the INR."
+          },
+          {
+            "id": "vitamin",
+            "text": "eat a large spinach meal one day and none the next to reset the INR",
+            "rationale": "Wild swings in vitamin K make the INR unstable. The usual teaching is a steady intake."
+          },
+          {
+            "id": "skip",
+            "text": "skip warfarin for a month whenever a thyroid tablet is taken",
+            "rationale": "A month without warfarin, if it was prescribed for a clot or a valve, can be dangerous. The prescriber adjusts it."
+          }
+        ]
+      },
+      {
+        "kind": "text",
+        "text": "."
+      }
+    ],
+    "correct": {
+      "b1": "strong",
+      "b2": "report"
+    }
+  },
+  {
+    "id": "b2-pharm-24",
+    "type": "dropdown-cloze",
+    "category": "physiological",
+    "subcategory": "pharmacology",
+    "difficulty": 3,
+    "specialty": "med-surg",
+    "stem": "Complete the plan for giving phenytoin through a feeding tube.",
+    "rationale": "Continuous formula binds phenytoin and lowers the absorbed dose. The feeding is paused before and after the dose for the interval on the protocol. The dose is not stirred into the formula bag. The tube is flushed.",
+    "parts": [
+      {
+        "kind": "text",
+        "text": "The nurse "
+      },
+      {
+        "kind": "blank",
+        "id": "b1",
+        "aria": "feeding",
+        "options": [
+          {
+            "id": "pause",
+            "text": "pauses the feeding before and after the dose for the interval on the protocol",
+            "rationale": "Separating the drug from the formula keeps the dose from binding to the feed."
+          },
+          {
+            "id": "mix",
+            "text": "stirs the phenytoin into the formula bag so it drips all day",
+            "rationale": "Mixing into the bag binds the drug and makes the dose unpredictable."
+          },
+          {
+            "id": "skip",
+            "text": "stops the phenytoin because a feeding tube means the drug is no longer needed",
+            "rationale": "The seizure drug is still needed. The method of giving it changes."
+          }
+        ]
+      },
+      {
+        "kind": "text",
+        "text": " and "
+      },
+      {
+        "kind": "blank",
+        "id": "b2",
+        "aria": "flush",
+        "options": [
+          {
+            "id": "flush",
+            "text": "flushes the tube before and after the dose",
+            "rationale": "A flush moves the drug through and keeps formula from sitting on it."
+          },
+          {
+            "id": "color",
+            "text": "adds food coloring so the formula looks different",
+            "rationale": "Color does not change absorption."
+          },
+          {
+            "id": "double",
+            "text": "doubles the dose every day the feeding is running, without a level",
+            "rationale": "Dose changes follow levels and the prescriber. A daily double is not safe."
+          }
+        ]
+      },
+      {
+        "kind": "text",
+        "text": "."
+      }
+    ],
+    "correct": {
+      "b1": "pause",
+      "b2": "flush"
+    }
+  },
+  {
+    "id": "b2-pharm-25",
+    "type": "dropdown-cloze",
+    "category": "physiological",
+    "subcategory": "pharmacology",
+    "difficulty": 3,
+    "specialty": "med-surg",
+    "stem": "Complete the teaching a nurse gives a family about glucagon.",
+    "rationale": "Glucagon is for a low-blood-sugar emergency when the person cannot safely swallow. It uses liver stores, so it may fail if those stores are gone. Vomiting is common, so the person is turned on the side. A carbohydrate is given when they can swallow. It is not a daily substitute for insulin.",
+    "parts": [
+      {
+        "kind": "text",
+        "text": "Glucagon is used when the person "
+      },
+      {
+        "kind": "blank",
+        "id": "b1",
+        "aria": "when",
+        "options": [
+          {
+            "id": "cant",
+            "text": "cannot safely swallow, and then the person is turned on the side",
+            "rationale": "A confused or unconscious person cannot take juice. Vomiting after glucagon makes the side position important."
+          },
+          {
+            "id": "juice",
+            "text": "is awake and asking for juice",
+            "rationale": "An awake person who can swallow gets a fast carbohydrate, not a glucagon injection as the first step."
+          },
+          {
+            "id": "daily",
+            "text": "needs a daily replacement for insulin",
+            "rationale": "Glucagon raises glucose briefly. It does not replace insulin."
+          }
+        ]
+      },
+      {
+        "kind": "text",
+        "text": ". After the person wakes, the family "
+      },
+      {
+        "kind": "blank",
+        "id": "b2",
+        "aria": "after",
+        "options": [
+          {
+            "id": "carb",
+            "text": "gives a carbohydrate snack once swallowing is safe",
+            "rationale": "Glucagon can wear off. Food restocks glucose and replaces the stores that were used."
+          },
+          {
+            "id": "sleep",
+            "text": "lets the person sleep face-down with no food and no recheck",
+            "rationale": "Face-down sleep after vomiting is unsafe, and the glucose can fall again."
+          },
+          {
+            "id": "insulin",
+            "text": "gives a large extra dose of insulin",
+            "rationale": "More insulin will drop the glucose again. It is the wrong direction."
+          }
+        ]
+      },
+      {
+        "kind": "text",
+        "text": "."
+      }
+    ],
+    "correct": {
+      "b1": "cant",
+      "b2": "carb"
+    }
+  },
+  {
+    "id": "b2-pharm-26",
+    "type": "drag-cloze",
+    "category": "physiological",
+    "subcategory": "pharmacology",
+    "difficulty": 3,
+    "specialty": "peds",
+    "stem": "A child weighs 18 kg. The order is 5 mg of medicine per kilogram. The bottle is 50 mg per mL. Complete the dose.",
+    "rationale": "Eighteen kilograms times 5 mg is 90 mg. Ninety milligrams divided by 50 mg per mL is 1.8 mL. The nurse multiplies weight by the ordered amount per kilogram first, then divides by the concentration. Rounding happens once, at the end, the way the order asks.",
+    "sentence": [
+      {
+        "kind": "text",
+        "text": "The nurse draws up "
+      },
+      {
+        "kind": "blank",
+        "id": "b1",
+        "aria": "milligrams"
+      },
+      {
+        "kind": "text",
+        "text": ", which is "
+      },
+      {
+        "kind": "blank",
+        "id": "b2",
+        "aria": "volume"
+      },
+      {
+        "kind": "text",
+        "text": "."
+      }
+    ],
+    "options": [
+      {
+        "id": "mg",
+        "text": "90 mg",
+        "rationale": "18 times 5 mg is 90 mg. That is the dose before it is converted to a volume."
+      },
+      {
+        "id": "ml",
+        "text": "1.8 mL",
+        "rationale": "90 mg divided by 50 mg per mL is 1.8 mL."
+      },
+      {
+        "id": "half",
+        "text": "45 mg",
+        "rationale": "45 mg would be 2.5 mg per kilogram, which is not the order."
+      },
+      {
+        "id": "big",
+        "text": "18 mL",
+        "rationale": "18 mL would be 900 mg of this bottle, ten times the ordered dose."
+      },
+      {
+        "id": "drop",
+        "text": "0.18 mL",
+        "rationale": "0.18 mL is a decimal slip. It would give 9 mg, not 90 mg."
+      }
+    ],
+    "correct": {
+      "b1": "mg",
+      "b2": "ml"
+    }
+  },
+  {
+    "id": "b2-pharm-27",
+    "type": "drag-cloze",
+    "category": "physiological",
+    "subcategory": "pharmacology",
+    "difficulty": 2,
+    "specialty": "fundamentals",
+    "stem": "An order says to infuse 1,000 mL of 0.9 percent sodium chloride over 8 hours. No drop factor is given. Complete the rate.",
+    "rationale": "Volume divided by hours is the pump rate. 1,000 divided by 8 is 125 mL per hour. Drops per minute cannot be calculated without a drop factor, so that answer is a trap.",
+    "sentence": [
+      {
+        "kind": "text",
+        "text": "The pump is set to "
+      },
+      {
+        "kind": "blank",
+        "id": "b1",
+        "aria": "rate"
+      },
+      {
+        "kind": "text",
+        "text": " because "
+      },
+      {
+        "kind": "blank",
+        "id": "b2",
+        "aria": "reason"
+      },
+      {
+        "kind": "text",
+        "text": "."
+      }
+    ],
+    "options": [
+      {
+        "id": "rate",
+        "text": "125 mL per hour",
+        "rationale": "1,000 mL divided by 8 hours is 125 mL per hour."
+      },
+      {
+        "id": "why",
+        "text": "the volume in milliliters is divided by the hours",
+        "rationale": "That is the pump calculation. No drop factor was provided, and none is needed for milliliters per hour."
+      },
+      {
+        "id": "fast",
+        "text": "1,000 mL per hour",
+        "rationale": "That would finish the bag in 1 hour, not 8."
+      },
+      {
+        "id": "gtt",
+        "text": "125 drops per minute",
+        "rationale": "Drops per minute need a drop factor. The order did not give one, and the pump uses milliliters."
+      },
+      {
+        "id": "eighty",
+        "text": "80 mL per hour",
+        "rationale": "80 is not 1,000 divided by 8."
+      }
+    ],
+    "correct": {
+      "b1": "rate",
+      "b2": "why"
+    }
+  },
+  {
+    "id": "b2-pharm-28",
+    "type": "highlight-text",
+    "category": "physiological",
+    "subcategory": "pharmacology",
+    "difficulty": 2,
+    "specialty": "med-surg",
+    "stem": "Select the statements that are correct teaching about a fentanyl patch.",
+    "rationale": "The patch goes on intact skin, the old patch comes off, and heat is avoided. The patch is not cut, not placed over broken skin, and not thrown loose into a trash can where a child can find it.",
+    "segments": [
+      {
+        "text": "Teach the client: ",
+        "selectable": false
+      },
+      {
+        "id": "s1",
+        "text": "Remove the old patch before applying a new one to clean, intact skin. ",
+        "selectable": true,
+        "rationale": "Two patches at once are a double dose. Intact skin absorbs the drug as designed."
+      },
+      {
+        "id": "s2",
+        "text": "Do not cut the patch or place a heating pad over it. ",
+        "selectable": true,
+        "rationale": "Cutting dumps the drug. Heat speeds absorption and can cause overdose."
+      },
+      {
+        "id": "s3",
+        "text": "Fold the used patch sticky sides together and discard it where a child cannot reach it. ",
+        "selectable": true,
+        "rationale": "Used patches still hold drug. Folding and a safe discard protect children and pets."
+      },
+      {
+        "id": "s4",
+        "text": "Cut the patch in half if the pain is mild, and warm it with a heating pad.",
+        "selectable": true,
+        "rationale": "Both of those actions are unsafe and contradict the correct teaching."
+      }
+    ],
+    "correct": [
+      "s1",
+      "s2",
+      "s3"
+    ]
+  },
+  {
+    "id": "b2-pharm-29",
+    "type": "highlight-text",
+    "category": "physiological",
+    "subcategory": "pharmacology",
+    "difficulty": 2,
+    "specialty": "psych",
+    "stem": "A client on an MAOI is choosing lunch. Select the foods that are high in tyramine and should be avoided.",
+    "rationale": "Aged cheese, cured meats, and tap beer are high in tyramine. Fresh grilled chicken, a plain roll, and milk are ordinary choices. The list is about aged and fermented foods, not about all protein.",
+    "segments": [
+      {
+        "text": "The menu includes ",
+        "selectable": false
+      },
+      {
+        "id": "s1",
+        "text": "aged cheddar, ",
+        "selectable": true,
+        "rationale": "Aged cheese is a classic high-tyramine food and can trigger a blood-pressure crisis with an MAOI."
+      },
+      {
+        "id": "s2",
+        "text": "a salami sandwich, ",
+        "selectable": true,
+        "rationale": "Cured salami is high in tyramine and is avoided."
+      },
+      {
+        "id": "s3",
+        "text": "a bottle of tap beer, ",
+        "selectable": true,
+        "rationale": "Tap and some draft beers can contain tyramine. They are not a safe 'small toast' on an MAOI."
+      },
+      {
+        "id": "s4",
+        "text": "grilled chicken, ",
+        "selectable": true,
+        "rationale": "Freshly cooked chicken is an ordinary protein and is not an aged food."
+      },
+      {
+        "id": "s5",
+        "text": "a plain roll, and a glass of milk.",
+        "selectable": true,
+        "rationale": "A roll and milk are not high-tyramine choices."
+      }
+    ],
+    "correct": [
+      "s1",
+      "s2",
+      "s3"
+    ]
+  },
+  {
+    "id": "b2-pharm-30",
+    "type": "highlight-table",
+    "category": "physiological",
+    "subcategory": "pharmacology",
+    "difficulty": 4,
+    "specialty": "med-surg",
+    "stem": "Four orders just printed. Select the medication situations the nurse should question before giving the dose.",
+    "rationale": "Methylergonovine raises blood pressure and is questioned when the pressure is already high. Type A red cells are not given to a type O-negative client. Ondansetron with apomorphine can cause a dangerous drop in blood pressure. A scheduled acetaminophen dose within the plan, with no liver disease, is appropriate.",
+    "columns": [
+      "Situation",
+      "Order"
+    ],
+    "rows": [
+      {
+        "cells": [
+          {
+            "text": "Blood pressure 172/108 after birth",
+            "selectable": false
+          },
+          {
+            "id": "c1",
+            "text": "Methylergonovine now",
+            "selectable": true,
+            "rationale": "Methylergonovine contracts the uterus and also raises blood pressure. It is questioned when the pressure is already severe."
+          }
+        ]
+      },
+      {
+        "cells": [
+          {
+            "text": "Blood type O negative",
+            "selectable": false
+          },
+          {
+            "id": "c2",
+            "text": "Transfuse type A positive red cells",
+            "selectable": true,
+            "rationale": "Type O negative clients do not receive type A red cells. That unit is stopped before it is hung."
+          }
+        ]
+      },
+      {
+        "cells": [
+          {
+            "text": "Mild headache, no liver disease, under the daily acetaminophen limit",
+            "selectable": false
+          },
+          {
+            "id": "c3",
+            "text": "Scheduled acetaminophen tablet",
+            "selectable": true,
+            "rationale": "A dose inside the plan, with no liver disease, is an appropriate order."
+          }
+        ]
+      },
+      {
+        "cells": [
+          {
+            "text": "Apomorphine started this morning",
+            "selectable": false
+          },
+          {
+            "id": "c4",
+            "text": "Ondansetron for nausea",
+            "selectable": true,
+            "rationale": "Ondansetron and apomorphine together can cause severe hypotension and loss of consciousness. The combination is questioned."
+          }
+        ]
+      }
+    ],
+    "correct": [
+      "c1",
+      "c2",
+      "c4"
+    ]
+  },
+  {
+    "id": "b2-pharm-31",
+    "type": "highlight-table",
+    "category": "physiological",
+    "subcategory": "pharmacology",
+    "difficulty": 4,
+    "specialty": "med-surg",
+    "stem": "The laboratory report prints its own reference ranges. Select the results that are outside the range on this report and need the prescriber.",
+    "rationale": "Use the range printed on the report. A result inside that range is not called toxic just because a different book uses a different number. Theophylline and phenytoin on this report are above the printed range. Lithium and potassium on this report are inside it.",
+    "columns": [
+      "Test",
+      "Result on this report"
+    ],
+    "rows": [
+      {
+        "cells": [
+          {
+            "text": "Theophylline, reference 10 to 20 mcg/mL",
+            "selectable": false
+          },
+          {
+            "id": "c1",
+            "text": "32 mcg/mL",
+            "selectable": true,
+            "rationale": "32 is above the range this report printed. Nausea, a fast heart rate, or seizures would fit toxicity, and the prescriber is told."
+          }
+        ]
+      },
+      {
+        "cells": [
+          {
+            "text": "Lithium, reference 0.6 to 1.2 mmol/L",
+            "selectable": false
+          },
+          {
+            "id": "c2",
+            "text": "0.9 mmol/L",
+            "selectable": true,
+            "rationale": "0.9 sits inside the range printed here. It is not a toxic result on this report."
+          }
+        ]
+      },
+      {
+        "cells": [
+          {
+            "text": "Phenytoin, reference 10 to 20 mcg/mL",
+            "selectable": false
+          },
+          {
+            "id": "c3",
+            "text": "28 mcg/mL",
+            "selectable": true,
+            "rationale": "28 is above the printed range. Unsteady walking or slurred speech would fit, and the dose is questioned."
+          }
+        ]
+      },
+      {
+        "cells": [
+          {
+            "text": "Potassium, reference 3.5 to 5.0 mEq/L",
+            "selectable": false
+          },
+          {
+            "id": "c4",
+            "text": "4.0 mEq/L",
+            "selectable": true,
+            "rationale": "4.0 is inside the printed range."
+          }
+        ]
+      }
+    ],
+    "correct": [
+      "c1",
+      "c3"
+    ]
+  },
+  {
+    "id": "b2-pharm-32",
+    "type": "ordered-response",
+    "category": "physiological",
+    "subcategory": "pharmacology",
+    "difficulty": 1,
+    "specialty": "fundamentals",
+    "stem": "Place the steps for giving an eye drop in order, first to last.",
+    "rationale": "The nurse cleans the hands, pulls the lower lid down to make a pocket, drops the medicine into that pocket without touching the eye, and then presses the inner corner so less drug drains into the throat.",
+    "options": [
+      {
+        "id": "hand",
+        "text": "Perform hand hygiene and confirm the eye and the drug.",
+        "rationale": "The right eye and the right drug are confirmed before the bottle is opened. Hands are clean."
+      },
+      {
+        "id": "lid",
+        "text": "Tilt the head back and pull the lower lid down to form a pocket.",
+        "rationale": "The conjunctival sac is the pocket. The drop does not land on the cornea from a height if it can be placed in the pocket."
+      },
+      {
+        "id": "drop",
+        "text": "Instill the drop into the pocket without letting the bottle tip touch the eye.",
+        "rationale": "Touching the eye contaminates the bottle and can injure the cornea."
+      },
+      {
+        "id": "press",
+        "text": "Ask the client to close the eye gently and press the inner corner for a minute.",
+        "rationale": "Punctal pressure reduces systemic absorption. The eye is not squeezed shut hard, which can push the drop out."
+      }
+    ],
+    "correct": [
+      "hand",
+      "lid",
+      "drop",
+      "press"
+    ]
+  }
+]

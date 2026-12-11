@@ -1,0 +1,891 @@
+[
+  {
+    "id": "b2-hpm-01",
+    "type": "multiple-choice",
+    "category": "health-promotion",
+    "subcategory": "health-promotion",
+    "difficulty": 2,
+    "specialty": "maternity",
+    "stem": "A client's last menstrual period started on August 10. Using Naegele's rule, which estimated due date should the nurse calculate?",
+    "rationale": "Naegele's rule adds 7 days to the first day of the last menstrual period, subtracts 3 months, and moves the year forward when needed. August 10 plus 7 days is August 17, minus 3 months is May 17 of the next year. It is an estimate, and ultrasound can revise it.",
+    "options": [
+      {
+        "id": "a",
+        "text": "August 17 of the same year.",
+        "rationale": "Adding 7 days and forgetting to subtract 3 months leaves the due date in the wrong season."
+      },
+      {
+        "id": "b",
+        "text": "November 17 of the same year.",
+        "rationale": "Adding 3 months instead of subtracting them moves the date the wrong direction."
+      },
+      {
+        "id": "c",
+        "text": "May 17 of the following year.",
+        "rationale": "August 10 plus 7 days is August 17. Three months earlier is May 17 of the next year."
+      },
+      {
+        "id": "d",
+        "text": "May 10 of the following year.",
+        "rationale": "This subtracts 3 months but forgets to add the 7 days."
+      }
+    ],
+    "correct": "c"
+  },
+  {
+    "id": "b2-hpm-02",
+    "type": "dropdown-cloze",
+    "category": "health-promotion",
+    "subcategory": "health-promotion",
+    "difficulty": 3,
+    "specialty": "maternity",
+    "stem": "A client is pregnant now. The only other pregnancy ended in a birth at 39 weeks, and that child is living. Complete the GTPAL description.",
+    "rationale": "Gravidity counts every pregnancy, including the current one, so this client is G2. The earlier birth was term, so T is 1. There is no preterm birth, no abortion, and one living child.",
+    "parts": [
+      {
+        "kind": "text",
+        "text": "The record is "
+      },
+      {
+        "kind": "blank",
+        "id": "b1",
+        "aria": "GTPAL",
+        "options": [
+          {
+            "id": "right",
+            "text": "G2 T1 P0 A0 L1",
+            "rationale": "Two pregnancies, one term birth, no preterm birth, no loss before viability, and one living child."
+          },
+          {
+            "id": "g1",
+            "text": "G1 T1 P0 A0 L1",
+            "rationale": "G1 would ignore the current pregnancy. Gravidity includes the pregnancy happening now."
+          },
+          {
+            "id": "loss",
+            "text": "G2 T0 P1 A1 L2",
+            "rationale": "There was no preterm birth, no miscarriage, and not two living children."
+          }
+        ]
+      },
+      {
+        "kind": "text",
+        "text": ". Gravidity "
+      },
+      {
+        "kind": "blank",
+        "id": "b2",
+        "aria": "gravidity",
+        "options": [
+          {
+            "id": "includes",
+            "text": "includes the current pregnancy",
+            "rationale": "The current pregnancy counts. A first-time pregnant client is G1, not G0."
+          },
+          {
+            "id": "skips",
+            "text": "counts only births that already happened",
+            "rationale": "Births are in the parity numbers. Gravidity is pregnancies, including this one."
+          },
+          {
+            "id": "living",
+            "text": "counts only children who live in the home",
+            "rationale": "Children in the home are not the definition. Living children are the L in GTPAL, and gravidity is pregnancies."
+          }
+        ]
+      },
+      {
+        "kind": "text",
+        "text": "."
+      }
+    ],
+    "correct": {
+      "b1": "right",
+      "b2": "includes"
+    }
+  },
+  {
+    "id": "b2-hpm-03",
+    "type": "multiple-choice",
+    "category": "health-promotion",
+    "subcategory": "health-promotion",
+    "difficulty": 3,
+    "specialty": "maternity",
+    "stem": "At a 30-week prenatal visit, the fundal height measures 23 cm. The dates have been consistent with an early ultrasound. What should the nurse do?",
+    "rationale": "Between about 20 and 36 weeks, fundal height in centimeters is usually close to the weeks of gestation, often within about 3 cm. A gap this large needs follow-up for dating, fluid, or growth. The nurse does not ignore it because the client feels movement.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Reassure the client that fundal height is only a comfort measure and schedule the next visit in 8 weeks.",
+        "rationale": "A measurement this far from the weeks of pregnancy is not reassurance. It needs an evaluation before a long gap."
+      },
+      {
+        "id": "b",
+        "text": "Tell the provider about the measurement so growth, fluid, and dates can be checked.",
+        "rationale": "30 weeks with a 23 cm fundus is farther apart than the usual match. The provider decides the next test."
+      },
+      {
+        "id": "c",
+        "text": "Diagnose fetal growth restriction and schedule a cesarean for tomorrow.",
+        "rationale": "The nurse does not diagnose growth restriction from one tape measurement or book surgery."
+      },
+      {
+        "id": "d",
+        "text": "Have the client drink less water so the uterus measures smaller at the next visit.",
+        "rationale": "Dehydration is not a way to change a fundal-height concern."
+      }
+    ],
+    "correct": "b"
+  },
+  {
+    "id": "b2-hpm-04",
+    "type": "sata",
+    "category": "health-promotion",
+    "subcategory": "health-promotion",
+    "difficulty": 2,
+    "specialty": "maternity",
+    "stem": "A client at 38 weeks asks how to tell true labor from practice contractions. Which statements should the nurse include? Select all that apply.",
+    "rationale": "True labor contractions become regular, longer, and stronger, and they change the cervix. Practice contractions often ease with rest, fluids, or a change in activity and do not change the cervix.",
+    "options": [
+      {
+        "id": "a",
+        "text": "True labor contractions usually grow longer, stronger, and closer together.",
+        "rationale": "The pattern that builds is the one that does the work of labor."
+      },
+      {
+        "id": "b",
+        "text": "Practice contractions open the cervix several centimeters and then stop for the day.",
+        "rationale": "Contractions that change the cervix are labor, not a practice pattern that is finished for the day."
+      },
+      {
+        "id": "c",
+        "text": "A contraction pattern that stops after rest and a glass of water is more likely to be practice.",
+        "rationale": "Practice contractions often fade with rest and hydration."
+      },
+      {
+        "id": "d",
+        "text": "Cervical change is what confirms that the contractions are true labor.",
+        "rationale": "The cervix thinning and opening is the confirmation. Pain alone is not."
+      },
+      {
+        "id": "e",
+        "text": "True labor is pain felt only in the legs, with a soft uterus between random twinges.",
+        "rationale": "Leg pain with a soft, quiet uterus is not the pattern of labor contractions."
+      }
+    ],
+    "correct": [
+      "a",
+      "c",
+      "d"
+    ]
+  },
+  {
+    "id": "b2-hpm-05",
+    "type": "multiple-choice",
+    "category": "health-promotion",
+    "subcategory": "health-promotion",
+    "difficulty": 1,
+    "specialty": "maternity",
+    "stem": "On the second day after a vaginal birth, which finding is expected?",
+    "rationale": "Early lochia is red, and a moderate amount is expected. A boggy uterus, a pad soaked in a few minutes, or a foul smell is not expected and needs action.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Moderate red lochia, with a firm fundus at or near the umbilicus.",
+        "rationale": "Red flow and a firm fundus near the umbilicus fit the early postpartum days."
+      },
+      {
+        "id": "b",
+        "text": "A pad soaked through every 15 minutes and a fundus that stays boggy.",
+        "rationale": "Heavy bleeding and a boggy fundus are hemorrhage until proven otherwise."
+      },
+      {
+        "id": "c",
+        "text": "Yellow-white lochia with no red color at all on the first postpartum day.",
+        "rationale": "The pale alba pattern comes later. Only pale drainage on day 1 is not the usual sequence."
+      },
+      {
+        "id": "d",
+        "text": "Foul-smelling lochia and a tender uterus.",
+        "rationale": "A foul smell and uterine tenderness suggest infection, not an expected finding."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b2-hpm-06",
+    "type": "sata",
+    "category": "health-promotion",
+    "subcategory": "health-promotion",
+    "difficulty": 2,
+    "specialty": "maternity",
+    "stem": "Which teaching supports establishing breastfeeding in a healthy term newborn? Select all that apply.",
+    "rationale": "A wide latch, flared lips, and audible swallows show milk transfer. Early feeds are frequent, often 8 to 12 times in 24 hours. Routine formula 'so the parent can rest' can reduce supply if breastfeeding is the goal. Severe nipple pain is a latch problem, not a milestone.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Wait for a wide-open mouth, with the lips flared outward and the chin against the breast.",
+        "rationale": "A wide latch and flared lips are how the nipple reaches the soft palate instead of being pinched."
+      },
+      {
+        "id": "b",
+        "text": "Feed whenever the baby shows hunger cues, aiming for about 8 to 12 feeds in 24 hours at first.",
+        "rationale": "Frequent feeds in the first days build supply and prevent excessive weight loss."
+      },
+      {
+        "id": "c",
+        "text": "Limit every feed to 3 minutes so the nipples can toughen.",
+        "rationale": "Very short feeds can prevent milk transfer. Pain is fixed by fixing the latch, not by starving the feed."
+      },
+      {
+        "id": "d",
+        "text": "Give a bottle of formula after every breastfeed in the first week, even if the baby is feeding well.",
+        "rationale": "Routine extra formula, when breastfeeding is going well, can reduce stimulation of the supply."
+      },
+      {
+        "id": "e",
+        "text": "Listen for swallows and expect the baby to release the breast when satisfied.",
+        "rationale": "Swallows mean milk is moving. A baby who lets go and rests is showing fullness."
+      }
+    ],
+    "correct": [
+      "a",
+      "b",
+      "e"
+    ]
+  },
+  {
+    "id": "b2-hpm-07",
+    "type": "matrix-mc",
+    "category": "health-promotion",
+    "subcategory": "health-promotion",
+    "difficulty": 2,
+    "specialty": "peds",
+    "stem": "For each child, choose the cognitive stage that best fits the way the child is thinking.",
+    "rationale": "Sensorimotor thinking is learning through the senses and movement. Preoperational thinking is symbolic and not logical yet. Concrete operational thinking uses logic about real objects. Formal operational thinking can handle ideas and hypotheses.",
+    "columns": [
+      {
+        "id": "sen",
+        "text": "Sensorimotor"
+      },
+      {
+        "id": "pre",
+        "text": "Preoperational"
+      },
+      {
+        "id": "con",
+        "text": "Concrete operational"
+      },
+      {
+        "id": "form",
+        "text": "Formal operational"
+      }
+    ],
+    "rows": [
+      {
+        "id": "r1",
+        "text": "An 8-month-old looks for a toy that was just hidden under a blanket.",
+        "rationale": "Searching for a hidden toy is object permanence, a sensorimotor achievement."
+      },
+      {
+        "id": "r2",
+        "text": "A 4-year-old believes the stuffed animal will be lonely if it is left at home.",
+        "rationale": "Giving feelings to objects and thinking in a self-centered, magical way fits preoperational thought."
+      },
+      {
+        "id": "r3",
+        "text": "A 9-year-old can sort rocks by size and explain that a wide short cup and a tall thin cup can hold the same water.",
+        "rationale": "Logic tied to real objects, including conservation, is concrete operational thought."
+      },
+      {
+        "id": "r4",
+        "text": "A 16-year-old compares two hypothetical summer jobs that do not exist yet and argues the long-term results.",
+        "rationale": "Reasoning about hypothetical ideas is formal operational thought."
+      }
+    ],
+    "correct": {
+      "r1": "sen",
+      "r2": "pre",
+      "r3": "con",
+      "r4": "form"
+    }
+  },
+  {
+    "id": "b2-hpm-08",
+    "type": "multiple-choice",
+    "category": "health-promotion",
+    "subcategory": "health-promotion",
+    "difficulty": 1,
+    "specialty": "peds",
+    "stem": "Which statement about an infant's fontanelles should the nurse teach?",
+    "rationale": "The posterior fontanelle closes in the first few months. The anterior fontanelle stays open through infancy and often closes in the second year. A bulging fontanelle when the infant is quiet, or a sunken one with poor feeding, needs a report. Exact closure months vary.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Both fontanelles should be closed by the 2-month checkup.",
+        "rationale": "The anterior fontanelle is still open at 2 months. Closure that early would be unexpected."
+      },
+      {
+        "id": "b",
+        "text": "A bulging anterior fontanelle while the infant is quiet and lying flat is a normal sign of growth.",
+        "rationale": "Bulging at rest can mean extra pressure in the skull. Crying can bulge a fontanelle briefly. Quiet bulging is reported."
+      },
+      {
+        "id": "c",
+        "text": "The anterior fontanelle is the small one at the back and closes first.",
+        "rationale": "The anterior fontanelle is the larger one toward the front. The smaller posterior one closes first."
+      },
+      {
+        "id": "d",
+        "text": "The anterior fontanelle is normally still open at the 6-month visit and usually closes during the second year of life.",
+        "rationale": "An open anterior fontanelle in infancy is expected. A sunken or quietly bulging fontanelle is a separate finding that needs attention."
+      }
+    ],
+    "correct": "d"
+  },
+  {
+    "id": "b2-hpm-09",
+    "type": "multiple-choice",
+    "category": "health-promotion",
+    "subcategory": "health-promotion",
+    "difficulty": 1,
+    "specialty": "peds",
+    "stem": "A parent asks what an 8-month-old may eat besides breast milk. Which teaching is best?",
+    "rationale": "Solids are introduced around 6 months when the baby can sit with support and show interest, one new food at a time. Breast milk or formula remains the milk for the first year. Honey is avoided until 12 months because of botulism. Cow's milk is not the main drink before 12 months.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Replace all milk with whole cow's milk and add honey to the bottle for calories.",
+        "rationale": "Cow's milk as the drink and honey are both avoided before 12 months. Honey can cause infant botulism."
+      },
+      {
+        "id": "b",
+        "text": "Offer iron-containing foods, one new food at a time, and keep breast milk or formula as the milk.",
+        "rationale": "Iron-rich foods help after about 6 months, and the milk source stays breast milk or formula through the first year."
+      },
+      {
+        "id": "c",
+        "text": "Give only honey and fruit juice until the first birthday.",
+        "rationale": "Juice and honey are not an infant diet. Honey is unsafe before 12 months."
+      },
+      {
+        "id": "d",
+        "text": "Start three new foods every day so allergies are harder to notice.",
+        "rationale": "One new food at a time makes it possible to see which food caused a reaction."
+      }
+    ],
+    "correct": "b"
+  },
+  {
+    "id": "b2-hpm-10",
+    "type": "ordered-response",
+    "category": "health-promotion",
+    "subcategory": "health-promotion",
+    "difficulty": 2,
+    "specialty": "community",
+    "stem": "A client speaks a language the nurse does not speak. Place the steps for using an interpreter in order, first to last.",
+    "rationale": "A qualified interpreter is arranged rather than using a child. The nurse speaks to the client, pauses, and then checks understanding in the client's own words.",
+    "options": [
+      {
+        "id": "get",
+        "text": "Arrange a qualified interpreter and do not ask the client's child to interpret the medical plan.",
+        "rationale": "Children should not carry complex medical interpreting. A qualified interpreter is the plan."
+      },
+      {
+        "id": "talk",
+        "text": "Look at the client and speak in short sentences, not at the interpreter.",
+        "rationale": "The conversation belongs to the client. Short sentences are easier to interpret accurately."
+      },
+      {
+        "id": "pause",
+        "text": "Pause after each thought so the interpreter can finish.",
+        "rationale": "Talking over the interpreter causes missed information."
+      },
+      {
+        "id": "check",
+        "text": "Ask the client to explain the plan back, through the interpreter.",
+        "rationale": "Teach-back shows whether the meaning arrived. A nod alone is not enough."
+      }
+    ],
+    "correct": [
+      "get",
+      "talk",
+      "pause",
+      "check"
+    ]
+  },
+  {
+    "id": "b2-hpm-11",
+    "type": "dropdown-cloze",
+    "category": "health-promotion",
+    "subcategory": "health-promotion",
+    "difficulty": 2,
+    "specialty": "maternity",
+    "stem": "Complete the comparison of signs of pregnancy.",
+    "rationale": "Presumptive signs are feelings the client notices and can have other causes. Positive signs confirm a fetus: a provider hears the fetal heart, an ultrasound shows the fetus, or an examiner feels fetal movement.",
+    "parts": [
+      {
+        "kind": "text",
+        "text": "Nausea and a missed period are "
+      },
+      {
+        "kind": "blank",
+        "id": "b1",
+        "aria": "presumptive",
+        "options": [
+          {
+            "id": "pres",
+            "text": "presumptive signs, which can have other causes",
+            "rationale": "The client feels these, and they do not by themselves prove a pregnancy."
+          },
+          {
+            "id": "pos",
+            "text": "positive signs that prove a fetus is present",
+            "rationale": "Nausea and a missed period do not prove a fetus. Illness and other hormone changes can do the same."
+          },
+          {
+            "id": "labor",
+            "text": "signs that the cervix is dilating",
+            "rationale": "Nausea and amenorrhea are not cervical change."
+          }
+        ]
+      },
+      {
+        "kind": "text",
+        "text": ", while a fetal heartbeat heard by the provider is "
+      },
+      {
+        "kind": "blank",
+        "id": "b2",
+        "aria": "positive",
+        "options": [
+          {
+            "id": "proof",
+            "text": "a positive sign of pregnancy",
+            "rationale": "A fetal heart heard by the examiner confirms a fetus."
+          },
+          {
+            "id": "maybe",
+            "text": "only a presumptive sign, like breast tenderness",
+            "rationale": "Breast tenderness is presumptive. A fetal heartbeat heard by the provider is positive."
+          },
+          {
+            "id": "false",
+            "text": "a false-labor finding",
+            "rationale": "A fetal heartbeat is not a labor pattern."
+          }
+        ]
+      },
+      {
+        "kind": "text",
+        "text": "."
+      }
+    ],
+    "correct": {
+      "b1": "pres",
+      "b2": "proof"
+    }
+  },
+  {
+    "id": "b2-hpm-12",
+    "type": "drag-cloze",
+    "category": "health-promotion",
+    "subcategory": "health-promotion",
+    "difficulty": 2,
+    "specialty": "maternity",
+    "stem": "A stable term newborn is 20 minutes old and the axillary temperature is drifting down. Complete the plan.",
+    "rationale": "Skin-to-skin contact on a bare chest, with a hat and a blanket over the back, rewarms a stable newborn and supports bonding. The nurse watches color and breathing. A cold bassinet across the room is not the first step when the parent and baby are stable.",
+    "sentence": [
+      {
+        "kind": "text",
+        "text": "The nurse places the newborn "
+      },
+      {
+        "kind": "blank",
+        "id": "b1",
+        "aria": "position"
+      },
+      {
+        "kind": "text",
+        "text": " and watches "
+      },
+      {
+        "kind": "blank",
+        "id": "b2",
+        "aria": "watch"
+      },
+      {
+        "kind": "text",
+        "text": "."
+      }
+    ],
+    "options": [
+      {
+        "id": "skin",
+        "text": "skin-to-skin on the parent's bare chest, with a dry hat and a blanket over the back",
+        "rationale": "Direct skin contact warms the baby. The hat and the blanket over the back limit heat loss. The face stays visible."
+      },
+      {
+        "id": "watch",
+        "text": "color, breathing, and temperature",
+        "rationale": "A baby being warmed still needs a clear airway, a normal color, and a temperature that is rising."
+      },
+      {
+        "id": "crib",
+        "text": "alone in a cold bassinet in the hallway",
+        "rationale": "Separation and a cold surface make the temperature fall further."
+      },
+      {
+        "id": "bottle",
+        "text": "a bottle of water to drink for warmth",
+        "rationale": "Water is not a newborn feeding, and it does not fix heat loss."
+      },
+      {
+        "id": "ignore",
+        "text": "only the parent's report of feeling cold, not the baby",
+        "rationale": "The baby's temperature and breathing are the findings that matter here."
+      }
+    ],
+    "correct": {
+      "b1": "skin",
+      "b2": "watch"
+    }
+  },
+  {
+    "id": "b2-hpm-13",
+    "type": "highlight-text",
+    "category": "health-promotion",
+    "subcategory": "health-promotion",
+    "difficulty": 3,
+    "specialty": "peds",
+    "stem": "A parent describes a 9-month-old. Select the reports that should be evaluated further.",
+    "rationale": "By 9 months most infants sit without support, babble, and turn to sound. Not sitting even with support, and not responding to sound, need a closer look. Peekaboo and a raking grasp fit this age.",
+    "segments": [
+      {
+        "text": "The parent says the baby ",
+        "selectable": false
+      },
+      {
+        "id": "s1",
+        "text": "still cannot sit even when the parent holds the baby's hips, ",
+        "selectable": true,
+        "rationale": "Lack of sitting with support at 9 months is a motor delay to evaluate."
+      },
+      {
+        "id": "s2",
+        "text": "does not turn toward a loud sound or a parent's voice, ",
+        "selectable": true,
+        "rationale": "Not responding to sound needs a hearing check. It is not explained as shyness."
+      },
+      {
+        "id": "s3",
+        "text": "plays peekaboo, ",
+        "selectable": true,
+        "rationale": "Peekaboo is an expected social game in the second half of the first year."
+      },
+      {
+        "id": "s4",
+        "text": "and picks up a cracker with the whole hand.",
+        "selectable": true,
+        "rationale": "A whole-hand grasp is expected. A fine pincer grasp is still refining."
+      }
+    ],
+    "correct": [
+      "s1",
+      "s2"
+    ]
+  },
+  {
+    "id": "b2-hpm-14",
+    "type": "highlight-table",
+    "category": "health-promotion",
+    "subcategory": "health-promotion",
+    "difficulty": 4,
+    "specialty": "maternity",
+    "stem": "Select the postpartum findings that are not expected and need action.",
+    "rationale": "Early lochia is red and moderate, with a firm midline fundus. A boggy fundus, a pad soaked in minutes, or a foul smell is not expected. A small amount of pink-brown flow later in the first weeks can be the serosa stage.",
+    "columns": [
+      "When",
+      "Finding"
+    ],
+    "rows": [
+      {
+        "cells": [
+          {
+            "text": "6 hours after birth",
+            "selectable": false
+          },
+          {
+            "id": "c1",
+            "text": "Fundus boggy, above the umbilicus, and shifted to the side",
+            "selectable": true,
+            "rationale": "A boggy, high, shifted fundus often means the bladder is full or the uterus is not contracting. It needs action, not a later check."
+          }
+        ]
+      },
+      {
+        "cells": [
+          {
+            "text": "Day 2",
+            "selectable": false
+          },
+          {
+            "id": "c2",
+            "text": "Moderate red lochia and a firm midline fundus",
+            "selectable": true,
+            "rationale": "Red flow and a firm fundus are expected in the early days."
+          }
+        ]
+      },
+      {
+        "cells": [
+          {
+            "text": "Day 6",
+            "selectable": false
+          },
+          {
+            "id": "c3",
+            "text": "Soaking a pad within 20 minutes and passing large clots",
+            "selectable": true,
+            "rationale": "Heavy bleeding and large clots this far after birth are not a normal lochia pattern."
+          }
+        ]
+      },
+      {
+        "cells": [
+          {
+            "text": "Day 9",
+            "selectable": false
+          },
+          {
+            "id": "c4",
+            "text": "Small amount of pink-brown drainage, no odor, fundus no longer felt in the abdomen",
+            "selectable": true,
+            "rationale": "Pink-brown serosa and a fundus that has descended fit the later early postpartum course."
+          }
+        ]
+      }
+    ],
+    "correct": [
+      "c1",
+      "c3"
+    ]
+  },
+  {
+    "id": "b2-hpm-15",
+    "type": "bowtie",
+    "category": "health-promotion",
+    "subcategory": "health-promotion",
+    "difficulty": 4,
+    "specialty": "maternity",
+    "stem": "A 2-hour-old newborn has cool hands, a temperature of 36.0 C after being left undressed for photos, and is less interested in feeding. Complete the bowtie.",
+    "rationale": "A newborn loses heat quickly. The nurse warms the baby skin-to-skin or in a warmer, dries and covers the head, and checks glucose according to the nursery plan because cold stress and poor feeding travel together. The baby is not put back undressed for more photos.",
+    "actions": [
+      {
+        "id": "a1",
+        "text": "Dry the baby, put on a hat, and place the baby skin-to-skin or under a warmer.",
+        "rationale": "Drying, a hat, and a heat source stop the loss and start rewarming."
+      },
+      {
+        "id": "a2",
+        "text": "Check glucose according to the nursery protocol and watch the feed.",
+        "rationale": "Cold newborns can have low glucose. The protocol, not a guessed number, sets the check. Feeding is part of the recovery if the baby is stable."
+      },
+      {
+        "id": "a3",
+        "text": "Leave the baby undressed for another photo set so the family is not disappointed.",
+        "rationale": "More time undressed continues the heat loss."
+      },
+      {
+        "id": "a4",
+        "text": "Give a bottle of plain water to raise the temperature.",
+        "rationale": "Water is not a feeding and does not warm a newborn safely."
+      },
+      {
+        "id": "a5",
+        "text": "Swaddle tightly and place the baby prone on a soft pillow.",
+        "rationale": "Prone sleep on a soft surface is unsafe. Tight swaddling also fights a good hip position and can hide breathing."
+      }
+    ],
+    "conditions": [
+      {
+        "id": "c1",
+        "text": "Cold stress",
+        "rationale": "A low temperature after being left undressed, with cool hands and a weaker feed, is cold stress."
+      },
+      {
+        "id": "c2",
+        "text": "Ordinary deep sleep",
+        "rationale": "Sleep does not drop the temperature to 36.0 C after prolonged naked time and make the hands cool in this pattern."
+      },
+      {
+        "id": "c3",
+        "text": "A need for a larger nursery",
+        "rationale": "Room size is not the condition."
+      }
+    ],
+    "parameters": [
+      {
+        "id": "p1",
+        "text": "Axillary temperature trend",
+        "rationale": "The temperature should rise into the nursery's expected range after warming."
+      },
+      {
+        "id": "p2",
+        "text": "Feeding effort and glucose result if one was required",
+        "rationale": "Interest in feeding and the glucose, when checked, show whether cold stress affected energy."
+      },
+      {
+        "id": "p3",
+        "text": "The color of the photo backdrop",
+        "rationale": "A backdrop is not a clinical parameter."
+      },
+      {
+        "id": "p4",
+        "text": "How many relatives are in the lobby",
+        "rationale": "Visitor count does not measure warming."
+      },
+      {
+        "id": "p5",
+        "text": "The brand of the hat",
+        "rationale": "Any appropriate hat can work. The brand is not the outcome."
+      }
+    ],
+    "correct": {
+      "actions": [
+        "a1",
+        "a2"
+      ],
+      "condition": "c1",
+      "parameters": [
+        "p1",
+        "p2"
+      ]
+    }
+  },
+  {
+    "id": "b2-hpm-16",
+    "type": "matrix-mr",
+    "category": "health-promotion",
+    "subcategory": "health-promotion",
+    "difficulty": 2,
+    "specialty": "peds",
+    "stem": "For each feeding topic, select every statement that is appropriate for an infant. More than one may apply.",
+    "rationale": "Breast milk or formula is the milk for the first year. Iron-containing complementary foods start around 6 months. Honey waits until 12 months. Juice is not a daily need.",
+    "columns": [
+      {
+        "id": "do",
+        "text": "Teach this"
+      },
+      {
+        "id": "dont",
+        "text": "Teach the parent to avoid this"
+      },
+      {
+        "id": "later",
+        "text": "Wait until about 12 months"
+      }
+    ],
+    "rows": [
+      {
+        "id": "r1",
+        "text": "Honey on a pacifier at 4 months",
+        "rationale": "Honey is avoided until 12 months because of infant botulism. It is not taught as a soothing habit."
+      },
+      {
+        "id": "r2",
+        "text": "Iron-containing foods along with continued breast milk or formula around 6 months",
+        "rationale": "Both parts are appropriate: iron-containing foods and continued breast milk or formula."
+      },
+      {
+        "id": "r3",
+        "text": "Whole cow's milk as the main drink at 6 months",
+        "rationale": "Cow's milk as the main drink waits until about 12 months. It is avoided now."
+      }
+    ],
+    "correct": {
+      "r1": [
+        "dont",
+        "later"
+      ],
+      "r2": [
+        "do"
+      ],
+      "r3": [
+        "dont",
+        "later"
+      ]
+    }
+  },
+  {
+    "id": "b2-hpm-17",
+    "type": "multiple-choice",
+    "category": "health-promotion",
+    "subcategory": "health-promotion",
+    "difficulty": 3,
+    "specialty": "maternity",
+    "stem": "A 38-year-old client who smokes cigarettes asks for a combined estrogen-progestin pill. Which response is best?",
+    "rationale": "Combined hormonal methods raise clot risk, and that risk is higher with age over 35 plus smoking. The nurse does not start that pill as if it were risk-free. A method without estrogen can be discussed, and condoms still matter if sexually transmitted infections are a concern.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Explain that a combined estrogen pill is a poor fit with smoking at this age, and ask the provider about a method without estrogen.",
+        "rationale": "Age over 35 plus smoking is a widely accepted reason to avoid combined estrogen methods. Another effective method can still be offered."
+      },
+      {
+        "id": "b",
+        "text": "Start the combined pill and suggest smoking more so the weight stays down.",
+        "rationale": "Encouraging smoking is harmful, and it adds to the clot risk of estrogen."
+      },
+      {
+        "id": "c",
+        "text": "Say that estrogen methods are safest in people who smoke, because nicotine thins the blood.",
+        "rationale": "Nicotine does not make estrogen contraceptives safe. The combination raises cardiovascular risk."
+      },
+      {
+        "id": "d",
+        "text": "Advise that no contraception is needed after age 35.",
+        "rationale": "Pregnancy can still occur at 38. The client asked for contraception and still needs an effective, safer option."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b2-hpm-18",
+    "type": "ordered-response",
+    "category": "health-promotion",
+    "subcategory": "health-promotion",
+    "difficulty": 3,
+    "specialty": "peds",
+    "stem": "A clinic is checking growth on a child who has been followed since birth. Place the steps in order, first to last.",
+    "rationale": "Growth is compared with the child's own earlier measurements, taken the same way. One dot is not a conclusion. Crossing downward across major percentile lines is a reason to look further, not a diagnosis by itself.",
+    "options": [
+      {
+        "id": "measure",
+        "text": "Measure weight and length with the same method used at the last visits.",
+        "rationale": "A different scale or a measurement taken with shoes on cannot be compared with the old points."
+      },
+      {
+        "id": "plot",
+        "text": "Plot the points on the growth chart for the child's age and sex.",
+        "rationale": "The chart turns the numbers into a percentile."
+      },
+      {
+        "id": "compare",
+        "text": "Compare the new percentiles with this child's earlier curve.",
+        "rationale": "The pattern over time matters more than a single percentile."
+      },
+      {
+        "id": "refer",
+        "text": "Arrange follow-up if the curve has fallen across major percentile lines or other concerns are present.",
+        "rationale": "A falling curve is a flag for feeding, illness, or measurement error. It is not a diagnosis written from one visit alone."
+      }
+    ],
+    "correct": [
+      "measure",
+      "plot",
+      "compare",
+      "refer"
+    ]
+  }
+]

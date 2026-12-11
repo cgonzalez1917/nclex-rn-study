@@ -1,0 +1,316 @@
+{
+  "id": "case-copd",
+  "title": "June Patel, 70: emphysema and new drowsiness",
+  "specialty": "med-surg",
+  "tabs": [
+    {
+      "id": "history",
+      "title": "History",
+      "body": "June Patel, 70, has severe emphysema. She uses oxygen at home at 2 liters. Today she is more short of breath, has a cough with thicker sputum, and has used her rescue inhaler three times. The order is to keep her saturation between 88 and 92 percent."
+    },
+    {
+      "id": "vitals",
+      "title": "Vital signs",
+      "columns": [
+        "Measure",
+        "Value"
+      ],
+      "rows": [
+        [
+          "Blood pressure",
+          "148/86"
+        ],
+        [
+          "Heart rate",
+          "110"
+        ],
+        [
+          "Respiratory rate",
+          "28"
+        ],
+        [
+          "Oxygen saturation",
+          "86 percent on 2 liters"
+        ],
+        [
+          "Temperature",
+          "37.6 C"
+        ]
+      ]
+    },
+    {
+      "id": "gases",
+      "title": "Gas on this report",
+      "body": "pH 7.32. PaCO2 58 mm Hg. PaO2 54 mm Hg. Bicarbonate 30 mEq/L. She is drowsy but wakes to voice."
+    }
+  ],
+  "items": [
+    {
+      "id": "case-copd-1",
+      "type": "highlight-text",
+      "category": "physiological",
+      "subcategory": "physiological-adaptation",
+      "difficulty": 3,
+      "specialty": "med-surg",
+      "stem": "Select the findings that show this is more than her usual emphysema.",
+      "rationale": "A saturation below her ordered range, a fast respiratory rate, thicker sputum, drowsiness, and a gas that is more acid than her usual baseline picture need action. The fact that she owns a cat is not the change.",
+      "segments": [
+        {
+          "id": "s1",
+          "text": "Saturation 86 percent on her usual 2 liters, with a rate of 28. ",
+          "selectable": true,
+          "rationale": "Her order is 88 to 92 percent. 86 percent with labored breathing is a change."
+        },
+        {
+          "id": "s2",
+          "text": "Thicker sputum and a temperature of 37.6 C. ",
+          "selectable": true,
+          "rationale": "A change in sputum can mean infection driving the exacerbation."
+        },
+        {
+          "id": "s3",
+          "text": "She has a cat at home. ",
+          "selectable": true,
+          "rationale": "A pet is not the acute finding."
+        },
+        {
+          "id": "s4",
+          "text": "She is drowsy and her pH is 7.32 with PaCO2 58. ",
+          "selectable": true,
+          "rationale": "Rising carbon dioxide with acidosis and drowsiness means ventilation is failing."
+        }
+      ],
+      "correct": [
+        "s1",
+        "s2",
+        "s4"
+      ],
+      "step": "recognize-cues"
+    },
+    {
+      "id": "case-copd-2",
+      "type": "multiple-choice",
+      "category": "physiological",
+      "subcategory": "physiological-adaptation",
+      "difficulty": 4,
+      "specialty": "med-surg",
+      "stem": "How should the nurse read the gas together with her history?",
+      "rationale": "The low pH and high carbon dioxide, on top of a bicarbonate that is already 30, fit acute ventilation failure on chronic retention. Oxygen is still given to the ordered saturation. She is not 'fine because people with emphysema always have odd gases.'",
+      "options": [
+        {
+          "id": "a",
+          "text": "The gas is normal for anyone with emphysema, so no treatment is needed.",
+          "rationale": "A pH of 7.32 and new drowsiness are not left alone because of the diagnosis."
+        },
+        {
+          "id": "b",
+          "text": "She is retaining carbon dioxide and is acidotic, with drowsiness. This is acute-on-chronic ventilatory failure.",
+          "rationale": "The pH shows the acute part. The elevated bicarbonate fits a chronic retainer who is now failing."
+        },
+        {
+          "id": "c",
+          "text": "She is in metabolic alkalosis and needs a paper bag.",
+          "rationale": "The pH is acid, not alkaline. A paper bag would worsen the oxygen and the carbon dioxide."
+        },
+        {
+          "id": "d",
+          "text": "The low oxygen is desirable and the saturation should be pushed under 80 percent.",
+          "rationale": "Her ordered floor is 88 percent. 86 percent is already below it."
+        }
+      ],
+      "correct": "b",
+      "step": "analyze-cues"
+    },
+    {
+      "id": "case-copd-3",
+      "type": "multiple-choice",
+      "category": "physiological",
+      "subcategory": "physiological-adaptation",
+      "difficulty": 3,
+      "specialty": "med-surg",
+      "stem": "June is drowsy, acidotic, and below her ordered saturation. What is the priority problem?",
+      "rationale": "Ventilation and oxygenation are failing. The cat and the home oxygen paperwork can wait. Breathing comes first.",
+      "options": [
+        {
+          "id": "a",
+          "text": "A missing vaccine record from 10 years ago.",
+          "rationale": "The record can be found later. It is not the priority while she is drowsy and acidotic."
+        },
+        {
+          "id": "b",
+          "text": "Hunger, because she has not mentioned breakfast.",
+          "rationale": "Nutrition is not the priority during respiratory failure."
+        },
+        {
+          "id": "c",
+          "text": "Acute ventilatory failure with hypoxia below her ordered range.",
+          "rationale": "The gas, the drowsiness, and the saturation name the problem."
+        },
+        {
+          "id": "d",
+          "text": "A need to remove her home oxygen permanently.",
+          "rationale": "She needs oxygen to the ordered range. Removing it is the wrong direction."
+        }
+      ],
+      "correct": "c",
+      "step": "prioritize-hypotheses"
+    },
+    {
+      "id": "case-copd-4",
+      "type": "sata",
+      "category": "physiological",
+      "subcategory": "physiological-adaptation",
+      "difficulty": 3,
+      "specialty": "med-surg",
+      "stem": "Which actions belong in the next hour? Select all that apply.",
+      "rationale": "Sit her up, give the ordered bronchodilator, adjust oxygen toward 88 to 92 percent, and notify the provider of the gas and the drowsiness. High-flow oxygen to a normal saturation of 99 percent is not the goal in this order. A flat position is avoided.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sit her upright, leaning forward, and stay with her.",
+          "rationale": "Upright position helps, and a drowsy client is not left alone."
+        },
+        {
+          "id": "b",
+          "text": "Give the ordered nebulized bronchodilator.",
+          "rationale": "Opening the airways is part of treating the exacerbation."
+        },
+        {
+          "id": "c",
+          "text": "Turn the oxygen up until the saturation is 99 percent and leave it there.",
+          "rationale": "Her order is 88 to 92 percent. A saturation of 99 percent is not the target and can worsen retention."
+        },
+        {
+          "id": "d",
+          "text": "Tell the provider about the gas, the drowsiness, and the sputum change.",
+          "rationale": "She may need noninvasive ventilation or antibiotics. The provider decides."
+        },
+        {
+          "id": "e",
+          "text": "Lay her flat and offer a large meal.",
+          "rationale": "Flat positioning worsens dyspnea, and a large meal is not the treatment of respiratory failure."
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "d"
+      ],
+      "step": "generate-solutions"
+    },
+    {
+      "id": "case-copd-5",
+      "type": "ordered-response",
+      "category": "physiological",
+      "subcategory": "physiological-adaptation",
+      "difficulty": 4,
+      "specialty": "med-surg",
+      "stem": "She becomes harder to wake and her saturation is 84 percent. Place the actions in order.",
+      "rationale": "The airway and breathing are supported first. Help is called. A meal tray is not the sequence.",
+      "options": [
+        {
+          "id": "up",
+          "text": "Stay with her, sit her up, and support her breathing with the oxygen device the order allows.",
+          "rationale": "Position and oxygen to the ordered goal are immediate. She is not left to fetch a tray."
+        },
+        {
+          "id": "help",
+          "text": "Call the provider and the respiratory therapist for possible ventilatory support.",
+          "rationale": "Drowsiness and a falling saturation may need noninvasive ventilation. That is a team decision."
+        },
+        {
+          "id": "meds",
+          "text": "Give the ordered bronchodilator if it is not already running.",
+          "rationale": "The airway medicine is part of the same response, after she is supported and help is coming."
+        },
+        {
+          "id": "note",
+          "text": "Document the gas, the saturation, and who was called.",
+          "rationale": "The note follows the actions that protect her breathing."
+        }
+      ],
+      "correct": [
+        "up",
+        "help",
+        "meds",
+        "note"
+      ],
+      "update": {
+        "note": "Two hours later she is on noninvasive ventilation.",
+        "tabs": [
+          {
+            "id": "vitals",
+            "title": "Vital signs",
+            "columns": [
+              "Measure",
+              "Value"
+            ],
+            "rows": [
+              [
+                "Respiratory rate",
+                "20"
+              ],
+              [
+                "Oxygen saturation",
+                "91 percent"
+              ],
+              [
+                "Blood pressure",
+                "136/78"
+              ]
+            ]
+          },
+          {
+            "id": "gases",
+            "title": "Repeat gas",
+            "body": "pH 7.36. PaCO2 48 mm Hg. She is awake and nodding to questions. The sputum culture is pending."
+          }
+        ]
+      },
+      "step": "take-action"
+    },
+    {
+      "id": "case-copd-6",
+      "type": "sata",
+      "category": "physiological",
+      "subcategory": "physiological-adaptation",
+      "difficulty": 3,
+      "specialty": "med-surg",
+      "stem": "Which findings show the exacerbation is improving? Select all that apply.",
+      "rationale": "A pH moving toward normal, a lower carbon dioxide, a saturation inside 88 to 92 percent, and being awake are improvement. Asking to lie flat is not required, and a saturation of 99 percent would actually leave her ordered range.",
+      "options": [
+        {
+          "id": "a",
+          "text": "pH 7.36 and PaCO2 48, improved from 7.32 and 58.",
+          "rationale": "The acid is clearing and she is blowing off less trapped carbon dioxide than at arrival."
+        },
+        {
+          "id": "b",
+          "text": "Saturation 91 percent, inside the ordered 88 to 92 percent.",
+          "rationale": "The target was met without overshooting it."
+        },
+        {
+          "id": "c",
+          "text": "She is awake and answering.",
+          "rationale": "Clearer thinking fits better ventilation."
+        },
+        {
+          "id": "d",
+          "text": "Saturation was pushed to 99 percent and she is sleepy again.",
+          "rationale": "99 percent leaves the ordered range, and new sleepiness would be a setback."
+        },
+        {
+          "id": "e",
+          "text": "She refuses all inhalers and wants to lie flat.",
+          "rationale": "Stopping the bronchodilator and lying flat are not signs of recovery."
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "c"
+      ],
+      "step": "evaluate-outcomes"
+    }
+  ]
+}

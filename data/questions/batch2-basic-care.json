@@ -1,0 +1,890 @@
+[
+  {
+    "id": "b2-bcc-01",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "basic-care",
+    "difficulty": 1,
+    "specialty": "peds",
+    "stem": "A 9-month-old is in pain after surgery and cannot use a number scale. Which tool should the nurse use?",
+    "rationale": "Preverbal children are scored by what the nurse sees: face, legs, activity, cry, and how easily they are comforted. A 0-to-10 question and a faces scale that requires the child to point are for older children.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ask the infant to rate the pain from 0 to 10.",
+        "rationale": "An infant cannot use a numeric scale. The answer would be the adult's guess, not the infant's report."
+      },
+      {
+        "id": "b",
+        "text": "Ask the infant to point to a faces scale.",
+        "rationale": "Pointing to faces is for a preschool child who can understand the pictures, not for a 9-month-old."
+      },
+      {
+        "id": "c",
+        "text": "Use a behavioral scale that scores the face, legs, activity, cry, and consolability.",
+        "rationale": "Those observations are how pain is assessed before a child can describe it."
+      },
+      {
+        "id": "d",
+        "text": "Record zero, because infants do not feel pain.",
+        "rationale": "Infants feel pain. A zero that was never assessed hides it."
+      }
+    ],
+    "correct": "c"
+  },
+  {
+    "id": "b2-bcc-02",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "basic-care",
+    "difficulty": 2,
+    "specialty": "fundamentals",
+    "stem": "A client using crutches has a weak left leg and a strong right leg. How should the nurse teach stair climbing?",
+    "rationale": "The stronger leg leads going up. The crutches and the weaker leg lead going down. Weight stays on the hands, not in the armpits.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Going up, step with the stronger leg first. Going down, move the crutches and the weaker leg first.",
+        "rationale": "The strong leg lifts the body up. On the way down, the crutches and the weak leg go first so the strong leg can lower the body."
+      },
+      {
+        "id": "b",
+        "text": "Lead with the weaker leg both up and down, and rest the armpits on the pads.",
+        "rationale": "The weak leg cannot lift the body up the stair. Weight in the armpits can injure nerves."
+      },
+      {
+        "id": "c",
+        "text": "Hop up the stairs on the weaker leg without the crutches.",
+        "rationale": "Hopping on the weak leg is unsafe and abandons the crutches."
+      },
+      {
+        "id": "d",
+        "text": "Sit on each step and slide, even when the physical therapist has cleared crutch walking.",
+        "rationale": "If crutch walking on stairs has been cleared, the strong-leg pattern is the method. Sliding is not required for every client."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b2-bcc-03",
+    "type": "sata",
+    "category": "physiological",
+    "subcategory": "basic-care",
+    "difficulty": 3,
+    "specialty": "med-surg",
+    "stem": "A client is receiving a tube feeding. Which actions reduce aspiration risk? Select all that apply.",
+    "rationale": "The head of the bed stays up during the feed and for a period afterward, as the order says. Placement is confirmed by the unit's method before the feed runs. A client who is coughing and dropping their oxygen saturation does not keep getting formula. Residual-volume cutoffs differ by facility, so the nurse follows the order rather than a single memorized number.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Keep the head of the bed elevated during the feeding unless a condition forbids it.",
+        "rationale": "An upright position uses gravity to keep formula in the stomach."
+      },
+      {
+        "id": "b",
+        "text": "Lay the client flat and continue the feeding so it finishes on time.",
+        "rationale": "A flat position during a feeding raises the chance of aspiration."
+      },
+      {
+        "id": "c",
+        "text": "Confirm tube placement by the method the facility uses before starting the formula.",
+        "rationale": "A tube in the lung will deliver formula into the airway. Placement is checked. Auscultation of air alone is not the reliable check."
+      },
+      {
+        "id": "d",
+        "text": "Stop the feeding and assess if the client coughs, drops oxygen saturation, or has formula in the mouth.",
+        "rationale": "Those signs can mean aspiration or a misplaced tube. More formula is not given while that is happening."
+      },
+      {
+        "id": "e",
+        "text": "Speed the pump so a large volume goes in during the few minutes the client is lying down for a bath.",
+        "rationale": "A bolus while flat is an aspiration setup. The bath can wait, or the feed can be paused."
+      }
+    ],
+    "correct": [
+      "a",
+      "c",
+      "d"
+    ]
+  },
+  {
+    "id": "b2-bcc-04",
+    "type": "ordered-response",
+    "category": "physiological",
+    "subcategory": "basic-care",
+    "difficulty": 2,
+    "specialty": "fundamentals",
+    "stem": "An adult client is to receive a cleansing enema. Place the actions in order, first to last.",
+    "rationale": "The client is identified and the procedure is explained. Left side-lying with the right knee flexed is the usual position. The tip is lubricated and aimed toward the umbilicus. If cramping starts, the flow is slowed or stopped, then restarted more slowly. Exact insertion depth follows the procedure.",
+    "options": [
+      {
+        "id": "id",
+        "text": "Identify the client, explain the enema, and provide privacy.",
+        "rationale": "The client should know what will happen, and the right client gets the treatment."
+      },
+      {
+        "id": "pos",
+        "text": "Help the client lie on the left side with the right knee flexed.",
+        "rationale": "This position lets the fluid flow into the colon."
+      },
+      {
+        "id": "tip",
+        "text": "Lubricate the tip and insert it gently, aiming toward the umbilicus, to the distance the procedure describes.",
+        "rationale": "Lubrication and the correct direction reduce trauma. The nurse does not force the tip."
+      },
+      {
+        "id": "flow",
+        "text": "Start the flow slowly, and slow or pause it if cramping begins.",
+        "rationale": "Cramping means the bowel needs a moment. Lowering the bag or pausing is better than pushing through severe pain."
+      }
+    ],
+    "correct": [
+      "id",
+      "pos",
+      "tip",
+      "flow"
+    ]
+  },
+  {
+    "id": "b2-bcc-05",
+    "type": "matrix-mc",
+    "category": "physiological",
+    "subcategory": "basic-care",
+    "difficulty": 2,
+    "specialty": "med-surg",
+    "stem": "For each client, choose the eating pattern that fits the current order.",
+    "rationale": "Dumping syndrome is managed with small meals, limited concentrated sweets, and fluids apart from meals. Heart-failure teaching limits sodium. A full-liquid order is not a regular tray. A client with no restriction can have a regular diet.",
+    "columns": [
+      {
+        "id": "dump",
+        "text": "Small meals, few concentrated sweets, fluids between meals"
+      },
+      {
+        "id": "na",
+        "text": "Lower-sodium choices"
+      },
+      {
+        "id": "full",
+        "text": "Full liquids"
+      },
+      {
+        "id": "reg",
+        "text": "Regular diet"
+      }
+    ],
+    "rows": [
+      {
+        "id": "r1",
+        "text": "A client who dumps food quickly after a gastrectomy and gets sweaty and dizzy after sweet drinks.",
+        "rationale": "Small, drier meals and fewer simple sugars slow the dump into the intestine."
+      },
+      {
+        "id": "r2",
+        "text": "A client with heart failure who is short of breath and was told to limit salt.",
+        "rationale": "Sodium holds fluid. The pattern is lower salt, not a sweet-drink restriction as the main point."
+      },
+      {
+        "id": "r3",
+        "text": "A client whose order was just advanced from clear liquids to full liquids, with no nausea.",
+        "rationale": "Full liquids match the new order. A regular tray is a later step."
+      },
+      {
+        "id": "r4",
+        "text": "A client with a healed ankle sprain and no diet order other than a regular diet.",
+        "rationale": "No restriction means a regular diet."
+      }
+    ],
+    "correct": {
+      "r1": "dump",
+      "r2": "na",
+      "r3": "full",
+      "r4": "reg"
+    }
+  },
+  {
+    "id": "b2-bcc-06",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "basic-care",
+    "difficulty": 2,
+    "specialty": "med-surg",
+    "stem": "Which statement shows that a client at risk for dumping syndrome understands the teaching?",
+    "rationale": "Small meals, protein and complex foods rather than a large sweet drink, and fluids separated from the meal reduce dumping. Lying down briefly after eating is sometimes taught because it slows gastric emptying. The client should not drink a milkshake with the meal.",
+    "options": [
+      {
+        "id": "a",
+        "text": "I will drink a large milkshake with my biggest meal of the day.",
+        "rationale": "A large sweet liquid with a meal is a classic trigger for dumping."
+      },
+      {
+        "id": "b",
+        "text": "I will eat smaller meals, keep sugary drinks away from mealtime, and drink fluids between meals.",
+        "rationale": "Smaller meals and separating fluids and concentrated sweets from the meal are the core of the teaching."
+      },
+      {
+        "id": "c",
+        "text": "I will lie flat and drink water only during the meal, as much as I can.",
+        "rationale": "Extra fluid during the meal speeds emptying. The fluid belongs between meals."
+      },
+      {
+        "id": "d",
+        "text": "I will skip protein and eat candy so the food leaves the stomach faster.",
+        "rationale": "Faster emptying is the problem, not the goal. Protein is usually better tolerated than candy."
+      }
+    ],
+    "correct": "b"
+  },
+  {
+    "id": "b2-bcc-07",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "basic-care",
+    "difficulty": 2,
+    "specialty": "med-surg",
+    "stem": "A client returns from an upper endoscopy. The throat was sprayed, and the gag reflex has not returned. What should the nurse do?",
+    "rationale": "Nothing is given by mouth until the gag reflex returns, because the numb throat cannot protect the airway. A sip of water 'to test' is the test that can cause aspiration. Vital signs and the drive to swallow are checked.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Keep the client nothing by mouth until the gag reflex returns, then start with the ordered sips.",
+        "rationale": "A numb throat cannot guard the airway. The first drink waits for the gag."
+      },
+      {
+        "id": "b",
+        "text": "Offer water immediately so the client can practice swallowing while numb.",
+        "rationale": "Practicing while numb is how fluid enters the lungs."
+      },
+      {
+        "id": "c",
+        "text": "Give the lunch tray, because hunger means the gag reflex is back.",
+        "rationale": "Hunger does not prove the gag reflex has returned. The nurse checks the reflex."
+      },
+      {
+        "id": "d",
+        "text": "Place the client flat and offer toast to scrape the anesthetic off the throat.",
+        "rationale": "Toast and a flat position add an obstruction and aspiration risk."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b2-bcc-08",
+    "type": "dropdown-cloze",
+    "category": "physiological",
+    "subcategory": "basic-care",
+    "difficulty": 2,
+    "specialty": "med-surg",
+    "stem": "Complete the teaching about a diabetic exchange plan.",
+    "rationale": "An exchange is a measured portion. One starch exchange can replace another starch on the plan. It does not freely replace a concentrated sweet or a large serving of fat. The plan's portions still count.",
+    "parts": [
+      {
+        "kind": "text",
+        "text": "One starch exchange may be traded for "
+      },
+      {
+        "kind": "blank",
+        "id": "b1",
+        "aria": "trade",
+        "options": [
+          {
+            "id": "starch",
+            "text": "a different starch on the plan, in the listed portion",
+            "rationale": "Exchanges work inside a group. The portion on the list is what keeps the carbohydrate similar."
+          },
+          {
+            "id": "cake",
+            "text": "an unlimited slice of frosted cake",
+            "rationale": "Cake is not a free trade for a measured starch. The sugar and the portion both matter."
+          },
+          {
+            "id": "skip",
+            "text": "skipping insulin whenever a starch is skipped",
+            "rationale": "Insulin changes are a provider plan. The client does not invent them from one meal."
+          }
+        ]
+      },
+      {
+        "kind": "text",
+        "text": ", and the client should "
+      },
+      {
+        "kind": "blank",
+        "id": "b2",
+        "aria": "portion",
+        "options": [
+          {
+            "id": "measure",
+            "text": "keep using the listed portion sizes",
+            "rationale": "The exchange only works if the amount is the amount on the plan."
+          },
+          {
+            "id": "double",
+            "text": "double every portion on days that feel stressful",
+            "rationale": "Doubling portions is not the exchange system. Stress does not cancel the carbohydrate count."
+          },
+          {
+            "id": "guess",
+            "text": "guess portions by hunger only and ignore the list",
+            "rationale": "Hunger is real, and the list is still what makes the exchanges match."
+          }
+        ]
+      },
+      {
+        "kind": "text",
+        "text": "."
+      }
+    ],
+    "correct": {
+      "b1": "starch",
+      "b2": "measure"
+    }
+  },
+  {
+    "id": "b2-bcc-09",
+    "type": "drag-cloze",
+    "category": "physiological",
+    "subcategory": "basic-care",
+    "difficulty": 3,
+    "specialty": "peds",
+    "stem": "A newborn with a cleft lip and palate is bottle-feeding before repair. Complete the feeding plan.",
+    "rationale": "The baby is held upright, uses a nipple made for cleft feeding, and is burped often because extra air is swallowed. The baby is not fed flat, and the formula is not rushed through a wide opening that the baby cannot control.",
+    "sentence": [
+      {
+        "kind": "text",
+        "text": "The nurse holds the newborn "
+      },
+      {
+        "kind": "blank",
+        "id": "b1",
+        "aria": "position"
+      },
+      {
+        "kind": "text",
+        "text": " and "
+      },
+      {
+        "kind": "blank",
+        "id": "b2",
+        "aria": "technique"
+      },
+      {
+        "kind": "text",
+        "text": "."
+      }
+    ],
+    "options": [
+      {
+        "id": "up",
+        "text": "upright, with the head supported",
+        "rationale": "An upright position reduces the chance of milk coming out the nose and of choking."
+      },
+      {
+        "id": "burp",
+        "text": "uses the cleft feeder and stops often to burp",
+        "rationale": "A feeder made for a cleft plus frequent burping handles the extra air and the slower feed."
+      },
+      {
+        "id": "flat",
+        "text": "flat on the back with the bottle propped",
+        "rationale": "A propped bottle and a flat position are aspiration risks, and a propped bottle is unsafe for any newborn."
+      },
+      {
+        "id": "rush",
+        "text": "cuts a large hole in a regular nipple so the milk pours out",
+        "rationale": "An oversized hole floods the airway. The flow should be one the baby can manage."
+      },
+      {
+        "id": "solid",
+        "text": "offers a spoon of rice cereal at this feeding",
+        "rationale": "A newborn is not ready for cereal. Milk feeding is the task."
+      }
+    ],
+    "correct": {
+      "b1": "up",
+      "b2": "burp"
+    }
+  },
+  {
+    "id": "b2-bcc-10",
+    "type": "sata",
+    "category": "physiological",
+    "subcategory": "basic-care",
+    "difficulty": 2,
+    "specialty": "fundamentals",
+    "stem": "Which steps are part of mouth care for an unconscious client? Select all that apply.",
+    "rationale": "The client is positioned so secretions drain out, suction is ready, and only a small amount of fluid is used. A full cup poured into the mouth will be aspirated. Fingers are not placed between the teeth.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Position the client on the side so fluid can drain from the mouth.",
+        "rationale": "Side-lying lets fluid come out instead of going down the throat."
+      },
+      {
+        "id": "b",
+        "text": "Have suction ready before any fluid is introduced.",
+        "rationale": "Suction is how the nurse removes fluid the client cannot swallow."
+      },
+      {
+        "id": "c",
+        "text": "Pour a cup of water into the mouth and wait for a swallow.",
+        "rationale": "An unconscious client cannot protect the airway. A poured cup is an aspiration."
+      },
+      {
+        "id": "d",
+        "text": "Put the nurse's fingers between the teeth to hold the mouth open.",
+        "rationale": "A bite reflex can injure the nurse. A padded tool is used if the mouth must be held open."
+      },
+      {
+        "id": "e",
+        "text": "Use a small amount of a moistener or cleaning solution, not a mouthful.",
+        "rationale": "Minimal fluid does the cleaning without filling the airway."
+      }
+    ],
+    "correct": [
+      "a",
+      "b",
+      "e"
+    ]
+  },
+  {
+    "id": "b2-bcc-11",
+    "type": "highlight-text",
+    "category": "physiological",
+    "subcategory": "basic-care",
+    "difficulty": 2,
+    "specialty": "med-surg",
+    "stem": "A client was taught a low-fat eating pattern. Select the foods on this tray that do not fit that teaching.",
+    "rationale": "Frying, cream, and pastry add a large amount of fat. Grilled fish, plain rice, and steamed vegetables fit a low-fat plate. The teaching is about the pattern, not about removing every gram of fat from the diet.",
+    "segments": [
+      {
+        "text": "The tray holds ",
+        "selectable": false
+      },
+      {
+        "id": "s1",
+        "text": "fried chicken with the skin left on, ",
+        "selectable": true,
+        "rationale": "Frying and skin add fat the low-fat pattern is trying to limit."
+      },
+      {
+        "id": "s2",
+        "text": "cream of mushroom soup, ",
+        "selectable": true,
+        "rationale": "Cream soup is a high-fat liquid. A broth would fit better."
+      },
+      {
+        "id": "s3",
+        "text": "a glazed doughnut, ",
+        "selectable": true,
+        "rationale": "The glaze and the frying make this a poor fit for a low-fat plate."
+      },
+      {
+        "id": "s4",
+        "text": "grilled fish, ",
+        "selectable": true,
+        "rationale": "Grilled fish without a cream sauce fits the pattern."
+      },
+      {
+        "id": "s5",
+        "text": "plain rice, and steamed vegetables.",
+        "selectable": true,
+        "rationale": "Plain starch and steamed vegetables are low-fat sides."
+      }
+    ],
+    "correct": [
+      "s1",
+      "s2",
+      "s3"
+    ]
+  },
+  {
+    "id": "b2-bcc-12",
+    "type": "highlight-table",
+    "category": "physiological",
+    "subcategory": "basic-care",
+    "difficulty": 3,
+    "specialty": "med-surg",
+    "stem": "A client has continuous bladder irrigation after prostate surgery. Select the findings the nurse should act on now.",
+    "rationale": "The irrigation is adjusted so the urine is light pink and flowing. Clots that stop the outflow, bladder pain, and a dry bag while irrigant is still going in mean the catheter may be blocked. Pale pink output that is dripping steadily can be watched.",
+    "columns": [
+      "Check",
+      "Finding"
+    ],
+    "rows": [
+      {
+        "cells": [
+          {
+            "text": "Output color",
+            "selectable": false
+          },
+          {
+            "id": "c1",
+            "text": "Ketchup-red urine with large clots",
+            "selectable": true,
+            "rationale": "Bright red urine and clots are not the light-pink goal. The nurse checks flow and tells the provider."
+          }
+        ]
+      },
+      {
+        "cells": [
+          {
+            "text": "Catheter",
+            "selectable": false
+          },
+          {
+            "id": "c2",
+            "text": "Client has sudden bladder pain and no output, while irrigant continues to infuse",
+            "selectable": true,
+            "rationale": "Pain plus no output with fluid still going in suggests a blocked catheter. The bladder can become painfully full."
+          }
+        ]
+      },
+      {
+        "cells": [
+          {
+            "text": "Expected",
+            "selectable": false
+          },
+          {
+            "id": "c3",
+            "text": "Light pink urine dripping steadily into the bag",
+            "selectable": true,
+            "rationale": "Light pink, continuous output is the usual target after this surgery."
+          }
+        ]
+      },
+      {
+        "cells": [
+          {
+            "text": "Comfort",
+            "selectable": false
+          },
+          {
+            "id": "c4",
+            "text": "Client is comfortable and the irrigant and output are both moving",
+            "selectable": true,
+            "rationale": "Comfort plus moving fluid is the picture the nurse wants."
+          }
+        ]
+      }
+    ],
+    "correct": [
+      "c1",
+      "c2"
+    ]
+  },
+  {
+    "id": "b2-bcc-13",
+    "type": "bowtie",
+    "category": "physiological",
+    "subcategory": "basic-care",
+    "difficulty": 4,
+    "specialty": "med-surg",
+    "stem": "During a tube feeding a client coughs, oxygen saturation falls from 97 percent to 88 percent, and formula is seen in the mouth. Complete the bowtie.",
+    "rationale": "Coughing, a falling saturation, and formula in the mouth mean the feed should stop. The nurse protects the airway, suctions, and gets help. The feeding is not sped up to finish the can.",
+    "actions": [
+      {
+        "id": "a1",
+        "text": "Stop the feeding.",
+        "rationale": "More formula will only add to what may already be in the airway. The pump stops first."
+      },
+      {
+        "id": "a2",
+        "text": "Position the client on the side, suction the airway, and notify the provider.",
+        "rationale": "Side-lying and suction clear the mouth and throat. The provider needs to know."
+      },
+      {
+        "id": "a3",
+        "text": "Increase the rate so the can finishes before the cough gets worse.",
+        "rationale": "A faster rate pushes more formula upward."
+      },
+      {
+        "id": "a4",
+        "text": "Lay the client flat and offer a cup of water to wash the formula down.",
+        "rationale": "Flat positioning and a drink worsen aspiration."
+      },
+      {
+        "id": "a5",
+        "text": "Document that the cough is normal and leave the room.",
+        "rationale": "A saturation of 88 percent with formula in the mouth is not a normal cough."
+      }
+    ],
+    "conditions": [
+      {
+        "id": "c1",
+        "text": "Aspiration of formula",
+        "rationale": "Formula in the mouth, coughing, and a sudden drop in oxygen fit aspiration."
+      },
+      {
+        "id": "c2",
+        "text": "Hunger, because the feeding is too slow",
+        "rationale": "Hunger does not drop the saturation or fill the mouth with formula."
+      },
+      {
+        "id": "c3",
+        "text": "A need for a larger tube-feeding can",
+        "rationale": "The can size is not the condition causing respiratory distress."
+      }
+    ],
+    "parameters": [
+      {
+        "id": "p1",
+        "text": "Oxygen saturation and work of breathing",
+        "rationale": "Saturation should recover, and breathing should ease, after the airway is cleared."
+      },
+      {
+        "id": "p2",
+        "text": "Lung sounds and further coughing",
+        "rationale": "New crackles or persistent coughing show whether formula reached the lungs."
+      },
+      {
+        "id": "p3",
+        "text": "The flavor of the formula",
+        "rationale": "Flavor is not a safety parameter."
+      },
+      {
+        "id": "p4",
+        "text": "How many cans are in the supply room",
+        "rationale": "Inventory does not measure the client's breathing."
+      },
+      {
+        "id": "p5",
+        "text": "The color of the pump",
+        "rationale": "The pump's color is unrelated."
+      }
+    ],
+    "correct": {
+      "actions": [
+        "a1",
+        "a2"
+      ],
+      "condition": "c1",
+      "parameters": [
+        "p1",
+        "p2"
+      ]
+    }
+  },
+  {
+    "id": "b2-bcc-14",
+    "type": "matrix-mr",
+    "category": "physiological",
+    "subcategory": "basic-care",
+    "difficulty": 3,
+    "specialty": "med-surg",
+    "stem": "For each food, select every description that applies. More than one may apply.",
+    "rationale": "A low-fat pattern limits fried and cream-based foods. Concentrated sweets worsen dumping after gastrectomy. A food can be both high in fat and a dumping trigger. Grilled fish fits a low-fat plate and is not a concentrated sweet.",
+    "columns": [
+      {
+        "id": "low",
+        "text": "Fits a low-fat plate"
+      },
+      {
+        "id": "high",
+        "text": "Does not fit a low-fat plate"
+      },
+      {
+        "id": "dump",
+        "text": "Likely to worsen dumping as a concentrated sweet"
+      }
+    ],
+    "rows": [
+      {
+        "id": "r1",
+        "text": "Glazed doughnut",
+        "rationale": "A doughnut is fried and sugary, so it misses a low-fat plate and can trigger dumping."
+      },
+      {
+        "id": "r2",
+        "text": "Grilled fish without sauce",
+        "rationale": "Plain grilled fish fits a low-fat plate. It is not a concentrated sweet."
+      },
+      {
+        "id": "r3",
+        "text": "Regular soda",
+        "rationale": "Soda is not a fatty food, but a large sweet drink is a common dumping trigger."
+      }
+    ],
+    "correct": {
+      "r1": [
+        "high",
+        "dump"
+      ],
+      "r2": [
+        "low"
+      ],
+      "r3": [
+        "dump"
+      ]
+    }
+  },
+  {
+    "id": "b2-bcc-15",
+    "type": "ordered-response",
+    "category": "physiological",
+    "subcategory": "basic-care",
+    "difficulty": 2,
+    "specialty": "fundamentals",
+    "stem": "A postoperative client is tolerating clear liquids. The provider orders the diet advanced as tolerated. Place the nurse's actions in order, first to last.",
+    "rationale": "The nurse confirms the order, checks that the current stage is being tolerated, then offers the next stage, and stops if vomiting or worse distension appears. Tolerance is judged by the client in front of the nurse, not by the clock alone.",
+    "options": [
+      {
+        "id": "order",
+        "text": "Confirm the order to advance the diet.",
+        "rationale": "The nurse advances along an order, not from a habit that every client eats solid food on a set day."
+      },
+      {
+        "id": "check",
+        "text": "Assess nausea, abdominal distension, and how the clear liquids were tolerated.",
+        "rationale": "The next stage waits if the current stage is already causing vomiting or a worsening belly."
+      },
+      {
+        "id": "offer",
+        "text": "Offer the next ordered stage, with the head of the bed up.",
+        "rationale": "Upright eating is safer. The next stage is the one that was ordered, not a surprise heavy meal."
+      },
+      {
+        "id": "stop",
+        "text": "Stop and tell the provider if the client vomits or the abdomen becomes more distended.",
+        "rationale": "Those signs mean the gut is not ready. The nurse returns to the stage that was tolerated and reports."
+      }
+    ],
+    "correct": [
+      "order",
+      "check",
+      "offer",
+      "stop"
+    ]
+  },
+  {
+    "id": "b2-bcc-16",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "basic-care",
+    "difficulty": 1,
+    "specialty": "peds",
+    "stem": "A nurse is measuring urine output from an infant's diaper. Which method is correct?",
+    "rationale": "One gram of urine weighs about one milliliter. The nurse subtracts the dry diaper's weight from the wet diaper's weight. The weight of the dry diaper is not counted as urine.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Count every wet diaper as 100 mL, whatever its size.",
+        "rationale": "Diapers are not a fixed volume. Guessing 100 mL will mislead the fluid balance."
+      },
+      {
+        "id": "b",
+        "text": "Weigh the dry diaper and the wet diaper, and count each extra gram as about 1 mL of urine.",
+        "rationale": "The difference in grams is the urine output in milliliters."
+      },
+      {
+        "id": "c",
+        "text": "Weigh the wet diaper and record that whole number, including the diaper, as milliliters.",
+        "rationale": "The diaper itself is heavy. Including it inflates the output."
+      },
+      {
+        "id": "d",
+        "text": "Squeeze the diaper into a cup with bare hands and estimate by looking.",
+        "rationale": "Squeezing is inaccurate and contaminates the nurse. The scale method is the measurement."
+      }
+    ],
+    "correct": "b"
+  },
+  {
+    "id": "b2-bcc-17",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "basic-care",
+    "difficulty": 3,
+    "specialty": "med-surg",
+    "stem": "A client with right-sided facial weakness has passed a swallow screen and is ready to eat. Which setup should the nurse use?",
+    "rationale": "The client sits upright, the head is slightly flexed, and food is offered from the stronger side. A straw can send fluid to the back of the throat before the client is ready. The weak side is not the side to place the food.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Lay the client flat and place food on the weaker side so that side gets practice.",
+        "rationale": "A flat position and food on the weak side increase the chance of pocketing and aspiration."
+      },
+      {
+        "id": "b",
+        "text": "Sit the client upright, flex the chin slightly, and offer small bites from the stronger side.",
+        "rationale": "Upright posture, a slight chin tuck, and the stronger side give the client the best control."
+      },
+      {
+        "id": "c",
+        "text": "Give thin water through a straw while the client reclines, to save time.",
+        "rationale": "A straw and a reclined position make thin liquids harder to control."
+      },
+      {
+        "id": "d",
+        "text": "Ask the client to throw the head back so gravity carries each bite.",
+        "rationale": "Throwing the head back opens the airway and raises aspiration risk."
+      }
+    ],
+    "correct": "b"
+  },
+  {
+    "id": "b2-bcc-18",
+    "type": "drag-cloze",
+    "category": "physiological",
+    "subcategory": "basic-care",
+    "difficulty": 1,
+    "specialty": "fundamentals",
+    "stem": "A client says they cannot sleep in the hospital. Complete the useful teaching.",
+    "rationale": "A regular wake time, a dark quiet room, and limiting late caffeine help sleep. Long naps, a bright television all night, and exercising hard just before bed usually do not.",
+    "sentence": [
+      {
+        "kind": "text",
+        "text": "The nurse suggests "
+      },
+      {
+        "kind": "blank",
+        "id": "b1",
+        "aria": "helpful step"
+      },
+      {
+        "kind": "text",
+        "text": " and advises the client to avoid "
+      },
+      {
+        "kind": "blank",
+        "id": "b2",
+        "aria": "habit to limit"
+      },
+      {
+        "kind": "text",
+        "text": "."
+      }
+    ],
+    "options": [
+      {
+        "id": "dark",
+        "text": "dimming the lights and keeping a regular morning wake time",
+        "rationale": "Light and a drifting wake time both push sleep later. A dim room and a steady morning help the rhythm."
+      },
+      {
+        "id": "caff",
+        "text": "a large caffeinated drink in the late evening",
+        "rationale": "Caffeine late in the day makes it harder to fall asleep."
+      },
+      {
+        "id": "tv",
+        "text": "leaving the television on all night for company",
+        "rationale": "All-night light and noise fragment sleep. It is not the helpful step."
+      },
+      {
+        "id": "nap",
+        "text": "a 3-hour evening nap as the main fix",
+        "rationale": "A long late nap steals night sleep. It is not the advice to follow."
+      },
+      {
+        "id": "run",
+        "text": "a hard workout in the last 15 minutes before lights out",
+        "rationale": "Vigorous exercise immediately before bed wakes many people up."
+      }
+    ],
+    "correct": {
+      "b1": "dark",
+      "b2": "caff"
+    }
+  }
+]

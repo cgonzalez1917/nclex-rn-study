@@ -7,15 +7,40 @@
     "data/questions/basic-care.json",
     "data/questions/pharmacology.json",
     "data/questions/reduction-of-risk.json",
-    "data/questions/physiological-adaptation.json"
+    "data/questions/physiological-adaptation.json",
+    "data/questions/batch2-management-of-care.json",
+    "data/questions/batch2-safety-infection.json",
+    "data/questions/batch2-health-promotion.json",
+    "data/questions/batch2-psychosocial.json",
+    "data/questions/batch2-basic-care.json",
+    "data/questions/batch2-pharmacology.json",
+    "data/questions/batch2-reduction-of-risk.json",
+    "data/questions/batch2-physiological-adaptation.json"
   ],
   "cases": [
     "data/cases/case-dka.json",
     "data/cases/case-preeclampsia.json",
-    "data/cases/case-sepsis.json"
+    "data/cases/case-sepsis.json",
+    "data/cases/case-gib.json",
+    "data/cases/case-copd.json",
+    "data/cases/case-chf.json",
+    "data/cases/case-pe.json",
+    "data/cases/case-ards.json",
+    "data/cases/case-stemi.json",
+    "data/cases/case-burn.json",
+    "data/cases/case-rsv.json",
+    "data/cases/case-dkids.json",
+    "data/cases/case-asthma.json",
+    "data/cases/case-pph.json",
+    "data/cases/case-idm.json",
+    "data/cases/case-nas.json",
+    "data/cases/case-si.json",
+    "data/cases/case-mania.json",
+    "data/cases/case-home.json"
   ],
   "flashcards": [
     "data/flashcards/meds.json",
+    "data/flashcards/meds-batch2.json",
     "data/flashcards/labs.json",
     "data/flashcards/priority.json"
   ]

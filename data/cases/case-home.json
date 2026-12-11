@@ -1,0 +1,349 @@
+{
+  "id": "case-home",
+  "title": "Helen Cho, 82: a home visit and new swelling",
+  "specialty": "community",
+  "tabs": [
+    {
+      "id": "history",
+      "title": "History",
+      "body": "Helen Cho, 82, is a home-health visit. She has heart failure and lives alone. The nurse finds her on the couch, short of breath, with ankle edema. She says she took an extra 'water pill' yesterday and none today because she felt dizzy. There is a throw rug between the couch and the bathroom."
+    },
+    {
+      "id": "vitals",
+      "title": "Vital signs",
+      "columns": [
+        "Measure",
+        "Value"
+      ],
+      "rows": [
+        [
+          "Blood pressure",
+          "96/60, sitting"
+        ],
+        [
+          "Heart rate",
+          "108"
+        ],
+        [
+          "Respiratory rate",
+          "24"
+        ],
+        [
+          "Oxygen saturation",
+          "90 percent on room air"
+        ],
+        [
+          "Weight",
+          "up 2 kg from last week"
+        ]
+      ]
+    },
+    {
+      "id": "meds",
+      "title": "Medicines",
+      "body": "Furosemide and lisinopril are in the box. She cannot say which one she doubled. Potassium on a report from two days ago was 3.3 mEq/L, reference 3.5 to 5.0 on that report. She has not fallen today, but she is unsteady when she stands."
+    }
+  ],
+  "items": [
+    {
+      "id": "case-home-1",
+      "type": "highlight-text",
+      "category": "physiological",
+      "subcategory": "physiological-adaptation",
+      "difficulty": 3,
+      "specialty": "community",
+      "stem": "Select the findings the home-health nurse must act on during this visit.",
+      "rationale": "Weight up, edema, hypoxia, a low sitting pressure, confusion about a doubled diuretic, a low potassium on the last report, and a throw rug are the actionable findings. The color of the couch is not.",
+      "segments": [
+        {
+          "id": "s1",
+          "text": "Weight up 2 kg, ankle edema, and saturation 90 percent. ",
+          "selectable": true,
+          "rationale": "Fluid is up and she is hypoxic. That is a heart-failure change, not a routine social visit."
+        },
+        {
+          "id": "s2",
+          "text": "Blood pressure 96/60 and she doubled a pill she cannot name. ",
+          "selectable": true,
+          "rationale": "A low pressure plus an uncertain extra diuretic or blood-pressure pill is a medication safety problem."
+        },
+        {
+          "id": "s3",
+          "text": "The couch is blue. ",
+          "selectable": true,
+          "rationale": "Furniture color is not clinical."
+        },
+        {
+          "id": "s4",
+          "text": "A throw rug on the path she uses at night, and she is unsteady. ",
+          "selectable": true,
+          "rationale": "The rug is a fall waiting to happen. It is removed or taped down before the nurse leaves, with her agreement."
+        }
+      ],
+      "correct": [
+        "s1",
+        "s2",
+        "s4"
+      ],
+      "step": "recognize-cues"
+    },
+    {
+      "id": "case-home-2",
+      "type": "dropdown-cloze",
+      "category": "physiological",
+      "subcategory": "physiological-adaptation",
+      "difficulty": 4,
+      "specialty": "community",
+      "stem": "Helen may have doubled a heart medicine and cannot say which one. Complete the medication concern.",
+      "rationale": "She may have doubled furosemide, which would worsen a potassium that was already below the last report's range, or she may have doubled lisinopril, which would drop the pressure. The nurse does not guess a double dose for tonight. The provider is called.",
+      "parts": [
+        {
+          "kind": "text",
+          "text": "Because she cannot say which pill she doubled, the nurse "
+        },
+        {
+          "kind": "blank",
+          "id": "b1",
+          "aria": "action",
+          "options": [
+            {
+              "id": "call",
+              "text": "calls the provider rather than telling her to double another dose tonight",
+              "rationale": "An unknown extra dose plus a low pressure and a low prior potassium is a provider call, not another double."
+            },
+            {
+              "id": "double",
+              "text": "tells her to double both pills tonight to catch up",
+              "rationale": "Doubling both could drop the pressure and the potassium further."
+            },
+            {
+              "id": "stop",
+              "text": "tells her to stop every heart medicine forever",
+              "rationale": "Stopping everything is not the fix for one confused day. The provider adjusts the plan."
+            }
+          ]
+        },
+        {
+          "kind": "text",
+          "text": ", and the potassium from two days ago "
+        },
+        {
+          "kind": "blank",
+          "id": "b2",
+          "aria": "potassium",
+          "options": [
+            {
+              "id": "low",
+              "text": "was already below that report's range, so more diuretic without a plan is unsafe",
+              "rationale": "3.3 was under the printed range. Another unplanned diuretic dose could push it lower."
+            },
+            {
+              "id": "high",
+              "text": "was dangerously high, so she needs polystyrene sulfonate at home tonight",
+              "rationale": "3.3 is not high. The resin is not the home treatment."
+            },
+            {
+              "id": "ignore",
+              "text": "can be ignored because home clients do not need potassium checks",
+              "rationale": "The diuretic is the reason the level matters."
+            }
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "."
+        }
+      ],
+      "correct": {
+        "b1": "call",
+        "b2": "low"
+      },
+      "step": "analyze-cues"
+    },
+    {
+      "id": "case-home-3",
+      "type": "multiple-choice",
+      "category": "physiological",
+      "subcategory": "physiological-adaptation",
+      "difficulty": 3,
+      "specialty": "community",
+      "stem": "Helen is hypoxic, heavier, hypotensive, and unsteady, and she lives alone. What is the priority?",
+      "rationale": "Breathing and circulation, plus not leaving her alone if she may fall or worsen, come before rearranging photos. The nurse does not leave a saturation of 90 percent and a pressure of 96/60 as a routine visit.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Rearranging the photo frames.",
+          "rationale": "Decorating the room does not treat hypoxia, low blood pressure, or fall risk."
+        },
+        {
+          "id": "b",
+          "text": "Fluid overload with hypoxia, an uncertain extra medicine, and fall risk in someone who lives alone.",
+          "rationale": "All three are active. The visit cannot end as a social call."
+        },
+        {
+          "id": "c",
+          "text": "A need to stop all liquids forever.",
+          "rationale": "Fluids are managed, not banned forever, and the provider sets the limit."
+        },
+        {
+          "id": "d",
+          "text": "Dehydration, because she feels dizzy.",
+          "rationale": "Weight gain and edema are too much fluid. The dizziness fits the low pressure or the extra pill."
+        }
+      ],
+      "correct": "b",
+      "step": "prioritize-hypotheses"
+    },
+    {
+      "id": "case-home-4",
+      "type": "sata",
+      "category": "physiological",
+      "subcategory": "physiological-adaptation",
+      "difficulty": 3,
+      "specialty": "community",
+      "stem": "Which actions should the nurse take before leaving? Select all that apply.",
+      "rationale": "Call the provider about the weight, the saturation, the pressure, and the unknown extra dose. Remove the rug hazard. Do not leave her without a plan if she is unsafe alone. Do not tell her to double the pills.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Call the provider with the weight change, saturation, blood pressure, and the uncertain extra dose.",
+          "rationale": "This is a change in condition. The provider decides on the emergency department, a same-day visit, or a new dose."
+        },
+        {
+          "id": "b",
+          "text": "Tell her to double both pills tonight and skip dinner.",
+          "rationale": "That is how the pressure and the potassium get worse."
+        },
+        {
+          "id": "c",
+          "text": "Move the throw rug off the walking path with her permission.",
+          "rationale": "A rug she trips on is removed during the visit, not left as advice for someday."
+        },
+        {
+          "id": "d",
+          "text": "Stay until there is a safe plan, which may mean emergency care if she remains hypoxic and hypotensive alone.",
+          "rationale": "A nurse does not leave an unsafe client with no plan because the schedule has another visit."
+        },
+        {
+          "id": "e",
+          "text": "Promise she will not be evaluated today because home health never sends anyone to the hospital.",
+          "rationale": "Home health calls for a higher level of care when the home is no longer safe."
+        }
+      ],
+      "correct": [
+        "a",
+        "c",
+        "d"
+      ],
+      "step": "generate-solutions"
+    },
+    {
+      "id": "case-home-5",
+      "type": "multiple-choice",
+      "category": "physiological",
+      "subcategory": "physiological-adaptation",
+      "difficulty": 4,
+      "specialty": "community",
+      "stem": "While the nurse is on the phone she becomes more short of breath and the saturation is 86 percent. What should the nurse do?",
+      "rationale": "The visit has become an emergency. The nurse stays, calls emergency services, and sits her up. The next scheduled client waits. The nurse does not drive her personally if emergency care is the safer transport.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Stay with her, sit her up, and call emergency services.",
+          "rationale": "86 percent and worsening dyspnea in someone who lives alone is an emergency transport. The nurse does not leave."
+        },
+        {
+          "id": "b",
+          "text": "Finish the call, then drive to the next client and come back tonight.",
+          "rationale": "Leaving her hypoxic and alone is abandonment of the immediate need."
+        },
+        {
+          "id": "c",
+          "text": "Have her walk to the car so the nurse can drive her and save an ambulance.",
+          "rationale": "Walking and an unmonitored car ride are unsafe. Emergency services bring oxygen and monitoring."
+        },
+        {
+          "id": "d",
+          "text": "Give her neighbor's furosemide from next door.",
+          "rationale": "Another person's medicine is not given. The dose and the potassium are unknown."
+        }
+      ],
+      "correct": "a",
+      "update": {
+        "note": "Emergency services have her. The nurse gives a report.",
+        "tabs": [
+          {
+            "id": "vitals",
+            "title": "As she leaves the home",
+            "columns": [
+              "Measure",
+              "Value"
+            ],
+            "rows": [
+              [
+                "Oxygen saturation",
+                "94 percent on their oxygen"
+              ],
+              [
+                "Position",
+                "Sitting up"
+              ],
+              [
+                "Status",
+                "Awake and going to the emergency department"
+              ]
+            ]
+          },
+          {
+            "id": "note",
+            "title": "Handoff",
+            "body": "The nurse reports the 2 kg gain, the unknown extra pill, the potassium of 3.3 on the last report, the rug that was moved, and that she lives alone."
+          }
+        ]
+      },
+      "step": "take-action"
+    },
+    {
+      "id": "case-home-6",
+      "type": "highlight-text",
+      "category": "physiological",
+      "subcategory": "physiological-adaptation",
+      "difficulty": 2,
+      "specialty": "community",
+      "stem": "Select the parts of the handoff that the emergency nurse needs.",
+      "rationale": "The weight gain, the unknown extra medicine, the low potassium on the last report, and the fact that she lives alone change the emergency plan. The couch color does not.",
+      "segments": [
+        {
+          "id": "s1",
+          "text": "Weight up 2 kg, edema, and hypoxia at home. ",
+          "selectable": true,
+          "rationale": "The emergency team needs the fluid-overload story, not only the saturation in the ambulance."
+        },
+        {
+          "id": "s2",
+          "text": "She may have doubled furosemide or lisinopril, and the last potassium was below that report's range. ",
+          "selectable": true,
+          "rationale": "The unknown dose and the low potassium change what is safe to give next."
+        },
+        {
+          "id": "s3",
+          "text": "She lives alone. ",
+          "selectable": true,
+          "rationale": "Discharge later has to include a person or a plan. Living alone is part of the safety picture."
+        },
+        {
+          "id": "s4",
+          "text": "The couch is blue.",
+          "selectable": true,
+          "rationale": "Color is not a clinical handoff item."
+        }
+      ],
+      "correct": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "step": "evaluate-outcomes"
+    }
+  ]
+}

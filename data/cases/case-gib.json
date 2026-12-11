@@ -1,0 +1,391 @@
+{
+  "id": "case-gib",
+  "title": "Luis Ortega, 58: black stools and dizziness",
+  "specialty": "med-surg",
+  "tabs": [
+    {
+      "id": "history",
+      "title": "History",
+      "body": "Luis Ortega, 58, came to the emergency department after two days of black stools and dizziness when he stands. He takes ibuprofen several times a day for a bad back. He has no history of liver disease. He is pale and thirsty."
+    },
+    {
+      "id": "vitals",
+      "title": "Vital signs",
+      "columns": [
+        "Measure",
+        "Value"
+      ],
+      "rows": [
+        [
+          "Blood pressure",
+          "92/58 mm Hg"
+        ],
+        [
+          "Heart rate",
+          "122"
+        ],
+        [
+          "Respiratory rate",
+          "22"
+        ],
+        [
+          "Oxygen saturation",
+          "96 percent on room air"
+        ],
+        [
+          "Temperature",
+          "36.8 C"
+        ]
+      ]
+    },
+    {
+      "id": "labs",
+      "title": "Labs on this report",
+      "columns": [
+        "Test",
+        "Result",
+        "Reference on this report"
+      ],
+      "rows": [
+        [
+          "Hemoglobin",
+          "7.4 g/dL",
+          "13.0 to 17.0"
+        ],
+        [
+          "BUN",
+          "34 mg/dL",
+          "7 to 20"
+        ],
+        [
+          "Platelets",
+          "210,000",
+          "150,000 to 400,000"
+        ]
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "case-gib-1",
+      "type": "highlight-text",
+      "category": "physiological",
+      "subcategory": "physiological-adaptation",
+      "difficulty": 3,
+      "specialty": "med-surg",
+      "stem": "Select the findings that matter for this visit.",
+      "rationale": "Black stool, dizziness on standing, a fast heart rate, and a low blood pressure suggest bleeding and low volume. Daily ibuprofen can cause an ulcer. A favorite sport and a normal temperature are not the emergency.",
+      "segments": [
+        {
+          "id": "s1",
+          "text": "Black stools for two days and dizziness when standing. ",
+          "selectable": true,
+          "rationale": "Black stool is digested blood. Dizziness on standing fits a low volume."
+        },
+        {
+          "id": "s2",
+          "text": "Blood pressure 92/58 and heart rate 122. ",
+          "selectable": true,
+          "rationale": "A low pressure and a fast rate mean the circulation is not keeping up."
+        },
+        {
+          "id": "s3",
+          "text": "He likes basketball on television. ",
+          "selectable": true,
+          "rationale": "A television preference is not a clinical cue."
+        },
+        {
+          "id": "s4",
+          "text": "He takes ibuprofen several times a day. ",
+          "selectable": true,
+          "rationale": "Frequent ibuprofen can cause gastric bleeding. The drug should be held."
+        },
+        {
+          "text": "Temperature is 36.8 C.",
+          "selectable": false
+        }
+      ],
+      "correct": [
+        "s1",
+        "s2",
+        "s4"
+      ],
+      "step": "recognize-cues"
+    },
+    {
+      "id": "case-gib-2",
+      "type": "matrix-mc",
+      "category": "physiological",
+      "subcategory": "physiological-adaptation",
+      "difficulty": 3,
+      "specialty": "med-surg",
+      "stem": "For each finding, decide whether it supports acute upper gastrointestinal bleeding with low volume.",
+      "rationale": "Melena, tachycardia, hypotension, and a hemoglobin below this report's range support bleeding and low volume. A normal platelet count does not explain the stool, and a sports preference does not support the diagnosis.",
+      "columns": [
+        {
+          "id": "yes",
+          "text": "Supports it"
+        },
+        {
+          "id": "no",
+          "text": "Does not support it"
+        }
+      ],
+      "rows": [
+        {
+          "id": "r1",
+          "text": "Black stools for two days",
+          "rationale": "Black, tarry stool is a classic sign of blood that has passed through the stomach."
+        },
+        {
+          "id": "r2",
+          "text": "Heart rate 122 and blood pressure 92/58",
+          "rationale": "The heart is fast and the pressure is low because volume is down."
+        },
+        {
+          "id": "r3",
+          "text": "Hemoglobin 7.4 g/dL on a report whose range starts at 13",
+          "rationale": "This hemoglobin is far below the range printed on the report."
+        },
+        {
+          "id": "r4",
+          "text": "He likes basketball on television",
+          "rationale": "Entertainment does not support a bleeding diagnosis."
+        }
+      ],
+      "correct": {
+        "r1": "yes",
+        "r2": "yes",
+        "r3": "yes",
+        "r4": "no"
+      },
+      "step": "analyze-cues"
+    },
+    {
+      "id": "case-gib-3",
+      "type": "multiple-choice",
+      "category": "physiological",
+      "subcategory": "physiological-adaptation",
+      "difficulty": 4,
+      "specialty": "med-surg",
+      "stem": "Luis is dizzy, hypotensive, and passing black stool. What is the priority problem right now?",
+      "rationale": "Circulation comes before the chronic back pain. The black stool and the vital signs make bleeding with low volume the problem to treat first.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Upper gastrointestinal bleeding with low circulating volume.",
+          "rationale": "The stool, the hemoglobin, and the vital signs point to blood loss and a volume problem."
+        },
+        {
+          "id": "b",
+          "text": "Chronic back pain as the only problem.",
+          "rationale": "The back pain is why he took ibuprofen. It is not the problem making him dizzy and tachycardic."
+        },
+        {
+          "id": "c",
+          "text": "Liver failure, because every black stool means cirrhosis.",
+          "rationale": "He has no liver history. Ibuprofen is a more direct explanation, and cirrhosis is not assumed."
+        },
+        {
+          "id": "d",
+          "text": "A need for a larger dinner so the dizziness passes.",
+          "rationale": "Food does not replace blood volume, and he should be nothing by mouth while bleeding is evaluated."
+        }
+      ],
+      "correct": "a",
+      "step": "prioritize-hypotheses"
+    },
+    {
+      "id": "case-gib-4",
+      "type": "sata",
+      "category": "physiological",
+      "subcategory": "physiological-adaptation",
+      "difficulty": 3,
+      "specialty": "med-surg",
+      "stem": "Which actions should the nurse expect in the plan? Select all that apply.",
+      "rationale": "Two large intravenous lines, a type and screen, nothing by mouth, and holding ibuprofen are appropriate. A heating pad and a regular meal are not.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Two large-bore intravenous lines and a type and screen.",
+          "rationale": "Bleeding needs access and blood readiness."
+        },
+        {
+          "id": "b",
+          "text": "A heating pad on the abdomen and a full meal.",
+          "rationale": "Heat and a meal do not treat bleeding and can worsen vomiting."
+        },
+        {
+          "id": "c",
+          "text": "Nothing by mouth while the source is being evaluated.",
+          "rationale": "The stomach may need endoscopy. Food waits."
+        },
+        {
+          "id": "d",
+          "text": "Hold the ibuprofen and tell the provider it was a daily drug.",
+          "rationale": "The likely irritant is stopped. The provider decides what pain medicine is safe later."
+        },
+        {
+          "id": "e",
+          "text": "Ambulate the client in the hall to raise the blood pressure.",
+          "rationale": "Walking a dizzy, hypotensive client can cause a fall. He stays in bed."
+        }
+      ],
+      "correct": [
+        "a",
+        "c",
+        "d"
+      ],
+      "step": "generate-solutions"
+    },
+    {
+      "id": "case-gib-5",
+      "type": "ordered-response",
+      "category": "physiological",
+      "subcategory": "physiological-adaptation",
+      "difficulty": 4,
+      "specialty": "med-surg",
+      "stem": "The client vomits a cup of bright red blood. Place the actions in order, first to last.",
+      "rationale": "Airway and position come before the paperwork. The provider is called while access is running. A stool sample is not the first task while he is vomiting blood.",
+      "options": [
+        {
+          "id": "pos",
+          "text": "Turn him on his side and keep suction ready so blood does not enter the airway.",
+          "rationale": "Vomited blood is an airway threat. Side-lying and suction come first."
+        },
+        {
+          "id": "fluids",
+          "text": "Make sure the intravenous fluid is running and the blood bank has the type and screen.",
+          "rationale": "Volume has to move while the airway is protected."
+        },
+        {
+          "id": "call",
+          "text": "Notify the provider of the bright-red vomit and the vital signs.",
+          "rationale": "The bleeding is active. The provider needs the change now."
+        },
+        {
+          "id": "doc",
+          "text": "Document the amount and the response after he is supported.",
+          "rationale": "The note records what was already done. It does not delay the turn or the call."
+        }
+      ],
+      "correct": [
+        "pos",
+        "fluids",
+        "call",
+        "doc"
+      ],
+      "update": {
+        "note": "Thirty minutes later, after fluids and a transfusion have started.",
+        "tabs": [
+          {
+            "id": "vitals",
+            "title": "Vital signs",
+            "columns": [
+              "Measure",
+              "Value"
+            ],
+            "rows": [
+              [
+                "Blood pressure",
+                "108/70 mm Hg"
+              ],
+              [
+                "Heart rate",
+                "98"
+              ],
+              [
+                "Oxygen saturation",
+                "97 percent on 2 liters"
+              ]
+            ]
+          },
+          {
+            "id": "notes",
+            "title": "Now",
+            "body": "No further vomiting. He is drowsy but answers. A unit of red cells is infusing. The endoscopy team is on the way."
+          }
+        ]
+      },
+      "step": "take-action"
+    },
+    {
+      "id": "case-gib-6",
+      "type": "highlight-table",
+      "category": "physiological",
+      "subcategory": "physiological-adaptation",
+      "difficulty": 3,
+      "specialty": "med-surg",
+      "stem": "Select the findings that show he is more stable than at arrival.",
+      "rationale": "A higher blood pressure, a slower heart rate, and no further vomiting show the volume is responding. Asking for a spicy meal is not proof of stability, and a new drop in pressure would be worse.",
+      "columns": [
+        "Finding",
+        "Now"
+      ],
+      "rows": [
+        {
+          "cells": [
+            {
+              "text": "Blood pressure",
+              "selectable": false
+            },
+            {
+              "id": "c1",
+              "text": "108/70, up from 92/58",
+              "selectable": true,
+              "rationale": "The pressure has moved up after fluids and blood. That is the direction wanted."
+            }
+          ]
+        },
+        {
+          "cells": [
+            {
+              "text": "Heart rate",
+              "selectable": false
+            },
+            {
+              "id": "c2",
+              "text": "98, down from 122",
+              "selectable": true,
+              "rationale": "A slower rate fits a better volume, as long as he is not becoming sedated from shock."
+            }
+          ]
+        },
+        {
+          "cells": [
+            {
+              "text": "Vomiting",
+              "selectable": false
+            },
+            {
+              "id": "c3",
+              "text": "No further vomiting since the side-lying position and the transfusion started",
+              "selectable": true,
+              "rationale": "Bleeding that has paused is an improvement. Endoscopy is still needed."
+            }
+          ]
+        },
+        {
+          "cells": [
+            {
+              "text": "Request",
+              "selectable": false
+            },
+            {
+              "id": "c4",
+              "text": "He is asking for a spicy meal right now",
+              "selectable": true,
+              "rationale": "Hunger is not the measure of a stopped bleed. He remains nothing by mouth."
+            }
+          ]
+        }
+      ],
+      "correct": [
+        "c1",
+        "c2",
+        "c3"
+      ],
+      "step": "evaluate-outcomes"
+    }
+  ]
+}
