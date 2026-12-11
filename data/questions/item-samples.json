@@ -1,0 +1,289 @@
+[
+  {
+    "id": "calc-01",
+    "type": "numeric-entry",
+    "category": "physiological",
+    "subcategory": "pharmacology",
+    "difficulty": 2,
+    "specialty": "fundamentals",
+    "tags": ["calculation", "iv-rate"],
+    "stem": "An adult has an order for 500 mL of intravenous fluid to infuse over 4 hours on a pump. How many mL/hr should the nurse program? Round to the nearest whole number.",
+    "unit": "mL/hr",
+    "answer": 125,
+    "tolerance": 0,
+    "rounding": "nearest whole number",
+    "work": "500 mL divided by 4 hours is 125 mL/hr. A pump is set in milliliters per hour, so no drop factor is used.",
+    "rationale": "Pump rates are volume divided by hours. Five hundred milliliters over four hours is 125 mL/hr. Drop-factor math is for gravity tubing, not for a pump.",
+    "sources": [
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      }
+    ]
+  },
+  {
+    "id": "calc-02",
+    "type": "numeric-entry",
+    "category": "physiological",
+    "subcategory": "pharmacology",
+    "difficulty": 3,
+    "specialty": "peds",
+    "tags": ["calculation", "weight-based"],
+    "stem": "A child who weighs 12 kg has an order for cefazolin 15 mg/kg intravenous once. The vial on hand is 100 mg/mL. How many mL should the nurse draw? Round to the nearest tenth.",
+    "unit": "mL",
+    "answer": 1.8,
+    "tolerance": 0,
+    "rounding": "nearest tenth",
+    "work": "15 mg/kg times 12 kg is 180 mg. The vial has 100 mg in each mL, so 180 divided by 100 is 1.8 mL.",
+    "rationale": "Weight-based dosing is milligrams per kilogram times the weight, then divided by the concentration on the label. Here 15 times 12 is 180 mg, and 180 mg of a 100 mg/mL solution is 1.8 mL. The nurse still checks the safe dose range before giving it.",
+    "sources": [
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      }
+    ]
+  },
+  {
+    "id": "calc-03",
+    "type": "numeric-entry",
+    "category": "physiological",
+    "subcategory": "pharmacology",
+    "difficulty": 4,
+    "specialty": "fundamentals",
+    "tags": ["calculation", "gravity"],
+    "stem": "A pump is not available. The order is 1000 mL of fluid over 8 hours. The tubing drop factor is 10 gtt/mL. How many drops per minute should the nurse set? Round to the nearest whole number.",
+    "unit": "gtt/min",
+    "answer": 21,
+    "tolerance": 0,
+    "rounding": "nearest whole number",
+    "work": "1000 mL over 8 hours is 125 mL/hr. Drops per minute equal (125 times 10) divided by 60, which is 20.83. A partial drop cannot be delivered, so the nearest whole number is 21 gtt/min.",
+    "rationale": "Gravity tubing uses the drop factor printed on the package. Convert the order to mL/hr, multiply by the drop factor, and divide by 60. Then round to a whole drop. Using 15 or 20 as the drop factor would be a different tubing.",
+    "sources": [
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      }
+    ]
+  },
+  {
+    "id": "rhythm-01",
+    "type": "rhythm-strip",
+    "mode": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "reduction-of-risk",
+    "difficulty": 2,
+    "specialty": "med-surg",
+    "tags": ["ecg", "sinus"],
+    "rhythm": { "pattern": "normal-sinus" },
+    "stem": "The drawing shows a client's cardiac monitor. The client is awake and talking, and the blood pressure is unchanged. Which rhythm does the drawing illustrate?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Normal sinus rhythm: a regular rate in the usual adult range, with a P wave before each narrow QRS.",
+        "rationale": "The drawing is a regular pattern in the 60 to 100 range with a small wave before each narrow complex. That is the picture used here for normal sinus rhythm."
+      },
+      {
+        "id": "b",
+        "text": "Atrial fibrillation: no P waves and an irregular rate.",
+        "rationale": "Fibrillation is irregular and has no organized P wave. This drawing is regular and has a P wave before each QRS."
+      },
+      {
+        "id": "c",
+        "text": "Ventricular tachycardia: a fast run of wide complexes and no P waves.",
+        "rationale": "Ventricular tachycardia is fast and wide. These complexes are narrow and not that fast."
+      },
+      {
+        "id": "d",
+        "text": "Asystole: a flat line.",
+        "rationale": "A flat line has no complexes. This drawing has a repeating pattern, and the client is awake."
+      }
+    ],
+    "correct": "a",
+    "rationale": "Normal sinus rhythm, as drawn here, is regular, in the usual resting adult range, with one upright P wave before each narrow QRS. The drawing is a study sketch, not a diagnostic tracing. A stable client with this pattern does not need a code cart for the rhythm alone."
+  },
+  {
+    "id": "rhythm-02",
+    "type": "rhythm-strip",
+    "mode": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "reduction-of-risk",
+    "difficulty": 3,
+    "specialty": "med-surg",
+    "tags": ["ecg", "atrial-fibrillation"],
+    "rhythm": { "pattern": "atrial-fibrillation", "rate": 118 },
+    "stem": "A client with new palpitations has this monitor drawing. The pulse is irregular when you count it. Which interpretation fits the drawing?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Atrial fibrillation with a rapid ventricular rate: no P waves, and the spaces between QRS complexes change.",
+        "rationale": "The sketch shows an irregular narrow-complex rhythm without a P wave before each QRS. A fast irregular pulse matches a rapid ventricular response."
+      },
+      {
+        "id": "b",
+        "text": "Sinus bradycardia: a slow regular rhythm with a P wave before every QRS.",
+        "rationale": "Bradycardia is slow and regular, and it keeps P waves. This drawing is irregular and faster than that."
+      },
+      {
+        "id": "c",
+        "text": "First-degree AV block: a regular rhythm with a long pause between the P wave and the QRS.",
+        "rationale": "First-degree block is regular and still has a P wave for each QRS. The gap is long, but the rhythm is not irregular and P-less."
+      },
+      {
+        "id": "d",
+        "text": "Ventricular fibrillation: a chaotic wavy line with no QRS complexes at all.",
+        "rationale": "Ventricular fibrillation has no organized QRS, and the client would not have a countable irregular pulse in the usual way. This drawing still has QRS complexes."
+      }
+    ],
+    "correct": "a",
+    "rationale": "Atrial fibrillation is an irregular rhythm without organized P waves. When the ventricular rate is fast, the client can feel palpitations and the pulse does not march evenly. The nurse checks blood pressure and symptoms and notifies the provider. The drawing is illustrative, not a measurement of intervals."
+  },
+  {
+    "id": "rhythm-03",
+    "type": "rhythm-strip",
+    "mode": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "physiological-adaptation",
+    "difficulty": 4,
+    "specialty": "critical-care",
+    "tags": ["ecg", "ventricular-fibrillation"],
+    "rhythm": { "pattern": "ventricular-fibrillation" },
+    "stem": "A client who was talking a moment ago is now unresponsive and has no pulse. The monitor shows this drawing. What should the nurse do first?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Start high-quality chest compressions and call for the defibrillator. This chaotic line with no pulse is treated as ventricular fibrillation.",
+        "rationale": "No pulse plus a chaotic monitor is a shockable arrest rhythm until proven otherwise. Compressions start immediately while the defibrillator is brought."
+      },
+      {
+        "id": "b",
+        "text": "Give a cup of water and recheck the rhythm in 10 minutes.",
+        "rationale": "An unresponsive person with no pulse cannot drink, and a 10-minute wait is not an arrest response."
+      },
+      {
+        "id": "c",
+        "text": "Record a 12-lead ECG in the hallway before touching the client.",
+        "rationale": "A paper tracing does not come before circulation. The client has no pulse."
+      },
+      {
+        "id": "d",
+        "text": "Hold compressions because a chaotic line always means the leads fell off.",
+        "rationale": "Loose leads can look messy, but a sudden collapse with no pulse is treated as an arrest. Leads are checked while resuscitation is underway, not instead of it."
+      }
+    ],
+    "correct": "a",
+    "rationale": "Ventricular fibrillation is a chaotic quiver with no organized QRS and no pulse. The first actions are to shout for help, start compressions, and defibrillate as soon as a defibrillator is ready. The sketch is only an illustration of that chaotic look."
+  },
+  {
+    "id": "rhythm-04",
+    "type": "rhythm-strip",
+    "mode": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "reduction-of-risk",
+    "difficulty": 3,
+    "specialty": "med-surg",
+    "tags": ["ecg", "heart-block"],
+    "rhythm": { "pattern": "first-degree-av-block", "rate": 66 },
+    "stem": "The drawing shows a regular rhythm. A P wave comes before every QRS, but the gap between the P wave and the QRS is long. The client feels well and the blood pressure is at the client's usual number. Which statement is correct?",
+    "options": [
+      {
+        "id": "a",
+        "text": "This pattern is first-degree AV block. In a stable client it is reported, and the nurse does not start chest compressions for the rhythm alone.",
+        "rationale": "A prolonged gap from P to QRS, with every P still followed by a QRS and a regular rate, is the teaching picture of first-degree block. Stability means it is not an arrest."
+      },
+      {
+        "id": "b",
+        "text": "This is ventricular tachycardia, so the nurse defibrillates a client who has a pulse and feels well.",
+        "rationale": "Ventricular tachycardia is wide and fast. Defibrillation of a stable, awake client for a narrow regular rhythm is not the action."
+      },
+      {
+        "id": "c",
+        "text": "This is asystole because the PR gap is empty space on the line.",
+        "rationale": "The space between P and QRS is still part of a conducted beat. Asystole has no P-QRS-T pattern and no pulse."
+      },
+      {
+        "id": "d",
+        "text": "A long PR interval means the nurse should give adenosine immediately without an order.",
+        "rationale": "Adenosine is not the treatment for a stable first-degree block, and the nurse does not give it without an order."
+      }
+    ],
+    "correct": "a",
+    "rationale": "First-degree AV block keeps a P wave before every QRS and a regular rhythm, with a longer-than-usual pause between them. A stable client is monitored and the finding is reported. The drawing exaggerates the gap so it is easy to see. It is not a measured tracing."
+  },
+  {
+    "id": "rhythm-05",
+    "type": "rhythm-strip",
+    "mode": "sata",
+    "category": "physiological",
+    "subcategory": "reduction-of-risk",
+    "difficulty": 4,
+    "specialty": "med-surg",
+    "tags": ["ecg", "pvc"],
+    "rhythm": { "pattern": "pvcs" },
+    "stem": "The drawing shows a mostly regular narrow rhythm with two early, wide, bizarre beats and a pause after each of those beats. Which descriptions fit this drawing? Select all that apply.",
+    "options": [
+      {
+        "id": "a",
+        "text": "The underlying pattern still has a P wave before the narrow beats.",
+        "rationale": "Between the early beats, the sketch returns to a sinus pattern with a P wave and a narrow QRS."
+      },
+      {
+        "id": "b",
+        "text": "The early wide beats are the picture used here for premature ventricular complexes.",
+        "rationale": "An early wide complex that looks different from the sinus beats, followed by a pause, is the teaching sketch of a PVC."
+      },
+      {
+        "id": "c",
+        "text": "Sawtooth flutter waves run continuously between every QRS.",
+        "rationale": "Flutter waves are a repeating sawtooth. This drawing does not show that baseline."
+      },
+      {
+        "id": "d",
+        "text": "The entire strip is a flat line, so the client is in asystole.",
+        "rationale": "There are many complexes. A flat line would have none."
+      },
+      {
+        "id": "e",
+        "text": "The nurse still checks how the client feels and whether the pulse matches, instead of treating the drawing alone.",
+        "rationale": "A sketch is not a diagnosis. Symptoms, the pulse, and the ordered plan decide the next action."
+      }
+    ],
+    "correct": ["a", "b", "e"],
+    "rationale": "Premature ventricular complexes are early wide beats in an otherwise sinus rhythm, often followed by a pause. The nurse assesses the client. Frequent new PVCs, especially with chest pain or a low potassium, are reported. Flutter waves and a flat line are different drawings. This strip is an illustration, not a caliper measurement."
+  },
+  {
+    "id": "rhythm-06",
+    "type": "rhythm-strip",
+    "mode": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "physiological-adaptation",
+    "difficulty": 5,
+    "specialty": "critical-care",
+    "tags": ["ecg", "ventricular-tachycardia"],
+    "rhythm": { "pattern": "ventricular-tachycardia", "rate": 170 },
+    "stem": "A client becomes pale and dizzy. The pulse is weak and fast, and the blood pressure is 78/46. The monitor matches this drawing: a regular run of wide complexes and no P waves. Which action fits?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Treat this as unstable ventricular tachycardia. Stay with the client, support circulation, and get the provider for immediate synchronized cardioversion if a pulse is present.",
+        "rationale": "Wide, fast, regular complexes with dizziness and hypotension are unstable ventricular tachycardia when a pulse is still present. Cardioversion is a provider-directed emergency, not a routine oral medication."
+      },
+      {
+        "id": "b",
+        "text": "This is sinus bradycardia. Give the client a blanket and recheck in an hour.",
+        "rationale": "Bradycardia is slow. This rate is fast, the complexes are wide, and the blood pressure is low."
+      },
+      {
+        "id": "c",
+        "text": "This is atrial flutter. Have the client walk to the bathroom to convert the rhythm.",
+        "rationale": "Flutter has a sawtooth baseline and usually narrow complexes. Walking a hypotensive client is unsafe."
+      },
+      {
+        "id": "d",
+        "text": "The drawing is supraventricular tachycardia, so the nurse can ignore the blood pressure.",
+        "rationale": "Supraventricular tachycardia is narrow. A low blood pressure is never ignored, whatever the name of the rhythm."
+      }
+    ],
+    "correct": "a",
+    "rationale": "Unstable ventricular tachycardia with a pulse is a regular wide-complex tachycardia plus poor perfusion, such as hypotension, chest pain, or fainting. The nurse activates emergency help and prepares for synchronized cardioversion. No pulse would mean defibrillation and compressions instead. The drawing is a study sketch of wide regular complexes, not a real tracing."
+  }
+]

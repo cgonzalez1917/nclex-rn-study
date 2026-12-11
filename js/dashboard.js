@@ -35,6 +35,33 @@
       return { label: type.name, earned: row.earned, possible: row.possible };
     }));
     mount.appendChild(types);
+    const noteMount = h("div", { id: "weak-notes" });
+    mount.appendChild(noteMount);
+    if (Harbor.loadBank) {
+      Harbor.loadBank().then(function (bank) {
+        Harbor.clear(noteMount);
+        const weakNow = Harbor.weakest(Harbor.loadAttempts(), 3);
+        const notes = bank.notes || [];
+        if (!weakNow.length || !notes.length) return;
+        noteMount.appendChild(h("h2", { text: "Study notes for weaker topics" }));
+        weakNow.forEach(function (row) {
+          const related = notes.filter(function (note) { return note.subcategory === row.id; });
+          if (!related.length) return;
+          const panel = h("section", { class: "panel" });
+          panel.appendChild(h("h3", { text: row.name }));
+          const list = h("ul");
+          related.forEach(function (note) {
+            list.appendChild(h("li", {}, [
+              h("a", { href: "notes.html#" + encodeURIComponent(note.id), text: note.title })
+            ]));
+          });
+          panel.appendChild(list);
+          noteMount.appendChild(panel);
+        });
+      }).catch(function () {
+        Harbor.clear(noteMount);
+      });
+    }
     const exams = Harbor.loadExams();
     if (exams.length) {
       mount.appendChild(h("h2", { text: "Recent mock exams" }));

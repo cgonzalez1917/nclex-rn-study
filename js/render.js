@@ -27,6 +27,70 @@
     ]);
   }
 
+  function mountSourceLine(parent, sources) {
+    if (!sources || !sources.length) return;
+    const line = h("p", { class: "source-line" });
+    line.appendChild(document.createTextNode("Source: "));
+    sources.forEach(function (source, index) {
+      if (index) line.appendChild(document.createTextNode(" · "));
+      line.appendChild(h("a", {
+        href: source.url,
+        rel: "noopener noreferrer",
+        target: "_blank",
+        text: source.label
+      }));
+    });
+    parent.appendChild(line);
+  }
+
+  function mountRhythm(parent, rhythm) {
+    const trace = Harbor.rhythmTrace ? Harbor.rhythmTrace(rhythm) : null;
+    const figure = h("figure", { class: "rhythm-figure" });
+    if (!trace) {
+      figure.appendChild(h("p", { text: "This rhythm drawing could not be shown." }));
+      parent.appendChild(figure);
+      return;
+    }
+    const ns = "http://www.w3.org/2000/svg";
+    const svg = document.createElementNS(ns, "svg");
+    svg.setAttribute("viewBox", "0 0 " + trace.width + " " + trace.height);
+    svg.setAttribute("role", "img");
+    svg.setAttribute("aria-label", "Illustrative electrocardiogram drawing");
+    for (let x = 0; x <= trace.width; x += trace.small) {
+      const line = document.createElementNS(ns, "line");
+      const major = x % trace.large === 0;
+      line.setAttribute("x1", String(x));
+      line.setAttribute("x2", String(x));
+      line.setAttribute("y1", "0");
+      line.setAttribute("y2", String(trace.height));
+      line.setAttribute("stroke", major ? "#e7b2ac" : "#f6ddd9");
+      line.setAttribute("stroke-width", major ? "1" : "0.6");
+      svg.appendChild(line);
+    }
+    for (let y = 0; y <= trace.height; y += trace.small) {
+      const line = document.createElementNS(ns, "line");
+      const major = y % trace.large === 0;
+      line.setAttribute("y1", String(y));
+      line.setAttribute("y2", String(y));
+      line.setAttribute("x1", "0");
+      line.setAttribute("x2", String(trace.width));
+      line.setAttribute("stroke", major ? "#e7b2ac" : "#f6ddd9");
+      line.setAttribute("stroke-width", major ? "1" : "0.6");
+      svg.appendChild(line);
+    }
+    const poly = document.createElementNS(ns, "polyline");
+    poly.setAttribute("points", trace.points);
+    poly.setAttribute("fill", "none");
+    poly.setAttribute("stroke", "#0e5966");
+    poly.setAttribute("stroke-width", "1.7");
+    poly.setAttribute("stroke-linejoin", "round");
+    poly.setAttribute("stroke-linecap", "round");
+    svg.appendChild(poly);
+    figure.appendChild(svg);
+    figure.appendChild(h("figcaption", { class: "rhythm-caption", text: trace.caption }));
+    parent.appendChild(figure);
+  }
+
   function mountExhibit(parent, exhibit) {
     if (!exhibit) return;
     const box = h("aside", { class: "exhibit" }, [
@@ -714,6 +778,42 @@
     };
   }
 
+  function mountNumeric(box, item, draft, onDraft) {
+    const input = h("input", {
+      type: "text",
+      inputmode: "decimal",
+      autocomplete: "off",
+      spellcheck: "false",
+      "aria-label": "Numeric answer in " + item.unit,
+      value: draft && draft.value != null ? String(draft.value) : ""
+    });
+    input.addEventListener("input", function () { if (onDraft) onDraft(); });
+    box.appendChild(h("div", { class: "numeric-row" }, [
+      input,
+      h("span", { class: "unit", text: item.unit })
+    ]));
+    box.appendChild(h("p", { class: "hint", text: "Type the number only. Rounding: " + item.rounding + "." }));
+    return {
+      getResponse: function () { return { value: input.value }; },
+      explain: function (out, response) {
+        const entered = response && response.value ? String(response.value).trim() : "(blank)";
+        const windowText = item.tolerance ? " Answers within " + item.tolerance + " are accepted." : "";
+        out.appendChild(h("p", {
+          text: "You entered " + entered + " " + item.unit + ". The accepted answer is " + item.answer + " " + item.unit + "." + windowText
+        }));
+        if (item.work) {
+          out.appendChild(h("h3", { text: "Worked solution" }));
+          out.appendChild(h("p", { text: item.work }));
+        }
+      }
+    };
+  }
+
+  function mountRhythmChoices(box, item, draft, onDraft) {
+    if (item.mode === "sata") return mountSata(box, item, draft, onDraft);
+    return mountMultipleChoice(box, item, draft, onDraft);
+  }
+
   const MOUNTERS = {
     "multiple-choice": mountMultipleChoice,
     sata: mountSata,
@@ -724,7 +824,9 @@
     "drag-cloze": mountDrag,
     "highlight-text": mountHighlightText,
     "highlight-table": mountHighlightTable,
-    "ordered-response": mountOrdered
+    "ordered-response": mountOrdered,
+    "numeric-entry": mountNumeric,
+    "rhythm-strip": mountRhythmChoices
   };
 
   function openItem(options) {
@@ -736,6 +838,7 @@
     if (options.caseObj) mountCaseChrome(mount, options.caseObj, options.caseIndex);
     if (item.lead) mount.appendChild(h("p", { class: "lead", text: item.lead }));
     mountExhibit(mount, item.exhibit);
+    if (item.rhythm) mountRhythm(mount, item.rhythm);
     mount.appendChild(h("h2", { class: "stem", text: item.stem }));
     const info = Harbor.typeInfo(item.type);
     if (info) mount.appendChild(h("p", { class: "how", text: info.how }));
@@ -768,6 +871,7 @@
         if (scored.rule) box.appendChild(h("p", { class: "rule", text: scored.rule }));
         box.appendChild(h("h3", { text: "Rationale" }));
         box.appendChild(h("p", { class: "overall", text: item.rationale }));
+        mountSourceLine(box, item.sources);
         behavior.explain(box, response);
         mount.appendChild(box);
         if (options.focusFeedback !== false) box.focus();

@@ -4,15 +4,15 @@ Harborlight is a calm practice site for a new graduate studying for the NCLEX-RN
 
 This is a study aid, not medical advice. It is not affiliated with or endorsed by NCSBN.
 
-Right now the bank has 352 standalone questions, 19 unfolding cases (114 items), and 206 flashcards (151 medications, 30 lab values, 25 priority and delegation cards).
+Right now the bank has 370 standalone questions, 19 unfolding cases (114 items), 206 flashcards (151 medications, 30 lab values, 25 priority and delegation cards), and 46 study notes.
 
 ## What is included
 
 - Practice questions with immediate feedback and a rationale for every option
-- Next-generation item types: select-all-that-apply, matrix, bowtie, drop-down cloze, drag-and-drop cloze, highlight text, highlight table, and ordered response
+- Next-generation item types: select-all-that-apply, matrix, bowtie, drop-down cloze, drag-and-drop cloze, highlight text, highlight table, ordered response, numeric entry, and rhythm-strip drawings
 - Nineteen unfolding case studies, six items each, across med-surg, critical care, pediatrics, maternity, mental health, and home care
 - A timed mock exam that changes difficulty and can stop a full-length set early
-- A progress page, a missed-question list, flashcards, and a week-by-week study plan
+- A progress page, a missed-question list, flashcards, study notes, a sources page, and a week-by-week study plan
 
 The mock exam is a practice approximation. It is not real NCLEX scoring and it cannot predict a pass.
 
@@ -36,7 +36,13 @@ Cloudflare Pages can serve the repository root with no build command. Pushing a 
 4. If you add a new file, list it in `data/manifest.json`.
 5. Run the validator.
 
-Write original scenarios. Do not copy commercial question banks, textbooks, or sample licensure items.
+Write original scenarios. Do not copy commercial question banks, textbooks, or sample licensure items. Do not commit PDFs or copied tables. Every option needs a rationale that says why it is right or why it is wrong.
+
+If a fact is a specific number or a guideline, check it in a free official or open source and add a `sources` link. Allowed hosts are NCSBN, CDC, FDA and DailyMed, USPSTF, the American Heart Association and American Stroke Association, CMS, NIH and MedlinePlus, NCBI Bookshelf (including StatPearls), OpenStax, WHO, and AHRQ. OpenStax is CC BY-NC-SA and StatPearls is CC BY-NC-ND: link them and summarize in your own words. Do not paste or adapt their text. Do not cite a commercial book as the source of a fact.
+
+The public exam outline describes topics. Do not copy its sample items. Where hospitals disagree, leave the fact general. That includes a therapeutic aPTT, a troponin cutoff, newborn glucose, restraint renewal times, tube-feed residuals, time lying flat after a lumbar puncture, LPN or LVN intravenous scope, and a vancomycin trough.
+
+Skip outdated teaching: letter pregnancy categories, Homan's sign, nitrofurazone, and meperidine for pancreatitis. See `sources.html` for the same rules.
 
 ## Check the content
 

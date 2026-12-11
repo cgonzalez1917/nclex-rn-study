@@ -62,7 +62,13 @@
   {"id": "lab-digoxin", "deck": "labs", "title": "Digoxin level", "lines": [
     {"label": "Adult reference range", "text": "The label links levels under 0.5 ng/mL with less effect and levels above 2 ng/mL with more toxicity. For heart failure, current guidance aims for about 0.5 to less than 0.9 ng/mL."},
     {"label": "Nursing notes", "text": "Draw the level at the time the lab requests, often just before a dose or at least 6 hours after one. Nausea, vision changes, and a low potassium raise concern even when the number is not extremely high."}
-  ]},
+  ],
+    "sources": [
+      {
+        "label": "DailyMed digoxin tablet label",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5b2d10d0-6e9d-4c39-a025-6b2f30ff6243"
+      }
+    ]},
   {"id": "lab-lithium", "deck": "labs", "title": "Lithium level", "lines": [
     {"label": "Adult reference range", "text": "Labels differ. A long-used maintenance range is 0.6 to 1.2 mEq/L. A current label aims at 0.8 to 1.0 mEq/L for maintenance and 0.8 to 1.2 mEq/L during acute mania. Levels of 1.5 mEq/L and higher are toxic on older labeling."},
     {"label": "Nursing notes", "text": "Draw the level about 12 hours after a dose. Coarse tremor, vomiting, and confusion suggest toxicity. Dehydration raises the level."}

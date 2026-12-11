@@ -33,7 +33,8 @@
     ],
     "correct": "a",
     "rationale": "Stop the blood, run saline with new tubing, take vital signs, and notify the provider and the blood bank. Do not restart that unit. Fever and flank pain with hypotension suggest an acute hemolytic reaction. Two nurses check the blood and the client before a transfusion starts, and a unit is completed within 4 hours."
-  },
+  ,
+    "specialty": "med-surg"},
   {
     "id": "risk-02",
     "type": "multiple-choice",
@@ -68,7 +69,8 @@
     ],
     "correct": "b",
     "rationale": "Peaked T waves and a high potassium are an emergency. Monitor the heart, hold potassium, and give the ordered treatment, which may include calcium to protect the heart and insulin with glucose to shift potassium into cells. Calcium does not remove potassium by itself."
-  },
+  ,
+    "specialty": "critical-care"},
   {
     "id": "risk-03",
     "type": "multiple-choice",
@@ -103,7 +105,8 @@
     ],
     "correct": "a",
     "rationale": "Evisceration is an emergency. Low Fowler position with knees bent, sterile saline gauze, vital signs, nothing by mouth, and an immediate call to the provider. Do not push the organs back."
-  },
+  ,
+    "specialty": "med-surg"},
   {
     "id": "risk-04",
     "type": "multiple-choice",
@@ -138,7 +141,8 @@
     ],
     "correct": "a",
     "rationale": "If a chest tube comes out, cover the site with a sterile occlusive dressing taped on three sides and get help. If the drainage system cracks, place the end of the tube in sterile water. Keep the system below the chest. Gentle tidaling can be expected. Continuous bubbling in the water seal suggests a leak."
-  },
+  ,
+    "specialty": "med-surg"},
   {
     "id": "risk-05",
     "type": "multiple-choice",
@@ -173,7 +177,8 @@
     ],
     "correct": "a",
     "rationale": "Compartment syndrome causes severe pain, pain on passive stretch, and later paresthesia, pallor, and pulselessness. Act before the pulse disappears. Keep the limb at heart level and call the provider. Fasciotomy may be needed."
-  },
+  ,
+    "specialty": "med-surg"},
   {
     "id": "risk-06",
     "type": "multiple-choice",
@@ -208,7 +213,8 @@
     ],
     "correct": "a",
     "rationale": "Autonomic dysreflexia occurs with cord injuries at about T6 and above. Sit the client up, remove the stimulus, and notify the provider. Check the bladder first. An antihypertensive is given if ordered and the pressure stays high."
-  },
+  ,
+    "specialty": "med-surg"},
   {
     "id": "risk-07",
     "type": "multiple-choice",
@@ -269,7 +275,8 @@
     ],
     "correct": "a",
     "rationale": "A low pH with a low bicarbonate and a normal carbon dioxide is uncompensated metabolic acidosis. Usual adult ranges are pH 7.35 to 7.45, PaCO2 35 to 45 mm Hg, and HCO3 22 to 26 mEq/L."
-  },
+  ,
+    "specialty": "med-surg"},
   {
     "id": "risk-08",
     "type": "multiple-choice",
@@ -304,7 +311,8 @@
     ],
     "correct": "a",
     "rationale": "After thyroidectomy, watch the airway, check behind the neck for bleeding, and keep emergency airway supplies ready. Tingling and muscle spasm can mean low calcium if the parathyroids were disturbed."
-  },
+  ,
+    "specialty": "med-surg"},
   {
     "id": "risk-09",
     "type": "sata",
@@ -348,7 +356,8 @@
       "c"
     ],
     "rationale": "Check the blood with a second person, get baseline vital signs, stay for the early minutes, use saline, and finish within 4 hours. Do not microwave blood or add medications to the blood line."
-  },
+  ,
+    "specialty": "med-surg"},
   {
     "id": "risk-10",
     "type": "sata",
@@ -392,7 +401,8 @@
       "c"
     ],
     "rationale": "Before paracentesis, empty the bladder, confirm consent, and record vital signs and weight. Afterward, watch for low blood pressure and bleeding."
-  },
+  ,
+    "specialty": "med-surg"},
   {
     "id": "risk-11",
     "type": "sata",
@@ -436,7 +446,8 @@
       "c"
     ],
     "rationale": "Do not massage a suspected clot. Treat sudden breathing trouble as an emergency. Anticoagulate as ordered. Do not put a compression device on that leg or try to 'break up' the clot with exercise."
-  },
+  ,
+    "specialty": "med-surg"},
   {
     "id": "risk-12",
     "type": "matrix-mc",
@@ -474,7 +485,8 @@
       "low": "u"
     },
     "rationale": "Hyperkalemia peaks the T wave. Hypokalemia flattens it and can produce U waves. Both are reported. Do not give more potassium when the level is already high."
-  },
+  ,
+    "specialty": "med-surg"},
   {
     "id": "risk-13",
     "type": "bowtie",
@@ -573,7 +585,8 @@
       ]
     },
     "rationale": "Malignant hyperthermia is a rare reaction to certain anesthetics and succinylcholine. Stop the trigger, give oxygen and dantrolene, cool the client, and watch carbon dioxide, temperature, rhythm, and urine."
-  },
+  ,
+    "specialty": "critical-care"},
   {
     "id": "risk-14",
     "type": "dropdown-cloze",
@@ -647,7 +660,8 @@
       "b2": "iv"
     },
     "rationale": "Use 15 grams of fast sugar and a 15-minute recheck when the client can swallow. If the client cannot swallow, use intravenous dextrose or glucagon and protect the airway."
-  },
+  ,
+    "specialty": "med-surg"},
   {
     "id": "risk-15",
     "type": "drag-cloze",
@@ -714,7 +728,8 @@
       "b2": "o2"
     },
     "rationale": "A newly saturated dressing, especially with a rising heart rate or falling blood pressure, is treated as bleeding. Reinforce the dressing, take vital signs, and call the surgeon. Do not remove the original dressing to look unless that is the order."
-  },
+  ,
+    "specialty": "med-surg"},
   {
     "id": "risk-16",
     "type": "highlight-text",
@@ -756,7 +771,8 @@
       "s2"
     ],
     "rationale": "After thyroidectomy, airway swelling and signs of low calcium are reported at once. Mild hoarseness with a clear airway is watched. Emergency airway equipment stays at the bedside."
-  },
+  ,
+    "specialty": "med-surg"},
   {
     "id": "risk-17",
     "type": "highlight-table",
@@ -834,7 +850,8 @@
       "g"
     ],
     "rationale": "Potassium 6.2 and glucose 48 need action. Sodium 140 and platelets 250,000 are within common adult ranges. Always compare a result with the range printed by that laboratory."
-  },
+  ,
+    "specialty": "fundamentals"},
   {
     "id": "risk-18",
     "type": "ordered-response",
@@ -874,5 +891,6 @@
       "d"
     ],
     "rationale": "Stop the blood, keep the vein open with new saline tubing, assess, then notify. Do not restart the same unit."
-  }
+  ,
+    "specialty": "med-surg"}
 ]

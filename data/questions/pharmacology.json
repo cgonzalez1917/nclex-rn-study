@@ -33,7 +33,14 @@
     ],
     "correct": "b",
     "rationale": "Count the adult apical pulse for one minute before digoxin. Hold the dose if it is under 60, unless a different parameter is written, and tell the provider. Low potassium raises the risk of toxicity. The label links levels under 0.5 ng/mL with less effect and levels above 2 ng/mL with more toxicity. For heart failure, current guidance aims for about 0.5 to less than 0.9 ng/mL."
-  },
+  ,
+    "specialty": "med-surg",
+    "sources": [
+      {
+        "label": "DailyMed digoxin tablet label",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5b2d10d0-6e9d-4c39-a025-6b2f30ff6243"
+      }
+    ]},
   {
     "id": "pharm-02",
     "type": "multiple-choice",
@@ -68,7 +75,8 @@
     ],
     "correct": "a",
     "rationale": "Never give potassium chloride by intravenous push. Infuse a diluted dose on a pump, check the potassium level and urine output, and follow the ordered rate. A common peripheral limit is 10 mEq per hour. Faster rates need closer monitoring and a provider order."
-  },
+  ,
+    "specialty": "fundamentals"},
   {
     "id": "pharm-03",
     "type": "multiple-choice",
@@ -103,7 +111,8 @@
     ],
     "correct": "b",
     "rationale": "Give mealtime lispro when food is available. Do not mix glargine or detemir with other insulins. NPH is cloudy and is rolled, not shaken."
-  },
+  ,
+    "specialty": "med-surg"},
   {
     "id": "pharm-04",
     "type": "multiple-choice",
@@ -138,7 +147,8 @@
     ],
     "correct": "a",
     "rationale": "Warfarin teaching is a steady vitamin K intake, bleeding precautions, and INR checks. Many common targets are an INR of 2 to 3. Some mechanical valves use a higher target set by the provider. The antidote for serious bleeding is vitamin K, given as ordered."
-  },
+  ,
+    "specialty": "med-surg"},
   {
     "id": "pharm-05",
     "type": "multiple-choice",
@@ -173,7 +183,8 @@
     ],
     "correct": "a",
     "rationale": "Heparin reversal is protamine. Warfarin reversal is vitamin K. Heparin is monitored with aPTT or anti-Xa using the laboratory's range, not one universal aPTT number. Watch for bleeding and for a falling platelet count that could be heparin-induced thrombocytopenia."
-  },
+  ,
+    "specialty": "med-surg"},
   {
     "id": "pharm-06",
     "type": "multiple-choice",
@@ -208,7 +219,8 @@
     ],
     "correct": "a",
     "rationale": "ACE inhibitors can cause cough, high potassium, a rise in creatinine, low blood pressure, and, rarely, angioedema. Angioedema is an emergency. These drugs harm a fetus and are not used in pregnancy."
-  },
+  ,
+    "specialty": "med-surg"},
   {
     "id": "pharm-07",
     "type": "multiple-choice",
@@ -243,7 +255,8 @@
     ],
     "correct": "b",
     "rationale": "Do not combine nitroglycerin with recent sildenafil or similar drugs. If nitroglycerin is appropriate, the client sits, and up to 3 doses may be used about 5 minutes apart while emergency help is obtained if pain continues. Headache and flushing are common."
-  },
+  ,
+    "specialty": "med-surg"},
   {
     "id": "pharm-08",
     "type": "multiple-choice",
@@ -278,7 +291,8 @@
     ],
     "correct": "b",
     "rationale": "Opioid overdose causes slow breathing and sedation. Support the airway and give naloxone as ordered or by protocol. Keep watching because naloxone can wear off. Ordinary opioid side effects also include constipation and falls."
-  },
+  ,
+    "specialty": "med-surg"},
   {
     "id": "pharm-09",
     "type": "multiple-choice",
@@ -313,7 +327,8 @@
     ],
     "correct": "a",
     "rationale": "A vancomycin infusion reaction causes flushing and itching and is managed by slowing the rate. Anaphylaxis, with wheeze or hypotension, is different and needs emergency treatment. Vancomycin can also harm kidneys and hearing. Levels, when used, follow pharmacy guidance. Oral vancomycin stays in the gut and is used for C. difficile, not for a systemic infection."
-  },
+  ,
+    "specialty": "med-surg"},
   {
     "id": "pharm-10",
     "type": "multiple-choice",
@@ -348,7 +363,8 @@
     ],
     "correct": "a",
     "rationale": "Maintenance targets differ by label. A long-used range is 0.6 to 1.2 mEq/L, and a current label aims at 0.8 to 1.0 mEq/L for maintenance and 0.8 to 1.2 during acute mania. Levels of 1.5 mEq/L and higher are toxic on older labeling. Vomiting, diarrhea, coarse tremor, confusion, and unsteady gait suggest toxicity. Hold the drug, hydrate as ordered, and check a level drawn about 12 hours after a dose. Steady salt and fluid intake prevent swings. Thiazides and NSAIDs can raise the level."
-  },
+  ,
+    "specialty": "psych"},
   {
     "id": "pharm-11",
     "type": "sata",
@@ -392,7 +408,8 @@
       "c"
     ],
     "rationale": "Loop diuretics cause fluid loss and low potassium. Time the doses early, watch weight and potassium, and report hearing changes. Do not give intravenous furosemide as a fast push."
-  },
+  ,
+    "specialty": "med-surg"},
   {
     "id": "pharm-12",
     "type": "sata",
@@ -437,7 +454,8 @@
       "e"
     ],
     "rationale": "After weeks of prednisone, taper rather than stop suddenly, take doses with food, and watch for high glucose, hidden infection, mood changes, weak bones, and bleeding. Live vaccines are generally avoided while the client is significantly immunosuppressed."
-  },
+  ,
+    "specialty": "med-surg"},
   {
     "id": "pharm-13",
     "type": "sata",
@@ -482,7 +500,8 @@
       "e"
     ],
     "rationale": "Albuterol is rescue and can cause tremor and tachycardia. Inhaled steroid is prevention. Use the bronchodilator first and rinse after the steroid. A client who can speak only single words or has a silent chest needs emergency care, not a teaching session."
-  },
+  ,
+    "specialty": "med-surg"},
   {
     "id": "pharm-14",
     "type": "sata",
@@ -527,7 +546,18 @@
       "e"
     ],
     "rationale": "Sertraline takes weeks, needs suicide watch early, and is separated from an MAOI by at least 14 days in either direction. Fluoxetine needs a longer wait, at least 5 weeks, after it is stopped before an MAOI starts. Stopping suddenly can cause discomfort. Serotonin syndrome is an emergency. Bleeding risk rises if the client also uses NSAIDs or anticoagulants."
-  },
+  ,
+    "specialty": "psych",
+    "sources": [
+      {
+        "label": "DailyMed sertraline label",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c0cc1b03-ba35-4a2c-be95-2d9b7f4c3499"
+      },
+      {
+        "label": "DailyMed fluoxetine label",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dcebc7cf-6f95-4f7a-a22b-c7d2e0f04d74"
+      }
+    ]},
   {
     "id": "pharm-15",
     "type": "matrix-mr",
@@ -582,7 +612,8 @@
       ]
     },
     "rationale": "Furosemide lowers potassium. Spironolactone raises it. Lisinopril can raise potassium and cause a dry cough. Clients on spironolactone or an ACE inhibitor should not add potassium salt substitutes unless the provider says to."
-  },
+  ,
+    "specialty": "med-surg"},
   {
     "id": "pharm-16",
     "type": "matrix-mc",
@@ -630,7 +661,8 @@
       "mag": "cal"
     },
     "rationale": "Match the reversal agent to the drug: naloxone for opioids, vitamin K for warfarin, and calcium gluconate for severe magnesium toxicity. Stopping the cause and supporting breathing still come first."
-  },
+  ,
+    "specialty": "fundamentals"},
   {
     "id": "pharm-17",
     "type": "matrix-mc",
@@ -678,7 +710,8 @@
       "nph": "mix"
     },
     "rationale": "Rapid insulin is timed with food. Glargine is basal and unmixed. NPH is the cloudy insulin in the clear-before-cloudy mix. Regular insulin can also be given intravenously for diabetic ketoacidosis. The others are not."
-  },
+  ,
+    "specialty": "med-surg"},
   {
     "id": "pharm-18",
     "type": "bowtie",
@@ -777,7 +810,8 @@
       ]
     },
     "rationale": "This is hypoglycemia. If the client can swallow, give about 15 grams of fast carbohydrate and recheck in 15 minutes. If the client cannot swallow, do not pour liquid into the mouth. Use intravenous dextrose or glucagon and place the client on the side because glucagon can cause vomiting."
-  },
+  ,
+    "specialty": "med-surg"},
   {
     "id": "pharm-19",
     "type": "dropdown-cloze",
@@ -851,7 +885,8 @@
       "b2": "fast"
     },
     "rationale": "Levothyroxine is taken in the morning on an empty stomach and is separated from calcium and iron. Chest pain, palpitations, heat intolerance, and unexpected weight loss can mean the dose is too high."
-  },
+  ,
+    "specialty": "med-surg"},
   {
     "id": "pharm-20",
     "type": "dropdown-cloze",
@@ -925,7 +960,8 @@
       "b2": "five"
     },
     "rationale": "Oxytocin is infused on a pump. Stop or decrease it for tachysystole or a nonreassuring fetal heart rate, turn the client, and call the provider. Tachysystole is more than 5 contractions in 10 minutes, averaged over a 30-minute window."
-  },
+  ,
+    "specialty": "maternity"},
   {
     "id": "pharm-21",
     "type": "drag-cloze",
@@ -992,7 +1028,8 @@
       "b2": "o2"
     },
     "rationale": "Total phenytoin is often 10 to 20 mcg/mL, and unbound phenytoin is often 1 to 2 mcg/mL. Report imbalance, severe drowsiness, or rash. Do not stop the drug abruptly. Tube feedings can interfere with absorption, so the feed is paused around the dose per pharmacy guidance. Good mouth care helps with gum overgrowth."
-  },
+  ,
+    "specialty": "med-surg"},
   {
     "id": "pharm-22",
     "type": "highlight-table",
@@ -1071,7 +1108,8 @@
       "c4"
     ],
     "rationale": "Question digoxin when the apical rate is under the hold point, any potassium push, and an ACE inhibitor in pregnancy. Mealtime insulin given as the food arrives is appropriate."
-  },
+  ,
+    "specialty": "fundamentals"},
   {
     "id": "pharm-23",
     "type": "highlight-text",
@@ -1114,7 +1152,8 @@
       "s4"
     ],
     "rationale": "Metformin can upset the stomach and seldom causes hypoglycemia by itself. Hold it when the client is dehydrated, very ill, or has worsening kidneys. Around iodinated contrast there is no single kidney cutoff for every adult, so the order decides, and kidney function is rechecked before a held dose is restarted. Lactic acidosis is rare but serious."
-  },
+  ,
+    "specialty": "med-surg"},
   {
     "id": "pharm-24",
     "type": "ordered-response",
@@ -1154,7 +1193,8 @@
       "d"
     ],
     "rationale": "Roll NPH, put air in NPH, put air in regular, draw regular, then draw NPH. Do not push a mixed dose back into either vial. Do not use this method for glargine or detemir."
-  },
+  ,
+    "specialty": "fundamentals"},
   {
     "id": "pharm-25",
     "type": "multiple-choice",
@@ -1191,5 +1231,11 @@
     ],
     "correct": "a",
     "rationale": "After fluoxetine is stopped, wait at least 5 weeks before an MAOI. After an MAOI is stopped, wait at least 14 days before fluoxetine. Sertraline and several other SSRIs use 14 days in both directions. The risk of starting too soon is serotonin syndrome."
-  }
+  ,
+    "sources": [
+      {
+        "label": "DailyMed fluoxetine label",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dcebc7cf-6f95-4f7a-a22b-c7d2e0f04d74"
+      }
+    ]}
 ]

@@ -83,6 +83,26 @@
     return { earned: earned, possible: item.correct.length };
   }
 
+  function parseNumeric(value) {
+    if (typeof value === "number" && Number.isFinite(value)) return value;
+    if (typeof value !== "string") return NaN;
+    const cleaned = value.trim().replace(/,/g, "");
+    if (!/^-?\d+(\.\d+)?$/.test(cleaned)) return NaN;
+    return Number(cleaned);
+  }
+
+  function scoreNumeric(item, response) {
+    const entered = parseNumeric(response && response.value);
+    const tolerance = Number(item.tolerance) || 0;
+    const ok = Number.isFinite(entered) && Math.abs(entered - Number(item.answer)) <= tolerance + 1e-9;
+    return { earned: ok ? 1 : 0, possible: 1 };
+  }
+
+  function scoreRhythm(item, response) {
+    if (item.mode === "sata") return scoreSata(item, response);
+    return scoreMultipleChoice(item, response);
+  }
+
   const SCORERS = {
     "multiple-choice": scoreMultipleChoice,
     sata: scoreSata,
@@ -93,7 +113,9 @@
     "drag-cloze": scoreCloze,
     "highlight-text": scoreHighlight,
     "highlight-table": scoreHighlight,
-    "ordered-response": scoreOrdered
+    "ordered-response": scoreOrdered,
+    "numeric-entry": scoreNumeric,
+    "rhythm-strip": scoreRhythm
   };
 
   function ruleFor(type) {
@@ -138,6 +160,11 @@
       return Array.isArray(answer.ids) && answer.ids.length > 0;
     }
     if (item.type === "ordered-response") return Array.isArray(answer.order) && answer.order.length === item.correct.length;
+    if (item.type === "numeric-entry") return Number.isFinite(parseNumeric(answer.value));
+    if (item.type === "rhythm-strip") {
+      if (item.mode === "sata") return Array.isArray(answer.choices) && answer.choices.length > 0;
+      return !!answer.choice;
+    }
     return false;
   }
 
@@ -147,6 +174,8 @@
     if (item.type === "dropdown-cloze" || item.type === "drag-cloze") return "Fill every blank before checking.";
     if (item.type === "highlight-text" || item.type === "highlight-table") return "Select at least one finding before checking.";
     if (item.type === "sata") return "Select at least one option before checking.";
+    if (item.type === "numeric-entry") return "Type a number before checking.";
+    if (item.type === "rhythm-strip" && item.mode === "sata") return "Select at least one option before checking.";
     return "Choose an answer before checking.";
   }
 
@@ -154,12 +183,14 @@
   Harbor.scoreItem = scoreItem;
   Harbor.responseReady = responseReady;
   Harbor.readyMessage = readyMessage;
+  Harbor.parseNumeric = parseNumeric;
 
   const api = {
     scorePlusMinus: scorePlusMinus,
     scoreItem: scoreItem,
     responseReady: responseReady,
-    readyMessage: readyMessage
+    readyMessage: readyMessage,
+    parseNumeric: parseNumeric
   };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
 })(typeof window !== "undefined" ? window : globalThis);

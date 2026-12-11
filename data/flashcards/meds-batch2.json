@@ -1157,7 +1157,13 @@
         "text": "It takes weeks to help mood. Watch for suicidal thoughts early in treatment, especially in young people. Do not combine it with an MAOI. After stopping fluoxetine, wait at least 5 weeks before an MAOI. After stopping an MAOI, wait at least 14 days before starting fluoxetine."
       }
     ]
-  },
+  ,
+    "sources": [
+      {
+        "label": "DailyMed fluoxetine label",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dcebc7cf-6f95-4f7a-a22b-c7d2e0f04d74"
+      }
+    ]},
   {
     "id": "med-amitriptyline",
     "deck": "meds",
@@ -1366,7 +1372,13 @@
         "text": "Avoid alcohol and products that contain propylene glycol during treatment and for at least 3 days after the last dose. A metallic taste and dark urine can occur. Report numbness in the hands or feet on longer courses."
       }
     ]
-  },
+  ,
+    "sources": [
+      {
+        "label": "DailyMed metronidazole label",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a2883ca1-5a9a-4259-9d80-46ab67274384"
+      }
+    ]},
   {
     "id": "med-nitrofurantoin",
     "deck": "meds",
@@ -1575,7 +1587,13 @@
         "text": "A commonly taught hold point is a maternal pulse above 120, plus chest pain or shortness of breath. It is not used for prolonged tocolysis beyond 48 to 72 hours, and it is not used as outpatient maintenance tocolysis, because of serious maternal heart problems."
       }
     ]
-  },
+  ,
+    "sources": [
+      {
+        "label": "FDA response on terbutaline tocolysis",
+        "url": "https://www.fda.gov/files/drugs/published/FDA-Response-to-Citizen-Petition-on-Terbutaline.pdf"
+      }
+    ]},
   {
     "id": "med-nifedipine",
     "deck": "meds",
@@ -1613,7 +1631,13 @@
         "text": "For tocolysis it is avoided after 32 weeks' gestation because it can close the fetal ductus, and courses are kept short, often no longer than 48 hours. It can also reduce amniotic fluid. It irritates the stomach and affects kidneys and platelets. Give it with food."
       }
     ]
-  },
+  ,
+    "sources": [
+      {
+        "label": "StatPearls: Tocolysis",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK562212/"
+      }
+    ]},
   {
     "id": "med-rhogam",
     "deck": "meds",

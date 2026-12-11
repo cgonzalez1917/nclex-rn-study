@@ -33,7 +33,8 @@
     ],
     "correct": "a",
     "rationale": "Therapeutic responses reflect or explore the client's words. False reassurance, 'why,' and a new topic block communication."
-  },
+  ,
+    "specialty": "psych"},
   {
     "id": "psi-02",
     "type": "multiple-choice",
@@ -68,7 +69,8 @@
     ],
     "correct": "b",
     "rationale": "During panic, stay, speak simply, and help the client slow breathing. Teach new coping skills after the peak passes. Rule out a medical cause if the picture is unclear."
-  },
+  ,
+    "specialty": "psych"},
   {
     "id": "psi-03",
     "type": "multiple-choice",
@@ -103,7 +105,8 @@
     ],
     "correct": "a",
     "rationale": "Alcohol and benzodiazepine withdrawal can cause seizures and autonomic instability and are treated with benzodiazepines per protocol, plus thiamine for poorly nourished clients. Do not delay glucose if the client is hypoglycemic. Opioid withdrawal needs treatment and comfort, but it is usually not the same immediate threat."
-  },
+  ,
+    "specialty": "psych"},
   {
     "id": "psi-04",
     "type": "multiple-choice",
@@ -138,7 +141,8 @@
     ],
     "correct": "a",
     "rationale": "Suicide risk can rise when energy returns before hopelessness lifts. Keep assessing, ask directly, and do not equate activity with safety."
-  },
+  ,
+    "specialty": "psych"},
   {
     "id": "psi-05",
     "type": "multiple-choice",
@@ -173,7 +177,8 @@
     ],
     "correct": "a",
     "rationale": "Present reality briefly, avoid arguing or agreeing, and ask directly about harm. Reduce stimuli and stay with a client who may act on the belief."
-  },
+  ,
+    "specialty": "psych"},
   {
     "id": "psi-06",
     "type": "sata",
@@ -217,7 +222,8 @@
       "c"
     ],
     "rationale": "Severe anorexia needs cardiac monitoring, limited activity, supervised intake, and electrolyte watch, especially phosphorus during refeeding. Do not support restriction or unsupervised purging."
-  },
+  ,
+    "specialty": "psych"},
   {
     "id": "psi-07",
     "type": "sata",
@@ -262,7 +268,8 @@
       "e"
     ],
     "rationale": "See the client alone, ask directly, offer resources, and document. Do not inform the suspected abuser. Mandatory reporting rules differ for competent adults, so follow state law and facility policy. Concerns about a child or a dependent adult are reported as required."
-  },
+  ,
+    "specialty": "community"},
   {
     "id": "psi-08",
     "type": "sata",
@@ -306,7 +313,8 @@
       "d"
     ],
     "rationale": "Mania care focuses on sleep, calories, fluids, low stimulation, short directions, and protection from impulsive harm. Avoid crowds, competition, and lengthy debates."
-  },
+  ,
+    "specialty": "psych"},
   {
     "id": "psi-09",
     "type": "matrix-mc",
@@ -356,7 +364,8 @@
       "r4": "no"
     },
     "rationale": "Open questions and accurate reflection help. Advice from the nurse's own life, and minimizing the client's pain, do not."
-  },
+  ,
+    "specialty": "psych"},
   {
     "id": "psi-10",
     "type": "bowtie",
@@ -455,7 +464,8 @@
       ]
     },
     "rationale": "This is alcohol withdrawal. Use seizure precautions, a calm room, thiamine as ordered, and benzodiazepines per protocol. Watch vital signs, tremor, thinking, and seizures. Do not treat it with alcohol from home."
-  },
+  ,
+    "specialty": "psych"},
   {
     "id": "psi-11",
     "type": "highlight-text",
@@ -497,7 +507,8 @@
       "s3"
     ],
     "rationale": "Psychosis and thoughts of harming the baby need emergency care. Baby blues are milder, start in the first days, and ease within about two weeks while the parent can still function. Depression that lasts or blocks care also needs treatment, even without psychosis."
-  },
+  ,
+    "specialty": "maternity"},
   {
     "id": "psi-12",
     "type": "dropdown-cloze",
@@ -571,7 +582,8 @@
       "b2": "stop"
     },
     "rationale": "Serotonin syndrome shows autonomic and neuromuscular excitement, often with clonus and diarrhea, after serotonergic drugs. Stop those drugs and get help. Neuroleptic malignant syndrome is a different emergency, usually with lead-pipe rigidity and a high fever after an antipsychotic."
-  },
+  ,
+    "specialty": "psych"},
   {
     "id": "psi-13",
     "type": "multiple-choice",
@@ -606,7 +618,8 @@
     ],
     "correct": "b",
     "rationale": "Early grief often includes looking for the person who died. The nurse listens and does not impose a schedule or a required sequence of feelings."
-  },
+  ,
+    "specialty": "psych"},
   {
     "id": "psi-14",
     "type": "multiple-choice",
@@ -641,5 +654,6 @@
     ],
     "correct": "a",
     "rationale": "In a crisis, focus on safety and the immediate problem, give clear help, and link the client to resources. Deeper therapy can wait until the person is stable."
-  }
+  ,
+    "specialty": "psych"}
 ]

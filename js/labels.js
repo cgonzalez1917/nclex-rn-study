@@ -131,6 +131,18 @@
       name: "Ordered response",
       how: "Put the steps in the order they should happen, first to last. Use Up and Down, or drag a step.",
       rule: "One point for each step that sits in the correct position."
+    },
+    {
+      id: "numeric-entry",
+      name: "Numeric entry",
+      how: "Type the number only. The unit is shown beside the box. Round the way the question says.",
+      rule: "One point if your number is within the accepted tolerance of the answer."
+    },
+    {
+      id: "rhythm-strip",
+      name: "Rhythm strip",
+      how: "Read the drawing, then choose the best answer. Select all that apply when the question says to.",
+      rule: "A single-answer strip is one point for the best choice. A select-all strip uses plus/minus scoring and cannot go below zero."
     }
   ];
 
