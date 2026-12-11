@@ -1,0 +1,347 @@
+[
+  {
+    "id": "b4-saf-01",
+    "type": "sata",
+    "category": "safe-effective-care",
+    "subcategory": "safety-infection",
+    "difficulty": 3,
+    "specialty": "fundamentals",
+    "tags": [
+      "sensory",
+      "safety"
+    ],
+    "stem": "A client cannot see or hear. Which actions keep this client safer in a new room? Select all that apply.",
+    "rationale": "A client who cannot see or hear needs a stable room, a guided introduction to the call light and the bathroom, and a way to know when someone has arrived. Shouting from the hall and moving the furniture undo that plan.",
+    "sources": [
+      {
+        "label": "OpenStax Fundamentals of Nursing",
+        "url": "https://openstax.org/details/books/fundamentals-of-nursing"
+      },
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      }
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Guide the client's hand along the bed rail, the call light, and the path to the bathroom before leaving.",
+        "rationale": "A guided tour gives a map the client can use without sight or hearing."
+      },
+      {
+        "id": "b",
+        "text": "Keep the chair, water, and call light in the same places after they are shown.",
+        "rationale": "A stable layout prevents a search that can end in a fall."
+      },
+      {
+        "id": "c",
+        "text": "Leave the client with no signal device because speaking from the hallway is enough.",
+        "rationale": "A client who cannot hear a shout has no way to call. A signal that can be felt or seen up close is part of the plan."
+      },
+      {
+        "id": "d",
+        "text": "Tell the roommate to rearrange the furniture whenever it looks nicer.",
+        "rationale": "A surprise layout removes the map the client just learned."
+      },
+      {
+        "id": "e",
+        "text": "Approach from the front, touch the client's hand to announce you are there, and then use the communication method the client already uses.",
+        "rationale": "A sudden touch from behind startles. The client's own method, such as palm spelling or a written card held close, is used after you are announced."
+      }
+    ],
+    "correct": [
+      "a",
+      "b",
+      "e"
+    ]
+  },
+  {
+    "id": "b4-saf-02",
+    "type": "multiple-choice",
+    "category": "safe-effective-care",
+    "subcategory": "safety-infection",
+    "difficulty": 3,
+    "specialty": "peds",
+    "tags": [
+      "identification"
+    ],
+    "stem": "A nonverbal child is due for a medicine and has no identification band. A parent in the room says the child's name. What should the nurse do before giving the dose?",
+    "rationale": "A missing band is replaced before a medicine is given. Two identifiers are checked against the order. A parent's spoken name can support that process. It is not enough by itself, and the facility decides which pair of identifiers it uses.",
+    "sources": [
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      }
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Give the dose now. A parent's spoken name is the only check required.",
+        "rationale": "One spoken name is not two identifiers, and a missing band is not ignored."
+      },
+      {
+        "id": "b",
+        "text": "Replace the identification band using two identifiers, then give the medicine only after the new band matches the order.",
+        "rationale": "The missing band is replaced before the dose. Two identifiers are used. A parent's statement can help, but it does not replace the band."
+      },
+      {
+        "id": "c",
+        "text": "Ask a different visitor to guess the name, then give the medicine.",
+        "rationale": "A guess is not identification."
+      },
+      {
+        "id": "d",
+        "text": "Write the name on a piece of tape and skip the official band because the child is quiet.",
+        "rationale": "Tape is not the facility identification band. The dose waits until the real band is on and checked."
+      }
+    ],
+    "correct": "b"
+  },
+  {
+    "id": "b4-saf-03",
+    "type": "ordered-response",
+    "category": "safe-effective-care",
+    "subcategory": "safety-infection",
+    "difficulty": 4,
+    "specialty": "fundamentals",
+    "tags": [
+      "hiv",
+      "pep"
+    ],
+    "stem": "A nurse has a needlestick from a client whose HIV status is not yet known. Place the first actions in order.",
+    "rationale": "Wash the site, report at once, and start a three-drug post-exposure course as soon as possible without waiting for the source test. The usual length is 28 days. A single-drug plan from older teaching is not the current course. Named tablet combinations change, so the item does not lock one brand.",
+    "sources": [
+      {
+        "label": "CDC clinical guidance for HIV post-exposure prophylaxis",
+        "url": "https://www.cdc.gov/hivnexus/hcp/pep/"
+      }
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Wash the stick site with soap and water.",
+        "rationale": "The wound is washed first. Squeezing to 'bleed it out' is not the step."
+      },
+      {
+        "id": "b",
+        "text": "Report the exposure to occupational health at once.",
+        "rationale": "The exposure is reported immediately so evaluation and medicine can start."
+      },
+      {
+        "id": "c",
+        "text": "Start a three-drug antiretroviral course as soon as possible. Do not wait for the source client's test.",
+        "rationale": "PEP is a combination, not a single older drug. It is started promptly. Waiting for the source result delays it. It is not started later than 72 hours for a routine exposure."
+      },
+      {
+        "id": "d",
+        "text": "Plan to take the course for 28 days unless occupational health stops it because the source client is HIV negative.",
+        "rationale": "The usual course is 28 days. It can be stopped if the source is shown not to have HIV."
+      }
+    ],
+    "correct": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ]
+  },
+  {
+    "id": "b4-saf-04",
+    "type": "multiple-choice",
+    "category": "safe-effective-care",
+    "subcategory": "safety-infection",
+    "difficulty": 2,
+    "specialty": "peds",
+    "tags": [
+      "poison"
+    ],
+    "stem": "A parent calls and says a toddler just swallowed a household cleaner and is awake and crying. What should the nurse say to do first?",
+    "rationale": "For a child who swallowed a cleaner and is awake, call Poison Help at 1-800-222-1222. Do not induce vomiting and do not invent a home antidote. If the child collapses or stops breathing, emergency services are called.",
+    "sources": [
+      {
+        "label": "MedlinePlus: poisoning first aid",
+        "url": "https://medlineplus.gov/ency/article/007579.htm"
+      },
+      {
+        "label": "CDC: do not force vomiting after swallowed ammonia",
+        "url": "https://www.cdc.gov/chemical-emergencies/chemical-fact-sheets/ammonia.html"
+      }
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Call Poison Help at 1-800-222-1222 and do not make the child vomit.",
+        "rationale": "Poison Help gives directions for that product. Vomiting can burn the throat again on the way up."
+      },
+      {
+        "id": "b",
+        "text": "Give syrup of ipecac so the cleaner comes back up.",
+        "rationale": "Ipecac is not used. Vomiting is not induced unless Poison Help or a clinician specifically says to."
+      },
+      {
+        "id": "c",
+        "text": "Mix the cleaner with vinegar to neutralize it at home.",
+        "rationale": "Home neutralization is not done unless Poison Help says so."
+      },
+      {
+        "id": "d",
+        "text": "Wait to see if the child develops burns before calling anyone.",
+        "rationale": "Do not wait for symptoms after a known ingestion."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b4-saf-05",
+    "type": "ordered-response",
+    "category": "safe-effective-care",
+    "subcategory": "safety-infection",
+    "difficulty": 4,
+    "specialty": "critical-care",
+    "tags": [
+      "meningococcus",
+      "droplet"
+    ],
+    "stem": "A young adult arrives with a sudden fever, a stiff neck, and a new petechial rash. Place the nursing actions in order.",
+    "rationale": "Fever, neck stiffness, and a petechial rash are treated as possible meningococcal disease. Droplet precautions start at once, antibiotics are not delayed, and cultures are drawn only if they do not slow the first dose. Droplet precautions continue until 24 hours of effective therapy.",
+    "sources": [
+      {
+        "label": "CDC isolation precautions: meningococcal disease",
+        "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/appendix-a-type-duration.html"
+      },
+      {
+        "label": "CDC clinical features of meningococcal disease",
+        "url": "https://www.cdc.gov/meningococcal/hcp/clinical-guidance/index.html"
+      }
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Start droplet precautions, including a mask for close care, along with standard precautions.",
+        "rationale": "Suspected meningococcal disease uses droplet precautions until 24 hours of effective antibiotics."
+      },
+      {
+        "id": "b",
+        "text": "Tell the provider immediately and get the ordered antibiotics ready.",
+        "rationale": "Antibiotics are not delayed for a client who may have meningococcal disease."
+      },
+      {
+        "id": "c",
+        "text": "Draw the ordered cultures only if that does not hold up the first antibiotic dose.",
+        "rationale": "Cultures help, but they do not postpone treatment in a crashing or high-risk client."
+      },
+      {
+        "id": "d",
+        "text": "Keep droplet precautions until 24 hours after effective antibiotics have started.",
+        "rationale": "CDC ends droplet precautions 24 hours after effective therapy begins, not at the first dose."
+      }
+    ],
+    "correct": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ]
+  },
+  {
+    "id": "b4-saf-06",
+    "type": "sata",
+    "category": "safe-effective-care",
+    "subcategory": "safety-infection",
+    "difficulty": 3,
+    "specialty": "maternity",
+    "tags": [
+      "endometritis"
+    ],
+    "stem": "A stable client has postpartum endometritis, is receiving antibiotics, and wants to hold her newborn. Which actions are appropriate? Select all that apply.",
+    "rationale": "Postpartum endometritis is a uterine infection treated with antibiotics, often in the hospital when it follows birth. Hands are washed before the newborn is held. A stable client is not automatically kept from her baby. Worsening fever or bleeding is reported.",
+    "sources": [
+      {
+        "label": "MedlinePlus: endometritis",
+        "url": "https://medlineplus.gov/ency/article/001484.htm"
+      },
+      {
+        "label": "CDC isolation precautions: meningococcal disease",
+        "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/appendix-a-type-duration.html"
+      }
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Wash hands before touching the newborn.",
+        "rationale": "Hand hygiene is part of standard precautions before infant contact."
+      },
+      {
+        "id": "b",
+        "text": "Continue the ordered antibiotics and the follow-up the prescriber set.",
+        "rationale": "Endometritis is treated with antibiotics. Stopping early invites a deeper infection."
+      },
+      {
+        "id": "c",
+        "text": "Separate the newborn permanently because any uterine infection means the baby cannot be held.",
+        "rationale": "A stable treated client is not automatically barred from her baby. Separation is a clinical decision, not a reflex."
+      },
+      {
+        "id": "d",
+        "text": "Skip handwashing because the baby already lived with the client.",
+        "rationale": "Familiarity does not replace hand hygiene."
+      },
+      {
+        "id": "e",
+        "text": "Report a higher fever, heavier bleeding, or feeling much worse.",
+        "rationale": "Worsening fever or bleeding can mean the infection is spreading and needs a new look."
+      }
+    ],
+    "correct": [
+      "a",
+      "b",
+      "e"
+    ]
+  },
+  {
+    "id": "b4-saf-07",
+    "type": "multiple-choice",
+    "category": "safe-effective-care",
+    "subcategory": "safety-infection",
+    "difficulty": 3,
+    "specialty": "peds",
+    "tags": [
+      "hydrocephalus"
+    ],
+    "stem": "An infant with hydrocephalus has a large head and a ventriculoperitoneal shunt. Which action is the priority while lifting and watching the infant?",
+    "rationale": "A large head is supported during a lift. Vomiting, sleepiness, a bulging fontanelle, a quickly growing head, or a fever after a shunt is reported. MedlinePlus lists those pressure and shunt-warning signs. It does not publish one numbered lift protocol.",
+    "sources": [
+      {
+        "label": "MedlinePlus: hydrocephalus",
+        "url": "https://medlineplus.gov/ency/article/001571.htm"
+      },
+      {
+        "label": "MedlinePlus: ventriculoperitoneal shunt discharge",
+        "url": "https://medlineplus.gov/ency/patientinstructions/000149.htm"
+      }
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Support the head and neck while lifting, and report vomiting, new sleepiness, a bulging soft spot, or a fever.",
+        "rationale": "The head is heavy, so it is supported. Those symptoms can mean rising pressure or a shunt problem."
+      },
+      {
+        "id": "b",
+        "text": "Lift the infant by the arms so the head dangles and strengthens the neck.",
+        "rationale": "A heavy head is not left unsupported."
+      },
+      {
+        "id": "c",
+        "text": "Ignore repeated vomiting because every infant with a shunt spits up all day.",
+        "rationale": "Vomiting with sleepiness or a bulging fontanelle is a shunt warning, not routine spit-up."
+      },
+      {
+        "id": "d",
+        "text": "Pump the shunt valve on a home schedule the family invented.",
+        "rationale": "The valve is not pumped unless the surgeon taught that exact step."
+      }
+    ],
+    "correct": "a"
+  }
+]

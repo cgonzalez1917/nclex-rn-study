@@ -1,0 +1,248 @@
+[
+  {
+    "id": "b4-hpm-01",
+    "type": "sata",
+    "category": "health-promotion",
+    "subcategory": "health-promotion",
+    "difficulty": 3,
+    "specialty": "peds",
+    "tags": [
+      "pku"
+    ],
+    "stem": "A newborn screen is positive for phenylketonuria and the diagnosis is confirmed. Which teaching is correct? Select all that apply.",
+    "rationale": "Confirmed PKU is treated with a low-phenylalanine diet started early and continued long term, with levels checked. The diet does not replace the enzyme, and a late start does not erase injury that already occurred. The older Guthrie test name is not the point of the teaching.",
+    "sources": [
+      {
+        "label": "CDC Grand Rounds: newborn screening",
+        "url": "https://www.cdc.gov/mmwr/preview/mmwrhtml/mm6121a2.htm"
+      },
+      {
+        "label": "CDC: PKU dietary control continues past childhood",
+        "url": "https://archive.cdc.gov/www_cdc_gov/genomics/hugenet/publications/genetest.htm"
+      }
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "A low-phenylalanine diet is started promptly and is not a short infant-only plan.",
+        "rationale": "Early diet prevents severe cognitive harm. Control is continued well past early childhood, often for life."
+      },
+      {
+        "id": "b",
+        "text": "The child can eat an unlimited high-protein diet after the first birthday.",
+        "rationale": "Ordinary high-protein foods raise phenylalanine. The special diet continues."
+      },
+      {
+        "id": "c",
+        "text": "Damage that was allowed to develop is not erased by starting the diet years later, even though later treatment can still help.",
+        "rationale": "The screen exists so treatment starts before injury. Late diet does not undo injury that already happened."
+      },
+      {
+        "id": "d",
+        "text": "Blood phenylalanine is followed with the metabolic team.",
+        "rationale": "The diet is adjusted to the level, not guessed once a year only."
+      },
+      {
+        "id": "e",
+        "text": "A special amino-acid formula replaces the missing enzyme.",
+        "rationale": "The formula supplies nutrition with very little phenylalanine. It does not replace the enzyme."
+      }
+    ],
+    "correct": [
+      "a",
+      "c",
+      "d"
+    ]
+  },
+  {
+    "id": "b4-hpm-02",
+    "type": "sata",
+    "category": "health-promotion",
+    "subcategory": "health-promotion",
+    "difficulty": 3,
+    "specialty": "peds",
+    "tags": [
+      "down-syndrome"
+    ],
+    "stem": "A newborn has Down syndrome confirmed by a chromosome test. Which statements fit this condition? Select all that apply.",
+    "rationale": "Down syndrome commonly includes low tone and a substantial chance of a congenital heart defect, so feeding is watched and an echocardiogram is done. Hearing and vision are followed. High tone is not the expected finding.",
+    "sources": [
+      {
+        "label": "CDC: living with Down syndrome",
+        "url": "https://www.cdc.gov/birth-defects/living-with-down-syndrome/"
+      },
+      {
+        "label": "CDC: physical findings in trisomy 21",
+        "url": "https://archive.cdc.gov/www_cdc_gov/ncbddd/birthdefects/surveillancemanual/quick-reference-handbook/trisomy-21-down-syndrome.html"
+      }
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Low muscle tone is common and can make feeding harder.",
+        "rationale": "CDC describes hypotonia, which can weaken suck and swallow."
+      },
+      {
+        "id": "b",
+        "text": "A heart defect is common, so an echocardiogram is part of the newborn look.",
+        "rationale": "About half to two thirds of these infants have a heart defect. An echocardiogram is recommended."
+      },
+      {
+        "id": "c",
+        "text": "High muscle tone is the expected newborn finding.",
+        "rationale": "The expected tone finding is low tone, not high tone."
+      },
+      {
+        "id": "d",
+        "text": "Hearing and vision need follow-up as the child grows.",
+        "rationale": "These children have a higher risk of hearing and vision problems."
+      },
+      {
+        "id": "e",
+        "text": "The diagnosis itself means the child will have no developmental needs.",
+        "rationale": "Intellectual disability varies, and health follow-up is expected. The diagnosis is not a reason to skip care."
+      }
+    ],
+    "correct": [
+      "a",
+      "b",
+      "d"
+    ]
+  },
+  {
+    "id": "b4-hpm-03",
+    "type": "sata",
+    "category": "health-promotion",
+    "subcategory": "health-promotion",
+    "difficulty": 2,
+    "specialty": "peds",
+    "tags": [
+      "toilet",
+      "development"
+    ],
+    "stem": "Parents ask when to start toilet training. Which signs show readiness better than a birthday alone? Select all that apply.",
+    "rationale": "Toilet training waits for dryness, the ability to get to the toilet and help with clothes, and interest. A birthday by itself is not the rule, and accidents are not punished. This item does not name one required month.",
+    "sources": [
+      {
+        "label": "OpenStax Fundamentals of Nursing",
+        "url": "https://openstax.org/details/books/fundamentals-of-nursing"
+      }
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "The child stays dry for longer stretches.",
+        "rationale": "A dry interval means the bladder can hold urine long enough to try."
+      },
+      {
+        "id": "b",
+        "text": "The child can walk to the toilet and help pull pants down.",
+        "rationale": "Getting there and helping with clothes are motor pieces of readiness."
+      },
+      {
+        "id": "c",
+        "text": "The child shows interest in the toilet or in being dry.",
+        "rationale": "Interest makes practice more likely to stick."
+      },
+      {
+        "id": "d",
+        "text": "Every child is trained at 12 months, ready or not.",
+        "rationale": "Age alone is not the decision. A 12-month-old is not automatically ready."
+      },
+      {
+        "id": "e",
+        "text": "Accidents are punished so the child learns faster.",
+        "rationale": "Punishment raises shame and does not create readiness."
+      }
+    ],
+    "correct": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "b4-hpm-04",
+    "type": "multiple-choice",
+    "category": "health-promotion",
+    "subcategory": "health-promotion",
+    "difficulty": 2,
+    "specialty": "maternity",
+    "tags": [
+      "immunity"
+    ],
+    "stem": "A pregnant client asks how the fetus gets antibodies before birth. Which statement is accurate?",
+    "rationale": "Natural passive immunity before birth is mainly maternal IgG crossing the placenta. IgA in milk is a different route after birth. The protection is temporary.",
+    "sources": [
+      {
+        "label": "OpenStax Microbiology: antibody classes",
+        "url": "https://openstax.org/books/microbiology/pages/18-1-overview-of-specific-adaptive-immunity"
+      }
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "IgG crosses the placenta and gives the newborn temporary protection.",
+        "rationale": "IgG is the antibody class that crosses the placenta. The protection fades over the early months."
+      },
+      {
+        "id": "b",
+        "text": "IgM is the class that crosses the placenta in large amounts.",
+        "rationale": "IgM does not cross the placenta the way IgG does."
+      },
+      {
+        "id": "c",
+        "text": "IgA in breast milk is the antibody that crossed the placenta.",
+        "rationale": "IgA in milk protects the gut after birth. It is not the placental transfer."
+      },
+      {
+        "id": "d",
+        "text": "The fetus makes a full adult set of memory cells before any exposure, so maternal antibodies do not matter.",
+        "rationale": "The newborn depends on transferred IgG at first. Memory to new germs develops after the baby's own exposures and vaccines."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b4-hpm-05",
+    "type": "multiple-choice",
+    "category": "health-promotion",
+    "subcategory": "health-promotion",
+    "difficulty": 2,
+    "specialty": "community",
+    "tags": [
+      "weight"
+    ],
+    "stem": "A client in a weight-loss program asks how to tell whether the plan is working. Which measure is the best routine check?",
+    "rationale": "Progress is judged by a consistent weight method and the direction over time. One dressed weigh-in on a new scale, or many same-day weights, does not show whether the plan is working.",
+    "sources": [
+      {
+        "label": "MedlinePlus: weight control",
+        "url": "https://medlineplus.gov/weightcontrol.html"
+      }
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Weigh on the same scale, in similar clothes, at a similar time, and look at the trend.",
+        "rationale": "A consistent method shows the trend. One random weigh-in in different clothes does not."
+      },
+      {
+        "id": "b",
+        "text": "Weigh once on a different scale every month in heavy clothes and treat that single number as the whole story.",
+        "rationale": "Changing scales and clothes hides the trend."
+      },
+      {
+        "id": "c",
+        "text": "Skip weights and use only how the jeans feel after one salty meal.",
+        "rationale": "How clothes feel can help, but one salty day is fluid, not the program result."
+      },
+      {
+        "id": "d",
+        "text": "Weigh five times a day and change the whole diet after each number.",
+        "rationale": "Many same-day weights chase fluid shifts. The trend is the measure."
+      }
+    ],
+    "correct": "a"
+  }
+]

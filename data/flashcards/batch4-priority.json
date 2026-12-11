@@ -1,0 +1,86 @@
+[
+  {
+    "id": "b4-pri-im",
+    "deck": "priority",
+    "title": "Infant intramuscular site",
+    "lines": [
+      {
+        "label": "Rule",
+        "text": "For an infant, the preferred intramuscular vaccine site is the vastus lateralis muscle of the anterolateral thigh. The buttock is not the usual site because of the sciatic nerve."
+      },
+      {
+        "label": "Example",
+        "text": "A 4-month-old vaccine goes in the thigh. A school-age child more often uses the deltoid. Toddlers still prefer the thigh unless the arm muscle is clearly adequate."
+      }
+    ],
+    "sources": [
+      {
+        "label": "CDC vaccine administration: intramuscular sites by age",
+        "url": "https://www.cdc.gov/vaccines/hcp/administration/during.html"
+      }
+    ]
+  },
+  {
+    "id": "b4-pri-toilet",
+    "deck": "priority",
+    "title": "Toilet-training readiness",
+    "lines": [
+      {
+        "label": "Rule",
+        "text": "Readiness matters more than a birthday. Look for longer dry stretches, interest in the toilet, and the ability to walk there and help with pants."
+      },
+      {
+        "label": "Example",
+        "text": "A child who is still in diapers at a young age is not forced. Accidents are not punished. This card does not name one required month."
+      }
+    ],
+    "sources": [
+      {
+        "label": "OpenStax Fundamentals of Nursing",
+        "url": "https://openstax.org/details/books/fundamentals-of-nursing"
+      }
+    ]
+  },
+  {
+    "id": "b4-pri-poison",
+    "deck": "priority",
+    "title": "Swallowed household cleaner",
+    "lines": [
+      {
+        "label": "Rule",
+        "text": "If a child swallowed a cleaner and is awake, call Poison Help at 1-800-222-1222. Do not make the child vomit."
+      },
+      {
+        "label": "Example",
+        "text": "Ipecac is not used. If the child collapses or stops breathing, call emergency services."
+      }
+    ],
+    "sources": [
+      {
+        "label": "MedlinePlus: poisoning first aid",
+        "url": "https://medlineplus.gov/ency/article/007579.htm"
+      }
+    ]
+  },
+  {
+    "id": "b4-pri-pep",
+    "deck": "priority",
+    "title": "HIV needlestick PEP",
+    "lines": [
+      {
+        "label": "Rule",
+        "text": "Wash the site, report at once, and start a three-drug antiretroviral course as soon as possible. Do not wait for the source client's test. The usual course is 28 days."
+      },
+      {
+        "label": "Example",
+        "text": "A single older drug is not the current plan. Named combinations change, so follow occupational health for the exact regimen."
+      }
+    ],
+    "sources": [
+      {
+        "label": "CDC clinical guidance for HIV post-exposure prophylaxis",
+        "url": "https://www.cdc.gov/hivnexus/hcp/pep/"
+      }
+    ]
+  }
+]
