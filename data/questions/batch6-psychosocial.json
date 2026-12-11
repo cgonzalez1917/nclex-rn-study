@@ -1,0 +1,343 @@
+[
+  {
+    "id": "b6-psi-01",
+    "type": "multiple-choice",
+    "category": "psychosocial",
+    "subcategory": "psychosocial",
+    "difficulty": 4,
+    "specialty": "psych",
+    "tags": ["therapeutic", "transference"],
+    "stem": "A client scowls and says, 'You are just like my sister. You only pretend to care.' Which response is most therapeutic?",
+    "rationale": "The feeling is named and the client is asked about what is happening now. Arguing that the nurse is different, or digging into the sister before the client is ready, misses the present feeling.",
+    "sources": [
+      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
+      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+    ],
+    "correct": "now",
+    "options": [
+      {"id": "now", "text": "You sound angry. Tell me what is happening between us right now.", "rationale": "Naming the feeling and staying in the present is therapeutic. It does not argue with the comparison."},
+      {"id": "deny", "text": "I am nothing like your sister, so that comment is unfair.", "rationale": "Defending oneself shuts the feeling down and makes the conversation about the nurse."},
+      {"id": "why", "text": "Why would you say something that rude to someone who is helping you?", "rationale": "Why questions and scolding put the client on the defensive."},
+      {"id": "past", "text": "We should spend this hour listing every conflict you have ever had with your sister.", "rationale": "A long history hunt ignores the anger that is in the room now."}
+    ]
+  },
+  {
+    "id": "b6-psi-02",
+    "type": "multiple-choice",
+    "category": "psychosocial",
+    "subcategory": "psychosocial",
+    "difficulty": 5,
+    "specialty": "psych",
+    "tags": ["assault", "crisis"],
+    "stem": "An adult arrives after a sexual assault and is willing to stay for care. The client is shaking and says, 'Do not make me talk, and do not let anyone else in.' What should the nurse do?",
+    "rationale": "The client keeps as much control as possible. The nurse stays nearby, offers choices, and does not force a story. If a forensic exam is being considered, washing and changing can wait until that choice is made.",
+    "sources": [
+      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
+      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+    ],
+    "correct": "choice",
+    "options": [
+      {"id": "choice", "text": "Provide a private space, stay available, offer choices, and do not push the client to wash or retell the event.", "rationale": "Privacy, presence, and choices come first. Evidence is preserved only if the client is still deciding about an exam."},
+      {"id": "group", "text": "Bring several staff in so the client can tell the whole story once to everyone.", "rationale": "A crowd and a forced account take control away from the client."},
+      {"id": "shower", "text": "Send the client to shower and change so they will feel better before any exam.", "rationale": "Washing first can destroy evidence if the client later chooses a forensic exam."},
+      {"id": "leave", "text": "Leave the client alone in the hall so they have space to calm down.", "rationale": "The client should not be left alone and exposed. Privacy is a room, not abandonment."}
+    ]
+  },
+  {
+    "id": "b6-psi-03",
+    "type": "multiple-choice",
+    "category": "psychosocial",
+    "subcategory": "psychosocial",
+    "difficulty": 5,
+    "specialty": "psych",
+    "tags": ["suicide", "safety"],
+    "stem": "A client who has been hopeless for weeks suddenly seems calm and says, 'I gave my dog to my neighbor so he will be loved.' What is the nurse's priority?",
+    "rationale": "Giving away something precious, plus a sudden calm after despair, can mean a suicide plan. The nurse asks directly and stays with the client. The calm is not treated as recovery.",
+    "sources": [
+      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
+      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+    ],
+    "correct": "ask",
+    "options": [
+      {"id": "ask", "text": "Ask directly whether the client is thinking of suicide, and stay with the client.", "rationale": "A direct question and staying close are the priority when the clues suggest a plan."},
+      {"id": "glad", "text": "Say, 'I am glad you finally feel peaceful,' and end the visit.", "rationale": "Sudden peace after hopelessness is a warning, not a reason to leave."},
+      {"id": "dog", "text": "Spend the visit discussing dog-training tips so the neighbor does well.", "rationale": "The dog is a clue. Pet advice does not address safety."},
+      {"id": "later", "text": "Write a note to ask about mood at the next routine appointment.", "rationale": "Waiting for another day leaves a possible plan in place."}
+    ]
+  },
+  {
+    "id": "b6-psi-04",
+    "type": "multiple-choice",
+    "category": "psychosocial",
+    "subcategory": "psychosocial",
+    "difficulty": 3,
+    "specialty": "psych",
+    "tags": ["alcohol", "withdrawal"],
+    "stem": "A client in alcohol withdrawal is tremulous. A family member arrives with a beer and says, 'One drink will stop the shakes.' What should the nurse do?",
+    "rationale": "Alcohol is not the treatment on the unit. The nurse refuses the drink without shaming the client, and uses the ordered withdrawal plan.",
+    "sources": [
+      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
+      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+    ],
+    "correct": "refuse",
+    "options": [
+      {"id": "refuse", "text": "Do not allow the beer. Explain that the ordered treatment is used instead, without shaming the client.", "rationale": "A drink is not the hospital treatment. Respect stays, and the medical plan continues."},
+      {"id": "allow", "text": "Let the client drink it in the room if the tremor is visible.", "rationale": "Supplying alcohol does not replace monitored withdrawal care."},
+      {"id": "shame", "text": "Tell the family they are foolish and send them away without an explanation.", "rationale": "The drink is refused, but insulting the family does not teach the plan."},
+      {"id": "hide", "text": "Hide the beer and tell the client it was never here.", "rationale": "Deceit breaks trust. The refusal should be honest."}
+    ]
+  },
+  {
+    "id": "b6-psi-05",
+    "type": "matrix-mr",
+    "category": "psychosocial",
+    "subcategory": "psychosocial",
+    "difficulty": 3,
+    "specialty": "psych",
+    "tags": ["withdrawal", "alcohol", "opioid"],
+    "stem": "For each client, select every priority that fits. More than one may apply.",
+    "rationale": "Alcohol withdrawal can progress to seizures, so precautions and comfort treatment both matter. Opioid withdrawal with stable vitals is treated for comfort. Stimulant toxicity needs a cool quiet setting and heart monitoring.",
+    "sources": [
+      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
+      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+    ],
+    "columns": [
+      {"id": "sz", "text": "Seizure precautions are a priority"},
+      {"id": "comfort", "text": "Ordered comfort measures and fluids are a priority"},
+      {"id": "cool", "text": "A calm cool room and heart monitoring are the priority"}
+    ],
+    "rows": [
+      {"id": "alc", "text": "Stopped heavy daily alcohol two days ago. Now sweating, with a coarse tremor and a fast pulse.", "rationale": "Alcohol withdrawal can seize. Comfort care is part of the same plan. Cooling is not the lead priority."},
+      {"id": "opi", "text": "Stopped heroin yesterday. Yawning, runny nose, dilated pupils, and cramps. Pulse and blood pressure are near the client's usual numbers.", "rationale": "This picture is uncomfortable opioid withdrawal. It does not carry the same seizure risk as alcohol withdrawal when vitals are stable."},
+      {"id": "stim", "text": "Used cocaine an hour ago. The skin is hot, the pulse is 140, and the client is pacing and frightened.", "rationale": "Stimulant toxicity is managed with a quiet cool setting and heart monitoring, not with seizure precautions as the defining plan."}
+    ],
+    "correct": {
+      "alc": ["sz", "comfort"],
+      "opi": ["comfort"],
+      "stim": ["cool"]
+    }
+  },
+  {
+    "id": "b6-psi-06",
+    "type": "multiple-choice",
+    "category": "psychosocial",
+    "subcategory": "psychosocial",
+    "difficulty": 2,
+    "specialty": "psych",
+    "tags": ["grief"],
+    "stem": "A colleague says, 'Tell that family to move on. It has been six months since the death.' What should the nurse teach?",
+    "rationale": "Grief does not have a required end date. The nurse does not set one for the family. Support continues, and complicated grief is a separate concern if function is collapsing, not a calendar rule.",
+    "sources": [
+      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
+      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+    ],
+    "correct": "noend",
+    "options": [
+      {"id": "noend", "text": "Grief has no fixed deadline. Do not tell the family that six months means they should be finished.", "rationale": "A calendar rule is not how grief works. The nurse does not impose one."},
+      {"id": "done", "text": "Six months is the official end of normal grief, so push them to stop talking about the person.", "rationale": "There is no such official end date."},
+      {"id": "hide", "text": "Hide any photos of the person so the family will forget faster.", "rationale": "Removing memories is not a treatment for grief."},
+      {"id": "party", "text": "Plan a party and insist that nobody mention the death.", "rationale": "Forced cheer and a ban on the person's name do not help."}
+    ]
+  },
+  {
+    "id": "b6-psi-07",
+    "type": "multiple-choice",
+    "category": "psychosocial",
+    "subcategory": "psychosocial",
+    "difficulty": 5,
+    "specialty": "community",
+    "tags": ["neglect", "older-adult"],
+    "stem": "On a home visit an older client has a deep untreated pressure injury and an empty refrigerator. The client whispers, 'I am hungry, but do not tell my caregiver or they will be angry.' What should the nurse do?",
+    "rationale": "This is suspected neglect. The nurse reports the suspicion through the mandated process and does not leave the client without a safety plan. The caregiver is not confronted in a way that leaves the client alone and afraid.",
+    "sources": [
+      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
+      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+    ],
+    "correct": "report",
+    "options": [
+      {"id": "report", "text": "Report the suspected neglect through the required process, and arrange a safety plan before leaving.", "rationale": "Suspicion of neglect is reported. The client's safety is planned, not postponed."},
+      {"id": "wait", "text": "Wait to see if the refrigerator is stocked on a visit next month.", "rationale": "Hunger and an untreated wound cannot wait a month."},
+      {"id": "yell", "text": "Accuse the caregiver in the doorway, then leave the client there.", "rationale": "A confrontation that abandons the client can increase the danger."},
+      {"id": "ignore", "text": "Tell the client that family matters stay inside the family.", "rationale": "Neglect is not a private matter the nurse keeps secret."}
+    ]
+  },
+  {
+    "id": "b6-psi-08",
+    "type": "multiple-choice",
+    "category": "psychosocial",
+    "subcategory": "psychosocial",
+    "difficulty": 4,
+    "specialty": "psych",
+    "tags": ["anorexia", "eating"],
+    "stem": "A client in a structured program for anorexia nervosa finishes the meal and starts doing sit-ups on the floor. The plan limits exercise after meals. What should the nurse do?",
+    "rationale": "Hidden or extra exercise works against the meal plan. The nurse stops the sit-ups kindly and stays for the observation period. Bargaining the meal away is not the plan.",
+    "sources": [
+      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
+      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+    ],
+    "correct": "stop",
+    "options": [
+      {"id": "stop", "text": "Stop the sit-ups, stay with the client for the observation period, and follow the meal plan.", "rationale": "Exercise right after eating undoes the plan. Presence and the agreed limit are the response."},
+      {"id": "praise", "text": "Praise the sit-ups as a healthy fitness habit and leave the room.", "rationale": "This exercise is part of the illness pattern, not a habit to praise, and the client should not be left."},
+      {"id": "deal", "text": "Offer to skip tomorrow's breakfast if the client stops at fifty sit-ups.", "rationale": "Trading away meals is not the treatment."},
+      {"id": "join", "text": "Join the sit-ups so the client does not feel singled out.", "rationale": "Joining reinforces the behavior the plan is limiting."}
+    ]
+  },
+  {
+    "id": "b6-psi-09",
+    "type": "multiple-choice",
+    "category": "psychosocial",
+    "subcategory": "psychosocial",
+    "difficulty": 3,
+    "specialty": "psych",
+    "tags": ["psychosis"],
+    "stem": "A client with a psychotic disorder sits mute, stares at the wall, and has not eaten. What is the best nursing approach right now?",
+    "rationale": "A quiet presence and a simple choice are enough. A demand for insight or a long interview is too much when the client cannot engage.",
+    "sources": [
+      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
+      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+    ],
+    "correct": "sit",
+    "options": [
+      {"id": "sit", "text": "Sit nearby, offer a simple food choice, and keep the words short.", "rationale": "Presence, food, and a small choice respect how shut down the client is."},
+      {"id": "insight", "text": "Require a one-hour talk about insight before any food is offered.", "rationale": "Insight work is not the priority over eating, and an hour of talk is unrealistic."},
+      {"id": "ignore", "text": "Ignore the client until they speak a full sentence.", "rationale": "Withdrawal is not treated by withholding contact and food."},
+      {"id": "laugh", "text": "Laugh and say the staring is a game the client should stop.", "rationale": "Mocking the symptom is not therapeutic."}
+    ]
+  },
+  {
+    "id": "b6-psi-10",
+    "type": "multiple-choice",
+    "category": "psychosocial",
+    "subcategory": "psychosocial",
+    "difficulty": 4,
+    "specialty": "psych",
+    "tags": ["lithium", "mood"],
+    "stem": "A client with bipolar disorder stopped lithium last week, saying, 'I feel too normal and boring.' The client is not in clinic for a level today. What teaching fits?",
+    "rationale": "Stopping a mood stabilizer because life feels ordinary can let the episode return. The client calls the prescriber rather than staying off the drug alone. This visit is not about guessing a serum level.",
+    "sources": [
+      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
+      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+    ],
+    "correct": "call",
+    "options": [
+      {"id": "call", "text": "Feeling steady is a goal of treatment. Do not stop on your own. Call the prescriber before the next doses are skipped.", "rationale": "A boring calm can be the drug working. Stopping suddenly is a prescriber decision, not a solo one."},
+      {"id": "agree", "text": "Agree that a boring life means the medicine should stay stopped.", "rationale": "That reason is not a safe plan for stopping a mood stabilizer."},
+      {"id": "double", "text": "Tell the client to take two doses tonight to catch up.", "rationale": "Doubling is not the fix for missed doses. The prescriber gives the restart plan."},
+      {"id": "level", "text": "Promise that no lab is ever needed again if the client feels fine.", "rationale": "Monitoring is still part of lithium care. This question is about not stopping alone."}
+    ]
+  },
+  {
+    "id": "b6-psi-11",
+    "type": "multiple-choice",
+    "category": "psychosocial",
+    "subcategory": "psychosocial",
+    "difficulty": 3,
+    "specialty": "psych",
+    "tags": ["restraint"],
+    "stem": "A client on a mental-health unit is shouting but stops when the nurse offers a walk and a snack. The client is not hitting anyone or threatening harm. A coworker wants wrist restraints so the unit is quieter. What should the nurse say?",
+    "rationale": "Restraints are for imminent danger when less restrictive steps fail. Noise that stops with redirection is not a reason. Staff convenience is never the indication.",
+    "sources": [
+      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
+      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+    ],
+    "correct": "no",
+    "options": [
+      {"id": "no", "text": "Restraints are not used for noise or convenience. Redirection is working, so restraints are not indicated.", "rationale": "The client is redirectable and not dangerous. The restraint request does not meet the reason for restraints."},
+      {"id": "yes", "text": "Apply restraints now so the other clients can watch television.", "rationale": "Convenience and quiet are not indications."},
+      {"id": "prn", "text": "Ask for an order that says restraints as needed whenever anyone raises their voice.", "rationale": "A standing as-needed restraint order for yelling is not an acceptable plan."},
+      {"id": "tie", "text": "Tie a sheet around the client's waist for the rest of the shift.", "rationale": "A sheet used this way is a restraint without a proper indication."}
+    ]
+  },
+  {
+    "id": "b6-psi-12",
+    "type": "sata",
+    "category": "psychosocial",
+    "subcategory": "psychosocial",
+    "difficulty": 4,
+    "specialty": "psych",
+    "tags": ["seclusion"],
+    "stem": "A client was secluded after hitting a roommate and is now sitting quietly. Which actions are appropriate? Select all that apply.",
+    "rationale": "Seclusion still needs observation, fluids, toileting, and a record of why it started and what else was tried. It ends when the release criteria are met. It is not extended for staff convenience.",
+    "sources": [
+      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
+      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+    ],
+    "correct": ["fluids", "doc", "watch"],
+    "options": [
+      {"id": "fluids", "text": "Offer fluids, food, and toileting on the required schedule.", "rationale": "Basic needs continue during seclusion. They are not withheld because the door is shut."},
+      {"id": "doc", "text": "Document the dangerous behavior and the less restrictive steps that were tried.", "rationale": "The record shows why seclusion was used and that other steps came first."},
+      {"id": "watch", "text": "Keep the observation schedule even though the client is quiet.", "rationale": "Quiet does not cancel the checks. Release is based on the criteria, not on forgetting the client."},
+      {"id": "shift", "text": "Leave the client until the next shift because the door is locked.", "rationale": "A locked door is not a substitute for observation and care."},
+      {"id": "easy", "text": "Keep seclusion going for staff convenience after the release criteria are met.", "rationale": "Convenience is not a reason to continue seclusion."}
+    ]
+  },
+  {
+    "id": "b6-psi-13",
+    "type": "drag-cloze",
+    "category": "psychosocial",
+    "subcategory": "psychosocial",
+    "difficulty": 2,
+    "specialty": "psych",
+    "tags": ["ptsd", "grounding"],
+    "stem": "A client with post-traumatic stress is awake after a nightmare, oriented, and sweating. Complete the nurse's response.",
+    "rationale": "Grounding uses the room the client can see right now. The nurse stays. The client is not forced to retell the trauma in this moment, and the nightmare is not dismissed.",
+    "sources": [
+      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
+      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+    ],
+    "sentence": [
+      {"kind": "text", "text": "The nurse stays with the client and asks them to "},
+      {"kind": "blank", "id": "b1", "aria": "grounding"},
+      {"kind": "text", "text": ", and does not "},
+      {"kind": "blank", "id": "b2", "aria": "avoid"},
+      {"kind": "text", "text": "."}
+    ],
+    "options": [
+      {"id": "five", "text": "name five things they can see in the room", "rationale": "Naming what is here now is a simple grounding step while the client is oriented."},
+      {"id": "force", "text": "insist on a full retelling of the trauma before they can have water", "rationale": "A forced retelling is not the first help after a nightmare. Water and presence come without that demand."},
+      {"id": "forget", "text": "tell them to forget it because nightmares are not real", "rationale": "Dismissing the fear does not ground the client."},
+      {"id": "tie", "text": "apply restraints until the sweating stops", "rationale": "An oriented client who is sweating after a nightmare does not need restraints."},
+      {"id": "leave", "text": "leave the room so the client can figure it out alone", "rationale": "The nurse stays. Leaving the client alone is not the response."}
+    ],
+    "correct": {"b1": "five", "b2": "force"}
+  },
+  {
+    "id": "b6-psi-14",
+    "type": "bowtie",
+    "category": "psychosocial",
+    "subcategory": "psychosocial",
+    "difficulty": 5,
+    "specialty": "maternity",
+    "tags": ["suicide", "postpartum"],
+    "stem": "Ten days after birth a client says the baby would be better off without her. She has a plan to take the leftover pills tonight. The infant is with her. Complete the bowtie.",
+    "rationale": "A plan and the means make this an emergency, not a routine postpartum visit. The nurse stays, secures the pills, gets emergency evaluation, and makes sure the infant is with a safe adult.",
+    "sources": [
+      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
+      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+    ],
+    "actions": [
+      {"id": "stay", "text": "Stay with the client and move the leftover pills out of reach.", "rationale": "Presence and removing the means are immediate."},
+      {"id": "eval", "text": "Arrange emergency evaluation now rather than a routine visit later.", "rationale": "A current plan is an emergency. Next month is too late."},
+      {"id": "praise", "text": "Praise the calm voice and book a routine visit next month as the only step.", "rationale": "Calm with a plan is not reassurance. A routine visit is not enough."},
+      {"id": "nap", "text": "Leave her to nap with the pills on the nightstand.", "rationale": "Leaving her with the means is unsafe."},
+      {"id": "scold", "text": "Tell her she is ungrateful and should be happy.", "rationale": "Shame does not reduce the risk and can silence her."}
+    ],
+    "conditions": [
+      {"id": "risk", "text": "Suicide risk with a current plan and access to means", "rationale": "She named a method and has the pills. That is the condition to act on."},
+      {"id": "blues", "text": "Ordinary baby blues that need no same-day plan", "rationale": "Baby blues do not include a plan to take the pills tonight."},
+      {"id": "hunger", "text": "Hunger from skipping lunch", "rationale": "Hunger does not explain a suicide plan."}
+    ],
+    "parameters": [
+      {"id": "alone", "text": "Whether she is left alone with the pills", "rationale": "She should not be alone with the means."},
+      {"id": "infant", "text": "Whether the infant is with a safe adult", "rationale": "The infant's safety is part of the same emergency."},
+      {"id": "length", "text": "The infant's length on a growth chart", "rationale": "Length is not the parameter for this crisis."},
+      {"id": "snack", "text": "What snack she wants tomorrow", "rationale": "A snack preference does not show that the crisis is resolving."}
+    ],
+    "correct": {
+      "actions": ["stay", "eval"],
+      "condition": "risk",
+      "parameters": ["alone", "infant"]
+    }
+  }
+]

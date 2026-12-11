@@ -1,0 +1,283 @@
+[
+  {
+    "id": "b6-saf-01",
+    "type": "multiple-choice",
+    "category": "safe-effective-care",
+    "subcategory": "safety-infection",
+    "difficulty": 4,
+    "specialty": "med-surg",
+    "tags": ["tuberculosis", "airborne", "transport"],
+    "stem": "A client with suspected pulmonary tuberculosis must go to radiology. Which mask plan is correct for the trip?",
+    "rationale": "The client wears a surgical mask for transport. Staff who enter the airborne room wear a respirator such as an N95. The N95 is not the mask strapped on the client for the hallway.",
+    "sources": [
+      {"label": "CDC isolation precautions: appendix A", "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/appendix-a-type-duration.html"},
+      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+    ],
+    "correct": "surg",
+    "options": [
+      {"id": "surg", "text": "The client wears a surgical mask. Staff use a respirator in the airborne room, not as the client's hallway mask.", "rationale": "Source control for transport is a surgical mask on the client. The respirator is for the worker in the room."},
+      {"id": "n95client", "text": "Strap an N95 on the client and let staff wear no mask in the room.", "rationale": "The client is not given the staff respirator as the transport plan, and staff still need a respirator in the room."},
+      {"id": "none", "text": "No mask is needed if the client promises not to cough.", "rationale": "A promise does not replace the mask for an airborne illness."},
+      {"id": "cloth", "text": "A cloth scarf is enough for both the client and the staff.", "rationale": "A scarf is not the mask used for tuberculosis transport or for staff in the room."}
+    ]
+  },
+  {
+    "id": "b6-saf-02",
+    "type": "multiple-choice",
+    "category": "safe-effective-care",
+    "subcategory": "safety-infection",
+    "difficulty": 3,
+    "specialty": "med-surg",
+    "tags": ["scabies", "contact"],
+    "stem": "A client is diagnosed with scabies, and treatment is just starting. Which precaution plan should the nurse use?",
+    "rationale": "Scabies is managed with contact precautions until effective treatment has been underway for the period in the facility policy, often about 24 hours. Linen is handled as contact linen. A private airborne room is not the reason for scabies.",
+    "sources": [
+      {"label": "CDC isolation precautions: appendix A", "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/appendix-a-type-duration.html"},
+      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+    ],
+    "correct": "contact",
+    "options": [
+      {"id": "contact", "text": "Use contact precautions and contact linen handling until treatment has made transmission unlikely.", "rationale": "Skin-to-skin and linen spread are the issue. Contact precautions fit scabies at the start of treatment."},
+      {"id": "air", "text": "Use a negative-pressure room and a respirator only.", "rationale": "Scabies is not an airborne disease. A respirator room does not replace contact precautions."},
+      {"id": "none", "text": "Use no extra precautions because scabies cannot spread between people.", "rationale": "Scabies does spread by close contact and by linen."},
+      {"id": "drop", "text": "Use droplet precautions and leave the linen in the hallway.", "rationale": "A mask-only plan misses skin contact, and linen does not sit in the hall."}
+    ]
+  },
+  {
+    "id": "b6-saf-03",
+    "type": "sata",
+    "category": "safe-effective-care",
+    "subcategory": "safety-infection",
+    "difficulty": 4,
+    "specialty": "med-surg",
+    "tags": ["med-error", "disclosure"],
+    "stem": "A nurse gave Mr. Cole's morning blood-pressure tablet to Mr. Chen, and Mr. Chen swallowed it. Which actions are appropriate? Select all that apply.",
+    "rationale": "The client who got the dose is assessed, told what happened in plain language, and the provider is called. The facility report is completed. The error is not hidden and the record is not falsified.",
+    "sources": [
+      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
+      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+    ],
+    "correct": ["assess", "tell", "call", "report"],
+    "options": [
+      {"id": "assess", "text": "Assess Mr. Chen now.", "rationale": "The person who swallowed the wrong dose is examined first for effects."},
+      {"id": "tell", "text": "Tell Mr. Chen, in plain language, what medicine was given.", "rationale": "Disclosure is part of honest care after an error. It is not kept from the client."},
+      {"id": "call", "text": "Notify the provider.", "rationale": "The provider needs to know so any follow-up can be ordered."},
+      {"id": "report", "text": "Complete the facility occurrence report.", "rationale": "The safety report is how the organization learns from the error."},
+      {"id": "secret", "text": "Ask both clients to keep the mix-up a secret.", "rationale": "Hiding an error from the people involved is not acceptable."},
+      {"id": "false", "text": "Write only that all medications were given as ordered.", "rationale": "A false medication record hides what happened."}
+    ]
+  },
+  {
+    "id": "b6-saf-04",
+    "type": "multiple-choice",
+    "category": "safe-effective-care",
+    "subcategory": "safety-infection",
+    "difficulty": 5,
+    "specialty": "community",
+    "tags": ["disaster", "decontamination"],
+    "stem": "A walking adult arrives at the emergency entrance covered in an unknown industrial powder. The person is talking and has no immediate airway problem. What should happen before they enter the waiting room?",
+    "rationale": "A stable, walking person covered in unknown powder should not cross the clean waiting room. They stay outside and follow the facility decontamination plan so other people are not exposed. Life-saving care would come first if they were unstable.",
+    "sources": [
+      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
+      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+    ],
+    "correct": "out",
+    "options": [
+      {"id": "out", "text": "Stop them outside, keep others away, and follow the facility decontamination plan before they enter the clean area.", "rationale": "They can walk and talk, so decontamination outside protects the building. The plan is the facility's, not an improvised trip through the lobby."},
+      {"id": "lobby", "text": "Walk them through the crowded waiting room to a regular exam room.", "rationale": "That spreads the powder to other people."},
+      {"id": "fan", "text": "Have them shake the powder off next to the intake desk.", "rationale": "Shaking the powder indoors spreads it."},
+      {"id": "ignore", "text": "Tell them to sit in the waiting room because powder is always harmless.", "rationale": "An unknown industrial powder is not assumed to be harmless."}
+    ]
+  },
+  {
+    "id": "b6-saf-05",
+    "type": "multiple-choice",
+    "category": "safe-effective-care",
+    "subcategory": "safety-infection",
+    "difficulty": 2,
+    "specialty": "community",
+    "tags": ["home-safety", "fire"],
+    "stem": "A home visit shows a space heater pushed against the curtains and an extension cord running under a rug. What teaching is best?",
+    "rationale": "Heaters stay away from fabric, and cords do not run under rugs where they can overheat and be hidden. This is ordinary home fire safety.",
+    "sources": [
+      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
+      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+    ],
+    "correct": "move",
+    "options": [
+      {"id": "move", "text": "Move the heater away from the curtains and take the cord out from under the rug.", "rationale": "Distance from fabric and a visible cord reduce the fire risk."},
+      {"id": "closer", "text": "Push the heater closer so the room warms faster.", "rationale": "Closer to curtains raises the chance of a fire."},
+      {"id": "tape", "text": "Tape the rug down tighter over the cord so nobody trips.", "rationale": "Covering the cord hides heat buildup. The cord should come out."},
+      {"id": "ok", "text": "Leave both as they are because home heaters cannot start fires.", "rationale": "Heaters and covered cords do start fires."}
+    ]
+  },
+  {
+    "id": "b6-saf-06",
+    "type": "multiple-choice",
+    "category": "safe-effective-care",
+    "subcategory": "safety-infection",
+    "difficulty": 3,
+    "specialty": "fundamentals",
+    "tags": ["ergonomics", "lift"],
+    "stem": "A client has slid to the floor, is awake, and is too heavy for one nurse to lift safely. What should the nurse do?",
+    "rationale": "The nurse gets help and uses a lift device. Pulling the client up by the arms injures the client and the nurse.",
+    "sources": [
+      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
+      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+    ],
+    "correct": "help",
+    "options": [
+      {"id": "help", "text": "Call for help and use a lift device rather than pulling the client up alone.", "rationale": "Help plus the right device protects both people."},
+      {"id": "arms", "text": "Pull the client up by both arms in one quick jerk.", "rationale": "A jerk by the arms can injure the shoulders and the nurse's back."},
+      {"id": "sheet", "text": "Drag the client across the floor by a sheet alone.", "rationale": "Dragging one person across the floor is not a safe lift."},
+      {"id": "leave", "text": "Leave the client on the floor until the next shift.", "rationale": "The client is not abandoned. Help is obtained now."}
+    ]
+  },
+  {
+    "id": "b6-saf-07",
+    "type": "highlight-text",
+    "category": "safe-effective-care",
+    "subcategory": "safety-infection",
+    "difficulty": 4,
+    "specialty": "med-surg",
+    "tags": ["droplet", "precautions"],
+    "stem": "A client is on droplet precautions. Select the parts of this setup that are unsafe.",
+    "rationale": "The door stays closed, the mask covers the nose and mouth, and visitors need a mask for close contact. Hand hygiene on the way out and equipment that stays in the room are appropriate.",
+    "sources": [
+      {"label": "CDC isolation precautions", "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/precautions.html"},
+      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+    ],
+    "correct": ["door", "chin", "visitor"],
+    "segments": [
+      {"id": "door", "text": "The door is propped open with a linen hamper. ", "selectable": true, "rationale": "A propped door defeats droplet precautions. The door stays closed."},
+      {"id": "chin", "text": "A staff member talks with the surgical mask pulled under the chin. ", "selectable": true, "rationale": "A mask under the chin does not cover the nose and mouth."},
+      {"id": "visitor", "text": "A visitor with no mask sits on the bed and holds the client's hand. ", "selectable": true, "rationale": "Close contact without a mask is unsafe on droplet precautions."},
+      {"id": "hands", "text": "The nurse cleans the hands on the way out. ", "selectable": true, "rationale": "Hand hygiene when leaving is correct. It is not an error."},
+      {"id": "cuff", "text": "A blood-pressure cuff stays in the room.", "selectable": true, "rationale": "Leaving equipment in the room is appropriate. It is not an error."}
+    ]
+  },
+  {
+    "id": "b6-saf-08",
+    "type": "multiple-choice",
+    "category": "safe-effective-care",
+    "subcategory": "safety-infection",
+    "difficulty": 3,
+    "specialty": "med-surg",
+    "tags": ["falls", "older-adult"],
+    "stem": "An older client is starting a new night sedative. The client got up alone last night and stumbled. Which plan is safest?",
+    "rationale": "A new sedative raises the fall risk. The nurse offers a toileting schedule and a call light, and keeps the bed low. Restraints are not the fall plan.",
+    "sources": [
+      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
+      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+    ],
+    "correct": "toilet",
+    "options": [
+      {"id": "toilet", "text": "Offer scheduled toileting, keep the call light in reach, and keep the bed low.", "rationale": "Toileting and a way to call reduce unsupervised trips. A low bed limits injury."},
+      {"id": "tie", "text": "Apply wrist restraints every night so the client cannot get up.", "rationale": "Restraints are not a routine fall plan, and they create their own harm."},
+      {"id": "dark", "text": "Turn off all night lights so the client sleeps more deeply.", "rationale": "A dark path makes a sedated walk more dangerous."},
+      {"id": "far", "text": "Move the call light to the hallway so it is not in the way.", "rationale": "The call light has to be within reach or it cannot prevent a solo trip."}
+    ]
+  },
+  {
+    "id": "b6-saf-09",
+    "type": "ordered-response",
+    "category": "safe-effective-care",
+    "subcategory": "safety-infection",
+    "difficulty": 4,
+    "specialty": "med-surg",
+    "tags": ["chemotherapy", "spill"],
+    "stem": "A small amount of intravenous chemotherapy has spilled on the floor. Nobody's skin was soaked. Place the actions in order from first to last.",
+    "rationale": "People are kept out first. Then the spill-kit protection goes on, the kit pads contain the liquid, and the charge nurse is told so the exposure policy is followed. A household mop is not the tool.",
+    "sources": [
+      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
+      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+    ],
+    "correct": ["out", "ppe", "pads", "tell"],
+    "options": [
+      {"id": "out", "text": "Keep other people out of the spill area.", "rationale": "Restricting the area comes before anyone leans over the liquid."},
+      {"id": "ppe", "text": "Put on the gown, gloves, and eye protection from the chemo spill kit.", "rationale": "The kit's protection goes on before the liquid is handled."},
+      {"id": "pads", "text": "Contain the spill with the pads from that kit.", "rationale": "The designated pads are used, not a regular floor mop."},
+      {"id": "tell", "text": "Notify the charge nurse and follow the exposure policy.", "rationale": "After the spill is contained, the policy steps and any exposure check are completed."}
+    ]
+  },
+  {
+    "id": "b6-saf-10",
+    "type": "matrix-mc",
+    "category": "safe-effective-care",
+    "subcategory": "safety-infection",
+    "difficulty": 5,
+    "specialty": "med-surg",
+    "tags": ["precautions", "mumps", "lice", "hepatitis"],
+    "stem": "For each situation, choose the transmission-based precaution added to standard precautions. Use CDC isolation categories.",
+    "rationale": "Mumps needs droplet precautions. Head lice and hepatitis A in an incontinent client need contact precautions. Hepatitis B during routine care uses standard precautions, not an airborne room.",
+    "sources": [
+      {"label": "CDC isolation precautions: appendix A", "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/appendix-a-type-duration.html"},
+      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+    ],
+    "columns": [
+      {"id": "drop", "text": "Droplet precautions"},
+      {"id": "contact", "text": "Contact precautions"},
+      {"id": "standard", "text": "Standard precautions only"}
+    ],
+    "rows": [
+      {"id": "mumps", "text": "Mumps, with swollen salivary glands that started today", "rationale": "Mumps is a droplet illness. A respirator room is not the category."},
+      {"id": "lice", "text": "Head lice found this morning, treatment not yet started", "rationale": "Lice are managed with contact precautions until treatment has made spread unlikely."},
+      {"id": "hepa", "text": "Hepatitis A in a client who is incontinent of stool", "rationale": "Hepatitis A in a diapered or incontinent client adds contact precautions."},
+      {"id": "hepb", "text": "Hepatitis B, and the nurse is about to draw blood with gloves", "rationale": "Hepatitis B uses standard precautions. Gloves for the blood draw are already part of that. It is not droplet or contact isolation."}
+    ],
+    "correct": {"mumps": "drop", "lice": "contact", "hepa": "contact", "hepb": "standard"}
+  },
+  {
+    "id": "b6-saf-11",
+    "type": "multiple-choice",
+    "category": "safe-effective-care",
+    "subcategory": "safety-infection",
+    "difficulty": 2,
+    "specialty": "fundamentals",
+    "tags": ["standard-precautions"],
+    "stem": "A student says, 'Standard precautions are only for clients who already have a known infection.' What should the nurse teach?",
+    "rationale": "Standard precautions are used with every client because infection is not always known. Hand hygiene is part of that care even when no blood was touched.",
+    "sources": [
+      {"label": "CDC isolation precautions", "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/precautions.html"},
+      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+    ],
+    "correct": "every",
+    "options": [
+      {"id": "every", "text": "Use standard precautions with every client. Infection status is not always known.", "rationale": "The precautions are universal. Waiting for a label misses unrecognized infection."},
+      {"id": "known", "text": "Skip hand hygiene unless the chart says the client is infectious.", "rationale": "Hand hygiene is for every client, not only labeled ones."},
+      {"id": "blood", "text": "Gloves are needed only if the client looks ill, even for a blood draw.", "rationale": "Blood draws need gloves regardless of how the client looks."},
+      {"id": "never", "text": "Standard precautions replace transmission-based precautions for measles.", "rationale": "Airborne precautions are added for measles. They are not replaced by standard precautions."}
+    ]
+  },
+  {
+    "id": "b6-saf-12",
+    "type": "dropdown-cloze",
+    "category": "safe-effective-care",
+    "subcategory": "safety-infection",
+    "difficulty": 3,
+    "specialty": "maternity",
+    "tags": ["newborn", "visitor"],
+    "stem": "A visitor who is coughing and febrile wants to hold a newborn. Complete the nurse's decision.",
+    "rationale": "A febrile, coughing visitor should not hold the newborn today. The visit can happen later when the visitor is well. A mask on the baby is not the solution, and the visitor is not sent into the nursery.",
+    "sources": [
+      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
+      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+    ],
+    "parts": [
+      {"kind": "text", "text": "The nurse asks the visitor to "},
+      {"kind": "blank", "id": "b1", "aria": "visit", "options": [
+        {"id": "delay", "text": "delay holding the baby until the fever and cough are gone", "rationale": "A sick visitor stays away from a newborn. The visit can wait."},
+        {"id": "now", "text": "hold the baby now if they stand near an open window", "rationale": "A window does not make a febrile coughing person safe for a newborn."},
+        {"id": "maskbaby", "text": "put a mask on the newborn and then cough over the crib", "rationale": "Masks are not put on newborns to allow a sick visitor to lean in."}
+      ]},
+      {"kind": "text", "text": ", and offers "},
+      {"kind": "blank", "id": "b2", "aria": "later", "options": [
+        {"id": "later", "text": "a later visit when the visitor is well", "rationale": "The relationship can wait a few days. The baby's exposure should not."},
+        {"id": "nursery", "text": "a tour of the nursery so the visitor can touch every infant", "rationale": "A sick visitor does not go down a row of infants."},
+        {"id": "secret", "text": "to hide the fever from the parents so the hold can happen", "rationale": "Hiding the illness from the parents is not a safety plan."}
+      ]},
+      {"kind": "text", "text": "."}
+    ],
+    "correct": {"b1": "delay", "b2": "later"}
+  }
+]
