@@ -32,7 +32,7 @@
       }
     ],
     "correct": "b",
-    "rationale": "Count the adult apical pulse for one minute before digoxin. Hold the dose if it is under 60, unless a different parameter is written, and tell the provider. Low potassium raises the risk of toxicity. The traditional reported range is about 0.5 to 2.0 ng/mL, and many heart-failure plans aim for the lower part of that range."
+    "rationale": "Count the adult apical pulse for one minute before digoxin. Hold the dose if it is under 60, unless a different parameter is written, and tell the provider. Low potassium raises the risk of toxicity. The label links levels under 0.5 ng/mL with less effect and levels above 2 ng/mL with more toxicity. For heart failure, current guidance aims for about 0.5 to less than 0.9 ng/mL."
   },
   {
     "id": "pharm-02",
@@ -347,7 +347,7 @@
       }
     ],
     "correct": "a",
-    "rationale": "Maintenance lithium levels are often about 0.6 to 1.2 mEq/L. Vomiting, diarrhea, coarse tremor, confusion, and unsteady gait suggest toxicity. Hold the drug, hydrate as ordered, and check a level. Steady salt and fluid intake prevent swings. Thiazides and NSAIDs can raise the level."
+    "rationale": "Maintenance targets differ by label. A long-used range is 0.6 to 1.2 mEq/L, and a current label aims at 0.8 to 1.0 mEq/L for maintenance and 0.8 to 1.2 during acute mania. Levels of 1.5 mEq/L and higher are toxic on older labeling. Vomiting, diarrhea, coarse tremor, confusion, and unsteady gait suggest toxicity. Hold the drug, hydrate as ordered, and check a level drawn about 12 hours after a dose. Steady salt and fluid intake prevent swings. Thiazides and NSAIDs can raise the level."
   },
   {
     "id": "pharm-11",
@@ -506,8 +506,8 @@
       },
       {
         "id": "c",
-        "text": "Do not combine it with an MAOI. A washout period is required.",
-        "rationale": "The combination can cause serotonin syndrome. The drugs are separated by a washout, often about two weeks for many MAOIs."
+        "text": "Do not combine it with an MAOI. After sertraline, wait at least 14 days in either direction.",
+        "rationale": "The combination can cause serotonin syndrome. After stopping sertraline, wait at least 14 days before an MAOI, and wait at least 14 days after stopping an MAOI before starting sertraline. Fluoxetine needs at least 5 weeks after it is stopped before an MAOI starts."
       },
       {
         "id": "d",
@@ -526,7 +526,7 @@
       "c",
       "e"
     ],
-    "rationale": "Sertraline takes weeks, needs suicide watch early, and is not mixed with MAOIs. Stopping suddenly can cause discomfort. Serotonin syndrome is an emergency. Bleeding risk rises if the client also uses NSAIDs or anticoagulants."
+    "rationale": "Sertraline takes weeks, needs suicide watch early, and is separated from an MAOI by at least 14 days in either direction. Fluoxetine needs a longer wait, at least 5 weeks, after it is stopped before an MAOI starts. Stopping suddenly can cause discomfort. Serotonin syndrome is an emergency. Bleeding risk rises if the client also uses NSAIDs or anticoagulants."
   },
   {
     "id": "pharm-15",
@@ -865,7 +865,7 @@
     "parts": [
       {
         "kind": "text",
-        "text": "The nurse stops the oxytocin if contractions are too frequent or the fetal heart rate becomes nonreassuring, then "
+        "text": "The nurse stops or decreases the oxytocin for tachysystole or a nonreassuring fetal heart rate, then "
       },
       {
         "kind": "blank",
@@ -924,7 +924,7 @@
       "b1": "side",
       "b2": "five"
     },
-    "rationale": "Oxytocin is infused on a pump. Stop it for tachysystole or a concerning fetal heart rate, turn the client, and call the provider. Tachysystole is more than 5 contractions in 10 minutes averaged over a 30-minute window."
+    "rationale": "Oxytocin is infused on a pump. Stop or decrease it for tachysystole or a nonreassuring fetal heart rate, turn the client, and call the provider. Tachysystole is more than 5 contractions in 10 minutes, averaged over a 30-minute window."
   },
   {
     "id": "pharm-21",
@@ -964,7 +964,7 @@
       {
         "id": "o1",
         "text": "10 and 20 mcg/mL",
-        "rationale": "The usual total phenytoin range is 10 to 20 mcg/mL. Free levels use a different range."
+        "rationale": "The usual total phenytoin range is 10 to 20 mcg/mL. Unbound (free) phenytoin is often 1 to 2 mcg/mL."
       },
       {
         "id": "o2",
@@ -991,7 +991,7 @@
       "b1": "o1",
       "b2": "o2"
     },
-    "rationale": "Total phenytoin is often 10 to 20 mcg/mL. Report imbalance, severe drowsiness, or rash. Do not stop the drug abruptly. Tube feedings can interfere with absorption, so the feed is paused around the dose per pharmacy guidance. Good mouth care helps with gum overgrowth."
+    "rationale": "Total phenytoin is often 10 to 20 mcg/mL, and unbound phenytoin is often 1 to 2 mcg/mL. Report imbalance, severe drowsiness, or rash. Do not stop the drug abruptly. Tube feedings can interfere with absorption, so the feed is paused around the dose per pharmacy guidance. Good mouth care helps with gum overgrowth."
   },
   {
     "id": "pharm-22",
@@ -1105,7 +1105,7 @@
         "id": "s4",
         "text": " Around contrast studies, kidney function and the provider's plan guide whether to hold it.",
         "selectable": true,
-        "rationale": "A blanket rule for every client is less accurate than checking kidney function and following the radiology plan."
+        "rationale": "The label and radiology guidance do not share one kidney cutoff. Kidney function and the order decide whether to hold it. If it is held, kidney function is rechecked before restart."
       }
     ],
     "correct": [
@@ -1113,7 +1113,7 @@
       "s2",
       "s4"
     ],
-    "rationale": "Metformin can upset the stomach and seldom causes hypoglycemia by itself. Hold it when the client is dehydrated, very ill, or has worsening kidneys, and follow the contrast plan. Lactic acidosis is rare but serious."
+    "rationale": "Metformin can upset the stomach and seldom causes hypoglycemia by itself. Hold it when the client is dehydrated, very ill, or has worsening kidneys. Around iodinated contrast there is no single kidney cutoff for every adult, so the order decides, and kidney function is rechecked before a held dose is restarted. Lactic acidosis is rare but serious."
   },
   {
     "id": "pharm-24",
@@ -1154,5 +1154,42 @@
       "d"
     ],
     "rationale": "Roll NPH, put air in NPH, put air in regular, draw regular, then draw NPH. Do not push a mixed dose back into either vial. Do not use this method for glargine or detemir."
+  },
+  {
+    "id": "pharm-25",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "pharmacology",
+    "difficulty": 3,
+    "specialty": "psych",
+    "tags": [
+      "ssri",
+      "maoi"
+    ],
+    "stem": "A client took the last dose of fluoxetine yesterday and asks when an MAOI can be started. Which teaching is correct?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Wait at least 5 weeks after stopping fluoxetine before starting an MAOI. After stopping an MAOI, wait at least 14 days before fluoxetine.",
+        "rationale": "Fluoxetine stays in the body a long time. The label requires at least 5 weeks after it is stopped before an MAOI, and at least 14 days after an MAOI before fluoxetine is started."
+      },
+      {
+        "id": "b",
+        "text": "Start the MAOI tomorrow. Every SSRI uses a one-day gap.",
+        "rationale": "A one-day gap is not the labeled separation and can cause serotonin syndrome."
+      },
+      {
+        "id": "c",
+        "text": "Wait 14 days after fluoxetine, the same gap used after sertraline.",
+        "rationale": "Fourteen days fits sertraline in either direction. Fluoxetine needs the longer 5-week wait after it is stopped."
+      },
+      {
+        "id": "d",
+        "text": "Overlap the two drugs for a week if each dose is small.",
+        "rationale": "The drugs are not overlapped. The combination raises the risk of serotonin syndrome."
+      }
+    ],
+    "correct": "a",
+    "rationale": "After fluoxetine is stopped, wait at least 5 weeks before an MAOI. After an MAOI is stopped, wait at least 14 days before fluoxetine. Sertraline and several other SSRIs use 14 days in both directions. The risk of starting too soon is serotonin syndrome."
   }
 ]

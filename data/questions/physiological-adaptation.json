@@ -137,7 +137,7 @@
       }
     ],
     "correct": "a",
-    "rationale": "Sudden focal deficits are treated as stroke until proven otherwise. Note the last known well time, check glucose, keep the client nothing by mouth, and get emergency imaging. Thrombolytic treatment is considered only for eligible clients inside the approved time window."
+    "rationale": "Sudden focal deficits are treated as stroke until proven otherwise. Note the last known well time, check glucose, keep the client nothing by mouth, and get emergency imaging. Intravenous alteplase is considered for eligible clients within 3 hours of last known well, and up to 4.5 hours for selected clients. Stroke-system goals include brain imaging within 20 minutes of arrival and a door-to-needle time within 60 minutes."
   },
   {
     "id": "phys-05",
@@ -222,8 +222,8 @@
     "options": [
       {
         "id": "a",
-        "text": "Fluid restriction and seizure precautions, with very careful correction of the sodium.",
-        "rationale": "This picture fits SIADH. Free water is restricted. Sodium is not raised too quickly because of osmotic demyelination."
+        "text": "Fluid restriction and seizure precautions, limiting a long-standing sodium rise to no more than 8 mEq/L in 24 hours.",
+        "rationale": "This picture fits SIADH. Free water is restricted. For long-standing hyponatremia, a cautious ceiling is 8 mEq/L in 24 hours because faster correction can cause osmotic demyelination."
       },
       {
         "id": "b",
@@ -242,7 +242,7 @@
       }
     ],
     "correct": "a",
-    "rationale": "SIADH causes low sodium, low serum osmolality, and concentrated urine. Restrict fluids and protect the client from seizures if the sodium is very low. Diabetes insipidus is the opposite: large amounts of dilute urine and rising sodium."
+    "rationale": "SIADH causes low sodium, low serum osmolality, and concentrated urine. Restrict fluids and protect the client from seizures if the sodium is very low. For long-standing hyponatremia, keep the rise to no more than 8 mEq/L in 24 hours. Some guidance allows up to 10 mEq/L in the first day when the risk of osmotic demyelination is lower. Diabetes insipidus is the opposite: large amounts of dilute urine and rising sodium."
   },
   {
     "id": "phys-08",
@@ -983,5 +983,77 @@
       "d"
     ],
     "rationale": "Oxygenate, insert without suction, suction briefly on the way out, and let the client recover. Use sterile technique for an open tracheostomy suction. Do not suction for long stretches."
+  },
+  {
+    "id": "phys-22",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "physiological-adaptation",
+    "difficulty": 3,
+    "specialty": "critical-care",
+    "tags": [
+      "burns"
+    ],
+    "stem": "A nurse is asked for the classic Parkland estimate used on exams for an adult with a large burn. Which statement is that estimate?",
+    "options": [
+      {
+        "id": "a",
+        "text": "4 mL times weight in kilograms times percent burned, with half of that volume in the first 8 hours counted from the time of the burn.",
+        "rationale": "That is the Parkland estimate taught for exams. The clock starts at the burn, not at arrival, and the second half is given over the next 16 hours."
+      },
+      {
+        "id": "b",
+        "text": "4 mL times weight in kilograms times percent burned, with half of that volume in the first 8 hours counted only from hospital arrival.",
+        "rationale": "The first 8 hours are counted from the time of the burn. Fluid given before arrival counts toward that half."
+      },
+      {
+        "id": "c",
+        "text": "10 mL times weight in kilograms times percent burned, all of it in the first hour.",
+        "rationale": "That volume and that timing are not the Parkland estimate."
+      },
+      {
+        "id": "d",
+        "text": "The name Parkland means the current 2 mL starting rate, and the 4 mL figure is not used on exams.",
+        "rationale": "The formula called Parkland on exams is the 4 mL version. A lower starting rate is a newer resuscitation approach, not a rename of Parkland."
+      }
+    ],
+    "correct": "a",
+    "rationale": "The Parkland estimate used on exams is 4 mL times kilograms times percent of body surface burned, with half in the first 8 hours from the time of the burn and the rest over the next 16 hours. The American Burn Association now recommends starting adults nearer 2 mL per kilogram per percent, inside an older 2 to 4 mL range, and adjusting to urine output. The nurse infuses the ordered rate."
+  },
+  {
+    "id": "phys-23",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "physiological-adaptation",
+    "difficulty": 3,
+    "specialty": "critical-care",
+    "tags": [
+      "stroke"
+    ],
+    "stem": "A client with sudden one-sided weakness was last known well 2 hours ago and has just arrived. Which statement about alteplase timing is accurate?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Eligible clients may receive intravenous alteplase within 3 hours of last known well, and selected clients up to 4.5 hours. Goals include brain imaging within 20 minutes of arrival and a door-to-needle time within 60 minutes.",
+        "rationale": "The clock is last known well. The 3-hour window is the core indication, with an extension to 4.5 hours only for selected clients. Imaging and treatment goals are 20 minutes and 60 minutes."
+      },
+      {
+        "id": "b",
+        "text": "Alteplase is routine at 12 hours for every ischemic stroke, so imaging can wait until evening.",
+        "rationale": "Twelve hours is outside the alteplase window. Imaging is not delayed until evening."
+      },
+      {
+        "id": "c",
+        "text": "The clock starts when the family reaches the desk, not at last known well.",
+        "rationale": "Last known well is the time the client was last at baseline. Arrival time does not replace it."
+      },
+      {
+        "id": "d",
+        "text": "Door-to-needle within 6 hours is the goal, and brain imaging is optional if the client is awake.",
+        "rationale": "The door-to-needle goal is within 60 minutes, and brain imaging is part of the emergency workup."
+      }
+    ],
+    "correct": "a",
+    "rationale": "Intravenous alteplase is for eligible clients within 3 hours of last known well, and up to 4.5 hours for selected clients. Stroke-system goals include brain imaging within 20 minutes of arrival and a door-to-needle time within 60 minutes. Glucose is still checked, and swallowing is not tested with a drink before a screen."
   }
 ]

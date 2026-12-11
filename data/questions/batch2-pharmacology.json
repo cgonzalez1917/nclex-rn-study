@@ -73,7 +73,7 @@
     "difficulty": 2,
     "specialty": "med-surg",
     "stem": "A client is starting metronidazole and asks about a wedding toast this weekend. What should the nurse teach?",
-    "rationale": "Metronidazole with alcohol can cause flushing, vomiting, and a fast heart rate. Alcohol is avoided during the course and for a couple of days after the last dose. The label gives the exact wait, which is often 48 to 72 hours.",
+    "rationale": "Metronidazole with alcohol can cause flushing, vomiting, headache, and a fast heart rate. Alcohol and products that contain propylene glycol are avoided during the course and for at least 3 days after the last dose.",
     "options": [
       {
         "id": "a",
@@ -87,8 +87,8 @@
       },
       {
         "id": "c",
-        "text": "Avoid alcohol during the prescription and for the interval on the label after the last dose, often a couple of days.",
-        "rationale": "That separation prevents the reaction. Mouthwash and some liquid medicines also contain alcohol and count."
+        "text": "Avoid alcohol during the prescription and for at least 3 days after the last dose.",
+        "rationale": "The current label uses a wait of at least 3 days. Mouthwash and some liquid medicines that contain alcohol or propylene glycol count."
       },
       {
         "id": "d",
@@ -271,7 +271,7 @@
     "difficulty": 3,
     "specialty": "maternity",
     "stem": "A client on terbutaline for preterm contractions has an order to hold the drug if the pulse is above 120 or if chest pain or shortness of breath appears. The pulse is 136 and the client is short of breath. What should the nurse do?",
-    "rationale": "The order already gives the hold point. A pulse of 136 plus shortness of breath means the dose is held and the provider is told. Terbutaline can cause a fast heart rate and pulmonary edema. The nurse does not speed the infusion to stop contractions faster.",
+    "rationale": "The order already gives the hold point. A pulse of 136 plus shortness of breath means the dose is held and the provider is told. A commonly taught maternal hold point is a pulse above 120. Terbutaline is not used for prolonged tocolysis beyond 48 to 72 hours, and it is not used as outpatient maintenance tocolysis. The nurse does not speed the infusion to stop contractions faster.",
     "options": [
       {
         "id": "a",
@@ -403,7 +403,7 @@
     "difficulty": 2,
     "specialty": "psych",
     "stem": "A client is taking phenelzine, an MAOI. Which teaching should the nurse include? Select all that apply.",
-    "rationale": "MAOIs plus tyramine can cause a hypertensive crisis. Aged cheeses, cured meats, and tap beer are classic sources. A sudden severe headache is a reason for emergency care. The drug is not stopped the day another antidepressant is started. A washout is required, and the prescriber manages that switch.",
+    "rationale": "MAOIs plus tyramine can cause a hypertensive crisis. Aged cheeses, cured meats, and tap beer are classic sources. A sudden severe headache is a reason for emergency care. The drug is not stopped the day another antidepressant is started. After most SSRIs, wait at least 14 days before an MAOI. After fluoxetine, wait at least 5 weeks. After an MAOI, wait at least 14 days before an SSRI.",
     "options": [
       {
         "id": "a",
@@ -418,7 +418,7 @@
       {
         "id": "c",
         "text": "Start a second antidepressant the same morning and stop the MAOI at noon.",
-        "rationale": "Overlapping an MAOI with many antidepressants can cause serotonin syndrome. The prescriber sets a washout."
+        "rationale": "Overlapping an MAOI with many antidepressants can cause serotonin syndrome. After most SSRIs, wait at least 14 days before an MAOI. After fluoxetine, wait at least 5 weeks."
       },
       {
         "id": "d",
@@ -707,7 +707,7 @@
       {
         "id": "met",
         "text": "Metronidazole",
-        "rationale": "Alcohol during metronidazole, and for the interval after it, can cause a severe reaction."
+        "rationale": "Alcohol during metronidazole, and for at least 3 days after the last dose, can cause flushing, vomiting, and a fast heart rate."
       },
       {
         "id": "stat",
@@ -1609,5 +1609,41 @@
       "drop",
       "press"
     ]
+  },
+  {
+    "id": "b2-pharm-33",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "pharmacology",
+    "difficulty": 3,
+    "specialty": "maternity",
+    "tags": [
+      "tocolysis"
+    ],
+    "stem": "A client at 34 weeks' gestation has preterm contractions, and indomethacin is suggested for tocolysis. What should the nurse recognize?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Indomethacin for tocolysis is avoided after 32 weeks because it can close the fetal ductus, and a course is kept short.",
+        "rationale": "Ductal constriction becomes much more likely around 32 weeks. Courses are usually limited to about 48 hours, not continued for the rest of the pregnancy."
+      },
+      {
+        "id": "b",
+        "text": "Indomethacin is the preferred tocolytic at 38 weeks and can be continued at home for several weeks.",
+        "rationale": "Late pregnancy is when the ductus risk is highest. It is not a long home course."
+      },
+      {
+        "id": "c",
+        "text": "Indomethacin has no effect on the fetus, so the gestational age does not matter.",
+        "rationale": "It can close the ductus arteriosus and reduce amniotic fluid. Gestational age is part of the decision."
+      },
+      {
+        "id": "d",
+        "text": "Give a double dose tonight and skip fetal monitoring because the drug only affects the mother's stomach.",
+        "rationale": "The stomach effects are real, but they are not the only concern. The fetal ductus and fluid are the reason for the gestational-age limit."
+      }
+    ],
+    "correct": "a",
+    "rationale": "Indomethacin tocolysis is generally limited to pregnancies before 32 weeks and to a short course, often no longer than 48 hours, because of fetal ductus closure and less amniotic fluid. It also irritates the stomach and affects kidneys and platelets. The nurse gives it with food when it is ordered and does not extend the course on her own."
   }
 ]
