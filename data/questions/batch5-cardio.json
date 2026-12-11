@@ -1,0 +1,1726 @@
+[
+  {
+    "id": "b5-num-nitro",
+    "type": "numeric-entry",
+    "category": "physiological",
+    "subcategory": "pharmacology",
+    "difficulty": 5,
+    "specialty": "critical-care",
+    "tags": [
+      "calculation",
+      "nitroglycerin"
+    ],
+    "stem": "A nitroglycerin infusion is mixed as 50 mg in 250 mL. The order is 15 mcg/min. How many mL/hr should the nurse set on the pump? Round to the nearest tenth.",
+    "rationale": "Fifty milligrams in 250 mL is 0.2 mg/mL, which is 200 mcg/mL. Fifteen micrograms per minute divided by 200 micrograms per milliliter is 0.075 mL/min, and 0.075 times 60 is 4.5 mL/hr.",
+    "sources": [
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      },
+      {
+        "label": "NCSBN public examination outline (2026)",
+        "url": "https://www.nclex.com/test-plans"
+      }
+    ],
+    "unit": "mL/hr",
+    "answer": 4.5,
+    "tolerance": 0,
+    "rounding": "nearest tenth",
+    "work": "50 mg in 250 mL is 200 mcg/mL. (15 mcg/min divided by 200 mcg/mL) times 60 minutes is 4.5 mL/hr."
+  },
+  {
+    "id": "b5-num-dobutamine",
+    "type": "numeric-entry",
+    "category": "physiological",
+    "subcategory": "pharmacology",
+    "difficulty": 5,
+    "specialty": "critical-care",
+    "tags": [
+      "calculation",
+      "dobutamine"
+    ],
+    "stem": "Dobutamine is mixed as 250 mg in 250 mL. An adult who weighs 80 kg has an order for 5 mcg/kg/min. How many mL/hr should the pump deliver? Round to the nearest whole number.",
+    "rationale": "Two hundred fifty milligrams in 250 mL is 1000 mcg/mL. Five micrograms per kilogram per minute times 80 kg is 400 mcg/min. Four hundred divided by 1000 is 0.4 mL/min, which is 24 mL/hr.",
+    "sources": [
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      },
+      {
+        "label": "NCSBN public examination outline (2026)",
+        "url": "https://www.nclex.com/test-plans"
+      }
+    ],
+    "unit": "mL/hr",
+    "answer": 24,
+    "tolerance": 0,
+    "rounding": "nearest whole number",
+    "work": "250 mg in 250 mL is 1000 mcg/mL. 5 mcg/kg/min times 80 kg is 400 mcg/min. (400 divided by 1000) times 60 is 24 mL/hr."
+  },
+  {
+    "id": "b5-num-heparin",
+    "type": "numeric-entry",
+    "category": "physiological",
+    "subcategory": "pharmacology",
+    "difficulty": 5,
+    "specialty": "med-surg",
+    "tags": [
+      "calculation",
+      "heparin"
+    ],
+    "stem": "An adult who weighs 75 kg has a heparin infusion order of 18 units/kg/hr. The bag is 25,000 units in 250 mL. How many mL/hr should the nurse program? Round to the nearest tenth.",
+    "rationale": "Eighteen units per kilogram per hour times 75 kg is 1350 units/hr. The bag has 100 units in each milliliter. One thousand three hundred fifty divided by 100 is 13.5 mL/hr. The nurse still checks the protocol and the recent clotting result before changing a rate.",
+    "sources": [
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      },
+      {
+        "label": "NCSBN public examination outline (2026)",
+        "url": "https://www.nclex.com/test-plans"
+      }
+    ],
+    "unit": "mL/hr",
+    "answer": 13.5,
+    "tolerance": 0,
+    "rounding": "nearest tenth",
+    "work": "18 times 75 is 1350 units/hr. 25,000 units in 250 mL is 100 units/mL. 1350 divided by 100 is 13.5 mL/hr."
+  },
+  {
+    "id": "b5-num-maint",
+    "type": "numeric-entry",
+    "category": "physiological",
+    "subcategory": "pharmacology",
+    "difficulty": 2,
+    "specialty": "med-surg",
+    "tags": [
+      "calculation",
+      "iv-rate"
+    ],
+    "stem": "After cardiac surgery, 1000 mL of maintenance fluid is ordered to infuse over 8 hours on a pump. How many mL/hr should the nurse set? Round to the nearest whole number.",
+    "rationale": "Pump rate is volume divided by hours. One thousand milliliters over eight hours is 125 mL/hr. A drop factor is not used when a pump is running.",
+    "sources": [
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      },
+      {
+        "label": "NCSBN public examination outline (2026)",
+        "url": "https://www.nclex.com/test-plans"
+      }
+    ],
+    "unit": "mL/hr",
+    "answer": 125,
+    "tolerance": 0,
+    "rounding": "nearest whole number",
+    "work": "1000 mL divided by 8 hours is 125 mL/hr."
+  },
+  {
+    "id": "b5-num-abx",
+    "type": "numeric-entry",
+    "category": "physiological",
+    "subcategory": "pharmacology",
+    "difficulty": 4,
+    "specialty": "med-surg",
+    "tags": [
+      "calculation",
+      "iv-rate"
+    ],
+    "stem": "An antibiotic piggyback of 150 mL is ordered to infuse over 45 minutes on a pump. How many mL/hr should the nurse program? Round to the nearest whole number.",
+    "rationale": "Forty-five minutes is three quarters of an hour. One hundred fifty divided by 0.75 is 200 mL/hr. The nurse still checks the drug, the rate, and the site.",
+    "sources": [
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      },
+      {
+        "label": "NCSBN public examination outline (2026)",
+        "url": "https://www.nclex.com/test-plans"
+      }
+    ],
+    "unit": "mL/hr",
+    "answer": 200,
+    "tolerance": 0,
+    "rounding": "nearest whole number",
+    "work": "45 minutes is 0.75 hour. 150 divided by 0.75 is 200 mL/hr."
+  },
+  {
+    "id": "b5-num-gtt",
+    "type": "numeric-entry",
+    "category": "physiological",
+    "subcategory": "pharmacology",
+    "difficulty": 4,
+    "specialty": "fundamentals",
+    "tags": [
+      "calculation",
+      "gravity"
+    ],
+    "stem": "No pump is free. The order is 500 mL of fluid over 5 hours. The tubing is labeled 15 gtt/mL. How many drops per minute should the nurse set? Round to the nearest whole number.",
+    "rationale": "Five hundred milliliters over five hours is 100 mL/hr. Drops per minute equal the hourly rate times the drop factor, divided by 60. One hundred times 15 is 1500, and 1500 divided by 60 is 25 gtt/min.",
+    "sources": [
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      },
+      {
+        "label": "NCSBN public examination outline (2026)",
+        "url": "https://www.nclex.com/test-plans"
+      }
+    ],
+    "unit": "gtt/min",
+    "answer": 25,
+    "tolerance": 0,
+    "rounding": "nearest whole number",
+    "work": "500 mL over 5 hours is 100 mL/hr. (100 times 15) divided by 60 is 25 gtt/min."
+  },
+  {
+    "id": "b5-icd-settings",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "reduction-of-risk",
+    "difficulty": 5,
+    "specialty": "critical-care",
+    "tags": [
+      "icd"
+    ],
+    "stem": "A client returns from placement of a new implantable cardioverter-defibrillator. The monitor shows a paced rhythm and the insertion site is dry. What is the priority before the client leaves the procedure area?",
+    "rationale": "A new defibrillator has to be confirmed on, with the rate and shock settings the cardiologist ordered, before the client is left. A dry site and a stable rhythm do not prove the device will treat a dangerous rhythm.",
+    "sources": [
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      },
+      {
+        "label": "NCSBN public examination outline (2026)",
+        "url": "https://www.nclex.com/test-plans"
+      }
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Confirm the device is active and that the ordered rate and therapy settings are in place.",
+        "rationale": "The point of the implant is detection and treatment. Settings are verified before transfer."
+      },
+      {
+        "id": "b",
+        "text": "Remove the dressing so the site can air dry.",
+        "rationale": "The dressing stays as ordered. Air drying is not the priority."
+      },
+      {
+        "id": "c",
+        "text": "Ask the client to raise the arm on the procedure side over the head ten times.",
+        "rationale": "That arm is limited at first so the lead can settle. Exercise is not the first check."
+      },
+      {
+        "id": "d",
+        "text": "Tell the client that every defibrillator means magnetic scans are never allowed.",
+        "rationale": "Many newer devices can be scanned under stated conditions. The card and cardiology decide. A blanket ban is not the priority check."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b5-icd-home",
+    "type": "sata",
+    "category": "physiological",
+    "subcategory": "reduction-of-risk",
+    "difficulty": 4,
+    "specialty": "critical-care",
+    "tags": [
+      "icd"
+    ],
+    "stem": "A client is going home with an implantable cardioverter-defibrillator. Which teaching should the nurse include? Select all that apply.",
+    "rationale": "Home teaching covers medicines, what to do if a shock is felt, and avoiding strong magnets. Driving limits follow the cardiologist and local rules, not a number the nurse invents. Magnetic scanning follows the device card.",
+    "sources": [
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      },
+      {
+        "label": "NCSBN public examination outline (2026)",
+        "url": "https://www.nclex.com/test-plans"
+      }
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Keep taking antidysrhythmic medicines unless the prescriber changes them.",
+        "rationale": "The device does not replace medicines that were continued on purpose."
+      },
+      {
+        "id": "b",
+        "text": "If a shock is felt and the client feels well afterward, sit down and call the clinic as directed. If the client feels faint or is shocked again, call emergency services.",
+        "rationale": "One shock with quick recovery is still reported. Repeated shocks or collapse are an emergency."
+      },
+      {
+        "id": "c",
+        "text": "Stay away from strong magnets and industrial equipment the device card flags.",
+        "rationale": "Strong electromagnetic fields can interfere. Ordinary household distance rules come from the card."
+      },
+      {
+        "id": "d",
+        "text": "Never have any magnetic scan, even if the card says the device is conditional.",
+        "rationale": "A blanket refusal is outdated. The card and cardiology say whether a scan is allowed and under what conditions."
+      },
+      {
+        "id": "e",
+        "text": "The nurse can promise a date when driving may resume.",
+        "rationale": "Driving limits are individual. The nurse does not invent a clearance date."
+      }
+    ],
+    "correct": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "b5-pm-arm",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "reduction-of-risk",
+    "difficulty": 3,
+    "specialty": "med-surg",
+    "tags": [
+      "pacemaker"
+    ],
+    "stem": "A permanent pacemaker was placed today through the left upper chest. Which activity instruction is appropriate for the first days?",
+    "rationale": "The arm on the insertion side is not used for reaching high or for lifting while the lead settles. The exact weight limit differs by surgeon, so the nurse uses the written order and does not invent a pound number.",
+    "sources": [
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      },
+      {
+        "label": "NCSBN public examination outline (2026)",
+        "url": "https://www.nclex.com/test-plans"
+      }
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Limit reaching and lifting with the arm on the insertion side, and follow the written limit rather than a number from memory.",
+        "rationale": "Early motion restrictions protect the new lead. The order states the limit."
+      },
+      {
+        "id": "b",
+        "text": "Lift groceries with that arm the same day so the shoulder does not freeze.",
+        "rationale": "Early heavy use of that arm can pull a new lead."
+      },
+      {
+        "id": "c",
+        "text": "Do not move the arm at all, including the hand, for a month.",
+        "rationale": "The hand and gentle motion are not frozen for a month. The restriction is on reaching and lifting as ordered."
+      },
+      {
+        "id": "d",
+        "text": "Sleep only on the insertion side to hold the device in place.",
+        "rationale": "Lying on a fresh pocket is uncomfortable and is not how the device stays put."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b5-pm-demand",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "reduction-of-risk",
+    "difficulty": 4,
+    "specialty": "critical-care",
+    "tags": [
+      "pacemaker"
+    ],
+    "stem": "A ventricular demand pacemaker is set to pace when the heart's own rate falls below the set rate. Which monitor pattern shows it is working that way?",
+    "rationale": "Demand pacing fires only when an intrinsic beat does not arrive in time. A spike before every beat, including beats the heart already started, is not demand behavior. A rate that stays under the set rate with no spikes means the device is not pacing when it should.",
+    "sources": [
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      },
+      {
+        "label": "NCSBN public examination outline (2026)",
+        "url": "https://www.nclex.com/test-plans"
+      }
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "A spike appears just before a QRS only when the client's own beat does not come in time.",
+        "rationale": "That is demand pacing: it waits, then fires if needed."
+      },
+      {
+        "id": "b",
+        "text": "A spike appears before every QRS, including beats that already started on their own.",
+        "rationale": "Pacing over intrinsic beats is not a ventricular demand pattern."
+      },
+      {
+        "id": "c",
+        "text": "The rate stays slower than the set rate and no spikes appear.",
+        "rationale": "If the rate is below the set rate, a working demand pacemaker should fire."
+      },
+      {
+        "id": "d",
+        "text": "Spikes march through without any relation to the QRS.",
+        "rationale": "Spikes that never capture are a problem, not proof the mode is working."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b5-pm-rate",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "reduction-of-risk",
+    "difficulty": 3,
+    "specialty": "med-surg",
+    "tags": [
+      "pacemaker"
+    ],
+    "stem": "Before discharge after a pacemaker, which pulse teaching is sound?",
+    "rationale": "The client checks a pulse and reports a rate that stays below the rate the device was set to. Household microwaves are not a routine ban. Strong magnets are a different issue and follow the card.",
+    "sources": [
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      },
+      {
+        "label": "NCSBN public examination outline (2026)",
+        "url": "https://www.nclex.com/test-plans"
+      }
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "A pulse that stays below the set rate is a reason to call. Ordinary microwave use is not forbidden unless the card says so.",
+        "rationale": "Failure to pace shows up as a rate below the setting. Microwave rules are device-specific."
+      },
+      {
+        "id": "b",
+        "text": "Any pulse under 100 means the pacemaker failed.",
+        "rationale": "The set rate is often near a resting rate, not 100. A rate above the set rate can be the client's own rhythm."
+      },
+      {
+        "id": "c",
+        "text": "Throw away every microwave in the house.",
+        "rationale": "That blanket rule is not current teaching for a household microwave."
+      },
+      {
+        "id": "d",
+        "text": "Stop checking the pulse once the incision looks dry.",
+        "rationale": "The pulse check is how the client notices a failure to pace. Wound checks are separate."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b5-postcath",
+    "type": "ordered-response",
+    "category": "physiological",
+    "subcategory": "reduction-of-risk",
+    "difficulty": 4,
+    "specialty": "critical-care",
+    "tags": [
+      "cath"
+    ],
+    "stem": "A client just returned from a cardiac catheterization through the femoral artery. Place the checks in the order the nurse uses.",
+    "rationale": "After an arterial puncture, the nurse looks at the site and the limb, keeps the limb still as ordered, and calls at once for an expanding hematoma or new chest pain. Charting does not come before those checks.",
+    "sources": [
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      },
+      {
+        "label": "NCSBN public examination outline (2026)",
+        "url": "https://www.nclex.com/test-plans"
+      }
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Look at the puncture site for bleeding or a growing swelling.",
+        "rationale": "The artery can bleed into the tissue. The site is inspected on arrival and often."
+      },
+      {
+        "id": "b",
+        "text": "Feel the pulse farther down that leg and compare color and warmth.",
+        "rationale": "A lost distal pulse can mean the artery is blocked or compressed."
+      },
+      {
+        "id": "c",
+        "text": "Keep the limb still for as long as the order says.",
+        "rationale": "Movement too soon can open the puncture. The time comes from the order, not a memorized hour."
+      },
+      {
+        "id": "d",
+        "text": "Call the provider now if the swelling grows, the pulse fades, or the client has new chest pain.",
+        "rationale": "Those findings are not watched until the next routine round."
+      }
+    ],
+    "correct": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ]
+  },
+  {
+    "id": "b5-cath-pain",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "reduction-of-risk",
+    "difficulty": 3,
+    "specialty": "critical-care",
+    "tags": [
+      "cath"
+    ],
+    "stem": "During a cardiac catheterization the client says the chest hurts. What should the nurse do?",
+    "rationale": "Chest pain during a catheterization can mean the artery is irritated, in spasm, or closing. It is reported immediately. It is not brushed off as table discomfort.",
+    "sources": [
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      },
+      {
+        "label": "NCSBN public examination outline (2026)",
+        "url": "https://www.nclex.com/test-plans"
+      }
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Tell the operator at once and stay with the client.",
+        "rationale": "New chest pain in the lab is a procedure emergency until it is explained."
+      },
+      {
+        "id": "b",
+        "text": "Wait until the pictures are finished so the team is not interrupted.",
+        "rationale": "Delay can miss a closing artery."
+      },
+      {
+        "id": "c",
+        "text": "Reassure the client that chest pain is required for a useful picture.",
+        "rationale": "Pain is not a normal goal of the test."
+      },
+      {
+        "id": "d",
+        "text": "Give the client a drink of water to distract them.",
+        "rationale": "The client is usually fasting and lying flat. A drink does not treat ischemia."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b5-cath-teach",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "reduction-of-risk",
+    "difficulty": 2,
+    "specialty": "med-surg",
+    "tags": [
+      "cath"
+    ],
+    "stem": "A client asks what a cardiac catheterization will feel like. Which description is accurate?",
+    "rationale": "Teaching covers a local anesthetic, a firm table, and tiredness afterward. The exact length of the test varies, so the nurse does not promise a number of hours.",
+    "sources": [
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      },
+      {
+        "label": "NCSBN public examination outline (2026)",
+        "url": "https://www.nclex.com/test-plans"
+      }
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "The skin is numbed, the table is firm, and many people feel tired afterward. Speak up for chest pain.",
+        "rationale": "That matches what clients are usually told, plus the pain warning."
+      },
+      {
+        "id": "b",
+        "text": "You will be under general anesthesia for the whole test, so you cannot speak.",
+        "rationale": "Most diagnostic catheterizations use local anesthetic and moderate sedation, not a general anesthetic that prevents speech."
+      },
+      {
+        "id": "c",
+        "text": "The test always lasts exactly one hour.",
+        "rationale": "Length varies. A fixed hour is not a promise."
+      },
+      {
+        "id": "d",
+        "text": "Chest pressure during the test should be ignored until you are back in the room.",
+        "rationale": "Chest pain is reported in the room where it happens."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b5-cabg-mxr",
+    "type": "matrix-mr",
+    "category": "physiological",
+    "subcategory": "basic-care",
+    "difficulty": 4,
+    "specialty": "critical-care",
+    "tags": [
+      "cabg"
+    ],
+    "stem": "For each early action after open-heart surgery through the breastbone, select every description that fits. More than one may apply.",
+    "rationale": "Early after a sternotomy the client splints the incision to cough, gets pain medicine before walking, and does not park a pillow under the knees or lift heavy objects. The written lifting limit is followed because sources do not share one pound number.",
+    "sources": [
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      },
+      {
+        "label": "NCSBN public examination outline (2026)",
+        "url": "https://www.nclex.com/test-plans"
+      }
+    ],
+    "columns": [
+      {
+        "id": "do",
+        "text": "Do this"
+      },
+      {
+        "id": "avoid",
+        "text": "Avoid this"
+      },
+      {
+        "id": "later",
+        "text": "Only after the surgeon writes a heavier activity order"
+      }
+    ],
+    "rows": [
+      {
+        "id": "cough",
+        "text": "Hug a pillow to the incision when coughing",
+        "rationale": "Splinting makes the cough hurt less and supports the incision. It is encouraged."
+      },
+      {
+        "id": "walk",
+        "text": "Give the ordered pain medicine before the first walk",
+        "rationale": "Pain control comes before the walk so the client can breathe and move."
+      },
+      {
+        "id": "knees",
+        "text": "Keep a pillow under the knees for the whole day",
+        "rationale": "A pillow under the knees slows venous return after heart surgery and is avoided."
+      },
+      {
+        "id": "box",
+        "text": "Lift a heavy box from the floor with both arms",
+        "rationale": "Heavy lifting waits for the surgeon's order. The nurse does not invent the pound limit."
+      }
+    ],
+    "correct": {
+      "cough": [
+        "do"
+      ],
+      "walk": [
+        "do"
+      ],
+      "knees": [
+        "avoid"
+      ],
+      "box": [
+        "avoid",
+        "later"
+      ]
+    }
+  },
+  {
+    "id": "b5-sternum",
+    "type": "multiple-choice",
+    "category": "safe-effective-care",
+    "subcategory": "safety-infection",
+    "difficulty": 3,
+    "specialty": "med-surg",
+    "tags": [
+      "cabg",
+      "wound"
+    ],
+    "stem": "On the second day after a sternotomy, the incision is slightly puffy, closed, and without redness or drainage. The client has no fever. What should the nurse conclude?",
+    "rationale": "Mild early swelling without redness, drainage, or fever can be expected. Spreading redness, drainage, or fever is a different finding and is reported.",
+    "sources": [
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      },
+      {
+        "label": "NCSBN public examination outline (2026)",
+        "url": "https://www.nclex.com/test-plans"
+      }
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Mild puffiness without redness or drainage can be expected this early. Keep watching.",
+        "rationale": "Early swelling alone is not an infection. The watch continues."
+      },
+      {
+        "id": "b",
+        "text": "Any puffiness means the wound is infected and antibiotics start now.",
+        "rationale": "Infection adds redness, drainage, separation, or fever. Puffiness alone does not start antibiotics."
+      },
+      {
+        "id": "c",
+        "text": "Open the incision at the bedside to let the swelling out.",
+        "rationale": "The nurse does not open a sternotomy."
+      },
+      {
+        "id": "d",
+        "text": "Ignore a later fever because puffiness was already accepted.",
+        "rationale": "A new fever is reassessed. Earlier mild swelling does not cancel it."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b5-stockings",
+    "type": "multiple-choice",
+    "category": "safe-effective-care",
+    "subcategory": "safety-infection",
+    "difficulty": 2,
+    "specialty": "med-surg",
+    "tags": [
+      "stockings"
+    ],
+    "stem": "A client has antiembolism stockings ordered after heart surgery. Which action is correct?",
+    "rationale": "Stockings go on before the client gets up, lie smooth, and have seams straight. Bunching creates a tourniquet. They do not replace walking.",
+    "sources": [
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      },
+      {
+        "label": "NCSBN public examination outline (2026)",
+        "url": "https://www.nclex.com/test-plans"
+      }
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Put them on before the client gets out of bed, smooth out wrinkles, and keep seams from twisting.",
+        "rationale": "That is how the stockings work without cutting off flow."
+      },
+      {
+        "id": "b",
+        "text": "Roll the tops down so they stay up better.",
+        "rationale": "A rolled top acts like a band and can impede venous return."
+      },
+      {
+        "id": "c",
+        "text": "Leave them off all day if the client prefers bare legs, then put them on at bedtime.",
+        "rationale": "They are for when the client is up. Waiting until bedtime misses the point."
+      },
+      {
+        "id": "d",
+        "text": "Use them instead of any walking.",
+        "rationale": "Walking is still part of preventing clots unless it is contraindicated."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b5-rhythm-st",
+    "type": "rhythm-strip",
+    "category": "physiological",
+    "subcategory": "reduction-of-risk",
+    "difficulty": 3,
+    "specialty": "med-surg",
+    "tags": [
+      "ecg"
+    ],
+    "stem": "The drawing is a study sketch, not a real tracing. The client has a fever and says the heart feels fast. The blood pressure is unchanged. Which reading fits the sketch?",
+    "rationale": "A regular fast sinus rhythm with a wave before each narrow complex, in a client with a fever, is sinus tachycardia. The cause is treated. The sketch is not shocked.",
+    "sources": [
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      },
+      {
+        "label": "NCSBN public examination outline (2026)",
+        "url": "https://www.nclex.com/test-plans"
+      }
+    ],
+    "mode": "multiple-choice",
+    "rhythm": {
+      "pattern": "sinus-tachycardia"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "Sinus tachycardia. Treat the fever and keep watching.",
+        "rationale": "The pattern is regular and fast with a P wave before each QRS. Fever is a common cause."
+      },
+      {
+        "id": "b",
+        "text": "Ventricular fibrillation. Defibrillate.",
+        "rationale": "Fibrillation is chaotic and the client would not have a pulse or a normal pressure."
+      },
+      {
+        "id": "c",
+        "text": "A demand pacemaker that is failing to capture.",
+        "rationale": "The sketch is a fast sinus rhythm, not pacing spikes without capture."
+      },
+      {
+        "id": "d",
+        "text": "A heart rate of 40 that needs atropine.",
+        "rationale": "The sketch used here is a fast rate, not a slow one."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b5-rhythm-af",
+    "type": "rhythm-strip",
+    "category": "physiological",
+    "subcategory": "reduction-of-risk",
+    "difficulty": 4,
+    "specialty": "critical-care",
+    "tags": [
+      "ecg",
+      "afib"
+    ],
+    "stem": "The drawing is a study sketch, not a real tracing. The client is dizzy and the blood pressure is 86/50. Which action fits this rhythm and this client?",
+    "rationale": "An irregular rhythm without organized P waves, plus dizziness and a low pressure, is unstable atrial fibrillation until proven otherwise. The nurse stays, supports pressure as ordered, and calls. A comfortable client with a stable pressure is a different plan.",
+    "sources": [
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      },
+      {
+        "label": "NCSBN public examination outline (2026)",
+        "url": "https://www.nclex.com/test-plans"
+      }
+    ],
+    "mode": "multiple-choice",
+    "rhythm": {
+      "pattern": "atrial-fibrillation"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "Stay with the client, support blood pressure as ordered, and notify the provider now.",
+        "rationale": "Dizziness and hypotension with this rhythm are not a routine finding to chart later."
+      },
+      {
+        "id": "b",
+        "text": "Because the saturation is not stated, start oxygen at a high flow and leave the room.",
+        "rationale": "Oxygen is not automatic, and an unstable client is not left."
+      },
+      {
+        "id": "c",
+        "text": "Have the client walk the hall to slow the rate.",
+        "rationale": "A dizzy hypotensive client does not walk."
+      },
+      {
+        "id": "d",
+        "text": "Massage the neck to stimulate the vagus nerve.",
+        "rationale": "Carotid sinus massage is not a bedside trick here. It can dislodge plaque and is not the action."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b5-rhythm-mx",
+    "type": "matrix-mc",
+    "category": "physiological",
+    "subcategory": "reduction-of-risk",
+    "difficulty": 4,
+    "specialty": "med-surg",
+    "tags": [
+      "ecg"
+    ],
+    "stem": "Match each description to the rhythm name. Rates use the usual adult resting ranges.",
+    "rationale": "Sinus rhythm has a P wave before every QRS. A rate of 60 to 100 that varies slightly with breathing is sinus arrhythmia. A rate above 100 with the same sinus pattern is sinus tachycardia. Atrial fibrillation has no organized P waves and is irregular.",
+    "sources": [
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      },
+      {
+        "label": "NCSBN public examination outline (2026)",
+        "url": "https://www.nclex.com/test-plans"
+      }
+    ],
+    "columns": [
+      {
+        "id": "arr",
+        "text": "Sinus arrhythmia"
+      },
+      {
+        "id": "st",
+        "text": "Sinus tachycardia"
+      },
+      {
+        "id": "af",
+        "text": "Atrial fibrillation"
+      }
+    ],
+    "rows": [
+      {
+        "id": "breath",
+        "text": "P wave before every QRS, rate 60 to 100, slight speed-up and slow-down with breathing, client feels well",
+        "rationale": "That variation with breathing is sinus arrhythmia. A well client is monitored, not shocked."
+      },
+      {
+        "id": "fever",
+        "text": "P wave before every QRS, regular, rate above 100, client has a fever",
+        "rationale": "A fast sinus rhythm is sinus tachycardia. The fever is treated."
+      },
+      {
+        "id": "irreg",
+        "text": "No organized P waves, irregularly irregular rhythm",
+        "rationale": "No organized P waves and an irregular rhythm describe atrial fibrillation."
+      }
+    ],
+    "correct": {
+      "breath": "arr",
+      "fever": "st",
+      "irreg": "af"
+    }
+  },
+  {
+    "id": "b5-angina-now",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "physiological-adaptation",
+    "difficulty": 5,
+    "specialty": "med-surg",
+    "tags": [
+      "angina"
+    ],
+    "stem": "A client with known angina has chest pressure while walking back from the bathroom. The oxygen saturation is 97% on room air. What should the nurse do first?",
+    "rationale": "The client stops, sits, and uses nitroglycerin if it is ordered and available. Oxygen is not started for a normal saturation. If the pain continues or the client becomes unstable, help is called.",
+    "sources": [
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      },
+      {
+        "label": "NCSBN public examination outline (2026)",
+        "url": "https://www.nclex.com/test-plans"
+      }
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Have the client sit, and give ordered nitroglycerin if the client has it. Do not start oxygen while the saturation stays normal.",
+        "rationale": "Rest and nitroglycerin treat typical angina. Oxygen is for low saturation or distress, not a normal reading."
+      },
+      {
+        "id": "b",
+        "text": "Start high-flow oxygen first because every chest pressure needs it.",
+        "rationale": "Routine oxygen with a normal saturation is no longer the default."
+      },
+      {
+        "id": "c",
+        "text": "Tell the client to keep walking so the heart gets used to the pain.",
+        "rationale": "Activity continues only after the pain has eased. Pushing through pain is not the plan."
+      },
+      {
+        "id": "d",
+        "text": "Wait an hour before doing anything, to see if it was heartburn.",
+        "rationale": "Angina is treated when it starts. An hour of waiting is not first aid."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b5-mi-angina",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "physiological-adaptation",
+    "difficulty": 3,
+    "specialty": "med-surg",
+    "tags": [
+      "mi",
+      "angina"
+    ],
+    "stem": "Which chest-pain pattern fits a myocardial infarction more than typical angina?",
+    "rationale": "Typical angina eases with rest and nitroglycerin. Pain that continues anyway is treated as possible infarction until it is ruled out. The nurse does not send that client back to the hallway.",
+    "sources": [
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      },
+      {
+        "label": "NCSBN public examination outline (2026)",
+        "url": "https://www.nclex.com/test-plans"
+      }
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Pressure that continues after rest and the ordered nitroglycerin.",
+        "rationale": "Failure to ease with rest and nitroglycerin is the warning that this may be infarction."
+      },
+      {
+        "id": "b",
+        "text": "Pressure that starts with a hill, lasts two minutes, and leaves after sitting.",
+        "rationale": "A brief pain that leaves with rest fits angina more than infarction."
+      },
+      {
+        "id": "c",
+        "text": "A sharp pain only when taking a deep breath, with a normal electrocardiogram and no risk story.",
+        "rationale": "Pain that is only pleuritic points away from a typical cardiac pain. It is still assessed, but it is not the infarction pattern in this question."
+      },
+      {
+        "id": "d",
+        "text": "Pain that the client can fully ignore while jogging.",
+        "rationale": "Exertional pain that is ignored is not proof of safety, but the pattern that defines infarction here is pain that does not ease."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b5-angina-mx",
+    "type": "matrix-mc",
+    "category": "physiological",
+    "subcategory": "physiological-adaptation",
+    "difficulty": 5,
+    "specialty": "med-surg",
+    "tags": [
+      "angina"
+    ],
+    "stem": "For each angina pattern, choose the description that fits.",
+    "rationale": "Stable angina has a familiar exertional trigger and eases with rest or nitroglycerin. Unstable angina is new, worse, or present at rest. Variant angina is often from spasm and is treated with calcium-channel blockers rather than as simple exertional pain.",
+    "sources": [
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      },
+      {
+        "label": "NCSBN public examination outline (2026)",
+        "url": "https://www.nclex.com/test-plans"
+      }
+    ],
+    "columns": [
+      {
+        "id": "stable",
+        "text": "Familiar exertional pain that eases with rest or nitroglycerin"
+      },
+      {
+        "id": "unstable",
+        "text": "New, worsening, or rest pain that needs urgent care"
+      },
+      {
+        "id": "variant",
+        "text": "Often from coronary spasm; calcium-channel blockers are typical"
+      }
+    ],
+    "rows": [
+      {
+        "id": "hill",
+        "text": "The same chest pressure on the same hill, gone after sitting and one nitroglycerin tablet",
+        "rationale": "A predictable trigger that eases is stable angina."
+      },
+      {
+        "id": "rest",
+        "text": "New pain at rest that woke the client, worse than any pain last month",
+        "rationale": "New or rest pain is unstable and is not sent home to wait."
+      },
+      {
+        "id": "night",
+        "text": "Pain at rest with transient ST elevation that returns to baseline, and the plan names a calcium-channel blocker",
+        "rationale": "That picture fits variant angina from spasm more than a fixed exertional plaque."
+      }
+    ],
+    "correct": {
+      "hill": "stable",
+      "rest": "unstable",
+      "night": "variant"
+    }
+  },
+  {
+    "id": "b5-ulcer-mxr",
+    "type": "matrix-mr",
+    "category": "physiological",
+    "subcategory": "physiological-adaptation",
+    "difficulty": 4,
+    "specialty": "med-surg",
+    "tags": [
+      "pad",
+      "venous"
+    ],
+    "stem": "For each leg problem, select every action that fits. More than one may apply.",
+    "rationale": "Arterial disease wants the limb down enough for blood to reach it, daily walking as ordered, and no heating pad. Venous disease wants the legs raised and skin protection. The two plans are not swapped.",
+    "sources": [
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      },
+      {
+        "label": "NCSBN public examination outline (2026)",
+        "url": "https://www.nclex.com/test-plans"
+      }
+    ],
+    "columns": [
+      {
+        "id": "down",
+        "text": "Do not raise this limb above the heart for long periods"
+      },
+      {
+        "id": "up",
+        "text": "Raise the legs above the heart when resting"
+      },
+      {
+        "id": "walk",
+        "text": "Walk daily if the order and the pain allow it"
+      },
+      {
+        "id": "heat",
+        "text": "Put a heating pad on the foot"
+      }
+    ],
+    "rows": [
+      {
+        "id": "art",
+        "text": "Pale cool foot, weak pulse, ulcer on a toe",
+        "rationale": "Arterial ulcers need blood to reach the foot. Elevation for long periods and heating pads are avoided. Walking is usually part of the plan."
+      },
+      {
+        "id": "ven",
+        "text": "Brown staining at the ankle, edema, and a shallow ulcer",
+        "rationale": "Venous disease is helped by elevation. A heating pad is not the treatment."
+      }
+    ],
+    "correct": {
+      "art": [
+        "down",
+        "walk"
+      ],
+      "ven": [
+        "up"
+      ]
+    }
+  },
+  {
+    "id": "b5-dvt-sata",
+    "type": "sata",
+    "category": "physiological",
+    "subcategory": "physiological-adaptation",
+    "difficulty": 5,
+    "specialty": "med-surg",
+    "tags": [
+      "dvt"
+    ],
+    "stem": "A client with a new calf deep-vein thrombosis has just started anticoagulation. Which plan fits current practice? Select all that apply.",
+    "rationale": "The leg is raised rather than left hanging, warmth is preferred to ice, and walking often starts once anticoagulation has begun if the order allows it. Prolonged bed rest is not automatic. Warfarin teaching is a steady vitamin K intake, not a ban on every green vegetable. Sudden chest pain or shortness of breath is treated as possible pulmonary embolism.",
+    "sources": [
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      },
+      {
+        "label": "NCSBN public examination outline (2026)",
+        "url": "https://www.nclex.com/test-plans"
+      }
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Raise the leg. Do not leave it hanging down.",
+        "rationale": "Elevation reduces swelling. A dependent leg makes swelling worse."
+      },
+      {
+        "id": "b",
+        "text": "Use warmth as ordered, not cold packs on the calf.",
+        "rationale": "Warmth is the usual comfort measure. Ice is not the plan."
+      },
+      {
+        "id": "c",
+        "text": "Walk when the order says walking is allowed. Do not assume a week of strict bed rest.",
+        "rationale": "Early walking is common once treatment has started. A fixed week in bed is outdated."
+      },
+      {
+        "id": "d",
+        "text": "Teach a client on warfarin to keep vitamin K foods steady, not to drop them all.",
+        "rationale": "A steady intake keeps the INR more predictable. A total ban is not the teaching."
+      },
+      {
+        "id": "e",
+        "text": "Massage the calf to break up the clot.",
+        "rationale": "Massage can move the clot. It is never the plan."
+      }
+    ],
+    "correct": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ]
+  },
+  {
+    "id": "b5-hf-mxr",
+    "type": "matrix-mr",
+    "category": "physiological",
+    "subcategory": "physiological-adaptation",
+    "difficulty": 4,
+    "specialty": "med-surg",
+    "tags": [
+      "heart-failure"
+    ],
+    "stem": "A client with heart failure calls with a change. For each change, select every response that fits.",
+    "rationale": "Infection, a new rhythm, anemia, and a salty binge can tip heart failure. A sudden weight gain with breathlessness is reported, and the prescribed diuretic is not stopped. A tolerated short walk is not itself a reason to add salt or extra fluid.",
+    "sources": [
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      },
+      {
+        "label": "NCSBN public examination outline (2026)",
+        "url": "https://www.nclex.com/test-plans"
+      }
+    ],
+    "columns": [
+      {
+        "id": "report",
+        "text": "Report this to the provider today"
+      },
+      {
+        "id": "keep",
+        "text": "Keep taking the prescribed diuretic"
+      },
+      {
+        "id": "fluid",
+        "text": "Drink a large extra amount of fluid"
+      },
+      {
+        "id": "salt",
+        "text": "Add salt so the pressure rises"
+      }
+    ],
+    "rows": [
+      {
+        "id": "gain",
+        "text": "Gained the amount of weight the plan calls urgent, and is newly short of breath",
+        "rationale": "That pair is a heart-failure flare. The provider is told and the diuretic continues unless the provider says otherwise."
+      },
+      {
+        "id": "walk",
+        "text": "Took a short planned walk, weight unchanged, breathing the same as yesterday",
+        "rationale": "A tolerated walk is part of many plans. It is not treated with salt or a fluid load."
+      }
+    ],
+    "correct": {
+      "gain": [
+        "report",
+        "keep"
+      ],
+      "walk": [
+        "keep"
+      ]
+    }
+  },
+  {
+    "id": "b5-edema-bow",
+    "type": "bowtie",
+    "category": "physiological",
+    "subcategory": "physiological-adaptation",
+    "difficulty": 5,
+    "specialty": "critical-care",
+    "tags": [
+      "pulmonary-edema"
+    ],
+    "stem": "A client with heart failure is suddenly gasping, coughing up pink froth, and frightened. The oxygen saturation is 86% on room air. Complete the bowtie.",
+    "rationale": "Pink froth, hypoxia, and panic are acute pulmonary edema. The client sits up, receives oxygen, and the provider is called. A fluid bolus and a flat position make the backup worse. Anxiety is real and is not dismissed, but the airway and breathing come first.",
+    "sources": [
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      },
+      {
+        "label": "NCSBN public examination outline (2026)",
+        "url": "https://www.nclex.com/test-plans"
+      }
+    ],
+    "actions": [
+      {
+        "id": "a1",
+        "text": "Sit the client upright and stay there.",
+        "rationale": "Upright posture lets more air move and pools some blood in the legs."
+      },
+      {
+        "id": "a2",
+        "text": "Apply oxygen and notify the provider now.",
+        "rationale": "The saturation is low and the picture is acute. Oxygen and a call both happen."
+      },
+      {
+        "id": "a3",
+        "text": "Lay the client flat and open the intravenous fluid wide.",
+        "rationale": "Flat position and a fluid load worsen pulmonary edema."
+      },
+      {
+        "id": "a4",
+        "text": "Tell the client the fear is silly and walk away.",
+        "rationale": "The fear is part of air hunger. Leaving is unsafe."
+      },
+      {
+        "id": "a5",
+        "text": "Wait to see if the froth stops before telling anyone.",
+        "rationale": "Pink froth is not watched from the hallway."
+      }
+    ],
+    "conditions": [
+      {
+        "id": "c1",
+        "text": "Acute pulmonary edema",
+        "rationale": "Frothy sputum, hypoxia, and a failing left heart fit fluid in the alveoli."
+      },
+      {
+        "id": "c2",
+        "text": "A calm need for a sleeping pill only",
+        "rationale": "A sleeping pill does not clear the lungs and can slow breathing."
+      },
+      {
+        "id": "c3",
+        "text": "Dehydration that needs a rapid fluid bolus",
+        "rationale": "The lungs are wet, not dry."
+      }
+    ],
+    "parameters": [
+      {
+        "id": "p1",
+        "text": "Oxygen saturation and work of breathing",
+        "rationale": "These show whether air is moving better after treatment."
+      },
+      {
+        "id": "p2",
+        "text": "Blood pressure and level of consciousness",
+        "rationale": "A falling pressure or new confusion means the plan is not enough."
+      },
+      {
+        "id": "p3",
+        "text": "The television volume",
+        "rationale": "Volume is not a clinical measure."
+      },
+      {
+        "id": "p4",
+        "text": "How many visitors are in the hall",
+        "rationale": "Crowd size is not the outcome measure."
+      }
+    ],
+    "correct": {
+      "actions": [
+        "a1",
+        "a2"
+      ],
+      "condition": "c1",
+      "parameters": [
+        "p1",
+        "p2"
+      ]
+    }
+  },
+  {
+    "id": "b5-graft",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "physiological-adaptation",
+    "difficulty": 4,
+    "specialty": "med-surg",
+    "tags": [
+      "graft"
+    ],
+    "stem": "After an arterial bypass to the leg, the foot is warm, pink, and slightly swollen, and the pedal pulse matches the pulse felt in the procedure room. What does this most likely mean?",
+    "rationale": "A warmer, pinker foot with a pulse that is still there is the expected result of restored flow. A newly cold, pale, painful foot or a lost pulse is the finding that is reported at once.",
+    "sources": [
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      },
+      {
+        "label": "NCSBN public examination outline (2026)",
+        "url": "https://www.nclex.com/test-plans"
+      }
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Flow through the graft is reaching the foot. Keep checking the pulse and the site.",
+        "rationale": "Warmth, color, and a stable pulse are the signs of a working graft. Slight swelling can come with new flow."
+      },
+      {
+        "id": "b",
+        "text": "The graft has clotted because the foot is no longer pale.",
+        "rationale": "Clotting makes the foot cold, pale, and pulseless, not warm and pink."
+      },
+      {
+        "id": "c",
+        "text": "Swelling of any amount means the client must not walk for a month.",
+        "rationale": "A month of no walking is not the conclusion from slight swelling with a good pulse."
+      },
+      {
+        "id": "d",
+        "text": "Stop all pulse checks because one warm foot ends the watch.",
+        "rationale": "Pulses are still compared. A later loss is an emergency."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b5-tap",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "physiological-adaptation",
+    "difficulty": 4,
+    "specialty": "critical-care",
+    "tags": [
+      "tamponade"
+    ],
+    "stem": "A client with tamponade just had fluid removed from the pericardial sac. Which finding shows the procedure helped?",
+    "rationale": "Removing the fluid lets the heart fill again, so blood pressure rises and the signs of tamponade ease. A lower pressure and more distant heart sounds would mean the problem remains.",
+    "sources": [
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      },
+      {
+        "label": "NCSBN public examination outline (2026)",
+        "url": "https://www.nclex.com/test-plans"
+      }
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Blood pressure rises and the client is less short of breath.",
+        "rationale": "Filling and output improve when the pressure around the heart is relieved."
+      },
+      {
+        "id": "b",
+        "text": "Blood pressure falls further and neck veins stand out more.",
+        "rationale": "That is ongoing tamponade, not relief."
+      },
+      {
+        "id": "c",
+        "text": "Heart sounds become harder to hear than before the procedure.",
+        "rationale": "Muffled sounds are a tamponade finding, not a sign of success."
+      },
+      {
+        "id": "d",
+        "text": "The procedure worked only if the client can jog that afternoon.",
+        "rationale": "Success is hemodynamic. A jog is not the test."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b5-metformin",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "reduction-of-risk",
+    "difficulty": 5,
+    "specialty": "med-surg",
+    "tags": [
+      "metformin",
+      "contrast"
+    ],
+    "stem": "A client who takes metformin is scheduled for a contrast procedure. Which plan is sound?",
+    "rationale": "Whether to hold metformin depends on kidney function and the prescriber's plan for that procedure. A single rule of holding it a day before and two days after for every person is not used.",
+    "sources": [
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      },
+      {
+        "label": "NCSBN public examination outline (2026)",
+        "url": "https://www.nclex.com/test-plans"
+      }
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Follow the order based on kidney function. Do not apply one hold window to every client.",
+        "rationale": "Current labeling ties the decision to the kidneys and the procedure, not a universal clock."
+      },
+      {
+        "id": "b",
+        "text": "Hold it for 24 hours before and 48 hours after in every adult, regardless of kidney function.",
+        "rationale": "That blanket window is the outdated rule."
+      },
+      {
+        "id": "c",
+        "text": "Double the metformin dose the morning of the scan so the glucose stays low.",
+        "rationale": "A double dose is not preparation for contrast."
+      },
+      {
+        "id": "d",
+        "text": "Contrast and kidney history do not matter for this drug.",
+        "rationale": "The kidneys clear the drug, and contrast is a kidney stress. The history matters."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b5-raynaud-mxr",
+    "type": "matrix-mr",
+    "category": "health-promotion",
+    "subcategory": "health-promotion",
+    "difficulty": 3,
+    "specialty": "med-surg",
+    "tags": [
+      "raynaud"
+    ],
+    "stem": "A client with Raynaud phenomenon is learning finger protection. For each instruction, select every judgment that fits.",
+    "rationale": "Cold and nicotine trigger the spasm. Gloves and stopping smoking are taught. A high heating pad on numb fingers can burn. A sore or a color change that does not recover is reported. The attack starts pale or blue, not warm and red.",
+    "sources": [
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      },
+      {
+        "label": "NCSBN public examination outline (2026)",
+        "url": "https://www.nclex.com/test-plans"
+      }
+    ],
+    "columns": [
+      {
+        "id": "teach",
+        "text": "Teach this"
+      },
+      {
+        "id": "report",
+        "text": "Have the client report this"
+      },
+      {
+        "id": "wrong",
+        "text": "This instruction is wrong"
+      }
+    ],
+    "rows": [
+      {
+        "id": "gloves",
+        "text": "Stop smoking and wear gloves in the cold",
+        "rationale": "Both nicotine and cold trigger attacks. Both actions are taught."
+      },
+      {
+        "id": "sore",
+        "text": "A fingertip sore or a pale finger that does not recover",
+        "rationale": "A lasting color change or a sore can mean tissue injury and is reported."
+      },
+      {
+        "id": "heat",
+        "text": "Put a heating pad on high on numb fingers",
+        "rationale": "Numb skin burns. High heat is the wrong instruction."
+      }
+    ],
+    "correct": {
+      "gloves": [
+        "teach"
+      ],
+      "sore": [
+        "teach",
+        "report"
+      ],
+      "heat": [
+        "wrong"
+      ]
+    }
+  },
+  {
+    "id": "b5-valsalva",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "physiological-adaptation",
+    "difficulty": 3,
+    "specialty": "med-surg",
+    "tags": [
+      "mi",
+      "vagal"
+    ],
+    "stem": "A client strains hard on the bedpan two days after a myocardial infarction, then feels lightheaded and the heart rate slows. What happened?",
+    "rationale": "Bearing down stimulates the vagus nerve and can slow the heart. After an infarction the nurse helps the client avoid hard straining, with the bowel plan and positioning already ordered. The slow rate is assessed, not ignored.",
+    "sources": [
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      },
+      {
+        "label": "NCSBN public examination outline (2026)",
+        "url": "https://www.nclex.com/test-plans"
+      }
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Straining raised vagal tone and slowed the heart. Assess the client and help prevent another hard strain.",
+        "rationale": "The Valsalva maneuver can drop the rate. The client is checked and the cause of straining is addressed."
+      },
+      {
+        "id": "b",
+        "text": "Straining always speeds the heart, so a slow rate means the monitor is wrong without looking.",
+        "rationale": "Vagal straining slows the rate. The client is still looked at."
+      },
+      {
+        "id": "c",
+        "text": "A slow rate after straining is treated by having the client strain harder.",
+        "rationale": "More straining can slow the rate further."
+      },
+      {
+        "id": "d",
+        "text": "This response means the infarction has fully healed.",
+        "rationale": "A vagal slowdown is not proof of healing."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b5-cardiovert",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "reduction-of-risk",
+    "difficulty": 5,
+    "specialty": "critical-care",
+    "tags": [
+      "cardioversion"
+    ],
+    "stem": "A client is being prepared for a synchronized cardioversion of a fast rhythm, and is still awake with a pulse. Which preparation is correct?",
+    "rationale": "Synchronized mode must be on so the shock avoids the vulnerable part of the cycle. Oxygen is moved away from the pads at the moment of the shock because of fire risk. The starting energy depends on the device and the rhythm, so no single joule number is taught. Holding digoxin for a fixed number of hours is not a universal rule.",
+    "sources": [
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      },
+      {
+        "label": "NCSBN public examination outline (2026)",
+        "url": "https://www.nclex.com/test-plans"
+      }
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Confirm sync is on, move oxygen away from the chest for the shock, and follow the order about any medicines. Do not memorize one energy number.",
+        "rationale": "Sync, fire safety, and an individualized energy are the preparation. A fixed joule or a fixed digoxin hold is not."
+      },
+      {
+        "id": "b",
+        "text": "Turn sync off so the shock lands at a random time.",
+        "rationale": "Sync off is defibrillation, not synchronized cardioversion of a perfusing rhythm."
+      },
+      {
+        "id": "c",
+        "text": "Leave a high-flow oxygen mask lying on the chest during the shock.",
+        "rationale": "Oxygen near a spark is a fire risk."
+      },
+      {
+        "id": "d",
+        "text": "Always hold digoxin for 48 hours, even if the prescriber did not order that.",
+        "rationale": "A 48-hour hold is not a universal rule. The prescriber decides."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b5-after-shock",
+    "type": "ordered-response",
+    "category": "physiological",
+    "subcategory": "physiological-adaptation",
+    "difficulty": 4,
+    "specialty": "critical-care",
+    "tags": [
+      "cardioversion"
+    ],
+    "stem": "A synchronized cardioversion just delivered its shock. The client is still being monitored. Place the nurse's next actions in order.",
+    "rationale": "After a shock, the airway and breathing are checked first, then the rhythm and the pulse, then the skin where the pads were. A stable-looking screen does not replace looking at the client.",
+    "sources": [
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      },
+      {
+        "label": "NCSBN public examination outline (2026)",
+        "url": "https://www.nclex.com/test-plans"
+      }
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Look at the chest rise and listen for breathing.",
+        "rationale": "Airway and breathing are the first check after a shock and sedation."
+      },
+      {
+        "id": "b",
+        "text": "Feel a pulse and look at the monitor.",
+        "rationale": "The rhythm and a pulse tell whether the shock worked and whether output returned."
+      },
+      {
+        "id": "c",
+        "text": "Check the blood pressure.",
+        "rationale": "Pressure shows whether the new rhythm is perfusing."
+      },
+      {
+        "id": "d",
+        "text": "Look at the pad sites for burns, then document.",
+        "rationale": "Skin is checked after the client is breathing and has a pulse. Paperwork is last."
+      }
+    ],
+    "correct": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ]
+  },
+  {
+    "id": "b5-valves",
+    "type": "matrix-mc",
+    "category": "physiological",
+    "subcategory": "physiological-adaptation",
+    "difficulty": 4,
+    "specialty": "med-surg",
+    "tags": [
+      "valve"
+    ],
+    "stem": "For each valve problem, choose the description that fits.",
+    "rationale": "Mitral stenosis is a tight valve between the left atrium and the left ventricle. Aortic regurgitation lets blood leak back into the left ventricle after it has been ejected. Neither description is a hole between the ventricles.",
+    "sources": [
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      },
+      {
+        "label": "NCSBN public examination outline (2026)",
+        "url": "https://www.nclex.com/test-plans"
+      }
+    ],
+    "columns": [
+      {
+        "id": "ms",
+        "text": "Narrowed opening between left atrium and left ventricle"
+      },
+      {
+        "id": "ar",
+        "text": "Aortic valve does not close, so blood leaks back into the left ventricle"
+      },
+      {
+        "id": "vsd",
+        "text": "A hole between the two ventricles"
+      }
+    ],
+    "rows": [
+      {
+        "id": "mitral",
+        "text": "Mitral stenosis",
+        "rationale": "The mitral valve sits between the left atrium and the left ventricle. Stenosis means that opening is tight."
+      },
+      {
+        "id": "aortic",
+        "text": "Aortic regurgitation",
+        "rationale": "If the aortic valve fails to close, ejected blood returns to the left ventricle."
+      },
+      {
+        "id": "septal",
+        "text": "Ventricular septal defect",
+        "rationale": "This is a hole in the wall between the ventricles, not a valve that is tight or leaky."
+      }
+    ],
+    "correct": {
+      "mitral": "ms",
+      "aortic": "ar",
+      "septal": "vsd"
+    }
+  }
+]

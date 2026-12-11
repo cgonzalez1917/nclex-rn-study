@@ -1,0 +1,552 @@
+[
+  {
+    "id": "b5-x-dysreflex",
+    "type": "bowtie",
+    "category": "physiological",
+    "subcategory": "physiological-adaptation",
+    "difficulty": 5,
+    "specialty": "med-surg",
+    "tags": [
+      "spinal"
+    ],
+    "stem": "A client with a spinal cord injury above the chest suddenly has a pounding headache, a flushed face, and a blood pressure much higher than their usual reading. Complete the bowtie.",
+    "rationale": "This is autonomic dysreflexia until proven otherwise. The nurse sits the client up, looks for a trigger such as a full bladder or a tight band, and calls for help. Lying the client flat and ignoring the bladder make the pressure worse.",
+    "sources": [
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      },
+      {
+        "label": "NCSBN public examination outline (2026)",
+        "url": "https://www.nclex.com/test-plans"
+      }
+    ],
+    "actions": [
+      {
+        "id": "a1",
+        "text": "Sit the client up and loosen tight clothing.",
+        "rationale": "Upright posture and loose clothes lower the pressure while the cause is found."
+      },
+      {
+        "id": "a2",
+        "text": "Check the bladder and bowel for a full or blocked drainage, and notify the provider.",
+        "rationale": "A distended bladder is a classic trigger. The provider is told about the pressure."
+      },
+      {
+        "id": "a3",
+        "text": "Lay the client flat and raise the legs.",
+        "rationale": "Flat posture can raise the pressure further in this emergency."
+      },
+      {
+        "id": "a4",
+        "text": "Give a large fluid bolus as the first act.",
+        "rationale": "Fluid is not the first treatment of a sudden hypertensive crisis from dysreflexia."
+      },
+      {
+        "id": "a5",
+        "text": "Tell the client a headache is expected and leave.",
+        "rationale": "This headache with a high pressure is an emergency."
+      }
+    ],
+    "conditions": [
+      {
+        "id": "c1",
+        "text": "Autonomic dysreflexia",
+        "rationale": "A high cord injury plus a pounding headache and a sudden high pressure fit this emergency."
+      },
+      {
+        "id": "c2",
+        "text": "Ordinary hunger",
+        "rationale": "Hunger does not spike the blood pressure this way."
+      },
+      {
+        "id": "c3",
+        "text": "A need to lower the head of the bed",
+        "rationale": "The head is raised, not lowered."
+      }
+    ],
+    "parameters": [
+      {
+        "id": "p1",
+        "text": "Blood pressure and headache",
+        "rationale": "These should ease when the trigger is removed."
+      },
+      {
+        "id": "p2",
+        "text": "Bladder drainage and heart rate",
+        "rationale": "A full bladder is rechecked, and the rate is watched because it may slow."
+      },
+      {
+        "id": "p3",
+        "text": "The brand of the wheelchair",
+        "rationale": "The brand is not an outcome."
+      },
+      {
+        "id": "p4",
+        "text": "How many channels the television has",
+        "rationale": "Channels are unrelated."
+      }
+    ],
+    "correct": {
+      "actions": [
+        "a1",
+        "a2"
+      ],
+      "condition": "c1",
+      "parameters": [
+        "p1",
+        "p2"
+      ]
+    }
+  },
+  {
+    "id": "b5-x-icp",
+    "type": "matrix-mr",
+    "category": "physiological",
+    "subcategory": "physiological-adaptation",
+    "difficulty": 5,
+    "specialty": "critical-care",
+    "tags": [
+      "icp"
+    ],
+    "stem": "A client has a recent head injury. For each finding, select every judgment that fits.",
+    "rationale": "New unequal pupils, repeated vomiting, and a rising pressure with a slowing pulse are reported at once. A client who is speaking as usual and eating is not treated as a crisis. The nurse does not give a sedative to hide a neuro change.",
+    "sources": [
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      },
+      {
+        "label": "NCSBN public examination outline (2026)",
+        "url": "https://www.nclex.com/test-plans"
+      }
+    ],
+    "columns": [
+      {
+        "id": "now",
+        "text": "Report now"
+      },
+      {
+        "id": "nosed",
+        "text": "Do not give a sedative to hide this change"
+      },
+      {
+        "id": "watch",
+        "text": "Consistent with the client's usual exam"
+      }
+    ],
+    "rows": [
+      {
+        "id": "pupil",
+        "text": "One pupil is newly large and the client is harder to wake",
+        "rationale": "A new pupil change plus a lower level of consciousness is reported immediately. A sedative would hide the exam."
+      },
+      {
+        "id": "usual",
+        "text": "The client is chatting and eating, the same as an hour ago",
+        "rationale": "An unchanged, awake exam is not a new crisis."
+      }
+    ],
+    "correct": {
+      "pupil": [
+        "now",
+        "nosed"
+      ],
+      "usual": [
+        "watch"
+      ]
+    }
+  },
+  {
+    "id": "b5-x-compartment",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "physiological-adaptation",
+    "difficulty": 4,
+    "specialty": "med-surg",
+    "tags": [
+      "compartment"
+    ],
+    "stem": "A client in a cast has pain that is worse with stretching the muscle, a pale cool hand, and numbness. What should the nurse do?",
+    "rationale": "Pain out of proportion, pain on stretch, pallor, and numbness suggest compartment syndrome. The nurse calls immediately and does not wait for the next dose of pain medicine to 'cover' it. The limb is kept level, and the cast is not ignored.",
+    "sources": [
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      },
+      {
+        "label": "NCSBN public examination outline (2026)",
+        "url": "https://www.nclex.com/test-plans"
+      }
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Notify the provider now. Do not treat this as ordinary pain that can wait.",
+        "rationale": "Compartment syndrome threatens the limb. Stretch pain and a pale numb hand are the call."
+      },
+      {
+        "id": "b",
+        "text": "Raise the limb high above the heart and recheck tomorrow.",
+        "rationale": "Waiting until tomorrow can cost the limb. High elevation is not the fix."
+      },
+      {
+        "id": "c",
+        "text": "Apply ice and a tighter wrap.",
+        "rationale": "More compression is the wrong direction."
+      },
+      {
+        "id": "d",
+        "text": "Tell the client that numbness is required for healing.",
+        "rationale": "Numbness is a warning, not a goal."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b5-x-sickle",
+    "type": "sata",
+    "category": "physiological",
+    "subcategory": "physiological-adaptation",
+    "difficulty": 4,
+    "specialty": "med-surg",
+    "tags": [
+      "sickle"
+    ],
+    "stem": "A client with sickle cell disease is in a painful crisis. Which care fits? Select all that apply.",
+    "rationale": "Crisis care is fluids, pain relief, oxygen if the saturation is low, and warmth rather than ice. Infection is considered. High-flow oxygen is not automatic when the saturation is normal, and ice on the painful site is avoided.",
+    "sources": [
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      },
+      {
+        "label": "NCSBN public examination outline (2026)",
+        "url": "https://www.nclex.com/test-plans"
+      }
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Give fluids and the ordered pain relief.",
+        "rationale": "Dehydration and pain are treated. Pain is not withheld to 'see if it is real.'"
+      },
+      {
+        "id": "b",
+        "text": "Give oxygen if the saturation is low or the client is in distress. Do not use it as a reflex when the saturation is normal.",
+        "rationale": "Oxygen follows the saturation and the work of breathing."
+      },
+      {
+        "id": "c",
+        "text": "Keep the client warm. Do not pack the painful joints in ice.",
+        "rationale": "Cold can worsen sickling. Ice packs are avoided."
+      },
+      {
+        "id": "d",
+        "text": "Look for infection as a possible trigger.",
+        "rationale": "Infection often starts a crisis and is assessed."
+      },
+      {
+        "id": "e",
+        "text": "Withhold fluids so the blood stays thick.",
+        "rationale": "Thick blood is the problem. Fluids are given unless another order limits them."
+      }
+    ],
+    "correct": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ]
+  },
+  {
+    "id": "b5-x-thyroid",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "physiological-adaptation",
+    "difficulty": 4,
+    "specialty": "med-surg",
+    "tags": [
+      "thyroid"
+    ],
+    "stem": "A client with hyperthyroidism has a sudden high fever, a very fast heart rate, and agitation after surgery. What should the nurse suspect?",
+    "rationale": "Fever, a very fast rate, and agitation in this client can be thyroid storm. The nurse calls for help, supports cooling and the airway, and does not give a stimulant. It is not treated as simple anxiety.",
+    "sources": [
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      },
+      {
+        "label": "NCSBN public examination outline (2026)",
+        "url": "https://www.nclex.com/test-plans"
+      }
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Thyroid storm. Stay, support airway and cooling as ordered, and notify the provider now.",
+        "rationale": "Storm is a hypermetabolic emergency. The call is immediate."
+      },
+      {
+        "id": "b",
+        "text": "Ordinary nervousness. Offer a cup of coffee and recheck next shift.",
+        "rationale": "Coffee is a stimulant, and next shift is too late."
+      },
+      {
+        "id": "c",
+        "text": "Myxedema coma, so wrap the client in many blankets and give no further attention.",
+        "rationale": "Myxedema is the cold, slow emergency of too little thyroid hormone. This client is hot and fast."
+      },
+      {
+        "id": "d",
+        "text": "A reason to stop all monitoring because surgery is over.",
+        "rationale": "The risk is highest around physiologic stress, including surgery."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b5-x-addison",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "physiological-adaptation",
+    "difficulty": 4,
+    "specialty": "med-surg",
+    "tags": [
+      "adrenal"
+    ],
+    "stem": "A client with adrenal insufficiency has been vomiting and now has a low blood pressure and looks weak. What is the priority?",
+    "rationale": "Vomiting plus a low pressure in adrenal insufficiency can be a crisis. The nurse stays, supports the pressure as ordered, and calls. The steroid is not skipped because the client is 'too sick to take medicines.'",
+    "sources": [
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      },
+      {
+        "label": "NCSBN public examination outline (2026)",
+        "url": "https://www.nclex.com/test-plans"
+      }
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Treat this as an adrenal crisis: call the provider, give ordered steroids and fluids, and watch the pressure.",
+        "rationale": "Stress and vomiting raise the steroid need. Hypotension is the emergency."
+      },
+      {
+        "id": "b",
+        "text": "Hold the steroid until the client can eat a full meal.",
+        "rationale": "Holding the steroid during illness can precipitate the crisis."
+      },
+      {
+        "id": "c",
+        "text": "Encourage a long walk to raise the pressure.",
+        "rationale": "A hypotensive client does not walk it off."
+      },
+      {
+        "id": "d",
+        "text": "Give extra potassium supplements without an order.",
+        "rationale": "The electrolyte plan comes from the provider. An unsolicited potassium dose is not the priority."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b5-x-cush",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "physiological-adaptation",
+    "difficulty": 3,
+    "specialty": "med-surg",
+    "tags": [
+      "adrenal"
+    ],
+    "stem": "Which finding fits long-term high cortisol more than adrenal failure?",
+    "rationale": "High cortisol tends toward a round face, trunk weight, thin skin, and high glucose. Adrenal failure tends toward low pressure, salt craving, and tanned skin. The nurse does not mix the two when teaching.",
+    "sources": [
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      },
+      {
+        "label": "NCSBN public examination outline (2026)",
+        "url": "https://www.nclex.com/test-plans"
+      }
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Weight around the trunk, thin skin that bruises, and a high glucose.",
+        "rationale": "Those are the usual long-term high-cortisol findings."
+      },
+      {
+        "id": "b",
+        "text": "Low blood pressure, craving salt, and deep tan skin without sun.",
+        "rationale": "That pattern fits too little cortisol, not too much."
+      },
+      {
+        "id": "c",
+        "text": "A sudden need for a large dose of insulin because the client has no glucose.",
+        "rationale": "High cortisol raises glucose. It does not empty it."
+      },
+      {
+        "id": "d",
+        "text": "A slow heart rate from hypothermia as the only finding.",
+        "rationale": "Hypothermia and a slow rate are not the cortisol picture being asked."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b5-x-cirrhosis",
+    "type": "sata",
+    "category": "physiological",
+    "subcategory": "physiological-adaptation",
+    "difficulty": 3,
+    "specialty": "med-surg",
+    "tags": [
+      "liver"
+    ],
+    "stem": "A client with cirrhosis has a new confusion and a flapping tremor of the hands. Which actions fit? Select all that apply.",
+    "rationale": "New confusion and asterixis suggest rising ammonia. The nurse checks the ordered lactulose plan, protects the client from falls, and looks for a gastrointestinal bleed. A large protein binge is not encouraged during this acute change, and the client is not left alone near the stairs.",
+    "sources": [
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      },
+      {
+        "label": "NCSBN public examination outline (2026)",
+        "url": "https://www.nclex.com/test-plans"
+      }
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Tell the provider about the new confusion and give lactulose if it is ordered.",
+        "rationale": "Lactulose is the usual drug when the team is treating high ammonia. The nurse does not start it with no order."
+      },
+      {
+        "id": "b",
+        "text": "Keep the client safe from falling.",
+        "rationale": "Confusion is a fall risk. The bed and the path are made safe."
+      },
+      {
+        "id": "c",
+        "text": "Check for black stools or vomiting blood.",
+        "rationale": "A gut bleed is a common trigger for this confusion."
+      },
+      {
+        "id": "d",
+        "text": "Offer a large steak meal to 'build strength' during the confusion.",
+        "rationale": "A heavy protein load is not the acute treatment of this confusion."
+      },
+      {
+        "id": "e",
+        "text": "Send the client alone down the stairs to walk it off.",
+        "rationale": "A confused client is not sent to the stairs alone."
+      }
+    ],
+    "correct": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  {
+    "id": "b5-x-seizure",
+    "type": "ordered-response",
+    "category": "physiological",
+    "subcategory": "physiological-adaptation",
+    "difficulty": 3,
+    "specialty": "med-surg",
+    "tags": [
+      "seizure"
+    ],
+    "stem": "A client in a chair begins a generalized seizure. Place the actions in order.",
+    "rationale": "The nurse protects the client from injury, turns the client to the side when it is possible, does not force anything into the mouth, times the seizure, and calls for help if it continues or breathing does not return.",
+    "sources": [
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      },
+      {
+        "label": "NCSBN public examination outline (2026)",
+        "url": "https://www.nclex.com/test-plans"
+      }
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Ease the client to the floor and move hard objects away.",
+        "rationale": "The first move is to prevent injury. The client is not held down."
+      },
+      {
+        "id": "b",
+        "text": "Turn the client to the side once the jerking allows it.",
+        "rationale": "A side position lets saliva drain. It is not forced during the strongest jerks."
+      },
+      {
+        "id": "c",
+        "text": "Note the time the seizure started. Do not put a spoon in the mouth.",
+        "rationale": "Timing matters. Objects in the mouth injure teeth and the airway."
+      },
+      {
+        "id": "d",
+        "text": "Stay until breathing is steady, and call for help if the seizure is prolonged or a second one starts.",
+        "rationale": "Airway recovery is watched. Prolonged or repeated seizures need more help."
+      }
+    ],
+    "correct": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ]
+  },
+  {
+    "id": "b5-x-glaucoma",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "physiological-adaptation",
+    "difficulty": 3,
+    "specialty": "med-surg",
+    "tags": [
+      "glaucoma"
+    ],
+    "stem": "A client with primary open-angle glaucoma asks why the eye drops must continue even though the eyes do not hurt. What should the nurse say?",
+    "rationale": "Open-angle glaucoma is often painless while pressure still damages the nerve. Drops continue on schedule. Stopping because there is no pain is how vision is lost quietly.",
+    "sources": [
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      },
+      {
+        "label": "NCSBN public examination outline (2026)",
+        "url": "https://www.nclex.com/test-plans"
+      }
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "The disease often has no pain. The drops protect the nerve and are not stopped because the eyes feel fine.",
+        "rationale": "Absence of pain is not absence of damage."
+      },
+      {
+        "id": "b",
+        "text": "Pain is required for the drops to work, so skip them until the eye aches.",
+        "rationale": "Waiting for pain misses the point of prevention."
+      },
+      {
+        "id": "c",
+        "text": "Stop the drops once the bottle is half empty.",
+        "rationale": "A half bottle is not a clinical endpoint."
+      },
+      {
+        "id": "d",
+        "text": "Use the drops only on days when reading is planned.",
+        "rationale": "Pressure control is daily, not tied to one activity."
+      }
+    ],
+    "correct": "a"
+  }
+]
