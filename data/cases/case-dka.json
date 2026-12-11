@@ -1,0 +1,184 @@
+{
+  "id": "case-dka",
+  "title": "Maya Chen, 22 years old: nausea and deep breathing",
+  "tabs": [
+    {
+      "id": "notes",
+      "title": "Nurses' Notes",
+      "body": "1000. Maya Chen, 22, has type 1 diabetes. She arrived from the clinic with nausea, vomiting since last night, and breathing that is deep and fast. She skipped insulin yesterday because she could not eat. Mucous membranes are dry. She is drowsy but answers questions."
+    },
+    {
+      "id": "vitals",
+      "title": "Vital Signs",
+      "columns": ["Time", "BP", "HR", "RR", "Temp", "SpO2"],
+      "rows": [["1000", "96/60", "122", "28 deep", "37.2 C", "97% on room air"]]
+    },
+    {
+      "id": "labs",
+      "title": "Laboratory Results",
+      "columns": ["Test", "Result"],
+      "rows": [["Glucose", "486 mg/dL"], ["Potassium", "5.4 mEq/L"], ["Sodium", "132 mEq/L"], ["Venous pH", "7.22"], ["Bicarbonate", "12 mEq/L"], ["Urine ketones", "Large"]]
+    }
+  ],
+  "items": [
+    {
+      "id": "case-dka-1",
+      "type": "highlight-text",
+      "category": "physiological",
+      "subcategory": "physiological-adaptation",
+      "difficulty": 3,
+      "step": "recognize-cues",
+      "stem": "Select the findings that need follow-up for this client.",
+      "segments": [
+        {"id": "s1", "text": "Deep breathing at 28 breaths per minute", "selectable": true, "rationale": "Deep, fast breathing can be the body blowing off acid. It needs follow-up."},
+        {"id": "s2", "text": ". Glucose 486 mg/dL with large urine ketones. ", "selectable": true, "rationale": "Very high glucose plus ketones fits ketoacidosis, not a routine high reading alone."},
+        {"id": "s3", "text": "She likes herbal tea.", "selectable": true, "rationale": "A drink preference is not a clinical cue for this emergency."},
+        {"id": "s4", "text": " Blood pressure 96/60, pulse 122, and dry mucous membranes.", "selectable": true, "rationale": "Low blood pressure, a fast pulse, and dry membranes show dehydration."},
+        {"id": "s5", "text": " A small scar on the knee from childhood.", "selectable": true, "rationale": "An old scar is not related to this visit."}
+      ],
+      "correct": ["s1", "s2", "s4"],
+      "rationale": "The important cues are acidotic breathing, high glucose with ketones, and dehydration. Preferences and old scars do not change the emergency."
+    },
+    {
+      "id": "case-dka-2",
+      "type": "matrix-mc",
+      "category": "physiological",
+      "subcategory": "physiological-adaptation",
+      "difficulty": 4,
+      "step": "analyze-cues",
+      "stem": "For each finding, choose whether it supports diabetic ketoacidosis.",
+      "columns": [
+        {"id": "yes", "text": "Supports ketoacidosis"},
+        {"id": "no", "text": "Does not support it"}
+      ],
+      "rows": [
+        {"id": "r1", "text": "Venous pH 7.22 and bicarbonate 12 mEq/L", "rationale": "A low pH and low bicarbonate are metabolic acidosis, which is part of ketoacidosis."},
+        {"id": "r2", "text": "Large urine ketones", "rationale": "Ketones explain the acidosis and separate this from a high-glucose state without ketoacidosis."},
+        {"id": "r3", "text": "Glucose 486 mg/dL", "rationale": "Marked hyperglycemia is expected in ketoacidosis, together with the acidosis and ketones."},
+        {"id": "r4", "text": "A childhood knee scar", "rationale": "The scar has nothing to do with the acid-base problem."}
+      ],
+      "correct": {"r1": "yes", "r2": "yes", "r3": "yes", "r4": "no"},
+      "rationale": "Ketoacidosis is high glucose, ketones, and acidosis. The scar is unrelated. A hyperosmolar state would have very high glucose and dehydration with little ketoacidosis."
+    },
+    {
+      "id": "case-dka-3",
+      "type": "bowtie",
+      "category": "physiological",
+      "subcategory": "physiological-adaptation",
+      "difficulty": 4,
+      "step": "prioritize-hypotheses",
+      "stem": "Potassium is 5.4 mEq/L. Complete the bowtie for the priority problem and the first plan.",
+      "actions": [
+        {"id": "a1", "text": "Start isotonic intravenous fluids.", "rationale": "She is dry. Fluids come first and also begin to lower glucose."},
+        {"id": "a2", "text": "Begin a regular insulin infusion after fluids are started, because potassium is not low.", "rationale": "Potassium 5.4 is high enough to start insulin, with frequent rechecks because the level will fall."},
+        {"id": "a3", "text": "Give a potassium infusion immediately before any fluid.", "rationale": "Potassium is already 5.4. Extra potassium now is not the first move."},
+        {"id": "a4", "text": "Give sodium bicarbonate as the only drug.", "rationale": "Bicarbonate is not routine first treatment."},
+        {"id": "a5", "text": "Send her to walk so the glucose falls.", "rationale": "She is volume depleted and drowsy. Walking is unsafe."}
+      ],
+      "conditions": [
+        {"id": "c1", "text": "Diabetic ketoacidosis with dehydration", "rationale": "Acidosis, ketones, high glucose, and dry signs name the problem."},
+        {"id": "c2", "text": "Hypoglycemia", "rationale": "Glucose is 486, not low."},
+        {"id": "c3", "text": "Hyperosmolar state without acidosis", "rationale": "The pH is 7.22 and ketones are large, so this is not a nonacidotic hyperosmolar state."},
+        {"id": "c4", "text": "Simple viral nausea only", "rationale": "Nausea is present, but the labs show a metabolic emergency."}
+      ],
+      "parameters": [
+        {"id": "p1", "text": "Potassium and the heart rhythm", "rationale": "Potassium will fall as insulin and fluids work. The heart is monitored."},
+        {"id": "p2", "text": "Glucose and mental status", "rationale": "Glucose should fall gradually, and she should become more alert."},
+        {"id": "p3", "text": "Favorite tea flavor", "rationale": "Tea preference is not a safety parameter."},
+        {"id": "p4", "text": "Knee scar size", "rationale": "The scar is unrelated."},
+        {"id": "p5", "text": "Hair length", "rationale": "Hair length is unrelated."}
+      ],
+      "correct": {"actions": ["a1", "a2"], "condition": "c1", "parameters": ["p1", "p2"]},
+      "rationale": "The priority is ketoacidosis with dehydration. Start fluids and, because potassium is 5.4 rather than low, start intravenous regular insulin with close potassium checks. Do not give potassium while the level is high, and do not rely on bicarbonate."
+    },
+    {
+      "id": "case-dka-4",
+      "type": "sata",
+      "category": "physiological",
+      "subcategory": "pharmacology",
+      "difficulty": 4,
+      "step": "generate-solutions",
+      "stem": "Which orders should the nurse expect for Maya right now? Select all that apply.",
+      "options": [
+        {"id": "a", "text": "Cardiac monitoring.", "rationale": "Potassium shifts can cause dangerous rhythms."},
+        {"id": "b", "text": "Hourly glucose checks during the insulin infusion.", "rationale": "Glucose is followed so the infusion can be adjusted and hypoglycemia is caught."},
+        {"id": "c", "text": "A potassium replacement protocol ready for when the level falls.", "rationale": "The level is high now but will drop. A plan to replace it is needed."},
+        {"id": "d", "text": "Nothing by mouth until vomiting stops and the team advances the diet.", "rationale": "She is vomiting and acidotic. Oral intake waits."},
+        {"id": "e", "text": "A large dose of subcutaneous insulin glargine as the only insulin, with no fluids.", "rationale": "Basal insulin alone does not treat this emergency. She needs fluids and an intravenous regular insulin infusion."}
+      ],
+      "correct": ["a", "b", "c", "d"],
+      "rationale": "Monitor the heart, check glucose often, be ready to replace potassium, and keep her from eating while she is vomiting. Intravenous regular insulin plus fluids is the acute plan, not glargine alone."
+    },
+    {
+      "id": "case-dka-5",
+      "type": "dropdown-cloze",
+      "category": "physiological",
+      "subcategory": "pharmacology",
+      "difficulty": 5,
+      "step": "take-action",
+      "update": {
+        "note": "One hour later, fluids and the insulin infusion are running.",
+        "tabs": [
+          {
+            "id": "labs",
+            "title": "Laboratory Results",
+            "columns": ["Test", "Result"],
+            "rows": [["Glucose", "290 mg/dL"], ["Potassium", "3.1 mEq/L"], ["Venous pH", "7.28"], ["Bicarbonate", "14 mEq/L"]]
+          }
+        ]
+      },
+      "stem": "Use the new labs. Complete the nurse's action.",
+      "parts": [
+        {"kind": "text", "text": "The nurse should "},
+        {"kind": "blank", "id": "b1", "aria": "insulin decision", "options": [
+          {"id": "hold", "text": "hold the insulin infusion and replace potassium as ordered", "rationale": "Potassium is now 3.1. Continuing insulin will push it lower."},
+          {"id": "speed", "text": "double the insulin infusion because glucose is still above 200", "rationale": "Glucose is falling, but potassium is the danger. More insulin is unsafe right now."},
+          {"id": "stopfluids", "text": "stop all fluids and discharge her", "rationale": "She is still acidotic and not ready for discharge. Fluids continue."}
+        ]},
+        {"kind": "text", "text": " and "},
+        {"kind": "blank", "id": "b2", "aria": "monitoring", "options": [
+          {"id": "rhythm", "text": "watch the cardiac monitor for changes", "rationale": "Low potassium can cause dangerous rhythms."},
+          {"id": "walk", "text": "send her for a long walk", "rationale": "Walking is not safe while she is being treated for ketoacidosis."},
+          {"id": "meal", "text": "start a high-sugar meal immediately", "rationale": "A high-sugar meal is not the treatment while she is still acidotic and nauseated."}
+        ]},
+        {"kind": "text", "text": "."}
+      ],
+      "correct": {"b1": "hold", "b2": "rhythm"},
+      "rationale": "When potassium falls to 3.1 during treatment, insulin is held and potassium is replaced. The heart is monitored. Glucose has improved, but the low potassium is the immediate threat."
+    },
+    {
+      "id": "case-dka-6",
+      "type": "highlight-table",
+      "category": "physiological",
+      "subcategory": "reduction-of-risk",
+      "difficulty": 3,
+      "step": "evaluate-outcomes",
+      "update": {
+        "note": "Four hours later, potassium has been replaced and the insulin infusion was restarted.",
+        "tabs": [
+          {
+            "id": "labs",
+            "title": "Laboratory Results",
+            "columns": ["Test", "Earlier", "Now"],
+            "rows": [["Glucose", "486", "210"], ["Potassium", "3.1", "4.2"], ["Venous pH", "7.22", "7.34"], ["Bicarbonate", "12", "18"]]
+          },
+          {
+            "id": "notes",
+            "title": "Nurses' Notes",
+            "body": "1400. Maya is more alert, nausea is milder, and breathing is slower. She is still receiving fluids."
+          }
+        ]
+      },
+      "stem": "Select the values that show she is improving.",
+      "columns": ["Test", "Now"],
+      "rows": [
+        {"cells": [{"text": "Glucose", "selectable": false}, {"id": "g", "text": "210 mg/dL, down from 486", "selectable": true, "rationale": "Glucose is falling, which is the expected direction. It should not be driven down too fast, but this drop shows the treatment is working."}]},
+        {"cells": [{"text": "Potassium", "selectable": false}, {"id": "k", "text": "4.2 mEq/L", "selectable": true, "rationale": "Potassium is back in a safer range after replacement."}]},
+        {"cells": [{"text": "pH", "selectable": false}, {"id": "ph", "text": "7.34", "selectable": true, "rationale": "The pH is moving toward the normal range. The gap is closing."}]},
+        {"cells": [{"text": "Breathing note", "selectable": false}, {"id": "br", "text": "Still asking to go for a run", "selectable": true, "rationale": "Wanting to run is not proof the acidosis has resolved. The lab trend is the evidence of improvement."}]}
+      ],
+      "correct": ["g", "k", "ph"],
+      "rationale": "Improvement is a falling glucose, a safer potassium, a rising pH, and a clearer client. She is not finished. Bicarbonate is still a bit low, and the insulin and fluids continue under the protocol."
+    }
+  ]
+}

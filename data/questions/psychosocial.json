@@ -1,0 +1,645 @@
+[
+  {
+    "id": "psi-01",
+    "type": "multiple-choice",
+    "category": "psychosocial",
+    "subcategory": "psychosocial",
+    "difficulty": 1,
+    "tags": [
+      "communication"
+    ],
+    "stem": "A client says, 'I do not think I will ever get better.' Which response is most therapeutic?",
+    "options": [
+      {
+        "id": "a",
+        "text": "'You are worried this illness will not improve.'",
+        "rationale": "Reflection names the feeling and invites the client to say more."
+      },
+      {
+        "id": "b",
+        "text": "'Don't worry. Everything will be fine.'",
+        "rationale": "False reassurance shuts down the concern."
+      },
+      {
+        "id": "c",
+        "text": "'Why would you think something so negative?'",
+        "rationale": "'Why' questions often sound judging and make the client defend themselves."
+      },
+      {
+        "id": "d",
+        "text": "'Let's talk about the lunch menu instead.'",
+        "rationale": "Changing the subject tells the client the feeling is not welcome."
+      }
+    ],
+    "correct": "a",
+    "rationale": "Therapeutic responses reflect or explore the client's words. False reassurance, 'why,' and a new topic block communication."
+  },
+  {
+    "id": "psi-02",
+    "type": "multiple-choice",
+    "category": "psychosocial",
+    "subcategory": "psychosocial",
+    "difficulty": 3,
+    "tags": [
+      "anxiety"
+    ],
+    "stem": "A client is breathing rapidly, cannot sit still, and says, 'I am going to die' during a panic attack. What should the nurse do first?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Teach a long lecture on coping skills for the next month.",
+        "rationale": "New complex teaching does not land during peak panic. Stay simple."
+      },
+      {
+        "id": "b",
+        "text": "Stay with the client, use short sentences, and guide slow breathing.",
+        "rationale": "Presence and brief direction reduce panic. Safety and a calmer breath come first."
+      },
+      {
+        "id": "c",
+        "text": "Leave the room so the client can work it out alone.",
+        "rationale": "Leaving a panicking client increases fear."
+      },
+      {
+        "id": "d",
+        "text": "Tell the client to stop being dramatic.",
+        "rationale": "Criticism increases shame and does not treat panic."
+      }
+    ],
+    "correct": "b",
+    "rationale": "During panic, stay, speak simply, and help the client slow breathing. Teach new coping skills after the peak passes. Rule out a medical cause if the picture is unclear."
+  },
+  {
+    "id": "psi-03",
+    "type": "multiple-choice",
+    "category": "psychosocial",
+    "subcategory": "psychosocial",
+    "difficulty": 5,
+    "tags": [
+      "withdrawal"
+    ],
+    "stem": "Two clients are withdrawing from substances. Which client is the higher immediate medical risk?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A client 10 hours after the last drink of alcohol, with tremor, pulse 128, and blood pressure 168/98.",
+        "rationale": "Alcohol withdrawal can progress to seizures and delirium. Autonomic hyperactivity this early is a medical emergency risk."
+      },
+      {
+        "id": "b",
+        "text": "A client in opioid withdrawal who is yawning, has a runny nose, and has dilated pupils, with stable vital signs.",
+        "rationale": "Opioid withdrawal is very uncomfortable but is not usually life-threatening in the way alcohol or benzodiazepine withdrawal is."
+      },
+      {
+        "id": "c",
+        "text": "A client who stopped nicotine yesterday and feels irritable.",
+        "rationale": "Nicotine withdrawal is distressing but not the immediate medical danger in this list."
+      },
+      {
+        "id": "d",
+        "text": "A client who missed one dose of a daily multivitamin.",
+        "rationale": "A missed vitamin is not a withdrawal emergency."
+      }
+    ],
+    "correct": "a",
+    "rationale": "Alcohol and benzodiazepine withdrawal can cause seizures and autonomic instability and are treated with benzodiazepines per protocol, plus thiamine for poorly nourished clients. Do not delay glucose if the client is hypoglycemic. Opioid withdrawal needs treatment and comfort, but it is usually not the same immediate threat."
+  },
+  {
+    "id": "psi-04",
+    "type": "multiple-choice",
+    "category": "psychosocial",
+    "subcategory": "psychosocial",
+    "difficulty": 3,
+    "tags": [
+      "depression"
+    ],
+    "stem": "A client with severe depression who could barely get out of bed last week now has more energy but still says life is not worth living. Why is this moment high risk?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Energy can return before mood improves, which can make it possible to carry out a suicide plan.",
+        "rationale": "The danger is increased ability to act while hopelessness remains."
+      },
+      {
+        "id": "b",
+        "text": "More energy means the depression is cured and suicide questions can stop.",
+        "rationale": "Energy is not the same as resolved depression. Asking about suicide still matters."
+      },
+      {
+        "id": "c",
+        "text": "Antidepressants work fully within a few hours, so the risk is over.",
+        "rationale": "Antidepressants usually take weeks for mood. Early energy is not full recovery."
+      },
+      {
+        "id": "d",
+        "text": "The client should be left alone to enjoy the new energy.",
+        "rationale": "Leaving a client who still feels life is not worth living is unsafe."
+      }
+    ],
+    "correct": "a",
+    "rationale": "Suicide risk can rise when energy returns before hopelessness lifts. Keep assessing, ask directly, and do not equate activity with safety."
+  },
+  {
+    "id": "psi-05",
+    "type": "multiple-choice",
+    "category": "psychosocial",
+    "subcategory": "psychosocial",
+    "difficulty": 3,
+    "tags": [
+      "psychosis"
+    ],
+    "stem": "A client with schizophrenia says, 'The television is sending me a private order to hurt myself.' What is the best nursing response?",
+    "options": [
+      {
+        "id": "a",
+        "text": "'I do not hear an order from the television. You are safe here, and I need to know if you feel like hurting yourself.'",
+        "rationale": "The nurse does not agree with the delusion, does not argue at length, and does assess safety."
+      },
+      {
+        "id": "b",
+        "text": "'Yes, the television talks to special people. What is the order?'",
+        "rationale": "Agreeing with a delusion strengthens it."
+      },
+      {
+        "id": "c",
+        "text": "'You are lying. Televisions never do that, and you know it.'",
+        "rationale": "Confrontation and accusation damage trust and do not help reality testing."
+      },
+      {
+        "id": "d",
+        "text": "Ignore the statement and turn the television louder.",
+        "rationale": "Ignoring a possible plan for self-harm is unsafe, and a louder television can increase the trigger."
+      }
+    ],
+    "correct": "a",
+    "rationale": "Present reality briefly, avoid arguing or agreeing, and ask directly about harm. Reduce stimuli and stay with a client who may act on the belief."
+  },
+  {
+    "id": "psi-06",
+    "type": "sata",
+    "category": "psychosocial",
+    "subcategory": "psychosocial",
+    "difficulty": 4,
+    "tags": [
+      "eating-disorder"
+    ],
+    "stem": "A malnourished client with anorexia nervosa is admitted with a pulse of 46 and dizziness. Which actions should the nurse expect? Select all that apply.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cardiac monitoring and careful electrolyte checks.",
+        "rationale": "Bradycardia and electrolyte shifts, including during refeeding, can cause dangerous rhythms."
+      },
+      {
+        "id": "b",
+        "text": "A supervised meal plan rather than unrestricted exercise.",
+        "rationale": "Meals are structured and activity is limited. Exercise is not used as a reward or a free choice early on."
+      },
+      {
+        "id": "c",
+        "text": "Watching phosphorus, potassium, and magnesium as nutrition restarts.",
+        "rationale": "Refeeding can drop phosphorus, potassium, and magnesium."
+      },
+      {
+        "id": "d",
+        "text": "A contest to see how few calories the client can eat.",
+        "rationale": "Reinforcing restriction is harmful."
+      },
+      {
+        "id": "e",
+        "text": "Leaving the client alone in the bathroom during and after meals with the door locked.",
+        "rationale": "Unsupervised bathrooms allow purging. Observation is part of the plan."
+      }
+    ],
+    "correct": [
+      "a",
+      "b",
+      "c"
+    ],
+    "rationale": "Severe anorexia needs cardiac monitoring, limited activity, supervised intake, and electrolyte watch, especially phosphorus during refeeding. Do not support restriction or unsupervised purging."
+  },
+  {
+    "id": "psi-07",
+    "type": "sata",
+    "category": "psychosocial",
+    "subcategory": "psychosocial",
+    "difficulty": 3,
+    "tags": [
+      "violence"
+    ],
+    "stem": "A nurse suspects a competent adult client is being hurt by a partner. Which actions are appropriate? Select all that apply.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Interview the client alone, in private.",
+        "rationale": "Privacy is required. The partner should not be the interpreter or the audience."
+      },
+      {
+        "id": "b",
+        "text": "Ask directly, in a calm way, whether anyone is hurting them.",
+        "rationale": "A direct, nonjudgmental question is appropriate."
+      },
+      {
+        "id": "c",
+        "text": "Offer resources and help with a safety plan without forcing the client to leave.",
+        "rationale": "A competent adult chooses whether to leave. The nurse offers options and does not take control of that choice."
+      },
+      {
+        "id": "d",
+        "text": "Tell the partner the client's exact disclosures so the partner can explain.",
+        "rationale": "Telling the partner can increase danger."
+      },
+      {
+        "id": "e",
+        "text": "Document the client's words and the injuries that are seen.",
+        "rationale": "Objective documentation of statements and injuries is part of care. Reporting duties for dependent adults and children follow state law."
+      }
+    ],
+    "correct": [
+      "a",
+      "b",
+      "c",
+      "e"
+    ],
+    "rationale": "See the client alone, ask directly, offer resources, and document. Do not inform the suspected abuser. Mandatory reporting rules differ for competent adults, so follow state law and facility policy. Concerns about a child or a dependent adult are reported as required."
+  },
+  {
+    "id": "psi-08",
+    "type": "sata",
+    "category": "psychosocial",
+    "subcategory": "psychosocial",
+    "difficulty": 3,
+    "tags": [
+      "mania"
+    ],
+    "stem": "A client in a manic episode has not slept in two nights and is talking without stopping. Which nursing actions help? Select all that apply.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Offer frequent high-calorie snacks and fluids the client can take while moving.",
+        "rationale": "Mania burns energy and shortens attention. Portable calories and fluids prevent depletion."
+      },
+      {
+        "id": "b",
+        "text": "Use a quiet room and short, firm directions.",
+        "rationale": "Low stimulation and brief limits reduce escalation."
+      },
+      {
+        "id": "c",
+        "text": "Encourage a competitive group game with many people.",
+        "rationale": "Competition and a crowd increase stimulation and risk."
+      },
+      {
+        "id": "d",
+        "text": "Protect the client from giving away money or unsafe sexual decisions while judgment is poor.",
+        "rationale": "Safety includes limiting the harm of impulsive choices."
+      },
+      {
+        "id": "e",
+        "text": "Argue point by point until the client admits the grandiose idea is wrong.",
+        "rationale": "Long arguments escalate mania and do not restore insight in the moment."
+      }
+    ],
+    "correct": [
+      "a",
+      "b",
+      "d"
+    ],
+    "rationale": "Mania care focuses on sleep, calories, fluids, low stimulation, short directions, and protection from impulsive harm. Avoid crowds, competition, and lengthy debates."
+  },
+  {
+    "id": "psi-09",
+    "type": "matrix-mc",
+    "category": "psychosocial",
+    "subcategory": "psychosocial",
+    "difficulty": 3,
+    "tags": [
+      "communication"
+    ],
+    "stem": "For each nurse statement, choose whether it is therapeutic or not therapeutic.",
+    "columns": [
+      {
+        "id": "yes",
+        "text": "Therapeutic"
+      },
+      {
+        "id": "no",
+        "text": "Not therapeutic"
+      }
+    ],
+    "rows": [
+      {
+        "id": "r1",
+        "text": "'Tell me more about what happened this morning.'",
+        "rationale": "An open invitation lets the client lead. That is therapeutic."
+      },
+      {
+        "id": "r2",
+        "text": "'You should divorce your partner. I would.'",
+        "rationale": "Giving personal advice takes the decision away from the client. That is not therapeutic."
+      },
+      {
+        "id": "r3",
+        "text": "'It sounds like you felt alone in that room.'",
+        "rationale": "Reflecting a feeling is therapeutic when it matches what the client said."
+      },
+      {
+        "id": "r4",
+        "text": "'Other clients have it worse, so cheer up.'",
+        "rationale": "Comparing suffering belittles the client and blocks talk."
+      }
+    ],
+    "correct": {
+      "r1": "yes",
+      "r2": "no",
+      "r3": "yes",
+      "r4": "no"
+    },
+    "rationale": "Open questions and accurate reflection help. Advice from the nurse's own life, and minimizing the client's pain, do not."
+  },
+  {
+    "id": "psi-10",
+    "type": "bowtie",
+    "category": "psychosocial",
+    "subcategory": "psychosocial",
+    "difficulty": 4,
+    "tags": [
+      "withdrawal"
+    ],
+    "stem": "A client admitted for pneumonia last drank alcohol yesterday morning. This afternoon the client is tremulous, sweating, and hallucinating. Pulse is 132. Complete the bowtie.",
+    "actions": [
+      {
+        "id": "a1",
+        "text": "Start seizure precautions and notify the provider for withdrawal treatment.",
+        "rationale": "Alcohol withdrawal with autonomic signs and hallucinations can progress to seizures. Benzodiazepines are the usual treatment when ordered."
+      },
+      {
+        "id": "a2",
+        "text": "Give thiamine as ordered and keep the environment calm.",
+        "rationale": "Thiamine is given to poorly nourished clients with alcohol use. A quiet room lowers stimulation. Do not delay treatment of low blood glucose."
+      },
+      {
+        "id": "a3",
+        "text": "Offer a shot of alcohol from home so the tremor stops.",
+        "rationale": "Alcohol from home is not the hospital treatment for withdrawal."
+      },
+      {
+        "id": "a4",
+        "text": "Apply four-point restraints as the first action without an emergency.",
+        "rationale": "Restraints are not the first treatment for withdrawal tremors."
+      },
+      {
+        "id": "a5",
+        "text": "Ignore the tremor because alcohol withdrawal is only uncomfortable.",
+        "rationale": "Alcohol withdrawal can be life-threatening. It is not ignored."
+      }
+    ],
+    "conditions": [
+      {
+        "id": "c1",
+        "text": "Alcohol withdrawal",
+        "rationale": "Tremor, sweating, fast pulse, and hallucinations a day after the last drink fit alcohol withdrawal."
+      },
+      {
+        "id": "c2",
+        "text": "Opioid overdose",
+        "rationale": "Opioid overdose causes slow breathing and small pupils, not tremor and a very fast pulse as the main picture."
+      },
+      {
+        "id": "c3",
+        "text": "Simple hunger",
+        "rationale": "Hunger does not cause hallucinations and a pulse of 132."
+      },
+      {
+        "id": "c4",
+        "text": "Need for a nicotine patch only",
+        "rationale": "Nicotine withdrawal does not explain this degree of autonomic instability and hallucinations."
+      }
+    ],
+    "parameters": [
+      {
+        "id": "p1",
+        "text": "Tremor, pulse, and blood pressure",
+        "rationale": "These show whether withdrawal is worsening."
+      },
+      {
+        "id": "p2",
+        "text": "Seizure activity and mental status",
+        "rationale": "Seizures and confusion, including later delirium, are the dangerous turns."
+      },
+      {
+        "id": "p3",
+        "text": "Favorite television show",
+        "rationale": "Entertainment is not the monitoring priority."
+      },
+      {
+        "id": "p4",
+        "text": "Shoe brand",
+        "rationale": "Clothing brands are irrelevant."
+      },
+      {
+        "id": "p5",
+        "text": "Hair length",
+        "rationale": "Hair length is not a withdrawal parameter."
+      }
+    ],
+    "correct": {
+      "actions": [
+        "a1",
+        "a2"
+      ],
+      "condition": "c1",
+      "parameters": [
+        "p1",
+        "p2"
+      ]
+    },
+    "rationale": "This is alcohol withdrawal. Use seizure precautions, a calm room, thiamine as ordered, and benzodiazepines per protocol. Watch vital signs, tremor, thinking, and seizures. Do not treat it with alcohol from home."
+  },
+  {
+    "id": "psi-11",
+    "type": "highlight-text",
+    "category": "psychosocial",
+    "subcategory": "psychosocial",
+    "difficulty": 3,
+    "tags": [
+      "postpartum"
+    ],
+    "stem": "A client gave birth 3 weeks ago. Select the statements that need prompt mental-health follow-up.",
+    "segments": [
+      {
+        "id": "s1",
+        "text": "'I hear a voice telling me the baby is not real.'",
+        "selectable": true,
+        "rationale": "Hallucinations after birth suggest postpartum psychosis, which is an emergency."
+      },
+      {
+        "id": "s2",
+        "text": " The client cries briefly each evening but can sleep and care for the baby, and this started on day 3 and is easing. ",
+        "selectable": true,
+        "rationale": "Brief tearfulness in the first two weeks that is easing and does not stop care fits baby blues more than an emergency. It still deserves support, but it is not the urgent finding in this note."
+      },
+      {
+        "id": "s3",
+        "text": "'I am afraid I will hurt the baby, and I have hidden the knives.'",
+        "selectable": true,
+        "rationale": "Fear of harming the baby plus preparing means is an emergency. Ask directly and do not leave the client and baby alone."
+      },
+      {
+        "id": "s4",
+        "text": " The client asks what time the lactation visit is.",
+        "selectable": true,
+        "rationale": "A scheduling question is not a psychiatric danger sign."
+      }
+    ],
+    "correct": [
+      "s1",
+      "s3"
+    ],
+    "rationale": "Psychosis and thoughts of harming the baby need emergency care. Baby blues are milder, start in the first days, and ease within about two weeks while the parent can still function. Depression that lasts or blocks care also needs treatment, even without psychosis."
+  },
+  {
+    "id": "psi-12",
+    "type": "dropdown-cloze",
+    "category": "psychosocial",
+    "subcategory": "psychosocial",
+    "difficulty": 4,
+    "tags": [
+      "serotonin"
+    ],
+    "stem": "Complete the comparison of two medication emergencies.",
+    "parts": [
+      {
+        "kind": "text",
+        "text": "A client on sertraline who starts another serotonergic drug and develops agitation, diarrhea, tremor, and hyperreflexia is most likely having "
+      },
+      {
+        "kind": "blank",
+        "id": "b1",
+        "aria": "serotonergic emergency",
+        "options": [
+          {
+            "id": "ss",
+            "text": "serotonin syndrome",
+            "rationale": "Agitation, diarrhea, tremor, and hyperreflexia or clonus after combining serotonergic drugs fit serotonin syndrome."
+          },
+          {
+            "id": "nms",
+            "text": "neuroleptic malignant syndrome",
+            "rationale": "Neuroleptic malignant syndrome is linked to dopamine blockers and features rigidity, very high temperature, and slow reflexes, not hyperreflexia and diarrhea as the main picture."
+          },
+          {
+            "id": "hunger",
+            "text": "ordinary hunger",
+            "rationale": "Hunger does not cause hyperreflexia and diarrhea together with agitation from a drug combination."
+          }
+        ]
+      },
+      {
+        "kind": "text",
+        "text": ". The first nursing move is to "
+      },
+      {
+        "kind": "blank",
+        "id": "b2",
+        "aria": "first action",
+        "options": [
+          {
+            "id": "stop",
+            "text": "stop the serotonergic drugs, notify the provider, and support airway and cooling as needed",
+            "rationale": "Remove the cause and treat supportively. Severe cases need emergency care."
+          },
+          {
+            "id": "double",
+            "text": "double the sertraline so the symptoms burn out",
+            "rationale": "More serotonergic drug worsens the syndrome."
+          },
+          {
+            "id": "walk",
+            "text": "send the client for a long unsupervised walk",
+            "rationale": "An unstable client is not sent out alone."
+          }
+        ]
+      },
+      {
+        "kind": "text",
+        "text": "."
+      }
+    ],
+    "correct": {
+      "b1": "ss",
+      "b2": "stop"
+    },
+    "rationale": "Serotonin syndrome shows autonomic and neuromuscular excitement, often with clonus and diarrhea, after serotonergic drugs. Stop those drugs and get help. Neuroleptic malignant syndrome is a different emergency, usually with lead-pipe rigidity and a high fever after an antipsychotic."
+  },
+  {
+    "id": "psi-13",
+    "type": "multiple-choice",
+    "category": "psychosocial",
+    "subcategory": "psychosocial",
+    "difficulty": 2,
+    "tags": [
+      "grief"
+    ],
+    "stem": "A client's partner died 2 weeks ago. The client says, 'I still expect them to walk in.' What is the best response?",
+    "options": [
+      {
+        "id": "a",
+        "text": "'You should be done with that feeling by now.'",
+        "rationale": "Grief has no required timetable. A deadline is not supportive."
+      },
+      {
+        "id": "b",
+        "text": "'That sense of expecting them is a common part of early grief. Would you like to tell me about them?'",
+        "rationale": "Normalizing without rushing, and offering a chance to talk, supports grief."
+      },
+      {
+        "id": "c",
+        "text": "'I will change the subject so you do not cry.'",
+        "rationale": "Avoiding tears blocks grief."
+      },
+      {
+        "id": "d",
+        "text": "'You must move through the stages in order or grief will last forever.'",
+        "rationale": "People do not have to pass through a fixed set of stages in order."
+      }
+    ],
+    "correct": "b",
+    "rationale": "Early grief often includes looking for the person who died. The nurse listens and does not impose a schedule or a required sequence of feelings."
+  },
+  {
+    "id": "psi-14",
+    "type": "multiple-choice",
+    "category": "psychosocial",
+    "subcategory": "psychosocial",
+    "difficulty": 3,
+    "tags": [
+      "crisis"
+    ],
+    "stem": "A client who just lost a home in a fire is shaking and cannot decide what to do next. Which approach fits crisis care?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Help with the immediate problem, stay directive and calm, and connect the client with shelter resources.",
+        "rationale": "Crisis intervention is focused, present-tense, and practical. The nurse may be more directive than in ordinary counseling."
+      },
+      {
+        "id": "b",
+        "text": "Begin insight-oriented therapy about the client's childhood before finding shelter.",
+        "rationale": "Long-term insight work is not the first need when the client has no safe place tonight."
+      },
+      {
+        "id": "c",
+        "text": "Tell the client that capable people do not shake.",
+        "rationale": "Shaming increases distress."
+      },
+      {
+        "id": "d",
+        "text": "Leave the decisions entirely unspoken so the client discovers resilience alone.",
+        "rationale": "A person in crisis often cannot organize the next step. Support and direction are part of care."
+      }
+    ],
+    "correct": "a",
+    "rationale": "In a crisis, focus on safety and the immediate problem, give clear help, and link the client to resources. Deeper therapy can wait until the person is stable."
+  }
+]

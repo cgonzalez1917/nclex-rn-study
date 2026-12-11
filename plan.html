@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Study plan · Harborlight</title>
+  <meta name="description" content="Build a week-by-week NCLEX-RN study plan from your exam date.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="plan">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><path fill="currentColor" d="M15 3h2v4h-2zM8 8h16l-2 6H10L8 8zm2 8h12v2H10zm1 4h10l2 9H9l2-9z"/></svg>
+        <span>Harborlight</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav id="site-nav" class="site-nav" aria-label="Primary">
+        <a href="practice.html" data-nav="practice">Practice</a>
+        <a href="exam.html" data-nav="exam">Mock exam</a>
+        <a href="dashboard.html" data-nav="dashboard">Progress</a>
+        <a href="review.html" data-nav="review">Missed</a>
+        <a href="flashcards.html" data-nav="flashcards">Flashcards</a>
+        <a href="plan.html" data-nav="plan">Study plan</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    <p id="app-status" class="status" role="status"></p>
+    <h1>Study plan</h1>
+    <p>The plan is a checklist, not a promise. Larger exam areas come up more often. Topics where you have earned under 70% of the points, with enough attempts, get extra days. Sundays are lighter.</p>
+    <form id="plan-form" class="panel">
+      <div class="filters">
+        <div class="field">
+          <label for="exam-date">Exam date</label>
+          <input id="exam-date" name="exam-date" type="date" required>
+        </div>
+        <div class="field">
+          <label for="hours-per-day">Hours per day</label>
+          <select id="hours-per-day" name="hours">
+            <option value="1">1 hour</option>
+            <option value="1.5">1.5 hours</option>
+            <option value="2" selected>2 hours</option>
+            <option value="3">3 hours</option>
+            <option value="4">4 hours</option>
+            <option value="5">5 hours</option>
+            <option value="6">6 hours</option>
+          </select>
+        </div>
+      </div>
+      <div class="actions"><button type="submit" class="btn btn-primary" id="build-plan">Build my plan</button></div>
+    </form>
+    <div id="plan-root"></div>
+  </main>
+  <footer class="site-footer"><div class="wrap"><p>Harborlight is a study aid, not medical advice. It is not affiliated with or endorsed by NCSBN.</p></div></footer>
+  <script src="js/util.js"></script>
+  <script src="js/labels.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/nav.js"></script>
+  <script src="js/plan.js"></script>
+</body>
+</html>

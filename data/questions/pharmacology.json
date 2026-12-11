@@ -1,0 +1,1158 @@
+[
+  {
+    "id": "pharm-01",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "pharmacology",
+    "difficulty": 2,
+    "tags": [
+      "digoxin"
+    ],
+    "stem": "An adult client is due for digoxin. The apical pulse is 52 beats per minute and the order says to hold the dose for a pulse under 60. What should the nurse do?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Give the dose because 52 is close enough.",
+        "rationale": "The order sets 60 as the hold point. A pulse of 52 is below that line."
+      },
+      {
+        "id": "b",
+        "text": "Hold the dose, recheck the apical pulse for a full minute, and notify the provider.",
+        "rationale": "Digoxin is held for an adult apical rate under 60 unless the order sets a different number. The provider decides the next step."
+      },
+      {
+        "id": "c",
+        "text": "Give half the dose so the pulse can rise.",
+        "rationale": "The nurse does not change the dose without an order."
+      },
+      {
+        "id": "d",
+        "text": "Count the radial pulse for 10 seconds and give the drug if that number is over 6.",
+        "rationale": "Before digoxin, the apical pulse is counted for a full minute. A 10-second count is not adequate."
+      }
+    ],
+    "correct": "b",
+    "rationale": "Count the adult apical pulse for one minute before digoxin. Hold the dose if it is under 60, unless a different parameter is written, and tell the provider. Low potassium raises the risk of toxicity. The traditional reported range is about 0.5 to 2.0 ng/mL, and many heart-failure plans aim for the lower part of that range."
+  },
+  {
+    "id": "pharm-02",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "pharmacology",
+    "difficulty": 3,
+    "tags": [
+      "potassium"
+    ],
+    "stem": "A new nurse prepares to give potassium chloride 10 mEq as an intravenous push. What should the charge nurse do?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Stop the push. Potassium is never given by intravenous push.",
+        "rationale": "Intravenous push potassium can stop the heart. It is diluted and infused on a pump at the ordered rate."
+      },
+      {
+        "id": "b",
+        "text": "Give the push slowly over 2 minutes.",
+        "rationale": "Slowing a push does not make intravenous potassium safe. It is an infusion, not a push."
+      },
+      {
+        "id": "c",
+        "text": "Mix the dose into a saline flush and push it through a central line.",
+        "rationale": "A central line does not make a potassium push safe."
+      },
+      {
+        "id": "d",
+        "text": "Have the client swallow the syringe contents.",
+        "rationale": "An intravenous preparation is not swallowed from a syringe as a workaround."
+      }
+    ],
+    "correct": "a",
+    "rationale": "Never give potassium chloride by intravenous push. Infuse a diluted dose on a pump, check the potassium level and urine output, and follow the ordered rate. A common peripheral limit is 10 mEq per hour. Faster rates need closer monitoring and a provider order."
+  },
+  {
+    "id": "pharm-03",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "pharmacology",
+    "difficulty": 3,
+    "tags": [
+      "insulin"
+    ],
+    "stem": "A client is about to eat and is due for insulin lispro and insulin glargine. Which action is correct?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Mix both insulins in one syringe so there is only one injection.",
+        "rationale": "Glargine is not mixed with other insulins. Mixing can change how it works."
+      },
+      {
+        "id": "b",
+        "text": "Give lispro when the meal is present, and give glargine in a separate syringe.",
+        "rationale": "Lispro is rapid and is timed with food. Glargine is a long-acting insulin given separately, usually at the same time each day."
+      },
+      {
+        "id": "c",
+        "text": "Give lispro at bedtime only, and hold glargine because the meal is here.",
+        "rationale": "Lispro covers the meal. Holding the basal insulin without an order can cause later hyperglycemia."
+      },
+      {
+        "id": "d",
+        "text": "Shake the glargine vial hard until it is cloudy.",
+        "rationale": "Glargine is clear. Shaking until cloudy can damage it. NPH is the cloudy insulin that is rolled gently."
+      }
+    ],
+    "correct": "b",
+    "rationale": "Give mealtime lispro when food is available. Do not mix glargine or detemir with other insulins. NPH is cloudy and is rolled, not shaken."
+  },
+  {
+    "id": "pharm-04",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "pharmacology",
+    "difficulty": 1,
+    "tags": [
+      "warfarin"
+    ],
+    "stem": "A client on warfarin asks if all green vegetables must be stopped. What should the nurse say?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Keep the amount of vitamin K foods steady from week to week, and do not suddenly eat a huge amount or stop them all.",
+        "rationale": "Consistency matters more than total avoidance. Sudden changes move the INR."
+      },
+      {
+        "id": "b",
+        "text": "Never eat any vegetable again.",
+        "rationale": "A total ban is unnecessary and harms nutrition."
+      },
+      {
+        "id": "c",
+        "text": "Vitamin K foods do not interact with warfarin at all.",
+        "rationale": "Vitamin K does oppose warfarin. The teaching is steady intake, not 'no effect.'"
+      },
+      {
+        "id": "d",
+        "text": "Double the warfarin on days the client eats salad.",
+        "rationale": "The client must not change the dose based on one meal. The provider manages the dose from the INR."
+      }
+    ],
+    "correct": "a",
+    "rationale": "Warfarin teaching is a steady vitamin K intake, bleeding precautions, and INR checks. Many common targets are an INR of 2 to 3. Some mechanical valves use a higher target set by the provider. The antidote for serious bleeding is vitamin K, given as ordered."
+  },
+  {
+    "id": "pharm-05",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "pharmacology",
+    "difficulty": 3,
+    "tags": [
+      "heparin"
+    ],
+    "stem": "A client on a heparin infusion has bleeding from the gums and a large new bruise. Which drug should the nurse have available if the provider orders reversal?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Protamine sulfate.",
+        "rationale": "Protamine reverses heparin."
+      },
+      {
+        "id": "b",
+        "text": "Vitamin K.",
+        "rationale": "Vitamin K reverses warfarin, not heparin."
+      },
+      {
+        "id": "c",
+        "text": "Naloxone.",
+        "rationale": "Naloxone reverses opioids."
+      },
+      {
+        "id": "d",
+        "text": "Flumazenil.",
+        "rationale": "Flumazenil can reverse benzodiazepines and is used rarely because it can trigger seizures."
+      }
+    ],
+    "correct": "a",
+    "rationale": "Heparin reversal is protamine. Warfarin reversal is vitamin K. Heparin is monitored with aPTT or anti-Xa using the laboratory's range, not one universal aPTT number. Watch for bleeding and for a falling platelet count that could be heparin-induced thrombocytopenia."
+  },
+  {
+    "id": "pharm-06",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "pharmacology",
+    "difficulty": 3,
+    "tags": [
+      "ace"
+    ],
+    "stem": "A client starts lisinopril. Which finding should the nurse treat as an emergency?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Swelling of the lips and tongue and trouble breathing.",
+        "rationale": "Angioedema can close the airway. Stop the drug and get emergency help."
+      },
+      {
+        "id": "b",
+        "text": "A dry cough without breathing trouble.",
+        "rationale": "A dry cough is a common reason to tell the provider. It is not the same emergency as angioedema."
+      },
+      {
+        "id": "c",
+        "text": "A plan to check potassium and creatinine next week.",
+        "rationale": "Those labs are expected monitoring, not an emergency by themselves."
+      },
+      {
+        "id": "d",
+        "text": "Taking the dose at the same time each day.",
+        "rationale": "A steady schedule is correct use, not a danger sign."
+      }
+    ],
+    "correct": "a",
+    "rationale": "ACE inhibitors can cause cough, high potassium, a rise in creatinine, low blood pressure, and, rarely, angioedema. Angioedema is an emergency. These drugs harm a fetus and are not used in pregnancy."
+  },
+  {
+    "id": "pharm-07",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "pharmacology",
+    "difficulty": 3,
+    "tags": [
+      "nitroglycerin"
+    ],
+    "stem": "A client with chest pain used sildenafil last night. The provider orders sublingual nitroglycerin now. What should the nurse do?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Give the nitroglycerin immediately because chest pain always comes first.",
+        "rationale": "Nitroglycerin plus a phosphodiesterase inhibitor can cause severe hypotension. The nurse does not give it."
+      },
+      {
+        "id": "b",
+        "text": "Hold the nitroglycerin, tell the provider about the sildenafil, and keep assessing the client.",
+        "rationale": "The combination is unsafe. Sildenafil is generally avoided within 24 hours of nitroglycerin, and tadalafil for about 48 hours."
+      },
+      {
+        "id": "c",
+        "text": "Give the nitroglycerin and have the client stand and walk.",
+        "rationale": "Standing after nitroglycerin worsens dizziness, and the drug is still contraindicated after sildenafil."
+      },
+      {
+        "id": "d",
+        "text": "Tell the client to swallow the tablet with a full meal.",
+        "rationale": "Sublingual nitroglycerin is not swallowed for the acute dose. It dissolves under the tongue. This client should not receive it now anyway."
+      }
+    ],
+    "correct": "b",
+    "rationale": "Do not combine nitroglycerin with recent sildenafil or similar drugs. If nitroglycerin is appropriate, the client sits, and up to 3 doses may be used about 5 minutes apart while emergency help is obtained if pain continues. Headache and flushing are common."
+  },
+  {
+    "id": "pharm-08",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "pharmacology",
+    "difficulty": 2,
+    "tags": [
+      "opioid"
+    ],
+    "stem": "A client who received morphine has a respiratory rate of 8 and is hard to arouse. What should the nurse do first?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Give another dose of morphine for comfort.",
+        "rationale": "More opioid will worsen respiratory depression."
+      },
+      {
+        "id": "b",
+        "text": "Support breathing and give naloxone per the emergency protocol, then keep watching.",
+        "rationale": "Naloxone reverses opioids. Its effect can wear off before the opioid does, so the client is watched and the dose may be repeated."
+      },
+      {
+        "id": "c",
+        "text": "Offer a large meal so the drug is absorbed more slowly.",
+        "rationale": "A meal does not reverse an opioid already given, and an unarousable client must not be fed."
+      },
+      {
+        "id": "d",
+        "text": "Start warfarin for the low respiratory rate.",
+        "rationale": "Warfarin does not treat opioid depression."
+      }
+    ],
+    "correct": "b",
+    "rationale": "Opioid overdose causes slow breathing and sedation. Support the airway and give naloxone as ordered or by protocol. Keep watching because naloxone can wear off. Ordinary opioid side effects also include constipation and falls."
+  },
+  {
+    "id": "pharm-09",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "pharmacology",
+    "difficulty": 3,
+    "tags": [
+      "vancomycin"
+    ],
+    "stem": "During a vancomycin infusion the client becomes flushed and itchy on the face and neck. Blood pressure is 128/76 and there is no wheezing. What should the nurse do?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Stop or slow the infusion, tell the provider, and expect that a slower rate may be used if this is an infusion reaction.",
+        "rationale": "Flushing from a fast vancomycin infusion often improves when the rate is slowed. It is not automatically a reason to ban the drug."
+      },
+      {
+        "id": "b",
+        "text": "Speed up the infusion so it finishes before the flushing spreads.",
+        "rationale": "A faster rate worsens an infusion reaction."
+      },
+      {
+        "id": "c",
+        "text": "Ignore flushing if the client can still talk.",
+        "rationale": "Flushing is assessed. Wheezing, swelling, or a drop in blood pressure would be treated as anaphylaxis."
+      },
+      {
+        "id": "d",
+        "text": "Give the next dose as an intravenous push.",
+        "rationale": "Vancomycin is infused, not pushed. A push increases the reaction risk."
+      }
+    ],
+    "correct": "a",
+    "rationale": "A vancomycin infusion reaction causes flushing and itching and is managed by slowing the rate. Anaphylaxis, with wheeze or hypotension, is different and needs emergency treatment. Vancomycin can also harm kidneys and hearing. Levels, when used, follow pharmacy guidance. Oral vancomycin stays in the gut and is used for C. difficile, not for a systemic infection."
+  },
+  {
+    "id": "pharm-10",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "pharmacology",
+    "difficulty": 5,
+    "tags": [
+      "lithium"
+    ],
+    "stem": "A client on lithium has been vomiting for two days and now has coarse tremor and confusion. Which action is the priority?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Hold the lithium, check a level, and notify the provider.",
+        "rationale": "Dehydration raises the lithium level. Coarse tremor and confusion suggest toxicity."
+      },
+      {
+        "id": "b",
+        "text": "Give the lithium with extra salt tablets the client bought online.",
+        "rationale": "The client should not self-adjust salt or keep taking lithium while toxic."
+      },
+      {
+        "id": "c",
+        "text": "Encourage ibuprofen for the body aches so the client can keep the lithium down.",
+        "rationale": "NSAIDs can raise lithium. They are not the fix for suspected toxicity."
+      },
+      {
+        "id": "d",
+        "text": "Double the dose tonight to make up for the vomited pills.",
+        "rationale": "Doubling a dose during dehydration is dangerous."
+      }
+    ],
+    "correct": "a",
+    "rationale": "Maintenance lithium levels are often about 0.6 to 1.2 mEq/L. Vomiting, diarrhea, coarse tremor, confusion, and unsteady gait suggest toxicity. Hold the drug, hydrate as ordered, and check a level. Steady salt and fluid intake prevent swings. Thiazides and NSAIDs can raise the level."
+  },
+  {
+    "id": "pharm-11",
+    "type": "sata",
+    "category": "physiological",
+    "subcategory": "pharmacology",
+    "difficulty": 3,
+    "tags": [
+      "loop"
+    ],
+    "stem": "A client is started on furosemide twice a day. Which teaching should the nurse include? Select all that apply.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Take the doses in the morning and early afternoon, not at bedtime.",
+        "rationale": "A late dose causes nighttime urination and falls."
+      },
+      {
+        "id": "b",
+        "text": "Report muscle cramps, weakness, or a thready pulse.",
+        "rationale": "These can be signs of low potassium."
+      },
+      {
+        "id": "c",
+        "text": "Weigh daily and report a gain of about 2 to 3 pounds in a day if the client also has heart failure.",
+        "rationale": "Daily weights show fluid changes. A sudden gain is reported."
+      },
+      {
+        "id": "d",
+        "text": "Use a potassium substitute freely even if the provider did not recommend one.",
+        "rationale": "Salt substitutes can be high in potassium. They are not added freely, especially with other drugs that raise potassium."
+      },
+      {
+        "id": "e",
+        "text": "Expect ringing in the ears after a very rapid intravenous push to be normal.",
+        "rationale": "Rapid intravenous furosemide can cause ototoxicity. Ringing is reported, not accepted as normal."
+      }
+    ],
+    "correct": [
+      "a",
+      "b",
+      "c"
+    ],
+    "rationale": "Loop diuretics cause fluid loss and low potassium. Time the doses early, watch weight and potassium, and report hearing changes. Do not give intravenous furosemide as a fast push."
+  },
+  {
+    "id": "pharm-12",
+    "type": "sata",
+    "category": "physiological",
+    "subcategory": "pharmacology",
+    "difficulty": 3,
+    "tags": [
+      "steroid"
+    ],
+    "stem": "A client has taken prednisone 40 mg daily for 6 weeks. Which teaching is correct? Select all that apply.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Do not stop the drug suddenly.",
+        "rationale": "Long courses suppress the adrenal response. Stopping abruptly can cause adrenal crisis."
+      },
+      {
+        "id": "b",
+        "text": "Take the dose with food.",
+        "rationale": "Food reduces stomach irritation."
+      },
+      {
+        "id": "c",
+        "text": "Expect blood glucose to rise, and report signs of infection even if fever is mild.",
+        "rationale": "Steroids raise glucose and can hide infection."
+      },
+      {
+        "id": "d",
+        "text": "Live vaccines are always a good idea during high-dose therapy.",
+        "rationale": "Live vaccines are generally avoided during significant immunosuppression."
+      },
+      {
+        "id": "e",
+        "text": "Black stools or vomiting blood should be reported.",
+        "rationale": "Steroids increase the risk of gastrointestinal bleeding."
+      }
+    ],
+    "correct": [
+      "a",
+      "b",
+      "c",
+      "e"
+    ],
+    "rationale": "After weeks of prednisone, taper rather than stop suddenly, take doses with food, and watch for high glucose, hidden infection, mood changes, weak bones, and bleeding. Live vaccines are generally avoided while the client is significantly immunosuppressed."
+  },
+  {
+    "id": "pharm-13",
+    "type": "sata",
+    "category": "physiological",
+    "subcategory": "pharmacology",
+    "difficulty": 3,
+    "tags": [
+      "inhaler"
+    ],
+    "stem": "A client uses albuterol and an inhaled fluticasone. Which teaching is correct? Select all that apply.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Use albuterol for sudden wheezing.",
+        "rationale": "Albuterol is the rescue bronchodilator."
+      },
+      {
+        "id": "b",
+        "text": "Use the bronchodilator before the inhaled steroid when both are due.",
+        "rationale": "Opening the airway first helps the steroid reach the lungs."
+      },
+      {
+        "id": "c",
+        "text": "Rinse the mouth after the steroid inhaler.",
+        "rationale": "Rinsing lowers the chance of thrush."
+      },
+      {
+        "id": "d",
+        "text": "The steroid inhaler is the rescue drug for a silent chest.",
+        "rationale": "An inhaled steroid is a controller, not the rescue drug for acute severe asthma."
+      },
+      {
+        "id": "e",
+        "text": "Tremor and a fast pulse can happen after albuterol.",
+        "rationale": "Those effects are common and are reported if they are severe or if breathing does not improve."
+      }
+    ],
+    "correct": [
+      "a",
+      "b",
+      "c",
+      "e"
+    ],
+    "rationale": "Albuterol is rescue and can cause tremor and tachycardia. Inhaled steroid is prevention. Use the bronchodilator first and rinse after the steroid. A client who can speak only single words or has a silent chest needs emergency care, not a teaching session."
+  },
+  {
+    "id": "pharm-14",
+    "type": "sata",
+    "category": "physiological",
+    "subcategory": "pharmacology",
+    "difficulty": 4,
+    "tags": [
+      "ssri"
+    ],
+    "stem": "A client starts sertraline. Which teaching should the nurse include? Select all that apply.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Mood may take several weeks to improve.",
+        "rationale": "SSRIs are not immediate mood treatments."
+      },
+      {
+        "id": "b",
+        "text": "Report new suicidal thoughts, especially early in treatment or when energy returns.",
+        "rationale": "Suicide risk can rise before mood improves. The client and family are told to report it."
+      },
+      {
+        "id": "c",
+        "text": "Do not combine it with an MAOI. A washout period is required.",
+        "rationale": "The combination can cause serotonin syndrome. The drugs are separated by a washout, often about two weeks for many MAOIs."
+      },
+      {
+        "id": "d",
+        "text": "Stop the drug today if one dose is missed, with no taper plan.",
+        "rationale": "SSRIs are not stopped abruptly. Missed-dose instructions come from the prescriber or the label."
+      },
+      {
+        "id": "e",
+        "text": "Report fever, confusion, and severe muscle twitching if another serotonergic drug is added.",
+        "rationale": "Those findings suggest serotonin syndrome."
+      }
+    ],
+    "correct": [
+      "a",
+      "b",
+      "c",
+      "e"
+    ],
+    "rationale": "Sertraline takes weeks, needs suicide watch early, and is not mixed with MAOIs. Stopping suddenly can cause discomfort. Serotonin syndrome is an emergency. Bleeding risk rises if the client also uses NSAIDs or anticoagulants."
+  },
+  {
+    "id": "pharm-15",
+    "type": "matrix-mr",
+    "category": "physiological",
+    "subcategory": "pharmacology",
+    "difficulty": 4,
+    "tags": [
+      "electrolytes"
+    ],
+    "stem": "For each drug, select every effect that is a typical concern. More than one may apply.",
+    "columns": [
+      {
+        "id": "lowk",
+        "text": "Low potassium"
+      },
+      {
+        "id": "highk",
+        "text": "High potassium"
+      },
+      {
+        "id": "cough",
+        "text": "Dry cough"
+      }
+    ],
+    "rows": [
+      {
+        "id": "fur",
+        "text": "Furosemide",
+        "rationale": "Loop diuretics waste potassium. They do not cause the ACE-inhibitor cough or high potassium."
+      },
+      {
+        "id": "spi",
+        "text": "Spironolactone",
+        "rationale": "Spironolactone spares potassium and can cause high potassium. It does not lower potassium and is not known for the ACE cough."
+      },
+      {
+        "id": "lis",
+        "text": "Lisinopril",
+        "rationale": "ACE inhibitors can raise potassium and cause a dry cough. They do not waste potassium the way loop diuretics do."
+      }
+    ],
+    "correct": {
+      "fur": [
+        "lowk"
+      ],
+      "spi": [
+        "highk"
+      ],
+      "lis": [
+        "highk",
+        "cough"
+      ]
+    },
+    "rationale": "Furosemide lowers potassium. Spironolactone raises it. Lisinopril can raise potassium and cause a dry cough. Clients on spironolactone or an ACE inhibitor should not add potassium salt substitutes unless the provider says to."
+  },
+  {
+    "id": "pharm-16",
+    "type": "matrix-mc",
+    "category": "physiological",
+    "subcategory": "pharmacology",
+    "difficulty": 3,
+    "tags": [
+      "antidote"
+    ],
+    "stem": "For each overdose or toxicity, choose the drug the nurse expects as the specific reversal agent when one is ordered.",
+    "columns": [
+      {
+        "id": "nal",
+        "text": "Naloxone"
+      },
+      {
+        "id": "vitk",
+        "text": "Vitamin K"
+      },
+      {
+        "id": "cal",
+        "text": "Calcium gluconate"
+      }
+    ],
+    "rows": [
+      {
+        "id": "op",
+        "text": "Opioid with breathing at 6 per minute",
+        "rationale": "Naloxone reverses opioids. Vitamin K and calcium do not."
+      },
+      {
+        "id": "war",
+        "text": "Warfarin with major bleeding and an INR far above the client's target",
+        "rationale": "Vitamin K reverses warfarin. Naloxone and calcium do not."
+      },
+      {
+        "id": "mag",
+        "text": "Magnesium sulfate infusion with absent reflexes and slow breathing",
+        "rationale": "Calcium gluconate opposes severe magnesium toxicity. The infusion is stopped first. Naloxone and vitamin K do not treat this."
+      }
+    ],
+    "correct": {
+      "op": "nal",
+      "war": "vitk",
+      "mag": "cal"
+    },
+    "rationale": "Match the reversal agent to the drug: naloxone for opioids, vitamin K for warfarin, and calcium gluconate for severe magnesium toxicity. Stopping the cause and supporting breathing still come first."
+  },
+  {
+    "id": "pharm-17",
+    "type": "matrix-mc",
+    "category": "physiological",
+    "subcategory": "pharmacology",
+    "difficulty": 2,
+    "tags": [
+      "insulin"
+    ],
+    "stem": "For each insulin, choose the timing point the nurse uses for safety.",
+    "columns": [
+      {
+        "id": "meal",
+        "text": "Give with food nearby"
+      },
+      {
+        "id": "basal",
+        "text": "Basal dose, do not mix"
+      },
+      {
+        "id": "mix",
+        "text": "Cloudy, may be mixed after clear insulin"
+      }
+    ],
+    "rows": [
+      {
+        "id": "lis",
+        "text": "Insulin lispro",
+        "rationale": "Lispro starts working in about 15 minutes. Food should be present so the client does not become hypoglycemic."
+      },
+      {
+        "id": "gla",
+        "text": "Insulin glargine",
+        "rationale": "Glargine is long-acting, usually once daily, and is not mixed with other insulins."
+      },
+      {
+        "id": "nph",
+        "text": "NPH insulin",
+        "rationale": "NPH is cloudy and is rolled. When it is mixed with regular insulin, the clear insulin is drawn before the cloudy insulin."
+      }
+    ],
+    "correct": {
+      "lis": "meal",
+      "gla": "basal",
+      "nph": "mix"
+    },
+    "rationale": "Rapid insulin is timed with food. Glargine is basal and unmixed. NPH is the cloudy insulin in the clear-before-cloudy mix. Regular insulin can also be given intravenously for diabetic ketoacidosis. The others are not."
+  },
+  {
+    "id": "pharm-18",
+    "type": "bowtie",
+    "category": "physiological",
+    "subcategory": "pharmacology",
+    "difficulty": 4,
+    "tags": [
+      "hypoglycemia"
+    ],
+    "stem": "A client who took insulin lispro is sweaty, shaky, and confused. A fingerstick glucose is 48 mg/dL. The client can swallow. Complete the bowtie.",
+    "actions": [
+      {
+        "id": "a1",
+        "text": "Give about 15 grams of fast carbohydrate, such as glucose tablets or 4 ounces of juice.",
+        "rationale": "A conscious client who can swallow is treated with rapid sugar."
+      },
+      {
+        "id": "a2",
+        "text": "Recheck the glucose in about 15 minutes and repeat the carbohydrate if it is still low.",
+        "rationale": "The 15-and-15 approach checks whether the first treatment worked."
+      },
+      {
+        "id": "a3",
+        "text": "Give another dose of lispro to stop the shaking.",
+        "rationale": "More insulin will drive the glucose lower."
+      },
+      {
+        "id": "a4",
+        "text": "Force fluids into the mouth of a client who becomes unconscious.",
+        "rationale": "An unconscious client is not given oral fluid because of aspiration. Use intravenous dextrose or glucagon as ordered."
+      },
+      {
+        "id": "a5",
+        "text": "Start the client on a treadmill to burn off the insulin.",
+        "rationale": "Exercise with a glucose of 48 can worsen hypoglycemia."
+      }
+    ],
+    "conditions": [
+      {
+        "id": "c1",
+        "text": "Hypoglycemia",
+        "rationale": "Sweating, shaking, confusion, and a glucose of 48 mg/dL are hypoglycemia."
+      },
+      {
+        "id": "c2",
+        "text": "Diabetic ketoacidosis",
+        "rationale": "Ketoacidosis has high glucose, not a glucose of 48."
+      },
+      {
+        "id": "c3",
+        "text": "Fluid overload",
+        "rationale": "These signs are not fluid overload."
+      },
+      {
+        "id": "c4",
+        "text": "Opioid overdose",
+        "rationale": "Opioid overdose features slow breathing, not a low glucose as the cause of sweating and shaking."
+      }
+    ],
+    "parameters": [
+      {
+        "id": "p1",
+        "text": "Repeat glucose",
+        "rationale": "The glucose is rechecked to see if treatment worked."
+      },
+      {
+        "id": "p2",
+        "text": "Return of clear thinking",
+        "rationale": "Mental status should improve as glucose rises."
+      },
+      {
+        "id": "p3",
+        "text": "Hair growth",
+        "rationale": "Hair growth is not an acute parameter."
+      },
+      {
+        "id": "p4",
+        "text": "Favorite color",
+        "rationale": "Color preference is irrelevant."
+      },
+      {
+        "id": "p5",
+        "text": "Shoe size",
+        "rationale": "Shoe size is irrelevant."
+      }
+    ],
+    "correct": {
+      "actions": [
+        "a1",
+        "a2"
+      ],
+      "condition": "c1",
+      "parameters": [
+        "p1",
+        "p2"
+      ]
+    },
+    "rationale": "This is hypoglycemia. If the client can swallow, give about 15 grams of fast carbohydrate and recheck in 15 minutes. If the client cannot swallow, do not pour liquid into the mouth. Use intravenous dextrose or glucagon and place the client on the side because glucagon can cause vomiting."
+  },
+  {
+    "id": "pharm-19",
+    "type": "dropdown-cloze",
+    "category": "physiological",
+    "subcategory": "pharmacology",
+    "difficulty": 3,
+    "tags": [
+      "levothyroxine"
+    ],
+    "stem": "Complete the teaching about levothyroxine.",
+    "parts": [
+      {
+        "kind": "text",
+        "text": "The client takes levothyroxine "
+      },
+      {
+        "kind": "blank",
+        "id": "b1",
+        "aria": "timing",
+        "options": [
+          {
+            "id": "am",
+            "text": "in the morning on an empty stomach",
+            "rationale": "Absorption is best on an empty stomach, commonly 30 to 60 minutes before breakfast."
+          },
+          {
+            "id": "ca",
+            "text": "at the same moment as a calcium tablet",
+            "rationale": "Calcium, iron, and antacids bind levothyroxine. Separate them by several hours."
+          },
+          {
+            "id": "skip",
+            "text": "only on days the client feels tired",
+            "rationale": "The drug is not taken by symptoms. It is usually a daily, long-term medicine."
+          }
+        ]
+      },
+      {
+        "kind": "text",
+        "text": " and calls the provider for "
+      },
+      {
+        "kind": "blank",
+        "id": "b2",
+        "aria": "excess",
+        "options": [
+          {
+            "id": "fast",
+            "text": "a pounding heart, chest pain, or feeling too hot and losing weight",
+            "rationale": "Those findings suggest too much thyroid hormone."
+          },
+          {
+            "id": "calm",
+            "text": "a steady morning routine",
+            "rationale": "A routine is desired, not a side effect to report."
+          },
+          {
+            "id": "yawn",
+            "text": "one yawn after lunch",
+            "rationale": "A single yawn is not a sign of excess hormone."
+          }
+        ]
+      },
+      {
+        "kind": "text",
+        "text": "."
+      }
+    ],
+    "correct": {
+      "b1": "am",
+      "b2": "fast"
+    },
+    "rationale": "Levothyroxine is taken in the morning on an empty stomach and is separated from calcium and iron. Chest pain, palpitations, heat intolerance, and unexpected weight loss can mean the dose is too high."
+  },
+  {
+    "id": "pharm-20",
+    "type": "dropdown-cloze",
+    "category": "physiological",
+    "subcategory": "pharmacology",
+    "difficulty": 4,
+    "tags": [
+      "oxytocin"
+    ],
+    "stem": "A client is receiving oxytocin for labor. Complete the safety statements.",
+    "parts": [
+      {
+        "kind": "text",
+        "text": "The nurse stops the oxytocin if contractions are too frequent or the fetal heart rate becomes nonreassuring, then "
+      },
+      {
+        "kind": "blank",
+        "id": "b1",
+        "aria": "next action",
+        "options": [
+          {
+            "id": "side",
+            "text": "turns the client to the side and notifies the provider",
+            "rationale": "Side-lying improves blood flow. The provider is told. A fluid bolus and oxygen are used if ordered or if the client is hypoxic."
+          },
+          {
+            "id": "more",
+            "text": "increases the oxytocin so labor finishes faster",
+            "rationale": "More oxytocin worsens too-frequent contractions and fetal distress."
+          },
+          {
+            "id": "walk",
+            "text": "sends the client to walk alone in the hall",
+            "rationale": "A client with a concerning fetal heart rate is not left to walk alone."
+          }
+        ]
+      },
+      {
+        "kind": "text",
+        "text": ". Too many contractions means more than "
+      },
+      {
+        "kind": "blank",
+        "id": "b2",
+        "aria": "frequency",
+        "options": [
+          {
+            "id": "five",
+            "text": "5 contractions in 10 minutes, averaged over 30 minutes",
+            "rationale": "Tachysystole is commonly more than 5 contractions in 10 minutes, averaged over 30 minutes."
+          },
+          {
+            "id": "one",
+            "text": "1 contraction each hour",
+            "rationale": "One contraction an hour is not too many."
+          },
+          {
+            "id": "twenty",
+            "text": "20 quiet minutes with no contractions",
+            "rationale": "A quiet uterus is not tachysystole."
+          }
+        ]
+      },
+      {
+        "kind": "text",
+        "text": "."
+      }
+    ],
+    "correct": {
+      "b1": "side",
+      "b2": "five"
+    },
+    "rationale": "Oxytocin is infused on a pump. Stop it for tachysystole or a concerning fetal heart rate, turn the client, and call the provider. Tachysystole is more than 5 contractions in 10 minutes averaged over a 30-minute window."
+  },
+  {
+    "id": "pharm-21",
+    "type": "drag-cloze",
+    "category": "physiological",
+    "subcategory": "pharmacology",
+    "difficulty": 3,
+    "tags": [
+      "phenytoin"
+    ],
+    "stem": "Complete the teaching a nurse gives before sending a client home on phenytoin.",
+    "sentence": [
+      {
+        "kind": "text",
+        "text": "A total phenytoin level is usually kept between "
+      },
+      {
+        "kind": "blank",
+        "id": "b1",
+        "aria": "range"
+      },
+      {
+        "kind": "text",
+        "text": ", and the nurse reports "
+      },
+      {
+        "kind": "blank",
+        "id": "b2",
+        "aria": "toxicity or danger"
+      },
+      {
+        "kind": "text",
+        "text": "."
+      }
+    ],
+    "options": [
+      {
+        "id": "o1",
+        "text": "10 and 20 mcg/mL",
+        "rationale": "The usual total phenytoin range is 10 to 20 mcg/mL. Free levels use a different range."
+      },
+      {
+        "id": "o2",
+        "text": "unsteady walking, slurred speech, or a new rash",
+        "rationale": "Ataxia and nystagmus suggest a high level. A rash can be a severe skin reaction and the drug is stopped and reported."
+      },
+      {
+        "id": "o3",
+        "text": "0.5 and 2 ng/mL",
+        "rationale": "That range is the traditional digoxin range, not phenytoin."
+      },
+      {
+        "id": "o4",
+        "text": "a desire to brush the teeth gently",
+        "rationale": "Gentle brushing is encouraged because of gum overgrowth. It is not a danger sign."
+      },
+      {
+        "id": "o5",
+        "text": "stopping the drug for one weekend to rest",
+        "rationale": "Phenytoin is not stopped suddenly because seizures can return."
+      }
+    ],
+    "correct": {
+      "b1": "o1",
+      "b2": "o2"
+    },
+    "rationale": "Total phenytoin is often 10 to 20 mcg/mL. Report imbalance, severe drowsiness, or rash. Do not stop the drug abruptly. Tube feedings can interfere with absorption, so the feed is paused around the dose per pharmacy guidance. Good mouth care helps with gum overgrowth."
+  },
+  {
+    "id": "pharm-22",
+    "type": "highlight-table",
+    "category": "physiological",
+    "subcategory": "pharmacology",
+    "difficulty": 4,
+    "tags": [
+      "safety"
+    ],
+    "stem": "Select the medication situations the nurse should question before giving the dose.",
+    "columns": [
+      "Client",
+      "Plan"
+    ],
+    "rows": [
+      {
+        "cells": [
+          {
+            "text": "Adult, apical pulse 50",
+            "selectable": false
+          },
+          {
+            "id": "c1",
+            "text": "Give digoxin now. Hold parameter is under 60.",
+            "selectable": true,
+            "rationale": "The pulse is below the hold parameter. The dose is held and the provider is called."
+          }
+        ]
+      },
+      {
+        "cells": [
+          {
+            "text": "Potassium 3.0 mEq/L",
+            "selectable": false
+          },
+          {
+            "id": "c2",
+            "text": "Give a new potassium chloride infusion by intravenous push.",
+            "selectable": true,
+            "rationale": "Potassium is never given by intravenous push, even when the level is low."
+          }
+        ]
+      },
+      {
+        "cells": [
+          {
+            "text": "Glucose 168 mg/dL before a meal",
+            "selectable": false
+          },
+          {
+            "id": "c3",
+            "text": "Give the ordered mealtime insulin lispro as the tray arrives.",
+            "selectable": true,
+            "rationale": "Mealtime lispro with food present is an expected action, not an error."
+          }
+        ]
+      },
+      {
+        "cells": [
+          {
+            "text": "Pregnant client",
+            "selectable": false
+          },
+          {
+            "id": "c4",
+            "text": "Give lisinopril for blood pressure.",
+            "selectable": true,
+            "rationale": "ACE inhibitors are avoided in pregnancy because they harm the fetus."
+          }
+        ]
+      }
+    ],
+    "correct": [
+      "c1",
+      "c2",
+      "c4"
+    ],
+    "rationale": "Question digoxin when the apical rate is under the hold point, any potassium push, and an ACE inhibitor in pregnancy. Mealtime insulin given as the food arrives is appropriate."
+  },
+  {
+    "id": "pharm-23",
+    "type": "highlight-text",
+    "category": "physiological",
+    "subcategory": "pharmacology",
+    "difficulty": 3,
+    "tags": [
+      "metformin"
+    ],
+    "stem": "Select the teaching points that are correct for metformin.",
+    "segments": [
+      {
+        "id": "s1",
+        "text": "It rarely causes low blood sugar when used alone.",
+        "selectable": true,
+        "rationale": "Metformin does not increase insulin release, so hypoglycemia is uncommon unless other drugs are added."
+      },
+      {
+        "id": "s2",
+        "text": " Stomach upset is a common early effect. ",
+        "selectable": true,
+        "rationale": "Nausea and diarrhea are common, especially at the start."
+      },
+      {
+        "id": "s3",
+        "text": "The client should keep taking it through repeated vomiting and poor kidney function without calling.",
+        "selectable": true,
+        "rationale": "Dehydration and poor kidney function raise the risk of lactic acidosis. The drug is held and the provider is called."
+      },
+      {
+        "id": "s4",
+        "text": " Around contrast studies, kidney function and the provider's plan guide whether to hold it.",
+        "selectable": true,
+        "rationale": "A blanket rule for every client is less accurate than checking kidney function and following the radiology plan."
+      }
+    ],
+    "correct": [
+      "s1",
+      "s2",
+      "s4"
+    ],
+    "rationale": "Metformin can upset the stomach and seldom causes hypoglycemia by itself. Hold it when the client is dehydrated, very ill, or has worsening kidneys, and follow the contrast plan. Lactic acidosis is rare but serious."
+  },
+  {
+    "id": "pharm-24",
+    "type": "ordered-response",
+    "category": "physiological",
+    "subcategory": "pharmacology",
+    "difficulty": 3,
+    "tags": [
+      "insulin"
+    ],
+    "stem": "The nurse is mixing regular insulin and NPH in one syringe. Place the steps in order.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Roll the NPH vial gently.",
+        "rationale": "NPH is cloudy and is mixed by rolling, not shaking."
+      },
+      {
+        "id": "b",
+        "text": "Inject air into the NPH vial equal to the NPH dose, and withdraw the needle without drawing insulin.",
+        "rationale": "Air goes into the cloudy vial first so the clear vial is not contaminated later."
+      },
+      {
+        "id": "c",
+        "text": "Inject air into the regular insulin vial and draw up the regular dose.",
+        "rationale": "Clear insulin is drawn before cloudy insulin."
+      },
+      {
+        "id": "d",
+        "text": "Draw up the NPH dose into the same syringe.",
+        "rationale": "Cloudy insulin is drawn last. If too much NPH is drawn, the syringe is discarded and the mix is started over."
+      }
+    ],
+    "correct": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "rationale": "Roll NPH, put air in NPH, put air in regular, draw regular, then draw NPH. Do not push a mixed dose back into either vial. Do not use this method for glargine or detemir."
+  }
+]

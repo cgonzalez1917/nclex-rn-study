@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Practice · Harborlight</title>
+  <meta name="description" content="Practice NCLEX-RN style questions with immediate feedback.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="practice">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><path fill="currentColor" d="M15 3h2v4h-2zM8 8h16l-2 6H10L8 8zm2 8h12v2H10zm1 4h10l2 9H9l2-9z"/></svg>
+        <span>Harborlight</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav id="site-nav" class="site-nav" aria-label="Primary">
+        <a href="practice.html" data-nav="practice">Practice</a>
+        <a href="exam.html" data-nav="exam">Mock exam</a>
+        <a href="dashboard.html" data-nav="dashboard">Progress</a>
+        <a href="review.html" data-nav="review">Missed</a>
+        <a href="flashcards.html" data-nav="flashcards">Flashcards</a>
+        <a href="plan.html" data-nav="plan">Study plan</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    <p id="app-status" class="status" role="status"></p>
+    <section id="practice-setup">
+      <h1>Practice</h1>
+      <p>Choose a topic, an item type, and how many questions you want. After you check an answer, you will see the points you earned and a rationale for every option. Multi-response items use partial credit.</p>
+      <p><a class="btn btn-ghost" href="practice.html?focus=weak&amp;autostart=1&amp;n=10">Practice my weakest areas</a></p>
+      <button type="button" class="btn" id="resume-practice" hidden>Resume the set in this tab</button>
+      <form id="practice-form" class="panel">
+        <div class="filters">
+          <div class="field">
+            <label for="filter-category">Category</label>
+            <select id="filter-category" name="category"><option value="">All categories</option></select>
+          </div>
+          <div class="field">
+            <label for="filter-sub">Subcategory</label>
+            <select id="filter-sub" name="sub"><option value="">All subcategories</option></select>
+          </div>
+          <div class="field">
+            <label for="filter-type">Item type</label>
+            <select id="filter-type" name="type"><option value="">All types</option></select>
+          </div>
+          <div class="field">
+            <label for="filter-count">How many</label>
+            <select id="filter-count" name="count">
+              <option value="5">5</option>
+              <option value="10" selected>10</option>
+              <option value="20">20</option>
+              <option value="30">30</option>
+            </select>
+          </div>
+        </div>
+        <div class="actions"><button type="submit" class="btn btn-primary" id="start-practice">Start practice</button></div>
+      </form>
+      <h2>Unfolding case studies</h2>
+      <p>Each case has 6 items and follows the clinical judgment steps, from recognizing cues through evaluating outcomes.</p>
+      <div id="case-list"></div>
+    </section>
+    <section id="practice-run" hidden></section>
+  </main>
+  <footer class="site-footer"><div class="wrap"><p>Harborlight is a study aid, not medical advice. It is not affiliated with or endorsed by NCSBN.</p></div></footer>
+  <script src="js/util.js"></script>
+  <script src="js/labels.js"></script>
+  <script src="js/score.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/bank.js"></script>
+  <script src="js/render.js"></script>
+  <script src="js/nav.js"></script>
+  <script src="js/practice.js"></script>
+</body>
+</html>

@@ -1,0 +1,172 @@
+{
+  "id": "case-pre",
+  "title": "Amina Diallo, 29 years old: headache at 34 weeks",
+  "tabs": [
+    {
+      "id": "history",
+      "title": "History",
+      "body": "Amina Diallo, 29, is pregnant for the first time at 34 weeks. She arrived with a severe headache and spots in her vision. She has had no vaginal bleeding. The baby has been moving. She has no asthma."
+    },
+    {
+      "id": "vitals",
+      "title": "Vital Signs",
+      "columns": ["Time", "BP", "HR", "RR", "SpO2"],
+      "rows": [["0900", "172/112", "96", "18", "98% on room air"]]
+    },
+    {
+      "id": "notes",
+      "title": "Nurses' Notes",
+      "body": "0900. Face and hands are swollen. Deep tendon reflexes are 3+ with one beat of clonus. She has pain high in the abdomen, under the right ribs. Urine dipstick protein is 3+. Fetal heart rate is 140 and reactive."
+    },
+    {
+      "id": "labs",
+      "title": "Laboratory Results",
+      "columns": ["Test", "Result"],
+      "rows": [["Platelets", "98,000/mm3"], ["AST", "86 U/L"], ["ALT", "92 U/L"], ["Creatinine", "0.9 mg/dL"]]
+    }
+  ],
+  "items": [
+    {
+      "id": "case-pre-1",
+      "type": "highlight-text",
+      "category": "physiological",
+      "subcategory": "reduction-of-risk",
+      "difficulty": 3,
+      "step": "recognize-cues",
+      "stem": "Select the findings that are severe features and need urgent follow-up.",
+      "segments": [
+        {"id": "s1", "text": "Blood pressure 172/112", "selectable": true, "rationale": "A pressure at or above 160 systolic or 110 diastolic is severe-range hypertension in pregnancy."},
+        {"id": "s2", "text": " with a headache and spots in the vision. ", "selectable": true, "rationale": "Headache and visual changes are neurologic severe features."},
+        {"id": "s3", "text": "Pain under the right ribs", "selectable": true, "rationale": "Epigastric or right-upper-quadrant pain can mean liver involvement."},
+        {"id": "s4", "text": ". She prefers a certain brand of prenatal vitamin.", "selectable": true, "rationale": "A vitamin brand is not a severe feature."},
+        {"id": "s5", "text": " Reflexes 3+ with clonus.", "selectable": true, "rationale": "Hyperreflexia with clonus raises concern for seizure."}
+      ],
+      "correct": ["s1", "s2", "s3", "s5"],
+      "rationale": "Severe features include severe-range blood pressure, headache, visual changes, epigastric pain, and hyperreflexia with clonus. Low platelets and higher liver enzymes in the chart support the same concern. A vitamin preference does not."
+    },
+    {
+      "id": "case-pre-2",
+      "type": "drag-cloze",
+      "category": "physiological",
+      "subcategory": "physiological-adaptation",
+      "difficulty": 4,
+      "step": "analyze-cues",
+      "stem": "Complete the sentence about the main risk.",
+      "sentence": [
+        {"kind": "text", "text": "Amina is at greatest risk for "},
+        {"kind": "blank", "id": "b1", "aria": "risk"},
+        {"kind": "text", "text": " as shown by "},
+        {"kind": "blank", "id": "b2", "aria": "evidence"},
+        {"kind": "text", "text": "."}
+      ],
+      "options": [
+        {"id": "o1", "text": "a seizure", "rationale": "Severe preeclampsia can progress to eclampsia, which is a seizure."},
+        {"id": "o2", "text": "severe-range blood pressure, headache, and clonus", "rationale": "These neurologic and blood-pressure findings are the evidence for seizure risk."},
+        {"id": "o3", "text": "hypoglycemia", "rationale": "Nothing in the record shows a low glucose."},
+        {"id": "o4", "text": "a preference for tea", "rationale": "A drink preference is not evidence of seizure risk."},
+        {"id": "o5", "text": "a common cold", "rationale": "There is no cold in the history."}
+      ],
+      "correct": {"b1": "o1", "b2": "o2"},
+      "rationale": "The combination of severe hypertension, headache, visual change, and clonus means seizure is the risk to prevent. Low platelets and high liver enzymes also mean she needs close watching for worsening disease."
+    },
+    {
+      "id": "case-pre-3",
+      "type": "multiple-choice",
+      "category": "physiological",
+      "subcategory": "pharmacology",
+      "difficulty": 3,
+      "step": "prioritize-hypotheses",
+      "stem": "Which problem should the nurse treat as the priority?",
+      "options": [
+        {"id": "a", "text": "Preventing a seizure and lowering severe-range blood pressure with the ordered pregnancy-safe drugs.", "rationale": "Seizure and stroke from severe hypertension are the immediate threats."},
+        {"id": "b", "text": "Teaching infant car-seat brands before any medication.", "rationale": "Teaching can wait. The blood pressure and seizure risk cannot."},
+        {"id": "c", "text": "Starting lisinopril because it is a common blood-pressure pill.", "rationale": "ACE inhibitors harm the fetus and are not used."},
+        {"id": "d", "text": "Sending her home to rest without treatment because the baby is moving.", "rationale": "Severe features are not managed by sending her home untreated."}
+      ],
+      "correct": "a",
+      "rationale": "The priority is seizure prevention and controlled lowering of severe-range pressure, plus fetal monitoring. Teaching and discharge wait until she is stable."
+    },
+    {
+      "id": "case-pre-4",
+      "type": "matrix-mc",
+      "category": "physiological",
+      "subcategory": "pharmacology",
+      "difficulty": 4,
+      "step": "generate-solutions",
+      "stem": "For each action, choose whether it is indicated.",
+      "columns": [
+        {"id": "yes", "text": "Indicated"},
+        {"id": "no", "text": "Not indicated"}
+      ],
+      "rows": [
+        {"id": "mag", "text": "Magnesium sulfate infusion to prevent seizures, with calcium gluconate nearby.", "rationale": "Magnesium is the seizure-prevention drug. Calcium gluconate is kept ready for toxicity."},
+        {"id": "ace", "text": "Lisinopril to lower the blood pressure.", "rationale": "ACE inhibitors are contraindicated in pregnancy."},
+        {"id": "quiet", "text": "A quiet room, seizure precautions, and continuous fetal monitoring.", "rationale": "Low stimulation and fetal monitoring are part of care while birth timing is decided."},
+        {"id": "meth", "text": "Methylergonovine in case the uterus later feels boggy, given her blood pressure of 172/112.", "rationale": "Methylergonovine raises blood pressure and is avoided when pressure is already severe."}
+      ],
+      "correct": {"mag": "yes", "ace": "no", "quiet": "yes", "meth": "no"},
+      "rationale": "Use magnesium, a quiet environment, and fetal monitoring. Control pressure with a pregnancy-appropriate drug such as labetalol, hydralazine, or nifedipine as ordered. Do not use an ACE inhibitor or methylergonovine."
+    },
+    {
+      "id": "case-pre-5",
+      "type": "multiple-choice",
+      "category": "physiological",
+      "subcategory": "pharmacology",
+      "difficulty": 4,
+      "step": "take-action",
+      "update": {
+        "note": "The magnesium infusion is running. A new assessment is done.",
+        "tabs": [
+          {
+            "id": "notes",
+            "title": "Nurses' Notes",
+            "body": "1100. Respirations 8 per minute. Deep tendon reflexes are absent. Urine output has been 15 mL for the past hour. She is drowsy. The magnesium is still infusing at the maintenance rate."
+          }
+        ]
+      },
+      "stem": "Magnesium is still infusing. What should the nurse do first?",
+      "options": [
+        {"id": "a", "text": "Stop the magnesium, support breathing, and notify the provider. Calcium gluconate should be ready.", "rationale": "Absent reflexes, slow breathing, and low urine output are magnesium toxicity. The infusion stops immediately."},
+        {"id": "b", "text": "Increase the magnesium because the reflexes disappeared.", "rationale": "Absent reflexes mean too much magnesium, not too little."},
+        {"id": "c", "text": "Give the next liter faster so the urine output rises.", "rationale": "More magnesium will worsen toxicity. Urine output is low because the kidneys are not clearing the drug."},
+        {"id": "d", "text": "Document the findings and recheck in 2 hours.", "rationale": "A respiratory rate of 8 cannot wait 2 hours."}
+      ],
+      "correct": "a",
+      "rationale": "Toxicity is a clinical diagnosis: loss of reflexes, breathing under a safe rate, and low urine output. Stop the infusion, give oxygen, call for help, and give calcium gluconate if ordered. Flushing alone during the loading dose can be an expected effect. This picture is not just flushing."
+    },
+    {
+      "id": "case-pre-6",
+      "type": "sata",
+      "category": "physiological",
+      "subcategory": "reduction-of-risk",
+      "difficulty": 3,
+      "step": "evaluate-outcomes",
+      "update": {
+        "note": "Magnesium was stopped, calcium gluconate was given, and breathing recovered. Blood pressure treatment is in progress.",
+        "tabs": [
+          {
+            "id": "vitals",
+            "title": "Vital Signs",
+            "columns": ["Time", "BP", "HR", "RR", "SpO2"],
+            "rows": [["1230", "142/88", "88", "16", "98% on room air"]]
+          },
+          {
+            "id": "notes",
+            "title": "Nurses' Notes",
+            "body": "1230. Headache is mild. Vision is clear. Reflexes are 2+ and there is no clonus. Urine output is 40 mL this hour. Fetal heart rate is 145 with accelerations."
+          }
+        ]
+      },
+      "stem": "Which findings show she is improving? Select all that apply.",
+      "options": [
+        {"id": "a", "text": "Blood pressure 142/88.", "rationale": "The severe-range pressure has come down. She still needs close watching, but this is improvement."},
+        {"id": "b", "text": "Reflexes 2+ and no clonus.", "rationale": "Reflexes have returned to a safer level after the magnesium was stopped, and clonus is gone."},
+        {"id": "c", "text": "A clear improvement in the headache and vision.", "rationale": "Resolving neurologic symptoms is a good sign."},
+        {"id": "d", "text": "Respirations 16 and oxygen saturation 98 percent.", "rationale": "Breathing has recovered from the magnesium toxicity."},
+        {"id": "e", "text": "A new plan to restart the magnesium at the same high rate without reassessment.", "rationale": "Restarting the same rate that caused toxicity, without a new plan, is not an improvement."}
+      ],
+      "correct": ["a", "b", "c", "d"],
+      "rationale": "Improvement is a lower blood pressure, clearer vision, less headache, safer reflexes, and recovered breathing. Magnesium is not restarted at the toxic rate. She still needs monitoring, and birth planning continues with the provider."
+    }
+  ]
+}

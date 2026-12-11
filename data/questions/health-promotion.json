@@ -1,0 +1,596 @@
+[
+  {
+    "id": "hpm-01",
+    "type": "multiple-choice",
+    "category": "health-promotion",
+    "subcategory": "health-promotion",
+    "difficulty": 2,
+    "tags": [
+      "pregnancy"
+    ],
+    "stem": "A client planning a pregnancy asks what supplement to start now. Which teaching is best?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Start folic acid now, before conception, unless the provider gives a different dose.",
+        "rationale": "Folic acid before pregnancy and in early pregnancy lowers the risk of neural tube defects. A common dose for most people is 400 micrograms daily."
+      },
+      {
+        "id": "b",
+        "text": "Avoid all vitamins until the second trimester.",
+        "rationale": "Waiting until the second trimester misses the weeks when the neural tube is forming."
+      },
+      {
+        "id": "c",
+        "text": "Take extra vitamin A in large doses to strengthen the pregnancy.",
+        "rationale": "High-dose vitamin A can harm a fetus. It is not the supplement to recommend freely."
+      },
+      {
+        "id": "d",
+        "text": "Use herbal weight-loss products to start the pregnancy at a lower weight.",
+        "rationale": "Weight-loss herbs are not safe pregnancy advice and may be harmful."
+      }
+    ],
+    "correct": "a",
+    "rationale": "People who could become pregnant are taught to take folic acid before conception. The usual amount for most is 400 micrograms a day. A higher dose is a provider decision after a prior neural tube defect. Large doses of vitamin A are avoided."
+  },
+  {
+    "id": "hpm-02",
+    "type": "multiple-choice",
+    "category": "health-promotion",
+    "subcategory": "health-promotion",
+    "difficulty": 1,
+    "tags": [
+      "newborn"
+    ],
+    "stem": "A new parent asks how the baby should sleep at home. Which response is best?",
+    "options": [
+      {
+        "id": "a",
+        "text": "On the stomach, on a soft pillow, so the baby feels secure.",
+        "rationale": "Stomach sleeping and soft bedding raise the risk of sleep-related death."
+      },
+      {
+        "id": "b",
+        "text": "On the back, on a firm flat surface, in the parent's room but not in the adult bed, with no loose blankets.",
+        "rationale": "Back sleeping on a firm surface in a separate sleep space in the same room is the safer plan."
+      },
+      {
+        "id": "c",
+        "text": "In a car seat for every nap so the head stays positioned.",
+        "rationale": "Car seats are for travel, not routine sleep. The chin can flex and block the airway."
+      },
+      {
+        "id": "d",
+        "text": "On the side, propped with a rolled towel.",
+        "rationale": "Side sleeping is unstable, and a rolled towel is soft bedding the baby can roll into."
+      }
+    ],
+    "correct": "b",
+    "rationale": "Teach back to sleep, a firm mattress, a bare sleep space, and room-sharing without bed-sharing. Avoid pillows, loose blankets, and routine sleep in a car seat."
+  },
+  {
+    "id": "hpm-03",
+    "type": "multiple-choice",
+    "category": "health-promotion",
+    "subcategory": "health-promotion",
+    "difficulty": 3,
+    "tags": [
+      "vaccines"
+    ],
+    "stem": "A client who is 12 weeks pregnant asks which vaccines are appropriate now. Which statement should the nurse make?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Measles-mumps-rubella and varicella vaccines are fine because they are live and work quickly.",
+        "rationale": "Live vaccines such as MMR and varicella are not given during pregnancy."
+      },
+      {
+        "id": "b",
+        "text": "Inactivated influenza vaccine can be given during pregnancy, and Tdap is given in each pregnancy, often in the late second or third trimester.",
+        "rationale": "Inactivated flu vaccine is recommended in pregnancy. Tdap is given in every pregnancy so the newborn gets antibodies."
+      },
+      {
+        "id": "c",
+        "text": "No vaccines are allowed at any point in pregnancy.",
+        "rationale": "Some inactivated vaccines are recommended in pregnancy. A blanket refusal is not correct."
+      },
+      {
+        "id": "d",
+        "text": "The nasal spray flu vaccine is preferred because it is live.",
+        "rationale": "The live nasal flu vaccine is not used in pregnancy. The inactivated injection is the one used."
+      }
+    ],
+    "correct": "b",
+    "rationale": "Pregnancy is a time for inactivated influenza vaccine and for Tdap during each pregnancy. Live vaccines, including MMR, varicella, and live nasal flu vaccine, are deferred."
+  },
+  {
+    "id": "hpm-04",
+    "type": "multiple-choice",
+    "category": "health-promotion",
+    "subcategory": "health-promotion",
+    "difficulty": 3,
+    "tags": [
+      "development"
+    ],
+    "stem": "A 4-year-old needs an injection. The child says the shot will make all their blood fall out. Which response fits this age?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Explain cellular immunity in detail so the child can reason abstractly.",
+        "rationale": "Abstract explanations do not match preschool thinking."
+      },
+      {
+        "id": "b",
+        "text": "Use simple words, show the equipment, and say the body has plenty of blood and the bandage will cover a tiny spot.",
+        "rationale": "Preschoolers use concrete, sometimes magical ideas and fear body injury. A short, concrete correction helps."
+      },
+      {
+        "id": "c",
+        "text": "Tell the child that brave children do not ask questions.",
+        "rationale": "Shaming increases fear and does not correct the misunderstanding."
+      },
+      {
+        "id": "d",
+        "text": "Ask the child to sign the consent form.",
+        "rationale": "A 4-year-old does not give legal consent. A parent or guardian does. The child can still be told what will happen."
+      }
+    ],
+    "correct": "b",
+    "rationale": "Preschoolers think in concrete ways and may fear that a procedure will damage the body. Use simple words, let them see safe equipment, and correct the fear without shame."
+  },
+  {
+    "id": "hpm-05",
+    "type": "multiple-choice",
+    "category": "health-promotion",
+    "subcategory": "health-promotion",
+    "difficulty": 2,
+    "tags": [
+      "development"
+    ],
+    "stem": "Which statement by a 15-year-old shows a developmental need the nurse should support during a clinic visit?",
+    "options": [
+      {
+        "id": "a",
+        "text": "'Please explain the plan to me, not only to my parent, and let me ask questions privately.'",
+        "rationale": "Adolescents need privacy, a say in decisions, and information given directly to them."
+      },
+      {
+        "id": "b",
+        "text": "'I should sit on my parent's lap for the whole exam.'",
+        "rationale": "Lap-sitting is a toddler or younger-child comfort pattern, not the usual adolescent need."
+      },
+      {
+        "id": "c",
+        "text": "'Do not tell me anything. I cannot understand cause and effect.'",
+        "rationale": "Adolescents can use abstract thought. Excluding them is not supportive."
+      },
+      {
+        "id": "d",
+        "text": "'I only learn by putting objects in my mouth.'",
+        "rationale": "Mouthing objects is infant exploration, not adolescent learning."
+      }
+    ],
+    "correct": "a",
+    "rationale": "Teens are building identity and want privacy and participation. Speak to the teen, offer time without the parent when it is safe, and keep the parent involved as the teen and the situation require."
+  },
+  {
+    "id": "hpm-06",
+    "type": "multiple-choice",
+    "category": "health-promotion",
+    "subcategory": "health-promotion",
+    "difficulty": 2,
+    "tags": [
+      "older-adult"
+    ],
+    "stem": "An independent 78-year-old asks how to lower the chance of a broken hip. Which teaching is best?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Stay in a chair most of the day so the bones are not stressed.",
+        "rationale": "Inactivity weakens bone and muscle and increases falls."
+      },
+      {
+        "id": "b",
+        "text": "Do weight-bearing activity as tolerated, get enough calcium and vitamin D from food or supplements the provider agrees with, and remove trip hazards at home.",
+        "rationale": "Bone strength, vitamin D and calcium, and a safer home work together to reduce fractures."
+      },
+      {
+        "id": "c",
+        "text": "Take a neighbor's leftover opioid so walking does not hurt.",
+        "rationale": "Using someone else's opioid is unsafe and can cause falls from sedation."
+      },
+      {
+        "id": "d",
+        "text": "Stop all dairy because calcium causes fractures.",
+        "rationale": "Calcium does not cause typical osteoporotic fractures. Adequate calcium is part of bone health."
+      }
+    ],
+    "correct": "b",
+    "rationale": "Fracture prevention in older adults combines safe activity, enough calcium and vitamin D, and fall-proofing the home. Sedating drugs and inactivity work against that goal."
+  },
+  {
+    "id": "hpm-07",
+    "type": "multiple-choice",
+    "category": "health-promotion",
+    "subcategory": "health-promotion",
+    "difficulty": 3,
+    "tags": [
+      "screening"
+    ],
+    "stem": "A 46-year-old client at average risk asks when colon cancer screening usually starts. Which response is best?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Screening for an average-risk adult often starts at age 45, and the exact test is chosen with the provider.",
+        "rationale": "Current widely used guidance starts average-risk screening at 45. The method can be a colonoscopy or another approved test."
+      },
+      {
+        "id": "b",
+        "text": "Screening is useless until age 70, so no test is discussed before then.",
+        "rationale": "Waiting until 70 misses the age when average-risk screening is already recommended."
+      },
+      {
+        "id": "c",
+        "text": "A single home stool test at age 30 finishes screening for life.",
+        "rationale": "One test does not complete a lifetime plan, and 30 is early for average risk unless there is a special history."
+      },
+      {
+        "id": "d",
+        "text": "Screening is only for people who already see blood every day.",
+        "rationale": "Screening is for people without symptoms. Visible bleeding needs a prompt visit, not a routine screening schedule."
+      }
+    ],
+    "correct": "a",
+    "rationale": "For average risk, colon cancer screening is commonly started at 45. Higher-risk clients may start sooner. The nurse encourages a choice made with the provider because guidelines can change."
+  },
+  {
+    "id": "hpm-08",
+    "type": "sata",
+    "category": "health-promotion",
+    "subcategory": "health-promotion",
+    "difficulty": 3,
+    "tags": [
+      "pregnancy"
+    ],
+    "stem": "A client at 30 weeks of pregnancy asks what to report right away. Which warnings should the nurse include? Select all that apply.",
+    "options": [
+      {
+        "id": "a",
+        "text": "A severe headache with spots in the vision.",
+        "rationale": "Headache and visual changes can be signs of severe high blood pressure in pregnancy."
+      },
+      {
+        "id": "b",
+        "text": "Vaginal bleeding or fluid leaking from the vagina.",
+        "rationale": "Bleeding or rupture of membranes needs prompt evaluation."
+      },
+      {
+        "id": "c",
+        "text": "A clear decrease in the baby's usual movements.",
+        "rationale": "Less movement can mean fetal distress and is not watched at home without a call."
+      },
+      {
+        "id": "d",
+        "text": "Mild ankle swelling at the end of a day of standing.",
+        "rationale": "Mild dependent edema can be common. Sudden swelling of the face or hands is different and should be reported."
+      },
+      {
+        "id": "e",
+        "text": "Pain high in the abdomen, under the ribs, that does not feel like heartburn.",
+        "rationale": "Epigastric pain can be a severe feature of preeclampsia and should be reported."
+      }
+    ],
+    "correct": [
+      "a",
+      "b",
+      "c",
+      "e"
+    ],
+    "rationale": "Teach urgent calls for headache with visual change, bleeding, leaking fluid, less fetal movement, and epigastric pain. Mild end-of-day ankle swelling is often ordinary, but sudden face or hand swelling is not."
+  },
+  {
+    "id": "hpm-09",
+    "type": "sata",
+    "category": "health-promotion",
+    "subcategory": "health-promotion",
+    "difficulty": 2,
+    "tags": [
+      "newborn"
+    ],
+    "stem": "Which findings in a 6-hour-old newborn should the nurse report promptly? Select all that apply.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Axillary temperature 35.8 C after drying and skin-to-skin.",
+        "rationale": "A low temperature that does not correct needs action. Newborns lose heat quickly and a low temperature can signal infection or low glucose."
+      },
+      {
+        "id": "b",
+        "text": "Jitteriness and poor feeding.",
+        "rationale": "Jitteriness with poor feeding can be hypoglycemia or another illness and needs a glucose check and provider notification."
+      },
+      {
+        "id": "c",
+        "text": "Respiratory rate 44 breaths per minute while quiet, with no retractions.",
+        "rationale": "A quiet newborn respiratory rate in the 30s to 60s without distress is expected."
+      },
+      {
+        "id": "d",
+        "text": "Heart rate 138 beats per minute and pink with crying.",
+        "rationale": "A newborn heart rate around 110 to 160 and pink color with crying is expected."
+      },
+      {
+        "id": "e",
+        "text": "Nasal flaring and grunting with every breath.",
+        "rationale": "Grunting and flaring are signs of respiratory distress and are reported immediately."
+      }
+    ],
+    "correct": [
+      "a",
+      "b",
+      "e"
+    ],
+    "rationale": "Report low temperature, poor feeding with jitteriness, and signs of respiratory distress. A heart rate in the usual newborn range and a quiet respiratory rate without distress can be expected. Nursery glucose cutoffs differ, so follow that unit's protocol."
+  },
+  {
+    "id": "hpm-10",
+    "type": "sata",
+    "category": "health-promotion",
+    "subcategory": "health-promotion",
+    "difficulty": 2,
+    "tags": [
+      "teaching"
+    ],
+    "stem": "A nurse is teaching a community class about ordinary adult activity. Which points are appropriate? Select all that apply.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Aim for about 150 minutes of moderate activity each week, if the provider has not set a limit.",
+        "rationale": "About 150 minutes a week of moderate activity is a common adult goal."
+      },
+      {
+        "id": "b",
+        "text": "Stop tobacco, and if that is hard, ask for a cessation plan.",
+        "rationale": "Tobacco cessation is one of the highest-yield health actions at any age."
+      },
+      {
+        "id": "c",
+        "text": "A blood pressure of 180/110 can be watched at home for several weeks before any call.",
+        "rationale": "Severe-range blood pressure needs prompt care, not weeks of watching."
+      },
+      {
+        "id": "d",
+        "text": "Use a seat belt, and put infants in a rear-facing car seat.",
+        "rationale": "Seat belts and a correct car seat prevent injury. Infants ride rear-facing."
+      },
+      {
+        "id": "e",
+        "text": "Drink alcohol heavily each night because it lowers stress.",
+        "rationale": "Heavy drinking is not health teaching. Alcohol is avoided in pregnancy and limited otherwise."
+      }
+    ],
+    "correct": [
+      "a",
+      "b",
+      "d"
+    ],
+    "rationale": "Health teaching for adults includes activity, stopping tobacco, and injury prevention such as seat belts and car seats. Severely high blood pressure is not a watch-and-wait finding, and heavy drinking is not advised."
+  },
+  {
+    "id": "hpm-11",
+    "type": "dropdown-cloze",
+    "category": "health-promotion",
+    "subcategory": "health-promotion",
+    "difficulty": 3,
+    "tags": [
+      "development"
+    ],
+    "stem": "Complete the teaching about Erikson's stages using the client's age.",
+    "parts": [
+      {
+        "kind": "text",
+        "text": "A 2-year-old who wants to feed themselves is working on "
+      },
+      {
+        "kind": "blank",
+        "id": "b1",
+        "aria": "toddler task",
+        "options": [
+          {
+            "id": "auto",
+            "text": "autonomy",
+            "rationale": "Toddlers need safe chances to choose and do things themselves."
+          },
+          {
+            "id": "iden",
+            "text": "identity",
+            "rationale": "Identity is the adolescent task, not the toddler task."
+          },
+          {
+            "id": "gen",
+            "text": "generativity",
+            "rationale": "Generativity is a middle-adult task of contributing to others."
+          }
+        ]
+      },
+      {
+        "kind": "text",
+        "text": ". A 72-year-old looking back at life with satisfaction is working on "
+      },
+      {
+        "kind": "blank",
+        "id": "b2",
+        "aria": "older-adult task",
+        "options": [
+          {
+            "id": "int",
+            "text": "integrity",
+            "rationale": "Older adults review life and can reach a sense of integrity rather than despair."
+          },
+          {
+            "id": "trust",
+            "text": "trust",
+            "rationale": "Trust is the infant task."
+          },
+          {
+            "id": "init",
+            "text": "initiative",
+            "rationale": "Initiative is the preschool task."
+          }
+        ]
+      },
+      {
+        "kind": "text",
+        "text": "."
+      }
+    ],
+    "correct": {
+      "b1": "auto",
+      "b2": "int"
+    },
+    "rationale": "Toddlers practice autonomy. Older adults review life for integrity. Identity belongs to adolescence, trust to infancy, and initiative to the preschool years."
+  },
+  {
+    "id": "hpm-12",
+    "type": "drag-cloze",
+    "category": "health-promotion",
+    "subcategory": "health-promotion",
+    "difficulty": 3,
+    "tags": [
+      "pregnancy"
+    ],
+    "stem": "A client is Rh-negative and not sensitized. Complete the sentence about routine prevention.",
+    "sentence": [
+      {
+        "kind": "text",
+        "text": "The nurse anticipates Rh immune globulin around "
+      },
+      {
+        "kind": "blank",
+        "id": "b1",
+        "aria": "timing"
+      },
+      {
+        "kind": "text",
+        "text": " and again "
+      },
+      {
+        "kind": "blank",
+        "id": "b2",
+        "aria": "later dose"
+      },
+      {
+        "kind": "text",
+        "text": "."
+      }
+    ],
+    "options": [
+      {
+        "id": "o1",
+        "text": "28 weeks of pregnancy",
+        "rationale": "An unsensitized Rh-negative client usually receives Rh immune globulin at about 28 weeks."
+      },
+      {
+        "id": "o2",
+        "text": "within 72 hours after birth if the newborn is Rh-positive",
+        "rationale": "A postpartum dose is given if the baby is Rh-positive, typically within 72 hours."
+      },
+      {
+        "id": "o3",
+        "text": "only if the client is Rh-positive",
+        "rationale": "Rh immune globulin is for Rh-negative clients, not Rh-positive clients."
+      },
+      {
+        "id": "o4",
+        "text": "instead of all prenatal visits",
+        "rationale": "The injection does not replace prenatal care."
+      },
+      {
+        "id": "o5",
+        "text": "as a live vaccine in the first trimester",
+        "rationale": "Rh immune globulin is not a live vaccine and is not the first-trimester immunization plan."
+      }
+    ],
+    "correct": {
+      "b1": "o1",
+      "b2": "o2"
+    },
+    "rationale": "Unsensitized Rh-negative clients usually receive Rh immune globulin at about 28 weeks and again after birth if the baby is Rh-positive. It is also used after some procedures that can mix blood. It is not a live vaccine."
+  },
+  {
+    "id": "hpm-13",
+    "type": "ordered-response",
+    "category": "health-promotion",
+    "subcategory": "health-promotion",
+    "difficulty": 2,
+    "tags": [
+      "teaching"
+    ],
+    "stem": "A nurse is teaching a school-age child how to use a metered-dose inhaler without a spacer. Place the steps in order.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Shake the inhaler.",
+        "rationale": "Shaking mixes the medicine before a puff."
+      },
+      {
+        "id": "b",
+        "text": "Breathe out, away from the inhaler.",
+        "rationale": "Exhaling first makes room for a deeper breath of medicine."
+      },
+      {
+        "id": "c",
+        "text": "Seal the lips around the mouthpiece, press the canister, and breathe in slowly.",
+        "rationale": "The puff and the slow breath happen together so medicine reaches the lungs."
+      },
+      {
+        "id": "d",
+        "text": "Hold the breath for about 10 seconds if that is comfortable.",
+        "rationale": "A short breath-hold lets medicine settle. The child should not be forced to the point of distress."
+      }
+    ],
+    "correct": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "rationale": "Shake, breathe out, inhale slowly as the canister is pressed, then hold the breath briefly. A spacer is often easier for children. If the medicine is a steroid, the mouth is rinsed afterward."
+  },
+  {
+    "id": "hpm-14",
+    "type": "multiple-choice",
+    "category": "health-promotion",
+    "subcategory": "health-promotion",
+    "difficulty": 3,
+    "tags": [
+      "diabetes"
+    ],
+    "stem": "A client without a diabetes diagnosis has a glycated hemoglobin of 6.6 percent. What should the nurse explain?",
+    "options": [
+      {
+        "id": "a",
+        "text": "This result is in the usual nondiabetic range, so no follow-up is needed.",
+        "rationale": "A result of 6.5 percent or higher is in the diabetes range, not the nondiabetic range."
+      },
+      {
+        "id": "b",
+        "text": "A result of 6.5 percent or higher supports diabetes and needs confirmation and a plan with the provider.",
+        "rationale": "The usual diagnostic threshold is 6.5 percent or higher, confirmed and interpreted with the provider."
+      },
+      {
+        "id": "c",
+        "text": "The client should start a neighbor's insulin tonight.",
+        "rationale": "Insulin is not started from a neighbor's supply based on one teaching conversation."
+      },
+      {
+        "id": "d",
+        "text": "Glycated hemoglobin only reflects the last hour of meals.",
+        "rationale": "Glycated hemoglobin reflects about the past 3 months, not the last hour."
+      }
+    ],
+    "correct": "b",
+    "rationale": "A glycated hemoglobin under 5.7 percent is the usual nondiabetic range, 5.7 to 6.4 percent is the prediabetes range, and 6.5 percent or higher supports diabetes. The provider confirms the result and plans next steps. Many nonpregnant adults who already have diabetes aim for a result under 7 percent unless frailty or hypoglycemia changes the goal."
+  }
+]

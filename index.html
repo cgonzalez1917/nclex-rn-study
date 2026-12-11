@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Harborlight · NCLEX-RN practice</title>
+  <meta name="description" content="Harborlight is a calm NCLEX-RN practice site. Progress stays in this browser.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="home">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><path fill="currentColor" d="M15 3h2v4h-2zM8 8h16l-2 6H10L8 8zm2 8h12v2H10zm1 4h10l2 9H9l2-9z"/></svg>
+        <span>Harborlight</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav id="site-nav" class="site-nav" aria-label="Primary">
+        <a href="practice.html" data-nav="practice">Practice</a>
+        <a href="exam.html" data-nav="exam">Mock exam</a>
+        <a href="dashboard.html" data-nav="dashboard">Progress</a>
+        <a href="review.html" data-nav="review">Missed</a>
+        <a href="flashcards.html" data-nav="flashcards">Flashcards</a>
+        <a href="plan.html" data-nav="plan">Study plan</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    <p id="app-status" class="status" role="status"></p>
+    <section class="hero">
+      <h1>A calm place to practice for the NCLEX-RN.</h1>
+      <p class="lede">Harborlight is a study aid for new graduates. Questions, cases, and flashcards run in the browser. Your progress stays on this device. There is no account.</p>
+      <p id="bank-counts">Loading the question bank…</p>
+    </section>
+    <section class="stat-grid" id="home-stats" aria-label="Your progress"></section>
+    <section class="tiles" aria-label="Study tools">
+      <a class="tile" href="practice.html"><h2>Practice</h2><p>Filter by topic and item type. See the rationale, including why the other options are wrong.</p></a>
+      <a class="tile" href="exam.html"><h2>Mock exam</h2><p>A timed, adaptive practice exam. It is an approximation, not a pass prediction.</p></a>
+      <a class="tile" href="dashboard.html"><h2>Progress</h2><p>Points by topic and by item type, saved only in this browser.</p></a>
+      <a class="tile" href="review.html"><h2>Missed questions</h2><p>Retry items that did not earn full credit.</p></a>
+      <a class="tile" href="flashcards.html"><h2>Flashcards</h2><p>Medications, lab values, and priority rules. Mark what you know.</p></a>
+      <a class="tile" href="plan.html"><h2>Study plan</h2><p>Set an exam date and daily hours. Get a week-by-week checklist.</p></a>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="wrap"><p>Harborlight is a study aid, not medical advice. It is not affiliated with or endorsed by NCSBN.</p></div></footer>
+  <noscript><p class="wrap">This site needs JavaScript to show questions. It still does not send your progress anywhere.</p></noscript>
+  <script src="js/util.js"></script>
+  <script src="js/labels.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/bank.js"></script>
+  <script src="js/nav.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>
