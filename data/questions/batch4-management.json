@@ -1,0 +1,44 @@
+[
+  {
+    "id": "b4-moc-01",
+    "type": "multiple-choice",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 2,
+    "specialty": "fundamentals",
+    "tags": [
+      "discharge"
+    ],
+    "stem": "A client is admitted for a planned surgery and will need help at home afterward. When should the nurse start discharge planning?",
+    "rationale": "Discharge planning starts early. CMS says patients who would be harmed by leaving without a plan are identified at an early stage, ideally at admission or shortly after, so arrangements are ready before discharge.",
+    "sources": [
+      {
+        "label": "CMS hospital discharge-planning condition of participation",
+        "url": "https://www.cms.gov/Regulations-and-Guidance/Guidance/Transmittals/Downloads/R87SOMA.pdf"
+      }
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Early in the stay, beginning at admission or shortly after, so home needs are known before the discharge day.",
+        "rationale": "CMS expects patients who need a plan to be identified early. The interpretive guidance says admission or shortly after is the ideal time."
+      },
+      {
+        "id": "b",
+        "text": "On the ride to the exit, after the belongings are packed.",
+        "rationale": "Waiting until the exit does not leave time to arrange home help."
+      },
+      {
+        "id": "c",
+        "text": "Only if the client is readmitted within 30 days.",
+        "rationale": "Readmission review is a quality check. It is not the moment planning starts."
+      },
+      {
+        "id": "d",
+        "text": "After the family has already taken the client home.",
+        "rationale": "Planning after the client has left cannot arrange the ride, the medicines, or the help."
+      }
+    ],
+    "correct": "a"
+  }
+]

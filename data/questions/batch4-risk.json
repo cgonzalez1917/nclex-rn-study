@@ -1,0 +1,271 @@
+[
+  {
+    "id": "b4-risk-01",
+    "type": "bowtie",
+    "category": "physiological",
+    "subcategory": "reduction-of-risk",
+    "difficulty": 4,
+    "specialty": "med-surg",
+    "tags": [
+      "subdural"
+    ],
+    "stem": "An 82-year-old who fell last week is now confused, with a new weak right arm and a worsening headache. Complete the bowtie.",
+    "rationale": "An older adult can bleed under the dura after a modest fall, and the signs can show up days later. New confusion, one-sided weakness, and headache need a prompt look and head imaging, usually a noncontrast CT first. The client is not left alone and is not written off as 'just old.'",
+    "sources": [
+      {
+        "label": "MedlinePlus: chronic subdural hematoma",
+        "url": "https://medlineplus.gov/ency/article/000781.htm"
+      },
+      {
+        "label": "StatPearls: subdural hematoma (NCBI Bookshelf)",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK532970/"
+      }
+    ],
+    "correct": {
+      "actions": [
+        "a1",
+        "a2"
+      ],
+      "condition": "c1",
+      "parameters": [
+        "p1",
+        "p2"
+      ]
+    },
+    "actions": [
+      {
+        "id": "a1",
+        "text": "Stay with the client, repeat a neuro check, and notify the provider now.",
+        "rationale": "New focal weakness and confusion after a fall are reported at once. The client is not left alone."
+      },
+      {
+        "id": "a2",
+        "text": "Prepare for urgent head imaging, with noncontrast CT as the usual first test.",
+        "rationale": "CT is the rapid test for a clinically important subdural collection."
+      },
+      {
+        "id": "a3",
+        "text": "Send the client alone to the bathroom to walk off the headache.",
+        "rationale": "A confused client with new weakness is a fall risk and may be worsening."
+      },
+      {
+        "id": "a4",
+        "text": "Give a sleeping pill so the confusion is quieter overnight.",
+        "rationale": "Sedation hides a declining exam."
+      },
+      {
+        "id": "a5",
+        "text": "Decide it is ordinary aging and schedule a routine visit next month.",
+        "rationale": "A new one-sided deficit is not ordinary aging."
+      }
+    ],
+    "conditions": [
+      {
+        "id": "c1",
+        "text": "Possible subdural hematoma",
+        "rationale": "Age, a recent fall, delayed confusion, headache, and one-sided weakness fit a subdural collection."
+      },
+      {
+        "id": "c2",
+        "text": "Ordinary muscle stiffness from a nap",
+        "rationale": "A nap does not cause a new weak arm and confusion."
+      },
+      {
+        "id": "c3",
+        "text": "Hunger only",
+        "rationale": "Hunger does not lateralize an arm."
+      }
+    ],
+    "parameters": [
+      {
+        "id": "p1",
+        "text": "Level of consciousness and strength on each side",
+        "rationale": "A lower level of consciousness or a weaker side means the pressure may be rising."
+      },
+      {
+        "id": "p2",
+        "text": "Pupils, vomiting, and whether the headache is worse",
+        "rationale": "New pupil change, repeated vomiting, or a worsening headache is escalation."
+      },
+      {
+        "id": "p3",
+        "text": "The channel on the television",
+        "rationale": "Television choice is not a neuro parameter."
+      },
+      {
+        "id": "p4",
+        "text": "How many flowers are on the tray",
+        "rationale": "Flowers do not measure intracranial pressure."
+      }
+    ]
+  },
+  {
+    "id": "b4-risk-02",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "reduction-of-risk",
+    "difficulty": 3,
+    "specialty": "med-surg",
+    "tags": [
+      "thyroid"
+    ],
+    "stem": "An older adult has gained weight, feels cold, and moves more slowly than last year. Which test should the nurse expect the provider to consider first for this pattern?",
+    "rationale": "Weight gain, cold intolerance, and slowing can be hypothyroidism, including in older adults where the picture is easy to miss. Thyroid testing is the expected next lab. A single glucose or a stool study does not answer it.",
+    "sources": [
+      {
+        "label": "MedlinePlus: hypothyroidism",
+        "url": "https://medlineplus.gov/ency/article/000353.htm"
+      }
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Thyroid tests, including TSH.",
+        "rationale": "Cold intolerance, weight gain, and slowing in an older adult can be hypothyroidism. TSH is the usual first lab."
+      },
+      {
+        "id": "b",
+        "text": "A random fingerstick only, with no thyroid tests, because every slow older adult has low glucose.",
+        "rationale": "Low glucose is sweaty and shaky more than cold and slow. It does not explain this pattern by itself."
+      },
+      {
+        "id": "c",
+        "text": "A stool test for fat only.",
+        "rationale": "Fat in the stool is a different problem. It is not the first test for cold intolerance and slowing."
+      },
+      {
+        "id": "d",
+        "text": "No tests. These changes are always normal aging.",
+        "rationale": "They can be disease. They are not dismissed as age without a look."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b4-risk-03",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "reduction-of-risk",
+    "difficulty": 2,
+    "specialty": "med-surg",
+    "tags": [
+      "contrast"
+    ],
+    "stem": "A client is about to have a CT scan with intravenous contrast. Which teaching is best?",
+    "rationale": "Intravenous contrast can cause a warm feeling. Hives, swelling, or trouble breathing are reported immediately. The item does not claim that every warm feeling is harmless or give one kidney cutoff.",
+    "sources": [
+      {
+        "label": "MedlinePlus: CT scans",
+        "url": "https://medlineplus.gov/ctscans.html"
+      }
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "A warm feeling can happen as the contrast goes in. Call out right away for hives, swelling, or trouble breathing.",
+        "rationale": "Warmth is a known sensation with some contrast injections. Allergic signs are not a normal flush and are reported at once."
+      },
+      {
+        "id": "b",
+        "text": "Hives and wheezing are the normal warm feeling and can be ignored.",
+        "rationale": "Hives and wheezing are allergic signs, not a harmless flush."
+      },
+      {
+        "id": "c",
+        "text": "The scan uses no contrast, so kidney history does not matter.",
+        "rationale": "This scan uses intravenous contrast. Kidney history and metformin plans are already screened. They still matter."
+      },
+      {
+        "id": "d",
+        "text": "Drink nothing for the rest of the day after the scan, even if fluids were encouraged.",
+        "rationale": "Many clients are asked to drink after contrast unless a fluid limit is ordered. A blanket fluid ban is not the teaching."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b4-risk-04",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "reduction-of-risk",
+    "difficulty": 3,
+    "specialty": "med-surg",
+    "tags": [
+      "nutrition",
+      "albumin"
+    ],
+    "stem": "A client's albumin is low. The client ate breakfast this morning. Which interpretation is sound?",
+    "rationale": "Albumin is a slow marker. A low result can fit prolonged poor intake, liver disease, inflammation, or protein loss. It does not mean the client skipped breakfast, and one dinner will not fix it by morning.",
+    "sources": [
+      {
+        "label": "MedlinePlus: albumin blood test",
+        "url": "https://medlineplus.gov/ency/article/003480.htm"
+      }
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "A low albumin can go with longer poor intake, liver disease, inflammation, or losses. It is not explained by skipping one meal.",
+        "rationale": "Albumin changes slowly. One breakfast does not set the level."
+      },
+      {
+        "id": "b",
+        "text": "The low albumin means the client skipped breakfast today and nothing else.",
+        "rationale": "One meal does not move albumin that way."
+      },
+      {
+        "id": "c",
+        "text": "A normal albumin proves the client has been eating well for years, so no nutrition history is needed.",
+        "rationale": "Albumin is not a complete nutrition history. Inflammation and liver disease change it too."
+      },
+      {
+        "id": "d",
+        "text": "Give a double steak tonight and expect the albumin to be normal by morning.",
+        "rationale": "Albumin will not correct overnight from one meal."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b4-risk-05",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "reduction-of-risk",
+    "difficulty": 2,
+    "specialty": "med-surg",
+    "tags": [
+      "gallbladder"
+    ],
+    "stem": "A client has episodes of right upper abdominal pain after fatty meals. Which test does the nurse expect as the usual first imaging?",
+    "rationale": "Right-upper pain after fatty meals raises concern for gallstones. Ultrasound is the usual first imaging test. Intravenous cholangiography is not the current routine first test.",
+    "sources": [
+      {
+        "label": "MedlinePlus: gallstones",
+        "url": "https://medlineplus.gov/ency/article/000273.htm"
+      }
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "An ultrasound of the gallbladder.",
+        "rationale": "Ultrasound is the usual first picture for suspected gallstones."
+      },
+      {
+        "id": "b",
+        "text": "An intravenous cholangiogram as the routine first test.",
+        "rationale": "That older test is not the usual first step now."
+      },
+      {
+        "id": "c",
+        "text": "A foot x-ray.",
+        "rationale": "The pain is abdominal. A foot film does not look at the gallbladder."
+      },
+      {
+        "id": "d",
+        "text": "No imaging, because fatty-meal pain is always heartburn and never biliary.",
+        "rationale": "Biliary pain can follow fatty meals. It is not dismissed without a look when the story fits."
+      }
+    ],
+    "correct": "a"
+  }
+]

@@ -1,0 +1,221 @@
+[
+  {
+    "id": "b4-bcc-01",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "basic-care",
+    "difficulty": 2,
+    "specialty": "med-surg",
+    "tags": [
+      "copd"
+    ],
+    "stem": "A client with COPD is due for an inhaled bronchodilator and needs help clearing thick mucus. When should the nurse coach the cough?",
+    "rationale": "Bronchodilators open airways in COPD. The productive cough is coached after the inhaler so mucus can move. The cough does not replace the inhaler, and the client sits up rather than lying flat after a meal. CDC describes bronchodilators for COPD. It does not publish a minute-by-minute cough script.",
+    "sources": [
+      {
+        "label": "MedlinePlus: COPD",
+        "url": "https://medlineplus.gov/copd.html"
+      }
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "After the bronchodilator has been inhaled, so the airways are more open before the cough.",
+        "rationale": "The bronchodilator is given so air can move. The cough is coached after that, not before the airways are opened."
+      },
+      {
+        "id": "b",
+        "text": "Only before the bronchodilator, then skip the inhaler if the client coughs once.",
+        "rationale": "Coughing first, then skipping the inhaler, leaves the airways tight."
+      },
+      {
+        "id": "c",
+        "text": "Instead of the bronchodilator, because coughing replaces the medicine.",
+        "rationale": "Coughing does not replace the ordered inhaler."
+      },
+      {
+        "id": "d",
+        "text": "While the client is lying flat immediately after a large meal.",
+        "rationale": "Flat after a large meal is a poor position for a cough and raises reflux risk. Sit the client up."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b4-bcc-02",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "basic-care",
+    "difficulty": 3,
+    "specialty": "med-surg",
+    "tags": [
+      "chemotherapy",
+      "nutrition"
+    ],
+    "stem": "A client on chemotherapy says meat tastes bitter and most foods taste wrong. Which teaching is best?",
+    "rationale": "Chemotherapy often changes taste. The useful step is flexible food the client can still eat, in small amounts, sometimes cooler so the smell is milder. Forcing meat or stopping meals does not help. A single official menu was not used.",
+    "sources": [
+      {
+        "label": "MedlinePlus: chemotherapy",
+        "url": "https://medlineplus.gov/ency/article/002324.htm"
+      }
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Offer small amounts of foods that still taste acceptable, and try them at cool or room temperature if hot food smells worse.",
+        "rationale": "Taste change is common. Foods the client can stand, in small amounts, keep intake up. A cooler temperature often smells less strong."
+      },
+      {
+        "id": "b",
+        "text": "Insist on a large steak at every meal until the old taste returns.",
+        "rationale": "Forcing the food that now tastes wrong cuts intake further."
+      },
+      {
+        "id": "c",
+        "text": "Stop all food until chemotherapy is finished.",
+        "rationale": "Stopping food risks weight loss during treatment. Intake is adapted, not cancelled."
+      },
+      {
+        "id": "d",
+        "text": "Add extra salt and bitter seasonings because a stronger bitter taste fixes the problem.",
+        "rationale": "More bitterness usually makes the complaint worse."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b4-bcc-03",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "basic-care",
+    "difficulty": 2,
+    "specialty": "med-surg",
+    "tags": [
+      "swallowing"
+    ],
+    "stem": "An older adult is ready to move from full liquids to solid food after an illness. What should the nurse check first?",
+    "rationale": "Before solids, look at chewing, denture fit, and swallowing. Bowel sounds do not answer that question. A cough, a wet voice, or food left in the mouth is a reason to stop and reassess.",
+    "sources": [
+      {
+        "label": "MedlinePlus: swallowing disorders",
+        "url": "https://medlineplus.gov/swallowingdisorders.html"
+      }
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Whether the client can chew, whether dentures fit, and whether swallowing is safe.",
+        "rationale": "Solids are unsafe if the client cannot chew or protect the airway."
+      },
+      {
+        "id": "b",
+        "text": "Only whether bowel sounds are present. Chewing does not matter.",
+        "rationale": "Bowel sounds speak to the gut. They do not show that the mouth and swallow work."
+      },
+      {
+        "id": "c",
+        "text": "Start a tough steak because age means the swallow is always normal.",
+        "rationale": "Age does not prove a safe swallow. Missing teeth and a weak swallow are common."
+      },
+      {
+        "id": "d",
+        "text": "Withhold all oral intake forever once the client has been on liquids.",
+        "rationale": "Liquids are advanced when chewing and swallowing are safe. They are not a life sentence."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b4-bcc-04",
+    "type": "highlight-text",
+    "category": "physiological",
+    "subcategory": "basic-care",
+    "difficulty": 2,
+    "specialty": "community",
+    "tags": [
+      "folate"
+    ],
+    "stem": "Select the foods that are useful folate sources for a client who can eat a regular diet.",
+    "rationale": "Folate comes from beans, leafy greens, and fortified grains, among other foods. A soda without those foods does not count. People who could become pregnant still need the recommended folic acid supplement. Food does not replace that advice.",
+    "sources": [
+      {
+        "label": "CDC: folic acid sources",
+        "url": "https://www.cdc.gov/folic-acid/about/intake-and-sources.html"
+      }
+    ],
+    "correct": [
+      "s1",
+      "s2",
+      "s3"
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "text": "Cooked lentils and other beans. ",
+        "selectable": true,
+        "rationale": "Beans and lentils are folate sources."
+      },
+      {
+        "id": "s2",
+        "text": "Dark leafy greens. ",
+        "selectable": true,
+        "rationale": "Leafy greens contribute folate."
+      },
+      {
+        "id": "s3",
+        "text": "Fortified breakfast cereal. ",
+        "selectable": true,
+        "rationale": "Many grain products in the United States are fortified with folic acid."
+      },
+      {
+        "id": "s4",
+        "text": "A soda with no fruit, grain, or bean in it.",
+        "selectable": true,
+        "rationale": "A plain soda is not a folate source."
+      }
+    ]
+  },
+  {
+    "id": "b4-bcc-05",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "basic-care",
+    "difficulty": 2,
+    "specialty": "med-surg",
+    "tags": [
+      "venous"
+    ],
+    "stem": "A client is home after treatment for varicose veins. Which activity teaching is appropriate?",
+    "rationale": "After varicose-vein treatment, walking and leg elevation are the usual activity teaching. Long sitting or standing still is avoided. The older operation of vein stripping is no longer the only procedure. The activity teaching still applies.",
+    "sources": [
+      {
+        "label": "MedlinePlus: varicose veins",
+        "url": "https://medlineplus.gov/ency/article/001109.htm"
+      }
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Walk at intervals and raise the legs when sitting. Do not sit or stand still for long stretches.",
+        "rationale": "Walking and elevation help venous return. Long still sitting or standing lets blood pool."
+      },
+      {
+        "id": "b",
+        "text": "Stay in a chair all day so the legs never move.",
+        "rationale": "Still sitting is the pattern to avoid."
+      },
+      {
+        "id": "c",
+        "text": "Cross the legs tightly for hours because pressure replaces walking.",
+        "rationale": "Tight crossing and long pressure are not the walking plan."
+      },
+      {
+        "id": "d",
+        "text": "Soak the legs in very hot water and then stand still.",
+        "rationale": "Very hot soaks and standing still are not the circulation plan and can worsen pooling or skin injury."
+      }
+    ],
+    "correct": "a"
+  }
+]

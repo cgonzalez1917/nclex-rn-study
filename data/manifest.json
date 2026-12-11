@@ -24,7 +24,15 @@
     "data/questions/batch3-basic.json",
     "data/questions/batch3-pharmacology.json",
     "data/questions/batch3-risk.json",
-    "data/questions/batch3-physiological.json"
+    "data/questions/batch3-physiological.json",
+    "data/questions/batch4-safety.json",
+    "data/questions/batch4-health.json",
+    "data/questions/batch4-management.json",
+    "data/questions/batch4-basic.json",
+    "data/questions/batch4-pharmacology.json",
+    "data/questions/batch4-risk.json",
+    "data/questions/batch4-physiological.json",
+    "data/questions/batch4-psychosocial.json"
   ],
   "cases": [
     "data/cases/case-dka.json",
@@ -70,6 +78,7 @@
     "data/flashcards/priority.json",
     "data/flashcards/batch3-meds.json",
     "data/flashcards/batch3-labs.json",
-    "data/flashcards/batch3-priority.json"
+    "data/flashcards/batch3-priority.json",
+    "data/flashcards/batch4-priority.json"
   ]
 }

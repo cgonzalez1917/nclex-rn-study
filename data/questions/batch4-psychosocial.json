@@ -1,0 +1,135 @@
+[
+  {
+    "id": "b4-psi-01",
+    "type": "multiple-choice",
+    "category": "psychosocial",
+    "subcategory": "psychosocial",
+    "difficulty": 3,
+    "specialty": "community",
+    "tags": [
+      "culture",
+      "grief"
+    ],
+    "stem": "A large family is crying loudly at a dying client's bedside. A coworker says to clear the room because 'that group is always too emotional.' What should the nurse do?",
+    "rationale": "End-of-life care asks what this family wants and supports safe presence and expression. It does not apply a group stereotype or force silence.",
+    "sources": [
+      {
+        "label": "OpenStax Fundamentals of Nursing",
+        "url": "https://openstax.org/details/books/fundamentals-of-nursing"
+      }
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Ask this family what presence and comfort they want, and support that plan if it is safe.",
+        "rationale": "Grief practice is individual. The nurse asks. A stereotype about an ethnic group is not a care plan."
+      },
+      {
+        "id": "b",
+        "text": "Empty the room because loud grief is always unhealthy.",
+        "rationale": "Loud grief is not automatically harmful. Safety and the client's wishes decide, not a stereotype."
+      },
+      {
+        "id": "c",
+        "text": "Tell the family their culture requires them to be quiet.",
+        "rationale": "The nurse does not assign a culture a single script."
+      },
+      {
+        "id": "d",
+        "text": "Refuse to talk with them until they match the nurse's own family style.",
+        "rationale": "Care is not withheld until a family grieves in a familiar way."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b4-psi-02",
+    "type": "multiple-choice",
+    "category": "psychosocial",
+    "subcategory": "psychosocial",
+    "difficulty": 3,
+    "specialty": "psych",
+    "tags": [
+      "coping",
+      "gastrostomy"
+    ],
+    "stem": "A client with a new gastrostomy stays in the room and will not talk with visitors. Which response is therapeutic?",
+    "rationale": "A new gastrostomy can lead a client to pull back. The therapeutic move is to sit, ask what is hardest, and listen. Jokes, forced public meals, and shame do not help.",
+    "sources": [
+      {
+        "label": "OpenStax Fundamentals of Nursing",
+        "url": "https://openstax.org/details/books/fundamentals-of-nursing"
+      }
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Sit down and ask what has been hardest about the tube, then listen.",
+        "rationale": "Withdrawal can be grief about a body change. Presence and an open question help."
+      },
+      {
+        "id": "b",
+        "text": "Joke that the tube is no big deal and the client should get over it.",
+        "rationale": "Minimizing the loss shuts the conversation down."
+      },
+      {
+        "id": "c",
+        "text": "Insist the client eat in the crowded dining room today.",
+        "rationale": "Forcing a public meal before the client is ready increases shame."
+      },
+      {
+        "id": "d",
+        "text": "Tell the client that wanting privacy means the coping is a failure.",
+        "rationale": "Privacy can be a step. It is not labeled a failure."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b4-psi-03",
+    "type": "multiple-choice",
+    "category": "psychosocial",
+    "subcategory": "psychosocial",
+    "difficulty": 3,
+    "specialty": "peds",
+    "tags": [
+      "seizure",
+      "family"
+    ],
+    "stem": "Parents of a school-age child with seizures have the child sleep in their bed every night and have stopped all play. Which teaching balances safety and development?",
+    "rationale": "Families can become so protective that the child loses sleep independence and play. Teaching keeps the safety plan and returns activities the neurology team has already allowed. Ignoring seizures or stopping medicine is not the balance.",
+    "sources": [
+      {
+        "label": "MedlinePlus: epilepsy",
+        "url": "https://medlineplus.gov/epilepsy.html"
+      },
+      {
+        "label": "OpenStax Fundamentals of Nursing",
+        "url": "https://openstax.org/details/books/fundamentals-of-nursing"
+      }
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Keep a seizure safety plan, and also allow age-appropriate play and sleep with the precautions the neurology team already set.",
+        "rationale": "Safety teaching stays. Total restriction and sharing a bed every night, beyond the team's plan, is overprotection."
+      },
+      {
+        "id": "b",
+        "text": "The parents should ignore seizures so the child feels normal.",
+        "rationale": "Ignoring seizures is unsafe."
+      },
+      {
+        "id": "c",
+        "text": "The child should never leave the parents' sight, including at school.",
+        "rationale": "School and play are part of development. A plan can go with the child. Constant sight is not the only safe life."
+      },
+      {
+        "id": "d",
+        "text": "Stop the seizure medicine because restrictions replace it.",
+        "rationale": "Medicine is not stopped because the family is frightened. Stopping raises seizure risk."
+      }
+    ],
+    "correct": "a"
+  }
+]

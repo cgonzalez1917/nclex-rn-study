@@ -1,0 +1,194 @@
+[
+  {
+    "id": "b4-phys-01",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "physiological-adaptation",
+    "difficulty": 3,
+    "specialty": "med-surg",
+    "tags": [
+      "diabetes",
+      "bladder"
+    ],
+    "stem": "A client with long-standing diabetes has a full bladder, only dribbles urine, and says the urge to void is weak. Which problem fits, and what is the first nursing concern?",
+    "rationale": "Long-standing diabetes can damage the nerves that empty the bladder. A full bladder, dribbling, and a weak urge suggest retention. The residual is checked as ordered. Fluids are not stopped completely.",
+    "sources": [
+      {
+        "label": "MedlinePlus: neurogenic bladder",
+        "url": "https://medlineplus.gov/ency/article/000754.htm"
+      }
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Neurogenic bladder with retention. Check residual urine as ordered and do not ignore a full bladder.",
+        "rationale": "Autonomic neuropathy can leave the bladder full with a weak urge. Retention invites infection and kidney backup."
+      },
+      {
+        "id": "b",
+        "text": "A stomach ulcer. Give an antacid and skip the bladder.",
+        "rationale": "The story is urinary, not epigastric burning."
+      },
+      {
+        "id": "c",
+        "text": "Tell the client to stop all fluids so the bladder stays empty.",
+        "rationale": "Stopping all fluids worsens dehydration and concentrates urine. Timed voiding and treating retention are the ideas, not a fluid ban."
+      },
+      {
+        "id": "d",
+        "text": "This is normal for every adult with diabetes, so no assessment is needed.",
+        "rationale": "Retention is a complication, not a finding to ignore."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b4-phys-02",
+    "type": "highlight-text",
+    "category": "physiological",
+    "subcategory": "physiological-adaptation",
+    "difficulty": 3,
+    "specialty": "peds",
+    "tags": [
+      "heart-failure",
+      "infant"
+    ],
+    "stem": "Select the findings that fit heart failure in an infant with a congenital heart defect.",
+    "rationale": "In an infant, heart failure from a significant heart defect shows up as tiring or sweating with feeds, fast breathing, and poor weight gain. A single jump on the scale from fluid can also happen, but that number was not used as the keyed sign. Easy feeding is not a failure sign.",
+    "sources": [
+      {
+        "label": "CDC: ventricular septal defect signs",
+        "url": "https://www.cdc.gov/heart-defects/about/ventricular-septal-defect.html"
+      },
+      {
+        "label": "CDC: congenital heart defect signs",
+        "url": "https://www.cdc.gov/heart-defects/about/"
+      }
+    ],
+    "correct": [
+      "s1",
+      "s2",
+      "s3"
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "text": "Tires and sweats during feeds. ",
+        "selectable": true,
+        "rationale": "CDC lists tiredness while feeding and sweating among signs when a defect is large."
+      },
+      {
+        "id": "s2",
+        "text": "Breathes fast. ",
+        "selectable": true,
+        "rationale": "Fast or heavy breathing is a listed sign."
+      },
+      {
+        "id": "s3",
+        "text": "Gains weight poorly. ",
+        "selectable": true,
+        "rationale": "Poor weight gain follows feeds that are too tiring."
+      },
+      {
+        "id": "s4",
+        "text": "Takes long eager feeds with no tiring, which rules heart trouble out.",
+        "selectable": true,
+        "rationale": "Easy long feeds are reassuring. They are not a heart-failure sign, and one good feed does not erase other signs."
+      }
+    ]
+  },
+  {
+    "id": "b4-phys-03",
+    "type": "sata",
+    "category": "physiological",
+    "subcategory": "physiological-adaptation",
+    "difficulty": 3,
+    "specialty": "med-surg",
+    "tags": [
+      "meningitis"
+    ],
+    "stem": "Which findings in an adult raise concern for meningitis? Select all that apply.",
+    "rationale": "Adult meningitis often includes fever, headache, a stiff neck, light sensitivity, and vomiting. Wanting bright lights with a soft neck does not fit. A petechial rash pushes the concern toward meningococcal disease and droplet precautions, which are a separate safety item.",
+    "sources": [
+      {
+        "label": "CDC clinical features of meningococcal disease",
+        "url": "https://www.cdc.gov/meningococcal/hcp/clinical-guidance/index.html"
+      }
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Fever",
+        "rationale": "Fever is a common feature of meningococcal meningitis and of meningitis more broadly."
+      },
+      {
+        "id": "b",
+        "text": "Stiff neck",
+        "rationale": "Neck stiffness is a classic meningitis finding."
+      },
+      {
+        "id": "c",
+        "text": "Photophobia",
+        "rationale": "Light sensitivity fits meningeal irritation."
+      },
+      {
+        "id": "d",
+        "text": "Vomiting",
+        "rationale": "Nausea and vomiting are common and are listed among warning symptoms in close contacts."
+      },
+      {
+        "id": "e",
+        "text": "A request for bright lights and a large meal, with a soft neck",
+        "rationale": "Comfort with bright light and a soft neck argues against this picture."
+      }
+    ],
+    "correct": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ]
+  },
+  {
+    "id": "b4-phys-04",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "physiological-adaptation",
+    "difficulty": 4,
+    "specialty": "critical-care",
+    "tags": [
+      "stemi"
+    ],
+    "stem": "A client has a clear ST-elevation myocardial infarction and a nearby hospital can open the artery in the cath lab without a long delay. Which reperfusion plan fits current practice?",
+    "rationale": "When PCI can be done in time, it is the preferred reperfusion for ST-elevation myocardial infarction. If it cannot, a fibrinolytic such as tenecteplase or alteplase is used. Streptokinase is not the current teaching. Exact minute cutoffs were left out of the stem.",
+    "sources": [
+      {
+        "label": "American Heart Association: heart attack treatment",
+        "url": "https://www.heart.org/en/health-topics/heart-attack/treatment-of-a-heart-attack"
+      }
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Prefer percutaneous coronary intervention. Use a fibrinolytic such as tenecteplase or alteplase only if timely PCI is not available.",
+        "rationale": "PCI is preferred when it can be done in time. A modern fibrinolytic is the alternative when PCI will be too late. Streptokinase is not the drug taught here."
+      },
+      {
+        "id": "b",
+        "text": "Give streptokinase in the hallway and cancel the cath lab.",
+        "rationale": "Streptokinase is not the current choice, and a ready cath lab is not cancelled."
+      },
+      {
+        "id": "c",
+        "text": "Wait until the next morning so the client can eat breakfast first.",
+        "rationale": "Reperfusion is time sensitive. Breakfast does not come first."
+      },
+      {
+        "id": "d",
+        "text": "Treat with acetaminophen only.",
+        "rationale": "Acetaminophen does not open a coronary artery."
+      }
+    ],
+    "correct": "a"
+  }
+]
