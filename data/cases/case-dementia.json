@@ -1,0 +1,308 @@
+{
+  "id": "case-dementia",
+  "title": "Eliot Marsh, 84: a fall at home and a crowded pill box",
+  "specialty": "community",
+  "tabs": [
+    {
+      "id": "history",
+      "title": "History",
+      "body": "Eliot Marsh, 84, has dementia and lives with his daughter. The home-health nurse visits after a fall. Throw rugs are on the path to the bathroom. The pill box has two blood pressure medicines and a bottle of extra 'water pills' he takes when he feels swollen."
+    },
+    {
+      "id": "meds",
+      "title": "Pill box",
+      "columns": [
+        "What the daughter shows",
+        "Concern"
+      ],
+      "rows": [
+        [
+          "Two similar blood pressure bottles",
+          "possible double therapy"
+        ],
+        [
+          "Extra diuretic he takes on his own",
+          "dizziness and falls"
+        ],
+        [
+          "No list from the last hospital stay",
+          "reconciliation not done"
+        ]
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "case-dementia-1",
+      "category": "safe-effective-care",
+      "subcategory": "management-of-care",
+      "difficulty": 3,
+      "specialty": "community",
+      "tags": [
+        "falls"
+      ],
+      "stem": "Which findings matter on this visit? Select all that apply.",
+      "rationale": "The fall, the rugs, the medicines, and the caregiver are the cues.",
+      "type": "sata",
+      "options": [
+        {
+          "id": "a",
+          "text": "A recent fall.",
+          "rationale": "The fall is why you are there."
+        },
+        {
+          "id": "b",
+          "text": "Throw rugs on the path.",
+          "rationale": "Rugs are a fall hazard."
+        },
+        {
+          "id": "c",
+          "text": "Medicines that may be duplicated or taken extra.",
+          "rationale": "The pill box is a reconciliation problem."
+        },
+        {
+          "id": "d",
+          "text": "The color of the couch.",
+          "rationale": "The couch color is not a cue."
+        },
+        {
+          "id": "e",
+          "text": "Dementia plus a daughter who is the caregiver.",
+          "rationale": "The caregiver is part of the plan."
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "c",
+        "e"
+      ],
+      "step": "recognize-cues"
+    },
+    {
+      "id": "case-dementia-2",
+      "category": "psychosocial",
+      "subcategory": "psychosocial",
+      "difficulty": 3,
+      "specialty": "community",
+      "tags": [
+        "dementia"
+      ],
+      "stem": "Eliot says he does not remember falling. What is the best interpretation?",
+      "rationale": "Do not argue about the memory. Remove hazards and reconcile medicines.",
+      "type": "multiple-choice",
+      "options": [
+        {
+          "id": "a",
+          "text": "Memory loss is part of the dementia. The fall still happened and the home still needs a change. Do not argue him into a memory.",
+          "rationale": "You do not force recall. You still fix the hazard."
+        },
+        {
+          "id": "b",
+          "text": "He is lying, so no changes are needed.",
+          "rationale": "Lack of memory is not a lie and it does not cancel the fall."
+        },
+        {
+          "id": "c",
+          "text": "The daughter should be blamed in front of him.",
+          "rationale": "Blame does not prevent the next fall."
+        },
+        {
+          "id": "d",
+          "text": "He should be restrained in a chair all day.",
+          "rationale": "Restraints are not the home plan."
+        }
+      ],
+      "correct": "a",
+      "step": "analyze-cues"
+    },
+    {
+      "id": "case-dementia-3",
+      "category": "safe-effective-care",
+      "subcategory": "management-of-care",
+      "difficulty": 4,
+      "specialty": "community",
+      "tags": [
+        "reconciliation"
+      ],
+      "stem": "What is the priority problem? Use the record in front of you.",
+      "rationale": "The priority is the next fall: medicines and the path.",
+      "type": "multiple-choice",
+      "options": [
+        {
+          "id": "a",
+          "text": "A fall with a medicine list that may be making him dizzy, plus a physical hazard.",
+          "rationale": "Medicines and rugs together explain the risk."
+        },
+        {
+          "id": "b",
+          "text": "A need for a new coat.",
+          "rationale": "Clothing is not the priority."
+        },
+        {
+          "id": "c",
+          "text": "The daughter's work schedule only.",
+          "rationale": "Her schedule matters later. The fall risk is now."
+        },
+        {
+          "id": "d",
+          "text": "A request to stop all food.",
+          "rationale": "Food is not the problem."
+        }
+      ],
+      "correct": "a",
+      "step": "prioritize-hypotheses"
+    },
+    {
+      "id": "case-dementia-4",
+      "category": "physiological",
+      "subcategory": "basic-care",
+      "difficulty": 3,
+      "specialty": "community",
+      "tags": [
+        "falls"
+      ],
+      "stem": "Which actions could help? Select all that apply.",
+      "rationale": "Rugs, lights, and a reconciled medicine list. No restraints and no fluid ban.",
+      "type": "sata",
+      "options": [
+        {
+          "id": "a",
+          "text": "Remove the throw rugs or tape them down.",
+          "rationale": "The path gets safer."
+        },
+        {
+          "id": "b",
+          "text": "Reconcile the medicines with the prescriber, including the extra diuretic.",
+          "rationale": "The dizzying drugs are reviewed."
+        },
+        {
+          "id": "c",
+          "text": "Tie him in a chair while the daughter is at work.",
+          "rationale": "A restraint is not the home plan."
+        },
+        {
+          "id": "d",
+          "text": "A night light and a clear path to the bathroom.",
+          "rationale": "Seeing the path prevents the rush."
+        },
+        {
+          "id": "e",
+          "text": "Tell him to stop drinking all fluids so he does not walk to the bathroom.",
+          "rationale": "Dehydration causes more falls and more confusion."
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "d"
+      ],
+      "step": "generate-solutions"
+    },
+    {
+      "id": "case-dementia-5",
+      "category": "physiological",
+      "subcategory": "pharmacology",
+      "difficulty": 4,
+      "specialty": "community",
+      "tags": [
+        "reconciliation"
+      ],
+      "stem": "The daughter asks if Eliot should take both blood pressure bottles plus the extra diuretic today. What should the nurse say?",
+      "rationale": "Hold the uncertain doses and call the prescriber. Do not give everything and do not throw everything away.",
+      "type": "multiple-choice",
+      "options": [
+        {
+          "id": "a",
+          "text": "Do not give the extra diuretic or a possible duplicate until the prescriber confirms the list.",
+          "rationale": "Reconciliation happens before another dizzying dose."
+        },
+        {
+          "id": "b",
+          "text": "Give all of them so nothing is missed.",
+          "rationale": "Giving every bottle is how double doses happen."
+        },
+        {
+          "id": "c",
+          "text": "Throw all medicines away.",
+          "rationale": "Needed medicines are not discarded. They are clarified."
+        },
+        {
+          "id": "d",
+          "text": "Let Eliot decide the doses based on swelling he feels.",
+          "rationale": "Self-adjusted diuretics are part of why he fell."
+        }
+      ],
+      "correct": "a",
+      "step": "take-action"
+    },
+    {
+      "id": "case-dementia-6",
+      "category": "psychosocial",
+      "subcategory": "psychosocial",
+      "difficulty": 3,
+      "specialty": "community",
+      "tags": [
+        "caregiver"
+      ],
+      "stem": "The rugs are up and the prescriber has simplified the list. Eliot is steady when he stands with his daughter. What is the best evaluation?",
+      "rationale": "The house and the list are safer. Dementia remains, and the caregiver still needs a plan.",
+      "type": "multiple-choice",
+      "options": [
+        {
+          "id": "a",
+          "text": "The immediate fall risks that you could change have improved. Keep the simpler list and the clear path.",
+          "rationale": "The visit's goals are met for today and need to stick."
+        },
+        {
+          "id": "b",
+          "text": "Dementia is cured.",
+          "rationale": "The disease is not cured."
+        },
+        {
+          "id": "c",
+          "text": "He will never fall again, so no further visits are useful.",
+          "rationale": "Risk remains. Follow-up still helps."
+        },
+        {
+          "id": "d",
+          "text": "The daughter can leave him alone for a weekend without a plan.",
+          "rationale": "A weekend alone needs a real plan, not an assumption."
+        }
+      ],
+      "correct": "a",
+      "step": "evaluate-outcomes",
+      "update": {
+        "note": "The rugs are removed and the prescriber stopped the extra diuretic.",
+        "tabs": [
+          {
+            "id": "meds",
+            "title": "Updated list",
+            "columns": [
+              "What changed",
+              "Detail"
+            ],
+            "rows": [
+              [
+                "Duplicate pressure medicine",
+                "clarified to one"
+              ],
+              [
+                "Extra diuretic",
+                "stopped"
+              ],
+              [
+                "Path",
+                "rugs removed"
+              ],
+              [
+                "Stand",
+                "steady with help"
+              ]
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

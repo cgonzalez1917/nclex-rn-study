@@ -1,0 +1,803 @@
+[
+  {
+    "id": "b3-pharm-01",
+    "category": "physiological",
+    "subcategory": "pharmacology",
+    "difficulty": 2,
+    "specialty": "fundamentals",
+    "tags": [
+      "calculation"
+    ],
+    "stem": "An adult has an order for 1000 mL of intravenous fluid over 8 hours on a pump. How many mL/hr should the nurse set? Round to the nearest whole number.",
+    "rationale": "A pump is set in milliliters per hour. One thousand divided by eight is 125. No drop factor is used.",
+    "sources": [
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      }
+    ],
+    "type": "numeric-entry",
+    "unit": "mL/hr",
+    "answer": 125,
+    "tolerance": 0,
+    "rounding": "nearest whole number",
+    "work": "1000 mL divided by 8 hours is 125 mL/hr."
+  },
+  {
+    "id": "b3-pharm-02",
+    "category": "physiological",
+    "subcategory": "pharmacology",
+    "difficulty": 3,
+    "specialty": "med-surg",
+    "tags": [
+      "calculation"
+    ],
+    "stem": "An antibiotic is ordered as 250 mL to infuse over 2 hours on a pump. How many mL/hr should the nurse program? Round to the nearest whole number.",
+    "rationale": "Volume divided by hours is the pump rate. Two hundred fifty divided by two is 125.",
+    "sources": [
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      }
+    ],
+    "type": "numeric-entry",
+    "unit": "mL/hr",
+    "answer": 125,
+    "tolerance": 0,
+    "rounding": "nearest whole number",
+    "work": "250 mL divided by 2 hours is 125 mL/hr."
+  },
+  {
+    "id": "b3-pharm-03",
+    "category": "physiological",
+    "subcategory": "pharmacology",
+    "difficulty": 2,
+    "specialty": "community",
+    "tags": [
+      "calculation"
+    ],
+    "stem": "The order is 500 mg of a tablet. The supply is 250 mg per tablet. How many tablets should the nurse give? Round to the nearest whole number.",
+    "rationale": "Desired dose divided by the strength on hand is two tablets. The nurse still checks the name and the client.",
+    "sources": [
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      }
+    ],
+    "type": "numeric-entry",
+    "unit": "tablets",
+    "answer": 2,
+    "tolerance": 0,
+    "rounding": "nearest whole number",
+    "work": "500 mg divided by 250 mg per tablet is 2 tablets."
+  },
+  {
+    "id": "b3-pharm-04",
+    "category": "physiological",
+    "subcategory": "pharmacology",
+    "difficulty": 4,
+    "specialty": "peds",
+    "tags": [
+      "calculation"
+    ],
+    "stem": "A child weighs 20 kg. The order is 10 mg/kg. The bottle is 100 mg in each 5 mL. How many mL should the nurse give? Round to the nearest whole number.",
+    "rationale": "Weight times the ordered milligrams per kilogram is 200 mg. At 100 mg per 5 mL, that volume is 10 mL. Check the safe range before you give it.",
+    "sources": [
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      }
+    ],
+    "type": "numeric-entry",
+    "unit": "mL",
+    "answer": 10,
+    "tolerance": 0,
+    "rounding": "nearest whole number",
+    "work": "10 mg/kg times 20 kg is 200 mg. The bottle has 100 mg in 5 mL, so 200 mg is 10 mL."
+  },
+  {
+    "id": "b3-pharm-05",
+    "category": "physiological",
+    "subcategory": "pharmacology",
+    "difficulty": 4,
+    "specialty": "med-surg",
+    "tags": [
+      "calculation"
+    ],
+    "stem": "Gravity tubing must be used. The order is 100 mL over 60 minutes. The drop factor is 15 gtt/mL. How many drops per minute? Round to the nearest whole number.",
+    "rationale": "Convert to an hourly rate, multiply by the drop factor, and divide by 60. A partial drop is rounded to a whole drop. Here the result is 25.",
+    "sources": [
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      }
+    ],
+    "type": "numeric-entry",
+    "unit": "gtt/min",
+    "answer": 25,
+    "tolerance": 0,
+    "rounding": "nearest whole number",
+    "work": "100 mL in 60 minutes is 100 mL/hr. Times 15, divided by 60, is 25 gtt/min."
+  },
+  {
+    "id": "b3-pharm-06",
+    "category": "physiological",
+    "subcategory": "pharmacology",
+    "difficulty": 3,
+    "specialty": "critical-care",
+    "tags": [
+      "calculation"
+    ],
+    "stem": "A 50 mL infusion is ordered over 30 minutes on a pump. How many mL/hr should the nurse set? Round to the nearest whole number.",
+    "rationale": "The pump still wants milliliters per hour. Half an hour means the hourly rate is twice the 30-minute volume.",
+    "sources": [
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      }
+    ],
+    "type": "numeric-entry",
+    "unit": "mL/hr",
+    "answer": 100,
+    "tolerance": 0,
+    "rounding": "nearest whole number",
+    "work": "Thirty minutes is 0.5 hour. 50 divided by 0.5 is 100 mL/hr."
+  },
+  {
+    "id": "b3-pharm-07",
+    "category": "physiological",
+    "subcategory": "pharmacology",
+    "difficulty": 3,
+    "specialty": "psych",
+    "tags": [
+      "calculation"
+    ],
+    "stem": "The order is 0.25 mg. Tablets on hand are 0.125 mg each. How many tablets should the nurse give? Round to the nearest whole number.",
+    "rationale": "The dose divided by the tablet strength is two. Do not give one tablet and call it close.",
+    "sources": [
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      }
+    ],
+    "type": "numeric-entry",
+    "unit": "tablets",
+    "answer": 2,
+    "tolerance": 0,
+    "rounding": "nearest whole number",
+    "work": "0.25 divided by 0.125 is 2 tablets."
+  },
+  {
+    "id": "b3-pharm-08",
+    "category": "physiological",
+    "subcategory": "pharmacology",
+    "difficulty": 2,
+    "specialty": "med-surg",
+    "tags": [
+      "calculation"
+    ],
+    "stem": "The order is 1 L of fluid over 10 hours on a pump. One liter is 1000 mL. How many mL/hr? Round to the nearest whole number.",
+    "rationale": "Convert liters to milliliters first. One thousand divided by ten hours is 100 mL/hr.",
+    "sources": [
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      }
+    ],
+    "type": "numeric-entry",
+    "unit": "mL/hr",
+    "answer": 100,
+    "tolerance": 0,
+    "rounding": "nearest whole number",
+    "work": "1000 mL divided by 10 hours is 100 mL/hr."
+  },
+  {
+    "id": "b3-pharm-09",
+    "category": "physiological",
+    "subcategory": "pharmacology",
+    "difficulty": 3,
+    "specialty": "med-surg",
+    "tags": [
+      "calculation"
+    ],
+    "stem": "The order is 40 mg intravenous. The vial is 10 mg/mL. How many mL should the nurse draw? Round to the nearest whole number.",
+    "rationale": "Dose divided by concentration is 4 mL. Read the vial before you draw.",
+    "sources": [
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      }
+    ],
+    "type": "numeric-entry",
+    "unit": "mL",
+    "answer": 4,
+    "tolerance": 0,
+    "rounding": "nearest whole number",
+    "work": "40 mg divided by 10 mg/mL is 4 mL."
+  },
+  {
+    "id": "b3-pharm-10",
+    "category": "physiological",
+    "subcategory": "pharmacology",
+    "difficulty": 3,
+    "specialty": "med-surg",
+    "tags": [
+      "calculation"
+    ],
+    "stem": "An order reads 750 mL over 6 hours on a pump. How many mL/hr? Round to the nearest whole number.",
+    "rationale": "Seven hundred fifty divided by six hours is 125 mL/hr.",
+    "sources": [
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      }
+    ],
+    "type": "numeric-entry",
+    "unit": "mL/hr",
+    "answer": 125,
+    "tolerance": 0,
+    "rounding": "nearest whole number",
+    "work": "750 divided by 6 is 125 mL/hr."
+  },
+  {
+    "id": "b3-pharm-11",
+    "category": "physiological",
+    "subcategory": "pharmacology",
+    "difficulty": 4,
+    "specialty": "peds",
+    "tags": [
+      "calculation"
+    ],
+    "stem": "A pediatric infusion is 120 mL over 60 minutes by gravity. The drop factor is 10 gtt/mL. How many drops per minute? Round to the nearest whole number.",
+    "rationale": "Hourly rate times drop factor, divided by 60, is 20 whole drops per minute.",
+    "sources": [
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      }
+    ],
+    "type": "numeric-entry",
+    "unit": "gtt/min",
+    "answer": 20,
+    "tolerance": 0,
+    "rounding": "nearest whole number",
+    "work": "120 mL per hour times 10, divided by 60, is 20 gtt/min."
+  },
+  {
+    "id": "b3-pharm-12",
+    "category": "physiological",
+    "subcategory": "pharmacology",
+    "difficulty": 4,
+    "specialty": "maternity",
+    "tags": [
+      "calculation"
+    ],
+    "stem": "The order is 2.5 mg. The supply is 1 mg/mL. How many mL should the nurse draw? Round to the nearest tenth.",
+    "rationale": "The concentration is 1 mg in each milliliter, so 2.5 mg is 2.5 mL. The stem asked for the nearest tenth, and the result is already a tenth.",
+    "sources": [
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      }
+    ],
+    "type": "numeric-entry",
+    "unit": "mL",
+    "answer": 2.5,
+    "tolerance": 0,
+    "rounding": "nearest tenth",
+    "work": "2.5 mg divided by 1 mg/mL is 2.5 mL."
+  },
+  {
+    "id": "b3-pharm-13",
+    "category": "physiological",
+    "subcategory": "pharmacology",
+    "difficulty": 3,
+    "specialty": "med-surg",
+    "tags": [
+      "amoxicillin"
+    ],
+    "stem": "A client prescribed amoxicillin asks whether to save the last pills for a future cold. What should the nurse say?",
+    "rationale": "Finish the ordered course. Do not save, share, or double amoxicillin. A rash is reported. Nausea alone is not the same as anaphylaxis.",
+    "type": "multiple-choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Finish this course. Leftover pills are not treatment for a later cold, which is often a virus.",
+        "rationale": "The course is finished. A later cold is not an excuse to reuse leftovers."
+      },
+      {
+        "id": "b",
+        "text": "Stop when you feel better and keep the rest.",
+        "rationale": "Stopping early breeds resistance and a relapse."
+      },
+      {
+        "id": "c",
+        "text": "Share the remaining pills with a family member who coughs.",
+        "rationale": "Sharing antibiotics is unsafe."
+      },
+      {
+        "id": "d",
+        "text": "Double the dose tomorrow to finish faster.",
+        "rationale": "Doubling is not the order."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b3-pharm-14",
+    "category": "physiological",
+    "subcategory": "pharmacology",
+    "difficulty": 4,
+    "specialty": "med-surg",
+    "tags": [
+      "ciprofloxacin"
+    ],
+    "stem": "A client on ciprofloxacin calls to report new pain in the back of the ankle. What should the nurse teach?",
+    "rationale": "New tendon pain means unload the limb and call. Do not exercise through it, and separate antacids from the dose.",
+    "type": "multiple-choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Stop bearing weight on that leg and contact the prescriber today. Tendon injury is a known risk.",
+        "rationale": "Achilles pain on a fluoroquinolone is a stop-and-call, not a workout."
+      },
+      {
+        "id": "b",
+        "text": "Run on it to stretch the tendon.",
+        "rationale": "Loading a painful tendon can rupture it."
+      },
+      {
+        "id": "c",
+        "text": "Take an antacid at the same moment as the next dose to coat the stomach.",
+        "rationale": "Antacids bind the drug. Separate them. They do not treat the tendon."
+      },
+      {
+        "id": "d",
+        "text": "Ignore it because only older steroids cause tendon pain.",
+        "rationale": "This class itself is linked with tendon injury."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b3-pharm-15",
+    "category": "physiological",
+    "subcategory": "pharmacology",
+    "difficulty": 3,
+    "specialty": "community",
+    "tags": [
+      "nitrofurantoin"
+    ],
+    "stem": "A client is prescribed nitrofurantoin for a bladder infection and asks what to expect. Which teaching is best?",
+    "rationale": "Take nitrofurantoin with food, expect darker urine, and know it depends on working kidneys. Do not use old letter categories to decide pregnancy use.",
+    "type": "multiple-choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Take it with food. Urine may darken. It treats the urine, not every infection, and it is a poor choice if the kidneys are failing.",
+        "rationale": "Food, color change, and the kidney limit are the teaching. No letter categories."
+      },
+      {
+        "id": "b",
+        "text": "It will turn the urine orange and that means it is the pain drug phenazopyridine.",
+        "rationale": "Dark urine can happen. Orange urine is the classic phenazopyridine effect. Do not mix up the drugs."
+      },
+      {
+        "id": "c",
+        "text": "Save it for a skin infection next month.",
+        "rationale": "It concentrates in urine. It is not a skin drug."
+      },
+      {
+        "id": "d",
+        "text": "Stop it if the urine changes color at all.",
+        "rationale": "A color change alone is expected. Fever, rash, or breathing trouble is the call."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b3-pharm-16",
+    "category": "physiological",
+    "subcategory": "pharmacology",
+    "difficulty": 4,
+    "specialty": "psych",
+    "tags": [
+      "maoi"
+    ],
+    "stem": "A client starting tranylcypromine asks what to eat. Which teaching is correct?",
+    "rationale": "Tyramine foods and a sudden severe headache are the teaching. Do not overlap an SSRI. The prescriber sets any switch.",
+    "type": "multiple-choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Avoid aged cheese, cured meats, and tap beer. A sudden severe headache is an emergency.",
+        "rationale": "Tyramine with an MAOI can cause a hypertensive crisis."
+      },
+      {
+        "id": "b",
+        "text": "Eat extra aged cheese so the drug works better.",
+        "rationale": "Aged cheese is a classic trigger, not a booster."
+      },
+      {
+        "id": "c",
+        "text": "Start an SSRI the same morning and stop the MAOI at noon.",
+        "rationale": "The drugs are not overlapped. The label sets the washout."
+      },
+      {
+        "id": "d",
+        "text": "A headache means the dose is working and should be repeated.",
+        "rationale": "A sudden severe headache is a crisis, not a sign to redose."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b3-pharm-17",
+    "category": "physiological",
+    "subcategory": "pharmacology",
+    "difficulty": 3,
+    "specialty": "psych",
+    "tags": [
+      "stjohns"
+    ],
+    "stem": "A client on sertraline wants to add St. John's wort for mood. What should the nurse say?",
+    "rationale": "St. John's wort plus an SSRI can cause serotonin toxicity and changes other drug levels. Do not combine them on your own.",
+    "type": "multiple-choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Do not combine them. The herb can add to serotonin effects and can change the levels of many drugs.",
+        "rationale": "The combination is a serotonin risk. The prescriber should know before any herb is added."
+      },
+      {
+        "id": "b",
+        "text": "Herbs are too weak to matter.",
+        "rationale": "This herb is not weak in combination."
+      },
+      {
+        "id": "c",
+        "text": "Double the sertraline so the herb is covered.",
+        "rationale": "The nurse does not double an antidepressant."
+      },
+      {
+        "id": "d",
+        "text": "Stop sertraline tonight and start the herb in the morning.",
+        "rationale": "An abrupt stop plus the herb is not a safe switch."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b3-pharm-18",
+    "category": "physiological",
+    "subcategory": "pharmacology",
+    "difficulty": 4,
+    "specialty": "critical-care",
+    "tags": [
+      "opioid"
+    ],
+    "stem": "A client who received hydromorphone is hard to wake and breathing 7 times a minute. What should the nurse do first?",
+    "rationale": "Unresponsive and breathing very slowly after an opioid is a reversal-and-airway emergency. Do not give more drug and do not leave.",
+    "type": "multiple-choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Stay, stimulate, support breathing, and give naloxone if that is the emergency plan.",
+        "rationale": "A very slow rate and unresponsiveness is the opioid emergency."
+      },
+      {
+        "id": "b",
+        "text": "Give another dose because the pain scale was high an hour ago.",
+        "rationale": "More opioid deepens the sedation."
+      },
+      {
+        "id": "c",
+        "text": "Leave to finish a bath and recheck at the next round.",
+        "rationale": "This client is not left."
+      },
+      {
+        "id": "d",
+        "text": "Offer a large cup of water to a client who cannot wake.",
+        "rationale": "A client who cannot protect the airway does not get oral fluid."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b3-pharm-19",
+    "category": "physiological",
+    "subcategory": "pharmacology",
+    "difficulty": 3,
+    "specialty": "med-surg",
+    "tags": [
+      "sglt2"
+    ],
+    "stem": "A client on empagliflozin is vomiting and not eating. What should the nurse expect?",
+    "rationale": "Hold SGLT2 inhibitors when the client is acutely ill or not eating, and tell the prescriber. Ketoacidosis can occur without a very high glucose.",
+    "type": "multiple-choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "The drug is often held in acute illness because ketoacidosis can occur even when the glucose is not extremely high.",
+        "rationale": "Sick-day holding is the point. Genital yeast and dehydration are the other teaching."
+      },
+      {
+        "id": "b",
+        "text": "Double the dose so the glucose does not rise while the client is ill.",
+        "rationale": "Doubling during illness raises the ketoacidosis risk."
+      },
+      {
+        "id": "c",
+        "text": "The drug has no sick-day issues because it is not insulin.",
+        "rationale": "It is not insulin, and it still has a sick-day risk."
+      },
+      {
+        "id": "d",
+        "text": "Give it with a sugary drink the client is vomiting back up.",
+        "rationale": "Vomited doses and sugary drinks are not the plan."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b3-pharm-20",
+    "category": "physiological",
+    "subcategory": "pharmacology",
+    "difficulty": 3,
+    "specialty": "maternity",
+    "tags": [
+      "misoprostol"
+    ],
+    "stem": "A pregnant client is handed misoprostol and believes it is an ordinary stomach pill like the one her friend takes with ibuprofen. What should the nurse do?",
+    "rationale": "Confirm the order. Misoprostol can start labor. It is not the friend's stomach pill.",
+    "type": "multiple-choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Do not give it until the reason is confirmed. Misoprostol can start contractions and is not a casual stomach drug in pregnancy.",
+        "rationale": "The indication has to match. Contractions are the risk."
+      },
+      {
+        "id": "b",
+        "text": "Give it because natural prostaglandins are always safe in pregnancy.",
+        "rationale": "This drug starts uterine activity. Casual use is not safe."
+      },
+      {
+        "id": "c",
+        "text": "Use a letter pregnancy category from an old book to decide.",
+        "rationale": "Letter categories are outdated."
+      },
+      {
+        "id": "d",
+        "text": "Tell her to take two if the stomach still hurts.",
+        "rationale": "The nurse does not invent a dose."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b3-pharm-21",
+    "category": "physiological",
+    "subcategory": "pharmacology",
+    "difficulty": 4,
+    "specialty": "peds",
+    "tags": [
+      "enzymes"
+    ],
+    "stem": "A child with cystic fibrosis is about to eat. The pancrelipase is still in the medication room. What should the nurse do?",
+    "rationale": "Enzymes with meals and snacks. Do not crush the beads and do not feed without them.",
+    "type": "multiple-choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Give the enzymes with the meal. Do not let the child eat the fat without them, and do not crush enteric beads.",
+        "rationale": "Enzymes go with the food. Beads are not crushed."
+      },
+      {
+        "id": "b",
+        "text": "Crush the beads into a hot drink.",
+        "rationale": "Heat and crushing destroy the coating."
+      },
+      {
+        "id": "c",
+        "text": "Skip enzymes today so the child can enjoy the meal.",
+        "rationale": "Skipping enzymes means the meal is not absorbed."
+      },
+      {
+        "id": "d",
+        "text": "Give tomorrow's enzymes tonight and skip breakfast.",
+        "rationale": "The timing is with the food, not a double dose later."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b3-pharm-22",
+    "category": "physiological",
+    "subcategory": "pharmacology",
+    "difficulty": 5,
+    "specialty": "med-surg",
+    "tags": [
+      "vincristine"
+    ],
+    "stem": "A vincristine infusion burns at the site. What should the nurse do?",
+    "rationale": "Stop a burning vesicant and follow the extravasation plan. Vincristine is never intrathecal.",
+    "type": "multiple-choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Stop the infusion and follow the extravasation plan. Vincristine is a vesicant and is never given into the spinal fluid.",
+        "rationale": "Burning means stop. The route is intravenous only."
+      },
+      {
+        "id": "b",
+        "text": "Speed the infusion so the burning ends sooner.",
+        "rationale": "Faster delivery of a vesicant into tissue is worse."
+      },
+      {
+        "id": "c",
+        "text": "Flush the line hard and continue.",
+        "rationale": "A hard flush can push more drug into tissue."
+      },
+      {
+        "id": "d",
+        "text": "Reassure the client that burning is proof the drug is working.",
+        "rationale": "Burning is injury, not efficacy."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b3-pharm-23",
+    "category": "physiological",
+    "subcategory": "pharmacology",
+    "difficulty": 3,
+    "specialty": "psych",
+    "tags": [
+      "lamotrigine"
+    ],
+    "stem": "A client who just had a lamotrigine dose increase reports a new rash. What should the nurse do?",
+    "rationale": "A new rash is a hold and a same-day call. Do not give the next dose while you wait.",
+    "type": "multiple-choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Hold the next dose and notify the prescriber now. A rash on this drug can become severe.",
+        "rationale": "Rash after lamotrigine is not watched at home for a week."
+      },
+      {
+        "id": "b",
+        "text": "Give the next dose with an antihistamine the client has at home.",
+        "rationale": "An antihistamine does not make the next dose safe."
+      },
+      {
+        "id": "c",
+        "text": "Tell the client rashes on this drug are only cosmetic.",
+        "rationale": "Some rashes progress to a severe reaction."
+      },
+      {
+        "id": "d",
+        "text": "Stop it forever and also stop every other medicine in the house.",
+        "rationale": "The prescriber manages the stop. Other needed drugs are not thrown out."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b3-pharm-24",
+    "category": "physiological",
+    "subcategory": "pharmacology",
+    "difficulty": 4,
+    "specialty": "med-surg",
+    "tags": [
+      "alendronate"
+    ],
+    "stem": "Which teaching about alendronate is correct? Select all that apply.",
+    "rationale": "Morning, full glass of water, empty stomach, stay upright, and report swallowing pain. Do not lie down with it and do not chew it.",
+    "type": "sata",
+    "options": [
+      {
+        "id": "a",
+        "text": "Take it in the morning with a full glass of water, on an empty stomach.",
+        "rationale": "Water and an empty stomach are how it is absorbed without sticking."
+      },
+      {
+        "id": "b",
+        "text": "Stay upright afterward for the time the label requires, and do not lie down.",
+        "rationale": "Upright time protects the esophagus."
+      },
+      {
+        "id": "c",
+        "text": "Take it at bedtime lying down so it will not be forgotten.",
+        "rationale": "Lying down is the injury."
+      },
+      {
+        "id": "d",
+        "text": "Stop and report chest pain or trouble swallowing.",
+        "rationale": "Those symptoms can be esophageal injury."
+      },
+      {
+        "id": "e",
+        "text": "Chew it with a sip of coffee.",
+        "rationale": "It is swallowed whole with plain water, not chewed with coffee."
+      }
+    ],
+    "correct": [
+      "a",
+      "b",
+      "d"
+    ]
+  },
+  {
+    "id": "b3-pharm-25",
+    "category": "physiological",
+    "subcategory": "pharmacology",
+    "difficulty": 4,
+    "specialty": "peds",
+    "tags": [
+      "methotrexate"
+    ],
+    "stem": "A child with arthritis is on weekly methotrexate. The parent gave it every day for three days by mistake. What should the nurse do?",
+    "rationale": "Weekly methotrexate taken daily is an emergency. Leucovorin rescue, if used, is the prescriber's order. No live vaccines.",
+    "type": "multiple-choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Treat the daily dosing as an emergency and get the child seen now. The schedule is weekly, not daily.",
+        "rationale": "A daily-by-mistake course is toxicity until proven otherwise."
+      },
+      {
+        "id": "b",
+        "text": "Continue daily doses so the level stays high.",
+        "rationale": "Daily dosing of a weekly drug is the error."
+      },
+      {
+        "id": "c",
+        "text": "Wait for the next regular appointment next month.",
+        "rationale": "This cannot wait a month."
+      },
+      {
+        "id": "d",
+        "text": "Give a live vaccine today to boost immunity.",
+        "rationale": "Live vaccines are avoided, and they do not fix an overdose."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b3-pharm-26",
+    "category": "physiological",
+    "subcategory": "pharmacology",
+    "difficulty": 3,
+    "specialty": "psych",
+    "tags": [
+      "olanzapine"
+    ],
+    "stem": "A client starting olanzapine asks what to watch at home. Which teaching is best?",
+    "rationale": "Teach weight and glucose, and report fever with stiffness. Do not stop it abruptly and do not share it.",
+    "type": "multiple-choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Weight, thirst, and urination can change because glucose and weight may rise. Report high fever and severe stiffness.",
+        "rationale": "Metabolic effects and neuroleptic malignant syndrome are the teaching."
+      },
+      {
+        "id": "b",
+        "text": "It cures schizophrenia in a week, so stop it when sleep improves.",
+        "rationale": "It does not cure, and it is not stopped on a good week."
+      },
+      {
+        "id": "c",
+        "text": "Stiffness and a high fever mean the drug is finally working.",
+        "rationale": "That pair is an emergency, not success."
+      },
+      {
+        "id": "d",
+        "text": "Share the tablets with a relative who cannot sleep.",
+        "rationale": "The drug is not a shared sleep aid."
+      }
+    ],
+    "correct": "a"
+  }
+]

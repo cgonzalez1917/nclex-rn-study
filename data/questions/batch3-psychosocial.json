@@ -1,0 +1,515 @@
+[
+  {
+    "id": "b3-psi-01",
+    "category": "psychosocial",
+    "subcategory": "psychosocial",
+    "difficulty": 4,
+    "specialty": "psych",
+    "tags": [
+      "personality"
+    ],
+    "stem": "A client with borderline personality tells one nurse that another nurse is cruel, then tells the second nurse the opposite. What is the best approach?",
+    "rationale": "Borderline personality care is consistent limits, one message from the team, and serious attention to self-harm. Side deals and punishment fail.",
+    "type": "multiple-choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Keep one consistent plan and limits, and the staff share the same message.",
+        "rationale": "Splitting is met with consistency, not with secret side deals."
+      },
+      {
+        "id": "b",
+        "text": "Each nurse makes a private exception so the client feels special.",
+        "rationale": "Private exceptions are the split. They make the unit unsafe."
+      },
+      {
+        "id": "c",
+        "text": "Punish the client by withholding meals.",
+        "rationale": "Limits are not punishment, and meals are not a weapon."
+      },
+      {
+        "id": "d",
+        "text": "Ignore self-harm comments because they are manipulation only.",
+        "rationale": "Self-harm comments are taken seriously even when the pattern is chronic."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b3-psi-02",
+    "category": "psychosocial",
+    "subcategory": "psychosocial",
+    "difficulty": 3,
+    "specialty": "psych",
+    "tags": [
+      "personality"
+    ],
+    "stem": "A client with antisocial personality traits breaks a unit rule and laughs when another client is frightened. What should the nurse do?",
+    "rationale": "Protect others, state the limit, and do not debate. Restraints and personal secrets are not the tools.",
+    "type": "multiple-choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "State the limit, protect the other client, and avoid a power struggle or a moral speech.",
+        "rationale": "Safety and a clear limit. A lecture feeds the struggle."
+      },
+      {
+        "id": "b",
+        "text": "Share a personal secret so the client will like the nurse.",
+        "rationale": "Personal disclosure is not a treatment and it is unsafe."
+      },
+      {
+        "id": "c",
+        "text": "Let the rule go so the client does not get angry.",
+        "rationale": "Dropping the rule teaches that fear works."
+      },
+      {
+        "id": "d",
+        "text": "Restrain the client for laughing.",
+        "rationale": "Laughing is not a restraint indication."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b3-psi-03",
+    "category": "psychosocial",
+    "subcategory": "psychosocial",
+    "difficulty": 3,
+    "specialty": "psych",
+    "tags": [
+      "phobia"
+    ],
+    "stem": "A client with a severe fear of needles must have a blood draw. What should the nurse do?",
+    "rationale": "Give information and some control. Do not mock, ambush, or invent a one-shift exposure program.",
+    "type": "multiple-choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Explain the step, offer a degree of control, and do not force a long exposure exercise in one shift.",
+        "rationale": "Control and a short truthful plan help. Flooding is not a one-shift nursing task."
+      },
+      {
+        "id": "b",
+        "text": "Hold the client down with no warning to get it over with.",
+        "rationale": "Surprise force makes the fear worse and may not be consent."
+      },
+      {
+        "id": "c",
+        "text": "Cancel all future medical care so the fear is never triggered.",
+        "rationale": "Avoiding every needed test is not the treatment of the phobia."
+      },
+      {
+        "id": "d",
+        "text": "Tell the client the fear is silly and to grow up.",
+        "rationale": "Shame does not treat a phobia."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b3-psi-04",
+    "category": "psychosocial",
+    "subcategory": "psychosocial",
+    "difficulty": 4,
+    "specialty": "psych",
+    "tags": [
+      "dual"
+    ],
+    "stem": "A client with schizophrenia and alcohol use disorder is tremulous, sweating, and hallucinating a day after the last drink. What is the priority?",
+    "rationale": "Treat the withdrawal and the psychiatric illness. Do not use the substance history as a reason to withhold medical care.",
+    "type": "multiple-choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Treat the withdrawal as a medical emergency and continue the psychiatric plan. Do not withhold care because of the substance history.",
+        "rationale": "Alcohol withdrawal can kill. The mental illness is not a reason to ignore it."
+      },
+      {
+        "id": "b",
+        "text": "Withhold all treatment until the client promises never to drink again.",
+        "rationale": "A promise is not a treatment for tremor, sweat, and hallucinations."
+      },
+      {
+        "id": "c",
+        "text": "Assume the hallucinations are only the schizophrenia and skip withdrawal care.",
+        "rationale": "New autonomic signs after a last drink are withdrawal until proven otherwise."
+      },
+      {
+        "id": "d",
+        "text": "Give a random extra sedative from another client's drawer.",
+        "rationale": "Another client's drug is a medication error."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b3-psi-05",
+    "category": "psychosocial",
+    "subcategory": "psychosocial",
+    "difficulty": 4,
+    "specialty": "psych",
+    "tags": [
+      "ect"
+    ],
+    "stem": "A client is scheduled for electroconvulsive therapy this morning. Which nursing action fits?",
+    "rationale": "ECT needs consent and an empty stomach. Medicines that change the seizure follow the prescriber, not a guess. Short-term memory loss is expected and usually improves.",
+    "type": "multiple-choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Confirm consent and nothing-by-mouth status, and give only the medicines the prescriber said to give. Expect short-term memory loss afterward.",
+        "rationale": "Consent, an empty stomach, and the ordered medicines. Brief memory trouble is expected."
+      },
+      {
+        "id": "b",
+        "text": "Let the client eat a full breakfast so they have energy.",
+        "rationale": "An empty stomach is required before anesthesia."
+      },
+      {
+        "id": "c",
+        "text": "Promise that memory will be perfect immediately afterward.",
+        "rationale": "Short-term memory loss is common. A promise of none is false."
+      },
+      {
+        "id": "d",
+        "text": "Cancel the consent because the nurse disagrees with the treatment.",
+        "rationale": "The nurse does not cancel a capacitated, informed consent out of personal disagreement."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b3-psi-06",
+    "category": "psychosocial",
+    "subcategory": "psychosocial",
+    "difficulty": 3,
+    "specialty": "psych",
+    "tags": [
+      "dissociation"
+    ],
+    "stem": "A client cannot recall personal information after a trauma and is not pretending. What should the nurse do?",
+    "rationale": "Dissociative loss of memory is met with presence and gentle orientation. Do not force the story or shame the client.",
+    "type": "multiple-choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Stay with the client, orient gently, and do not force memories.",
+        "rationale": "Safety and orientation. Forcing recall can worsen distress."
+      },
+      {
+        "id": "b",
+        "text": "Quiz the client until the memories return.",
+        "rationale": "A quiz is not treatment."
+      },
+      {
+        "id": "c",
+        "text": "Tell the client they are lying.",
+        "rationale": "Accusing a frightened client does not restore memory."
+      },
+      {
+        "id": "d",
+        "text": "Publish the trauma on a unit board so others can help remember.",
+        "rationale": "That is a confidentiality breach and it is cruel."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b3-psi-07",
+    "category": "psychosocial",
+    "subcategory": "psychosocial",
+    "difficulty": 3,
+    "specialty": "psych",
+    "tags": [
+      "family"
+    ],
+    "stem": "During a family meeting, each person blames another for a teen's symptoms. What is a useful nursing stance?",
+    "rationale": "Do not take sides. Help the family see the pattern. Blame and surprise labels are not the work.",
+    "type": "multiple-choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "The problem is being carried by the whole family. The nurse does not take a side.",
+        "rationale": "Family work looks at the pattern. Siding with one person freezes it."
+      },
+      {
+        "id": "b",
+        "text": "Pick the parent who seems nicest and agree with them.",
+        "rationale": "A side ends the therapy."
+      },
+      {
+        "id": "c",
+        "text": "Tell the teen the illness is their fault.",
+        "rationale": "Blame is not the intervention."
+      },
+      {
+        "id": "d",
+        "text": "End the meeting by announcing a diagnosis of one parent.",
+        "rationale": "The nurse does not assign a surprise diagnosis as a weapon."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b3-psi-08",
+    "category": "psychosocial",
+    "subcategory": "psychosocial",
+    "difficulty": 2,
+    "specialty": "peds",
+    "tags": [
+      "play"
+    ],
+    "stem": "A school-age child on a mental health unit will not talk but will draw. What should the nurse do?",
+    "rationale": "Let the child use play and drawing. Stay with it. Do not over-interpret or display it.",
+    "type": "multiple-choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sit with the drawing and let play be the child's language. Do not interpret wildly.",
+        "rationale": "Play and drawing are the channel. Wild interpretation is the nurse's story, not the child's."
+      },
+      {
+        "id": "b",
+        "text": "Refuse art until the child uses adult words.",
+        "rationale": "Blocking the child's language blocks the relationship."
+      },
+      {
+        "id": "c",
+        "text": "Tell the child the drawing proves a specific trauma.",
+        "rationale": "One picture does not prove a history."
+      },
+      {
+        "id": "d",
+        "text": "Post the drawing in the hallway.",
+        "rationale": "The drawing is private."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b3-psi-09",
+    "category": "psychosocial",
+    "subcategory": "psychosocial",
+    "difficulty": 4,
+    "specialty": "psych",
+    "tags": [
+      "deescalation"
+    ],
+    "stem": "A client is shouting and pacing, with fists clenched, and a crowd is watching. What should the nurse do first?",
+    "rationale": "De-escalation is space, a lower voice, a smaller audience, and a real choice. Cornering, arguing, and mocking make it worse.",
+    "type": "multiple-choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Give space, lower your voice, move the audience away, and offer one real choice.",
+        "rationale": "Space, a quiet voice, fewer watchers, and a real choice are de-escalation."
+      },
+      {
+        "id": "b",
+        "text": "Corner the client so they cannot leave.",
+        "rationale": "Cornering raises fear and violence."
+      },
+      {
+        "id": "c",
+        "text": "Argue until the client admits they are wrong.",
+        "rationale": "An argument is fuel."
+      },
+      {
+        "id": "d",
+        "text": "Laugh so the client feels silly.",
+        "rationale": "Humiliation escalates."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b3-psi-10",
+    "category": "psychosocial",
+    "subcategory": "psychosocial",
+    "difficulty": 5,
+    "specialty": "psych",
+    "tags": [
+      "suicide"
+    ],
+    "stem": "A client says, 'I have the pills in my bag and I will take them tonight.' What should the nurse do?",
+    "rationale": "Stay, remove the means, and get help. Do not promise secrecy and do not leave.",
+    "type": "multiple-choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Stay with the client, remove the pills, and get emergency help. Do not leave them alone.",
+        "rationale": "A plan and a means are high risk. Presence and removing the means come first."
+      },
+      {
+        "id": "b",
+        "text": "Promise not to tell anyone and step out to chart.",
+        "rationale": "Secrecy and leaving are how people die."
+      },
+      {
+        "id": "c",
+        "text": "Tell them to rest and ring if they change their mind.",
+        "rationale": "A stated plan for tonight is not left to a call light."
+      },
+      {
+        "id": "d",
+        "text": "Ask why they feel that way and then leave for the medication pass.",
+        "rationale": "A why-question and an exit are the wrong pair."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b3-psi-11",
+    "category": "psychosocial",
+    "subcategory": "psychosocial",
+    "difficulty": 3,
+    "specialty": "maternity",
+    "tags": [
+      "postpartum-mood"
+    ],
+    "stem": "Three weeks after birth a client says she cannot sleep even when the baby sleeps, feels worthless, and has thoughts of harming herself. What should the nurse do?",
+    "rationale": "This is beyond ordinary baby blues. Stay, ask directly, and get help today.",
+    "type": "multiple-choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Treat this as urgent. Stay with her, ask about a plan, and get mental-health help the same day.",
+        "rationale": "Insomnia, worthlessness, and self-harm thoughts weeks after birth are not 'baby blues' to watch at home alone."
+      },
+      {
+        "id": "b",
+        "text": "Say all new parents feel this way and to call next month.",
+        "rationale": "Waiting a month is unsafe."
+      },
+      {
+        "id": "c",
+        "text": "Tell her to stop talking about it so she does not upset the baby.",
+        "rationale": "Silencing her removes the chance to help."
+      },
+      {
+        "id": "d",
+        "text": "Suggest she give the baby away and she will feel better by morning.",
+        "rationale": "That is not an intervention."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b3-psi-12",
+    "category": "psychosocial",
+    "subcategory": "psychosocial",
+    "difficulty": 3,
+    "specialty": "maternity",
+    "tags": [
+      "loss"
+    ],
+    "stem": "A client whose newborn died says, 'I still set a place for him.' What is the best response?",
+    "rationale": "Sit with the grief, use the name, and do not rush her. Do not grade her against a stage list.",
+    "type": "multiple-choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Use the baby's name and ask what would help today. Do not tell her to move on.",
+        "rationale": "Grief is not a schedule. The name and a practical question are the response."
+      },
+      {
+        "id": "b",
+        "text": "Tell her the death was for the best.",
+        "rationale": "That sentence is cruel and it is not comfort."
+      },
+      {
+        "id": "c",
+        "text": "Change the subject to the weather.",
+        "rationale": "Avoiding the grief abandons her."
+      },
+      {
+        "id": "d",
+        "text": "Explain the stages of grief and grade which stage she is failing.",
+        "rationale": "Stages are not a test, and she is not failing."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b3-psi-13",
+    "category": "psychosocial",
+    "subcategory": "psychosocial",
+    "difficulty": 4,
+    "specialty": "community",
+    "tags": [
+      "abuse"
+    ],
+    "stem": "A competent adult has bruises in different stages and says a partner caused them, then asks the nurse not to confront the partner who is in the hall. What should the nurse do?",
+    "rationale": "Private questions, factual documentation, and no confrontation. Know what your state requires you to report. Do not promise secrecy you cannot keep.",
+    "type": "multiple-choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ask in private, document the injuries in factual words, offer help, and do not confront the partner in the room. Follow the law on what can be reported.",
+        "rationale": "Privacy, facts, a safety offer, and no confrontation. Reporting rules for a competent adult depend on the state."
+      },
+      {
+        "id": "b",
+        "text": "Bring the partner in to apologize.",
+        "rationale": "Confronting the partner can increase the danger."
+      },
+      {
+        "id": "c",
+        "text": "Promise the client that police will not be involved no matter what the law says.",
+        "rationale": "The nurse cannot promise to break a reporting law."
+      },
+      {
+        "id": "d",
+        "text": "Write that the client is dramatic and skip the injuries.",
+        "rationale": "The injuries are documented. A character judgment is not the record."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b3-psi-14",
+    "category": "psychosocial",
+    "subcategory": "psychosocial",
+    "difficulty": 4,
+    "specialty": "psych",
+    "tags": [
+      "withdrawal"
+    ],
+    "stem": "A client last drank alcohol yesterday morning and is now tremulous, sweating, and seeing things that are not there. The pulse is fast. Which actions fit? Select all that apply.",
+    "rationale": "This is alcohol withdrawal. Quiet, a provider, and the ordered benzodiazepine plan. Do not give alcohol and do not send the client home.",
+    "type": "sata",
+    "options": [
+      {
+        "id": "a",
+        "text": "Treat this as alcohol withdrawal and notify the provider.",
+        "rationale": "Autonomic signs and hallucinations after the last drink are withdrawal."
+      },
+      {
+        "id": "b",
+        "text": "Keep the environment quiet and stay close.",
+        "rationale": "Stimulation makes the picture worse. Presence matters."
+      },
+      {
+        "id": "c",
+        "text": "Offer a beer so the symptoms stop.",
+        "rationale": "Alcohol is not the treatment."
+      },
+      {
+        "id": "d",
+        "text": "Expect a benzodiazepine plan if the provider orders one, and watch breathing.",
+        "rationale": "Benzodiazepines are the usual ordered treatment. Breathing is still watched."
+      },
+      {
+        "id": "e",
+        "text": "Discharge the client because withdrawal is only uncomfortable.",
+        "rationale": "Alcohol withdrawal can seize and can kill. This is not a discharge."
+      }
+    ],
+    "correct": [
+      "a",
+      "b",
+      "d"
+    ]
+  }
+]

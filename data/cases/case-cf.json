@@ -1,0 +1,312 @@
+{
+  "id": "case-cf",
+  "title": "Maya Ortiz, 9: cystic fibrosis exacerbation",
+  "specialty": "peds",
+  "tabs": [
+    {
+      "id": "history",
+      "title": "History",
+      "body": "Maya Ortiz, 9, has cystic fibrosis and was admitted with a worse cough and thicker sputum. She uses airway clearance at home and takes pancreatic enzymes with meals. A cousin with a cold visited yesterday."
+    },
+    {
+      "id": "now",
+      "title": "Morning",
+      "columns": [
+        "Finding",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Work of breathing",
+          "mildly increased"
+        ],
+        [
+          "Sputum",
+          "thicker"
+        ],
+        [
+          "Breakfast",
+          "tray present, enzymes still in the medication room"
+        ],
+        [
+          "Oxygen",
+          "94 percent on room air"
+        ]
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "case-cf-1",
+      "category": "health-promotion",
+      "subcategory": "health-promotion",
+      "difficulty": 3,
+      "specialty": "peds",
+      "tags": [
+        "cf"
+      ],
+      "stem": "Which findings matter for this admission? Select all that apply.",
+      "rationale": "Breathing effort, sputum, missed enzymes, and a sick visitor are the cues. Age is not.",
+      "type": "sata",
+      "options": [
+        {
+          "id": "a",
+          "text": "Thicker sputum and a harder time breathing.",
+          "rationale": "Those are the exacerbation cues."
+        },
+        {
+          "id": "b",
+          "text": "Enzymes not yet given and a meal in front of her.",
+          "rationale": "Enzymes belong with the meal."
+        },
+        {
+          "id": "c",
+          "text": "A recent visitor with a cold.",
+          "rationale": "Infection exposure matters in cystic fibrosis."
+        },
+        {
+          "id": "d",
+          "text": "Her age being 9.",
+          "rationale": "Age alone is not a cue."
+        },
+        {
+          "id": "e",
+          "text": "Oxygen of 94 percent with increased work of breathing.",
+          "rationale": "The work of breathing is the cue, not a single comfortable saturation."
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "c",
+        "e"
+      ],
+      "step": "recognize-cues"
+    },
+    {
+      "id": "case-cf-2",
+      "category": "physiological",
+      "subcategory": "physiological-adaptation",
+      "difficulty": 4,
+      "specialty": "peds",
+      "tags": [
+        "cf"
+      ],
+      "stem": "What do the thicker sputum and the increased work of breathing mean together?",
+      "rationale": "This is a pulmonary exacerbation. Clear the airway and treat infection. Enzymes stay with meals.",
+      "type": "multiple-choice",
+      "options": [
+        {
+          "id": "a",
+          "text": "A pulmonary exacerbation. Airway clearance and infection treatment are the center of the plan.",
+          "rationale": "The lungs are the problem. Nutrition still matters and does not replace the airway."
+        },
+        {
+          "id": "b",
+          "text": "The disease is cured because she is talking.",
+          "rationale": "Talking does not mean the exacerbation is over."
+        },
+        {
+          "id": "c",
+          "text": "She should skip clearance because she is tired of it.",
+          "rationale": "Skipping clearance is how the sputum stays."
+        },
+        {
+          "id": "d",
+          "text": "Enzymes treat the cough by themselves.",
+          "rationale": "Enzymes are for absorption. They do not replace airway clearance."
+        }
+      ],
+      "correct": "a",
+      "step": "analyze-cues"
+    },
+    {
+      "id": "case-cf-3",
+      "category": "safe-effective-care",
+      "subcategory": "safety-infection",
+      "difficulty": 3,
+      "specialty": "peds",
+      "tags": [
+        "cf"
+      ],
+      "stem": "What is the priority problem this morning?",
+      "rationale": "The priority is the airway and keeping infection from spreading, with enzymes given before she eats.",
+      "type": "multiple-choice",
+      "options": [
+        {
+          "id": "a",
+          "text": "Airway clearance and infection control before the meal is finished without enzymes.",
+          "rationale": "Breathing and not sharing germs come first, and the enzymes are part of the same hour."
+        },
+        {
+          "id": "b",
+          "text": "Choosing a movie.",
+          "rationale": "A movie is not the priority."
+        },
+        {
+          "id": "c",
+          "text": "A need to stop all calories.",
+          "rationale": "Calories are needed. They are not stopped."
+        },
+        {
+          "id": "d",
+          "text": "Discharge teaching only.",
+          "rationale": "She is in an exacerbation. Discharge is not today's first problem."
+        }
+      ],
+      "correct": "a",
+      "step": "prioritize-hypotheses"
+    },
+    {
+      "id": "case-cf-4",
+      "category": "physiological",
+      "subcategory": "basic-care",
+      "difficulty": 3,
+      "specialty": "peds",
+      "tags": [
+        "cf"
+      ],
+      "stem": "Which actions could help? Select all that apply.",
+      "rationale": "Clearance, enzymes with food, and calories. Do not share equipment or skip the meal.",
+      "type": "sata",
+      "options": [
+        {
+          "id": "a",
+          "text": "Airway clearance before she is exhausted.",
+          "rationale": "Clearance is treatment."
+        },
+        {
+          "id": "b",
+          "text": "Enzymes with the breakfast that is already here.",
+          "rationale": "Enzymes match the meal."
+        },
+        {
+          "id": "c",
+          "text": "Sharing her nebulizer with the child in the next bed.",
+          "rationale": "Equipment is not shared."
+        },
+        {
+          "id": "d",
+          "text": "High-calorie foods as the dietitian planned.",
+          "rationale": "CF nutrition is usually energy-dense."
+        },
+        {
+          "id": "e",
+          "text": "Skipping breakfast so enzymes are unnecessary.",
+          "rationale": "Skipping food is not the fix."
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "d"
+      ],
+      "step": "generate-solutions"
+    },
+    {
+      "id": "case-cf-5",
+      "category": "physiological",
+      "subcategory": "pharmacology",
+      "difficulty": 4,
+      "specialty": "peds",
+      "tags": [
+        "enzymes"
+      ],
+      "stem": "The tray is in front of Maya and the enzymes are still in the medication room. What should the nurse do?",
+      "rationale": "Bring the enzymes and give them with the meal. Do not crush the beads and do not delay them until bedtime.",
+      "type": "multiple-choice",
+      "options": [
+        {
+          "id": "a",
+          "text": "Hold the meal for the few minutes it takes to bring the enzymes, then give them with the first bites.",
+          "rationale": "Enzymes go with the food. A short wait is better than a meal without them."
+        },
+        {
+          "id": "b",
+          "text": "Let her finish and give the enzymes at bedtime.",
+          "rationale": "Bedtime enzymes do not digest this meal."
+        },
+        {
+          "id": "c",
+          "text": "Crush enteric beads into hot oatmeal.",
+          "rationale": "Heat and crushing destroy the coating."
+        },
+        {
+          "id": "d",
+          "text": "Skip enzymes because she is in the hospital.",
+          "rationale": "The hospital does not cancel the enzymes."
+        }
+      ],
+      "correct": "a",
+      "step": "take-action"
+    },
+    {
+      "id": "case-cf-6",
+      "category": "health-promotion",
+      "subcategory": "health-promotion",
+      "difficulty": 3,
+      "specialty": "peds",
+      "tags": [
+        "cf"
+      ],
+      "stem": "Later, Maya's work of breathing is easier and she cleared sputum during chest physiotherapy. Which statement is the best evaluation?",
+      "rationale": "Easier work of breathing means the clearance helped. It does not end the plan.",
+      "type": "multiple-choice",
+      "options": [
+        {
+          "id": "a",
+          "text": "The airway treatment helped. Keep the same clearance schedule.",
+          "rationale": "Easier breathing after clearance is the outcome you wanted."
+        },
+        {
+          "id": "b",
+          "text": "She is cured and clearance can stop.",
+          "rationale": "One better hour is not a cure."
+        },
+        {
+          "id": "c",
+          "text": "Enzymes can be stopped because the cough improved.",
+          "rationale": "Enzymes are for food, not a cough cure."
+        },
+        {
+          "id": "d",
+          "text": "The visitor with a cold can share her nebulizer now.",
+          "rationale": "Sharing equipment is still wrong."
+        }
+      ],
+      "correct": "a",
+      "step": "evaluate-outcomes",
+      "update": {
+        "note": "After chest physiotherapy Maya is less short of breath.",
+        "tabs": [
+          {
+            "id": "now",
+            "title": "After treatment",
+            "columns": [
+              "Finding",
+              "Detail"
+            ],
+            "rows": [
+              [
+                "Work of breathing",
+                "easier"
+              ],
+              [
+                "Sputum",
+                "copious during clearance"
+              ],
+              [
+                "Enzymes",
+                "given with breakfast"
+              ],
+              [
+                "Oxygen",
+                "96 percent"
+              ]
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

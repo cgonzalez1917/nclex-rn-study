@@ -1,0 +1,690 @@
+[
+  {
+    "id": "b3-saf-01",
+    "category": "safe-effective-care",
+    "subcategory": "safety-infection",
+    "difficulty": 3,
+    "specialty": "fundamentals",
+    "tags": [
+      "time-out"
+    ],
+    "stem": "A team is about to incise. Place the safety steps in the order they should happen.",
+    "rationale": "Identity, site, and procedure are agreed before the incision. Anyone may stop the room if they do not match.",
+    "type": "ordered-response",
+    "options": [
+      {
+        "id": "id",
+        "text": "Confirm the client's identity with two identifiers.",
+        "rationale": "The right person is confirmed before the site is trusted."
+      },
+      {
+        "id": "site",
+        "text": "Confirm the marked site matches the consent and the client.",
+        "rationale": "The mark, the form, and the client have to agree."
+      },
+      {
+        "id": "proc",
+        "text": "State the procedure out loud and invite anyone to speak up.",
+        "rationale": "The time-out is a shared pause, not a private glance."
+      },
+      {
+        "id": "cut",
+        "text": "Begin only after the team agrees.",
+        "rationale": "The incision follows agreement, not the clock."
+      }
+    ],
+    "correct": [
+      "id",
+      "site",
+      "proc",
+      "cut"
+    ]
+  },
+  {
+    "id": "b3-saf-02",
+    "category": "safe-effective-care",
+    "subcategory": "safety-infection",
+    "difficulty": 3,
+    "specialty": "med-surg",
+    "tags": [
+      "counts"
+    ],
+    "stem": "The sponge count at the end of a case does not match. The surgeon wants to close. What should the nurse do?",
+    "rationale": "A mismatched count is said out loud and the closure waits. The item is found or imaged. The record is not edited to match.",
+    "type": "multiple-choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "State that the count is wrong and keep the closure from finishing until the item is found or imaged as the policy says.",
+        "rationale": "A wrong count stops the closure. Politeness does not replace the search."
+      },
+      {
+        "id": "b",
+        "text": "Change the count on the sheet so the numbers match.",
+        "rationale": "Falsifying the count hides a retained item."
+      },
+      {
+        "id": "c",
+        "text": "Tell the surgeon the count is close enough.",
+        "rationale": "Close enough is not a count."
+      },
+      {
+        "id": "d",
+        "text": "Leave the room so the disagreement ends.",
+        "rationale": "Leaving does not find the sponge."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b3-saf-03",
+    "category": "safe-effective-care",
+    "subcategory": "safety-infection",
+    "difficulty": 3,
+    "specialty": "critical-care",
+    "tags": [
+      "code"
+    ],
+    "stem": "A client in the intensive care unit is unresponsive and has no pulse. What should the nurse do first?",
+    "rationale": "No pulse is a code. Compressions start and help is called. A rapid response is the call you make before the pulse is lost.",
+    "type": "multiple-choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Start compressions and call the code so a defibrillator and more help arrive.",
+        "rationale": "No pulse means compressions now and a code call."
+      },
+      {
+        "id": "b",
+        "text": "Wait to see if a rapid-response conversation is enough.",
+        "rationale": "A rapid response is for a client who still has a pulse. This client does not."
+      },
+      {
+        "id": "c",
+        "text": "Finish the neighboring client's bath, then return.",
+        "rationale": "An arrest is not queued behind hygiene."
+      },
+      {
+        "id": "d",
+        "text": "Check the chart for a code status only, without touching the client, for several minutes.",
+        "rationale": "If the status is unknown, resuscitation starts while someone checks. A long delay is not the plan."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b3-saf-04",
+    "category": "safe-effective-care",
+    "subcategory": "safety-infection",
+    "difficulty": 2,
+    "specialty": "fundamentals",
+    "tags": [
+      "sterile"
+    ],
+    "stem": "Which statement correctly separates sterilization from disinfection?",
+    "rationale": "Sterilization is the higher bar and is what sterile instruments require. Disinfection lowers the count on surfaces and equipment that does not need to be sterile.",
+    "type": "multiple-choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sterilization destroys all microbial life on an object. Disinfection reduces organisms on a surface but does not claim that same level.",
+        "rationale": "The words are not interchangeable. Surgical instruments that enter sterile tissue are sterilized."
+      },
+      {
+        "id": "b",
+        "text": "Wiping a bedside table with a disinfectant sterilizes it.",
+        "rationale": "A table wipe is disinfection, not sterilization."
+      },
+      {
+        "id": "c",
+        "text": "Hand gel sterilizes the hands.",
+        "rationale": "Gel reduces organisms. It does not sterilize skin."
+      },
+      {
+        "id": "d",
+        "text": "A device is sterile forever after one disinfection.",
+        "rationale": "Sterility is for a process and a package. It is not permanent after a wipe."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b3-saf-05",
+    "category": "safe-effective-care",
+    "subcategory": "safety-infection",
+    "difficulty": 3,
+    "specialty": "community",
+    "tags": [
+      "disaster"
+    ],
+    "stem": "A drill card says: red immediate, yellow delayed, green minor, black expectant or dead. A person is not breathing. After the airway is opened, breathing does not start, and many injured people are still waiting. Which tag fits this overwhelmed drill?",
+    "rationale": "Using the legend in the stem, no breathing after the airway is opened is black in an overwhelmed event. The legend is the rule for this drill, not a claim about every triage system.",
+    "type": "multiple-choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Black, because breathing did not return after the airway was opened and resources are overwhelmed.",
+        "rationale": "In this legend, that person is expectant or dead when help cannot save everyone."
+      },
+      {
+        "id": "b",
+        "text": "Green, because the person is quiet.",
+        "rationale": "Quiet and not breathing is not minor."
+      },
+      {
+        "id": "c",
+        "text": "Red, because every person who is down is immediate, with no sorting.",
+        "rationale": "The drill's legend sorts. Not every down person is the first use of the only team."
+      },
+      {
+        "id": "d",
+        "text": "No tag until a hospital bed is free.",
+        "rationale": "The tag is how the field sorts. It is not delayed for a bed."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b3-saf-06",
+    "category": "safe-effective-care",
+    "subcategory": "safety-infection",
+    "difficulty": 3,
+    "specialty": "fundamentals",
+    "tags": [
+      "culture"
+    ],
+    "stem": "A stable client needs blood cultures and then an antibiotic. Place the steps in order.",
+    "rationale": "On a stable client, cultures are drawn and sent before the antibiotic. If the client were crashing, the drug would not be delayed for a perfect sequence. This client is stable.",
+    "type": "ordered-response",
+    "options": [
+      {
+        "id": "cult",
+        "text": "Draw the cultures with the correct tubes and label them at the bedside.",
+        "rationale": "The culture comes before the drug so the lab can grow the organism."
+      },
+      {
+        "id": "lab",
+        "text": "Send the cultures promptly.",
+        "rationale": "A culture that sits is a poor specimen."
+      },
+      {
+        "id": "drug",
+        "text": "Then start the antibiotic.",
+        "rationale": "The drug follows the culture when the client is stable enough to wait those minutes."
+      },
+      {
+        "id": "doc",
+        "text": "Document the times of the draw and the dose.",
+        "rationale": "Times show that the culture preceded the drug."
+      }
+    ],
+    "correct": [
+      "cult",
+      "lab",
+      "drug",
+      "doc"
+    ]
+  },
+  {
+    "id": "b3-saf-07",
+    "category": "safe-effective-care",
+    "subcategory": "safety-infection",
+    "difficulty": 3,
+    "specialty": "med-surg",
+    "tags": [
+      "handling"
+    ],
+    "stem": "A client who cannot stand needs to move from bed to chair. What is the safest plan?",
+    "rationale": "If the client cannot stand, use a lift and help. Do not drag, and do not skip mobility.",
+    "type": "multiple-choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Use a lift or a second person and a device, as the assessment requires, instead of dragging the client.",
+        "rationale": "Safe handling uses equipment and help. Dragging shears skin and hurts backs."
+      },
+      {
+        "id": "b",
+        "text": "Pull the client across the sheet alone to save time.",
+        "rationale": "A single pull is how skin tears and staff are injured."
+      },
+      {
+        "id": "c",
+        "text": "Ask the client to hop on one foot even though the assessment says they cannot stand.",
+        "rationale": "The assessment already says they cannot stand."
+      },
+      {
+        "id": "d",
+        "text": "Leave the client in one position all day so nobody has to move.",
+        "rationale": "Not moving causes pressure injury and clots. The move still happens, safely."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b3-saf-08",
+    "category": "safe-effective-care",
+    "subcategory": "safety-infection",
+    "difficulty": 3,
+    "specialty": "fundamentals",
+    "tags": [
+      "fire"
+    ],
+    "stem": "The nurse smells smoke and sees a small flame in a wastebasket in a room where a client is using oxygen. What is the first action?",
+    "rationale": "Move the client out of immediate danger first. Then alarm, contain if it is safe, and extinguish only a small fire. Do not feed the flame with oxygen or alcohol.",
+    "type": "multiple-choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Get the client away from the fire.",
+        "rationale": "Rescue the person in danger before fighting the flame."
+      },
+      {
+        "id": "b",
+        "text": "Hunt for the fire extinguisher in another wing before moving the client.",
+        "rationale": "The client comes first. The extinguisher is not the first move."
+      },
+      {
+        "id": "c",
+        "text": "Pour alcohol on the flame.",
+        "rationale": "Alcohol feeds a fire."
+      },
+      {
+        "id": "d",
+        "text": "Increase the oxygen flow to clear the smoke.",
+        "rationale": "More oxygen feeds a fire. The client is moved and oxygen is handled as the fire plan says."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b3-saf-09",
+    "category": "safe-effective-care",
+    "subcategory": "safety-infection",
+    "difficulty": 3,
+    "specialty": "med-surg",
+    "tags": [
+      "hazard"
+    ],
+    "stem": "A chemotherapy bag leaks on the floor. What should the nurse do?",
+    "rationale": "Hazardous-drug spills use the kit and keep others away. Bare hands and ordinary mops are the error.",
+    "type": "multiple-choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Keep people out and use the hazardous-drug spill kit. Do not wipe it with a bare hand.",
+        "rationale": "Chemo spills are handled with the kit and the policy, not with a paper towel."
+      },
+      {
+        "id": "b",
+        "text": "Mop it with the floor bucket used for ordinary rooms.",
+        "rationale": "An ordinary mop spreads a hazardous drug."
+      },
+      {
+        "id": "c",
+        "text": "Ask a visitor to hold the bag while you find gloves.",
+        "rationale": "A visitor is not the cleanup team, and the spill is not left in their hands."
+      },
+      {
+        "id": "d",
+        "text": "Ignore a small leak because the dose was almost finished.",
+        "rationale": "Size does not make a hazardous spill ordinary."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b3-saf-10",
+    "category": "safe-effective-care",
+    "subcategory": "safety-infection",
+    "difficulty": 3,
+    "specialty": "fundamentals",
+    "tags": [
+      "ppe"
+    ],
+    "stem": "A nurse is leaving a room and wore gloves, goggles, a gown, and a mask. Which statements about removal are correct? Select all that apply.",
+    "rationale": "The usual order is gloves, then eye protection, then gown, then mask, then hands. A respirator for airborne precautions comes off after the door is closed. Do not wear dirty gloves into the hall.",
+    "sources": [
+      {
+        "label": "CDC example of safe PPE removal",
+        "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/appendix-a-figure.html"
+      }
+    ],
+    "type": "sata",
+    "options": [
+      {
+        "id": "a",
+        "text": "Gloves come off first.",
+        "rationale": "The outsides of the gloves are the most contaminated."
+      },
+      {
+        "id": "b",
+        "text": "Eye protection is removed by the clean band, not by grabbing the front.",
+        "rationale": "The front is dirty. The band is the handle."
+      },
+      {
+        "id": "c",
+        "text": "The mask is the first item off, before the gloves.",
+        "rationale": "The mask is later. Gloves are first."
+      },
+      {
+        "id": "d",
+        "text": "Hand hygiene is the last step.",
+        "rationale": "Hands are cleaned after the equipment is off."
+      },
+      {
+        "id": "e",
+        "text": "The gown is pulled off by grabbing the contaminated front and waving it in the hall.",
+        "rationale": "The gown is turned inward and removed before the hall. The front is not the handle."
+      }
+    ],
+    "correct": [
+      "a",
+      "b",
+      "d"
+    ]
+  },
+  {
+    "id": "b3-saf-11",
+    "category": "safe-effective-care",
+    "subcategory": "safety-infection",
+    "difficulty": 2,
+    "specialty": "fundamentals",
+    "tags": [
+      "hand"
+    ],
+    "stem": "After caring for a client with Clostridioides difficile, which hand step is required?",
+    "rationale": "C. difficile needs soap and water. Gel is the wrong sole step.",
+    "type": "multiple-choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Soap and water after the gloves come off.",
+        "rationale": "Alcohol does not kill C. difficile spores. Soap and water does the mechanical removal."
+      },
+      {
+        "id": "b",
+        "text": "Alcohol gel only, because it is faster.",
+        "rationale": "Gel is not enough for these spores."
+      },
+      {
+        "id": "c",
+        "text": "No hand hygiene if the gloves looked clean.",
+        "rationale": "Gloves are not a substitute for hands."
+      },
+      {
+        "id": "d",
+        "text": "Rinse with water and skip soap so the skin stays soft.",
+        "rationale": "Water alone is not the step."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b3-saf-12",
+    "category": "safe-effective-care",
+    "subcategory": "safety-infection",
+    "difficulty": 3,
+    "specialty": "critical-care",
+    "tags": [
+      "protective"
+    ],
+    "stem": "A client is admitted for an allogeneic stem-cell transplant. Which room plan matches a protective environment?",
+    "rationale": "Allogeneic transplant protection is positive pressure, filtered air, and no plants. Airborne isolation is negative pressure.",
+    "sources": [
+      {
+        "label": "CDC isolation precautions: protective environment",
+        "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/precautions.html"
+      }
+    ],
+    "type": "multiple-choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Positive pressure so filtered air moves from the room toward the corridor, and no fresh flowers or potted plants.",
+        "rationale": "A protective environment keeps corridor air out and keeps plants out."
+      },
+      {
+        "id": "b",
+        "text": "Negative pressure, the same room used for tuberculosis.",
+        "rationale": "Negative pressure protects others from the client. It is the opposite plan."
+      },
+      {
+        "id": "c",
+        "text": "A shared room with the door propped open.",
+        "rationale": "An open door and a roommate defeat the airflow."
+      },
+      {
+        "id": "d",
+        "text": "Any private room, because airflow does not matter.",
+        "rationale": "The protective environment includes positive pressure and filtration."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b3-saf-13",
+    "category": "safe-effective-care",
+    "subcategory": "safety-infection",
+    "difficulty": 3,
+    "specialty": "med-surg",
+    "tags": [
+      "falls"
+    ],
+    "stem": "An older client has fallen twice and is trying to climb over the side rails. Which plan is safest?",
+    "rationale": "Find out why the client is climbing, toilet on a schedule, and use a low bed and a call light. Rails and restraints are not the first or only plan.",
+    "type": "multiple-choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "A low bed, a scheduled toilet trip, the call light in reach, and a look for pain, a full bladder, or hypoxia.",
+        "rationale": "The climb usually has a reason. Fix the reason and lower the chance of injury."
+      },
+      {
+        "id": "b",
+        "text": "Four side rails up and no further checks.",
+        "rationale": "Rails that trap a climber add injury. They are not a plan by themselves."
+      },
+      {
+        "id": "c",
+        "text": "A restraint as the first step so the charting can be finished.",
+        "rationale": "A restraint is not how you buy time to chart."
+      },
+      {
+        "id": "d",
+        "text": "Tell the client to stop being difficult.",
+        "rationale": "A lecture does not treat the cause of the climb."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b3-saf-14",
+    "category": "safe-effective-care",
+    "subcategory": "safety-infection",
+    "difficulty": 3,
+    "specialty": "community",
+    "tags": [
+      "oxygen"
+    ],
+    "stem": "A client uses oxygen by nasal cannula at home. Which teaching is best?",
+    "rationale": "Home oxygen teaching is about fire: no flames, no smoking, tubing clear of heat. The flow stays at the order.",
+    "type": "multiple-choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Keep the tubing off the stove and do not smoke or use an open flame near the oxygen.",
+        "rationale": "Oxygen feeds a fire. Flames and oxygen are kept apart."
+      },
+      {
+        "id": "b",
+        "text": "Turn the flow as high as it will go whenever the client feels warm.",
+        "rationale": "The flow is the ordered flow, not the maximum on the dial."
+      },
+      {
+        "id": "c",
+        "text": "Store the cylinders next to a space heater.",
+        "rationale": "Heat and oxygen equipment are a fire risk."
+      },
+      {
+        "id": "d",
+        "text": "Petroleum jelly is the best product to put inside the nostrils on the tubing.",
+        "rationale": "Oil-based products and oxygen are a fire concern. Use the product the supplier recommends."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b3-saf-15",
+    "category": "safe-effective-care",
+    "subcategory": "safety-infection",
+    "difficulty": 4,
+    "specialty": "med-surg",
+    "tags": [
+      "seizure"
+    ],
+    "stem": "A client with a seizure history is admitted. Which preparations are appropriate? Select all that apply.",
+    "rationale": "Prepare the environment, oxygen, and suction. Do not put objects in the mouth and do not restrain someone to prevent a seizure.",
+    "type": "sata",
+    "options": [
+      {
+        "id": "a",
+        "text": "Pad the rails if that is the unit plan, and keep the bed low.",
+        "rationale": "Injury prevention is ready before a seizure."
+      },
+      {
+        "id": "b",
+        "text": "Suction and oxygen are available.",
+        "rationale": "After a seizure the airway may need support."
+      },
+      {
+        "id": "c",
+        "text": "A tongue blade taped to the head of the bed to insert during the seizure.",
+        "rationale": "Nothing is forced into the mouth."
+      },
+      {
+        "id": "d",
+        "text": "Someone who knows how to time the event and turn the client to the side when it is safe.",
+        "rationale": "Timing and a side position protect the client."
+      },
+      {
+        "id": "e",
+        "text": "Restraints applied now so a seizure cannot happen.",
+        "rationale": "Restraints do not prevent a seizure and can injure."
+      }
+    ],
+    "correct": [
+      "a",
+      "b",
+      "d"
+    ]
+  },
+  {
+    "id": "b3-saf-16",
+    "category": "safe-effective-care",
+    "subcategory": "safety-infection",
+    "difficulty": 5,
+    "specialty": "fundamentals",
+    "tags": [
+      "needlestick"
+    ],
+    "stem": "A nurse is stuck by a used needle. What should the nurse do first?",
+    "rationale": "Wash and report a needlestick now. The occupational health plan decides testing and prophylaxis. Do not self-triage it away.",
+    "type": "multiple-choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Wash the site and then report it so evaluation and any prophylaxis can start.",
+        "rationale": "The wound is washed and the exposure is reported immediately."
+      },
+      {
+        "id": "b",
+        "text": "Squeeze the finger and decide alone whether the client 'looked healthy.'",
+        "rationale": "Appearance does not decide the risk. Reporting does."
+      },
+      {
+        "id": "c",
+        "text": "Ignore it because the needle was small.",
+        "rationale": "A small needle is still an exposure."
+      },
+      {
+        "id": "d",
+        "text": "Wait until the next annual physical to mention it.",
+        "rationale": "Prophylaxis is time-sensitive. Waiting months is the error."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b3-saf-17",
+    "category": "safe-effective-care",
+    "subcategory": "safety-infection",
+    "difficulty": 2,
+    "specialty": "community",
+    "tags": [
+      "isolation"
+    ],
+    "stem": "A client with suspected pulmonary tuberculosis is admitted from a clinic. Which room plan should the nurse expect?",
+    "rationale": "Suspected pulmonary tuberculosis needs airborne precautions: negative pressure and a respirator, plus standard precautions.",
+    "type": "multiple-choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "A negative-pressure airborne room and a respirator for the staff.",
+        "rationale": "Tuberculosis is airborne. Negative pressure keeps the air in, and staff wear a respirator."
+      },
+      {
+        "id": "b",
+        "text": "A positive-pressure protective room like a transplant room.",
+        "rationale": "Positive pressure is the opposite airflow."
+      },
+      {
+        "id": "c",
+        "text": "A shared room with the door open.",
+        "rationale": "An open shared room spreads airborne infection."
+      },
+      {
+        "id": "d",
+        "text": "Standard precautions only, with no change in airflow.",
+        "rationale": "Standard precautions are always on. Tuberculosis adds airborne precautions."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b3-saf-18",
+    "category": "safe-effective-care",
+    "subcategory": "safety-infection",
+    "difficulty": 3,
+    "specialty": "med-surg",
+    "tags": [
+      "restraints"
+    ],
+    "stem": "A provider writes an order for wrist restraints 'as needed for agitation.' What should the nurse do?",
+    "rationale": "Restraints need a real indication and a real order. As-needed agitation is not that order. Other measures come first.",
+    "type": "multiple-choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Do not apply restraints from that order. Ask for a specific reason, a time limit, and try other measures first.",
+        "rationale": "An as-needed agitation order is not a valid restraint order."
+      },
+      {
+        "id": "b",
+        "text": "Apply the restraints now and renew them whenever it is convenient.",
+        "rationale": "Convenience is not the renewal rule, and the order itself is not adequate."
+      },
+      {
+        "id": "c",
+        "text": "Tie the restraints to the side rail so they move with the bed.",
+        "rationale": "A rail moves. The restraint is secured to the frame if one is ever used, and this order is not the reason to use one."
+      },
+      {
+        "id": "d",
+        "text": "Tell assistive personnel to decide each hour whether the client seems agitated enough.",
+        "rationale": "The decision is not delegated, and the order is not usable."
+      }
+    ],
+    "correct": "a"
+  }
+]

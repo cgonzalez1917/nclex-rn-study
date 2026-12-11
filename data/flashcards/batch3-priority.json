@@ -1,0 +1,527 @@
+[
+  {
+    "id": "b3-pri-lp",
+    "deck": "priority",
+    "title": "After a lumbar puncture",
+    "lines": [
+      {
+        "label": "Rule",
+        "text": "This site does not teach one number of hours to lie flat. Follow the order, keep the site clean, and report a severe headache that is worse when sitting up."
+      },
+      {
+        "label": "Example",
+        "text": "A client who sat up and now has a pounding headache is assessed and the provider is told. You do not invent a flat-time the order never gave."
+      }
+    ]
+  },
+  {
+    "id": "b3-pri-nbglc",
+    "deck": "priority",
+    "title": "Newborn glucose",
+    "lines": [
+      {
+        "label": "Rule",
+        "text": "Do not memorize one glucose number for every nursery. Feed early, keep the baby warm, and follow the protocol for a jittery or sleepy baby."
+      },
+      {
+        "label": "Example",
+        "text": "A cold baby who will not feed is the priority over a baby who is pink, warm, and nursing."
+      }
+    ]
+  },
+  {
+    "id": "b3-pri-restraint",
+    "deck": "priority",
+    "title": "Restraint renewal",
+    "lines": [
+      {
+        "label": "Rule",
+        "text": "Renewal time follows the order, the state, and the facility. There is no single clock on this site. An as-needed order is not valid."
+      },
+      {
+        "label": "Example",
+        "text": "A wrist restraint that was applied for a pulled line still needs circulation checks. You do not leave it on because the shift is busy."
+      }
+    ]
+  },
+  {
+    "id": "b3-pri-residual",
+    "deck": "priority",
+    "title": "Tube-feed residual",
+    "lines": [
+      {
+        "label": "Rule",
+        "text": "Do not use one residual volume as a stop rule for every hospital. Follow the order. Hold the feed and call for respiratory distress."
+      },
+      {
+        "label": "Example",
+        "text": "A client coughing and desaturating during a feed is a stop, even if nobody checked a residual."
+      }
+    ]
+  },
+  {
+    "id": "b3-pri-lpn-iv",
+    "deck": "priority",
+    "title": "LPN or LVN intravenous scope",
+    "lines": [
+      {
+        "label": "Rule",
+        "text": "Intravenous tasks for an LPN or LVN follow the stricter of state law and facility policy. Do not apply one national list."
+      },
+      {
+        "label": "Example",
+        "text": "If the facility forbids an LPN to hang a new vasoactive drip, the RN keeps that task even if another state allows it."
+      }
+    ]
+  },
+  {
+    "id": "b3-pri-vanco",
+    "deck": "priority",
+    "title": "Vancomycin trough",
+    "lines": [
+      {
+        "label": "Rule",
+        "text": "Do not memorize one trough. Draw the level at the time the protocol names and use the range the pharmacist set."
+      },
+      {
+        "label": "Example",
+        "text": "A level drawn an hour after a dose is not a trough. Tell the lab and do not change the dose from a bad draw."
+      }
+    ]
+  },
+  {
+    "id": "b3-pri-urine",
+    "deck": "priority",
+    "title": "Who collects a routine urine sample",
+    "lines": [
+      {
+        "label": "Rule",
+        "text": "A routine clean-catch from a stable client can be done by assistive personnel who have been trained. A culture from a new catheter is a sterile nursing task."
+      },
+      {
+        "label": "Example",
+        "text": "Handing an assistive person a sterile catheter insertion is outside that routine. The nurse keeps the sterile procedure."
+      }
+    ]
+  },
+  {
+    "id": "b3-pri-teach",
+    "deck": "priority",
+    "title": "Who does the first teaching",
+    "lines": [
+      {
+        "label": "Rule",
+        "text": "The first teaching of a new diagnosis or a new drug stays with the RN. Reinforcement of teaching already given can be shared with another licensed nurse."
+      },
+      {
+        "label": "Example",
+        "text": "A new insulin start is not handed to assistive personnel as 'show them the pen.' The RN teaches, then others can remind."
+      }
+    ]
+  },
+  {
+    "id": "b3-pri-start",
+    "deck": "priority",
+    "title": "START colors in a drill",
+    "lines": [
+      {
+        "label": "Rule",
+        "text": "When the drill says it is using START, red is immediate, yellow is delayed, green is minor, and black is expectant or dead. Other systems use other rules."
+      },
+      {
+        "label": "Example",
+        "text": "A person who can walk with a scrape is green. A person who is not breathing after the airway is opened is not the first group when resources are overwhelmed."
+      }
+    ]
+  },
+  {
+    "id": "b3-pri-rrt",
+    "deck": "priority",
+    "title": "Rapid response versus code blue",
+    "lines": [
+      {
+        "label": "Rule",
+        "text": "A rapid response is for a client who is getting worse and still has a pulse. A code is for no pulse or no breathing. Do not wait for the arrest to call."
+      },
+      {
+        "label": "Example",
+        "text": "A respiratory rate that climbed to 32 with new confusion is a rapid response. You do not 'watch' it until the pulse disappears."
+      }
+    ]
+  },
+  {
+    "id": "b3-pri-postbleed",
+    "deck": "priority",
+    "title": "Bleeding after a procedure",
+    "lines": [
+      {
+        "label": "Rule",
+        "text": "A growing hematoma, a soaked dressing, or a falling pressure after a procedure is a call and a hold on blood thinners until the prescriber speaks. Direct pressure if the site allows it."
+      },
+      {
+        "label": "Example",
+        "text": "A client after a cardiac catheterization with a groin that is expanding is not sent to the bathroom to walk it off."
+      }
+    ]
+  },
+  {
+    "id": "b3-pri-pedair",
+    "deck": "priority",
+    "title": "A child's airway first",
+    "lines": [
+      {
+        "label": "Rule",
+        "text": "In a child, a quiet chest, stridor, or a child who cannot cry is an airway emergency. Do not wait for a low oxygen number."
+      },
+      {
+        "label": "Example",
+        "text": "A toddler with a peanut history who is drooling and silent is seen before a child who wants a snack."
+      }
+    ]
+  },
+  {
+    "id": "b3-pri-suicide",
+    "deck": "priority",
+    "title": "A stated suicide plan",
+    "lines": [
+      {
+        "label": "Rule",
+        "text": "Ask directly, stay with the person, remove means you can remove, and get emergency help. Do not leave them alone to 'respect privacy.'"
+      },
+      {
+        "label": "Example",
+        "text": "A client who says they will use the pills in the bedside drawer tonight is not told to rest and ring if they need anything."
+      }
+    ]
+  },
+  {
+    "id": "b3-pri-cdiff",
+    "deck": "priority",
+    "title": "Hands after C. difficile",
+    "lines": [
+      {
+        "label": "Rule",
+        "text": "After removing gloves from a client with Clostridioides difficile, wash with soap and water. Alcohol gel does not kill the spores."
+      },
+      {
+        "label": "Example",
+        "text": "Gelling your hands in the doorway and then touching the next cart is the error."
+      }
+    ]
+  },
+  {
+    "id": "b3-pri-vf",
+    "deck": "priority",
+    "title": "No pulse and a chaotic monitor",
+    "lines": [
+      {
+        "label": "Rule",
+        "text": "No pulse plus a chaotic rhythm is treated as ventricular fibrillation: compressions and a defibrillator. Asystole is not shocked. Check a pulse before you decide."
+      },
+      {
+        "label": "Example",
+        "text": "A flat line on a client who is talking is a lead. A flat line on a client with no pulse is an arrest, and you do not defibrillate asystole."
+      }
+    ]
+  },
+  {
+    "id": "b3-pri-stable-rhythm",
+    "deck": "priority",
+    "title": "A new rhythm in a stable client",
+    "lines": [
+      {
+        "label": "Rule",
+        "text": "If the client has a pulse, a normal pressure, and no chest pain, a new rhythm is assessed and reported. You do not shock an awake stable client."
+      },
+      {
+        "label": "Example",
+        "text": "New atrial fibrillation at a moderate rate in a client who feels well is a call, not a code."
+      }
+    ]
+  },
+  {
+    "id": "b3-pri-delegate-walk",
+    "deck": "priority",
+    "title": "Delegating a walk",
+    "lines": [
+      {
+        "label": "Rule",
+        "text": "Ambulation of a stable client can go to assistive personnel if you say how far, what to watch, and when to stop."
+      },
+      {
+        "label": "Example",
+        "text": "'Walk them' with no stop point is an incomplete handoff. Chest pain or dizziness means they stop and get the nurse."
+      }
+    ]
+  },
+  {
+    "id": "b3-pri-five-rights",
+    "deck": "priority",
+    "title": "Five rights before a task leaves you",
+    "lines": [
+      {
+        "label": "Rule",
+        "text": "Right task, circumstance, person, direction, and supervision. You stay accountable."
+      },
+      {
+        "label": "Example",
+        "text": "A new unstable blood pressure is not a vital-sign task to delegate, even if the assistive person is excellent."
+      }
+    ]
+  },
+  {
+    "id": "b3-pri-sepsis-early",
+    "deck": "priority",
+    "title": "Early sepsis signs",
+    "lines": [
+      {
+        "label": "Rule",
+        "text": "A climbing respiratory rate, a new confusion, and a falling pressure are a rapid response, not a note for later. Lactate, if ordered, does not delay the call."
+      },
+      {
+        "label": "Example",
+        "text": "A client with pneumonia whose rate went from 18 to 30 is seen before the client who wants a blanket."
+      }
+    ]
+  },
+  {
+    "id": "b3-pri-chest-tube-out",
+    "deck": "priority",
+    "title": "A chest tube that comes out",
+    "lines": [
+      {
+        "label": "Rule",
+        "text": "Cover the site at once with the occlusive dressing the unit uses, stay with the client, and call the provider. Do not reinsert it."
+      },
+      {
+        "label": "Example",
+        "text": "A client who becomes short of breath after the tube is pulled is not left while you look for the policy binder."
+      }
+    ]
+  },
+  {
+    "id": "b3-pri-transfusion-stop",
+    "deck": "priority",
+    "title": "A transfusion reaction",
+    "lines": [
+      {
+        "label": "Rule",
+        "text": "Stop the blood, keep the vein open with saline through new tubing, check vital signs, and notify the provider and the blood bank. Do not restart that unit."
+      },
+      {
+        "label": "Example",
+        "text": "Back pain and a falling pressure fifteen minutes into red cells is a stop, not a slower rate."
+      }
+    ]
+  },
+  {
+    "id": "b3-pri-hypoglycemia-first",
+    "deck": "priority",
+    "title": "Low glucose who can swallow",
+    "lines": [
+      {
+        "label": "Rule",
+        "text": "If the client is sweaty and confused but can swallow, give a fast sugar and recheck. If they cannot swallow, this is glucagon or intravenous dextrose as ordered. Do not pour juice into a silent mouth."
+      },
+      {
+        "label": "Example",
+        "text": "A fingerstick that is low with a client who is talking is a fast sugar. A client who is unresponsive is not given a cup."
+      }
+    ]
+  },
+  {
+    "id": "b3-pri-k-iv",
+    "deck": "priority",
+    "title": "Potassium by vein",
+    "lines": [
+      {
+        "label": "Rule",
+        "text": "Never give potassium by intravenous push. Infuse it diluted on a pump. Stop for burning at the site."
+      },
+      {
+        "label": "Example",
+        "text": "A new nurse drawing potassium into a syringe for a push is stopped before the syringe is connected."
+      }
+    ]
+  },
+  {
+    "id": "b3-pri-ostomy-color",
+    "deck": "priority",
+    "title": "A new stoma's color",
+    "lines": [
+      {
+        "label": "Rule",
+        "text": "A new stoma should be pink or red and moist. A dark purple or black stoma is reported immediately."
+      },
+      {
+        "label": "Example",
+        "text": "You do not wait for the next pouch change to mention a black stoma."
+      }
+    ]
+  },
+  {
+    "id": "b3-pri-hip-posterior",
+    "deck": "priority",
+    "title": "Posterior hip precautions",
+    "lines": [
+      {
+        "label": "Rule",
+        "text": "Until the surgeon lifts them, the usual limits are no hip flexion past a right angle, no crossing the legs, and no turning the toes in. Confirm the order."
+      },
+      {
+        "label": "Example",
+        "text": "A low chair and a crossed ankle are the motions you stop, not the walk itself."
+      }
+    ]
+  },
+  {
+    "id": "b3-pri-mastitis",
+    "deck": "priority",
+    "title": "A painful breast after birth",
+    "lines": [
+      {
+        "label": "Rule",
+        "text": "A red, painful wedge of breast with fever can be mastitis. Continue to empty the breast unless the provider says otherwise. Do not tell the client to stop feeding on that side as the first step."
+      },
+      {
+        "label": "Example",
+        "text": "A client who stops emptying the breast because it hurts is taught to keep emptying it and to be seen for antibiotics if infection is the diagnosis."
+      }
+    ]
+  },
+  {
+    "id": "b3-pri-fundus",
+    "deck": "priority",
+    "title": "A boggy fundus",
+    "lines": [
+      {
+        "label": "Rule",
+        "text": "The first nursing action for a soft uterus with heavy bleeding is fundal massage, then the uterotonic that is ordered, and a call if it does not firm."
+      },
+      {
+        "label": "Example",
+        "text": "You do not leave to warm a blanket while the pad is soaked and the uterus is soft."
+      }
+    ]
+  },
+  {
+    "id": "b3-pri-cf-enzymes",
+    "deck": "priority",
+    "title": "Enzymes in cystic fibrosis",
+    "lines": [
+      {
+        "label": "Rule",
+        "text": "Pancreatic enzymes are given with meals and snacks. Airway clearance is not skipped because the child is tired of it. Infection control still applies."
+      },
+      {
+        "label": "Example",
+        "text": "A tray that arrives with no enzymes is a stop until the enzymes are there, not a meal the child should just try."
+      }
+    ]
+  },
+  {
+    "id": "b3-pri-gbs-breath",
+    "deck": "priority",
+    "title": "Ascending weakness",
+    "lines": [
+      {
+        "label": "Rule",
+        "text": "In Guillain-Barr\u00e9, watch the cough and the work of breathing. The oxygen saturation falls late. A weak cough is a call."
+      },
+      {
+        "label": "Example",
+        "text": "A client whose weakness moved from the feet to the thighs and who cannot cough is not left for a routine turn."
+      }
+    ]
+  },
+  {
+    "id": "b3-pri-ms-heat",
+    "deck": "priority",
+    "title": "Multiple sclerosis and heat",
+    "lines": [
+      {
+        "label": "Rule",
+        "text": "Heat and infection can worsen symptoms. Teach cooling and infection prevention. A flare is not a failure of effort."
+      },
+      {
+        "label": "Example",
+        "text": "A hot shower that leaves the client unable to walk is a reason to cool down and report, not a reason to push exercise."
+      }
+    ]
+  },
+  {
+    "id": "b3-pri-dic-ooze",
+    "deck": "priority",
+    "title": "Oozing and clotting together",
+    "lines": [
+      {
+        "label": "Rule",
+        "text": "Disseminated intravascular coagulation is treated by treating the cause and replacing products as ordered. Do not keep sticking the client for extra labs without a plan."
+      },
+      {
+        "label": "Example",
+        "text": "Bleeding from every puncture site after a severe infection is a call, not a tighter bandage only."
+      }
+    ]
+  },
+  {
+    "id": "b3-pri-time-out",
+    "deck": "priority",
+    "title": "The surgical time-out",
+    "lines": [
+      {
+        "label": "Rule",
+        "text": "The team agrees on the client, the site, and the procedure before the incision. Anyone may stop the room if those do not match. A count that is wrong stops the closure."
+      },
+      {
+        "label": "Example",
+        "text": "A marked knee that does not match the consent is a stop, even if the room is ready."
+      }
+    ]
+  },
+  {
+    "id": "b3-pri-culture-first",
+    "deck": "priority",
+    "title": "Culture before the antibiotic",
+    "lines": [
+      {
+        "label": "Rule",
+        "text": "When a culture is ordered before antibiotics, draw it first unless the client is crashing and the drug cannot wait. Label it at the bedside."
+      },
+      {
+        "label": "Example",
+        "text": "Hanging the antibiotic and remembering the culture an hour later wastes the culture."
+      }
+    ]
+  },
+  {
+    "id": "b3-pri-chemo-spill",
+    "deck": "priority",
+    "title": "A hazardous-drug spill",
+    "lines": [
+      {
+        "label": "Rule",
+        "text": "Do not wipe a chemotherapy spill with a bare hand and a paper towel. Get the spill kit and follow it. Keep others out."
+      },
+      {
+        "label": "Example",
+        "text": "A puddle from a chemo bag on the floor is a kit and a call, not a quick mop."
+      }
+    ]
+  },
+  {
+    "id": "b3-pri-orthostatic",
+    "deck": "priority",
+    "title": "Orthostatic pressure",
+    "lines": [
+      {
+        "label": "Rule",
+        "text": "Compare lying and standing only when the client is safe to stand. A drop in pressure or a jump in pulse means they may faint. Do not test this on a client already in shock."
+      },
+      {
+        "label": "Example",
+        "text": "Have the client sit on the edge of the bed first. If they are dizzy there, do not proceed to standing."
+      }
+    ]
+  }
+]

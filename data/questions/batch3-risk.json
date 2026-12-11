@@ -1,0 +1,777 @@
+[
+  {
+    "id": "b3-risk-01",
+    "category": "physiological",
+    "subcategory": "reduction-of-risk",
+    "difficulty": 3,
+    "specialty": "med-surg",
+    "tags": [
+      "ecg"
+    ],
+    "stem": "A client is awake, comfortable, and has a steady blood pressure. The monitor drawing matches a regular pattern in the usual resting range with a small wave before each narrow complex. The drawing is a study sketch. Which interpretation fits?",
+    "rationale": "A stable regular rhythm with a P wave before each narrow QRS is the sinus picture in this sketch. Do not shock an awake comfortable client. The drawing is not a real tracing.",
+    "type": "rhythm-strip",
+    "mode": "multiple-choice",
+    "rhythm": {
+      "pattern": "normal-sinus"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "This sketch is the picture used here for normal sinus rhythm. No shock is needed.",
+        "rationale": "Regular, a wave before each narrow complex, and a stable client."
+      },
+      {
+        "id": "b",
+        "text": "Ventricular fibrillation. Defibrillate now.",
+        "rationale": "Fibrillation is chaotic and the client would have no pulse."
+      },
+      {
+        "id": "c",
+        "text": "Asystole. Start compressions.",
+        "rationale": "The client is awake and the line is not flat."
+      },
+      {
+        "id": "d",
+        "text": "Atrial fibrillation. Prepare a cardioversion.",
+        "rationale": "Fibrillation is irregular and has no organized P wave."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b3-risk-02",
+    "category": "physiological",
+    "subcategory": "reduction-of-risk",
+    "difficulty": 4,
+    "specialty": "med-surg",
+    "tags": [
+      "ecg"
+    ],
+    "stem": "A client feels dizzy. The blood pressure is 82/50. The study sketch shows a slow regular rhythm with a P wave before each narrow QRS. What should the nurse do?",
+    "rationale": "A slow regular sinus rhythm with symptoms and a low pressure is reported and supported. Do not walk or shock the client. The sketch is illustrative.",
+    "type": "rhythm-strip",
+    "mode": "multiple-choice",
+    "rhythm": {
+      "pattern": "sinus-bradycardia",
+      "rate": 46
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "Stay with the client, support blood pressure as ordered, and notify the provider. Do not invent a drug dose.",
+        "rationale": "Symptomatic slow sinus rhythm is a call, not a casual observation."
+      },
+      {
+        "id": "b",
+        "text": "Have the client walk the hall to raise the rate.",
+        "rationale": "A dizzy hypotensive client does not walk."
+      },
+      {
+        "id": "c",
+        "text": "Defibrillate because the rate is slow.",
+        "rationale": "Defibrillation is not the treatment for a slow rhythm with a pulse."
+      },
+      {
+        "id": "d",
+        "text": "Ignore it because every slow rate is athletic and healthy.",
+        "rationale": "Dizziness and a low pressure mean this rate is not a fitness finding."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b3-risk-03",
+    "category": "physiological",
+    "subcategory": "reduction-of-risk",
+    "difficulty": 3,
+    "specialty": "peds",
+    "tags": [
+      "ecg"
+    ],
+    "stem": "A febrile child is crying and the study sketch shows a fast regular rhythm with a P wave before each narrow QRS. The child is alert and the blood pressure is normal for age. What is the best interpretation?",
+    "rationale": "Fever and crying can drive a fast sinus rhythm. Treat the cause. The sketch is not a diagnostic tracing.",
+    "type": "rhythm-strip",
+    "mode": "multiple-choice",
+    "rhythm": {
+      "pattern": "sinus-tachycardia",
+      "rate": 140
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "This fits sinus tachycardia. Look for the cause, such as fever, pain, or low volume, rather than shocking the child.",
+        "rationale": "A fast sinus rhythm has a cause. The child is alert."
+      },
+      {
+        "id": "b",
+        "text": "This is ventricular fibrillation. Start compressions.",
+        "rationale": "The child is alert. Fibrillation has no pulse and no organized QRS."
+      },
+      {
+        "id": "c",
+        "text": "This is asystole because the rate is fast.",
+        "rationale": "Asystole is a flat line."
+      },
+      {
+        "id": "d",
+        "text": "Give a random adult heart dose from memory.",
+        "rationale": "No dose is invented, and the child does not need a shock."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b3-risk-04",
+    "category": "physiological",
+    "subcategory": "reduction-of-risk",
+    "difficulty": 4,
+    "specialty": "med-surg",
+    "tags": [
+      "ecg"
+    ],
+    "stem": "A client has new palpitations. The pulse is irregular. The study sketch has no P wave before the narrow complexes, and the spaces between complexes change. What should the nurse do?",
+    "rationale": "No P waves and an irregular rhythm are atrial fibrillation in this teaching sketch. Check the client and call. Do not shock a stable awake client.",
+    "type": "rhythm-strip",
+    "mode": "multiple-choice",
+    "rhythm": {
+      "pattern": "atrial-fibrillation",
+      "rate": 120
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "Assess blood pressure and symptoms and notify the provider. This sketch is the picture of atrial fibrillation.",
+        "rationale": "Irregular and no organized P wave. The client is assessed, not shocked while stable."
+      },
+      {
+        "id": "b",
+        "text": "Defibrillate an awake client with a normal blood pressure.",
+        "rationale": "An awake stable client is not defibrillated."
+      },
+      {
+        "id": "c",
+        "text": "Call this sinus bradycardia.",
+        "rationale": "Bradycardia is slow and regular and keeps P waves."
+      },
+      {
+        "id": "d",
+        "text": "Ignore the pulse because the sketch is only art.",
+        "rationale": "The sketch is art, and the irregular pulse is real. Both are acted on."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b3-risk-05",
+    "category": "physiological",
+    "subcategory": "reduction-of-risk",
+    "difficulty": 4,
+    "specialty": "med-surg",
+    "tags": [
+      "ecg"
+    ],
+    "stem": "The study sketch shows a sawtooth baseline and a regular narrow rhythm. The client is comfortable and the blood pressure is usual. Which statement is correct?",
+    "rationale": "A sawtooth baseline with organized QRS complexes is the flutter sketch. Report it. The drawing is illustrative.",
+    "type": "rhythm-strip",
+    "mode": "multiple-choice",
+    "rhythm": {
+      "pattern": "atrial-flutter",
+      "rate": 150
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "This is the teaching picture of atrial flutter. A comfortable client is assessed and the provider is told.",
+        "rationale": "Sawtooth waves are the flutter clue. Stability means no shock from the nurse alone."
+      },
+      {
+        "id": "b",
+        "text": "This is ventricular fibrillation because the baseline is not flat.",
+        "rationale": "Fibrillation is chaotic and pulseless, not a sawtooth with a comfortable client."
+      },
+      {
+        "id": "c",
+        "text": "Have the client run in place to break the rhythm.",
+        "rationale": "Exercise is not the treatment."
+      },
+      {
+        "id": "d",
+        "text": "The sawtooth means the leads should be cut with scissors.",
+        "rationale": "Do not destroy the monitoring leads."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b3-risk-06",
+    "category": "physiological",
+    "subcategory": "reduction-of-risk",
+    "difficulty": 5,
+    "specialty": "peds",
+    "tags": [
+      "ecg"
+    ],
+    "stem": "A child suddenly says the heart is racing. The study sketch is a very fast regular narrow rhythm with no visible P wave. The child is alert and the blood pressure is normal. What should the nurse do?",
+    "rationale": "A very fast regular narrow rhythm is the SVT sketch. A stable alert child needs a provider plan, not a nurse-chosen dose and not a shock.",
+    "type": "rhythm-strip",
+    "mode": "multiple-choice",
+    "rhythm": {
+      "pattern": "svt",
+      "rate": 190
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "Stay, obtain help, and follow the ordered plan for a stable fast narrow rhythm. Do not invent an adenosine dose.",
+        "rationale": "Stable supraventricular tachycardia is a provider-directed plan. No dose from memory."
+      },
+      {
+        "id": "b",
+        "text": "Defibrillate the alert child.",
+        "rationale": "Defibrillation is for a pulseless chaotic rhythm, not an alert child."
+      },
+      {
+        "id": "c",
+        "text": "Send the child to walk it off alone.",
+        "rationale": "A racing heart is not a solo walk."
+      },
+      {
+        "id": "d",
+        "text": "Give the child a large water bolus by mouth and leave.",
+        "rationale": "Leaving is wrong, and a gulp of water is not the treatment."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b3-risk-07",
+    "category": "physiological",
+    "subcategory": "reduction-of-risk",
+    "difficulty": 5,
+    "specialty": "critical-care",
+    "tags": [
+      "ecg"
+    ],
+    "stem": "A client is pale and dizzy with a blood pressure of 78/46 and a weak fast pulse. The study sketch is a regular run of wide complexes and no P waves. What should the nurse do?",
+    "rationale": "Unstable wide-complex tachycardia with a pulse needs emergency help and preparation for synchronized cardioversion. The sketch is not a measured tracing.",
+    "type": "rhythm-strip",
+    "mode": "multiple-choice",
+    "rhythm": {
+      "pattern": "ventricular-tachycardia",
+      "rate": 170
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "Treat this as unstable ventricular tachycardia with a pulse. Stay, call for emergency help, and prepare for synchronized cardioversion as ordered.",
+        "rationale": "Wide, fast, regular, and hypotensive. Cardioversion is provider-directed."
+      },
+      {
+        "id": "b",
+        "text": "Send the client for a routine walk.",
+        "rationale": "A pressure of 78 is not a walk."
+      },
+      {
+        "id": "c",
+        "text": "Call this sinus bradycardia and offer a blanket only.",
+        "rationale": "The rate is fast and the complexes are wide."
+      },
+      {
+        "id": "d",
+        "text": "Defibrillate without checking whether a pulse is present, then leave.",
+        "rationale": "A pulse changes the action to cardioversion rather than defibrillation, and the nurse does not leave."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b3-risk-08",
+    "category": "physiological",
+    "subcategory": "reduction-of-risk",
+    "difficulty": 5,
+    "specialty": "critical-care",
+    "tags": [
+      "ecg"
+    ],
+    "stem": "A client is unresponsive and pulseless. The study sketch is a chaotic wavy line with no organized complexes. What is the first action?",
+    "rationale": "Pulseless chaotic rhythm: compressions and defibrillation. Do not delay for a drink or a watch-and-wait. The drawing is illustrative.",
+    "type": "rhythm-strip",
+    "mode": "multiple-choice",
+    "rhythm": {
+      "pattern": "ventricular-fibrillation"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "Start compressions and call for the defibrillator. This chaotic pulseless rhythm is treated as ventricular fibrillation.",
+        "rationale": "No pulse and chaos is a shockable arrest. Compressions start immediately."
+      },
+      {
+        "id": "b",
+        "text": "Give a cup of water.",
+        "rationale": "A pulseless client cannot drink."
+      },
+      {
+        "id": "c",
+        "text": "Wait ten minutes to see if the line calms.",
+        "rationale": "An arrest is not observed for ten minutes."
+      },
+      {
+        "id": "d",
+        "text": "Treat it as asystole and refuse the defibrillator.",
+        "rationale": "A chaotic line is not a flat line. Ventricular fibrillation is shocked."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b3-risk-09",
+    "category": "physiological",
+    "subcategory": "reduction-of-risk",
+    "difficulty": 4,
+    "specialty": "med-surg",
+    "tags": [
+      "ecg"
+    ],
+    "stem": "A client has no pulse. The study sketch is a flat line. Staff are about to deliver a shock because the line looks empty. What should the nurse say?",
+    "rationale": "No pulse and a flat line is asystole after leads are confirmed. Compressions yes. Defibrillation of asystole no. The sketch is a teaching drawing.",
+    "type": "rhythm-strip",
+    "mode": "multiple-choice",
+    "rhythm": {
+      "pattern": "asystole"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "Do not shock asystole. Start compressions, confirm the leads, and follow the pulseless arrest plan.",
+        "rationale": "Asystole is not a shockable rhythm. Compressions are."
+      },
+      {
+        "id": "b",
+        "text": "Shock immediately because every flat line is ventricular fibrillation.",
+        "rationale": "A flat line is not fibrillation."
+      },
+      {
+        "id": "c",
+        "text": "The client is fine if the line is quiet.",
+        "rationale": "No pulse is not fine."
+      },
+      {
+        "id": "d",
+        "text": "Remove the pads and go to lunch.",
+        "rationale": "Leaving a pulseless client is abandonment."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b3-risk-10",
+    "category": "physiological",
+    "subcategory": "reduction-of-risk",
+    "difficulty": 4,
+    "specialty": "psych",
+    "tags": [
+      "ecg"
+    ],
+    "stem": "A client on a mental health unit has a monitor sketch that is mostly regular and narrow, with two early wide bizarre beats and a pause after each. The client feels well. What should the nurse do?",
+    "rationale": "Early wide beats in a sinus pattern are the PVC sketch. Assess and report. A psychiatric unit does not cancel cardiac findings. The drawing is illustrative.",
+    "type": "rhythm-strip",
+    "mode": "multiple-choice",
+    "rhythm": {
+      "pattern": "pvcs"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "Assess the client and notify the provider about the new early wide beats. Do not treat the sketch as a diagnosis by itself.",
+        "rationale": "New premature ventricular complexes are reported. A well client is not shocked."
+      },
+      {
+        "id": "b",
+        "text": "Defibrillate because two wide beats appeared.",
+        "rationale": "Two early beats in a well client are not an indication to defibrillate."
+      },
+      {
+        "id": "c",
+        "text": "Call the whole strip asystole.",
+        "rationale": "There are many complexes."
+      },
+      {
+        "id": "d",
+        "text": "Ignore it forever because the client is on a psychiatric unit.",
+        "rationale": "The heart still counts on a psychiatric unit."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b3-risk-11",
+    "category": "physiological",
+    "subcategory": "reduction-of-risk",
+    "difficulty": 4,
+    "specialty": "peds",
+    "tags": [
+      "labs"
+    ],
+    "stem": "A child's morning labs are shown. Select the values that should be reported before routine morning play.",
+    "rationale": "High potassium and low sodium are the values to report. A hemoglobin of 13 is not the emergency on this table. Printed ranges still win if the lab differs, but these two are clearly off the usual adult-style teaching ranges used for priority.",
+    "type": "highlight-table",
+    "columns": [
+      "Test",
+      "Result"
+    ],
+    "rows": [
+      {
+        "cells": [
+          {
+            "text": "Potassium"
+          },
+          {
+            "id": "k",
+            "text": "6.8 mEq/L",
+            "selectable": true,
+            "rationale": "A potassium this high can change the heart and is reported now."
+          }
+        ]
+      },
+      {
+        "cells": [
+          {
+            "text": "Sodium"
+          },
+          {
+            "id": "na",
+            "text": "128 mEq/L",
+            "selectable": true,
+            "rationale": "A sodium of 128 is below the usual range and is reported with the child's mental status."
+          }
+        ]
+      },
+      {
+        "cells": [
+          {
+            "text": "Hemoglobin"
+          },
+          {
+            "id": "hgb",
+            "text": "13 g/dL",
+            "selectable": true,
+            "rationale": "A hemoglobin of 13 is not the dangerous value on this slip."
+          }
+        ]
+      }
+    ],
+    "correct": [
+      "k",
+      "na"
+    ]
+  },
+  {
+    "id": "b3-risk-12",
+    "category": "physiological",
+    "subcategory": "reduction-of-risk",
+    "difficulty": 5,
+    "specialty": "peds",
+    "tags": [
+      "vitals"
+    ],
+    "stem": "These vital signs are from one child over three hours. Select the set that shows the child is getting worse.",
+    "rationale": "The 1000 set is the deterioration: faster breathing, faster heart, lower pressure. The earlier playing set is not the one to highlight as worse.",
+    "type": "highlight-table",
+    "columns": [
+      "Time",
+      "Respiratory rate",
+      "Heart rate",
+      "Blood pressure"
+    ],
+    "rows": [
+      {
+        "cells": [
+          {
+            "text": "0800"
+          },
+          {
+            "text": "20"
+          },
+          {
+            "text": "100"
+          },
+          {
+            "text": "100/60"
+          }
+        ]
+      },
+      {
+        "cells": [
+          {
+            "text": "1000"
+          },
+          {
+            "id": "rr",
+            "text": "36",
+            "selectable": true,
+            "rationale": "The respiratory rate has climbed sharply. That is an early warning."
+          },
+          {
+            "id": "hr",
+            "text": "150",
+            "selectable": true,
+            "rationale": "The heart rate rose with the breathing. Together they show deterioration."
+          },
+          {
+            "id": "bp",
+            "text": "82/40",
+            "selectable": true,
+            "rationale": "The pressure fell. This set is the worsening set."
+          }
+        ]
+      },
+      {
+        "cells": [
+          {
+            "text": "0800 note"
+          },
+          {
+            "id": "ok",
+            "text": "playing",
+            "selectable": true,
+            "rationale": "Playing at 0800 was the earlier, better picture, not the set that got worse."
+          },
+          {
+            "text": "calm"
+          },
+          {
+            "text": "unchanged from baseline"
+          }
+        ]
+      }
+    ],
+    "correct": [
+      "rr",
+      "hr",
+      "bp"
+    ]
+  },
+  {
+    "id": "b3-risk-13",
+    "category": "physiological",
+    "subcategory": "reduction-of-risk",
+    "difficulty": 3,
+    "specialty": "peds",
+    "tags": [
+      "early-warning"
+    ],
+    "stem": "A child's respiratory rate has gone from 20 to 34 in two hours. The oxygen saturation is still 95 percent. What should the nurse do?",
+    "rationale": "A rising respiratory rate is an early warning. Act before the saturation crashes.",
+    "type": "multiple-choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Treat the climb as deterioration and get help. Do not wait for the saturation to fall.",
+        "rationale": "Respiratory rate moves early. A normal saturation does not cancel it."
+      },
+      {
+        "id": "b",
+        "text": "Document 'stable' because the saturation is acceptable.",
+        "rationale": "Stable ignores the trend."
+      },
+      {
+        "id": "c",
+        "text": "Tell the child to breathe slower and leave.",
+        "rationale": "A command does not fix the cause."
+      },
+      {
+        "id": "d",
+        "text": "Turn off the monitor so the rate is not seen.",
+        "rationale": "Hiding the number is not care."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b3-risk-14",
+    "category": "physiological",
+    "subcategory": "reduction-of-risk",
+    "difficulty": 4,
+    "specialty": "peds",
+    "tags": [
+      "compartment"
+    ],
+    "stem": "A child in a new leg cast has pain that is worse when the toes are moved, new numbness, and a pulse that is still present. What should the nurse do?",
+    "rationale": "Pain out of proportion, pain with passive motion, and numbness are reported immediately. A present pulse does not rule the problem out.",
+    "type": "multiple-choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Notify the provider now and keep the limb at the level ordered. Do not wait for the pulse to disappear.",
+        "rationale": "Compartment syndrome is pain, pain with stretch, and numbness. The pulse is a late loss."
+      },
+      {
+        "id": "b",
+        "text": "Tell the child pain is expected and give only a blanket.",
+        "rationale": "Escalating pain with passive movement is not ordinary."
+      },
+      {
+        "id": "c",
+        "text": "Raise the leg high above the heart and leave for the day.",
+        "rationale": "Extreme elevation can worsen perfusion. The provider is called."
+      },
+      {
+        "id": "d",
+        "text": "Cut the cast off with a kitchen knife.",
+        "rationale": "The nurse does not improvise a cast removal. The provider does."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b3-risk-15",
+    "category": "physiological",
+    "subcategory": "reduction-of-risk",
+    "difficulty": 3,
+    "specialty": "maternity",
+    "tags": [
+      "orthostatic"
+    ],
+    "stem": "A postpartum client is going to walk for the first time. She is dizzy sitting on the edge of the bed. What should the nurse do?",
+    "rationale": "If she is dizzy sitting, she does not stand. Check bleeding and vital signs. An orthostatic measurement is for a client who can safely stand.",
+    "type": "multiple-choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Do not proceed to standing. Sit her back, check the bleeding and the pulse, and get help if she stays dizzy.",
+        "rationale": "Dizziness on the edge means the stand is cancelled. Look for bleeding."
+      },
+      {
+        "id": "b",
+        "text": "Pull her to a stand so the dizziness can be walked off.",
+        "rationale": "Pulling a dizzy client upright causes a fall."
+      },
+      {
+        "id": "c",
+        "text": "Record an orthostatic blood pressure by having her stand anyway.",
+        "rationale": "The test is not done on someone who is already unsafe to stand."
+      },
+      {
+        "id": "d",
+        "text": "Tell her dizziness is only fear.",
+        "rationale": "Fear may be present. Bleeding and a low pressure still have to be checked."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b3-risk-16",
+    "category": "physiological",
+    "subcategory": "reduction-of-risk",
+    "difficulty": 4,
+    "specialty": "maternity",
+    "tags": [
+      "procedure"
+    ],
+    "stem": "An hour after a vaginal birth the pad is soaked and the fundus is firm and midline. What should the nurse consider besides a boggy uterus?",
+    "rationale": "If the fundus is firm and the bleeding continues, look for a laceration or hematoma and call. Massage is for a boggy uterus.",
+    "type": "multiple-choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Look for unrepaired lacerations or a hematoma. A firm fundus means the bleeding may be from a tear, not only from atony.",
+        "rationale": "A firm uterus shifts the search to trauma."
+      },
+      {
+        "id": "b",
+        "text": "Massage a firm fundus for thirty minutes as the only action.",
+        "rationale": "Massaging a firm uterus does not close a laceration."
+      },
+      {
+        "id": "c",
+        "text": "Send her to the shower to wash the blood away.",
+        "rationale": "A soaked pad is not a shower."
+      },
+      {
+        "id": "d",
+        "text": "Assume the blood is leftover from birth and skip an exam.",
+        "rationale": "Ongoing soaking is reassessed."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b3-risk-17",
+    "category": "physiological",
+    "subcategory": "reduction-of-risk",
+    "difficulty": 4,
+    "specialty": "psych",
+    "tags": [
+      "neuro"
+    ],
+    "stem": "A client on a psychiatric unit suddenly cannot speak clearly and has a weak right arm. The blood pressure is stable and the lungs are clear. What should the nurse do?",
+    "rationale": "Sudden speech trouble and arm weakness are a stroke pathway even on a psychiatric unit. Nothing by mouth, glucose, time last well, emergency help.",
+    "type": "multiple-choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Treat it as a possible stroke. Note the last time the client was well, check glucose, keep the client from eating, and get emergency help.",
+        "rationale": "A psychiatric diagnosis does not explain a new focal deficit. Stroke care starts."
+      },
+      {
+        "id": "b",
+        "text": "Schedule a routine therapy visit for next week.",
+        "rationale": "A new speech and arm change is not next week."
+      },
+      {
+        "id": "c",
+        "text": "Offer a sip of water to test the swallow.",
+        "rationale": "A new stroke does not get a water test before a screen."
+      },
+      {
+        "id": "d",
+        "text": "Attribute it to attention-seeking and finish the group session.",
+        "rationale": "Focal deficits are not a group-session delay."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b3-risk-18",
+    "category": "physiological",
+    "subcategory": "reduction-of-risk",
+    "difficulty": 3,
+    "specialty": "med-surg",
+    "tags": [
+      "transfusion"
+    ],
+    "stem": "A client reports back pain and has a falling blood pressure during a red-cell transfusion. Place the actions in order.",
+    "rationale": "Stop the blood, keep access with saline through fresh tubing, get vital signs and help, and do not restart the unit.",
+    "type": "ordered-response",
+    "options": [
+      {
+        "id": "stop",
+        "text": "Stop the transfusion.",
+        "rationale": "The blood stops first."
+      },
+      {
+        "id": "saline",
+        "text": "Keep the vein open with normal saline through new tubing.",
+        "rationale": "The line stays, but not with the blood tubing."
+      },
+      {
+        "id": "vs",
+        "text": "Check vital signs and notify the provider and the blood bank.",
+        "rationale": "The people who can treat the reaction are told, with numbers."
+      },
+      {
+        "id": "save",
+        "text": "Save the unit and the tubing as the policy says. Do not restart that unit.",
+        "rationale": "The unit is evidence and is not hung again."
+      }
+    ],
+    "correct": [
+      "stop",
+      "saline",
+      "vs",
+      "save"
+    ]
+  }
+]
