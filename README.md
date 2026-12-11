@@ -4,7 +4,7 @@ Harborlight is a calm practice site for a new graduate studying for the NCLEX-RN
 
 This is a study aid, not medical advice. It is not affiliated with or endorsed by NCSBN.
 
-Right now the bank has 620 standalone questions, 27 unfolding cases (162 items), 330 flashcards (211 medications, 55 lab and diagnostic cards, 64 priority and delegation cards), and 46 study notes.
+Right now the bank has 680 standalone questions, 27 unfolding cases (162 items), 330 flashcards (211 medications, 55 lab and diagnostic cards, 64 priority and delegation cards), and 46 study notes.
 
 ## What is included
 

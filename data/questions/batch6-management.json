@@ -1,0 +1,257 @@
+[
+  {
+    "id": "b6-moc-01",
+    "type": "multiple-choice",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 5,
+    "specialty": "med-surg",
+    "tags": ["priority", "urine-output"],
+    "stem": "Four adult clients need the nurse. Who should be seen first?",
+    "rationale": "Twenty milliliters of urine in four hours after surgery, without a full bladder, is a perfusion problem until proven otherwise. The other needs are real but not immediate.",
+    "sources": [
+      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
+      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+    ],
+    "correct": "urine",
+    "options": [
+      {"id": "urine", "text": "A client 8 hours after abdominal surgery with 20 mL of urine in 4 hours and no bladder distention.", "rationale": "That output is far too low. The nurse assesses circulation and calls the provider. It is not simple retention."},
+      {"id": "paper", "text": "A client who is walking, joking, and waiting for a routine discharge signature.", "rationale": "Discharge paperwork can wait behind a client who is not making urine."},
+      {"id": "magazine", "text": "A client who asked an hour ago for a magazine.", "rationale": "A magazine is comfort, not a first assessment."},
+      {"id": "dress", "text": "A stable client whose dressing change is due in two hours.", "rationale": "A later dressing on a stable client is not the priority."}
+    ]
+  },
+  {
+    "id": "b6-moc-02",
+    "type": "multiple-choice",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 4,
+    "specialty": "critical-care",
+    "tags": ["assignment", "heparin"],
+    "stem": "The charge nurse is assigning clients. A new graduate has not completed the check-off for managing a heparin infusion. Which assignment is appropriate?",
+    "rationale": "The heparin infusion goes to a nurse who has been checked off to manage it. The new graduate can take a stable client within the skills already verified. Interest is not the same as competence.",
+    "sources": [
+      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
+      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+    ],
+    "correct": "other",
+    "options": [
+      {"id": "other", "text": "Assign the heparin infusion to a nurse who is checked off, and give the new graduate a stable client.", "rationale": "Assignment follows verified skill. The infusion is not a first unsupervised trial."},
+      {"id": "new", "text": "Give the heparin infusion to the new graduate because they said it looks interesting.", "rationale": "Interest does not replace the check-off."},
+      {"id": "uap", "text": "Ask an assistive person to adjust the heparin rate when the lab calls.", "rationale": "Titration is not delegated to assistive personnel."},
+      {"id": "skip", "text": "Turn the infusion off for the shift so nobody has to manage it.", "rationale": "Stopping an ordered infusion to make the assignment easier is not safe."}
+    ]
+  },
+  {
+    "id": "b6-moc-03",
+    "type": "dropdown-cloze",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 4,
+    "specialty": "med-surg",
+    "tags": ["interpreter", "consent"],
+    "stem": "An 8-year-old offers to interpret a surgical consent for a parent who does not speak the nurse's language. Complete the plan.",
+    "rationale": "Consent needs a qualified interpreter. A child does not interpret the risks and alternatives. The provider still explains the procedure before anyone signs. The child may stay for comfort if the parent wants that.",
+    "sources": [
+      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
+      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+    ],
+    "parts": [
+      {"kind": "text", "text": "The nurse "},
+      {"kind": "blank", "id": "b1", "aria": "interpreter", "options": [
+        {"id": "qualified", "text": "declines the child's offer and calls a qualified interpreter", "rationale": "A child should not carry the meaning of a consent conversation."},
+        {"id": "child", "text": "lets the child interpret the risks so the schedule stays on time", "rationale": "Speed does not make a child an appropriate interpreter for consent."},
+        {"id": "skip", "text": "skips the explanation and points to the signature line", "rationale": "A signature without understanding is not informed consent."}
+      ]},
+      {"kind": "text", "text": ", and the provider "},
+      {"kind": "blank", "id": "b2", "aria": "explain", "options": [
+        {"id": "explain", "text": "explains the procedure, alternatives, and risks before the parent signs", "rationale": "The explanation belongs to the provider, through the interpreter, before the signature."},
+        {"id": "later", "text": "waits until after surgery to mention the alternatives", "rationale": "Alternatives are discussed before the procedure, not after."},
+        {"id": "nurse", "text": "asks the nurse to invent the risk list and sign for the parent", "rationale": "The nurse does not invent the consent discussion or sign in the parent's place."}
+      ]},
+      {"kind": "text", "text": "."}
+    ],
+    "correct": {"b1": "qualified", "b2": "explain"}
+  },
+  {
+    "id": "b6-moc-04",
+    "type": "multiple-choice",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 3,
+    "specialty": "med-surg",
+    "tags": ["hipaa", "confidentiality"],
+    "stem": "In a crowded elevator, two staff members say a client's full name and a new test result. What should the nurse who hears them do?",
+    "rationale": "The conversation stops. Details wait for a private place. Adding more information in the elevator makes the breach worse.",
+    "sources": [
+      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
+      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+    ],
+    "correct": "stop",
+    "options": [
+      {"id": "stop", "text": "Stop the conversation and say the details belong in a private place.", "rationale": "Names and results are not discussed where others can hear them."},
+      {"id": "add", "text": "Add the room number and the rest of the results so the story is complete.", "rationale": "More detail in a crowd increases the breach."},
+      {"id": "laugh", "text": "Laugh and repeat the name so everyone on the elevator can hear the joke.", "rationale": "Turning a client's result into a joke is a privacy violation."},
+      {"id": "ignore", "text": "Ignore it because elevators are not really public.", "rationale": "A crowded elevator is a public place. The talk stops."}
+    ]
+  },
+  {
+    "id": "b6-moc-05",
+    "type": "multiple-choice",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 5,
+    "specialty": "med-surg",
+    "tags": ["consent"],
+    "stem": "A capacitated client is about to sign a consent the provider explained yesterday. The client now asks, 'What happens to me if I refuse?' The nurse does not know the clinical answer. What should the nurse do?",
+    "rationale": "A new question about refusing must be answered by the provider before the signature. The nurse does not guess and does not push the pen.",
+    "sources": [
+      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
+      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+    ],
+    "correct": "call",
+    "options": [
+      {"id": "call", "text": "Stop the signing and ask the provider to answer the question about refusing.", "rationale": "The provider owns that explanation. The nurse does not fill the gap with a guess."},
+      {"id": "guess", "text": "Guess at the outcome of refusing so the schedule stays on time.", "rationale": "A guessed risk is not informed consent."},
+      {"id": "sign", "text": "Say, 'Just sign, and we can talk about refusing after the procedure.'", "rationale": "The question has to be answered before the signature, not after the procedure."},
+      {"id": "family", "text": "Have a relative sign while the client is still asking the question.", "rationale": "A capacitated client's question is not solved by someone else's signature."}
+    ]
+  },
+  {
+    "id": "b6-moc-06",
+    "type": "multiple-choice",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 2,
+    "specialty": "med-surg",
+    "tags": ["advance-directive", "dnr"],
+    "stem": "A capacitated client has an old do-not-resuscitate paper and now says, 'I changed my mind. If I stop breathing, I want resuscitation.' What should the nurse do?",
+    "rationale": "A capacitated client can change an earlier decision. The nurse documents the current wish and notifies the provider. The old paper does not override what the client is saying now.",
+    "sources": [
+      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
+      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+    ],
+    "correct": "now",
+    "options": [
+      {"id": "now", "text": "Document the current wish and notify the provider so the plan matches it.", "rationale": "Capacity means the client can revoke the earlier choice. The team needs the new decision in the record."},
+      {"id": "old", "text": "Follow the old paper and ignore what the client just said.", "rationale": "An old document does not beat a current decision by a capacitated client."},
+      {"id": "family", "text": "Ask a relative to decide because papers cannot be changed.", "rationale": "The client is capacitated. A relative does not overrule them, and papers can be changed."},
+      {"id": "secret", "text": "Keep the new wish unspoken so the old order stays convenient.", "rationale": "Hiding a change in wishes is not advocacy."}
+    ]
+  },
+  {
+    "id": "b6-moc-07",
+    "type": "bowtie",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 5,
+    "specialty": "community",
+    "tags": ["referral", "insulin", "advocacy"],
+    "stem": "A client who needs daily insulin is ready for discharge and says, 'I cannot pay for any insulin, so I will skip it.' Complete the bowtie.",
+    "rationale": "Leaving with no way to get insulin is an unsafe discharge. The nurse involves the access or social-work team and teaches when to seek care. Samples with a plan to skip doses are not a discharge plan.",
+    "sources": [
+      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
+      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+    ],
+    "actions": [
+      {"id": "sw", "text": "Contact social work or the medication-access team before discharge.", "rationale": "Access to the drug is a discharge barrier the team can work on."},
+      {"id": "teach", "text": "Teach signs of high and low glucose and when to seek care.", "rationale": "The client still needs to know what to report while access is arranged."},
+      {"id": "skip", "text": "Agree that skipping insulin is reasonable if money is tight.", "rationale": "Skipping a needed insulin is not a safe plan the nurse endorses."},
+      {"id": "samples", "text": "Hand over two sample pens and say to stop when they run out.", "rationale": "A couple of samples without a next source leaves the same gap."},
+      {"id": "bed", "text": "Discharge immediately because the bed is needed.", "rationale": "Bed pressure does not erase an unsafe medication plan."}
+    ],
+    "conditions": [
+      {"id": "barrier", "text": "No access to a needed medicine at discharge", "rationale": "The client cannot obtain insulin. That is the problem to solve before leaving."},
+      {"id": "cure", "text": "Diabetes that is already cured", "rationale": "Needing daily insulin means the condition is not cured."},
+      {"id": "diet", "text": "A wish for a larger lunch tray", "rationale": "The tray is not the barrier described."}
+    ],
+    "parameters": [
+      {"id": "source", "text": "A source of insulin is identified before discharge", "rationale": "The outcome is a real way to get the next doses."},
+      {"id": "call", "text": "The client can state when to seek care for glucose problems", "rationale": "Teaching is checked by what the client can say back."},
+      {"id": "shoe", "text": "The client's shoe size", "rationale": "Shoe size does not show that insulin access is solved."},
+      {"id": "tv", "text": "Which television channel is on", "rationale": "The television is unrelated to a safe discharge."}
+    ],
+    "correct": {
+      "actions": ["sw", "teach"],
+      "condition": "barrier",
+      "parameters": ["source", "call"]
+    }
+  },
+  {
+    "id": "b6-moc-08",
+    "type": "multiple-choice",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 4,
+    "specialty": "med-surg",
+    "tags": ["assignment", "float"],
+    "stem": "An experienced newborn-nursery nurse is floated to the medical-surgical unit. Which client is the best assignment?",
+    "rationale": "The float nurse gets the most stable client and a resource person. A new tracheostomy the nurse has never managed stays with an experienced medical-surgical nurse.",
+    "sources": [
+      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
+      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+    ],
+    "correct": "stable",
+    "options": [
+      {"id": "stable", "text": "A stable client whose care is familiar to any RN, with a medical-surgical nurse named as a resource.", "rationale": "Stability plus a resource matches a float from another specialty."},
+      {"id": "trach", "text": "A client with a tracheostomy placed two hours ago, because the float nurse wants a challenge.", "rationale": "A fresh airway the nurse has not managed is not the float assignment."},
+      {"id": "drip", "text": "A client on a titrated vasoactive drip the float nurse has never used.", "rationale": "An unfamiliar high-risk drip is not assigned for exposure."},
+      {"id": "all", "text": "Every unstable admission, so the regular staff can rest.", "rationale": "The float is not given the whole unstable group."}
+    ]
+  },
+  {
+    "id": "b6-moc-09",
+    "type": "matrix-mr",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 4,
+    "specialty": "med-surg",
+    "tags": ["confidentiality", "hipaa", "records"],
+    "stem": "For each request, select every response that fits. More than one may apply.",
+    "rationale": "A spouse and a curious coworker do not get details the client did not allow. The client can receive their own results and help getting a copy. A required public-health report goes through the official path, not through gossip and not by refusing the report.",
+    "sources": [
+      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
+      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+    ],
+    "columns": [
+      {"id": "give", "text": "Share the clinical details in this conversation"},
+      {"id": "protect", "text": "Do not disclose"},
+      {"id": "process", "text": "Use the official records or reporting process"}
+    ],
+    "rows": [
+      {"id": "spouse", "text": "A spouse asks for today's labs. The capacitated client said not to share information with the spouse.", "rationale": "The client's limit stands. The spouse does not get the labs in this call."},
+      {"id": "self", "text": "The client asks to hear today's results and how to get a copy of the record.", "rationale": "The client may hear their own results, and the copy goes through the records process."},
+      {"id": "health", "text": "The health department requests a disease the facility is required to report.", "rationale": "The report follows the official path. It is not a casual conversation and it is not refused."},
+      {"id": "coworker", "text": "A coworker who is not on the team wants details because the client is a neighbor.", "rationale": "Curiosity and being a neighbor are not reasons to open the record."}
+    ],
+    "correct": {
+      "spouse": ["protect"],
+      "self": ["give", "process"],
+      "health": ["process"],
+      "coworker": ["protect"]
+    }
+  },
+  {
+    "id": "b6-moc-10",
+    "type": "multiple-choice",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 3,
+    "specialty": "community",
+    "tags": ["referral", "vision"],
+    "stem": "A client who can no longer read print is going home after a new diagnosis of severe vision loss. What should the nurse do before discharge?",
+    "rationale": "A pamphlet the client cannot read is not the plan. The nurse starts the low-vision or occupational-therapy referral the facility uses and teaches safety in a way the client can take in by listening.",
+    "sources": [
+      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
+      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+    ],
+    "correct": "refer",
+    "options": [
+      {"id": "refer", "text": "Start the low-vision or therapy referral, and teach safety out loud rather than by a print pamphlet alone.", "rationale": "The referral and spoken teaching match what the client can use."},
+      {"id": "pamphlet", "text": "Hand over a small-print pamphlet and ask the client to read it at home.", "rationale": "The client cannot read the print. That is not teaching."},
+      {"id": "later", "text": "Tell the client to figure out home safety after a fall happens.", "rationale": "Waiting for an injury is not a discharge plan."},
+      {"id": "secret", "text": "Avoid mentioning the vision loss so the client does not feel sad.", "rationale": "Silence does not get the client a referral or a safe home setup."}
+    ]
+  }
+]

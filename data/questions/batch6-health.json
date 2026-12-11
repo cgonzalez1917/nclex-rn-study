@@ -1,0 +1,185 @@
+[
+  {
+    "id": "b6-hpm-01",
+    "type": "highlight-text",
+    "category": "health-promotion",
+    "subcategory": "health-promotion",
+    "difficulty": 5,
+    "specialty": "maternity",
+    "tags": ["fetal-movement", "prenatal"],
+    "stem": "A client at 34 weeks leaves this voicemail. Select the parts that mean she needs same-day evaluation rather than routine reassurance.",
+    "rationale": "A clear drop from her usual movement at 34 weeks is evaluated the same day. Offering to wait until next week's visit is the plan to correct. A longstanding mild backache and having eaten lunch are not the warning.",
+    "sources": [
+      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
+      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+    ],
+    "correct": ["drop", "wait"],
+    "segments": [
+      {"id": "drop", "text": "Yesterday the baby moved all evening. Today I have felt only two movements since breakfast, and it is now 7 p.m. ", "selectable": true, "rationale": "That is a marked decrease from her own pattern. It needs same-day evaluation."},
+      {"id": "wait", "text": "I can wait for my regular visit next Thursday if you think that is soon enough. ", "selectable": true, "rationale": "Waiting until next week is not soon enough after this change. The nurse should not agree to the delay."},
+      {"id": "back", "text": "I have the same mild backache I have had for weeks. ", "selectable": true, "rationale": "A familiar mild backache, by itself, is not the part that triggers the same-day visit."},
+      {"id": "lunch", "text": "I ate lunch and drank a glass of water.", "selectable": true, "rationale": "Eating and drinking do not cancel the decrease in movement, and they are not the warning themselves."}
+    ]
+  },
+  {
+    "id": "b6-hpm-02",
+    "type": "multiple-choice",
+    "category": "health-promotion",
+    "subcategory": "health-promotion",
+    "difficulty": 4,
+    "specialty": "maternity",
+    "tags": ["postpartum", "calf"],
+    "stem": "Five days after a vaginal birth, a client says one calf is swollen, warm, and painful, and the other calf is not. What teaching is best?",
+    "rationale": "One swollen painful calf after birth can be a clot. The nurse tells her not to massage it and to be evaluated now. Walking it off is not the advice.",
+    "sources": [
+      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
+      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+    ],
+    "correct": "now",
+    "options": [
+      {"id": "now", "text": "Do not massage the calf. Contact the provider or maternity triage today.", "rationale": "Unilateral calf swelling after birth is evaluated promptly. Massage can move a clot."},
+      {"id": "rub", "text": "Rub the calf hard for ten minutes and then walk it off.", "rationale": "Massage and a plan to ignore it are unsafe if a clot is there."},
+      {"id": "normal", "text": "Expect both calves to look like this. It is ordinary swelling.", "rationale": "Ordinary swelling is not one hot painful calf."},
+      {"id": "week", "text": "Mention it at the six-week visit if it is still there.", "rationale": "Six weeks is too long to wait with this finding."}
+    ]
+  },
+  {
+    "id": "b6-hpm-03",
+    "type": "multiple-choice",
+    "category": "health-promotion",
+    "subcategory": "health-promotion",
+    "difficulty": 3,
+    "specialty": "maternity",
+    "tags": ["newborn", "glucose"],
+    "stem": "A large newborn of a mother with diabetes is jittery at two hours of age and has not fed well. What should the nurse do?",
+    "rationale": "Jitteriness and a poor feed in this infant are treated as a glucose problem until the nursery protocol says otherwise. The nurse helps the infant feed and checks glucose by that protocol. A specific cutoff is not guessed here because labs set their own action lines.",
+    "sources": [
+      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
+      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+    ],
+    "correct": "feed",
+    "options": [
+      {"id": "feed", "text": "Help the infant feed now and check glucose according to the nursery protocol.", "rationale": "Early feeding and a protocol glucose check fit a jittery infant at risk for low glucose."},
+      {"id": "wait", "text": "Wait until the next shift because jitteriness is always normal.", "rationale": "Jitteriness in this infant is not ignored until the next shift."},
+      {"id": "water", "text": "Give a bottle of plain water and skip the glucose check.", "rationale": "Plain water is not the feed, and it does not replace the glucose check."},
+      {"id": "bath", "text": "Give a long bath first so the infant wakes up later.", "rationale": "A bath delays feeding and can cool the infant. It is not the first step."}
+    ]
+  },
+  {
+    "id": "b6-hpm-04",
+    "type": "multiple-choice",
+    "category": "health-promotion",
+    "subcategory": "health-promotion",
+    "difficulty": 2,
+    "specialty": "peds",
+    "tags": ["development"],
+    "stem": "A parent of a 6-month-old asks which finding needs an evaluation. Which answer is best?",
+    "rationale": "Walking is not expected at 6 months. Steady head control is. A 6-month-old who cannot hold the head up needs evaluation. The nurse does not call normal walking delay a problem.",
+    "sources": [
+      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
+      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+    ],
+    "correct": "head",
+    "options": [
+      {"id": "head", "text": "The infant cannot hold the head up when pulled to sit. Not walking yet is expected.", "rationale": "Head lag at 6 months is the concern. Walking comes much later."},
+      {"id": "walk", "text": "Not taking steps yet is delayed and needs therapy this week.", "rationale": "Steps are not a 6-month skill. Calling that a delay is wrong."},
+      {"id": "both", "text": "Both not walking and poor head control can wait until the child is 3 years old.", "rationale": "Poor head control should not wait for years."},
+      {"id": "none", "text": "No motor skill is checked before the first birthday.", "rationale": "Head control is checked long before the first birthday."}
+    ]
+  },
+  {
+    "id": "b6-hpm-05",
+    "type": "multiple-choice",
+    "category": "health-promotion",
+    "subcategory": "health-promotion",
+    "difficulty": 4,
+    "specialty": "community",
+    "tags": ["screening", "aneurysm"],
+    "stem": "A 68-year-old man who smoked for 20 years and quit 5 years ago asks about abdominal aortic aneurysm screening. Which response matches the usual one-time recommendation?",
+    "rationale": "The preventive-services recommendation is a one-time ultrasound for men 65 to 75 who have ever smoked. It is not a yearly test for every adult, and this item does not extend it to people outside that group.",
+    "sources": [
+      {"label": "USPSTF: abdominal aortic aneurysm screening", "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/abdominal-aortic-aneurysm-screening"},
+      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+    ],
+    "correct": "once",
+    "options": [
+      {"id": "once", "text": "A one-time ultrasound is the usual recommendation for a man your age who has smoked.", "rationale": "Men 65 to 75 who have ever smoked are the group for that one-time screen."},
+      {"id": "never", "text": "Screening is useless once someone has quit smoking.", "rationale": "Having quit does not remove him from the group who have ever smoked."},
+      {"id": "yearly", "text": "Every adult needs this ultrasound every year, starting at age 30.", "rationale": "That is not the recommendation. It is not yearly and not for every adult."},
+      {"id": "ct", "text": "A full-body scan every month is the recommended test.", "rationale": "The recommended test is a one-time ultrasound, not monthly full-body imaging."}
+    ]
+  },
+  {
+    "id": "b6-hpm-06",
+    "type": "multiple-choice",
+    "category": "health-promotion",
+    "subcategory": "health-promotion",
+    "difficulty": 3,
+    "specialty": "community",
+    "tags": ["immunization"],
+    "stem": "A parent wants to cancel a child's routine vaccine because of a mild runny nose and no fever. The child has no history of a severe allergic reaction to a vaccine. What should the nurse say?",
+    "rationale": "A mild illness without a serious problem is not a reason to delay a routine vaccine. A severe allergic reaction to a prior dose of that vaccine would be a reason to stop and reassess. This child has neither a feverish serious illness nor that history.",
+    "sources": [
+      {"label": "CDC vaccines", "url": "https://www.cdc.gov/vaccines/index.html"},
+      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+    ],
+    "correct": "give",
+    "options": [
+      {"id": "give", "text": "A mild runny nose without a serious illness is not a reason to cancel the vaccine.", "rationale": "Mild illness is not a contraindication. The visit can proceed."},
+      {"id": "year", "text": "Wait a full year after any runny nose before any vaccine.", "rationale": "A year-long delay for a mild cold is not the guidance."},
+      {"id": "all", "text": "Skip all future vaccines because the child once had a cold.", "rationale": "A past cold does not end the vaccine schedule."},
+      {"id": "double", "text": "Give a double dose today to make up for the runny nose.", "rationale": "Doses are not doubled because of a mild cold."}
+    ]
+  },
+  {
+    "id": "b6-hpm-07",
+    "type": "numeric-entry",
+    "category": "health-promotion",
+    "subcategory": "health-promotion",
+    "difficulty": 5,
+    "specialty": "maternity",
+    "tags": ["apgar", "newborn"],
+    "stem": "A one-minute newborn assessment shows a heart rate of 96, slow irregular breathing, active motion of the arms and legs, a grimace when the foot is flicked, and a completely pink body. What is the Apgar score? Round to the nearest whole number.",
+    "rationale": "Heart rate under 100 scores 1. Slow irregular breathing scores 1. Active motion scores 2. A grimace scores 1. Completely pink scores 2. The total is 7.",
+    "sources": [
+      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
+      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+    ],
+    "unit": "points",
+    "answer": 7,
+    "tolerance": 0,
+    "rounding": "nearest whole number",
+    "work": "Heart rate 96 is 1. Slow irregular breathing is 1. Active motion is 2. Grimace is 1. Completely pink is 2. 1 + 1 + 2 + 1 + 2 = 7."
+  },
+  {
+    "id": "b6-hpm-08",
+    "type": "dropdown-cloze",
+    "category": "health-promotion",
+    "subcategory": "health-promotion",
+    "difficulty": 2,
+    "specialty": "maternity",
+    "tags": ["safe-sleep", "newborn"],
+    "stem": "Complete the safe-sleep teaching for a healthy newborn at home.",
+    "rationale": "The infant sleeps on the back, in their own crib in the parents' room. Bumpers and weighted blankets are not added. Bed-sharing and a side position are not the teaching.",
+    "sources": [
+      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
+      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+    ],
+    "parts": [
+      {"kind": "text", "text": "The baby is placed "},
+      {"kind": "blank", "id": "b1", "aria": "position", "options": [
+        {"id": "back", "text": "on the back, in a crib in the parents' room", "rationale": "Back sleeping and room-sharing without bed-sharing are the core teaching."},
+        {"id": "side", "text": "on the side, in the adult bed between the parents", "rationale": "Side sleeping and bed-sharing are not the safe-sleep teaching."},
+        {"id": "stomach", "text": "on the stomach, on a soft couch", "rationale": "Stomach sleeping on a soft surface is the pattern associated with higher sleep risk."}
+      ]},
+      {"kind": "text", "text": ", and the crib has "},
+      {"kind": "blank", "id": "b2", "aria": "bedding", "options": [
+        {"id": "plain", "text": "a firm mattress and no bumper pads or weighted blanket", "rationale": "The sleep space stays bare. Bumpers and weighted products are left out."},
+        {"id": "bumper", "text": "padded bumpers and a heavy blanket tucked over the face", "rationale": "Bumpers and a cover over the face are not safe."},
+        {"id": "pillow", "text": "an adult pillow and a stuffed animal beside the face", "rationale": "Soft objects by the face are not part of a safe crib."}
+      ]},
+      {"kind": "text", "text": "."}
+    ],
+    "correct": {"b1": "back", "b2": "plain"}
+  }
+]

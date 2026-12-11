@@ -1,0 +1,87 @@
+[
+  {
+    "id": "b6-pharm-01",
+    "type": "numeric-entry",
+    "category": "physiological",
+    "subcategory": "pharmacology",
+    "difficulty": 5,
+    "specialty": "peds",
+    "tags": ["calculation", "amoxicillin"],
+    "stem": "A child weighs 15 kg. The order is amoxicillin 40 mg/kg/day in two divided doses. The bottle is 400 mg per 5 mL. How many mL should the nurse give for one dose? Round to the nearest hundredth.",
+    "rationale": "Fifteen kilograms times 40 mg is 600 mg per day. Half of that is 300 mg per dose. The bottle has 80 mg per mL, and 300 divided by 80 is 3.75 mL.",
+    "sources": [
+      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
+      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+    ],
+    "unit": "mL",
+    "answer": 3.75,
+    "tolerance": 0,
+    "rounding": "nearest hundredth",
+    "work": "15 kg times 40 mg/kg/day is 600 mg/day. One dose is 300 mg. 400 mg per 5 mL is 80 mg/mL. 300 divided by 80 is 3.75 mL."
+  },
+  {
+    "id": "b6-pharm-02",
+    "type": "numeric-entry",
+    "category": "physiological",
+    "subcategory": "pharmacology",
+    "difficulty": 4,
+    "specialty": "fundamentals",
+    "tags": ["calculation", "gravity"],
+    "stem": "An order is 1,000 mL of fluid over 8 hours by gravity tubing. The drop factor is 15 gtt/mL. How many drops per minute should the nurse set? Round to the nearest whole number.",
+    "rationale": "One thousand milliliters over 8 hours is 125 mL per hour. Times 15 drops per mL is 1,875 drops per hour. Divided by 60 minutes, that is 31.25, which rounds to 31 drops per minute.",
+    "sources": [
+      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
+      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+    ],
+    "unit": "gtt/min",
+    "answer": 31,
+    "tolerance": 0,
+    "rounding": "nearest whole number",
+    "work": "1000 mL divided by 8 hours is 125 mL/hr. 125 times 15 gtt/mL is 1875 gtt/hr. 1875 divided by 60 is 31.25, which rounds to 31 gtt/min."
+  },
+  {
+    "id": "b6-pharm-03",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "pharmacology",
+    "difficulty": 5,
+    "specialty": "med-surg",
+    "tags": ["warfarin", "bleeding"],
+    "stem": "A client's warfarin order lists a target INR of 2 to 3. Today's INR is 5.2, and the client reports black stools. The dose is due now. What should the nurse do?",
+    "rationale": "The INR is above the target written on this order, and black stools can mean bleeding. The dose is held and the provider is notified. The nurse does not give the tablet or start vitamin K without an order.",
+    "sources": [
+      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
+      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+    ],
+    "correct": "hold",
+    "options": [
+      {"id": "hold", "text": "Hold the dose, assess the bleeding, and notify the provider.", "rationale": "An INR above the stated target plus black stools is a reason to hold and call. The nurse does not treat it alone."},
+      {"id": "give", "text": "Give the dose because the client has not missed one this week.", "rationale": "A high INR and signs of bleeding are reasons to hold, not reasons to stay on schedule."},
+      {"id": "vitamin", "text": "Give a vitamin K tablet from the floor stock without an order.", "rationale": "Vitamin K is not given from stock without a provider order."},
+      {"id": "double", "text": "Give two doses so the INR comes back into range faster.", "rationale": "More warfarin would push the INR higher. The direction of the problem is the opposite."}
+    ]
+  },
+  {
+    "id": "b6-pharm-04",
+    "type": "sata",
+    "category": "physiological",
+    "subcategory": "pharmacology",
+    "difficulty": 4,
+    "specialty": "med-surg",
+    "tags": ["ace-inhibitor"],
+    "stem": "A new lisinopril order is written for several clients. Which situations should the nurse question before giving the first dose? Select all that apply.",
+    "rationale": "An ACE inhibitor is questioned in pregnancy, after angioedema on an ACE inhibitor, and when the potassium is already high. It is an appropriate new order for high blood pressure when those problems are absent, and acetaminophen is not a reason to hold it.",
+    "sources": [
+      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
+      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+    ],
+    "correct": ["preg", "angio", "potassium"],
+    "options": [
+      {"id": "preg", "text": "The client is pregnant.", "rationale": "ACE inhibitors are avoided in pregnancy. The nurse questions the order."},
+      {"id": "angio", "text": "The client had angioedema while taking enalapril.", "rationale": "Angioedema on one ACE inhibitor is a reason not to start another without a specialist plan."},
+      {"id": "potassium", "text": "The serum potassium is 5.9 mEq/L and no plan addresses it.", "rationale": "ACE inhibitors can raise potassium further. A level of 5.9 is questioned before the first dose."},
+      {"id": "bp", "text": "The blood pressure is 152/94, the client is not pregnant, potassium is normal, and there is no angioedema history.", "rationale": "This is a typical reason the drug was prescribed. It is not a reason to question the dose."},
+      {"id": "acet", "text": "The client takes acetaminophen for an occasional headache.", "rationale": "Acetaminophen is not a reason to hold the first ACE-inhibitor dose."}
+    ]
+  }
+]

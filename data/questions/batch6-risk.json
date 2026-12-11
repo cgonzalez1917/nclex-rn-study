@@ -1,0 +1,98 @@
+[
+  {
+    "id": "b6-risk-01",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "reduction-of-risk",
+    "difficulty": 5,
+    "specialty": "med-surg",
+    "tags": ["angiogram", "hematoma"],
+    "stem": "Six hours after a femoral-artery angiogram, the groin dressing is rapidly expanding. The client is pale and dizzy, and the blood pressure has fallen from 138/76 to 88/54. What should the nurse do first?",
+    "rationale": "A growing groin hematoma with a falling pressure is bleeding. The nurse applies firm pressure and calls for help. Walking and waiting make the bleeding worse.",
+    "sources": [
+      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
+      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+    ],
+    "correct": "pressure",
+    "options": [
+      {"id": "pressure", "text": "Apply firm pressure at the site and call for help.", "rationale": "Direct pressure and help are the first response to this bleeding."},
+      {"id": "walk", "text": "Have the client walk the hall to loosen the clot.", "rationale": "Walking with an expanding puncture site and low pressure can increase the bleeding."},
+      {"id": "meal", "text": "Give a full meal so the client can be discharged.", "rationale": "A meal does not stop arterial bleeding, and this client is not ready to leave."},
+      {"id": "later", "text": "Document the bruise and recheck the blood pressure in four hours.", "rationale": "Four hours is too long when the pressure has already fallen and the site is expanding."}
+    ]
+  },
+  {
+    "id": "b6-risk-02",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "reduction-of-risk",
+    "difficulty": 4,
+    "specialty": "med-surg",
+    "tags": ["bladder-irrigation"],
+    "stem": "Continuous bladder irrigation is running after prostate surgery. In the last hour, 400 mL went in and only 50 mL came out. The client has new lower abdominal pain, and the drainage has stopped. The protocol says to check the tubing and irrigate the catheter for clots. What should the nurse do first?",
+    "rationale": "Outflow has stopped while inflow continues, so the bladder can fill. The nurse checks for kinks and clots and irrigates as the protocol allows. Leaving the inflow running into a blocked catheter is not the plan.",
+    "sources": [
+      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
+      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+    ],
+    "correct": "check",
+    "options": [
+      {"id": "check", "text": "Check the tubing for kinks and clots, and irrigate as the protocol allows so outflow returns.", "rationale": "A blocked outflow is cleared by the protocol steps. Pain and a big gap between inflow and outflow are the clues."},
+      {"id": "leave", "text": "Leave the inflow running and recheck at the next vital-sign round.", "rationale": "Fluid keeps entering a bladder that is not emptying. Waiting is unsafe."},
+      {"id": "faster", "text": "Turn the irrigation faster to force the clot through without looking at the tubing.", "rationale": "More inflow against a blockage increases the pain and the risk of bladder injury."},
+      {"id": "pull", "text": "Pull the catheter out and tell the client the pain is ordinary.", "rationale": "The catheter is not removed as the first act, and the pain is not dismissed."}
+    ]
+  },
+  {
+    "id": "b6-risk-03",
+    "type": "matrix-mr",
+    "category": "physiological",
+    "subcategory": "reduction-of-risk",
+    "difficulty": 5,
+    "specialty": "med-surg",
+    "tags": ["postoperative"],
+    "stem": "For each postoperative finding, select every action that fits. More than one may apply.",
+    "rationale": "A rigid abdomen with shock after bowel surgery is reported now, and the client stays without oral intake until the provider answers. A dry dressing with stable vitals, and clear liquids the surgeon already allowed with a mild temperature, stay on the current plan.",
+    "sources": [
+      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
+      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+    ],
+    "columns": [
+      {"id": "now", "text": "Notify the provider now"},
+      {"id": "npo", "text": "Keep the client from eating or drinking until the provider answers"},
+      {"id": "cont", "text": "Continue the current plan and document"}
+    ],
+    "rows": [
+      {"id": "rigid", "text": "The morning after bowel surgery the abdomen is rigid, the pulse is 124, and the blood pressure is 86/50.", "rationale": "This can be a leak or bleeding. The provider is called now, and the client does not eat or drink while waiting."},
+      {"id": "dress", "text": "On day 2 the abdominal dressing is dry, the pain matches yesterday, and the vitals match the client's baseline.", "rationale": "A dry dressing and stable findings are documented. They do not need an emergency call or a new nothing-by-mouth order."},
+      {"id": "sips", "text": "Eight hours after bowel surgery the temperature is 37.4 C. The surgeon already allowed clear liquids, and the client is asking for them.", "rationale": "A mild temperature and an order that already allows clear liquids means the nurse continues that plan."}
+    ],
+    "correct": {
+      "rigid": ["now", "npo"],
+      "dress": ["cont"],
+      "sips": ["cont"]
+    }
+  },
+  {
+    "id": "b6-risk-04",
+    "type": "ordered-response",
+    "category": "physiological",
+    "subcategory": "reduction-of-risk",
+    "difficulty": 4,
+    "specialty": "med-surg",
+    "tags": ["evisceration"],
+    "stem": "A client coughs, and bowel is suddenly visible through an abdominal incision. Place the actions in order from first to last. The blood pressure is stable.",
+    "rationale": "Help is called while the nurse stays. The bowel is covered with sterile saline-moistened gauze and is not pushed back in. The client is supported in low Fowler position with the knees bent. The client takes nothing by mouth, and the surgeon is reached.",
+    "sources": [
+      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
+      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+    ],
+    "correct": ["help", "cover", "position", "npo"],
+    "options": [
+      {"id": "help", "text": "Stay with the client and call for help.", "rationale": "The nurse does not leave the exposed bowel to search the unit alone."},
+      {"id": "cover", "text": "Cover the bowel with sterile gauze moistened with sterile saline. Do not push it back in.", "rationale": "A moist sterile cover protects the bowel. It is not stuffed back into the abdomen."},
+      {"id": "position", "text": "Support the client in a low Fowler position with the knees bent.", "rationale": "This position reduces strain on the incision once help and a cover are in place. The blood pressure allows it."},
+      {"id": "npo", "text": "Keep the client from eating or drinking, and make sure the surgeon is notified.", "rationale": "The client will need urgent surgical care. Nothing by mouth starts as soon as the immediate cover is done."}
+    ]
+  }
+]

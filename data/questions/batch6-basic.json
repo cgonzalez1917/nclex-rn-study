@@ -1,0 +1,179 @@
+[
+  {
+    "id": "b6-bcc-01",
+    "type": "ordered-response",
+    "category": "physiological",
+    "subcategory": "basic-care",
+    "difficulty": 2,
+    "specialty": "fundamentals",
+    "tags": ["walker", "mobility"],
+    "stem": "A client with a weak right leg is learning a standard walker. Place the steps in order from first to last.",
+    "rationale": "The walker moves first and all four feet are down. The weaker leg steps next, then the stronger leg. The client looks ahead rather than at the feet.",
+    "sources": [
+      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
+      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+    ],
+    "correct": ["walker", "weak", "strong", "look"],
+    "options": [
+      {"id": "walker", "text": "Move the walker a short step ahead and set all four feet down.", "rationale": "The walker is the stable base before either foot moves."},
+      {"id": "weak", "text": "Step forward with the weaker leg.", "rationale": "The weaker leg moves into the walker while the stronger leg still supports the body."},
+      {"id": "strong", "text": "Step forward with the stronger leg.", "rationale": "The stronger leg comes through after the weaker leg is placed."},
+      {"id": "look", "text": "Look ahead, not down at the feet.", "rationale": "Looking ahead helps balance. It is the habit during the walk, taught with the pattern."}
+    ]
+  },
+  {
+    "id": "b6-bcc-02",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "basic-care",
+    "difficulty": 3,
+    "specialty": "med-surg",
+    "tags": ["gerd", "nutrition"],
+    "stem": "A client with reflux is going to sleep after a late snack. Which position teaching is best?",
+    "rationale": "The head of the bed stays up after eating when reflux is the problem. Lying flat right after a meal makes reflux more likely. This is positioning, not a medication change.",
+    "sources": [
+      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
+      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+    ],
+    "correct": "up",
+    "options": [
+      {"id": "up", "text": "Keep the head of the bed raised. Do not lie flat right after the snack.", "rationale": "Gravity helps. A flat position after eating worsens reflux."},
+      {"id": "flat", "text": "Lie flat on the back immediately so the meal digests faster.", "rationale": "Flat after a meal is the position that worsens reflux."},
+      {"id": "prone", "text": "Lie on the stomach with a pillow under the waist.", "rationale": "Prone with pressure on the abdomen is not the reflux teaching."},
+      {"id": "trend", "text": "Put the bed in a head-down tilt for the night.", "rationale": "A head-down tilt pushes stomach contents toward the throat."}
+    ]
+  },
+  {
+    "id": "b6-bcc-03",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "basic-care",
+    "difficulty": 4,
+    "specialty": "med-surg",
+    "tags": ["ileostomy", "elimination"],
+    "stem": "A client with a new ileostomy asks which finding is expected and how to empty the pouch. Which answer is best?",
+    "rationale": "A new ileostomy stoma should be moist and beefy red, and the output is liquid. The pouch is emptied when it is about one-third to one-half full so the seal is not stressed. A black or dusky stoma is reported.",
+    "sources": [
+      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
+      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+    ],
+    "correct": "red",
+    "options": [
+      {"id": "red", "text": "A moist beefy-red stoma and liquid output are expected. Empty the pouch when it is about one-third to one-half full.", "rationale": "Color, moisture, and liquid output fit an ileostomy. Emptying before the pouch is heavy protects the seal."},
+      {"id": "black", "text": "A black, dry stoma is a good sign, and the pouch should stay on until it leaks.", "rationale": "Black or dry tissue is reported. Waiting for a leak damages the skin."},
+      {"id": "formed", "text": "Output should be formed solid stool on the first day, like a sigmoid colostomy.", "rationale": "Ileostomy output is liquid, not formed stool on day one."},
+      {"id": "full", "text": "Wait until the pouch is overfilled and pulling off before emptying it.", "rationale": "An overfilled pouch breaks the seal and irritates the skin."}
+    ]
+  },
+  {
+    "id": "b6-bcc-04",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "basic-care",
+    "difficulty": 2,
+    "specialty": "fundamentals",
+    "tags": ["sleep"],
+    "stem": "A hospitalized client says they cannot sleep because someone enters for a routine task every twenty minutes. Which change should the nurse try first?",
+    "rationale": "Tasks that can be grouped are grouped so the client gets a longer quiet stretch. A sleeping pill is not the first nursing step when the interruptions are the problem.",
+    "sources": [
+      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
+      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+    ],
+    "correct": "cluster",
+    "options": [
+      {"id": "cluster", "text": "Cluster the routine tasks so the client has a longer period without a wake-up.", "rationale": "Fewer entries for work that can wait together is the first fix."},
+      {"id": "pill", "text": "Ask for a sleeping pill before changing the wake-up pattern.", "rationale": "A drug is not the first step when the schedule itself is the cause."},
+      {"id": "lights", "text": "Leave the overhead lights on all night so assessments are faster.", "rationale": "Bright light all night works against sleep."},
+      {"id": "coffee", "text": "Offer coffee at midnight so the client stops complaining.", "rationale": "Caffeine at midnight does not restore sleep."}
+    ]
+  },
+  {
+    "id": "b6-bcc-05",
+    "type": "sata",
+    "category": "physiological",
+    "subcategory": "basic-care",
+    "difficulty": 3,
+    "specialty": "med-surg",
+    "tags": ["pain", "nonpharm"],
+    "stem": "A client rates pain at 6 out of 10. The next analgesic is not due for 90 minutes. Repositioning is allowed, and the skin is intact. Which actions are appropriate? Select all that apply.",
+    "rationale": "Repositioning, breathing the client agrees to try, and warmth only when an order and the skin allow it are reasonable while the dose is not due. The pain is not called imaginary, and the call light stays in reach.",
+    "sources": [
+      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
+      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+    ],
+    "correct": ["move", "breathe", "warm"],
+    "options": [
+      {"id": "move", "text": "Reposition and support the painful area.", "rationale": "Position changes are a first non-drug step when movement is allowed."},
+      {"id": "breathe", "text": "Offer slow breathing if the client wants to try it.", "rationale": "Breathing is offered, not forced. It can take the edge off while waiting for the dose."},
+      {"id": "warm", "text": "Use a warm pack only if an order allows it and the skin check is acceptable.", "rationale": "Heat needs an order and intact sensation and skin. It is not applied blindly."},
+      {"id": "fake", "text": "Tell the client the pain is imaginary.", "rationale": "Dismissing the pain is not care."},
+      {"id": "light", "text": "Take the call light away so the client will stop asking.", "rationale": "Removing the call light is unsafe."}
+    ]
+  },
+  {
+    "id": "b6-bcc-06",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "basic-care",
+    "difficulty": 4,
+    "specialty": "med-surg",
+    "tags": ["end-of-life", "comfort"],
+    "stem": "A client near the end of life has noisy secretions, is not distressed by them, and the family is upset by the sound. Deep suctioning is not ordered. What comfort step fits best?",
+    "rationale": "Side-lying and mouth care come first. An anticholinergic is used only if it is ordered. Routine deep suctioning is not the comfort measure, and fluids are not forced.",
+    "sources": [
+      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
+      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+    ],
+    "correct": "side",
+    "options": [
+      {"id": "side", "text": "Turn the client to the side, give mouth care, and explain the sound to the family. Give an anticholinergic only if it is ordered.", "rationale": "Position and mouth care ease the picture. Medicine is used when ordered, not invented."},
+      {"id": "suction", "text": "Deep-suction every fifteen minutes even though it makes the client grimace.", "rationale": "Repeated deep suctioning can distress a dying client and is not the first comfort step."},
+      {"id": "fluids", "text": "Start a large fluid bolus so the secretions get thinner.", "rationale": "Extra fluid can increase secretions. It is not forced at the end of life for this sound."},
+      {"id": "flat", "text": "Lay the client flat on the back and tell the family to ignore all care.", "rationale": "Flat on the back can worsen the noise, and the family still gets an explanation."}
+    ]
+  },
+  {
+    "id": "b6-bcc-07",
+    "type": "numeric-entry",
+    "category": "physiological",
+    "subcategory": "basic-care",
+    "difficulty": 3,
+    "specialty": "med-surg",
+    "tags": ["urine-output", "calculation"],
+    "stem": "An adult weighs 60 kg. The urine collection for 6 hours is 180 mL. How many mL/kg/hr is the output? Round to the nearest tenth.",
+    "rationale": "One hundred eighty milliliters in 6 hours is 30 mL per hour. Thirty divided by 60 kg is 0.5 mL/kg/hr.",
+    "sources": [
+      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
+      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+    ],
+    "unit": "mL/kg/hr",
+    "answer": 0.5,
+    "tolerance": 0,
+    "rounding": "nearest tenth",
+    "work": "180 mL divided by 6 hours is 30 mL/hr. 30 divided by 60 kg is 0.5 mL/kg/hr."
+  },
+  {
+    "id": "b6-bcc-08",
+    "type": "highlight-text",
+    "category": "physiological",
+    "subcategory": "basic-care",
+    "difficulty": 3,
+    "specialty": "med-surg",
+    "tags": ["clear-liquid", "nutrition"],
+    "stem": "A client is on a clear-liquid diet. Select the items on this tray that do not belong.",
+    "rationale": "Clear liquids include juice without pulp, broth, black coffee, and gelatin. Milk and cream soup are not clear liquids.",
+    "sources": [
+      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
+      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+    ],
+    "correct": ["milk", "soup"],
+    "segments": [
+      {"id": "juice", "text": "Apple juice. ", "selectable": true, "rationale": "Apple juice without pulp is a clear liquid. It may stay."},
+      {"id": "broth", "text": "Chicken broth. ", "selectable": true, "rationale": "Broth is a clear liquid. It may stay."},
+      {"id": "coffee", "text": "Black coffee. ", "selectable": true, "rationale": "Black coffee is a clear liquid. It may stay."},
+      {"id": "milk", "text": "A glass of milk. ", "selectable": true, "rationale": "Milk is not a clear liquid. It comes off the tray."},
+      {"id": "gel", "text": "Orange gelatin. ", "selectable": true, "rationale": "Gelatin is a clear liquid. It may stay."},
+      {"id": "soup", "text": "Cream of mushroom soup.", "selectable": true, "rationale": "Cream soup is not a clear liquid. It comes off the tray."}
+    ]
+  }
+]
