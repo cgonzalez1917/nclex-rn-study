@@ -1,0 +1,793 @@
+[
+  {
+    "id": "b5-moc-bow",
+    "type": "bowtie",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 5,
+    "specialty": "med-surg",
+    "tags": [
+      "priority"
+    ],
+    "stem": "The nurse has just received report on four adults. One client who had chest pressure at rest is now pale and sweating. Complete the bowtie for that client.",
+    "rationale": "New rest pain with pallor and sweat is seen first. The nurse stays, assesses circulation and breathing, and calls for help. A scheduled bath and a stack of papers wait.",
+    "sources": [
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      },
+      {
+        "label": "NCSBN public examination outline (2026)",
+        "url": "https://www.nclex.com/test-plans"
+      }
+    ],
+    "actions": [
+      {
+        "id": "a1",
+        "text": "Go to that client now and assess breathing, pulse, and blood pressure.",
+        "rationale": "A changing cardiac client is seen before routine work."
+      },
+      {
+        "id": "a2",
+        "text": "Call for help and stay with the client.",
+        "rationale": "Help is brought to the bedside. The client is not left to go finish report."
+      },
+      {
+        "id": "a3",
+        "text": "Finish bathing another client first so the schedule stays intact.",
+        "rationale": "A bath does not outrank a client who may be infarcting."
+      },
+      {
+        "id": "a4",
+        "text": "Ask a UAP to decide whether the pain is cardiac.",
+        "rationale": "Assessment of new pain is not delegated."
+      },
+      {
+        "id": "a5",
+        "text": "Document the report and see the client after lunch.",
+        "rationale": "Delay for paperwork is not safe."
+      }
+    ],
+    "conditions": [
+      {
+        "id": "c1",
+        "text": "Possible acute coronary syndrome",
+        "rationale": "Rest pain, pallor, and sweat are treated as ischemia until proven otherwise."
+      },
+      {
+        "id": "c2",
+        "text": "A routine request for a blanket",
+        "rationale": "A blanket request is not this picture."
+      },
+      {
+        "id": "c3",
+        "text": "A stable wound that needs a dressing at noon",
+        "rationale": "A noon dressing can wait while this client is seen."
+      }
+    ],
+    "parameters": [
+      {
+        "id": "p1",
+        "text": "Pain, blood pressure, and heart rhythm",
+        "rationale": "These show whether the client is worsening."
+      },
+      {
+        "id": "p2",
+        "text": "Work of breathing and oxygen saturation",
+        "rationale": "Breathing can fail if output falls or the lungs fill."
+      },
+      {
+        "id": "p3",
+        "text": "How neatly the report sheet is written",
+        "rationale": "Handwriting is not an outcome."
+      },
+      {
+        "id": "p4",
+        "text": "The time the cafeteria opens",
+        "rationale": "Mealtime is not the measure."
+      }
+    ],
+    "correct": {
+      "actions": [
+        "a1",
+        "a2"
+      ],
+      "condition": "c1",
+      "parameters": [
+        "p1",
+        "p2"
+      ]
+    }
+  },
+  {
+    "id": "b5-moc-del",
+    "type": "matrix-mr",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 5,
+    "specialty": "fundamentals",
+    "tags": [
+      "delegation"
+    ],
+    "stem": "For each task, select every statement that fits. More than one may apply.",
+    "rationale": "New assessment stays with the RN. A UAP may help a stable client with hygiene and walking. Teaching a new medicine is nursing work. Tasks for stable clients can wait until an unstable client is safe.",
+    "sources": [
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      },
+      {
+        "label": "NCSBN public examination outline (2026)",
+        "url": "https://www.nclex.com/test-plans"
+      }
+    ],
+    "columns": [
+      {
+        "id": "rn",
+        "text": "The RN does this"
+      },
+      {
+        "id": "uap",
+        "text": "A UAP may do this for a stable client"
+      },
+      {
+        "id": "wait",
+        "text": "This waits while an unstable client is being treated"
+      }
+    ],
+    "rows": [
+      {
+        "id": "pain",
+        "text": "Assess a new report of chest pain",
+        "rationale": "New pain is an assessment. It is not delegated and it does not wait."
+      },
+      {
+        "id": "bath",
+        "text": "Help a stable client bathe and walk to the chair",
+        "rationale": "Hygiene and ambulation of a stable client can be delegated and can wait if someone else is crashing."
+      },
+      {
+        "id": "teach",
+        "text": "Teach a first dose of a new heart medicine",
+        "rationale": "Initial teaching is nursing. It is not a UAP task, and it waits if a client is unstable."
+      }
+    ],
+    "correct": {
+      "pain": [
+        "rn"
+      ],
+      "bath": [
+        "uap",
+        "wait"
+      ],
+      "teach": [
+        "rn",
+        "wait"
+      ]
+    }
+  },
+  {
+    "id": "b5-moc-triage",
+    "type": "multiple-choice",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 5,
+    "specialty": "critical-care",
+    "tags": [
+      "triage"
+    ],
+    "stem": "Four clients arrive at the same time. Who should the nurse see first?",
+    "rationale": "Chest pressure with sweating and a fast pulse is seen before a stable dressing, a medication refill question, or a client who is comfortable and asking for a sandwich.",
+    "sources": [
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      },
+      {
+        "label": "NCSBN public examination outline (2026)",
+        "url": "https://www.nclex.com/test-plans"
+      }
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "An adult with chest pressure, sweating, and a pulse of 120.",
+        "rationale": "This client may be having an infarction and is the least stable."
+      },
+      {
+        "id": "b",
+        "text": "An adult who wants a dressing changed on a dry, intact surgical wound from last week.",
+        "rationale": "A dry intact wound can wait."
+      },
+      {
+        "id": "c",
+        "text": "An adult asking whether a daily vitamin should be taken with breakfast.",
+        "rationale": "A vitamin question is not the emergency."
+      },
+      {
+        "id": "d",
+        "text": "An adult who is comfortable and asking for a second lunch tray.",
+        "rationale": "Hunger in a comfortable client is not first."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b5-moc-assign",
+    "type": "multiple-choice",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 4,
+    "specialty": "med-surg",
+    "tags": [
+      "assignment"
+    ],
+    "stem": "Which assignment is safest for a nurse whose only cardiac experience is a student rotation years ago, on a day when an experienced cardiac nurse is also on duty?",
+    "rationale": "The unstable or fresh cardiac client goes to the nurse who can recognize trouble. The less experienced nurse can take a stable client whose needs match the nurse's current skill, with help nearby.",
+    "sources": [
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      },
+      {
+        "label": "NCSBN public examination outline (2026)",
+        "url": "https://www.nclex.com/test-plans"
+      }
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Give the fresh, unstable cardiac client to the experienced cardiac nurse. Give the less experienced nurse a stable client and a resource person.",
+        "rationale": "Assignment follows stability and skill. Help is named, not assumed."
+      },
+      {
+        "id": "b",
+        "text": "Give the fresh cardiac client to the least experienced nurse so that nurse can learn fast.",
+        "rationale": "Learning does not justify an unsafe first assignment."
+      },
+      {
+        "id": "c",
+        "text": "Split the fresh client's medicines between both nurses with no one responsible for assessment.",
+        "rationale": "Fragmented care hides deterioration."
+      },
+      {
+        "id": "d",
+        "text": "Send the fresh client to the unit clerk until the experienced nurse finishes lunch.",
+        "rationale": "A clerk does not monitor a fresh cardiac client."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b5-moc-consent",
+    "type": "multiple-choice",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 4,
+    "specialty": "med-surg",
+    "tags": [
+      "consent"
+    ],
+    "stem": "A capacitated adult signed a consent for catheterization yesterday and now says, 'I do not understand what they will do to my heart.' What should the nurse do?",
+    "rationale": "A new question means the client is not ready. The nurse pauses, does not coach a yes, and asks the operator to explain again. A family member does not sign for a capacitated adult.",
+    "sources": [
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      },
+      {
+        "label": "NCSBN public examination outline (2026)",
+        "url": "https://www.nclex.com/test-plans"
+      }
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Hold the trip to the lab and ask the practitioner to explain the procedure again.",
+        "rationale": "Consent is not informed if the client says they do not understand."
+      },
+      {
+        "id": "b",
+        "text": "Say the signature yesterday is enough and wheel the client down.",
+        "rationale": "A signature does not override a current lack of understanding."
+      },
+      {
+        "id": "c",
+        "text": "Have the adult child sign a new form so the schedule stays on time.",
+        "rationale": "A capacitated adult signs for themself."
+      },
+      {
+        "id": "d",
+        "text": "Tell the client to stop asking so the team is not annoyed.",
+        "rationale": "Questions are part of consent. Shutting them down is not advocacy."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b5-moc-ama",
+    "type": "multiple-choice",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 3,
+    "specialty": "med-surg",
+    "tags": [
+      "ethics"
+    ],
+    "stem": "A capacitated client with chest pain wants to leave before the workup is done. What should the nurse do?",
+    "rationale": "The nurse explains the risk in plain language, tells the provider, and does not restrain a capacitated adult. If the client still leaves, the departure is documented and any ordered instructions are offered.",
+    "sources": [
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      },
+      {
+        "label": "NCSBN public examination outline (2026)",
+        "url": "https://www.nclex.com/test-plans"
+      }
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Explain the risks, notify the provider, and let a capacitated client leave if they still choose to.",
+        "rationale": "Informed refusal is respected after the risks are clear and the provider knows."
+      },
+      {
+        "id": "b",
+        "text": "Lock the door until the client signs a promise to stay.",
+        "rationale": "Locking a capacitated adult in is not lawful nursing."
+      },
+      {
+        "id": "c",
+        "text": "Say nothing and hope the client forgets.",
+        "rationale": "Silence hides the risk and skips the provider."
+      },
+      {
+        "id": "d",
+        "text": "Tell the client the insurance will jail them if they leave.",
+        "rationale": "That threat is false and coercive."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b5-moc-privacy",
+    "type": "multiple-choice",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 3,
+    "specialty": "fundamentals",
+    "tags": [
+      "privacy"
+    ],
+    "stem": "A coworker asks for details about a client the coworker is not caring for, 'just out of curiosity.' What should the nurse say?",
+    "rationale": "Information is shared with people who need it for care. Curiosity is not a need. The nurse refuses without posting the chart.",
+    "sources": [
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      },
+      {
+        "label": "NCSBN public examination outline (2026)",
+        "url": "https://www.nclex.com/test-plans"
+      }
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Decline. Curiosity is not a reason to open the record.",
+        "rationale": "Access follows the care role, not interest."
+      },
+      {
+        "id": "b",
+        "text": "Read the whole note aloud in the hallway so the coworker can decide.",
+        "rationale": "A hallway reading broadcasts private information."
+      },
+      {
+        "id": "c",
+        "text": "Print the chart and leave it at the desk.",
+        "rationale": "A printed chart left out is still a disclosure."
+      },
+      {
+        "id": "d",
+        "text": "Share the diagnosis only, because a diagnosis is never private.",
+        "rationale": "The diagnosis is private too."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b5-moc-mci",
+    "type": "ordered-response",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 4,
+    "specialty": "community",
+    "tags": [
+      "triage"
+    ],
+    "stem": "Resources are overwhelmed after a bus crash. Using these rules, place the actions in order. Red means a life-threatening problem that treatment can still help. Green means the person is walking with minor injuries. Black means the person is not breathing after the airway is opened.",
+    "rationale": "When resources are overwhelmed, the nurse sorts so that people who can still be saved get the scarce time first. Walking wounded can wait. A person who does not breathe after the airway is opened is not the first use of the only team.",
+    "sources": [
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      },
+      {
+        "label": "NCSBN public examination outline (2026)",
+        "url": "https://www.nclex.com/test-plans"
+      }
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Open the airway of the person who is not breathing.",
+        "rationale": "That single step separates someone who starts breathing from someone who does not."
+      },
+      {
+        "id": "b",
+        "text": "Direct the immediate team to the person who is not breathing well but still has signs of life.",
+        "rationale": "That person is the one scarce treatment can still save."
+      },
+      {
+        "id": "c",
+        "text": "Ask the walking wounded to wait together in a safe area.",
+        "rationale": "They are hurt but can wait when help is overwhelmed."
+      },
+      {
+        "id": "d",
+        "text": "Do not spend the only team on the person who remains breathless after the airway is opened, while others can still be saved.",
+        "rationale": "With overwhelmed resources, that person is not the first call on the only team."
+      }
+    ],
+    "correct": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ]
+  },
+  {
+    "id": "b5-moc-float",
+    "type": "multiple-choice",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 3,
+    "specialty": "med-surg",
+    "tags": [
+      "assignment"
+    ],
+    "stem": "A nurse floated from the orthopedic unit is uncomfortable with a client on a new vasoactive drip. What is the best assignment response?",
+    "rationale": "The nurse speaks up, and the charge nurse swaps or partners the assignment. Staying silent with an unfamiliar drip is not bravery. Refusing every client on the unit is also not required if a match exists.",
+    "sources": [
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      },
+      {
+        "label": "NCSBN public examination outline (2026)",
+        "url": "https://www.nclex.com/test-plans"
+      }
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Tell the charge nurse and trade for a client whose care matches orthopedic skill, or stay only with an experienced partner.",
+        "rationale": "Safety includes naming the limit and getting a match or a partner."
+      },
+      {
+        "id": "b",
+        "text": "Silence the worry and change the drip rate alone.",
+        "rationale": "An unfamiliar drip is not adjusted in secret."
+      },
+      {
+        "id": "c",
+        "text": "Leave the unit without telling anyone.",
+        "rationale": "Abandoning the assignment without a handoff leaves clients uncovered."
+      },
+      {
+        "id": "d",
+        "text": "Ask a UAP to manage the drip.",
+        "rationale": "Titration is not delegated to a UAP."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b5-moc-uap",
+    "type": "sata",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 4,
+    "specialty": "fundamentals",
+    "tags": [
+      "delegation"
+    ],
+    "stem": "Which tasks may the nurse assign to a UAP for a stable client? Select all that apply.",
+    "rationale": "UAPs can take routine vital signs, help with hygiene, and walk a stable client. They do not assess a new symptom, teach a new drug, or titrate a drip.",
+    "sources": [
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      },
+      {
+        "label": "NCSBN public examination outline (2026)",
+        "url": "https://www.nclex.com/test-plans"
+      }
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Record a routine blood pressure on a client who is eating lunch and feels well.",
+        "rationale": "A routine vital sign on a stable client is a usual UAP task. The nurse still hears about an abnormal number."
+      },
+      {
+        "id": "b",
+        "text": "Help that client wash and walk to the chair.",
+        "rationale": "Hygiene and ambulation of a stable client can be delegated."
+      },
+      {
+        "id": "c",
+        "text": "Decide whether a new chest pressure is angina.",
+        "rationale": "That judgment is an assessment."
+      },
+      {
+        "id": "d",
+        "text": "Teach the first dose of warfarin.",
+        "rationale": "Initial teaching stays with the nurse."
+      },
+      {
+        "id": "e",
+        "text": "Change the rate of a vasoactive infusion.",
+        "rationale": "Titration is not a UAP task."
+      }
+    ],
+    "correct": [
+      "a",
+      "b"
+    ]
+  },
+  {
+    "id": "b5-moc-refuse",
+    "type": "multiple-choice",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 4,
+    "specialty": "med-surg",
+    "tags": [
+      "assignment"
+    ],
+    "stem": "A charge nurse assigns one nurse both a client who is being resuscitated and a fresh postoperative client who needs constant watching, with no one else available to help. What should that nurse do?",
+    "rationale": "The nurse tells the charge nurse the assignment is unsafe and asks for help or a change. Walking off without a handoff, or quietly skipping one client, are both failures.",
+    "sources": [
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      },
+      {
+        "label": "NCSBN public examination outline (2026)",
+        "url": "https://www.nclex.com/test-plans"
+      }
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "State that both clients cannot be watched safely and ask for another nurse or a change before accepting both alone.",
+        "rationale": "Unsafe assignments are negotiated out loud, with a safer plan."
+      },
+      {
+        "id": "b",
+        "text": "Accept both and document later that it was unfair.",
+        "rationale": "A note after harm does not create a safe watch."
+      },
+      {
+        "id": "c",
+        "text": "Leave both clients and go home without telling the charge nurse.",
+        "rationale": "Leaving without a handoff abandons the clients."
+      },
+      {
+        "id": "d",
+        "text": "Ask the resuscitated client's family to watch the fresh postoperative client.",
+        "rationale": "Family are not the staffing plan."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b5-moc-will",
+    "type": "multiple-choice",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 4,
+    "specialty": "med-surg",
+    "tags": [
+      "ethics"
+    ],
+    "stem": "A client has a written advance directive refusing a ventilator. The client is now too short of breath to speak, and a relative demands intubation. What should the nurse do?",
+    "rationale": "The written refusal stands when it applies to this situation. The nurse tells the provider and does not hide the document. A relative's demand does not erase it.",
+    "sources": [
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      },
+      {
+        "label": "NCSBN public examination outline (2026)",
+        "url": "https://www.nclex.com/test-plans"
+      }
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Tell the provider about the directive and do not hide it to satisfy the relative.",
+        "rationale": "The directive is the client's decision. The team follows it when it applies."
+      },
+      {
+        "id": "b",
+        "text": "Hide the directive so the relative stays calm.",
+        "rationale": "Hiding a directive is not advocacy."
+      },
+      {
+        "id": "c",
+        "text": "Ask the relative to sign a new consent that cancels the directive.",
+        "rationale": "A relative does not cancel a valid directive this way."
+      },
+      {
+        "id": "d",
+        "text": "Ignore both the relative and the directive and choose alone.",
+        "rationale": "The nurse does not invent a plan that contradicts the directive."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b5-moc-notify",
+    "type": "multiple-choice",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 3,
+    "specialty": "med-surg",
+    "tags": [
+      "communication"
+    ],
+    "stem": "A client's blood pressure is much lower than the ordered parameter and the client is dizzy. What is the best next communication?",
+    "rationale": "The nurse tells the provider about the dizziness and the pressure, using a clear report, and stays with the client. Writing the number without a call leaves the client untreated.",
+    "sources": [
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      },
+      {
+        "label": "NCSBN public examination outline (2026)",
+        "url": "https://www.nclex.com/test-plans"
+      }
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Notify the provider now with the pressure, the dizziness, and what has already been done.",
+        "rationale": "A parameter breach with symptoms is a call, not a chart entry alone."
+      },
+      {
+        "id": "b",
+        "text": "Chart the number and mention it at the end of the shift.",
+        "rationale": "End-of-shift news is too late for dizziness and a low pressure."
+      },
+      {
+        "id": "c",
+        "text": "Ask a UAP to decide whether the provider should be called.",
+        "rationale": "The decision to notify is nursing judgment."
+      },
+      {
+        "id": "d",
+        "text": "Wait for the client to faint so the call is more convincing.",
+        "rationale": "Waiting for collapse is not communication."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b5-moc-lpn",
+    "type": "matrix-mc",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 4,
+    "specialty": "med-surg",
+    "tags": [
+      "assignment"
+    ],
+    "stem": "Choose the most appropriate caregiver for each client on a medical unit.",
+    "rationale": "The RN keeps new or unstable assessments. A practical nurse can take a stable client whose needs are predictable, within that nurse's scope. A UAP does not take a client who needs assessment.",
+    "sources": [
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      },
+      {
+        "label": "NCSBN public examination outline (2026)",
+        "url": "https://www.nclex.com/test-plans"
+      }
+    ],
+    "columns": [
+      {
+        "id": "rn",
+        "text": "RN"
+      },
+      {
+        "id": "lpn",
+        "text": "LPN or LVN, stable predictable care"
+      },
+      {
+        "id": "uap",
+        "text": "UAP alone"
+      }
+    ],
+    "rows": [
+      {
+        "id": "newpain",
+        "text": "New chest pain and a falling blood pressure",
+        "rationale": "Unstable new symptoms stay with the RN."
+      },
+      {
+        "id": "stable",
+        "text": "Stable client on oral medicines, walking, with a healed wound and no new complaints",
+        "rationale": "Predictable care can sit with a practical nurse. Scope still follows the state and the facility."
+      },
+      {
+        "id": "hygiene",
+        "text": "Only a request to walk a steady client to the bathroom",
+        "rationale": "That single task can go to a UAP. It is not a full client assignment."
+      }
+    ],
+    "correct": {
+      "newpain": "rn",
+      "stable": "lpn",
+      "hygiene": "uap"
+    }
+  },
+  {
+    "id": "b5-moc-charge",
+    "type": "multiple-choice",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 4,
+    "specialty": "med-surg",
+    "tags": [
+      "priority"
+    ],
+    "stem": "The charge nurse is about to start a scheduled dressing change when a nurse reports that another client has new chest pain. What should the charge nurse do?",
+    "rationale": "New chest pain outranks a scheduled dressing. The charge nurse goes to the pain, or sends a capable nurse and follows up, and the dressing waits.",
+    "sources": [
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      },
+      {
+        "label": "NCSBN public examination outline (2026)",
+        "url": "https://www.nclex.com/test-plans"
+      }
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Leave the dressing and address the chest pain first.",
+        "rationale": "A new possible cardiac event is seen before a scheduled wound task."
+      },
+      {
+        "id": "b",
+        "text": "Finish the dressing because it was scheduled first.",
+        "rationale": "The clock of the schedule does not beat a new pain."
+      },
+      {
+        "id": "c",
+        "text": "Ask the client with chest pain to wait until the dressing tray is put away.",
+        "rationale": "Putting a tray away is not an assessment."
+      },
+      {
+        "id": "d",
+        "text": "Tell the reporting nurse to give a sleeping pill and skip the assessment.",
+        "rationale": "A sleeping pill hides the symptom and skips the workup."
+      }
+    ],
+    "correct": "a"
+  }
+]
