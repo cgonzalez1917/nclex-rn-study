@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Flashcards · Harborlight</title>
+  <meta name="description" content="Medication, lab value, and priority flashcards for NCLEX-RN study.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="flashcards">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><path fill="currentColor" d="M15 3h2v4h-2zM8 8h16l-2 6H10L8 8zm2 8h12v2H10zm1 4h10l2 9H9l2-9z"/></svg>
+        <span>Harborlight</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav id="site-nav" class="site-nav" aria-label="Primary">
+        <a href="practice.html" data-nav="practice">Practice</a>
+        <a href="exam.html" data-nav="exam">Mock exam</a>
+        <a href="dashboard.html" data-nav="dashboard">Progress</a>
+        <a href="review.html" data-nav="review">Missed</a>
+        <a href="flashcards.html" data-nav="flashcards">Flashcards</a>
+        <a href="plan.html" data-nav="plan">Study plan</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    <p id="app-status" class="status" role="status"></p>
+    <h1>Flashcards</h1>
+    <p>Flip a card, then mark it known or still learning. Marks stay in this browser. Arrow keys move between cards.</p>
+    <div id="deck-switch" class="deck-switch" role="group" aria-label="Decks"></div>
+    <div class="actions">
+      <label class="field" for="card-filter">Show
+        <select id="card-filter">
+          <option value="all">All cards</option>
+          <option value="learning">Still learning</option>
+          <option value="known">Known</option>
+        </select>
+      </label>
+      <button type="button" class="btn" id="shuffle-cards">Shuffle</button>
+    </div>
+    <p id="deck-note" class="banner"></p>
+    <p id="card-counter" class="kicker"></p>
+    <div id="card-stage"></div>
+  </main>
+  <footer class="site-footer"><div class="wrap"><p>Harborlight is a study aid, not medical advice. It is not affiliated with or endorsed by NCSBN.</p></div></footer>
+  <script src="js/util.js"></script>
+  <script src="js/labels.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/bank.js"></script>
+  <script src="js/nav.js"></script>
+  <script src="js/flashcards.js"></script>
+</body>
+</html>

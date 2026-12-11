@@ -1,0 +1,169 @@
+import fs from "node:fs/promises";
+import path from "node:path";
+import { createRequire } from "node:module";
+
+const require = createRequire(import.meta.url);
+require("../js/labels.js");
+require("../js/score.js");
+require("../js/cat.js");
+const Harbor = globalThis.Harbor;
+
+let failures = 0;
+function assert(condition, message) {
+  if (!condition) {
+    failures += 1;
+    console.error("FAIL: " + message);
+  }
+}
+
+function perfect(item) {
+  if (item.type === "multiple-choice") return { choice: item.correct };
+  if (item.type === "sata") return { choices: item.correct.slice() };
+  if (item.type === "matrix-mc") return { rows: Object.assign({}, item.correct) };
+  if (item.type === "matrix-mr") {
+    const rows = {};
+    Object.keys(item.correct).forEach(function (key) { rows[key] = item.correct[key].slice(); });
+    return { rows: rows };
+  }
+  if (item.type === "bowtie") {
+    return {
+      actions: item.correct.actions.slice(),
+      condition: item.correct.condition,
+      parameters: item.correct.parameters.slice()
+    };
+  }
+  if (item.type === "dropdown-cloze" || item.type === "drag-cloze") return { blanks: Object.assign({}, item.correct) };
+  if (item.type === "highlight-text" || item.type === "highlight-table") return { ids: item.correct.slice() };
+  if (item.type === "ordered-response") return { order: item.correct.slice() };
+  return {};
+}
+
+function empty(item) {
+  if (item.type === "multiple-choice") return { choice: null };
+  if (item.type === "sata") return { choices: [] };
+  if (item.type === "matrix-mc" || item.type === "matrix-mr") return { rows: {} };
+  if (item.type === "bowtie") return { actions: [], condition: null, parameters: [] };
+  if (item.type === "dropdown-cloze" || item.type === "drag-cloze") return { blanks: {} };
+  if (item.type === "highlight-text" || item.type === "highlight-table") return { ids: [] };
+  return { order: [] };
+}
+
+const weightSum = Object.values(Harbor.WEIGHTS).reduce(function (sum, value) { return sum + value; }, 0);
+assert(weightSum === 100, "category weights must sum to 100, got " + weightSum);
+Harbor.SUBCATEGORIES.forEach(function (sub) {
+  assert(Harbor.WEIGHTS[sub.id] === sub.weight, "weight mismatch for " + sub.id);
+});
+
+const plus = Harbor.scorePlusMinus(["a", "c"], ["a", "b"]);
+assert(plus.earned === 0 && plus.possible === 2, "plus/minus penalty failed " + JSON.stringify(plus));
+const one = Harbor.scorePlusMinus(["a"], ["a", "b"]);
+assert(one.earned === 1, "partial SATA credit failed");
+const floor = Harbor.scorePlusMinus(["c"], ["a", "b"]);
+assert(floor.earned === 0, "plus/minus should not go below zero");
+
+const bowtie = {
+  type: "bowtie",
+  correct: { actions: ["a1", "a2"], condition: "c1", parameters: ["p1", "p2"] }
+};
+const bowtieScore = Harbor.scoreItem(bowtie, { actions: ["a1", "a9"], condition: "c1", parameters: ["p1", "p2"] });
+assert(bowtieScore.earned === 2 && bowtieScore.possible === 3, "bowtie dyad scoring failed " + JSON.stringify(bowtieScore));
+
+function simulate(alwaysCorrect) {
+  let ability = 0;
+  let info = 0;
+  let answered = 0;
+  while (answered < 150) {
+    const difficulty = Harbor.targetDifficulty(ability);
+    const earned = alwaysCorrect ? 1 : 0;
+    const update = Harbor.applyResponse(ability, info, difficulty, earned, 1);
+    ability = update.ability;
+    info = update.info;
+    answered += 1;
+    const decision = Harbor.stoppingRule({
+      ability: ability,
+      info: info,
+      answered: answered,
+      minItems: 85,
+      maxItems: 150,
+      allowEarly: true,
+      caseInProgress: false
+    });
+    if (decision.stop) return { answered: answered, ability: ability, reason: decision.reason };
+  }
+  return { answered: answered, ability: ability, reason: "max" };
+}
+
+const strong = simulate(true);
+const weak = simulate(false);
+assert(strong.reason === "above" && strong.answered >= 85 && strong.answered < 150, "clear correct run should stop above " + JSON.stringify(strong));
+assert(weak.reason === "below" && weak.answered >= 85 && weak.answered < 150, "clear incorrect run should stop below " + JSON.stringify(weak));
+const ruleBase = { info: 18, minItems: 85, maxItems: 150, allowEarly: true, caseInProgress: false };
+assert(Harbor.stoppingRule(Object.assign({ ability: 1.2, answered: 90 }, ruleBase)).reason === "above", "confident above");
+assert(Harbor.stoppingRule(Object.assign({ ability: -1.2, answered: 90 }, ruleBase)).reason === "below", "confident below");
+assert(Harbor.stoppingRule(Object.assign({ ability: 0.05, answered: 100 }, ruleBase)).stop === false, "near the line keeps going");
+assert(Harbor.stoppingRule(Object.assign({ ability: 2, answered: 40 }, ruleBase)).stop === false, "no early stop before 85");
+assert(Harbor.stoppingRule(Object.assign({ ability: 0, answered: 150 }, ruleBase)).reason === "max", "max length stops");
+assert(Harbor.stoppingRule(Object.assign({}, ruleBase, { ability: 2, answered: 100, caseInProgress: true })).stop === false, "do not stop inside a case");
+assert(Harbor.outcomeFrom(strong.ability, strong.reason, strong.answered).id === "likely-pass", "strong outcome");
+assert(Harbor.outcomeFrom(weak.ability, weak.reason, weak.answered).id === "needs-work", "weak outcome");
+assert(Harbor.outcomeFrom(0.05, "max", 150).id === "borderline", "borderline outcome");
+
+const pool = [];
+Object.keys(Harbor.WEIGHTS).forEach(function (sub) {
+  for (let n = 0; n < 30; n += 1) {
+    pool.push({ id: sub + "-" + n, subcategory: sub, difficulty: (n % 5) + 1 });
+  }
+});
+const counts = {};
+const used = [];
+for (let n = 0; n < 100; n += 1) {
+  const picked = Harbor.selectStandalone({
+    ability: 0,
+    counts: counts,
+    answered: n,
+    usedIds: used,
+    questions: pool,
+    rng: function () { return 0; }
+  });
+  assert(picked, "selector ran out early");
+  if (!picked) break;
+  used.push(picked.id);
+  counts[picked.subcategory] = (counts[picked.subcategory] || 0) + 1;
+}
+Object.keys(Harbor.WEIGHTS).forEach(function (sub) {
+  const target = Harbor.WEIGHTS[sub];
+  assert(Math.abs((counts[sub] || 0) - target) <= 2, sub + " mix " + counts[sub] + " vs " + target);
+});
+
+const root = path.resolve(path.dirname(new URL(import.meta.url).pathname), "..");
+const manifest = JSON.parse(await fs.readFile(path.join(root, "data/manifest.json"), "utf8"));
+const items = [];
+for (const relative of manifest.questions) {
+  const data = JSON.parse(await fs.readFile(path.join(root, relative), "utf8"));
+  data.forEach(function (item) { items.push(item); });
+}
+for (const relative of manifest.cases) {
+  const data = JSON.parse(await fs.readFile(path.join(root, relative), "utf8"));
+  data.items.forEach(function (item) { items.push(item); });
+}
+items.forEach(function (item) {
+  const full = Harbor.scoreItem(item, perfect(item));
+  assert(full.possible > 0 && full.earned === full.possible, item.id + " perfect score " + JSON.stringify(full));
+  const none = Harbor.scoreItem(item, empty(item));
+  assert(none.earned === 0, item.id + " empty score should be 0, got " + none.earned);
+  if (item.type === "ordered-response") {
+    const swapped = item.correct.slice();
+    const first = swapped[0];
+    swapped[0] = swapped[1];
+    swapped[1] = first;
+    const partial = Harbor.scoreItem(item, { order: swapped });
+    assert(partial.earned === item.correct.length - 2, item.id + " ordered partial credit " + partial.earned);
+  }
+});
+
+if (failures) {
+  console.error(failures + " self-check failure(s).");
+  process.exit(1);
+}
+console.log("Scoring and adaptive-exam self-check passed for " + items.length + " items.");
+console.log("Sample stops:", JSON.stringify({ strong: strong, weak: { answered: weak.answered, reason: weak.reason, ability: Number(weak.ability.toFixed(2)) } }));

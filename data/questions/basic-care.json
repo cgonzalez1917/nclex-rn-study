@@ -1,0 +1,576 @@
+[
+  {
+    "id": "bcc-01",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "basic-care",
+    "difficulty": 1,
+    "tags": [
+      "mobility"
+    ],
+    "stem": "A client uses a cane for a weak right leg. How should the nurse teach the client to hold and move the cane?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Hold the cane on the left side, and move the cane forward with the right leg.",
+        "rationale": "The cane is held on the stronger side. It moves with the weaker leg so the cane and the weak leg share the load."
+      },
+      {
+        "id": "b",
+        "text": "Hold the cane on the right side, and keep it planted while both legs hop.",
+        "rationale": "The cane does not go on the weak side, and hopping is not the gait."
+      },
+      {
+        "id": "c",
+        "text": "Hold the cane in either hand and drag it behind the body.",
+        "rationale": "A cane behind the body does not support the weak leg."
+      },
+      {
+        "id": "d",
+        "text": "Stop using the cane on stairs and carry it in a backpack.",
+        "rationale": "The cane is still used on stairs, with the stronger leg leading up and the weaker leg leading down, plus a rail when there is one."
+      }
+    ],
+    "correct": "a",
+    "rationale": "Hold a cane on the stronger side. Move the cane and the weaker leg together, then the stronger leg. Going up stairs, the stronger leg leads. Going down, the weaker leg and cane lead."
+  },
+  {
+    "id": "bcc-02",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "basic-care",
+    "difficulty": 3,
+    "tags": [
+      "hip"
+    ],
+    "stem": "A client had a posterior-approach total hip arthroplasty this morning. Which instruction is correct?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Bend forward to tie shoes, cross the legs, and turn the toes inward.",
+        "rationale": "Flexion past 90 degrees, crossing the legs, and internal rotation can dislocate a posterior hip."
+      },
+      {
+        "id": "b",
+        "text": "Keep a pillow between the legs, do not bend the hip past a right angle, and do not cross the operative leg over the midline.",
+        "rationale": "These precautions protect a posterior hip replacement. An anterior approach uses different limits, so the nurse follows the operative approach."
+      },
+      {
+        "id": "c",
+        "text": "Use a low, soft chair that lets the hips drop below the knees.",
+        "rationale": "A low chair increases hip flexion. A raised seat is safer after a posterior approach."
+      },
+      {
+        "id": "d",
+        "text": "Remove the abductor pillow so the legs can rest crossed.",
+        "rationale": "Crossing the legs is the motion the pillow is meant to prevent."
+      }
+    ],
+    "correct": "b",
+    "rationale": "After a posterior hip replacement, avoid flexion past about 90 degrees, adduction across the midline, and internal rotation. Use an abductor pillow and a raised seat. Anterior-approach limits are different."
+  },
+  {
+    "id": "bcc-03",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "basic-care",
+    "difficulty": 1,
+    "tags": [
+      "pressure"
+    ],
+    "stem": "The nurse finds a bony area of intact skin that is red and does not blanch. How should it be staged?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Stage 1 pressure injury.",
+        "rationale": "Nonblanchable redness on intact skin is stage 1."
+      },
+      {
+        "id": "b",
+        "text": "Stage 3 pressure injury.",
+        "rationale": "Stage 3 is full-thickness skin loss. Fat may be visible. The skin here is intact."
+      },
+      {
+        "id": "c",
+        "text": "Stage 4 pressure injury.",
+        "rationale": "Stage 4 exposes bone, tendon, or muscle. That is not this finding."
+      },
+      {
+        "id": "d",
+        "text": "Unstageable, because the skin is intact.",
+        "rationale": "Unstageable means the base is covered by slough or eschar. Intact red skin can be staged as stage 1."
+      }
+    ],
+    "correct": "a",
+    "rationale": "Stage 1 is nonblanchable erythema with intact skin. Stage 2 is partial-thickness loss or a blister. Stage 3 reaches fat but not bone or tendon. Stage 4 exposes those structures. Slough or eschar that hides the base is unstageable. Deep purple intact skin may be a deep-tissue injury."
+  },
+  {
+    "id": "bcc-04",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "basic-care",
+    "difficulty": 3,
+    "tags": [
+      "dysphagia"
+    ],
+    "stem": "A client with a new stroke has not passed a swallow screen. Breakfast arrives. What should the nurse do?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Start the regular tray and a straw so the meal stays on time.",
+        "rationale": "Feeding before a swallow screen can cause aspiration. A straw is not automatically safe."
+      },
+      {
+        "id": "b",
+        "text": "Keep the client nothing by mouth until the swallow is cleared, and follow the speech-therapy plan after that.",
+        "rationale": "A failed or missing swallow screen means no oral intake. The therapist and provider set texture and strategies such as sitting upright."
+      },
+      {
+        "id": "c",
+        "text": "Give thin water only, because water is harmless if aspirated.",
+        "rationale": "Aspirated water can still harm the lungs. It is not a safe shortcut."
+      },
+      {
+        "id": "d",
+        "text": "Have the assistive person decide the diet texture.",
+        "rationale": "Diet texture is not an assistive-person decision."
+      }
+    ],
+    "correct": "b",
+    "rationale": "Do not feed a client after stroke until swallowing is screened. Then follow the ordered texture, keep the client upright, and stop if coughing or a wet voice appears. Suction should be available."
+  },
+  {
+    "id": "bcc-05",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "basic-care",
+    "difficulty": 2,
+    "tags": [
+      "nutrition"
+    ],
+    "stem": "A feeding tube was just inserted. What must happen before the first formula is started?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Placement is confirmed. For a new nasogastric tube, a radiograph is the reliable check.",
+        "rationale": "Listening over the stomach while pushing air is not a reliable placement check. An x-ray confirms a new nasogastric tube before feeding."
+      },
+      {
+        "id": "b",
+        "text": "The nurse listens for a whoosh of air and starts a full-strength bolus immediately.",
+        "rationale": "The whoosh test does not confirm where the tube is."
+      },
+      {
+        "id": "c",
+        "text": "The head of the bed stays flat during the feeding so the client can nap.",
+        "rationale": "The head of the bed should be at least 30 degrees during feeding to reduce aspiration, unless another position is ordered."
+      },
+      {
+        "id": "d",
+        "text": "The assistive person starts the feeding while the nurse is at lunch.",
+        "rationale": "Starting a new tube feeding is not delegated before placement is confirmed by the nurse."
+      }
+    ],
+    "correct": "a",
+    "rationale": "Confirm placement before the first feed. A chest or abdominal radiograph is the reliable check for a new nasogastric tube. Keep the head of the bed up during feeds. Do not use residual volume alone as a reason to stop a feeding unless the order says so."
+  },
+  {
+    "id": "bcc-06",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "basic-care",
+    "difficulty": 3,
+    "tags": [
+      "traction"
+    ],
+    "stem": "A client is in skeletal traction. Which observation requires correction?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The weights are hanging freely and the ropes are in the pulleys.",
+        "rationale": "Free-hanging weights and ropes in the pulleys are the expected setup."
+      },
+      {
+        "id": "b",
+        "text": "The weights are resting on the floor so the client can turn more easily.",
+        "rationale": "Weights on the floor are not providing traction. They must hang freely."
+      },
+      {
+        "id": "c",
+        "text": "The nurse checks skin and circulation on the affected limb.",
+        "rationale": "Skin and neurovascular checks are required."
+      },
+      {
+        "id": "d",
+        "text": "The client is lifted for repositioning without removing the weights unless there is an order.",
+        "rationale": "Traction is not lifted off by setting the weights down for routine turning."
+      }
+    ],
+    "correct": "b",
+    "rationale": "Traction weights hang freely, off the floor and off the bed. Ropes stay in the pulleys. The nurse checks skin and circulation and does not remove weights for routine care."
+  },
+  {
+    "id": "bcc-07",
+    "type": "sata",
+    "category": "physiological",
+    "subcategory": "basic-care",
+    "difficulty": 2,
+    "tags": [
+      "cast"
+    ],
+    "stem": "A client has a new plaster leg cast. Which teaching should the nurse give? Select all that apply.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Keep the cast dry and do not slide objects under it to scratch.",
+        "rationale": "Water weakens plaster, and objects under the cast break skin."
+      },
+      {
+        "id": "b",
+        "text": "Wiggle the toes often and report numbness, increasing pain, or a cold pale foot.",
+        "rationale": "These checks catch a cast that is too tight or compartment syndrome."
+      },
+      {
+        "id": "c",
+        "text": "For ordinary swelling on the first day, elevate the limb on pillows if that matches the order.",
+        "rationale": "Early elevation reduces swelling. If compartment syndrome is suspected, the limb is kept at heart level instead, and the provider is called."
+      },
+      {
+        "id": "d",
+        "text": "A little more pain medicine should fully quiet pain that is severe with passive toe movement.",
+        "rationale": "Pain out of proportion, especially with passive stretch, is a warning. It is not treated only with more analgesic and observation."
+      },
+      {
+        "id": "e",
+        "text": "Cover the cast with a plastic bag and a heating pad all night.",
+        "rationale": "A heating pad under or on a cast can burn skin the client cannot feel well, and plastic traps moisture."
+      }
+    ],
+    "correct": [
+      "a",
+      "b",
+      "c"
+    ],
+    "rationale": "Protect the cast, check toes, and elevate early swelling if ordered. Report severe pain, numbness, pallor, or a cold foot. Do not put objects or a heating pad under the cast."
+  },
+  {
+    "id": "bcc-08",
+    "type": "sata",
+    "category": "physiological",
+    "subcategory": "basic-care",
+    "difficulty": 2,
+    "tags": [
+      "pain"
+    ],
+    "stem": "A client with opioid use disorder rates surgical pain at 8 out of 10. Which nursing actions are appropriate? Select all that apply.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Accept the client's pain report and assess it.",
+        "rationale": "Pain is what the client says it is. A substance-use history does not erase surgical pain."
+      },
+      {
+        "id": "b",
+        "text": "Use the ordered analgesic plan and non-drug measures such as positioning.",
+        "rationale": "Both medicine and comfort measures are used. The plan may be individualized, but pain is still treated."
+      },
+      {
+        "id": "c",
+        "text": "Withhold all pain medicine so the client does not become more dependent.",
+        "rationale": "Untreated pain is harmful. Dependence concerns are managed with the provider, not by ignoring severe pain."
+      },
+      {
+        "id": "d",
+        "text": "Watch sedation and respiratory rate after opioids.",
+        "rationale": "Safety monitoring is required for every client who receives an opioid."
+      },
+      {
+        "id": "e",
+        "text": "Tell the client that people with this history do not feel surgical pain.",
+        "rationale": "That statement is false and stigmatizing."
+      }
+    ],
+    "correct": [
+      "a",
+      "b",
+      "d"
+    ],
+    "rationale": "Believe the pain report, treat it with the ordered plan and comfort measures, and monitor sedation and breathing. A history of substance use changes the plan with the provider. It is not a reason to withhold all relief."
+  },
+  {
+    "id": "bcc-09",
+    "type": "sata",
+    "category": "physiological",
+    "subcategory": "basic-care",
+    "difficulty": 3,
+    "tags": [
+      "ostomy"
+    ],
+    "stem": "A client has a new colostomy. Which findings and actions are appropriate? Select all that apply.",
+    "options": [
+      {
+        "id": "a",
+        "text": "A moist, pink or red stoma is expected.",
+        "rationale": "A healthy stoma looks like the inside of the cheek: moist and beefy red or pink."
+      },
+      {
+        "id": "b",
+        "text": "A stoma that turns black or dusky is reported immediately.",
+        "rationale": "Dark or pale color can mean poor blood flow and is an emergency."
+      },
+      {
+        "id": "c",
+        "text": "Empty the pouch when it is about one-third to one-half full.",
+        "rationale": "A heavy pouch pulls on the seal. Emptying before it is overfull protects the skin."
+      },
+      {
+        "id": "d",
+        "text": "Cut the barrier opening much larger than the stoma so stool can sit on the skin.",
+        "rationale": "Stool on the skin causes breakdown. The opening should fit closely without strangling the stoma."
+      },
+      {
+        "id": "e",
+        "text": "Ignore a large amount of watery output from a new ileostomy.",
+        "rationale": "Ileostomy output is liquid and can dehydrate the client. High output is reported, not ignored."
+      }
+    ],
+    "correct": [
+      "a",
+      "b",
+      "c"
+    ],
+    "rationale": "A healthy stoma is pink or red and moist. Dusky or black color is an emergency. Empty the pouch before it is heavy, and fit the barrier to protect the skin. Watch ileostomy output for dehydration."
+  },
+  {
+    "id": "bcc-10",
+    "type": "matrix-mc",
+    "category": "physiological",
+    "subcategory": "basic-care",
+    "difficulty": 3,
+    "tags": [
+      "position"
+    ],
+    "stem": "For each procedure, choose the position the nurse uses afterward unless an order says otherwise.",
+    "columns": [
+      {
+        "id": "right",
+        "text": "Right side"
+      },
+      {
+        "id": "flat",
+        "text": "Flat or supine as ordered"
+      },
+      {
+        "id": "up",
+        "text": "Head of bed raised"
+      }
+    ],
+    "rows": [
+      {
+        "id": "liver",
+        "text": "Just after a liver biopsy.",
+        "rationale": "The client lies on the right side so body weight compresses the biopsy site. Bleeding is the risk being watched."
+      },
+      {
+        "id": "lp",
+        "text": "Just after a lumbar puncture, when the order says to stay flat.",
+        "rationale": "Many orders keep the client flat for a period after a lumbar puncture to reduce headache. The exact time follows the order."
+      },
+      {
+        "id": "tube",
+        "text": "During a tube feeding.",
+        "rationale": "The head of the bed is raised to at least 30 degrees during feeding to lower aspiration risk."
+      }
+    ],
+    "correct": {
+      "liver": "right",
+      "lp": "flat",
+      "tube": "up"
+    },
+    "rationale": "Right-side lying after liver biopsy, flat as ordered after lumbar puncture, and head elevated during tube feeding are standard comfort and safety positions. Always follow a more specific order."
+  },
+  {
+    "id": "bcc-11",
+    "type": "ordered-response",
+    "category": "physiological",
+    "subcategory": "basic-care",
+    "difficulty": 2,
+    "tags": [
+      "assessment"
+    ],
+    "stem": "Place the parts of an abdominal assessment in the order the nurse should perform them.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Inspect the abdomen.",
+        "rationale": "Look first so later touching does not change what is seen."
+      },
+      {
+        "id": "b",
+        "text": "Auscultate bowel sounds.",
+        "rationale": "Listen before percussion and palpation, which can change bowel sounds."
+      },
+      {
+        "id": "c",
+        "text": "Percuss the abdomen.",
+        "rationale": "Percussion comes after listening and before deep palpation."
+      },
+      {
+        "id": "d",
+        "text": "Palpate the abdomen.",
+        "rationale": "Palpation is last. A painful area is palpated last."
+      }
+    ],
+    "correct": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "rationale": "The abdomen is inspected, then auscultated, then percussed, then palpated. Doing palpation first can stir up bowel sounds and cause guarding."
+  },
+  {
+    "id": "bcc-12",
+    "type": "drag-cloze",
+    "category": "physiological",
+    "subcategory": "basic-care",
+    "difficulty": 3,
+    "tags": [
+      "circulation"
+    ],
+    "stem": "Complete the comparison of arterial and venous leg disease.",
+    "sentence": [
+      {
+        "kind": "text",
+        "text": "Pain from arterial disease often eases when the client "
+      },
+      {
+        "kind": "blank",
+        "id": "b1",
+        "aria": "arterial position"
+      },
+      {
+        "kind": "text",
+        "text": ", while aching and swelling from venous disease often ease when the client "
+      },
+      {
+        "kind": "blank",
+        "id": "b2",
+        "aria": "venous position"
+      },
+      {
+        "kind": "text",
+        "text": "."
+      }
+    ],
+    "options": [
+      {
+        "id": "o1",
+        "text": "dangles the legs",
+        "rationale": "Dependent legs help arterial blood reach the feet. Elevation often worsens arterial pain."
+      },
+      {
+        "id": "o2",
+        "text": "elevates the legs",
+        "rationale": "Elevation helps venous return and reduces venous aching and edema, if arterial flow is adequate."
+      },
+      {
+        "id": "o3",
+        "text": "applies ice directly to the toes for an hour",
+        "rationale": "Prolonged ice on poorly perfused toes can injure skin."
+      },
+      {
+        "id": "o4",
+        "text": "crosses the legs tightly all day",
+        "rationale": "Tight crossing reduces flow and is not the comfort position for either disease."
+      },
+      {
+        "id": "o5",
+        "text": "massages a red, swollen calf",
+        "rationale": "A swollen calf may be a clot. It is not massaged."
+      }
+    ],
+    "correct": {
+      "b1": "o1",
+      "b2": "o2"
+    },
+    "rationale": "Arterial pain often improves with the legs down. Venous aching and edema often improve with the legs up. Do not use compression on a leg with severe arterial disease, and do not massage a limb that might have a clot."
+  },
+  {
+    "id": "bcc-13",
+    "type": "highlight-text",
+    "category": "physiological",
+    "subcategory": "basic-care",
+    "difficulty": 3,
+    "tags": [
+      "cast"
+    ],
+    "stem": "A client with a new forearm cast calls the nurse. Select the statements that suggest compartment syndrome.",
+    "segments": [
+      {
+        "id": "s1",
+        "text": "'The pain is much worse and it spikes when you move my fingers.'",
+        "selectable": true,
+        "rationale": "Pain out of proportion and pain on passive stretch are early signs of compartment syndrome."
+      },
+      {
+        "id": "s2",
+        "text": " The cast was signed by a sibling. ",
+        "selectable": true,
+        "rationale": "A signature on the cast is not a circulation finding."
+      },
+      {
+        "id": "s3",
+        "text": "'My fingers are tingling and I cannot move them as I could an hour ago.'",
+        "selectable": true,
+        "rationale": "New tingling and weakness are neurovascular warnings."
+      },
+      {
+        "id": "s4",
+        "text": " The client asks for a magazine.",
+        "selectable": true,
+        "rationale": "A request for reading material is not a danger sign."
+      }
+    ],
+    "correct": [
+      "s1",
+      "s3"
+    ],
+    "rationale": "Compartment syndrome causes severe pain, pain with passive movement, and later tingling, weakness, pallor, and loss of pulse. Keep the limb level with the heart, loosen the cast or dressing if trained to do so, and call the provider. Do not rely on more ice or high elevation once this is suspected."
+  },
+  {
+    "id": "bcc-14",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "basic-care",
+    "difficulty": 2,
+    "tags": [
+      "elimination"
+    ],
+    "stem": "A client has not voided for 8 hours after surgery, has a firm bulge above the pubic bone, and is uncomfortable. What should the nurse do first?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Help the client try to void, then scan the bladder and follow the order for catheterization if the volume is high and the client still cannot void.",
+        "rationale": "Assess retention, try usual voiding measures, measure bladder volume, and catheterize only as ordered."
+      },
+      {
+        "id": "b",
+        "text": "Limit all fluids for the rest of the day so the bladder stays empty.",
+        "rationale": "Fluid restriction does not treat a full bladder and can harm recovery."
+      },
+      {
+        "id": "c",
+        "text": "Press hard on the bladder until urine leaks out.",
+        "rationale": "Forceful pressure can injure the bladder and is not the first action."
+      },
+      {
+        "id": "d",
+        "text": "Assume the kidneys have failed and give a diuretic without an assessment.",
+        "rationale": "A bulge and discomfort after surgery are retention until proven otherwise. A diuretic is not the first step."
+      }
+    ],
+    "correct": "a",
+    "rationale": "Postoperative urine retention is common. Help the client try to void, check bladder volume, and follow the order if catheterization is needed. Do not force fluid restriction or blind bladder pressure."
+  }
+]

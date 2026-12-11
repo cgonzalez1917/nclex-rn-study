@@ -1,0 +1,102 @@
+[
+  {"id": "pri-abc", "deck": "priority", "title": "Airway, breathing, circulation", "lines": [
+    {"label": "Rule", "text": "In bedside triage, a threatened airway comes before breathing effort, which comes before circulation, which comes before less urgent problems."},
+    {"label": "Example", "text": "See the client with stridor before the client who wants a blanket. In cardiac arrest, start compressions. That emergency sequence is different from everyday triage."}
+  ]},
+  {"id": "pri-maslow", "deck": "priority", "title": "Maslow, used carefully", "lines": [
+    {"label": "Rule", "text": "Physiologic needs usually come before safety, belonging, esteem, and growth. An immediate safety threat, such as a suicide plan, can outrank a stable comfort need."},
+    {"label": "Example", "text": "A client who cannot breathe is seen before a client who feels lonely. A client with a suicide plan is not left alone to finish a bath."}
+  ]},
+  {"id": "pri-acute", "deck": "priority", "title": "Acute before chronic", "lines": [
+    {"label": "Rule", "text": "A new, unstable problem usually beats a long-standing problem that is at the client's baseline."},
+    {"label": "Example", "text": "New chest pain today outranks chronic knee pain that is unchanged at 3 out of 10."}
+  ]},
+  {"id": "pri-unstable", "deck": "priority", "title": "Unstable before stable", "lines": [
+    {"label": "Rule", "text": "See the client whose condition is changing, even if another client has a more famous diagnosis that is currently stable."},
+    {"label": "Example", "text": "A stable client with a known cancer diagnosis waits while you see a client whose blood pressure just fell."}
+  ]},
+  {"id": "pri-unexpected", "deck": "priority", "title": "Unexpected before expected", "lines": [
+    {"label": "Rule", "text": "A finding that does not fit the diagnosis is more urgent than a finding the disease usually causes."},
+    {"label": "Example", "text": "Mild incisional pain after surgery can be expected. Sudden confusion is not, and it is assessed first."}
+  ]},
+  {"id": "pri-systemic", "deck": "priority", "title": "Systemic before local", "lines": [
+    {"label": "Rule", "text": "A problem that affects the whole body, such as shock or sepsis, outranks a local problem such as a small wound."},
+    {"label": "Example", "text": "A client with fever and low blood pressure is seen before a client who needs a dressing on a healing scrape."}
+  ]},
+  {"id": "pri-least", "deck": "priority", "title": "Least restrictive, least invasive", "lines": [
+    {"label": "Rule", "text": "Start with the option that solves the problem with the least restraint and the least invasion, if it is still safe."},
+    {"label": "Example", "text": "Try a sitter and reorientation before wrist restraints. Try oral medicine before an injection when the route is equally appropriate."}
+  ]},
+  {"id": "pri-time", "deck": "priority", "title": "Time-sensitive problems", "lines": [
+    {"label": "Rule", "text": "Some problems get worse every minute. Stroke symptoms, chest pain, hemorrhage, and a closing airway do not wait for routine tasks."},
+    {"label": "Example", "text": "Note the last known well time for a stroke and activate the emergency response before finishing a scheduled bath."}
+  ]},
+  {"id": "pri-actual", "deck": "priority", "title": "Actual harm and serious risk", "lines": [
+    {"label": "Rule", "text": "Treat a problem that is already causing harm, and also treat a risk that can kill quickly, such as a threatened airway."},
+    {"label": "Example", "text": "A client who is actively bleeding outranks a client with a risk of constipation. A client who might lose an airway outranks mild nausea."}
+  ]},
+  {"id": "pri-rn", "deck": "priority", "title": "What stays with the RN", "lines": [
+    {"label": "Rule", "text": "The RN keeps initial assessment, unstable clients, first teaching, care planning, and tasks that require nursing judgment."},
+    {"label": "Example", "text": "The RN assesses a new client with chest pain and teaches the first dose of warfarin. State law and facility policy can narrow every role further."}
+  ]},
+  {"id": "pri-lpn", "deck": "priority", "title": "LPN or LVN scope, in general", "lines": [
+    {"label": "Rule", "text": "An LPN often cares for stable clients with predictable outcomes, gives many routine medications, and reinforces teaching the RN already gave."},
+    {"label": "Example", "text": "An LPN can give a scheduled oral antibiotic to a stable client where the rules allow it. The LPN does not take the first assessment of a client in shock."}
+  ]},
+  {"id": "pri-uap", "deck": "priority", "title": "Assistive personnel", "lines": [
+    {"label": "Rule", "text": "Assistive personnel can do routine hygiene, walking, feeding of stable clients without swallow risk, and vital signs on stable clients. They do not assess, teach, or give medications."},
+    {"label": "Example", "text": "An assistive person can walk a stable client who walked safely yesterday. They cannot feed a new stroke client who has not passed a swallow screen."}
+  ]},
+  {"id": "pri-delegate", "deck": "priority", "title": "A complete delegation", "lines": [
+    {"label": "Rule", "text": "Name the task, the client situation, what to report, and when you will follow up. You remain accountable for the outcome."},
+    {"label": "Example", "text": "Tell the assistive person to walk Ms. Ortiz once with a gait belt and to stop and call you for dizziness. Ask for a report when they return."}
+  ]},
+  {"id": "pri-report", "deck": "priority", "title": "Report versus interpret", "lines": [
+    {"label": "Rule", "text": "Assistive personnel report what they see. The RN decides what it means."},
+    {"label": "Example", "text": "If an assistive person says the client looks gray and sweaty, the RN assesses immediately instead of waiting for the next set of routine vitals."}
+  ]},
+  {"id": "pri-suicide", "deck": "priority", "title": "Suicide safety", "lines": [
+    {"label": "Rule", "text": "A current plan for suicide outranks routine tasks. Stay with the client, clear hazards, and tell the provider."},
+    {"label": "Example", "text": "Do not leave a client who has a plan alone in a locked bathroom while you finish charting."}
+  ]},
+  {"id": "pri-postop", "deck": "priority", "title": "Fresh postoperative clients", "lines": [
+    {"label": "Rule", "text": "A client just back from surgery is higher risk than a client several days out who is stable, because the airway, bleeding, and circulation can change fast."},
+    {"label": "Example", "text": "See the client who returned from the recovery room an hour ago before the client on day 4 who is walking and eating."}
+  ]},
+  {"id": "pri-mederror", "deck": "priority", "title": "After a medication error", "lines": [
+    {"label": "Rule", "text": "Assess the client first, tell the provider, keep monitoring, document the facts, and then file the safety report."},
+    {"label": "Example", "text": "If the wrong dose was given, check pulse and blood pressure before you start the incident form."}
+  ]},
+  {"id": "pri-cpr", "deck": "priority", "title": "Cardiac arrest is different", "lines": [
+    {"label": "Rule", "text": "If the client is unresponsive and not breathing normally, start compressions and call for the defibrillator. Do not spend the first minutes on a long assessment."},
+    {"label": "Example", "text": "A client who is talking with chest pain needs assessment. A client with no pulse needs compressions."}
+  ]},
+  {"id": "pri-labs", "deck": "priority", "title": "Critical labs before routine care", "lines": [
+    {"label": "Rule", "text": "A critical potassium, a very low glucose, or a hemoglobin that just crashed outranks a scheduled bath."},
+    {"label": "Example", "text": "A potassium of 6.8 with peaked T waves is handled before linen changes."}
+  ]},
+  {"id": "pri-disaster", "deck": "priority", "title": "When many people are hurt", "lines": [
+    {"label": "Rule", "text": "In a mass-casualty event, limited help goes first to people who are unstable but can be saved. People who are walking and people who are not breathing after the airway is opened are not the first group."},
+    {"label": "Example", "text": "A confused client breathing 32 times a minute is immediate. A person with a small cut who is walking can wait. Local triage systems use their own colors and rules."}
+  ]},
+  {"id": "pri-scope", "deck": "priority", "title": "Scope follows the stricter rule", "lines": [
+    {"label": "Rule", "text": "State nurse-practice rules and facility policy can be stricter than a textbook example. Follow the stricter one."},
+    {"label": "Example", "text": "If the state does not allow an LPN to give a certain intravenous drug, the RN gives it even if another state would allow the LPN to do so."}
+  ]},
+  {"id": "pri-abandon", "deck": "priority", "title": "Refusal is not abandonment", "lines": [
+    {"label": "Rule", "text": "You may refuse an assignment you are not competent to perform, but you do not walk away from clients without telling the charge nurse and handing off."},
+    {"label": "Example", "text": "A medical-surgical nurse floated to a device they have never used tells the charge nurse and takes clients they can safely care for."}
+  ]},
+  {"id": "pri-teaching", "deck": "priority", "title": "First teaching versus reinforcement", "lines": [
+    {"label": "Rule", "text": "The RN does the first teaching and checks whether it worked. An LPN may reinforce that teaching later. Assistive personnel do not teach."},
+    {"label": "Example", "text": "The RN teaches a new insulin pen. The next day an LPN watches the client repeat the steps and reports problems."}
+  ]},
+  {"id": "pri-pain", "deck": "priority", "title": "Pain still counts", "lines": [
+    {"label": "Rule", "text": "Severe new pain, especially chest, abdominal, or pain out of proportion to an injury, is assessed promptly. Chronic stable pain is treated, but it usually is not the first emergency."},
+    {"label": "Example", "text": "New tearing back pain with a low blood pressure is seen before a client asking for a scheduled stool softener."}
+  ]},
+  {"id": "pri-who-first", "deck": "priority", "title": "A simple order of seeing clients", "lines": [
+    {"label": "Rule", "text": "Look first for airway and breathing threats, then circulation and sudden neurologic change, then other acute problems, then routine requests."},
+    {"label": "Example", "text": "Hoarseness after neck surgery, then a falling blood pressure, then a client who wants discharge papers."}
+  ]}
+]

@@ -1,0 +1,987 @@
+[
+  {
+    "id": "phys-01",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "physiological-adaptation",
+    "difficulty": 3,
+    "tags": [
+      "heart-failure"
+    ],
+    "stem": "A client with left-sided heart failure is short of breath, has crackles halfway up both lungs, and is coughing up pink frothy sputum. What should the nurse do first?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sit the client upright, give oxygen, and notify the provider.",
+        "rationale": "Upright positioning and oxygen support breathing while help is obtained. A diuretic is given when ordered. Morphine is not routine."
+      },
+      {
+        "id": "b",
+        "text": "Lay the client flat and give a large water bolus.",
+        "rationale": "Flat positioning and extra fluid worsen pulmonary edema."
+      },
+      {
+        "id": "c",
+        "text": "Encourage a 2-mile walk to strengthen the heart.",
+        "rationale": "Exercise is not the treatment of acute pulmonary edema."
+      },
+      {
+        "id": "d",
+        "text": "Withhold oxygen unless the saturation is below 80 percent for an hour.",
+        "rationale": "Pink frothy sputum and severe shortness of breath need oxygen now, not a delay."
+      }
+    ],
+    "correct": "a",
+    "rationale": "Left-sided failure backs fluid into the lungs. Sit the client up, apply oxygen, and get orders for a diuretic. Right-sided failure more often causes edema, jugular vein distention, and liver congestion. Daily weights and a call for a gain of about 2 to 3 pounds in a day are part of home teaching."
+  },
+  {
+    "id": "phys-02",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "physiological-adaptation",
+    "difficulty": 5,
+    "tags": [
+      "dka"
+    ],
+    "stem": "A client with type 1 diabetes has glucose 420 mg/dL, deep rapid breathing, and a potassium of 3.0 mEq/L. Insulin is ordered. What should the nurse do?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Hold the insulin and replace potassium as ordered before insulin is started.",
+        "rationale": "Insulin drives potassium into cells. Starting it when potassium is already 3.0 can cause a dangerous drop."
+      },
+      {
+        "id": "b",
+        "text": "Give a large intravenous push of insulin and ignore the potassium.",
+        "rationale": "Insulin is infused, not pushed as a routine bolus, and potassium this low must be addressed first."
+      },
+      {
+        "id": "c",
+        "text": "Give bicarbonate as the only treatment.",
+        "rationale": "Bicarbonate is not routine first treatment for diabetic ketoacidosis."
+      },
+      {
+        "id": "d",
+        "text": "Start a regular diet and subcutaneous correction only, with no fluids.",
+        "rationale": "This client is acidotic and volume depleted. Fluids and a carefully timed insulin infusion are the usual plan once potassium is safe."
+      }
+    ],
+    "correct": "a",
+    "rationale": "In diabetic ketoacidosis, fluids and intravenous regular insulin are core treatment, but insulin is delayed when potassium is low until potassium is replaced and urine output is adequate. Potassium is watched because it falls as acidosis is corrected."
+  },
+  {
+    "id": "phys-03",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "physiological-adaptation",
+    "difficulty": 3,
+    "tags": [
+      "copd"
+    ],
+    "stem": "A client with chronic carbon dioxide retention and COPD has an order to keep oxygen saturation 88 to 92 percent. The saturation is 90 percent on 2 liters. The client asks for the flow to be turned to the maximum. What should the nurse do?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Keep the ordered target and explain that more oxygen is not always better for this client.",
+        "rationale": "Many clients who chronically retain carbon dioxide are titrated to about 88 to 92 percent, not to the highest possible saturation."
+      },
+      {
+        "id": "b",
+        "text": "Turn the oxygen to 15 liters by nonrebreather because higher is always safer.",
+        "rationale": "High-flow oxygen without an order can reduce the drive to breathe in some retainers and is not the plan here."
+      },
+      {
+        "id": "c",
+        "text": "Remove all oxygen because any oxygen is harmful in COPD.",
+        "rationale": "Oxygen is used. It is titrated to the ordered target. Hypoxia is still treated."
+      },
+      {
+        "id": "d",
+        "text": "Have the client breathe into a paper bag.",
+        "rationale": "A paper bag is not treatment for COPD and can worsen hypoxia."
+      }
+    ],
+    "correct": "a",
+    "rationale": "Give oxygen to the ordered saturation. For many clients with chronic retention, that target is about 88 to 92 percent. Teach pursed-lip breathing and a tripoding position for dyspnea. Do not withhold oxygen from a hypoxic client."
+  },
+  {
+    "id": "phys-04",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "physiological-adaptation",
+    "difficulty": 3,
+    "tags": [
+      "stroke"
+    ],
+    "stem": "A client has sudden right-arm weakness and trouble speaking. The last known well time was 40 minutes ago. What should the nurse do first?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Activate the stroke response, check glucose, and keep the client nothing by mouth until swallowing is cleared.",
+        "rationale": "Time matters. Hypoglycemia can mimic stroke. Nothing by mouth prevents aspiration before a swallow screen."
+      },
+      {
+        "id": "b",
+        "text": "Give the client water and aspirin, then wait to see if the weakness fades.",
+        "rationale": "Oral intake is unsafe before a swallow screen, and waiting wastes time for imaging and possible treatment."
+      },
+      {
+        "id": "c",
+        "text": "Lower the blood pressure to normal at once before any assessment.",
+        "rationale": "Blood pressure targets in stroke are specific. Aggressive lowering without an order can reduce brain blood flow."
+      },
+      {
+        "id": "d",
+        "text": "Send the client for a long walk to test the arm.",
+        "rationale": "Exercise testing delays emergency care."
+      }
+    ],
+    "correct": "a",
+    "rationale": "Sudden focal deficits are treated as stroke until proven otherwise. Note the last known well time, check glucose, keep the client nothing by mouth, and get emergency imaging. Thrombolytic treatment is considered only for eligible clients inside the approved time window."
+  },
+  {
+    "id": "phys-05",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "physiological-adaptation",
+    "difficulty": 5,
+    "tags": [
+      "icp"
+    ],
+    "stem": "A client with a head injury has a blood pressure of 180/60, a pulse of 48, and irregular breathing. What does the nurse recognize?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cushing triad, a late sign of increased intracranial pressure.",
+        "rationale": "Widening pulse pressure, slow heart rate, and irregular breathing are the late triad."
+      },
+      {
+        "id": "b",
+        "text": "A reassuring sign that the brain is recovering.",
+        "rationale": "This pattern is a warning, not recovery."
+      },
+      {
+        "id": "c",
+        "text": "Expected findings after a mild headache.",
+        "rationale": "These vital signs are not expected after a mild headache."
+      },
+      {
+        "id": "d",
+        "text": "A reason to lower the head of the bed flat and cluster all care at once.",
+        "rationale": "The head is usually kept around 30 degrees and midline. Clustering care can raise intracranial pressure."
+      }
+    ],
+    "correct": "a",
+    "rationale": "Cushing triad is late increased intracranial pressure. Keep the head of the bed about 30 degrees, the neck midline, and avoid hip flexion and clustered care. Notify the provider. Mannitol or hypertonic saline is given only when ordered."
+  },
+  {
+    "id": "phys-06",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "physiological-adaptation",
+    "difficulty": 3,
+    "tags": [
+      "addison"
+    ],
+    "stem": "A client with Addison disease is vomiting and has blood pressure 78/50. What should the nurse expect?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Intravenous fluids and intravenous glucocorticoid as ordered.",
+        "rationale": "Adrenal crisis is treated with fluids and steroid replacement. The client cannot stop steroids abruptly."
+      },
+      {
+        "id": "b",
+        "text": "A dose of insulin because the crisis is the same as diabetic ketoacidosis.",
+        "rationale": "Adrenal crisis is cortisol deficiency with shock, not primarily an insulin problem."
+      },
+      {
+        "id": "c",
+        "text": "Restricted fluids and a potassium supplement.",
+        "rationale": "The client is hypotensive and may already have high potassium. Fluids are given, and extra potassium is not routine."
+      },
+      {
+        "id": "d",
+        "text": "Immediate discharge for rest at home.",
+        "rationale": "Shock is not sent home."
+      }
+    ],
+    "correct": "a",
+    "rationale": "Addison disease can present with low blood pressure, low sodium, high potassium, and, in primary disease, darker skin. Crisis after illness needs fluids and intravenous hydrocortisone. The client wears identification and does not stop steroids."
+  },
+  {
+    "id": "phys-07",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "physiological-adaptation",
+    "difficulty": 3,
+    "tags": [
+      "siadh"
+    ],
+    "stem": "A client with lung cancer has sodium 122 mEq/L, low serum osmolality, and concentrated urine. The client is confused. Which plan fits?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Fluid restriction and seizure precautions, with very careful correction of the sodium.",
+        "rationale": "This picture fits SIADH. Free water is restricted. Sodium is not raised too quickly because of osmotic demyelination."
+      },
+      {
+        "id": "b",
+        "text": "Encourage 4 liters of free water today.",
+        "rationale": "More free water worsens dilutional hyponatremia."
+      },
+      {
+        "id": "c",
+        "text": "Give desmopressin as the first drug.",
+        "rationale": "Desmopressin is used for central diabetes insipidus, which causes the opposite water problem."
+      },
+      {
+        "id": "d",
+        "text": "Start a high-protein shake every hour with no fluid limit.",
+        "rationale": "Unlimited fluid is the wrong direction for SIADH."
+      }
+    ],
+    "correct": "a",
+    "rationale": "SIADH causes low sodium, low serum osmolality, and concentrated urine. Restrict fluids and protect the client from seizures if the sodium is very low. Diabetes insipidus is the opposite: large amounts of dilute urine and rising sodium."
+  },
+  {
+    "id": "phys-08",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "physiological-adaptation",
+    "difficulty": 2,
+    "tags": [
+      "ckd"
+    ],
+    "stem": "A client has an arteriovenous fistula in the left arm for hemodialysis. Which action is correct?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Feel for a thrill and listen for a bruit, and do not take blood pressure or draw blood on that arm.",
+        "rationale": "The thrill and bruit show the fistula is patent. Pressure and needles in that arm can clot or damage it."
+      },
+      {
+        "id": "b",
+        "text": "Use the fistula arm for every blood pressure so the other arm can rest.",
+        "rationale": "The fistula arm is protected from blood pressures and venipunctures."
+      },
+      {
+        "id": "c",
+        "text": "Apply a tight sleeve so the arm looks smaller.",
+        "rationale": "Tight clothing can obstruct the fistula."
+      },
+      {
+        "id": "d",
+        "text": "Ignore the absence of a thrill until the next dialysis day.",
+        "rationale": "Loss of the thrill or bruit is reported immediately. The access may be clotted."
+      }
+    ],
+    "correct": "a",
+    "rationale": "Protect the fistula arm: no blood pressure, no sticks, no tight clothes. A thrill is felt and a bruit is heard. Report if either disappears. Diet limits, often potassium, phosphorus, and fluid, follow the renal plan."
+  },
+  {
+    "id": "phys-09",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "physiological-adaptation",
+    "difficulty": 3,
+    "tags": [
+      "shock"
+    ],
+    "stem": "A client with pneumonia has blood pressure 82/46, pulse 124, warm flushed skin, and lactate 4.1 mmol/L. Which shock pattern fits best?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Distributive shock from sepsis.",
+        "rationale": "Infection plus low blood pressure, warm flushed skin, and a high lactate fits septic shock."
+      },
+      {
+        "id": "b",
+        "text": "Cardiogenic shock as the only possibility, because the skin is warm.",
+        "rationale": "Cardiogenic shock is usually cool and clammy from poor pump function, often with pulmonary edema."
+      },
+      {
+        "id": "c",
+        "text": "Neurogenic shock, because the pulse is fast.",
+        "rationale": "Neurogenic shock typically has hypotension with a slow heart rate from lost sympathetic tone."
+      },
+      {
+        "id": "d",
+        "text": "A mild allergy that needs only observation.",
+        "rationale": "This blood pressure and lactate are not mild and are not only an allergy."
+      }
+    ],
+    "correct": "a",
+    "rationale": "Septic shock is distributive: low pressure, often warm skin early, and high lactate. Treatment includes oxygen, fluids as ordered, cultures if they do not delay antibiotics, and prompt antibiotics. Cardiogenic shock is cool with pulmonary congestion. Neurogenic shock often includes bradycardia."
+  },
+  {
+    "id": "phys-10",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "physiological-adaptation",
+    "difficulty": 5,
+    "tags": [
+      "burns"
+    ],
+    "stem": "A client is pulled from a closed-room fire. The eyebrows are singed and the voice is hoarse. What is the priority?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Prepare for airway swelling and give high-flow oxygen while staying with the client.",
+        "rationale": "Soot, singed hair, and hoarseness suggest inhalation injury. The airway can close. Oxygen and readiness to intubate come before wound care."
+      },
+      {
+        "id": "b",
+        "text": "Calculate burn percentage and start a long wound-care lecture first.",
+        "rationale": "Wound estimates matter, but the airway comes first."
+      },
+      {
+        "id": "c",
+        "text": "Apply ice to the entire burned surface for 30 minutes.",
+        "rationale": "Ice on a large burn worsens injury. Cool water is used briefly for small burns, then a clean cover."
+      },
+      {
+        "id": "d",
+        "text": "Give a large oral meal to replace calories.",
+        "rationale": "A client with a possible inhalation injury is not fed a large meal first and may need to stay nothing by mouth."
+      }
+    ],
+    "correct": "a",
+    "rationale": "Inhalation injury threatens the airway before the skin does. Give oxygen and prepare for a difficult airway. Fluid formulas are only an estimate and are adjusted to urine output. Remove jewelry and do not put ice on large burns."
+  },
+  {
+    "id": "phys-11",
+    "type": "sata",
+    "category": "physiological",
+    "subcategory": "physiological-adaptation",
+    "difficulty": 3,
+    "tags": [
+      "asthma"
+    ],
+    "stem": "A client with asthma can say only one word at a time, is sweating, and has a quiet chest with almost no wheeze. Which actions should the nurse take? Select all that apply.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sit the client up and stay with them.",
+        "rationale": "Upright positioning and presence are immediate."
+      },
+      {
+        "id": "b",
+        "text": "Give the ordered rescue bronchodilator and oxygen.",
+        "rationale": "A severe attack needs bronchodilator and oxygen now."
+      },
+      {
+        "id": "c",
+        "text": "Call for emergency help.",
+        "rationale": "A silent chest means air is barely moving. This is an emergency."
+      },
+      {
+        "id": "d",
+        "text": "Teach peak-flow diary charting before any medication.",
+        "rationale": "Teaching waits. The client cannot learn during a severe attack."
+      },
+      {
+        "id": "e",
+        "text": "Tell the client that a quiet chest means the attack is over.",
+        "rationale": "Loss of wheeze with distress can mean the airways are too tight to move air."
+      }
+    ],
+    "correct": [
+      "a",
+      "b",
+      "c"
+    ],
+    "rationale": "A silent chest, few words, and sweating are a severe asthma attack. Sit the client up, give rescue medicine and oxygen, and get help. Do not delay for teaching."
+  },
+  {
+    "id": "phys-12",
+    "type": "sata",
+    "category": "physiological",
+    "subcategory": "physiological-adaptation",
+    "difficulty": 3,
+    "tags": [
+      "cirrhosis"
+    ],
+    "stem": "A client with cirrhosis and confusion is receiving lactulose. Which findings show the treatment is helping? Select all that apply.",
+    "options": [
+      {
+        "id": "a",
+        "text": "The client is more alert and can say where they are.",
+        "rationale": "Clearer thinking is the clinical goal."
+      },
+      {
+        "id": "b",
+        "text": "The client has about 2 to 3 soft stools a day, which is the usual titration goal.",
+        "rationale": "Lactulose is often adjusted to a few soft stools a day, not constant diarrhea."
+      },
+      {
+        "id": "c",
+        "text": "The client is sleeping and cannot be aroused.",
+        "rationale": "New unresponsiveness is worsening encephalopathy or another emergency, not success."
+      },
+      {
+        "id": "d",
+        "text": "The client has stopped all protein forever without a dietitian.",
+        "rationale": "Protein is adjusted with the dietitian. A total ban is not the automatic plan."
+      },
+      {
+        "id": "e",
+        "text": "There is no new vomiting of blood.",
+        "rationale": "Absence of variceal bleeding is a reassuring safety finding, though it is not caused by lactulose alone."
+      }
+    ],
+    "correct": [
+      "a",
+      "b"
+    ],
+    "rationale": "Lactulose helps hepatic encephalopathy by producing a few soft stools and improving thinking. Constant diarrhea causes dehydration. Watch for bleeding, low sodium intake if there is ascites, and no alcohol."
+  },
+  {
+    "id": "phys-13",
+    "type": "sata",
+    "category": "physiological",
+    "subcategory": "physiological-adaptation",
+    "difficulty": 4,
+    "tags": [
+      "pancreatitis"
+    ],
+    "stem": "A client with acute pancreatitis has severe epigastric pain going to the back. Which actions should the nurse expect? Select all that apply.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Keep the client nothing by mouth at first and give intravenous fluids.",
+        "rationale": "Resting the gut and replacing fluid are early care."
+      },
+      {
+        "id": "b",
+        "text": "Give opioids as ordered for pain.",
+        "rationale": "Pain is treated. Morphine is acceptable when ordered. The old preference for meperidine is outdated."
+      },
+      {
+        "id": "c",
+        "text": "Watch calcium and glucose.",
+        "rationale": "Calcium can fall and glucose can rise in severe pancreatitis."
+      },
+      {
+        "id": "d",
+        "text": "Offer a high-fat meal to stimulate the pancreas.",
+        "rationale": "Fat and oral intake early increase pancreatic stimulation."
+      },
+      {
+        "id": "e",
+        "text": "Help the client sit and lean forward if that eases pain.",
+        "rationale": "Leaning forward or a side-lying curled position often reduces pancreatic pain."
+      }
+    ],
+    "correct": [
+      "a",
+      "b",
+      "c",
+      "e"
+    ],
+    "rationale": "Acute pancreatitis care includes gut rest at first, fluids, pain control, and watching calcium, glucose, and breathing. Do not feed a high-fat meal during the acute phase. Gray-blue flanks or a bruised umbilicus are late bleeding signs."
+  },
+  {
+    "id": "phys-14",
+    "type": "matrix-mc",
+    "category": "physiological",
+    "subcategory": "physiological-adaptation",
+    "difficulty": 3,
+    "tags": [
+      "shock"
+    ],
+    "stem": "For each client, choose the shock type that fits best.",
+    "columns": [
+      {
+        "id": "hypo",
+        "text": "Hypovolemic"
+      },
+      {
+        "id": "card",
+        "text": "Cardiogenic"
+      },
+      {
+        "id": "ana",
+        "text": "Anaphylactic"
+      }
+    ],
+    "rows": [
+      {
+        "id": "bleed",
+        "text": "After a car crash, a client has a rigid abdomen, pulse 130, and blood pressure 80/50.",
+        "rationale": "Hidden bleeding causes low volume. Control bleeding and give fluids and blood as ordered."
+      },
+      {
+        "id": "pump",
+        "text": "After a large myocardial infarction, a client has crackles, low blood pressure, and cool clammy skin.",
+        "rationale": "The pump is failing. Large fluid boluses can worsen pulmonary edema."
+      },
+      {
+        "id": "bee",
+        "text": "Minutes after a bee sting, a client has hives, wheezing, and low blood pressure.",
+        "rationale": "This is anaphylaxis. Intramuscular epinephrine in the mid-outer thigh is the first drug."
+      }
+    ],
+    "correct": {
+      "bleed": "hypo",
+      "pump": "card",
+      "bee": "ana"
+    },
+    "rationale": "Hypovolemic shock loses volume. Cardiogenic shock is pump failure. Anaphylaxis is distributive and is treated with epinephrine first, plus airway support. Antihistamines are extra, not the first drug."
+  },
+  {
+    "id": "phys-15",
+    "type": "matrix-mr",
+    "category": "physiological",
+    "subcategory": "physiological-adaptation",
+    "difficulty": 4,
+    "tags": [
+      "priority"
+    ],
+    "stem": "For each client, select every body system that is in immediate trouble. More than one system may apply.",
+    "columns": [
+      {
+        "id": "air",
+        "text": "Airway or breathing"
+      },
+      {
+        "id": "circ",
+        "text": "Circulation"
+      },
+      {
+        "id": "neuro",
+        "text": "Brain and nerves"
+      }
+    ],
+    "rows": [
+      {
+        "id": "pe",
+        "text": "Sudden dyspnea, oxygen saturation 86 percent, and pulse 130 after a swollen calf.",
+        "rationale": "Low oxygen is a breathing problem, and the fast pulse with a possible clot is a circulation problem. Both are immediate."
+      },
+      {
+        "id": "stroke",
+        "text": "Sudden inability to speak and a weak right arm, with stable blood pressure and clear lungs.",
+        "rationale": "The new speech and arm findings are a brain emergency. Breathing and blood pressure are stable in this stem, so those systems are not the ones in trouble right now."
+      },
+      {
+        "id": "bleed",
+        "text": "After surgery, the dressing is soaked and the blood pressure is 78/46, but the client is awake and speaking in full sentences.",
+        "rationale": "Soaked dressing and shock are circulation. The client is awake and speaking, so the brain and airway are not the failing systems in this snapshot."
+      }
+    ],
+    "correct": {
+      "pe": [
+        "air",
+        "circ"
+      ],
+      "stroke": [
+        "neuro"
+      ],
+      "bleed": [
+        "circ"
+      ]
+    },
+    "rationale": "A possible pulmonary embolus threatens both breathing and circulation. A sudden speech and arm change is a brain emergency. A soaked dressing with low blood pressure is bleeding until proven otherwise. Name every system that is failing, then treat airway and breathing while stopping the bleed or calling the stroke team."
+  },
+  {
+    "id": "phys-16",
+    "type": "bowtie",
+    "category": "physiological",
+    "subcategory": "physiological-adaptation",
+    "difficulty": 5,
+    "tags": [
+      "anaphylaxis"
+    ],
+    "stem": "A client receiving an intravenous antibiotic suddenly has hives, wheezing, and blood pressure 80/40. Complete the bowtie.",
+    "actions": [
+      {
+        "id": "a1",
+        "text": "Stop the antibiotic infusion.",
+        "rationale": "The trigger is stopped first so no more drug enters."
+      },
+      {
+        "id": "a2",
+        "text": "Give intramuscular epinephrine in the mid-outer thigh and support the airway.",
+        "rationale": "Epinephrine is the first drug for anaphylaxis. Oxygen and fluids follow. The client lies flat unless breathing is easier sitting."
+      },
+      {
+        "id": "a3",
+        "text": "Speed the antibiotic so the dose finishes.",
+        "rationale": "More of the trigger worsens anaphylaxis."
+      },
+      {
+        "id": "a4",
+        "text": "Give diphenhydramine and wait 30 minutes before epinephrine.",
+        "rationale": "An antihistamine is not the first drug and must not delay epinephrine."
+      },
+      {
+        "id": "a5",
+        "text": "Send the client to walk to the lobby.",
+        "rationale": "Walking can worsen shock. The client stays with the nurse."
+      }
+    ],
+    "conditions": [
+      {
+        "id": "c1",
+        "text": "Anaphylaxis",
+        "rationale": "Hives, wheeze, and shock right after a drug are anaphylaxis."
+      },
+      {
+        "id": "c2",
+        "text": "Mild dry skin",
+        "rationale": "Dry skin does not cause wheezing and shock."
+      },
+      {
+        "id": "c3",
+        "text": "Expected antibiotic flushing only",
+        "rationale": "Flushing without airway findings can be an infusion reaction. Wheezing and shock are anaphylaxis."
+      },
+      {
+        "id": "c4",
+        "text": "Hunger",
+        "rationale": "Hunger does not cause this picture."
+      }
+    ],
+    "parameters": [
+      {
+        "id": "p1",
+        "text": "Airway, wheeze, and oxygen saturation",
+        "rationale": "The airway can close. Breathing and saturation are watched continuously."
+      },
+      {
+        "id": "p2",
+        "text": "Blood pressure and the need for another epinephrine dose",
+        "rationale": "Pressure can fall again. Epinephrine may be repeated as ordered."
+      },
+      {
+        "id": "p3",
+        "text": "Favorite snack",
+        "rationale": "Food preference is not the acute parameter."
+      },
+      {
+        "id": "p4",
+        "text": "Hair length",
+        "rationale": "Hair length is irrelevant."
+      },
+      {
+        "id": "p5",
+        "text": "Room number preference",
+        "rationale": "Room preference is irrelevant."
+      }
+    ],
+    "correct": {
+      "actions": [
+        "a1",
+        "a2"
+      ],
+      "condition": "c1",
+      "parameters": [
+        "p1",
+        "p2"
+      ]
+    },
+    "rationale": "Stop the trigger, call for help, and give intramuscular epinephrine in the mid-outer thigh. Watch the airway and blood pressure. Antihistamines and steroids are extras. They do not replace epinephrine."
+  },
+  {
+    "id": "phys-17",
+    "type": "dropdown-cloze",
+    "category": "physiological",
+    "subcategory": "physiological-adaptation",
+    "difficulty": 3,
+    "tags": [
+      "seizure"
+    ],
+    "stem": "Complete the actions for a client who is having a generalized seizure.",
+    "parts": [
+      {
+        "kind": "text",
+        "text": "During a generalized seizure the nurse "
+      },
+      {
+        "kind": "blank",
+        "id": "b1",
+        "aria": "during",
+        "options": [
+          {
+            "id": "protect",
+            "text": "protects the head, does not restrain the body, and does not put anything in the mouth",
+            "rationale": "These steps prevent injury. Objects in the mouth break teeth and block the airway."
+          },
+          {
+            "id": "stick",
+            "text": "places a tongue blade between the teeth",
+            "rationale": "A tongue blade causes injury and is not used."
+          },
+          {
+            "id": "tie",
+            "text": "ties the limbs to the bed",
+            "rationale": "Restraint injures joints and does not stop the seizure."
+          }
+        ]
+      },
+      {
+        "kind": "text",
+        "text": ". A seizure that lasts longer than about 5 minutes, or repeats without recovery, is treated as "
+      },
+      {
+        "kind": "blank",
+        "id": "b2",
+        "aria": "emergency name",
+        "options": [
+          {
+            "id": "status",
+            "text": "status epilepticus and needs emergency medication such as a benzodiazepine",
+            "rationale": "Prolonged seizures are status epilepticus. Lorazepam or a similar drug is given as ordered while the airway is supported."
+          },
+          {
+            "id": "nap",
+            "text": "a normal nap",
+            "rationale": "A seizure is not sleep."
+          },
+          {
+            "id": "hunger",
+            "text": "a sign the client needs a large meal first",
+            "rationale": "Feeding during a seizure is unsafe."
+          }
+        ]
+      },
+      {
+        "kind": "text",
+        "text": "."
+      }
+    ],
+    "correct": {
+      "b1": "protect",
+      "b2": "status"
+    },
+    "rationale": "Protect, time, and do not restrain or insert objects. Afterward, place the client on the side if it is safe. A seizure lasting more than about 5 minutes, or repeated seizures without recovery, is status epilepticus."
+  },
+  {
+    "id": "phys-18",
+    "type": "drag-cloze",
+    "category": "physiological",
+    "subcategory": "physiological-adaptation",
+    "difficulty": 4,
+    "tags": [
+      "dka"
+    ],
+    "stem": "Complete the comparison of two high-glucose emergencies.",
+    "sentence": [
+      {
+        "kind": "text",
+        "text": "Diabetic ketoacidosis usually includes acidosis and "
+      },
+      {
+        "kind": "blank",
+        "id": "b1",
+        "aria": "dka clue"
+      },
+      {
+        "kind": "text",
+        "text": ", while hyperosmolar hyperglycemic state usually has very high glucose, profound dehydration, and "
+      },
+      {
+        "kind": "blank",
+        "id": "b2",
+        "aria": "hhs clue"
+      },
+      {
+        "kind": "text",
+        "text": "."
+      }
+    ],
+    "options": [
+      {
+        "id": "o1",
+        "text": "ketones in the urine",
+        "rationale": "Ketones and a low pH separate ketoacidosis from the hyperosmolar state."
+      },
+      {
+        "id": "o2",
+        "text": "little or no ketoacidosis",
+        "rationale": "The hyperosmolar state has extreme glucose and dehydration without significant ketoacidosis."
+      },
+      {
+        "id": "o3",
+        "text": "a glucose of 40 mg/dL",
+        "rationale": "A glucose of 40 is hypoglycemia, not either high-glucose emergency."
+      },
+      {
+        "id": "o4",
+        "text": "a need to restrict all fluids",
+        "rationale": "Both emergencies need careful fluid replacement, not fluid restriction."
+      },
+      {
+        "id": "o5",
+        "text": "a plan to give insulin by mouth",
+        "rationale": "Insulin is not an oral drug."
+      }
+    ],
+    "correct": {
+      "b1": "o1",
+      "b2": "o2"
+    },
+    "rationale": "Ketoacidosis has ketones, acidosis, and often Kussmaul breathing. The hyperosmolar state is more often an older adult with type 2 diabetes, extremely high glucose, and dehydration without major ketones. Both need fluids and insulin, with potassium watched."
+  },
+  {
+    "id": "phys-19",
+    "type": "highlight-text",
+    "category": "physiological",
+    "subcategory": "physiological-adaptation",
+    "difficulty": 3,
+    "tags": [
+      "heart-failure"
+    ],
+    "stem": "Select the home findings a client with heart failure should report.",
+    "segments": [
+      {
+        "id": "s1",
+        "text": "Weight up 3 pounds since yesterday morning",
+        "selectable": true,
+        "rationale": "A gain of about 2 to 3 pounds in a day suggests fluid retention."
+      },
+      {
+        "id": "s2",
+        "text": ". New shortness of breath while resting. ",
+        "selectable": true,
+        "rationale": "New rest dyspnea can be worsening failure or pulmonary edema."
+      },
+      {
+        "id": "s3",
+        "text": "The client walked to the mailbox yesterday without symptoms, as usual.",
+        "selectable": true,
+        "rationale": "Usual symptom-free activity is the baseline, not a warning."
+      },
+      {
+        "id": "s4",
+        "text": " Waking at night gasping and needing extra pillows.",
+        "selectable": true,
+        "rationale": "Sudden nighttime dyspnea and needing more pillows are signs of worsening left-sided failure."
+      }
+    ],
+    "correct": [
+      "s1",
+      "s2",
+      "s4"
+    ],
+    "rationale": "Report a rapid weight gain, new rest dyspnea, and nighttime gasping. Usual activity without symptoms is reassuring. Weigh at the same time each morning."
+  },
+  {
+    "id": "phys-20",
+    "type": "highlight-table",
+    "category": "physiological",
+    "subcategory": "physiological-adaptation",
+    "difficulty": 4,
+    "tags": [
+      "shock"
+    ],
+    "stem": "Select the vital signs that show the client is getting worse, not better, after fluids for suspected sepsis.",
+    "columns": [
+      "Time",
+      "Blood pressure",
+      "Pulse",
+      "Urine"
+    ],
+    "rows": [
+      {
+        "cells": [
+          {
+            "text": "Now",
+            "selectable": false
+          },
+          {
+            "id": "bp",
+            "text": "78/44",
+            "selectable": true,
+            "rationale": "Pressure this low means shock is continuing."
+          },
+          {
+            "id": "hr",
+            "text": "138",
+            "selectable": true,
+            "rationale": "A rising or very fast pulse with low pressure is worsening perfusion."
+          },
+          {
+            "id": "uo",
+            "text": "10 mL in the past hour",
+            "selectable": true,
+            "rationale": "Urine output under about 30 mL per hour in an adult suggests poor kidney perfusion."
+          }
+        ]
+      },
+      {
+        "cells": [
+          {
+            "text": "One hour ago",
+            "selectable": false
+          },
+          {
+            "id": "bp2",
+            "text": "108/68",
+            "selectable": true,
+            "rationale": "This earlier pressure was closer to acceptable and is the comparison, not the worsening value."
+          },
+          {
+            "id": "hr2",
+            "text": "96",
+            "selectable": true,
+            "rationale": "A pulse of 96 was less alarming than 138."
+          },
+          {
+            "id": "uo2",
+            "text": "40 mL in that hour",
+            "selectable": true,
+            "rationale": "About 40 mL in an hour is nearer an acceptable adult output."
+          }
+        ]
+      }
+    ],
+    "correct": [
+      "bp",
+      "hr",
+      "uo"
+    ],
+    "rationale": "Falling pressure, a faster pulse, and falling urine output mean the client is worse. The earlier set was closer to stable. Call for more help and reassess fluids, oxygen, and antibiotics."
+  },
+  {
+    "id": "phys-21",
+    "type": "ordered-response",
+    "category": "physiological",
+    "subcategory": "physiological-adaptation",
+    "difficulty": 3,
+    "tags": [
+      "airway"
+    ],
+    "stem": "A client with a tracheostomy needs suctioning for visible secretions and a falling saturation. Place the steps in order.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Give extra oxygen as ordered before suctioning.",
+        "rationale": "Preoxygenation lowers the chance of a dangerous drop in oxygen during suctioning."
+      },
+      {
+        "id": "b",
+        "text": "Insert the catheter without suction, using sterile technique.",
+        "rationale": "Suction on the way in damages the airway and pulls out oxygen."
+      },
+      {
+        "id": "c",
+        "text": "Apply suction only while withdrawing the catheter, for no more than about 10 to 15 seconds.",
+        "rationale": "Short suction passes limit hypoxia. The catheter is rotated as it comes out."
+      },
+      {
+        "id": "d",
+        "text": "Let the client rest and recover oxygen between passes, and stop if the heart rate drops sharply.",
+        "rationale": "Rest between passes. A falling heart rate or saturation means stop and oxygenate."
+      }
+    ],
+    "correct": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "rationale": "Oxygenate, insert without suction, suction briefly on the way out, and let the client recover. Use sterile technique for an open tracheostomy suction. Do not suction for long stretches."
+  }
+]

@@ -1,0 +1,780 @@
+(function (root) {
+  "use strict";
+  const Harbor = (root.Harbor = root.Harbor || {});
+  const h = Harbor.h;
+
+  function makeTable(columns, rows) {
+    const table = h("table");
+    const head = h("thead");
+    head.appendChild(h("tr", {}, columns.map(function (column) {
+      return h("th", { scope: "col", text: String(column) });
+    })));
+    table.appendChild(head);
+    const body = h("tbody");
+    rows.forEach(function (row) {
+      body.appendChild(h("tr", {}, row.map(function (cell) {
+        return h("td", { text: String(cell) });
+      })));
+    });
+    table.appendChild(body);
+    return table;
+  }
+
+  function wrapTable(table) {
+    return h("div", { class: "table-scroll" }, [
+      h("p", { class: "scroll-hint", text: "Swipe sideways if a column is off the screen." }),
+      table
+    ]);
+  }
+
+  function mountExhibit(parent, exhibit) {
+    if (!exhibit) return;
+    const box = h("aside", { class: "exhibit" }, [
+      h("h3", { text: exhibit.title || "Client data" })
+    ]);
+    if (exhibit.body) box.appendChild(h("div", { class: "pre", text: exhibit.body }));
+    if (exhibit.columns && exhibit.rows) box.appendChild(wrapTable(makeTable(exhibit.columns, exhibit.rows)));
+    parent.appendChild(box);
+  }
+
+  function materializeTabs(caseObj, itemIndex) {
+    const map = new Map();
+    const order = [];
+    function upsert(tab) {
+      if (!map.has(tab.id)) order.push(tab.id);
+      map.set(tab.id, tab);
+    }
+    (caseObj.tabs || []).forEach(upsert);
+    for (let i = 0; i <= itemIndex; i += 1) {
+      const update = caseObj.items[i] && caseObj.items[i].update;
+      if (update && update.tabs) update.tabs.forEach(upsert);
+    }
+    return order.map(function (id) { return map.get(id); });
+  }
+
+  function mountCaseChrome(parent, caseObj, itemIndex) {
+    const item = caseObj.items[itemIndex];
+    const step = Harbor.stepInfo(item.step);
+    const chrome = h("section", { class: "case-shell" });
+    chrome.appendChild(h("p", { class: "kicker", text: "Unfolding case · item " + (itemIndex + 1) + " of " + caseObj.items.length }));
+    chrome.appendChild(h("p", { class: "case-title", text: caseObj.title }));
+    if (step) {
+      chrome.appendChild(h("p", { class: "step-line", text: step.name + " — " + step.help }));
+    }
+    if (item.update && item.update.note) {
+      chrome.appendChild(h("p", { class: "update-note", text: "Update · " + item.update.note }));
+    }
+    const tabs = materializeTabs(caseObj, itemIndex);
+    const tabList = h("div", { class: "case-tabs", role: "tablist", "aria-label": "Client record" });
+    const panels = [];
+    const buttons = [];
+    tabs.forEach(function (tab, index) {
+      const button = h("button", {
+        type: "button",
+        class: "tab",
+        role: "tab",
+        id: caseObj.id + "-tab-" + tab.id,
+        "aria-selected": index === 0 ? "true" : "false",
+        "aria-controls": caseObj.id + "-panel-" + tab.id,
+        tabindex: index === 0 ? "0" : "-1",
+        text: tab.title
+      });
+      const panel = h("div", {
+        class: "tab-panel",
+        role: "tabpanel",
+        id: caseObj.id + "-panel-" + tab.id,
+        "aria-labelledby": caseObj.id + "-tab-" + tab.id,
+        hidden: index === 0 ? null : true
+      });
+      if (tab.body) panel.appendChild(h("div", { class: "pre", text: tab.body }));
+      if (tab.columns && tab.rows) panel.appendChild(wrapTable(makeTable(tab.columns, tab.rows)));
+      button.addEventListener("click", function () { activate(index); });
+      button.addEventListener("keydown", function (event) {
+        if (event.key !== "ArrowRight" && event.key !== "ArrowLeft") return;
+        event.preventDefault();
+        const next = event.key === "ArrowRight"
+          ? (index + 1) % tabs.length
+          : (index - 1 + tabs.length) % tabs.length;
+        activate(next);
+        buttons[next].focus();
+      });
+      buttons.push(button);
+      panels.push(panel);
+      tabList.appendChild(button);
+    });
+    function activate(next) {
+      buttons.forEach(function (button, index) {
+        const on = index === next;
+        button.setAttribute("aria-selected", on ? "true" : "false");
+        button.tabIndex = on ? 0 : -1;
+        if (on) panels[index].hidden = false;
+        else panels[index].hidden = true;
+      });
+    }
+    chrome.appendChild(tabList);
+    panels.forEach(function (panel) { chrome.appendChild(panel); });
+    parent.appendChild(chrome);
+  }
+
+  function lockRoot(box) {
+    box.classList.add("is-locked");
+    box.querySelectorAll("input, select, button, textarea").forEach(function (el) {
+      el.disabled = true;
+    });
+    box.querySelectorAll("[draggable]").forEach(function (el) {
+      el.setAttribute("draggable", "false");
+    });
+  }
+
+  function tagFor(isCorrect, isChosen) {
+    if (isCorrect && isChosen) return { text: "Correct", cls: "tag-correct" };
+    if (isCorrect) return { text: "Missed", cls: "tag-missed" };
+    if (isChosen) return { text: "Not correct, and you selected it", cls: "tag-wrong" };
+    return { text: "Not correct", cls: "tag-neutral" };
+  }
+
+  function explainChoices(box, heading, options, correctIds, chosenIds) {
+    const correct = new Set(correctIds || []);
+    const chosen = new Set(chosenIds || []);
+    box.appendChild(h("h3", { text: heading }));
+    const list = h("ul", { class: "review-list" });
+    options.forEach(function (opt) {
+      const tag = tagFor(correct.has(opt.id), chosen.has(opt.id));
+      list.appendChild(h("li", { class: "opt-review " + tag.cls }, [
+        h("p", { class: "opt-review-title" }, [
+          h("span", { class: "tag", text: tag.text }),
+          document.createTextNode(" " + opt.text)
+        ]),
+        h("p", { text: opt.rationale })
+      ]));
+    });
+    box.appendChild(list);
+  }
+
+  function optionById(options, id) {
+    return options.find(function (opt) { return opt.id === id; }) || null;
+  }
+
+  function mountMultipleChoice(box, item, draft, onDraft) {
+    const name = "mc-" + item.id;
+    const options = Harbor.shuffle(item.options);
+    options.forEach(function (opt) {
+      const input = h("input", { type: "radio", name: name, value: opt.id });
+      if (draft && draft.choice === opt.id) input.checked = true;
+      input.addEventListener("change", function () { if (onDraft) onDraft(); });
+      box.appendChild(h("label", { class: "opt" }, [
+        input,
+        h("span", { class: "opt-text", text: opt.text })
+      ]));
+    });
+    return {
+      getResponse: function () {
+        const chosen = box.querySelector("input:checked");
+        return { choice: chosen ? chosen.value : null };
+      },
+      explain: function (out, response) {
+        explainChoices(out, "Why each option", item.options, [item.correct], response.choice ? [response.choice] : []);
+      }
+    };
+  }
+
+  function mountSata(box, item, draft, onDraft) {
+    const chosen = new Set((draft && draft.choices) || []);
+    Harbor.shuffle(item.options).forEach(function (opt) {
+      const input = h("input", { type: "checkbox", value: opt.id });
+      if (chosen.has(opt.id)) input.checked = true;
+      input.addEventListener("change", function () { if (onDraft) onDraft(); });
+      box.appendChild(h("label", { class: "opt" }, [
+        input,
+        h("span", { class: "opt-text", text: opt.text })
+      ]));
+    });
+    return {
+      getResponse: function () {
+        return {
+          choices: Array.from(box.querySelectorAll("input:checked")).map(function (input) { return input.value; })
+        };
+      },
+      explain: function (out, response) {
+        explainChoices(out, "Why each option", item.options, item.correct, response.choices || []);
+      }
+    };
+  }
+
+  function mountMatrix(box, item, draft, onDraft, multiple) {
+    const rowsAnswer = (draft && draft.rows) || {};
+    const table = h("table", { class: "matrix" });
+    const head = h("thead");
+    head.appendChild(h("tr", {}, [h("th", { scope: "col", text: "Finding or action" })].concat(item.columns.map(function (column) {
+      return h("th", { scope: "col", text: column.text });
+    }))));
+    table.appendChild(head);
+    const body = h("tbody");
+    item.rows.forEach(function (row) {
+      const name = "mx-" + item.id + "-" + row.id;
+      const cells = [h("th", { scope: "row", text: row.text })];
+      item.columns.forEach(function (column) {
+        const input = h("input", {
+          type: multiple ? "checkbox" : "radio",
+          name: name,
+          value: column.id,
+          "aria-label": row.text + ", " + column.text
+        });
+        const preset = rowsAnswer[row.id];
+        if (multiple && Array.isArray(preset) && preset.indexOf(column.id) !== -1) input.checked = true;
+        if (!multiple && preset === column.id) input.checked = true;
+        input.addEventListener("change", function () { if (onDraft) onDraft(); });
+        cells.push(h("td", {}, [h("label", { class: "cell-hit" }, [input])]));
+      });
+      body.appendChild(h("tr", {}, cells));
+    });
+    table.appendChild(body);
+    box.appendChild(wrapTable(table));
+    return {
+      getResponse: function () {
+        const rows = {};
+        item.rows.forEach(function (row) {
+          const name = "mx-" + item.id + "-" + row.id;
+          if (multiple) {
+            rows[row.id] = Array.from(box.querySelectorAll('input[name="' + name + '"]:checked')).map(function (input) {
+              return input.value;
+            });
+          } else {
+            const chosen = box.querySelector('input[name="' + name + '"]:checked');
+            if (chosen) rows[row.id] = chosen.value;
+          }
+        });
+        return { rows: rows };
+      },
+      explain: function (out, response) {
+        out.appendChild(h("h3", { text: "Why each row" }));
+        const list = h("ul", { class: "review-list" });
+        item.rows.forEach(function (row) {
+          const yours = response.rows ? response.rows[row.id] : null;
+          const correct = item.correct[row.id];
+          let summary;
+          if (multiple) {
+            const yoursText = (yours || []).map(function (id) {
+              const column = optionById(item.columns, id);
+              return column ? column.text : id;
+            }).join(", ") || "none";
+            const correctText = (correct || []).map(function (id) {
+              const column = optionById(item.columns, id);
+              return column ? column.text : id;
+            }).join(", ");
+            const part = Harbor.scorePlusMinus(yours || [], correct || []);
+            summary = "You selected: " + yoursText + ". Correct: " + correctText + ". This row: " + part.earned + " of " + part.possible + " points.";
+          } else {
+            const yoursColumn = optionById(item.columns, yours);
+            const correctColumn = optionById(item.columns, correct);
+            summary = "You selected: " + (yoursColumn ? yoursColumn.text : "none") + ". Correct: " + (correctColumn ? correctColumn.text : "") + ".";
+          }
+          list.appendChild(h("li", { class: "opt-review" }, [
+            h("p", { class: "opt-review-title", text: row.text }),
+            h("p", { text: summary }),
+            h("p", { text: row.rationale })
+          ]));
+        });
+        out.appendChild(list);
+      }
+    };
+  }
+
+  function mountBowtie(box, item, draft, onDraft) {
+    const preset = draft || {};
+    const layout = h("div", { class: "bowtie" });
+
+    function group(title, hint, options, kind, max, selected) {
+      const field = h("fieldset", { class: "bowtie-col" });
+      field.appendChild(h("legend", { text: title }));
+      field.appendChild(h("p", { class: "hint", text: hint }));
+      const look = new Set(selected || []);
+      Harbor.shuffle(options).forEach(function (opt) {
+        const input = h("input", {
+          type: max === 1 ? "radio" : "checkbox",
+          name: "bow-" + item.id + "-" + kind,
+          value: opt.id
+        });
+        if (look.has(opt.id)) input.checked = true;
+        input.addEventListener("change", function () {
+          enforce();
+          if (onDraft) onDraft();
+        });
+        field.appendChild(h("label", { class: "opt" }, [
+          input,
+          h("span", { class: "opt-text", text: opt.text })
+        ]));
+      });
+      return field;
+    }
+
+    layout.appendChild(group("Actions to take", "Choose 2.", item.actions, "actions", 2, preset.actions));
+    layout.appendChild(group("Potential condition", "Choose 1.", item.conditions, "condition", 1, preset.condition ? [preset.condition] : []));
+    layout.appendChild(group("Parameters to monitor", "Choose 2.", item.parameters, "parameters", 2, preset.parameters));
+    box.appendChild(layout);
+
+    function enforce() {
+      ["actions", "parameters"].forEach(function (kind) {
+        const inputs = Array.from(box.querySelectorAll('input[name="bow-' + item.id + "-" + kind + '"]'));
+        const full = inputs.filter(function (input) { return input.checked; }).length >= 2;
+        inputs.forEach(function (input) {
+          if (!box.classList.contains("is-locked")) input.disabled = full && !input.checked;
+        });
+      });
+    }
+    enforce();
+
+    function readGroup(kind) {
+      return Array.from(box.querySelectorAll('input[name="bow-' + item.id + "-" + kind + '"]:checked')).map(function (input) {
+        return input.value;
+      });
+    }
+
+    return {
+      getResponse: function () {
+        const condition = readGroup("condition");
+        return {
+          actions: readGroup("actions"),
+          condition: condition[0] || null,
+          parameters: readGroup("parameters")
+        };
+      },
+      explain: function (out, response) {
+        explainChoices(out, "Actions to take", item.actions, item.correct.actions, response.actions || []);
+        explainChoices(out, "Potential condition", item.conditions, [item.correct.condition], response.condition ? [response.condition] : []);
+        explainChoices(out, "Parameters to monitor", item.parameters, item.correct.parameters, response.parameters || []);
+      }
+    };
+  }
+
+  function clozeParts(item) {
+    return item.parts || item.sentence || [];
+  }
+
+  function mountDropdown(box, item, draft, onDraft) {
+    const sentence = h("p", { class: "cloze" });
+    const preset = (draft && draft.blanks) || {};
+    clozeParts(item).forEach(function (part) {
+      if (part.kind === "text") {
+        sentence.appendChild(document.createTextNode(part.text));
+        return;
+      }
+      const select = h("select", {
+        "data-blank": part.id,
+        "aria-label": part.aria || "Choose a phrase"
+      });
+      select.appendChild(h("option", { value: "", text: "Choose" }));
+      Harbor.shuffle(part.options).forEach(function (opt) {
+        const option = h("option", { value: opt.id, text: opt.text });
+        if (preset[part.id] === opt.id) option.selected = true;
+        select.appendChild(option);
+      });
+      select.addEventListener("change", function () { if (onDraft) onDraft(); });
+      sentence.appendChild(select);
+    });
+    box.appendChild(sentence);
+    return {
+      getResponse: function () {
+        const blanks = {};
+        box.querySelectorAll("select[data-blank]").forEach(function (select) {
+          blanks[select.dataset.blank] = select.value || null;
+        });
+        return { blanks: blanks };
+      },
+      explain: function (out, response) {
+        clozeParts(item).forEach(function (part) {
+          if (part.kind !== "blank") return;
+          const chosen = response.blanks ? response.blanks[part.id] : null;
+          explainChoices(
+            out,
+            part.aria ? "Blank: " + part.aria : "Blank",
+            part.options,
+            [item.correct[part.id]],
+            chosen ? [chosen] : []
+          );
+        });
+      }
+    };
+  }
+
+  function mountDrag(box, item, draft, onDraft) {
+    const assignment = Object.assign({}, (draft && draft.blanks) || {});
+    let inHand = null;
+    const sentence = h("div", { class: "cloze drag-cloze" });
+    const bank = h("div", { class: "phrase-bank", role: "group", "aria-label": "Phrases" });
+    box.appendChild(sentence);
+    box.appendChild(h("p", { class: "hint", text: "Phrase bank" }));
+    box.appendChild(bank);
+
+    function render() {
+      Harbor.clear(sentence);
+      Harbor.clear(bank);
+      const used = new Set(Object.keys(assignment).map(function (key) { return assignment[key]; }).filter(Boolean));
+      clozeParts(item).forEach(function (part) {
+        if (part.kind === "text") {
+          sentence.appendChild(h("span", { class: "cloze-text", text: part.text }));
+          return;
+        }
+        const placedId = assignment[part.id];
+        const placed = placedId ? optionById(item.options, placedId) : null;
+        const blank = h("button", {
+          type: "button",
+          class: "blank" + (placed ? " is-filled" : "") + (inHand ? " is-target" : ""),
+          "data-blank": part.id,
+          "aria-label": (part.aria || "Blank") + (placed ? ", " + placed.text + ". Activate to remove." : ". Empty.")
+        }, [h("span", { text: placed ? placed.text : "Choose a phrase" })]);
+        blank.addEventListener("click", function () {
+          if (box.classList.contains("is-locked")) return;
+          if (inHand) {
+            Object.keys(assignment).forEach(function (key) {
+              if (assignment[key] === inHand) delete assignment[key];
+            });
+            assignment[part.id] = inHand;
+            inHand = null;
+          } else if (assignment[part.id]) {
+            delete assignment[part.id];
+          }
+          render();
+          if (onDraft) onDraft();
+        });
+        blank.addEventListener("dragover", function (event) { event.preventDefault(); });
+        blank.addEventListener("drop", function (event) {
+          event.preventDefault();
+          const id = event.dataTransfer.getData("text/plain") || inHand;
+          if (!id || box.classList.contains("is-locked")) return;
+          Object.keys(assignment).forEach(function (key) {
+            if (assignment[key] === id) delete assignment[key];
+          });
+          assignment[part.id] = id;
+          inHand = null;
+          render();
+          if (onDraft) onDraft();
+        });
+        sentence.appendChild(blank);
+      });
+      item.options.forEach(function (opt) {
+        if (used.has(opt.id)) return;
+        const phrase = h("button", {
+          type: "button",
+          class: "phrase" + (inHand === opt.id ? " is-held" : ""),
+          draggable: "true",
+          "aria-pressed": inHand === opt.id ? "true" : "false",
+          text: opt.text
+        });
+        phrase.addEventListener("click", function () {
+          if (box.classList.contains("is-locked")) return;
+          inHand = inHand === opt.id ? null : opt.id;
+          render();
+        });
+        phrase.addEventListener("dragstart", function (event) {
+          inHand = opt.id;
+          event.dataTransfer.setData("text/plain", opt.id);
+          event.dataTransfer.effectAllowed = "move";
+        });
+        bank.appendChild(phrase);
+      });
+    }
+    render();
+    return {
+      getResponse: function () {
+        return { blanks: Object.assign({}, assignment) };
+      },
+      explain: function (out, response) {
+        out.appendChild(h("h3", { text: "Your blanks" }));
+        const yours = h("ul", { class: "review-list" });
+        clozeParts(item).forEach(function (part) {
+          if (part.kind !== "blank") return;
+          const picked = optionById(item.options, response.blanks && response.blanks[part.id]);
+          const right = optionById(item.options, item.correct[part.id]);
+          const ok = picked && right && picked.id === right.id;
+          yours.appendChild(h("li", { class: ok ? "opt-review tag-correct" : "opt-review tag-wrong" }, [
+            h("p", { class: "opt-review-title", text: (part.aria || "Blank") + ": " + (picked ? picked.text : "empty") }),
+            h("p", { text: "Correct phrase: " + (right ? right.text : "") })
+          ]));
+        });
+        out.appendChild(yours);
+        const placedAt = {};
+        Object.keys(response.blanks || {}).forEach(function (blankId) {
+          if (response.blanks[blankId]) placedAt[response.blanks[blankId]] = blankId;
+        });
+        const correctBlank = {};
+        Object.keys(item.correct).forEach(function (blankId) {
+          correctBlank[item.correct[blankId]] = blankId;
+        });
+        out.appendChild(h("h3", { text: "Why each phrase" }));
+        const list = h("ul", { class: "review-list" });
+        item.options.forEach(function (opt) {
+          const rightBlank = correctBlank[opt.id] || null;
+          const usedBlank = placedAt[opt.id] || null;
+          let tag = "Not correct";
+          let cls = "tag-neutral";
+          if (rightBlank && usedBlank === rightBlank) { tag = "Correct"; cls = "tag-correct"; }
+          else if (rightBlank && usedBlank) { tag = "Right phrase, wrong blank"; cls = "tag-wrong"; }
+          else if (rightBlank) { tag = "Missed"; cls = "tag-missed"; }
+          else if (usedBlank) { tag = "Not correct, and you used it"; cls = "tag-wrong"; }
+          list.appendChild(h("li", { class: "opt-review " + cls }, [
+            h("p", { class: "opt-review-title" }, [
+              h("span", { class: "tag", text: tag }),
+              document.createTextNode(" " + opt.text)
+            ]),
+            h("p", { text: opt.rationale })
+          ]));
+        });
+        out.appendChild(list);
+      }
+    };
+  }
+
+  function mountHighlightText(box, item, draft, onDraft) {
+    const chosen = new Set((draft && draft.ids) || []);
+    const para = h("div", { class: "highlight-pass" });
+    item.segments.forEach(function (segment) {
+      if (!segment.selectable) {
+        para.appendChild(h("span", { text: segment.text }));
+        return;
+      }
+      const button = h("button", {
+        type: "button",
+        class: "hl",
+        "data-id": segment.id,
+        "aria-pressed": chosen.has(segment.id) ? "true" : "false",
+        text: segment.text
+      });
+      button.addEventListener("click", function () {
+        if (box.classList.contains("is-locked")) return;
+        const on = button.getAttribute("aria-pressed") === "true";
+        button.setAttribute("aria-pressed", on ? "false" : "true");
+        if (onDraft) onDraft();
+      });
+      para.appendChild(button);
+    });
+    box.appendChild(para);
+    return highlightReader(box, item, "Why each finding");
+  }
+
+  function mountHighlightTable(box, item, draft, onDraft) {
+    const chosen = new Set((draft && draft.ids) || []);
+    const table = h("table", { class: "hl-table" });
+    const head = h("thead");
+    head.appendChild(h("tr", {}, item.columns.map(function (column) {
+      return h("th", { scope: "col", text: column });
+    })));
+    table.appendChild(head);
+    const body = h("tbody");
+    item.rows.forEach(function (row) {
+      body.appendChild(h("tr", {}, row.cells.map(function (cell) {
+        if (!cell.selectable) return h("td", { text: cell.text });
+        const button = h("button", {
+          type: "button",
+          class: "hl",
+          "data-id": cell.id,
+          "aria-pressed": chosen.has(cell.id) ? "true" : "false",
+          text: cell.text
+        });
+        button.addEventListener("click", function () {
+          if (box.classList.contains("is-locked")) return;
+          const on = button.getAttribute("aria-pressed") === "true";
+          button.setAttribute("aria-pressed", on ? "false" : "true");
+          if (onDraft) onDraft();
+        });
+        return h("td", {}, [button]);
+      })));
+    });
+    table.appendChild(body);
+    box.appendChild(wrapTable(table));
+    const cells = [];
+    item.rows.forEach(function (row) {
+      row.cells.forEach(function (cell) {
+        if (cell.selectable) cells.push(cell);
+      });
+    });
+    return highlightReader(box, { options: cells.map(function (cell) {
+      return { id: cell.id, text: cell.text, rationale: cell.rationale };
+    }), correct: item.correct }, "Why each value");
+  }
+
+  function highlightReader(box, shaped, heading) {
+    return {
+      getResponse: function () {
+        return {
+          ids: Array.from(box.querySelectorAll('[aria-pressed="true"]')).map(function (button) {
+            return button.dataset.id;
+          })
+        };
+      },
+      explain: function (out, response) {
+        explainChoices(out, heading, shaped.options || shaped.segments.filter(function (segment) {
+          return segment.selectable;
+        }).map(function (segment) {
+          return { id: segment.id, text: segment.text, rationale: segment.rationale };
+        }), shaped.correct, response.ids || []);
+      }
+    };
+  }
+
+  function mountOrdered(box, item, draft, onDraft) {
+    let order;
+    if (draft && Array.isArray(draft.order) && draft.order.length === item.options.length) {
+      order = draft.order.slice();
+    } else {
+      order = Harbor.shuffle(item.options.map(function (opt) { return opt.id; }));
+      if (order.every(function (id, index) { return id === item.correct[index]; })) {
+        const tmp = order[0];
+        order[0] = order[1];
+        order[1] = tmp;
+      }
+    }
+    const list = h("ol", { class: "steps" });
+    const live = h("p", { class: "sr-only", "aria-live": "polite" });
+    box.appendChild(live);
+    box.appendChild(list);
+    let dragId = null;
+
+    function move(id, direction) {
+      const index = order.indexOf(id);
+      const next = index + direction;
+      if (index < 0 || next < 0 || next >= order.length) return;
+      const tmp = order[index];
+      order[index] = order[next];
+      order[next] = tmp;
+      render(id);
+      live.textContent = "Moved to position " + (next + 1) + ".";
+      if (onDraft) onDraft();
+    }
+
+    function render(focusId) {
+      Harbor.clear(list);
+      order.forEach(function (id, index) {
+        const opt = optionById(item.options, id);
+        const itemEl = h("li", { class: "step", draggable: "true", tabindex: "0" });
+        itemEl.appendChild(h("span", { class: "step-num", text: String(index + 1) }));
+        itemEl.appendChild(h("span", { class: "step-text", text: opt ? opt.text : id }));
+        const up = h("button", { type: "button", class: "btn btn-small", text: "Up" });
+        const down = h("button", { type: "button", class: "btn btn-small", text: "Down" });
+        if (index === 0) up.disabled = true;
+        if (index === order.length - 1) down.disabled = true;
+        up.addEventListener("click", function () { move(id, -1); });
+        down.addEventListener("click", function () { move(id, 1); });
+        itemEl.appendChild(h("span", { class: "step-moves" }, [up, down]));
+        itemEl.addEventListener("keydown", function (event) {
+          if (!event.altKey) return;
+          if (event.key === "ArrowUp") { event.preventDefault(); move(id, -1); }
+          if (event.key === "ArrowDown") { event.preventDefault(); move(id, 1); }
+        });
+        itemEl.addEventListener("dragstart", function (event) {
+          dragId = id;
+          event.dataTransfer.setData("text/plain", id);
+          event.dataTransfer.effectAllowed = "move";
+        });
+        itemEl.addEventListener("dragover", function (event) { event.preventDefault(); });
+        itemEl.addEventListener("drop", function (event) {
+          event.preventDefault();
+          const source = event.dataTransfer.getData("text/plain") || dragId;
+          if (!source || source === id || box.classList.contains("is-locked")) return;
+          const from = order.indexOf(source);
+          const to = order.indexOf(id);
+          if (from < 0 || to < 0) return;
+          order.splice(from, 1);
+          order.splice(to, 0, source);
+          dragId = null;
+          render(source);
+          if (onDraft) onDraft();
+        });
+        list.appendChild(itemEl);
+      });
+      if (focusId) {
+        const index = order.indexOf(focusId);
+        const focus = list.children[index];
+        if (focus) focus.focus();
+      }
+    }
+    render(null);
+    return {
+      getResponse: function () { return { order: order.slice() }; },
+      explain: function (out, response) {
+        out.appendChild(h("h3", { text: "Your order" }));
+        const yours = h("ol", { class: "review-order" });
+        (response.order || []).forEach(function (id, index) {
+          const opt = optionById(item.options, id);
+          const ok = item.correct[index] === id;
+          yours.appendChild(h("li", { class: ok ? "tag-correct" : "tag-wrong", text: (opt ? opt.text : id) + (ok ? " — correct position" : " — different position") }));
+        });
+        out.appendChild(yours);
+        out.appendChild(h("h3", { text: "Correct order" }));
+        const right = h("ol", { class: "review-order" });
+        item.correct.forEach(function (id) {
+          const opt = optionById(item.options, id);
+          right.appendChild(h("li", {}, [
+            h("p", { class: "opt-review-title", text: opt ? opt.text : id }),
+            h("p", { text: opt ? opt.rationale : "" })
+          ]));
+        });
+        out.appendChild(right);
+      }
+    };
+  }
+
+  const MOUNTERS = {
+    "multiple-choice": mountMultipleChoice,
+    sata: mountSata,
+    "matrix-mc": function (box, item, draft, onDraft) { return mountMatrix(box, item, draft, onDraft, false); },
+    "matrix-mr": function (box, item, draft, onDraft) { return mountMatrix(box, item, draft, onDraft, true); },
+    bowtie: mountBowtie,
+    "dropdown-cloze": mountDropdown,
+    "drag-cloze": mountDrag,
+    "highlight-text": mountHighlightText,
+    "highlight-table": mountHighlightTable,
+    "ordered-response": mountOrdered
+  };
+
+  function openItem(options) {
+    const mount = options.mount;
+    const item = options.item;
+    Harbor.clear(mount);
+    mount.dataset.itemType = item.type;
+    mount.dataset.itemId = item.id;
+    if (options.caseObj) mountCaseChrome(mount, options.caseObj, options.caseIndex);
+    if (item.lead) mount.appendChild(h("p", { class: "lead", text: item.lead }));
+    mountExhibit(mount, item.exhibit);
+    mount.appendChild(h("h2", { class: "stem", text: item.stem }));
+    const info = Harbor.typeInfo(item.type);
+    if (info) mount.appendChild(h("p", { class: "how", text: info.how }));
+    const interaction = h("div", { class: "interaction type-" + item.type });
+    mount.appendChild(interaction);
+    const mounter = MOUNTERS[item.type];
+    if (!mounter) {
+      interaction.appendChild(h("p", { text: "This item type cannot be shown." }));
+      return {
+        getResponse: function () { return {}; },
+        showFeedback: function () {},
+        lock: function () {}
+      };
+    }
+    let api = null;
+    const behavior = mounter(interaction, item, options.draft || null, function () {
+      if (options.onDraft && api) options.onDraft(api.getResponse());
+    });
+    let shown = false;
+    api = {
+      getResponse: function () { return behavior.getResponse(); },
+      lock: function () { lockRoot(interaction); },
+      showFeedback: function (scored) {
+        if (shown) return;
+        shown = true;
+        lockRoot(interaction);
+        const response = behavior.getResponse();
+        const box = h("section", { class: "feedback", tabindex: "-1" });
+        box.appendChild(h("p", { class: "scoreline", text: "Score: " + scored.earned + " of " + scored.possible + " points" }));
+        if (scored.rule) box.appendChild(h("p", { class: "rule", text: scored.rule }));
+        box.appendChild(h("h3", { text: "Rationale" }));
+        box.appendChild(h("p", { class: "overall", text: item.rationale }));
+        behavior.explain(box, response);
+        mount.appendChild(box);
+        if (options.focusFeedback !== false) box.focus();
+      }
+    };
+    return api;
+  }
+
+  Harbor.openItem = openItem;
+})(typeof window !== "undefined" ? window : globalThis);

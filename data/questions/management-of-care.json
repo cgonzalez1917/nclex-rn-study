@@ -1,0 +1,1167 @@
+[
+  {
+    "id": "moc-01",
+    "type": "multiple-choice",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 2,
+    "tags": [
+      "delegation"
+    ],
+    "stem": "A nurse is assigning tasks for a medical unit. Which client is the best assignment for an unlicensed assistive person?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A client admitted 45 minutes ago with chest pressure who needs an admission assessment.",
+        "rationale": "An admission assessment is a nursing judgment and stays with the RN."
+      },
+      {
+        "id": "b",
+        "text": "A stable client with heart failure who walked in the hall yesterday and now needs help to the bathroom and a linen change.",
+        "rationale": "Hygiene and walking a stable client who has already ambulated are routine tasks an assistive person can do."
+      },
+      {
+        "id": "c",
+        "text": "A client who is going home today and needs the first teaching about a new warfarin prescription.",
+        "rationale": "Initial teaching is an RN responsibility. An assistive person does not teach medications."
+      },
+      {
+        "id": "d",
+        "text": "A client with a new open sacral wound who needs the first dressing assessment.",
+        "rationale": "The first look at a new wound is an assessment, not a routine hygiene task."
+      }
+    ],
+    "correct": "b",
+    "rationale": "Delegate stable, routine care. Keep new assessments, unstable clients, and first-time teaching with the RN."
+  },
+  {
+    "id": "moc-02",
+    "type": "multiple-choice",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 4,
+    "tags": [
+      "priority"
+    ],
+    "stem": "After receiving report, which client does the nurse see first?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A client with asthma whose spouse is upset about the breakfast tray.",
+        "rationale": "A family concern matters, but it is not an immediate threat to breathing."
+      },
+      {
+        "id": "b",
+        "text": "A client 2 hours after a thyroidectomy who is making a high-pitched sound with each breath.",
+        "rationale": "A high-pitched sound after neck surgery can mean airway swelling. Airway comes before comfort or paperwork."
+      },
+      {
+        "id": "c",
+        "text": "A client with chronic knee pain who rates the pain 4 out of 10 and is due for a scheduled oral analgesic.",
+        "rationale": "Expected moderate pain on a schedule is important, but it is not the first threat."
+      },
+      {
+        "id": "d",
+        "text": "A client who is dressed and waiting for discharge papers after an uncomplicated overnight stay.",
+        "rationale": "Discharge paperwork can wait while the nurse checks a threatened airway."
+      }
+    ],
+    "correct": "b",
+    "rationale": "See the client with a possible airway obstruction first. Stridor after thyroid surgery is an emergency until proven otherwise."
+  },
+  {
+    "id": "moc-03",
+    "type": "multiple-choice",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 3,
+    "tags": [
+      "consent"
+    ],
+    "stem": "A client is asked to sign a consent for a knee replacement. The client says, 'I still do not know which knee they are operating on.' What should the nurse do?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Explain the surgical risks in detail and then witness the signature.",
+        "rationale": "The surgeon, not the nurse, is responsible for explaining the procedure, risks, benefits, and alternatives."
+      },
+      {
+        "id": "b",
+        "text": "Ask the client to sign now so the operating room is not delayed, and tell the surgeon later.",
+        "rationale": "A signature from a client who does not understand the procedure is not informed consent."
+      },
+      {
+        "id": "c",
+        "text": "Hold the form and tell the surgeon that the client cannot describe the planned procedure.",
+        "rationale": "The nurse witnesses that the client is signing voluntarily and still has questions. Those questions go back to the surgeon before the form is signed."
+      },
+      {
+        "id": "d",
+        "text": "Have a family member sign because the client seems anxious.",
+        "rationale": "Anxiety alone does not remove the client's right to decide. A family member does not sign for a client who can decide."
+      }
+    ],
+    "correct": "c",
+    "rationale": "The nurse does not provide the main explanation of surgical risk. If the client cannot say what is planned, the nurse pauses the signature and calls the surgeon."
+  },
+  {
+    "id": "moc-04",
+    "type": "multiple-choice",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 3,
+    "tags": [
+      "ethics"
+    ],
+    "stem": "A capacitated client with a living will that requests full treatment now refuses a blood transfusion after hearing the risks of refusing. The adult child says, 'Give the blood anyway.' What should the nurse do?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Follow the child's request because a living will outweighs a spoken refusal.",
+        "rationale": "A capacitated client's current decision guides care. A living will is used when the client cannot decide."
+      },
+      {
+        "id": "b",
+        "text": "Support the client's refusal, tell the provider, and document the discussion.",
+        "rationale": "A client who can decide may refuse treatment, even if the family disagrees. The nurse documents and notifies the provider."
+      },
+      {
+        "id": "c",
+        "text": "Ask the child to sign consent so the transfusion can start.",
+        "rationale": "A family member does not override a capacitated client's refusal."
+      },
+      {
+        "id": "d",
+        "text": "Tell the client that refusing blood is not allowed in the hospital.",
+        "rationale": "A capacitated client may refuse treatment. The nurse does not coerce the client."
+      }
+    ],
+    "correct": "b",
+    "rationale": "Autonomy means a capacitated client decides. The current informed refusal is followed, the provider is notified, and the conversation is documented."
+  },
+  {
+    "id": "moc-05",
+    "type": "multiple-choice",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 2,
+    "tags": [
+      "documentation"
+    ],
+    "stem": "A client falls in the bathroom. After the client is assessed and the provider is notified, which documentation is appropriate?",
+    "options": [
+      {
+        "id": "a",
+        "text": "In the clinical note, record the facts of the fall, the assessment, and what was done, and complete a separate incident report per policy.",
+        "rationale": "The record needs the clinical facts. The incident report is a quality tool and is completed in addition to the note."
+      },
+      {
+        "id": "b",
+        "text": "Write 'incident report filed' in the clinical note and leave out the fall so the report is the only record.",
+        "rationale": "The clinical note must describe the fall and the care. It should not say that an incident report was filed, and the fall cannot be omitted."
+      },
+      {
+        "id": "c",
+        "text": "Do not mention the fall if the client was not injured.",
+        "rationale": "A fall is documented even when no injury is obvious, because delayed injury is possible and the event must be known."
+      },
+      {
+        "id": "d",
+        "text": "Ask the assistive person to complete both the clinical note and the provider notification.",
+        "rationale": "Nursing assessment and provider notification stay with the nurse. An assistive person can report what they saw to the nurse."
+      }
+    ],
+    "correct": "a",
+    "rationale": "Assess the client first, notify the provider, document the facts in the record, and file the incident report through the facility system. Do not hide the fall."
+  },
+  {
+    "id": "moc-06",
+    "type": "multiple-choice",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 5,
+    "tags": [
+      "triage"
+    ],
+    "stem": "A clinic nurse is helping after a bus crash brings several walking and stretcher clients into the parking area. Which client is the priority for immediate treatment?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A client who is walking, crying, and has a small forehead laceration that stopped bleeding.",
+        "rationale": "This client is moving and talking, with bleeding that has stopped. Those findings fit a lower, delayed priority."
+      },
+      {
+        "id": "b",
+        "text": "A client who is unresponsive, not breathing after a jaw thrust and repositioning, and has no pulse.",
+        "rationale": "In a mass-casualty scene, a client with no breathing and no pulse after an airway opening is expectant when many others can be saved. This is a hard triage choice, not ordinary one-client CPR."
+      },
+      {
+        "id": "c",
+        "text": "A client with breathing at 32 breaths per minute, a weak radial pulse, and confusion after the airway is opened.",
+        "rationale": "Rapid breathing, poor perfusion, and confusion after the airway is opened mark a client who needs immediate care."
+      },
+      {
+        "id": "d",
+        "text": "A client with a closed forearm deformity who is talking and whose bleeding is controlled with a dressing.",
+        "rationale": "A stable fracture with controlled bleeding can wait behind clients who cannot oxygenate or perfuse."
+      }
+    ],
+    "correct": "c",
+    "rationale": "Disaster triage puts limited help toward clients who have a chance of survival and unstable breathing or circulation. The confused, tachypneic client is immediate. The walking wounded and the controlled fracture can wait. A pulseless client who does not breathe after the airway is opened is expectant in this multi-victim setting."
+  },
+  {
+    "id": "moc-07",
+    "type": "sata",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 3,
+    "tags": [
+      "delegation"
+    ],
+    "stem": "An RN is planning care with an LPN and an unlicensed assistive person. Which tasks should the RN keep rather than delegate? Select all that apply.",
+    "options": [
+      {
+        "id": "a",
+        "text": "The first assessment of a client who just arrived with shortness of breath.",
+        "rationale": "Initial assessment of an unstable symptom is an RN role."
+      },
+      {
+        "id": "b",
+        "text": "Recording intake and output for a stable client who is drinking and using the urinal.",
+        "rationale": "Collecting intake and output on a stable client can be delegated. The RN still interprets the totals."
+      },
+      {
+        "id": "c",
+        "text": "Teaching a client how to use a new insulin pen for the first time.",
+        "rationale": "First-time teaching is an RN responsibility. Others may reinforce it later."
+      },
+      {
+        "id": "d",
+        "text": "Giving a scheduled oral vitamin to a stable client, where the LPN's practice rules allow oral medications.",
+        "rationale": "A predictable oral medication for a stable client may be given by an LPN when state and facility rules allow it."
+      },
+      {
+        "id": "e",
+        "text": "Deciding that a client with new chest pain needs a rapid response call.",
+        "rationale": "Judging an unexpected change and activating an emergency response is nursing judgment for the RN."
+      }
+    ],
+    "correct": [
+      "a",
+      "c",
+      "e"
+    ],
+    "rationale": "The RN keeps initial assessment, first teaching, and decisions about unexpected instability. Routine collection of intake and output, and a stable oral medication within the LPN role, can be delegated with clear directions."
+  },
+  {
+    "id": "moc-08",
+    "type": "multiple-choice",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 3,
+    "tags": [
+      "rights"
+    ],
+    "stem": "A capacitated client wants to leave the hospital before a recommended treatment. The provider has explained the risks. What should the nurse do?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Lock the unit door until the client agrees to stay.",
+        "rationale": "Detaining a capacitated client who wants to leave is not appropriate."
+      },
+      {
+        "id": "b",
+        "text": "Let the client leave without telling anyone so the unit stays calm.",
+        "rationale": "The nurse notifies the provider, explores the reasons, and documents. Silent departure skips safety steps."
+      },
+      {
+        "id": "c",
+        "text": "Confirm the client can describe the risks, notify the provider, offer the against-advice form if the client will sign it, and document.",
+        "rationale": "A capacitated client may leave. The nurse checks understanding, notifies the provider, and documents. Signing the form is requested but cannot be forced."
+      },
+      {
+        "id": "d",
+        "text": "Tell the client that insurance will never pay if they leave.",
+        "rationale": "Threats about payment are coercive and may be inaccurate. The nurse focuses on the clinical risks."
+      }
+    ],
+    "correct": "c",
+    "rationale": "Capacity plus an informed refusal allows a client to leave against advice. The nurse does not detain the client, does not coerce, and does document the discussion and the provider notification."
+  },
+  {
+    "id": "moc-09",
+    "type": "multiple-choice",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 4,
+    "tags": [
+      "assignment"
+    ],
+    "stem": "A medical-surgical nurse is floated to a cardiac unit and is assigned a client on a device the nurse has never been trained to manage. What is the best action?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Accept the assignment and read the device manual after the shift starts.",
+        "rationale": "A manual at the bedside is not a substitute for competency with an unfamiliar critical device."
+      },
+      {
+        "id": "b",
+        "text": "Tell the charge nurse the device is outside the nurse's competence and ask for a different assignment or a trained nurse to take that client.",
+        "rationale": "The nurse must not accept care they cannot perform safely. Speaking up and asking for a safe assignment protects the client and is not abandonment."
+      },
+      {
+        "id": "c",
+        "text": "Leave the unit immediately without speaking to the charge nurse.",
+        "rationale": "Walking off without a handoff can abandon clients. The nurse stays, states the limit, and helps with clients they can safely take."
+      },
+      {
+        "id": "d",
+        "text": "Ask the unlicensed assistive person to watch the device alarms.",
+        "rationale": "Device management and alarm interpretation are not tasks for an assistive person."
+      }
+    ],
+    "correct": "b",
+    "rationale": "Nurses accept assignments they are competent to perform. The safe step is to tell the charge nurse and rearrange care, while remaining available for clients within their skill."
+  },
+  {
+    "id": "moc-10",
+    "type": "multiple-choice",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 1,
+    "tags": [
+      "confidentiality"
+    ],
+    "stem": "A capacitated adult client tells the nurse not to share test results with a spouse. The spouse calls the desk and asks for the results. What should the nurse say?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Share the results because spouses are always allowed to receive them.",
+        "rationale": "Marriage alone does not give access when a capacitated client has said not to share."
+      },
+      {
+        "id": "b",
+        "text": "Say that the information cannot be discussed without the client's permission.",
+        "rationale": "The nurse protects the client's choice and does not confirm clinical details."
+      },
+      {
+        "id": "c",
+        "text": "Give a partial result so the spouse feels included.",
+        "rationale": "Partial information is still a disclosure the client refused."
+      },
+      {
+        "id": "d",
+        "text": "Ask the spouse to guess the diagnosis and then confirm it.",
+        "rationale": "Confirming a guess is the same as disclosing the information."
+      }
+    ],
+    "correct": "b",
+    "rationale": "A capacitated client controls who hears their health information. The nurse declines politely and does not hint at the result."
+  },
+  {
+    "id": "moc-11",
+    "type": "multiple-choice",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 3,
+    "tags": [
+      "safety"
+    ],
+    "stem": "A nurse smells alcohol on a coworker who is slurring words and preparing medications. What is the best action?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ignore it if the coworker promises to drink coffee.",
+        "rationale": "A promise does not make impaired medication administration safe."
+      },
+      {
+        "id": "b",
+        "text": "Take the coworker off medication duty by telling the supervisor now, and do not let the impaired coworker give the medications.",
+        "rationale": "Client safety comes first. The nurse stops the unsafe act and reports to the supervisor rather than covering the assignment quietly."
+      },
+      {
+        "id": "c",
+        "text": "Post about the coworker on a group chat so the unit knows.",
+        "rationale": "Gossip does not protect the clients and spreads private employment information."
+      },
+      {
+        "id": "d",
+        "text": "Finish giving the coworker's medications and say nothing.",
+        "rationale": "Quietly covering hides an ongoing risk and leaves the impairment unaddressed."
+      }
+    ],
+    "correct": "b",
+    "rationale": "Suspected impairment is a client-safety issue. Stop the unsafe medication pass and notify the supervisor. Do not gossip and do not ignore it."
+  },
+  {
+    "id": "moc-12",
+    "type": "ordered-response",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 3,
+    "tags": [
+      "safety"
+    ],
+    "stem": "A client received another client's morning dose of metoprolol. Place the nurse's actions in the order they should happen, from first to last.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Assess the client who received the wrong dose, including pulse and blood pressure.",
+        "rationale": "The client is assessed first so treatment of any effect is not delayed by paperwork."
+      },
+      {
+        "id": "b",
+        "text": "Tell the provider about the error and the current assessment.",
+        "rationale": "After the assessment, the provider needs the facts so orders can change."
+      },
+      {
+        "id": "c",
+        "text": "Keep monitoring the client as ordered and document the facts in the clinical record.",
+        "rationale": "Ongoing monitoring and a factual note follow the immediate notification."
+      },
+      {
+        "id": "d",
+        "text": "Complete the facility incident report.",
+        "rationale": "The report is completed after the client is safe and the provider knows. It does not replace the note."
+      }
+    ],
+    "correct": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "rationale": "After a medication error, assess the client, notify the provider, continue monitoring and document, then file the incident report. The form never comes before the client."
+  },
+  {
+    "id": "moc-13",
+    "type": "multiple-choice",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 1,
+    "tags": [
+      "ethics"
+    ],
+    "stem": "A capacitated client declines a recommended transfusion after the provider explains that bleeding risk is higher without it. Which principle is the nurse supporting by honoring the refusal?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Autonomy",
+        "rationale": "Autonomy is the client's right to make an informed decision about their own body."
+      },
+      {
+        "id": "b",
+        "text": "Justice",
+        "rationale": "Justice is about fair use of resources and fair treatment across clients, not this refusal."
+      },
+      {
+        "id": "c",
+        "text": "Fidelity only, with no regard for the client's decision",
+        "rationale": "Fidelity is keeping commitments. It does not mean overriding the client."
+      },
+      {
+        "id": "d",
+        "text": "Paternalism as the primary good",
+        "rationale": "Paternalism substitutes the professional's choice for the client's. That is the opposite of honoring a refusal."
+      }
+    ],
+    "correct": "a",
+    "rationale": "Honoring an informed refusal supports autonomy. The nurse still explains, documents, and keeps the client safe within that decision."
+  },
+  {
+    "id": "moc-14",
+    "type": "multiple-choice",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 3,
+    "tags": [
+      "assignment"
+    ],
+    "stem": "A new graduate RN is in the first week of orientation. Which assignment is most appropriate for the new graduate and the preceptor to take together?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A client on a high-risk infusion device the graduate has never seen, with the preceptor assigned to a different hallway.",
+        "rationale": "An unfamiliar high-risk device without the preceptor present is not a safe learning assignment."
+      },
+      {
+        "id": "b",
+        "text": "Four unstable clients, so the graduate learns priority setting alone.",
+        "rationale": "A full unstable load on day one, without direct support, is not a reasonable assignment."
+      },
+      {
+        "id": "c",
+        "text": "A stable postoperative client whose care uses skills the graduate has performed, with the preceptor available in the room as needed.",
+        "rationale": "Orientation assignments should match current skill and keep an experienced nurse immediately available."
+      },
+      {
+        "id": "d",
+        "text": "The charge role, because leadership should be learned first.",
+        "rationale": "Charge duties require experience with the unit's flow and are not a first-week assignment."
+      }
+    ],
+    "correct": "c",
+    "rationale": "New graduates need clients that match their skills and a preceptor who can step in. High-risk devices, a full unstable team, and the charge role are not first-week work."
+  },
+  {
+    "id": "moc-15",
+    "type": "sata",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 3,
+    "tags": [
+      "discharge"
+    ],
+    "stem": "A client is being discharged after new heart-failure teaching. Which actions should the RN complete rather than hand off as the first teaching? Select all that apply.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Assess what the client already understands about daily weights.",
+        "rationale": "Finding the starting point is part of the RN's teaching assessment."
+      },
+      {
+        "id": "b",
+        "text": "Teach the new plan for reporting a weight gain of about 2 to 3 pounds in a day.",
+        "rationale": "Initial teaching of a new warning sign is an RN action."
+      },
+      {
+        "id": "c",
+        "text": "Ask an assistive person to create the discharge teaching plan.",
+        "rationale": "Planning teaching is nursing judgment and is not delegated to an assistive person."
+      },
+      {
+        "id": "d",
+        "text": "Confirm the client can say when to call the clinic.",
+        "rationale": "Evaluating whether teaching worked is an RN responsibility."
+      },
+      {
+        "id": "e",
+        "text": "Have the LPN later reinforce the same weight teaching after the RN has taught it.",
+        "rationale": "Reinforcing teaching already given by the RN is an appropriate LPN role in many settings. It is not something the RN must withhold."
+      }
+    ],
+    "correct": [
+      "a",
+      "b",
+      "d"
+    ],
+    "rationale": "The RN assesses learning needs, gives the first teaching, and checks understanding. Creating the plan is not given to an assistive person. An LPN may reinforce teaching after the RN has done the initial teaching."
+  },
+  {
+    "id": "moc-16",
+    "type": "matrix-mc",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 3,
+    "tags": [
+      "delegation"
+    ],
+    "stem": "For each task, choose the most appropriate person to perform it on a medical unit. Assume the LPN may give oral medications to stable clients under state and facility rules.",
+    "columns": [
+      {
+        "id": "rn",
+        "text": "RN"
+      },
+      {
+        "id": "lpn",
+        "text": "LPN"
+      },
+      {
+        "id": "uap",
+        "text": "Assistive person"
+      }
+    ],
+    "rows": [
+      {
+        "id": "admit",
+        "text": "First assessment of a client admitted with new shortness of breath.",
+        "rationale": "The RN performs the initial assessment of an unstable symptom. An LPN may collect data later on stable clients, and an assistive person does not assess."
+      },
+      {
+        "id": "vitamin",
+        "text": "Scheduled oral multivitamin for a stable client who is eating.",
+        "rationale": "A predictable oral medication for a stable client fits an LPN in many practice settings. It is not the best use of the RN when an LPN is available, and assistive persons do not give medications."
+      },
+      {
+        "id": "bath",
+        "text": "Bath and linen change for a stable client who can follow directions.",
+        "rationale": "Hygiene for a stable client is appropriate for an assistive person. The RN and LPN remain responsible for the outcome but do not need to do this task themselves."
+      },
+      {
+        "id": "teach",
+        "text": "First teaching about a new anticoagulant, including bleeding precautions.",
+        "rationale": "Initial medication teaching is an RN role. An LPN can reinforce it later. An assistive person does not teach."
+      }
+    ],
+    "correct": {
+      "admit": "rn",
+      "vitamin": "lpn",
+      "bath": "uap",
+      "teach": "rn"
+    },
+    "rationale": "Match the task to the role. The RN keeps new assessment and first teaching. The LPN can give a stable oral medication where rules allow. The assistive person can provide hygiene for a stable client."
+  },
+  {
+    "id": "moc-17",
+    "type": "bowtie",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 4,
+    "tags": [
+      "priority"
+    ],
+    "stem": "A nurse on a step-down unit walks in and finds a client clutching the throat, unable to speak, with dusky lips. The roommate is asking for a blanket. Complete the bowtie.",
+    "actions": [
+      {
+        "id": "a1",
+        "text": "Stay with the client and call for the rapid response or emergency team.",
+        "rationale": "An obstructed airway needs the nurse present and more help immediately."
+      },
+      {
+        "id": "a2",
+        "text": "Open the airway and begin choking maneuvers appropriate to consciousness.",
+        "rationale": "The immediate action for a conscious client who cannot speak and is clutching the throat is to relieve the obstruction while help is coming."
+      },
+      {
+        "id": "a3",
+        "text": "Finish the roommate's blanket request first so both clients feel heard.",
+        "rationale": "Comfort for a stable roommate waits. It does not come before an obstructed airway."
+      },
+      {
+        "id": "a4",
+        "text": "Leave to update the care plan and then return.",
+        "rationale": "Documentation waits until the airway emergency is being treated."
+      },
+      {
+        "id": "a5",
+        "text": "Ask the client to fill out a satisfaction survey about call-light response.",
+        "rationale": "A survey is irrelevant during an airway emergency."
+      }
+    ],
+    "conditions": [
+      {
+        "id": "c1",
+        "text": "Airway obstruction",
+        "rationale": "Inability to speak, clutching the throat, and dusky lips point to a blocked airway."
+      },
+      {
+        "id": "c2",
+        "text": "Mild anxiety only",
+        "rationale": "Anxiety alone does not cause an inability to speak and dusky lips."
+      },
+      {
+        "id": "c3",
+        "text": "Hunger",
+        "rationale": "Hunger does not produce these findings."
+      },
+      {
+        "id": "c4",
+        "text": "Need for a linen change",
+        "rationale": "Linens are unrelated to dusky lips and inability to speak."
+      }
+    ],
+    "parameters": [
+      {
+        "id": "p1",
+        "text": "Ability to speak or cough",
+        "rationale": "Return of voice or an effective cough shows whether the obstruction is clearing."
+      },
+      {
+        "id": "p2",
+        "text": "Skin color and oxygen saturation",
+        "rationale": "Color and saturation show whether oxygenation is recovering."
+      },
+      {
+        "id": "p3",
+        "text": "Roommate's blanket preference",
+        "rationale": "The roommate's comfort is not a parameter for this emergency."
+      },
+      {
+        "id": "p4",
+        "text": "Time of the last linen change",
+        "rationale": "Linen time does not measure the airway."
+      },
+      {
+        "id": "p5",
+        "text": "Television channel",
+        "rationale": "Entertainment is not a monitoring parameter here."
+      }
+    ],
+    "correct": {
+      "actions": [
+        "a1",
+        "a2"
+      ],
+      "condition": "c1",
+      "parameters": [
+        "p1",
+        "p2"
+      ]
+    },
+    "rationale": "The condition is airway obstruction. The nurse stays, calls for help, and acts to clear the airway. The useful checks are voice or cough, color, and oxygenation. Comfort tasks for another client wait."
+  },
+  {
+    "id": "moc-18",
+    "type": "dropdown-cloze",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 3,
+    "tags": [
+      "handoff"
+    ],
+    "stem": "Complete the handoff sentence about a client who is bleeding at a surgical incision.",
+    "parts": [
+      {
+        "kind": "text",
+        "text": "In a clear handoff, the nurse states the situation, which is "
+      },
+      {
+        "kind": "blank",
+        "id": "b1",
+        "aria": "situation",
+        "options": [
+          {
+            "id": "s1",
+            "text": "the incision dressing is newly saturated with blood",
+            "rationale": "Situation is the immediate problem in one line."
+          },
+          {
+            "id": "s2",
+            "text": "the client had a colectomy 6 hours ago",
+            "rationale": "The surgery time is background, not the headline problem."
+          },
+          {
+            "id": "s3",
+            "text": "please come see the client now",
+            "rationale": "Asking the provider to come is the recommendation, not the situation."
+          }
+        ]
+      },
+      {
+        "kind": "text",
+        "text": ". The assessment finding that best supports urgency is "
+      },
+      {
+        "kind": "blank",
+        "id": "b2",
+        "aria": "assessment",
+        "options": [
+          {
+            "id": "u1",
+            "text": "blood pressure fell from 128/74 to 90/58 and the heart rate is 120",
+            "rationale": "A drop in blood pressure with tachycardia is the assessment that shows instability."
+          },
+          {
+            "id": "u2",
+            "text": "the client prefers the head of the bed low",
+            "rationale": "A comfort preference is not the urgent assessment."
+          },
+          {
+            "id": "u3",
+            "text": "the family is in the cafeteria",
+            "rationale": "Family location is not a clinical assessment of bleeding."
+          }
+        ]
+      },
+      {
+        "kind": "text",
+        "text": "."
+      }
+    ],
+    "correct": {
+      "b1": "s1",
+      "b2": "u1"
+    },
+    "rationale": "A useful handoff leads with the problem, then the background, then the assessment numbers, then a clear request. Saturated dressing is the situation. The blood pressure and heart rate are the assessment."
+  },
+  {
+    "id": "moc-19",
+    "type": "highlight-text",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 3,
+    "tags": [
+      "priority"
+    ],
+    "stem": "A charge nurse reads this note from an assistive person. Select the findings the charge nurse must follow up on now.",
+    "segments": [
+      {
+        "id": "h1",
+        "text": "Room 412 client said the chest feels tight",
+        "selectable": true,
+        "rationale": "New chest tightness can be ischemia or another emergency. The RN must assess now."
+      },
+      {
+        "id": "h2",
+        "text": " and asked for the television remote. ",
+        "selectable": true,
+        "rationale": "A request for a remote is not an urgent clinical finding."
+      },
+      {
+        "id": "h3",
+        "text": "The same client is sweating and looks gray.",
+        "selectable": true,
+        "rationale": "Sweating and gray color with chest tightness are unstable signs and need immediate RN assessment."
+      },
+      {
+        "id": "h4",
+        "text": " Room 414 client finished breakfast and wants a newspaper.",
+        "selectable": true,
+        "rationale": "A finished meal and a newspaper request do not need urgent follow-up."
+      }
+    ],
+    "correct": [
+      "h1",
+      "h3"
+    ],
+    "rationale": "Assistive persons report observations. The RN interprets them. Chest tightness, sweating, and gray color are urgent. Comfort requests are not."
+  },
+  {
+    "id": "moc-20",
+    "type": "drag-cloze",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 4,
+    "tags": [
+      "priority"
+    ],
+    "stem": "Four clients call at the same time. Complete the sentence about who is seen first.",
+    "sentence": [
+      {
+        "kind": "text",
+        "text": "The nurse sees first the client at greatest risk for "
+      },
+      {
+        "kind": "blank",
+        "id": "b1",
+        "aria": "risk"
+      },
+      {
+        "kind": "text",
+        "text": " as shown by "
+      },
+      {
+        "kind": "blank",
+        "id": "b2",
+        "aria": "evidence"
+      },
+      {
+        "kind": "text",
+        "text": "."
+      }
+    ],
+    "options": [
+      {
+        "id": "o1",
+        "text": "airway loss",
+        "rationale": "A threatened airway outranks pain, paperwork, and routine questions."
+      },
+      {
+        "id": "o2",
+        "text": "a hoarse voice and swelling at the neck incision",
+        "rationale": "Hoarseness and neck swelling after neck surgery are evidence of possible airway compression."
+      },
+      {
+        "id": "o3",
+        "text": "boredom",
+        "rationale": "Boredom is not a clinical risk that sets priority."
+      },
+      {
+        "id": "o4",
+        "text": "a request for a newspaper",
+        "rationale": "A newspaper request is not evidence of an emergency."
+      },
+      {
+        "id": "o5",
+        "text": "mild thirst",
+        "rationale": "Thirst can matter for comfort but is not the first risk in this set."
+      }
+    ],
+    "correct": {
+      "b1": "o1",
+      "b2": "o2"
+    },
+    "rationale": "Priority goes to the client whose airway may close. Hoarseness plus swelling at a neck incision is the evidence. Comfort requests wait."
+  },
+  {
+    "id": "moc-21",
+    "type": "multiple-choice",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 2,
+    "tags": [
+      "quality"
+    ],
+    "stem": "A nurse almost gives a medication to the wrong client but catches the error while scanning the wristband. No dose was given. What should the nurse do?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Say nothing because the client was not harmed.",
+        "rationale": "A near miss is still a chance to fix the system. Silence hides the risk."
+      },
+      {
+        "id": "b",
+        "text": "Report the near miss through the facility safety process.",
+        "rationale": "Near misses are reported so the workflow can change before a client is harmed."
+      },
+      {
+        "id": "c",
+        "text": "Ask a colleague to keep it a secret between friends.",
+        "rationale": "Hiding a near miss does not protect future clients."
+      },
+      {
+        "id": "d",
+        "text": "Document that an incident report was filed inside the client's clinical note, and include no other facts.",
+        "rationale": "No medication was given, so the note should not be built around the report. The safety report is filed in the safety system. The clinical note is not where the report is advertised."
+      }
+    ],
+    "correct": "b",
+    "rationale": "A caught error is a near miss. Report it so the cause can be fixed. The client was not harmed, but the risk was real."
+  },
+  {
+    "id": "moc-22",
+    "type": "multiple-choice",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 3,
+    "tags": [
+      "advocacy"
+    ],
+    "stem": "A client has died, and the facility policy says the organ-procurement organization is notified for eligible deaths. The family is grieving at the bedside. What should the bedside nurse do?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Pressure the family to agree to donation before they leave the room.",
+        "rationale": "The bedside nurse does not pressure a grieving family. A trained requestor usually holds that conversation."
+      },
+      {
+        "id": "b",
+        "text": "Notify the organization per policy and keep caring for the family without pushing a decision.",
+        "rationale": "The nurse completes the required notification and continues supportive care. Donation discussion is handled by the designated team."
+      },
+      {
+        "id": "c",
+        "text": "Skip the notification because the family looks tired.",
+        "rationale": "Skipping a required notification breaks policy and removes the family's chance to be offered information by the right team."
+      },
+      {
+        "id": "d",
+        "text": "Tell the family that donation is required by law in every death.",
+        "rationale": "Donation is not something the nurse should present as automatic. The designated team explains the actual choices."
+      }
+    ],
+    "correct": "b",
+    "rationale": "Follow the notification policy. Do not pressure the family. Support them while the designated requestor handles donation conversations."
+  },
+  {
+    "id": "moc-23",
+    "type": "sata",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 4,
+    "tags": [
+      "delegation"
+    ],
+    "stem": "An RN delegates ambulation of a stable client to an assistive person. Which directions make the handoff complete? Select all that apply.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Walk with the client to the end of the hall and back once, using the gait belt.",
+        "rationale": "The task is specific: where, how far, and what equipment."
+      },
+      {
+        "id": "b",
+        "text": "Stop and tell me if the client is short of breath, dizzy, or chest pain starts.",
+        "rationale": "Clear limits tell the assistive person what to report immediately."
+      },
+      {
+        "id": "c",
+        "text": "Decide whether the client is ready for discharge based on the walk.",
+        "rationale": "Discharge readiness is a nursing judgment and cannot be delegated."
+      },
+      {
+        "id": "d",
+        "text": "Come back and tell me when the walk is finished and how the client tolerated it.",
+        "rationale": "The RN stays accountable and asks for a report so the outcome is supervised."
+      },
+      {
+        "id": "e",
+        "text": "Change the activity order if you think the client did well.",
+        "rationale": "Changing an order is not within the assistive person's role."
+      }
+    ],
+    "correct": [
+      "a",
+      "b",
+      "d"
+    ],
+    "rationale": "A complete delegation names the task, the circumstances, what to report, and how the RN will follow up. It does not hand over nursing judgment or order changes."
+  },
+  {
+    "id": "moc-24",
+    "type": "multiple-choice",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 3,
+    "tags": [
+      "delegation"
+    ],
+    "stem": "Which client is appropriate for an LPN to monitor on a medical-surgical unit when the client is stable and the outcome is predictable?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A client admitted 20 minutes ago with crushing chest pain and a new oxygen requirement.",
+        "rationale": "This client is unstable and needs RN assessment and ongoing judgment."
+      },
+      {
+        "id": "b",
+        "text": "A client on day 3 of oral antibiotics for pneumonia, afebrile today, walking in the hall, and due for a scheduled oral dose.",
+        "rationale": "A stable client with a predictable course and an oral medication fits LPN care in many settings, with the RN still accountable."
+      },
+      {
+        "id": "c",
+        "text": "A client who needs the first teaching about a new ileostomy.",
+        "rationale": "Initial teaching is an RN role."
+      },
+      {
+        "id": "d",
+        "text": "A client just returned from the recovery room with a new chest tube and unstable blood pressure.",
+        "rationale": "Immediate postoperative instability and a new chest tube need RN assessment."
+      }
+    ],
+    "correct": "b",
+    "rationale": "LPNs, where the rules allow, care for stable clients with expected courses and give many routine medications. New, unstable, or first-teaching situations stay with the RN. State and facility rules can narrow this further."
+  },
+  {
+    "id": "moc-25",
+    "type": "multiple-choice",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 2,
+    "tags": [
+      "documentation"
+    ],
+    "stem": "A capacitated client refuses a morning dose of an antibiotic and can state that the medicine treats infection. What should the nurse document?",
+    "options": [
+      {
+        "id": "a",
+        "text": "That the client refused, what the client understood, that the provider was notified, and the client's current status.",
+        "rationale": "The note should show the refusal, the client's understanding, the notification, and how the client is doing."
+      },
+      {
+        "id": "b",
+        "text": "Only the word 'refused,' with no other detail.",
+        "rationale": "A single word does not show understanding, notification, or the client's condition."
+      },
+      {
+        "id": "c",
+        "text": "That the dose was given, to avoid a conflict in the record.",
+        "rationale": "Documenting a dose that was not given is false documentation."
+      },
+      {
+        "id": "d",
+        "text": "Nothing, because refusals are not recorded.",
+        "rationale": "Refusals are recorded. They affect the plan and later doses."
+      }
+    ],
+    "correct": "a",
+    "rationale": "Document the refusal, the teaching or understanding, the provider notification, and the assessment. Never chart a medicine as given if the client refused it."
+  },
+  {
+    "id": "moc-26",
+    "type": "ordered-response",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 2,
+    "tags": [
+      "orders"
+    ],
+    "stem": "A provider gives a telephone order for a one-time dose of acetaminophen. Place the nurse's steps in order from first to last.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Write down the drug, dose, route, and time as the provider says them.",
+        "rationale": "The order is recorded as it is heard so nothing is carried only in memory."
+      },
+      {
+        "id": "b",
+        "text": "Read the order back to the provider, including the client name and the numbers.",
+        "rationale": "Read-back catches wrong doses and wrong clients before the call ends."
+      },
+      {
+        "id": "c",
+        "text": "Confirm the provider agrees that the read-back is correct.",
+        "rationale": "The provider's confirmation closes the loop."
+      },
+      {
+        "id": "d",
+        "text": "Document the telephone order per facility policy, including the read-back.",
+        "rationale": "The chart then shows who gave the order and that it was read back."
+      }
+    ],
+    "correct": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "rationale": "Telephone orders are written, read back, confirmed, and then documented. Read-back is what makes the verbal order safer."
+  },
+  {
+    "id": "moc-27",
+    "type": "matrix-mr",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 4,
+    "tags": [
+      "delegation"
+    ],
+    "stem": "For each task, select every role that may perform it on a typical medical unit. More than one role may apply. Follow the stricter limit if a state or facility rule is narrower than this general guide.",
+    "columns": [
+      {
+        "id": "rn",
+        "text": "RN"
+      },
+      {
+        "id": "lpn",
+        "text": "LPN"
+      },
+      {
+        "id": "uap",
+        "text": "Assistive person"
+      }
+    ],
+    "rows": [
+      {
+        "id": "walk",
+        "text": "Walk a stable client to the bathroom using a gait belt. The client walked safely yesterday.",
+        "rationale": "A stable, already-tested walk can be done by an assistive person, an LPN, or an RN. The RN is still accountable for the assignment."
+      },
+      {
+        "id": "reinforce",
+        "text": "Reinforce insulin-pen steps the RN taught yesterday, for a stable client who already demonstrated the steps.",
+        "rationale": "Reinforcing teaching already done by the RN fits the LPN and the RN. It is not an assistive-person task."
+      },
+      {
+        "id": "unstable",
+        "text": "Assess a client with new chest pressure, sweating, and a blood pressure of 86/50.",
+        "rationale": "This unstable assessment is an RN responsibility. It is not delegated to an LPN as the primary assessment or to an assistive person."
+      }
+    ],
+    "correct": {
+      "walk": [
+        "rn",
+        "lpn",
+        "uap"
+      ],
+      "reinforce": [
+        "rn",
+        "lpn"
+      ],
+      "unstable": [
+        "rn"
+      ]
+    },
+    "rationale": "More than one role can perform a stable, routine task. Reinforcement of teaching already given belongs to licensed nurses. A new unstable assessment stays with the RN. Local rules can be stricter."
+  }
+]

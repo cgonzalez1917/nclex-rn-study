@@ -1,0 +1,22 @@
+{
+  "questions": [
+    "data/questions/management-of-care.json",
+    "data/questions/safety-infection.json",
+    "data/questions/health-promotion.json",
+    "data/questions/psychosocial.json",
+    "data/questions/basic-care.json",
+    "data/questions/pharmacology.json",
+    "data/questions/reduction-of-risk.json",
+    "data/questions/physiological-adaptation.json"
+  ],
+  "cases": [
+    "data/cases/case-dka.json",
+    "data/cases/case-preeclampsia.json",
+    "data/cases/case-sepsis.json"
+  ],
+  "flashcards": [
+    "data/flashcards/meds.json",
+    "data/flashcards/labs.json",
+    "data/flashcards/priority.json"
+  ]
+}

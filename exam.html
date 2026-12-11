@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mock exam · Harborlight</title>
+  <meta name="description" content="A timed adaptive NCLEX-RN practice exam. Not a pass prediction.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="exam">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><path fill="currentColor" d="M15 3h2v4h-2zM8 8h16l-2 6H10L8 8zm2 8h12v2H10zm1 4h10l2 9H9l2-9z"/></svg>
+        <span>Harborlight</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav id="site-nav" class="site-nav" aria-label="Primary">
+        <a href="practice.html" data-nav="practice">Practice</a>
+        <a href="exam.html" data-nav="exam">Mock exam</a>
+        <a href="dashboard.html" data-nav="dashboard">Progress</a>
+        <a href="review.html" data-nav="review">Missed</a>
+        <a href="flashcards.html" data-nav="flashcards">Flashcards</a>
+        <a href="plan.html" data-nav="plan">Study plan</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    <p id="app-status" class="status" role="status"></p>
+    <section id="exam-setup">
+      <h1>Mock exam</h1>
+      <p class="banner" id="approx-banner">This is a practice approximation. It is not real NCLEX scoring and it cannot predict whether you will pass.</p>
+      <p>The full-length set runs 85 to 150 items or 5 hours, whichever comes first. It starts at medium difficulty, moves up after stronger answers and down after weaker ones, and can stop early when the estimate is clearly above or below a practice passing line. Shorter sets use a clock of 2 minutes per item and do not stop early. Case studies are included when the bank has them and there is room. You cannot return to an item after you submit it. If the bank runs out, the exam ends and says so.</p>
+      <div id="resume-box" class="panel" hidden>
+        <p id="resume-copy"></p>
+        <div class="actions">
+          <button type="button" class="btn btn-primary" id="resume-exam">Resume exam</button>
+          <button type="button" class="btn btn-ghost" id="discard-exam">Discard unfinished exam</button>
+        </div>
+      </div>
+      <form id="exam-form" class="panel">
+        <fieldset>
+          <legend>Length</legend>
+          <div class="choice-list">
+            <label><input type="radio" name="length" value="25" checked> 25 items · about 50 minutes</label>
+            <label><input type="radio" name="length" value="50"> 50 items · about 1 hour 40 minutes</label>
+            <label><input type="radio" name="length" value="75"> 75 items · about 2 hours 30 minutes</label>
+            <label><input type="radio" name="length" value="full"> Full length · 85 to 150 items, 5 hours</label>
+          </div>
+        </fieldset>
+        <div class="actions"><button type="submit" class="btn btn-primary" id="start-exam">Start exam</button></div>
+      </form>
+    </section>
+    <section id="exam-run" hidden></section>
+    <section id="exam-results" hidden></section>
+  </main>
+  <footer class="site-footer"><div class="wrap"><p>Harborlight is a study aid, not medical advice. It is not affiliated with or endorsed by NCSBN.</p></div></footer>
+  <script src="js/util.js"></script>
+  <script src="js/labels.js"></script>
+  <script src="js/score.js"></script>
+  <script src="js/cat.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/bank.js"></script>
+  <script src="js/render.js"></script>
+  <script src="js/nav.js"></script>
+  <script src="js/exam.js"></script>
+</body>
+</html>

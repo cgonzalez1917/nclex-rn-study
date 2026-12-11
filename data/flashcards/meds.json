@@ -1,0 +1,242 @@
+[
+  {"id": "med-lisinopril", "deck": "meds", "title": "Lisinopril", "lines": [
+    {"label": "Class", "text": "ACE inhibitor."},
+    {"label": "Key use", "text": "High blood pressure, heart failure, and protection after some heart attacks."},
+    {"label": "Nursing care", "text": "Watch blood pressure, potassium, and creatinine. A dry cough is common. Swelling of the face or tongue is an emergency. Do not use in pregnancy."}
+  ]},
+  {"id": "med-losartan", "deck": "meds", "title": "Losartan", "lines": [
+    {"label": "Class", "text": "Angiotensin receptor blocker."},
+    {"label": "Key use", "text": "High blood pressure and heart failure when an ACE inhibitor is not a fit."},
+    {"label": "Nursing care", "text": "It can still raise potassium and harm a fetus. Cough is less common than with ACE inhibitors. Angioedema is uncommon but serious."}
+  ]},
+  {"id": "med-metoprolol", "deck": "meds", "title": "Metoprolol", "lines": [
+    {"label": "Class", "text": "Beta blocker, mainly beta-1."},
+    {"label": "Key use", "text": "High blood pressure, angina, heart failure, and rate control."},
+    {"label": "Nursing care", "text": "Check pulse and blood pressure. Do not stop suddenly. It can hide a fast pulse during low blood sugar. Use caution in asthma, especially at higher doses."}
+  ]},
+  {"id": "med-amlodipine", "deck": "meds", "title": "Amlodipine", "lines": [
+    {"label": "Class", "text": "Dihydropyridine calcium channel blocker."},
+    {"label": "Key use", "text": "High blood pressure and angina."},
+    {"label": "Nursing care", "text": "Watch for ankle swelling, flushing, and dizziness. Teach the client to rise slowly."}
+  ]},
+  {"id": "med-furosemide", "deck": "meds", "title": "Furosemide", "lines": [
+    {"label": "Class", "text": "Loop diuretic."},
+    {"label": "Key use", "text": "Fluid overload from heart failure, liver disease, or kidney disease."},
+    {"label": "Nursing care", "text": "Watch potassium, blood pressure, weight, and hearing. Give doses early in the day. Do not push it rapidly through an intravenous line."}
+  ]},
+  {"id": "med-hctz", "deck": "meds", "title": "Hydrochlorothiazide", "lines": [
+    {"label": "Class", "text": "Thiazide diuretic."},
+    {"label": "Key use", "text": "High blood pressure and mild fluid retention."},
+    {"label": "Nursing care", "text": "It can lower potassium and raise uric acid and glucose. Give it in the morning. Check blood pressure and electrolytes."}
+  ]},
+  {"id": "med-spironolactone", "deck": "meds", "title": "Spironolactone", "lines": [
+    {"label": "Class", "text": "Potassium-sparing diuretic and aldosterone blocker."},
+    {"label": "Key use", "text": "Heart failure, cirrhosis with ascites, and some cases of high blood pressure."},
+    {"label": "Nursing care", "text": "Watch for high potassium. Avoid extra potassium and salt substitutes unless ordered. Breast tenderness can occur."}
+  ]},
+  {"id": "med-digoxin", "deck": "meds", "title": "Digoxin", "lines": [
+    {"label": "Class", "text": "Cardiac glycoside."},
+    {"label": "Key use", "text": "Heart failure and rate control in some arrhythmias."},
+    {"label": "Nursing care", "text": "Count the apical pulse for a full minute. Hold for an adult rate under 60 unless the order says otherwise. Low potassium raises toxicity. Nausea and vision changes are warning signs. The traditional range is about 0.5 to 2.0 ng/mL, and many heart-failure plans aim low in that range."}
+  ]},
+  {"id": "med-warfarin", "deck": "meds", "title": "Warfarin", "lines": [
+    {"label": "Class", "text": "Vitamin K antagonist anticoagulant."},
+    {"label": "Key use", "text": "Prevention and treatment of clots, including some heart-valve and atrial fibrillation plans."},
+    {"label": "Nursing care", "text": "Keep vitamin K foods steady. Many targets are an INR of 2 to 3. Some valves need a higher target. Watch for bleeding. Vitamin K is the reversal agent. Do not use in pregnancy."}
+  ]},
+  {"id": "med-heparin", "deck": "meds", "title": "Heparin", "lines": [
+    {"label": "Class", "text": "Anticoagulant."},
+    {"label": "Key use", "text": "Treatment and prevention of clots, including during acute coronary events."},
+    {"label": "Nursing care", "text": "Follow the laboratory aPTT or anti-Xa range. Watch for bleeding and falling platelets. Protamine reverses it. Do not give it intramuscularly."}
+  ]},
+  {"id": "med-enoxaparin", "deck": "meds", "title": "Enoxaparin", "lines": [
+    {"label": "Class", "text": "Low-molecular-weight heparin."},
+    {"label": "Key use", "text": "Prevention and treatment of clots."},
+    {"label": "Nursing care", "text": "Inject into the abdomen. Do not expel the air bubble from a prefilled syringe. Dose is lower when kidneys are poor. Watch for bleeding."}
+  ]},
+  {"id": "med-apixaban", "deck": "meds", "title": "Apixaban", "lines": [
+    {"label": "Class", "text": "Factor Xa inhibitor."},
+    {"label": "Key use", "text": "Atrial fibrillation and treatment or prevention of clots."},
+    {"label": "Nursing care", "text": "No routine INR is needed. Watch for bleeding. Do not stop it without a plan, especially after a stent or a recent clot."}
+  ]},
+  {"id": "med-aspirin", "deck": "meds", "title": "Aspirin", "lines": [
+    {"label": "Class", "text": "Antiplatelet and anti-inflammatory."},
+    {"label": "Key use", "text": "Prevention of clots in coronary disease, and pain or fever at higher doses."},
+    {"label": "Nursing care", "text": "Watch for bleeding and stomach upset. Ringing in the ears suggests toxicity. Avoid in children with viral illness because of Reye syndrome."}
+  ]},
+  {"id": "med-clopidogrel", "deck": "meds", "title": "Clopidogrel", "lines": [
+    {"label": "Class", "text": "Antiplatelet."},
+    {"label": "Key use", "text": "Prevents clots after stents and in some vascular disease."},
+    {"label": "Nursing care", "text": "Watch for bleeding. Do not stop it after a stent unless the cardiologist says so. Hold before some surgeries only when ordered."}
+  ]},
+  {"id": "med-atorvastatin", "deck": "meds", "title": "Atorvastatin", "lines": [
+    {"label": "Class", "text": "HMG-CoA reductase inhibitor, a statin."},
+    {"label": "Key use", "text": "Lowers LDL cholesterol and reduces cardiovascular risk."},
+    {"label": "Nursing care", "text": "Report unexplained muscle pain. It is avoided in pregnancy. Large amounts of grapefruit can raise levels of some statins, including atorvastatin."}
+  ]},
+  {"id": "med-nitroglycerin", "deck": "meds", "title": "Nitroglycerin", "lines": [
+    {"label": "Class", "text": "Nitrate vasodilator."},
+    {"label": "Key use", "text": "Chest pain from angina."},
+    {"label": "Nursing care", "text": "Sit down before a sublingual dose. Up to 3 doses about 5 minutes apart, and get emergency help if pain continues. Do not give it after recent sildenafil or similar drugs. Headache is common."}
+  ]},
+  {"id": "med-regular-insulin", "deck": "meds", "title": "Regular insulin", "lines": [
+    {"label": "Class", "text": "Short-acting insulin."},
+    {"label": "Key use", "text": "Meal coverage and, given intravenously, diabetic ketoacidosis."},
+    {"label": "Nursing care", "text": "It is clear. Subcutaneous onset is roughly 30 to 60 minutes. It can be mixed with NPH, drawn before the NPH. Only regular insulin is given intravenously."}
+  ]},
+  {"id": "med-lispro", "deck": "meds", "title": "Insulin lispro", "lines": [
+    {"label": "Class", "text": "Rapid-acting insulin."},
+    {"label": "Key use", "text": "Mealtime glucose coverage."},
+    {"label": "Nursing care", "text": "Give it when food is there. Onset is about 15 minutes. Watch for hypoglycemia. Do not mix it with glargine."}
+  ]},
+  {"id": "med-glargine", "deck": "meds", "title": "Insulin glargine", "lines": [
+    {"label": "Class", "text": "Long-acting basal insulin."},
+    {"label": "Key use", "text": "Background insulin, usually once a day at the same time."},
+    {"label": "Nursing care", "text": "Do not mix it with other insulins. It has no sharp peak. It does not replace mealtime insulin when that is also ordered."}
+  ]},
+  {"id": "med-nph", "deck": "meds", "title": "NPH insulin", "lines": [
+    {"label": "Class", "text": "Intermediate-acting insulin."},
+    {"label": "Key use", "text": "Background coverage with a peak several hours later."},
+    {"label": "Nursing care", "text": "It is cloudy. Roll it, do not shake it. Draw clear insulin before NPH when mixing. The peak can cause low glucose, including at night depending on timing."}
+  ]},
+  {"id": "med-metformin", "deck": "meds", "title": "Metformin", "lines": [
+    {"label": "Class", "text": "Biguanide."},
+    {"label": "Key use", "text": "Type 2 diabetes. It lowers glucose production by the liver."},
+    {"label": "Nursing care", "text": "Stomach upset is common. Hypoglycemia is uncommon when it is used alone. Hold it in dehydration or poor kidney function, and follow the contrast-dye plan. Lactic acidosis is rare but serious."}
+  ]},
+  {"id": "med-glipizide", "deck": "meds", "title": "Glipizide", "lines": [
+    {"label": "Class", "text": "Sulfonylurea."},
+    {"label": "Key use", "text": "Type 2 diabetes. It helps the pancreas release insulin."},
+    {"label": "Nursing care", "text": "It can cause hypoglycemia. Take immediate-release doses with breakfast. Skip the dose if the client is not eating, and tell the provider."}
+  ]},
+  {"id": "med-morphine", "deck": "meds", "title": "Morphine", "lines": [
+    {"label": "Class", "text": "Opioid analgesic."},
+    {"label": "Key use", "text": "Moderate to severe pain."},
+    {"label": "Nursing care", "text": "Watch breathing and sedation. Many orders say to hold if respirations are under 12. Prevent constipation. Naloxone reverses it but can wear off. Fall risk is high."}
+  ]},
+  {"id": "med-hydromorphone", "deck": "meds", "title": "Hydromorphone", "lines": [
+    {"label": "Class", "text": "Opioid analgesic."},
+    {"label": "Key use", "text": "Severe pain. It is more potent milligram for milligram than morphine."},
+    {"label": "Nursing care", "text": "Do not confuse the dose with morphine. Watch breathing, sedation, and blood pressure. Keep naloxone available."}
+  ]},
+  {"id": "med-naloxone", "deck": "meds", "title": "Naloxone", "lines": [
+    {"label": "Class", "text": "Opioid antagonist."},
+    {"label": "Key use", "text": "Reverses opioid effects when breathing is dangerously slow."},
+    {"label": "Nursing care", "text": "It can wear off before the opioid does, so keep watching. It can trigger withdrawal. Support the airway while it is given."}
+  ]},
+  {"id": "med-ondansetron", "deck": "meds", "title": "Ondansetron", "lines": [
+    {"label": "Class", "text": "Serotonin blocker antiemetic."},
+    {"label": "Key use", "text": "Nausea from chemotherapy, surgery, or other causes."},
+    {"label": "Nursing care", "text": "Give it before chemotherapy when it is scheduled that way. Headache and constipation can occur. It can prolong the QT interval."}
+  ]},
+  {"id": "med-pantoprazole", "deck": "meds", "title": "Pantoprazole", "lines": [
+    {"label": "Class", "text": "Proton pump inhibitor."},
+    {"label": "Key use", "text": "GERD, ulcers, and stress-ulcer prevention in some hospitalized clients."},
+    {"label": "Nursing care", "text": "Give oral doses before meals. Long-term use is linked with low magnesium, fractures, and C. difficile. Report severe diarrhea."}
+  ]},
+  {"id": "med-albuterol", "deck": "meds", "title": "Albuterol", "lines": [
+    {"label": "Class", "text": "Short-acting beta agonist."},
+    {"label": "Key use", "text": "Rescue bronchodilator for asthma and COPD."},
+    {"label": "Nursing care", "text": "Use it before an inhaled steroid when both are due. Tremor and a fast pulse are common. A client who cannot speak or has a silent chest needs emergency care."}
+  ]},
+  {"id": "med-fluticasone", "deck": "meds", "title": "Fluticasone, inhaled", "lines": [
+    {"label": "Class", "text": "Inhaled corticosteroid."},
+    {"label": "Key use", "text": "Controller medicine for asthma. It is not a rescue inhaler."},
+    {"label": "Nursing care", "text": "Rinse the mouth after use to prevent thrush. Do not stop a controller suddenly without a plan."}
+  ]},
+  {"id": "med-prednisone", "deck": "meds", "title": "Prednisone", "lines": [
+    {"label": "Class", "text": "Corticosteroid."},
+    {"label": "Key use", "text": "Inflammation, asthma flares, autoimmune disease, and some cancer regimens."},
+    {"label": "Nursing care", "text": "Take with food. Do not stop a long course suddenly. Glucose rises, infection signs may be mild, and black stools should be reported."}
+  ]},
+  {"id": "med-levothyroxine", "deck": "meds", "title": "Levothyroxine", "lines": [
+    {"label": "Class", "text": "Thyroid hormone."},
+    {"label": "Key use", "text": "Hypothyroidism. It is usually lifelong."},
+    {"label": "Nursing care", "text": "Take it in the morning on an empty stomach. Separate it from calcium and iron by several hours. Report chest pain, palpitations, and unexpected weight loss."}
+  ]},
+  {"id": "med-methimazole", "deck": "meds", "title": "Methimazole", "lines": [
+    {"label": "Class", "text": "Antithyroid drug."},
+    {"label": "Key use", "text": "Hyperthyroidism, including Graves disease."},
+    {"label": "Nursing care", "text": "Report fever or sore throat because of agranulocytosis. It is not the preferred antithyroid drug in early pregnancy. Propylthiouracil is often used then."}
+  ]},
+  {"id": "med-phenytoin", "deck": "meds", "title": "Phenytoin", "lines": [
+    {"label": "Class", "text": "Antiseizure drug."},
+    {"label": "Key use", "text": "Prevention and treatment of seizures."},
+    {"label": "Nursing care", "text": "Total levels are often 10 to 20 mcg/mL. Do not stop it suddenly. Report rash, unsteady gait, or severe drowsiness. Gum overgrowth needs mouth care. Tube feeds are separated from the dose."}
+  ]},
+  {"id": "med-lithium", "deck": "meds", "title": "Lithium", "lines": [
+    {"label": "Class", "text": "Mood stabilizer."},
+    {"label": "Key use", "text": "Bipolar disorder."},
+    {"label": "Nursing care", "text": "Maintenance levels are often 0.6 to 1.2 mEq/L. Keep salt and fluids steady. Vomiting, coarse tremor, and confusion suggest toxicity. NSAIDs and dehydration raise the level."}
+  ]},
+  {"id": "med-sertraline", "deck": "meds", "title": "Sertraline", "lines": [
+    {"label": "Class", "text": "SSRI antidepressant."},
+    {"label": "Key use", "text": "Depression, anxiety, and some other mood disorders."},
+    {"label": "Nursing care", "text": "It takes weeks to help mood. Watch for suicidal thoughts early. Do not combine it with an MAOI. Report signs of serotonin syndrome. Do not stop it suddenly."}
+  ]},
+  {"id": "med-haloperidol", "deck": "meds", "title": "Haloperidol", "lines": [
+    {"label": "Class", "text": "First-generation antipsychotic."},
+    {"label": "Key use", "text": "Psychosis and severe agitation."},
+    {"label": "Nursing care", "text": "Watch for muscle stiffness, restlessness, and tremor. A rare emergency is neuroleptic malignant syndrome: high fever and rigidity. It can prolong the QT interval. Older adults have a higher fall risk."}
+  ]},
+  {"id": "med-lorazepam", "deck": "meds", "title": "Lorazepam", "lines": [
+    {"label": "Class", "text": "Benzodiazepine."},
+    {"label": "Key use", "text": "Anxiety, seizures, and alcohol withdrawal."},
+    {"label": "Nursing care", "text": "Watch sedation and breathing, especially with opioids. It causes falls. Do not stop long-term use suddenly. Flumazenil is a reversal agent but can cause seizures, so it is rarely used."}
+  ]},
+  {"id": "med-vancomycin", "deck": "meds", "title": "Vancomycin", "lines": [
+    {"label": "Class", "text": "Glycopeptide antibiotic."},
+    {"label": "Key use", "text": "Serious gram-positive infections, including MRSA. Oral doses stay in the gut and treat C. difficile."},
+    {"label": "Nursing care", "text": "Infuse it slowly to reduce flushing. Watch kidneys and hearing. A fast infusion reaction is not the same as anaphylaxis unless there is wheezing or shock."}
+  ]},
+  {"id": "med-gentamicin", "deck": "meds", "title": "Gentamicin", "lines": [
+    {"label": "Class", "text": "Aminoglycoside antibiotic."},
+    {"label": "Key use", "text": "Serious gram-negative infections."},
+    {"label": "Nursing care", "text": "It can harm kidneys and hearing. Report ringing in the ears or a drop in urine. Levels are timed per pharmacy. Do not mix it in the same syringe as a penicillin."}
+  ]},
+  {"id": "med-acetaminophen", "deck": "meds", "title": "Acetaminophen", "lines": [
+    {"label": "Class", "text": "Analgesic and antipyretic."},
+    {"label": "Key use", "text": "Pain and fever. It does not reduce inflammation the way an NSAID does."},
+    {"label": "Nursing care", "text": "Count every product that contains it. Healthy adults usually stay at or under 4 grams in 24 hours, and many older adults or people with liver disease use a lower cap. The antidote is acetylcysteine."}
+  ]},
+  {"id": "med-ibuprofen", "deck": "meds", "title": "Ibuprofen", "lines": [
+    {"label": "Class", "text": "Nonsteroidal anti-inflammatory drug."},
+    {"label": "Key use", "text": "Pain, fever, and inflammation."},
+    {"label": "Nursing care", "text": "Take it with food. It can hurt kidneys, raise blood pressure, and cause stomach bleeding. Avoid it late in pregnancy and use caution in heart failure."}
+  ]},
+  {"id": "med-potassium", "deck": "meds", "title": "Potassium chloride", "lines": [
+    {"label": "Class", "text": "Electrolyte replacement."},
+    {"label": "Key use", "text": "Prevents or treats low potassium."},
+    {"label": "Nursing care", "text": "Never give it by intravenous push. Oral doses go with food and fluid. Check the level and urine output. A common peripheral infusion limit is 10 mEq per hour unless a monitored order says otherwise."}
+  ]},
+  {"id": "med-calcium", "deck": "meds", "title": "Calcium gluconate", "lines": [
+    {"label": "Class", "text": "Intravenous calcium salt."},
+    {"label": "Key use", "text": "Protects the heart in severe hyperkalemia and treats magnesium toxicity."},
+    {"label": "Nursing care", "text": "Give it intravenously and slowly. It stabilizes the heart in high potassium but does not remove potassium. Extravasation can injure tissue."}
+  ]},
+  {"id": "med-oxytocin", "deck": "meds", "title": "Oxytocin", "lines": [
+    {"label": "Class", "text": "Uterotonic."},
+    {"label": "Key use", "text": "Induces or augments labor and treats postpartum bleeding from a soft uterus."},
+    {"label": "Nursing care", "text": "Use a pump. Watch contractions and the fetal heart rate. Stop it for more than 5 contractions in 10 minutes or for a concerning fetal heart rate, turn the client, and call the provider."}
+  ]},
+  {"id": "med-magnesium", "deck": "meds", "title": "Magnesium sulfate", "lines": [
+    {"label": "Class", "text": "Electrolyte and anticonvulsant in obstetrics."},
+    {"label": "Key use", "text": "Prevents seizures in preeclampsia. It is also used for some low-magnesium states."},
+    {"label": "Nursing care", "text": "Check reflexes, respirations, and urine output. Stop the infusion for absent reflexes, slow breathing, or very low urine output. Calcium gluconate is the antidote. Flushing during the load can be expected."}
+  ]},
+  {"id": "med-epinephrine", "deck": "meds", "title": "Epinephrine injection", "lines": [
+    {"label": "Class", "text": "Adrenergic agonist."},
+    {"label": "Key use", "text": "First drug for anaphylaxis."},
+    {"label": "Nursing care", "text": "Inject into the mid-outer thigh. It may be repeated as ordered. A fast pulse is expected. Antihistamines do not replace it. Seek emergency care after use."}
+  ]},
+  {"id": "med-lactulose", "deck": "meds", "title": "Lactulose", "lines": [
+    {"label": "Class", "text": "Osmotic laxative used for encephalopathy."},
+    {"label": "Key use", "text": "Lowers ammonia effect in hepatic encephalopathy."},
+    {"label": "Nursing care", "text": "It is often titrated to about 2 or 3 soft stools a day. Judge success by clearer thinking, not by endless diarrhea."}
+  ]},
+  {"id": "med-alendronate", "deck": "meds", "title": "Alendronate", "lines": [
+    {"label": "Class", "text": "Bisphosphonate."},
+    {"label": "Key use", "text": "Prevention and treatment of osteoporosis."},
+    {"label": "Nursing care", "text": "Take it in the morning with a full glass of water, on an empty stomach, and stay upright for at least 30 minutes. Report jaw pain or trouble swallowing."}
+  ]}
+]

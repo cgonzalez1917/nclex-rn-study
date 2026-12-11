@@ -1,0 +1,169 @@
+{
+  "id": "case-sep",
+  "title": "Harold Brooks, 78 years old: pneumonia and confusion",
+  "tabs": [
+    {
+      "id": "history",
+      "title": "History",
+      "body": "Harold Brooks, 78, was admitted yesterday for pneumonia. He has no known heart failure. He is allergic to strawberries, not to antibiotics. This morning the nurse finds him newly confused."
+    },
+    {
+      "id": "notes",
+      "title": "Nurses' Notes",
+      "body": "0800. He was oriented last night. Now he does not know the month. Skin is warm and flushed. Lungs have crackles at the right base, the same area as yesterday. He is making less urine."
+    },
+    {
+      "id": "vitals",
+      "title": "Vital Signs",
+      "columns": ["Time", "BP", "HR", "RR", "Temp", "SpO2"],
+      "rows": [["0800", "86/48", "122", "28", "38.8 C", "91% on 2 L"]]
+    },
+    {
+      "id": "labs",
+      "title": "Laboratory Results",
+      "columns": ["Test", "Result"],
+      "rows": [["WBC", "18,400/mm3"], ["Lactate", "4.2 mmol/L"], ["Creatinine", "1.6 mg/dL, was 0.9 yesterday"]]
+    }
+  ],
+  "items": [
+    {
+      "id": "case-sep-1",
+      "type": "sata",
+      "category": "physiological",
+      "subcategory": "physiological-adaptation",
+      "difficulty": 3,
+      "step": "recognize-cues",
+      "stem": "Which findings are cues that Harold is getting worse? Select all that apply.",
+      "options": [
+        {"id": "a", "text": "New confusion.", "rationale": "A new change in thinking in an older adult with infection is a warning, not 'just age.'"},
+        {"id": "b", "text": "Blood pressure 86/48 and pulse 122.", "rationale": "Low pressure and a fast pulse mean poor perfusion."},
+        {"id": "c", "text": "Lactate 4.2 mmol/L and urine output falling.", "rationale": "A high lactate and low urine output show tissue perfusion is poor."},
+        {"id": "d", "text": "Oxygen saturation 91 percent on 2 liters with a respiratory rate of 28.", "rationale": "He is hypoxic and working hard to breathe."},
+        {"id": "e", "text": "An allergy to strawberries.", "rationale": "The allergy matters for the diet, but it is not a sign that the infection is worsening this morning."}
+      ],
+      "correct": ["a", "b", "c", "d"],
+      "rationale": "Confusion, shock-range vital signs, high lactate, low urine, and hypoxia are the cues. The strawberry allergy is background, not a new deterioration."
+    },
+    {
+      "id": "case-sep-2",
+      "type": "multiple-choice",
+      "category": "physiological",
+      "subcategory": "physiological-adaptation",
+      "difficulty": 3,
+      "step": "analyze-cues",
+      "stem": "Which explanation best links these findings?",
+      "options": [
+        {"id": "a", "text": "Pneumonia is progressing to septic shock, with poor perfusion.", "rationale": "Infection, fever, low pressure, warm flushed skin, confusion, and high lactate fit septic shock."},
+        {"id": "b", "text": "This is only cardiogenic shock, because any fast pulse means pump failure.", "rationale": "Cardiogenic shock is usually cool and clammy with pulmonary edema. He has no heart-failure history, and the skin is warm."},
+        {"id": "c", "text": "Confusion in anyone over 75 is expected and needs no action.", "rationale": "New confusion is a clinical change. It is not dismissed because of age."},
+        {"id": "d", "text": "The lactate is high because he ate breakfast.", "rationale": "A lactate of 4.2 mmol/L is not explained by a meal. It signals poor perfusion."}
+      ],
+      "correct": "a",
+      "rationale": "The source is pneumonia, and the new shock picture is sepsis. Warm flushed skin early in sepsis differs from the cool, wet skin of cardiogenic shock."
+    },
+    {
+      "id": "case-sep-3",
+      "type": "dropdown-cloze",
+      "category": "physiological",
+      "subcategory": "physiological-adaptation",
+      "difficulty": 4,
+      "step": "prioritize-hypotheses",
+      "stem": "Complete the statement about what the nurse handles first for Harold.",
+      "parts": [
+        {"kind": "text", "text": "The first threats are "},
+        {"kind": "blank", "id": "b1", "aria": "priority", "options": [
+          {"id": "ox", "text": "low oxygen and low blood pressure", "rationale": "Breathing and circulation are failing and come before routine care."},
+          {"id": "bath", "text": "a delayed bath", "rationale": "Hygiene can wait."},
+          {"id": "menu", "text": "the lunch menu", "rationale": "A menu is not the priority while he is in shock."}
+        ]},
+        {"kind": "text", "text": ". The nurse should "},
+        {"kind": "blank", "id": "b2", "aria": "action", "options": [
+          {"id": "help", "text": "raise the head of the bed, increase oxygen, and call for help to start fluids and antibiotics", "rationale": "Support breathing and perfusion and get the sepsis bundle moving."},
+          {"id": "walk", "text": "walk him to radiology before oxygen is changed", "rationale": "He is too unstable to walk, and oxygen comes first."},
+          {"id": "wait", "text": "wait two hours to see if the confusion clears", "rationale": "Septic shock is not watched for hours without treatment."}
+        ]},
+        {"kind": "text", "text": "."}
+      ],
+      "correct": {"b1": "ox", "b2": "help"},
+      "rationale": "Prioritize hypoxia and shock. Raise the head of the bed, increase oxygen toward a safe saturation, and get help for fluids and antibiotics. Do not delay for a bath or a walk."
+    },
+    {
+      "id": "case-sep-4",
+      "type": "sata",
+      "category": "physiological",
+      "subcategory": "reduction-of-risk",
+      "difficulty": 4,
+      "step": "generate-solutions",
+      "stem": "Which actions belong in the immediate plan? Select all that apply.",
+      "options": [
+        {"id": "a", "text": "Draw blood cultures if that will not delay the antibiotic.", "rationale": "Cultures are useful when they do not postpone the first antibiotic dose."},
+        {"id": "b", "text": "Give a broad-spectrum antibiotic as soon as it is ordered.", "rationale": "Antibiotics for sepsis are urgent."},
+        {"id": "c", "text": "Give an isotonic fluid bolus as ordered and recheck pressure and urine output.", "rationale": "He needs volume. The amount follows the order and his response. He has no known heart failure, but an older adult is still reassessed so he is not flooded."},
+        {"id": "d", "text": "Start a diuretic first to clear the crackles.", "rationale": "The crackles are the pneumonia. A diuretic in shock can worsen perfusion."},
+        {"id": "e", "text": "Keep him nothing by mouth until he is more alert.", "rationale": "A confused client in respiratory distress should not be fed."}
+      ],
+      "correct": ["a", "b", "c", "e"],
+      "rationale": "The immediate plan is oxygen, fluids, cultures if they do not delay care, and prompt antibiotics. Do not lead with a diuretic. Do not feed him while he is confused and working to breathe."
+    },
+    {
+      "id": "case-sep-5",
+      "type": "ordered-response",
+      "category": "physiological",
+      "subcategory": "physiological-adaptation",
+      "difficulty": 3,
+      "step": "take-action",
+      "stem": "The nurse is alone in the room for the first minute. Place the actions in the order they should happen.",
+      "options": [
+        {"id": "a", "text": "Sit him up and increase oxygen while calling for help.", "rationale": "His saturation is 91 percent and he is breathing 28 times a minute. Breathing support and a call for help are first."},
+        {"id": "b", "text": "Make sure a large intravenous line is available for fluids.", "rationale": "Once help is coming and oxygen is on, access is needed for the fluid bolus."},
+        {"id": "c", "text": "Collect cultures if they are ready and will not delay the antibiotic.", "rationale": "Cultures come before the antibiotic only when they do not cause a meaningful delay."},
+        {"id": "d", "text": "Start the ordered antibiotic.", "rationale": "The antibiotic follows quickly. It is not postponed for nonurgent tasks."}
+      ],
+      "correct": ["a", "b", "c", "d"],
+      "rationale": "Support breathing and get help, secure access for fluids, obtain cultures if that is immediate, and give the antibiotic. None of these steps waits on a bath or a meal."
+    },
+    {
+      "id": "case-sep-6",
+      "type": "matrix-mc",
+      "category": "physiological",
+      "subcategory": "physiological-adaptation",
+      "difficulty": 3,
+      "step": "evaluate-outcomes",
+      "update": {
+        "note": "Two hours after oxygen, fluids, and the first antibiotic.",
+        "tabs": [
+          {
+            "id": "vitals",
+            "title": "Vital Signs",
+            "columns": ["Time", "BP", "HR", "RR", "Urine this hour", "SpO2"],
+            "rows": [["1000", "104/66", "98", "22", "40 mL", "95% on 4 L"]]
+          },
+          {
+            "id": "labs",
+            "title": "Laboratory Results",
+            "columns": ["Test", "Earlier", "Now"],
+            "rows": [["Lactate", "4.2", "2.4"]]
+          },
+          {
+            "id": "notes",
+            "title": "Nurses' Notes",
+            "body": "1000. Harold knows he is in the hospital. He is still weak but follows commands."
+          }
+        ]
+      },
+      "stem": "For each finding, choose whether it shows improvement.",
+      "columns": [
+        {"id": "better", "text": "Improving"},
+        {"id": "worse", "text": "Not improving"}
+      ],
+      "rows": [
+        {"id": "bp", "text": "Blood pressure 104/66 and pulse 98.", "rationale": "Pressure has come up from 86/48 and the pulse has slowed. Perfusion is better."},
+        {"id": "lac", "text": "Lactate down from 4.2 to 2.4 mmol/L.", "rationale": "A falling lactate means tissue perfusion is improving. It is not fully normal yet."},
+        {"id": "mind", "text": "He knows he is in the hospital.", "rationale": "Clearer thinking is improvement from being unable to name the month."},
+        {"id": "goal", "text": "A plan to stop antibiotics tonight because he looks better.", "rationale": "One better set of vital signs does not mean the antibiotic course stops tonight. Stopping early risks relapse."}
+      ],
+      "correct": {"bp": "better", "lac": "better", "mind": "better", "goal": "worse"},
+      "rationale": "Better pressure, a slower pulse, a falling lactate, more urine, and clearer thinking show the first treatments are helping. Antibiotics are not stopped the same day just because he looks better."
+    }
+  ]
+}
