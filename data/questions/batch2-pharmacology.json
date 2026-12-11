@@ -781,7 +781,7 @@
       {
         "id": "hep",
         "text": "Heparin",
-        "rationale": "Bleeding is the major risk. The lab target on the report is used rather than one universal aPTT number."
+        "rationale": "Bleeding is the major risk. On unfractionated heparin, a therapeutic aPTT is about 1.5 to 2.5 times the control, often around 60 to 80 seconds depending on the lab."
       },
       {
         "id": "ins",
@@ -803,7 +803,13 @@
         "glu",
         "k"
       ]
-    }
+    },
+    "sources": [
+      {
+        "label": "Saunders Q&A Review for the NCLEX-RN Examination, 9th ed. (ISBN 978-0323932530)",
+        "isbn": "978-0323932530"
+      }
+    ]
   },
   {
     "id": "b2-pharm-21",

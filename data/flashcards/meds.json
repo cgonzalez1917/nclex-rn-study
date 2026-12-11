@@ -37,12 +37,16 @@
   {"id": "med-digoxin", "deck": "meds", "title": "Digoxin", "lines": [
     {"label": "Class", "text": "Cardiac glycoside."},
     {"label": "Key use", "text": "Heart failure and rate control in some arrhythmias."},
-    {"label": "Nursing care", "text": "Count the apical pulse for a full minute. Hold an adult dose for a rate under 60 unless the order sets another number. Low potassium raises toxicity. Nausea and vision changes are warning signs. The label links levels under 0.5 ng/mL with less effect and levels above 2 ng/mL with more toxicity. Heart-failure plans often aim for about 0.5 to less than 0.9 ng/mL."}
+    {"label": "Nursing care", "text": "Check the apical pulse for a full minute. Hold the dose and notify the provider if it is under 60 bpm in an adult, unless the order sets another number. Low potassium raises toxicity. Nausea and vision changes are warning signs. The therapeutic serum level is 0.5 to 2.0 ng/mL. For heart failure, the target is often kept at the lower end of that range."}
   ],
     "sources": [
       {
         "label": "DailyMed digoxin tablet label",
         "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5b2d10d0-6e9d-4c39-a025-6b2f30ff6243"
+      },
+      {
+        "label": "Saunders Q&A Review for the NCLEX-RN Examination, 9th ed. (ISBN 978-0323932530)",
+        "isbn": "978-0323932530"
       }
     ]},
   {"id": "med-warfarin", "deck": "meds", "title": "Warfarin", "lines": [
@@ -53,8 +57,14 @@
   {"id": "med-heparin", "deck": "meds", "title": "Heparin", "lines": [
     {"label": "Class", "text": "Anticoagulant."},
     {"label": "Key use", "text": "Treatment and prevention of clots, including during acute coronary events."},
-    {"label": "Nursing care", "text": "Follow the laboratory aPTT or anti-Xa range. Watch for bleeding and falling platelets. Protamine reverses it. Do not give it intramuscularly."}
-  ]},
+    {"label": "Nursing care", "text": "On unfractionated heparin, a therapeutic aPTT is about 1.5 to 2.5 times the control, often around 60 to 80 seconds depending on the lab. Watch for bleeding and falling platelets. Protamine reverses it. Do not give it intramuscularly."}
+  ],
+    "sources": [
+      {
+        "label": "Saunders Q&A Review for the NCLEX-RN Examination, 9th ed. (ISBN 978-0323932530)",
+        "isbn": "978-0323932530"
+      }
+    ]},
   {"id": "med-enoxaparin", "deck": "meds", "title": "Enoxaparin", "lines": [
     {"label": "Class", "text": "Low-molecular-weight heparin."},
     {"label": "Key use", "text": "Prevention and treatment of clots."},
@@ -168,13 +178,25 @@
   {"id": "med-phenytoin", "deck": "meds", "title": "Phenytoin", "lines": [
     {"label": "Class", "text": "Antiseizure drug."},
     {"label": "Key use", "text": "Prevention and treatment of seizures."},
-    {"label": "Nursing care", "text": "Total levels are often 10 to 20 mcg/mL, and unbound levels are often 1 to 2 mcg/mL. Do not stop it suddenly. Report rash, unsteady gait, or severe drowsiness. Gum overgrowth needs mouth care. Tube feeds are separated from the dose."}
-  ]},
+    {"label": "Nursing care", "text": "The therapeutic level is 10 to 20 mcg/mL. Do not stop it suddenly. Report rash, unsteady gait, or severe drowsiness. Gum overgrowth needs mouth care. Tube feeds are separated from the dose."}
+  ],
+    "sources": [
+      {
+        "label": "Saunders Q&A Review for the NCLEX-RN Examination, 9th ed. (ISBN 978-0323932530)",
+        "isbn": "978-0323932530"
+      }
+    ]},
   {"id": "med-lithium", "deck": "meds", "title": "Lithium", "lines": [
     {"label": "Class", "text": "Mood stabilizer."},
     {"label": "Key use", "text": "Bipolar disorder."},
-    {"label": "Nursing care", "text": "Maintenance targets differ by label. A long-used range is 0.6 to 1.2 mEq/L, and a current label aims at 0.8 to 1.0 mEq/L for maintenance and 0.8 to 1.2 during acute mania. Keep salt and fluids steady. Vomiting, coarse tremor, and confusion suggest toxicity. NSAIDs and dehydration raise the level."}
-  ]},
+    {"label": "Nursing care", "text": "The maintenance therapeutic level is 0.6 to 1.2 mEq/L. Keep salt and fluids steady. Vomiting, coarse tremor, and confusion suggest toxicity. NSAIDs and dehydration raise the level."}
+  ],
+    "sources": [
+      {
+        "label": "Saunders Q&A Review for the NCLEX-RN Examination, 9th ed. (ISBN 978-0323932530)",
+        "isbn": "978-0323932530"
+      }
+    ]},
   {"id": "med-sertraline", "deck": "meds", "title": "Sertraline", "lines": [
     {"label": "Class", "text": "SSRI antidepressant."},
     {"label": "Key use", "text": "Depression, anxiety, and some other mood disorders."},

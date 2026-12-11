@@ -22,7 +22,7 @@ Shared fields on every scored item:
 - `exhibit` (optional): `{ "title", "body" }` or `{ "title", "columns", "rows" }`.
 - `tags` (optional): lowercase words. Practice can filter with `practice.html?tag=` plus `sub`.
 - `specialty` (optional): one of `med-surg`, `critical-care`, `peds`, `maternity`, `psych`, `community`, `fundamentals`. Practice can filter on it. Leave it off when a question is not tied to one of these areas.
-- `sources` (optional): array of `{ "label", "url" }`. Shown under the rationale. Every URL must be `https` and must be a free official or open source: NCSBN, CDC, FDA or DailyMed, USPSTF, AHA or ASA, CMS, NIH or MedlinePlus, StatPearls or NCBI Bookshelf, OpenStax, WHO, or AHRQ. Do not cite a commercial book. Cite a source only for a fact you checked in it.
+- `sources` (optional): array of `{ "label", "url" }` or, for a print edition that was the value check, `{ "label", "isbn" }`. Shown under the rationale. Every URL must be `https` and must be a free official or open source: NCSBN, CDC, FDA or DailyMed, USPSTF, AHA or ASA, CMS, NIH or MedlinePlus, StatPearls or NCBI Bookshelf, OpenStax, WHO, or AHRQ. A print ISBN is 13 digits written as `978-` plus 10 digits, and the label names the book and edition. Do not paste or adapt that book's questions or sentences. Cite a source only for a fact you checked in it.
 
 Every choice needs its own `rationale` that says why it is right or wrong.
 
@@ -49,7 +49,7 @@ Files in `data/notes/` are arrays. List each file in `data/manifest.json` under 
 - `topics`: lowercase tags
 - `paragraphs`: the note, 300 to 600 words together, in your own words
 - `practice`: at least one `{ "label", "href" }` with `href` starting `practice.html?`
-- `sources`: at least one `{ "label", "url" }`, same host rules as questions
+- `sources`: at least one `{ "label", "url" }` or `{ "label", "isbn" }`, same rules as questions
 
 Link OpenStax and StatPearls. Summarize them. Do not paste or adapt their sentences.
 
@@ -69,6 +69,6 @@ A case file is one object:
 - `lines`: at least two `{ "label", "text" }`
 - Medication cards need a line labeled with “class” and one with “use”.
 - Lab cards need a line labeled with “range” or “reference”.
-- `sources` (optional): same `{ "label", "url" }` array as on a question. The card shows them on the back.
+- `sources` (optional): same `{ "label", "url" }` or `{ "label", "isbn" }` array as on a question. The card shows them on the back.
 
 Write original scenarios. Do not copy commercial question banks or the licensure exam’s sample items.

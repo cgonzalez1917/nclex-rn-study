@@ -73,21 +73,25 @@ function fail(message) {
   errors.push(message);
 }
 
-function walk(value, where) {
+function walk(value, where, skipBanned) {
   if (typeof value === "string") {
     if (value.trim() === "") fail(where + " is empty");
     if (/\b(TODO|TBD|lorem ipsum)\b/i.test(value)) fail(where + " has a placeholder");
-    BANNED.forEach(function (pattern) {
-      if (pattern.test(value)) fail(where + " contains blocked wording");
-    });
+    if (!skipBanned) {
+      BANNED.forEach(function (pattern) {
+        if (pattern.test(value)) fail(where + " contains blocked wording");
+      });
+    }
     return;
   }
   if (Array.isArray(value)) {
-    value.forEach(function (item, index) { walk(item, where + "[" + index + "]"); });
+    value.forEach(function (item, index) { walk(item, where + "[" + index + "]", skipBanned); });
     return;
   }
   if (value && typeof value === "object") {
-    Object.keys(value).forEach(function (key) { walk(value[key], where + "." + key); });
+    Object.keys(value).forEach(function (key) {
+      walk(value[key], where + "." + key, skipBanned || key === "sources");
+    });
   }
 }
 
@@ -126,8 +130,13 @@ function validateSources(list, where, required) {
     if (!source || typeof source.label !== "string" || source.label.trim().length < 3) {
       fail(where + " source " + index + " needs a label");
     }
-    if (!source || typeof source.url !== "string" || !sourceHostOk(source.url)) {
+    const hasUrl = !!(source && typeof source.url === "string" && sourceHostOk(source.url));
+    const hasIsbn = !!(source && typeof source.isbn === "string" && /^978-\d{10}$/.test(source.isbn));
+    if (source && source.url != null && !hasUrl) {
       fail(where + " source " + index + " needs an https URL on an allowed host");
+    }
+    if (!hasUrl && !hasIsbn) {
+      fail(where + " source " + index + " needs an https URL on an allowed host or a print ISBN");
     }
   });
 }

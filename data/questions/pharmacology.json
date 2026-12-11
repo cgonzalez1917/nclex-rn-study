@@ -32,13 +32,17 @@
       }
     ],
     "correct": "b",
-    "rationale": "Count the adult apical pulse for one minute before digoxin. Hold the dose if it is under 60, unless a different parameter is written, and tell the provider. Low potassium raises the risk of toxicity. The label links levels under 0.5 ng/mL with less effect and levels above 2 ng/mL with more toxicity. For heart failure, current guidance aims for about 0.5 to less than 0.9 ng/mL."
+    "rationale": "Check the apical pulse for a full minute. Hold the dose and notify the provider if it is under 60 bpm in an adult, unless a different parameter is written. Low potassium raises the risk of toxicity. The therapeutic serum level is 0.5 to 2.0 ng/mL. When digoxin is used for heart failure, the target is often kept at the lower end of that range."
   ,
     "specialty": "med-surg",
     "sources": [
       {
         "label": "DailyMed digoxin tablet label",
         "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5b2d10d0-6e9d-4c39-a025-6b2f30ff6243"
+      },
+      {
+        "label": "Saunders Q&A Review for the NCLEX-RN Examination, 9th ed. (ISBN 978-0323932530)",
+        "isbn": "978-0323932530"
       }
     ]},
   {
@@ -182,9 +186,15 @@
       }
     ],
     "correct": "a",
-    "rationale": "Heparin reversal is protamine. Warfarin reversal is vitamin K. Heparin is monitored with aPTT or anti-Xa using the laboratory's range, not one universal aPTT number. Watch for bleeding and for a falling platelet count that could be heparin-induced thrombocytopenia."
+    "rationale": "Heparin reversal is protamine. Warfarin reversal is vitamin K. On unfractionated heparin, a therapeutic aPTT is about 1.5 to 2.5 times the control, often around 60 to 80 seconds depending on the lab. Watch for bleeding and for a falling platelet count that could be heparin-induced thrombocytopenia."
   ,
-    "specialty": "med-surg"},
+    "specialty": "med-surg",
+    "sources": [
+      {
+        "label": "Saunders Q&A Review for the NCLEX-RN Examination, 9th ed. (ISBN 978-0323932530)",
+        "isbn": "978-0323932530"
+      }
+    ]},
   {
     "id": "pharm-06",
     "type": "multiple-choice",
@@ -362,9 +372,15 @@
       }
     ],
     "correct": "a",
-    "rationale": "Maintenance targets differ by label. A long-used range is 0.6 to 1.2 mEq/L, and a current label aims at 0.8 to 1.0 mEq/L for maintenance and 0.8 to 1.2 during acute mania. Levels of 1.5 mEq/L and higher are toxic on older labeling. Vomiting, diarrhea, coarse tremor, confusion, and unsteady gait suggest toxicity. Hold the drug, hydrate as ordered, and check a level drawn about 12 hours after a dose. Steady salt and fluid intake prevent swings. Thiazides and NSAIDs can raise the level."
+    "rationale": "The maintenance therapeutic level is 0.6 to 1.2 mEq/L. Vomiting, diarrhea, coarse tremor, confusion, and unsteady gait suggest toxicity. Hold the drug, hydrate as ordered, and check a level drawn about 12 hours after a dose. Steady salt and fluid intake prevent swings. Thiazides and NSAIDs can raise the level."
   ,
-    "specialty": "psych"},
+    "specialty": "psych",
+    "sources": [
+      {
+        "label": "Saunders Q&A Review for the NCLEX-RN Examination, 9th ed. (ISBN 978-0323932530)",
+        "isbn": "978-0323932530"
+      }
+    ]},
   {
     "id": "pharm-11",
     "type": "sata",
@@ -1000,7 +1016,7 @@
       {
         "id": "o1",
         "text": "10 and 20 mcg/mL",
-        "rationale": "The usual total phenytoin range is 10 to 20 mcg/mL. Unbound (free) phenytoin is often 1 to 2 mcg/mL."
+        "rationale": "The therapeutic phenytoin level is 10 to 20 mcg/mL."
       },
       {
         "id": "o2",
@@ -1009,8 +1025,8 @@
       },
       {
         "id": "o3",
-        "text": "0.5 and 2 ng/mL",
-        "rationale": "That range is the traditional digoxin range, not phenytoin."
+        "text": "0.5 to 2.0 ng/mL",
+        "rationale": "That range is the digoxin therapeutic serum level, not phenytoin."
       },
       {
         "id": "o4",
@@ -1027,9 +1043,15 @@
       "b1": "o1",
       "b2": "o2"
     },
-    "rationale": "Total phenytoin is often 10 to 20 mcg/mL, and unbound phenytoin is often 1 to 2 mcg/mL. Report imbalance, severe drowsiness, or rash. Do not stop the drug abruptly. Tube feedings can interfere with absorption, so the feed is paused around the dose per pharmacy guidance. Good mouth care helps with gum overgrowth."
+    "rationale": "The therapeutic phenytoin level is 10 to 20 mcg/mL. Report imbalance, severe drowsiness, or rash. Do not stop the drug abruptly. Tube feedings can interfere with absorption, so the feed is paused around the dose per pharmacy guidance. Good mouth care helps with gum overgrowth."
   ,
-    "specialty": "med-surg"},
+    "specialty": "med-surg",
+    "sources": [
+      {
+        "label": "Saunders Q&A Review for the NCLEX-RN Examination, 9th ed. (ISBN 978-0323932530)",
+        "isbn": "978-0323932530"
+      }
+    ]},
   {
     "id": "pharm-22",
     "type": "highlight-table",

@@ -56,27 +56,49 @@
     {"label": "Nursing notes", "text": "Some mechanical valves use a higher target. Compare the result with this client's goal, not with a universal number."}
   ]},
   {"id": "lab-aptt", "deck": "labs", "title": "aPTT", "lines": [
-    {"label": "Adult reference range", "text": "Often about 25 to 35 seconds, but reagents differ. Therapeutic heparin is a lab-specific multiple or an anti-Xa level."},
-    {"label": "Nursing notes", "text": "Do not memorize one therapeutic aPTT for every hospital. Use the protocol on the unit."}
-  ]},
+    {"label": "Adult reference range", "text": "Read an untreated aPTT per the lab reference range. On unfractionated heparin, a therapeutic aPTT is about 1.5 to 2.5 times the control, often around 60 to 80 seconds, and the seconds depend on the lab."},
+    {"label": "Nursing notes", "text": "Bleeding is assessed in the client, not only on the slip. Follow the heparin protocol on the unit."}
+  ],
+    "sources": [
+      {
+        "label": "Saunders Q&A Review for the NCLEX-RN Examination, 9th ed. (ISBN 978-0323932530)",
+        "isbn": "978-0323932530"
+      }
+    ]},
   {"id": "lab-digoxin", "deck": "labs", "title": "Digoxin level", "lines": [
-    {"label": "Adult reference range", "text": "The label links levels under 0.5 ng/mL with less effect and levels above 2 ng/mL with more toxicity. For heart failure, current guidance aims for about 0.5 to less than 0.9 ng/mL."},
-    {"label": "Nursing notes", "text": "Draw the level at the time the lab requests, often just before a dose or at least 6 hours after one. Nausea, vision changes, and a low potassium raise concern even when the number is not extremely high."}
+    {"label": "Adult reference range", "text": "The therapeutic serum level is 0.5 to 2.0 ng/mL. When digoxin is used for heart failure, the target is often kept at the lower end of that range."},
+    {"label": "Nursing notes", "text": "Check the apical pulse for a full minute. Hold the dose and notify the provider if it is under 60 bpm in an adult. Draw the level at the time the lab requests, often just before a dose or at least 6 hours after one."}
   ],
     "sources": [
       {
         "label": "DailyMed digoxin tablet label",
         "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5b2d10d0-6e9d-4c39-a025-6b2f30ff6243"
+      },
+      {
+        "label": "Saunders Q&A Review for the NCLEX-RN Examination, 9th ed. (ISBN 978-0323932530)",
+        "isbn": "978-0323932530"
       }
     ]},
   {"id": "lab-lithium", "deck": "labs", "title": "Lithium level", "lines": [
-    {"label": "Adult reference range", "text": "Labels differ. A long-used maintenance range is 0.6 to 1.2 mEq/L. A current label aims at 0.8 to 1.0 mEq/L for maintenance and 0.8 to 1.2 mEq/L during acute mania. Levels of 1.5 mEq/L and higher are toxic on older labeling."},
+    {"label": "Adult reference range", "text": "The maintenance therapeutic level is 0.6 to 1.2 mEq/L."},
     {"label": "Nursing notes", "text": "Draw the level about 12 hours after a dose. Coarse tremor, vomiting, and confusion suggest toxicity. Dehydration raises the level."}
-  ]},
+  ],
+    "sources": [
+      {
+        "label": "Saunders Q&A Review for the NCLEX-RN Examination, 9th ed. (ISBN 978-0323932530)",
+        "isbn": "978-0323932530"
+      }
+    ]},
   {"id": "lab-phenytoin", "deck": "labs", "title": "Phenytoin level", "lines": [
-    {"label": "Adult reference range", "text": "Total phenytoin is often 10 to 20 mcg/mL. Unbound (free) phenytoin is often 1 to 2 mcg/mL."},
+    {"label": "Adult reference range", "text": "The therapeutic level is 10 to 20 mcg/mL."},
     {"label": "Nursing notes", "text": "Low albumin changes how a total level should be read. Unsteady gait suggests a high level. A rash is reported at once."}
-  ]},
+  ],
+    "sources": [
+      {
+        "label": "Saunders Q&A Review for the NCLEX-RN Examination, 9th ed. (ISBN 978-0323932530)",
+        "isbn": "978-0323932530"
+      }
+    ]},
   {"id": "lab-abg", "deck": "labs", "title": "Arterial blood gas", "lines": [
     {"label": "Adult reference range", "text": "pH 7.35 to 7.45, PaCO2 35 to 45 mm Hg, HCO3 22 to 26 mEq/L, PaO2 80 to 100 mm Hg."},
     {"label": "Nursing notes", "text": "If the pH is low and the bicarbonate is low, think metabolic acidosis. If the pH is low and the carbon dioxide is high, think respiratory acidosis. The other gas value shows compensation."}

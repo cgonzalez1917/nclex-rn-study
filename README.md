@@ -38,9 +38,9 @@ Cloudflare Pages can serve the repository root with no build command. Pushing a 
 
 Write original scenarios. Do not copy commercial question banks, textbooks, or sample licensure items. Do not commit PDFs or copied tables. Every option needs a rationale that says why it is right or why it is wrong.
 
-If a fact is a specific number or a guideline, check it in a free official or open source and add a `sources` link. Allowed hosts are NCSBN, CDC, FDA and DailyMed, USPSTF, the American Heart Association and American Stroke Association, CMS, NIH and MedlinePlus, NCBI Bookshelf (including StatPearls), OpenStax, WHO, and AHRQ. OpenStax is CC BY-NC-SA and StatPearls is CC BY-NC-ND: link them and summarize in your own words. Do not paste or adapt their text. Do not cite a commercial book as the source of a fact.
+If a fact is a specific number or a guideline, check it in a free official or open source and add a `sources` link. Allowed hosts are NCSBN, CDC, FDA and DailyMed, USPSTF, the American Heart Association and American Stroke Association, CMS, NIH and MedlinePlus, NCBI Bookshelf (including StatPearls), OpenStax, WHO, and AHRQ. OpenStax is CC BY-NC-SA and StatPearls is CC BY-NC-ND: link them and summarize in your own words. Do not paste or adapt their text. A value checked in a print edition may cite that book by title, edition, and ISBN. Do not quote it.
 
-The public exam outline describes topics. Do not copy its sample items. Where hospitals disagree, leave the fact general. That includes a therapeutic aPTT, a troponin cutoff, newborn glucose, restraint renewal times, tube-feed residuals, time lying flat after a lumbar puncture, LPN or LVN intravenous scope, and a vancomycin trough.
+The public exam outline describes topics. Do not copy its sample items. Where hospitals disagree, leave the fact general. That includes a troponin cutoff, newborn glucose, restraint renewal times, tube-feed residuals, time lying flat after a lumbar puncture, LPN or LVN intravenous scope, and a vancomycin trough. A therapeutic aPTT on unfractionated heparin is about 1.5 to 2.5 times the control, often around 60 to 80 seconds, and the seconds still depend on the lab.
 
 Skip outdated teaching: letter pregnancy categories, Homan's sign, nitrofurazone, and meperidine for pancreatitis. See `sources.html` for the same rules.
 

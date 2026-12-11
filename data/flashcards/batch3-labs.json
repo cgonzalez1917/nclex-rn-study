@@ -291,11 +291,17 @@
     "lines": [
       {
         "label": "Reference",
-        "text": "There is no single therapeutic target on this site. Use the heparin protocol."
+        "text": "On unfractionated heparin, a therapeutic aPTT is about 1.5 to 2.5 times the control, often around 60 to 80 seconds. The seconds depend on the lab. An untreated result is read per the lab reference range."
       },
       {
         "label": "Nursing notes",
-        "text": "aPTT is used to watch unfractionated heparin. The therapeutic band is the lab's band, not a number from memory. Bleeding is assessed in the client, not only on the slip."
+        "text": "aPTT is used to watch unfractionated heparin. Bleeding is assessed in the client, not only on the slip. Follow the heparin protocol on the unit."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Saunders Q&A Review for the NCLEX-RN Examination, 9th ed. (ISBN 978-0323932530)",
+        "isbn": "978-0323932530"
       }
     ]
   },

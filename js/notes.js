@@ -7,12 +7,16 @@
     line.appendChild(document.createTextNode("Source: "));
     (sources || []).forEach(function (source, index) {
       if (index) line.appendChild(document.createTextNode(" · "));
-      line.appendChild(h("a", {
-        href: source.url,
-        rel: "noopener noreferrer",
-        target: "_blank",
-        text: source.label
-      }));
+      if (source.url) {
+        line.appendChild(h("a", {
+          href: source.url,
+          rel: "noopener noreferrer",
+          target: "_blank",
+          text: source.label
+        }));
+      } else {
+        line.appendChild(document.createTextNode(source.label));
+      }
     });
     return line;
   }
