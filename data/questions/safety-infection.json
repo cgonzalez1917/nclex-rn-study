@@ -978,5 +978,51 @@
       "b2": "o2"
     },
     "rationale": "See the client who is already trying to climb out of bed, especially after an opioid and with the alarm off. Comfort requests can follow once that client is safe."
+  },
+  {
+    "id": "saf-21",
+    "type": "ordered-response",
+    "category": "safe-effective-care",
+    "subcategory": "safety-infection",
+    "difficulty": 2,
+    "tags": [
+      "ppe"
+    ],
+    "stem": "A nurse is leaving a room and wore gloves, goggles, a gown, and a mask. Place removal in the usual order, first to last.",
+    "options": [
+      {
+        "id": "gloves",
+        "text": "Remove the gloves.",
+        "rationale": "The outsides of the gloves are the most contaminated, so they come off first, inside the room."
+      },
+      {
+        "id": "eyes",
+        "text": "Remove the goggles or face shield by the headband or ear pieces.",
+        "rationale": "Eye protection is next. It is lifted from the clean band, not by grabbing the front."
+      },
+      {
+        "id": "gown",
+        "text": "Remove the gown, touching the inside only, and turn it inward.",
+        "rationale": "The gown front and sleeves are contaminated. The inside is the cleaner surface to touch."
+      },
+      {
+        "id": "mask",
+        "text": "Remove the mask or respirator without touching the front.",
+        "rationale": "The front is contaminated. A surgical mask comes off in the room. A respirator comes off after leaving the room and closing the door."
+      },
+      {
+        "id": "hands",
+        "text": "Clean the hands.",
+        "rationale": "Hand hygiene is the last step, immediately after the equipment is off. Hands are also cleaned if they become dirty during removal."
+      }
+    ],
+    "correct": [
+      "gloves",
+      "eyes",
+      "gown",
+      "mask",
+      "hands"
+    ],
+    "rationale": "The usual removal order is gloves, then eye protection, then gown, then mask or respirator, then hand hygiene. Remove everything except a respirator before leaving the room. Take the respirator off after the door is closed. Gown and gloves can sometimes come off together, but gloves are not worn into the hallway."
   }
 ]

@@ -592,5 +592,40 @@
     ],
     "correct": "b",
     "rationale": "A glycated hemoglobin under 5.7 percent is the usual nondiabetic range, 5.7 to 6.4 percent is the prediabetes range, and 6.5 percent or higher supports diabetes. The provider confirms the result and plans next steps. Many nonpregnant adults who already have diabetes aim for a result under 7 percent unless frailty or hypoglycemia changes the goal."
+  },
+  {
+    "id": "hpm-15",
+    "type": "multiple-choice",
+    "category": "health-promotion",
+    "subcategory": "health-promotion",
+    "difficulty": 2,
+    "tags": [
+      "screening"
+    ],
+    "stem": "A 42-year-old client at average risk asks when screening mammograms usually start and how often they are done. Which response is best?",
+    "options": [
+      {
+        "id": "a",
+        "text": "For average risk, screening mammography is every 2 years from age 40 through age 74.",
+        "rationale": "That is the current screening schedule for average-risk clients in this age span. The provider still reviews personal risk."
+      },
+      {
+        "id": "b",
+        "text": "Average-risk screening starts at age 50 and is done every month.",
+        "rationale": "Starting at 50 was an older approach, and monthly mammograms are not the screening interval."
+      },
+      {
+        "id": "c",
+        "text": "One mammogram at age 30 finishes breast screening for life.",
+        "rationale": "A single early test is not a lifetime plan, and 30 is early for average-risk screening."
+      },
+      {
+        "id": "d",
+        "text": "Mammograms are only for clients who already feel a lump.",
+        "rationale": "Screening is for people without symptoms. A new lump needs a prompt visit, not a routine screening slot."
+      }
+    ],
+    "correct": "a",
+    "rationale": "For average risk, screening mammography is biennial from age 40 through 74. Clients with a gene change, chest radiation at a young age, or a prior high-risk breast finding need a different plan. A new lump is not watched until the next screening date."
   }
 ]

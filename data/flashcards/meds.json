@@ -37,7 +37,7 @@
   {"id": "med-digoxin", "deck": "meds", "title": "Digoxin", "lines": [
     {"label": "Class", "text": "Cardiac glycoside."},
     {"label": "Key use", "text": "Heart failure and rate control in some arrhythmias."},
-    {"label": "Nursing care", "text": "Count the apical pulse for a full minute. Hold for an adult rate under 60 unless the order says otherwise. Low potassium raises toxicity. Nausea and vision changes are warning signs. The traditional range is about 0.5 to 2.0 ng/mL, and many heart-failure plans aim low in that range."}
+    {"label": "Nursing care", "text": "Count the apical pulse for a full minute. Hold an adult dose for a rate under 60 unless the order sets another number. Low potassium raises toxicity. Nausea and vision changes are warning signs. The label links levels under 0.5 ng/mL with less effect and levels above 2 ng/mL with more toxicity. Heart-failure plans often aim for about 0.5 to less than 0.9 ng/mL."}
   ]},
   {"id": "med-warfarin", "deck": "meds", "title": "Warfarin", "lines": [
     {"label": "Class", "text": "Vitamin K antagonist anticoagulant."},
@@ -102,7 +102,7 @@
   {"id": "med-metformin", "deck": "meds", "title": "Metformin", "lines": [
     {"label": "Class", "text": "Biguanide."},
     {"label": "Key use", "text": "Type 2 diabetes. It lowers glucose production by the liver."},
-    {"label": "Nursing care", "text": "Stomach upset is common. Hypoglycemia is uncommon when it is used alone. Hold it in dehydration or poor kidney function, and follow the contrast-dye plan. Lactic acidosis is rare but serious."}
+    {"label": "Nursing care", "text": "Stomach upset is common. Hypoglycemia is uncommon when it is used alone. Hold it in dehydration or poor kidney function. Around iodinated contrast, kidney function and the order decide whether to hold it, because the label and radiology guidance do not share one cutoff. If it is held, kidney function is rechecked before restart. Lactic acidosis is rare but serious."}
   ]},
   {"id": "med-glipizide", "deck": "meds", "title": "Glipizide", "lines": [
     {"label": "Class", "text": "Sulfonylurea."},
@@ -162,17 +162,17 @@
   {"id": "med-phenytoin", "deck": "meds", "title": "Phenytoin", "lines": [
     {"label": "Class", "text": "Antiseizure drug."},
     {"label": "Key use", "text": "Prevention and treatment of seizures."},
-    {"label": "Nursing care", "text": "Total levels are often 10 to 20 mcg/mL. Do not stop it suddenly. Report rash, unsteady gait, or severe drowsiness. Gum overgrowth needs mouth care. Tube feeds are separated from the dose."}
+    {"label": "Nursing care", "text": "Total levels are often 10 to 20 mcg/mL, and unbound levels are often 1 to 2 mcg/mL. Do not stop it suddenly. Report rash, unsteady gait, or severe drowsiness. Gum overgrowth needs mouth care. Tube feeds are separated from the dose."}
   ]},
   {"id": "med-lithium", "deck": "meds", "title": "Lithium", "lines": [
     {"label": "Class", "text": "Mood stabilizer."},
     {"label": "Key use", "text": "Bipolar disorder."},
-    {"label": "Nursing care", "text": "Maintenance levels are often 0.6 to 1.2 mEq/L. Keep salt and fluids steady. Vomiting, coarse tremor, and confusion suggest toxicity. NSAIDs and dehydration raise the level."}
+    {"label": "Nursing care", "text": "Maintenance targets differ by label. A long-used range is 0.6 to 1.2 mEq/L, and a current label aims at 0.8 to 1.0 mEq/L for maintenance and 0.8 to 1.2 during acute mania. Keep salt and fluids steady. Vomiting, coarse tremor, and confusion suggest toxicity. NSAIDs and dehydration raise the level."}
   ]},
   {"id": "med-sertraline", "deck": "meds", "title": "Sertraline", "lines": [
     {"label": "Class", "text": "SSRI antidepressant."},
     {"label": "Key use", "text": "Depression, anxiety, and some other mood disorders."},
-    {"label": "Nursing care", "text": "It takes weeks to help mood. Watch for suicidal thoughts early. Do not combine it with an MAOI. Report signs of serotonin syndrome. Do not stop it suddenly."}
+    {"label": "Nursing care", "text": "It takes weeks to help mood. Watch for suicidal thoughts early. Do not combine it with an MAOI. After stopping sertraline, wait at least 14 days before an MAOI, and wait at least 14 days after stopping an MAOI before starting sertraline. Report signs of serotonin syndrome. Do not stop it suddenly."}
   ]},
   {"id": "med-haloperidol", "deck": "meds", "title": "Haloperidol", "lines": [
     {"label": "Class", "text": "First-generation antipsychotic."},
@@ -217,7 +217,7 @@
   {"id": "med-oxytocin", "deck": "meds", "title": "Oxytocin", "lines": [
     {"label": "Class", "text": "Uterotonic."},
     {"label": "Key use", "text": "Induces or augments labor and treats postpartum bleeding from a soft uterus."},
-    {"label": "Nursing care", "text": "Use a pump. Watch contractions and the fetal heart rate. Stop it for more than 5 contractions in 10 minutes or for a concerning fetal heart rate, turn the client, and call the provider."}
+    {"label": "Nursing care", "text": "Use a pump. Stop or decrease the infusion for tachysystole or a nonreassuring fetal heart rate, turn the client, and call the provider. Tachysystole is more than 5 contractions in 10 minutes, averaged over 30 minutes."}
   ]},
   {"id": "med-magnesium", "deck": "meds", "title": "Magnesium sulfate", "lines": [
     {"label": "Class", "text": "Electrolyte and anticonvulsant in obstetrics."},

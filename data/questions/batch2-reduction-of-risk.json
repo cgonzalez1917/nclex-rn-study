@@ -7,7 +7,7 @@
     "difficulty": 3,
     "specialty": "med-surg",
     "stem": "A client is scheduled for a CT scan with intravenous iodinated contrast. Which action is the priority before the scan?",
-    "rationale": "A prior reaction to contrast and the client's kidney function are the safety checks. Metformin is held around iodinated contrast according to the plan because of the risk of lactic acidosis if the kidneys are injured. A shellfish allergy is not, by itself, the same thing as a contrast allergy.",
+    "rationale": "A prior reaction to contrast and the client's kidney function are the safety checks. Whether to hold metformin around iodinated contrast depends on kidney function and the order. The drug label and radiology guidance do not use the same cutoff, so there is no single rule for every adult. If the drug is held, kidney function is rechecked before it is restarted. The concern is lactic acidosis if the kidneys are injured. A shellfish allergy is not, by itself, the same thing as a contrast allergy.",
     "options": [
       {
         "id": "a",
@@ -17,7 +17,7 @@
       {
         "id": "b",
         "text": "Ask about a prior contrast reaction, check kidney function, and follow the plan for holding metformin.",
-        "rationale": "Reaction history and kidneys are the risks. Metformin timing follows the facility plan, often holding it around the scan."
+        "rationale": "Reaction history and kidneys are the risks. Metformin is not held on one cutoff for every client. Follow the order, and recheck kidney function before restarting if it was held."
       },
       {
         "id": "c",

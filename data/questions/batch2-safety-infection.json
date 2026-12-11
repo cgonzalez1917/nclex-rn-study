@@ -121,7 +121,7 @@
     "difficulty": 3,
     "specialty": "med-surg",
     "stem": "A client is on protective precautions because the neutrophil count is below the facility threshold after a stem-cell transplant. Which actions should the nurse use? Select all that apply.",
-    "rationale": "Protective precautions keep germs away from the client. Hand hygiene, no sick visitors, no standing water or fresh flowers, and a mask outside the room are typical. Exact airflow and food rules follow the facility. The goal is not to isolate the client from all human contact.",
+    "rationale": "Protective precautions keep germs away from the client. Hand hygiene, no sick visitors, no standing water or fresh flowers, and a mask outside the room are typical. When the reason is an allogeneic stem-cell transplant, the protective environment uses positive pressure so air flows from the room toward the corridor. That is the opposite of a negative-pressure airborne room. The goal is not to isolate the client from all human contact.",
     "options": [
       {
         "id": "a",
@@ -1172,5 +1172,41 @@
         "ok"
       ]
     }
+  },
+  {
+    "id": "b2-saf-27",
+    "type": "multiple-choice",
+    "category": "safe-effective-care",
+    "subcategory": "safety-infection",
+    "difficulty": 3,
+    "specialty": "med-surg",
+    "tags": [
+      "isolation"
+    ],
+    "stem": "A client is admitted for an allogeneic hematopoietic stem-cell transplant and needs a protective environment. Which room plan is correct?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A positive-pressure room, so filtered air flows from the room toward the corridor, with no fresh flowers or potted plants.",
+        "rationale": "A protective environment for allogeneic transplant uses positive pressure to keep corridor air out of the room. Flowers and standing water are kept out."
+      },
+      {
+        "id": "b",
+        "text": "A negative-pressure airborne room, the same plan used for tuberculosis.",
+        "rationale": "Negative pressure keeps the client's air inside. That protects others from an airborne infection. It is the opposite of a protective environment."
+      },
+      {
+        "id": "c",
+        "text": "A shared room with the door propped open and a vase of fresh flowers on the table.",
+        "rationale": "An open door and flowers work against a protective environment. Fresh flowers and potted plants are not placed in that room."
+      },
+      {
+        "id": "d",
+        "text": "Any private room is enough, and airflow does not matter for an allogeneic transplant.",
+        "rationale": "The protective environment for allogeneic transplant includes positive pressure. A private room without that airflow is not the same plan."
+      }
+    ],
+    "correct": "a",
+    "rationale": "CDC protective environment is for allogeneic hematopoietic stem-cell transplant. The room is positive pressure relative to the corridor, with filtered air, and plants are not brought in. Airborne infection isolation is negative pressure. A client who needs both uses a plan that keeps the air balances separate, often with an anteroom."
   }
 ]

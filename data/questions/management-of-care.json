@@ -1163,5 +1163,76 @@
       ]
     },
     "rationale": "More than one role can perform a stable, routine task. Reinforcement of teaching already given belongs to licensed nurses. A new unstable assessment stays with the RN. Local rules can be stricter."
+  },
+  {
+    "id": "moc-28",
+    "type": "multiple-choice",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 2,
+    "tags": [
+      "triage"
+    ],
+    "stem": "A mass-casualty drill is using the START system. Which tag color fits a person who can walk and has only a small scrape?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Green, the minor group.",
+        "rationale": "In START, people who can walk with minor injuries are green. They are not the first group treated."
+      },
+      {
+        "id": "b",
+        "text": "Red, the immediate group.",
+        "rationale": "Red is for life-threatening problems that can still be helped, such as very fast breathing or no radial pulse. A walking person with a scrape is not red."
+      },
+      {
+        "id": "c",
+        "text": "Yellow, the delayed group.",
+        "rationale": "Yellow is for serious injuries that can wait. Walking wounded are sorted to green first."
+      },
+      {
+        "id": "d",
+        "text": "Black, the expectant group.",
+        "rationale": "Black is for people who are dead or not breathing after the airway is opened. A person who is walking is not black."
+      }
+    ],
+    "correct": "a",
+    "rationale": "START uses four colors: red for immediate, yellow for delayed, green for minor, and black for expectant or dead. Someone who can walk is green. A person who is not breathing after the airway is opened is black. Other triage systems use their own rules."
+  },
+  {
+    "id": "moc-29",
+    "type": "multiple-choice",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 2,
+    "specialty": "community",
+    "tags": [
+      "hospice"
+    ],
+    "stem": "A client asks what a physician must certify before Medicare hospice care can start. Which answer is correct?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The prognosis is a life expectancy of 6 months or less if the illness runs its normal course.",
+        "rationale": "That is the certification. It is a medical prognosis, not a promise of the exact day of death."
+      },
+      {
+        "id": "b",
+        "text": "The prognosis must be 2 weeks or less, or hospice is refused.",
+        "rationale": "The standard is 6 months or less if the illness runs its normal course, not a 2-week limit."
+      },
+      {
+        "id": "c",
+        "text": "Any chronic illness qualifies, even when the prognosis is many years.",
+        "rationale": "A long expected survival does not meet the hospice prognosis standard."
+      },
+      {
+        "id": "d",
+        "text": "A nurse's note is enough, and no physician certification is required.",
+        "rationale": "The prognosis is certified by a physician. A nursing note does not replace that certification."
+      }
+    ],
+    "correct": "a",
+    "rationale": "Medicare hospice requires physician certification that the prognosis is a life expectancy of 6 months or less if the terminal illness runs its normal course. Living longer than expected does not, by itself, end the benefit. The client still chooses hospice and can revoke that choice."
   }
 ]

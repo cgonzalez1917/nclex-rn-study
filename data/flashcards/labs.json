@@ -1,14 +1,14 @@
 [
   {"id": "lab-sodium", "deck": "labs", "title": "Sodium", "lines": [
     {"label": "Adult reference range", "text": "135 to 145 mEq/L. The report's range wins if it differs."},
-    {"label": "Nursing notes", "text": "Low sodium can cause confusion and seizures. High sodium goes with dehydration. Do not correct a long-standing low sodium too quickly."}
+    {"label": "Nursing notes", "text": "Low sodium can cause confusion and seizures. High sodium goes with dehydration. For long-standing hyponatremia, a cautious ceiling is a rise of no more than 8 mEq/L in 24 hours, because faster correction can cause osmotic demyelination. Some guidance allows up to 10 mEq/L in the first day when that risk is lower. Follow the ordered rate."}
   ]},
   {"id": "lab-potassium", "deck": "labs", "title": "Potassium", "lines": [
-    {"label": "Adult reference range", "text": "3.5 to 5.0 mEq/L is the range used on this site. Some labs use an upper limit near 5.1. Follow the printed range."},
+    {"label": "Adult reference range", "text": "3.5 to 5.0 mEq/L is the range used on this site. Some references use an upper limit of 5.1 or 5.2. Follow the printed range."},
     {"label": "Nursing notes", "text": "Both high and low potassium affect the heart. Never give potassium by intravenous push. Peaked T waves suggest a high level."}
   ]},
   {"id": "lab-chloride", "deck": "labs", "title": "Chloride", "lines": [
-    {"label": "Adult reference range", "text": "About 98 to 106 mEq/L. Laboratories differ by a few points."},
+    {"label": "Adult reference range", "text": "98 to 106 mEq/L is the range used on this site. Published ranges differ by a few points. Follow the printed range."},
     {"label": "Nursing notes", "text": "Chloride often moves with sodium and with acid-base balance. Interpret it with the full chemistry panel."}
   ]},
   {"id": "lab-bun", "deck": "labs", "title": "Blood urea nitrogen", "lines": [
@@ -28,7 +28,7 @@
     {"label": "Nursing notes", "text": "Low calcium causes tingling, cramps, and a positive Chvostek or Trousseau sign. It is a risk after thyroid surgery and in pancreatitis."}
   ]},
   {"id": "lab-magnesium", "deck": "labs", "title": "Magnesium", "lines": [
-    {"label": "Adult reference range", "text": "About 1.5 to 2.5 mEq/L. Some labs report mg/dL instead. Read the unit."},
+    {"label": "Adult reference range", "text": "1.5 to 2.5 mEq/L is a commonly taught adult range. Published ranges differ, and some laboratories report mg/dL instead. Follow the printed range and unit."},
     {"label": "Nursing notes", "text": "Low magnesium worsens low potassium and irritability of the heart. High levels from a preeclampsia infusion are judged by reflexes, breathing, and urine, not by one number alone."}
   ]},
   {"id": "lab-phosphate", "deck": "labs", "title": "Phosphate", "lines": [
@@ -60,15 +60,15 @@
     {"label": "Nursing notes", "text": "Do not memorize one therapeutic aPTT for every hospital. Use the protocol on the unit."}
   ]},
   {"id": "lab-digoxin", "deck": "labs", "title": "Digoxin level", "lines": [
-    {"label": "Adult reference range", "text": "The traditional range is about 0.5 to 2.0 ng/mL."},
-    {"label": "Nursing notes", "text": "Many heart-failure plans aim for the lower end. Draw the level at the time the lab requests, often before a dose. Toxicity can occur even inside a wide range if potassium is low."}
+    {"label": "Adult reference range", "text": "The label links levels under 0.5 ng/mL with less effect and levels above 2 ng/mL with more toxicity. For heart failure, current guidance aims for about 0.5 to less than 0.9 ng/mL."},
+    {"label": "Nursing notes", "text": "Draw the level at the time the lab requests, often just before a dose or at least 6 hours after one. Nausea, vision changes, and a low potassium raise concern even when the number is not extremely high."}
   ]},
   {"id": "lab-lithium", "deck": "labs", "title": "Lithium level", "lines": [
-    {"label": "Adult reference range", "text": "About 0.6 to 1.2 mEq/L for maintenance. Acute mania may be treated a bit higher for a short time."},
-    {"label": "Nursing notes", "text": "Coarse tremor, vomiting, and confusion suggest toxicity. Dehydration raises the level."}
+    {"label": "Adult reference range", "text": "Labels differ. A long-used maintenance range is 0.6 to 1.2 mEq/L. A current label aims at 0.8 to 1.0 mEq/L for maintenance and 0.8 to 1.2 mEq/L during acute mania. Levels of 1.5 mEq/L and higher are toxic on older labeling."},
+    {"label": "Nursing notes", "text": "Draw the level about 12 hours after a dose. Coarse tremor, vomiting, and confusion suggest toxicity. Dehydration raises the level."}
   ]},
   {"id": "lab-phenytoin", "deck": "labs", "title": "Phenytoin level", "lines": [
-    {"label": "Adult reference range", "text": "Total phenytoin is often 10 to 20 mcg/mL. Free phenytoin uses a lower range."},
+    {"label": "Adult reference range", "text": "Total phenytoin is often 10 to 20 mcg/mL. Unbound (free) phenytoin is often 1 to 2 mcg/mL."},
     {"label": "Nursing notes", "text": "Low albumin changes how a total level should be read. Unsteady gait suggests a high level. A rash is reported at once."}
   ]},
   {"id": "lab-abg", "deck": "labs", "title": "Arterial blood gas", "lines": [
@@ -84,8 +84,8 @@
     {"label": "Nursing notes", "text": "It reflects about 3 months. Many nonpregnant adults with diabetes aim under 7 percent unless hypoglycemia or frailty changes the goal."}
   ]},
   {"id": "lab-bnp", "deck": "labs", "title": "BNP", "lines": [
-    {"label": "Adult reference range", "text": "BNP under 100 pg/mL makes heart failure unlikely. Above 400 pg/mL supports it when the story fits. NT-proBNP uses different numbers."},
-    {"label": "Nursing notes", "text": "Kidney failure and age can raise the value. Use it with the exam, not alone."}
+    {"label": "Adult reference range", "text": "In acute shortness of breath, BNP under 100 pg/mL makes heart failure unlikely and above 400 pg/mL supports it when the story fits. Between those values is a gray zone. NT-proBNP is different: under 300 pg/mL makes acute heart failure unlikely."},
+    {"label": "Nursing notes", "text": "Kidney failure can raise the value, and obesity can lower it. Use it with the exam, not alone. Ambulatory cutoffs are lower than these acute ones."}
   ]},
   {"id": "lab-troponin", "deck": "labs", "title": "Troponin", "lines": [
     {"label": "Adult reference range", "text": "The cutoff is assay-specific. Do not memorize one number for every hospital."},
