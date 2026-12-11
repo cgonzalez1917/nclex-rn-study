@@ -1,0 +1,320 @@
+{
+  "id": "case-ards",
+  "title": "Elena Vasquez, 54: low oxygen after pancreatitis",
+  "specialty": "critical-care",
+  "tabs": [
+    {
+      "id": "history",
+      "title": "History",
+      "body": "Elena Vasquez, 54, was admitted with severe pancreatitis. She is now intubated. The chest film shows new bilateral infiltrates. She has no history of heart failure, and the provider notes the heart size is normal. The ventilator is already on a high oxygen setting."
+    },
+    {
+      "id": "vitals",
+      "title": "Ventilator and vitals",
+      "columns": [
+        "Measure",
+        "Value"
+      ],
+      "rows": [
+        [
+          "Oxygen saturation",
+          "86 percent"
+        ],
+        [
+          "Set oxygen",
+          "80 percent"
+        ],
+        [
+          "PEEP",
+          "5 cm H2O"
+        ],
+        [
+          "Blood pressure",
+          "108/66"
+        ],
+        [
+          "Heart rate",
+          "118"
+        ]
+      ]
+    },
+    {
+      "id": "gas",
+      "title": "Gas",
+      "body": "PaO2 is 55 mm Hg on the current high oxygen setting. pH is 7.33. PaCO2 is 42 mm Hg. She is restless and triggering the ventilator out of sync."
+    }
+  ],
+  "items": [
+    {
+      "id": "case-ards-1",
+      "type": "highlight-text",
+      "category": "physiological",
+      "subcategory": "physiological-adaptation",
+      "difficulty": 4,
+      "specialty": "critical-care",
+      "stem": "Select the findings that show her oxygenation is failing despite support.",
+      "rationale": "A low saturation and a low PaO2 on a high oxygen setting, plus new bilateral infiltrates, are the failure. A normal heart size argues against fluid from heart failure as the whole story. The favorite color of the gown is not a cue.",
+      "segments": [
+        {
+          "id": "s1",
+          "text": "Saturation 86 percent and PaO2 55 mm Hg while oxygen is set at 80 percent. ",
+          "selectable": true,
+          "rationale": "Oxygen is already high and the blood is still not carrying enough. That is refractory hypoxemia."
+        },
+        {
+          "id": "s2",
+          "text": "New bilateral infiltrates. ",
+          "selectable": true,
+          "rationale": "Both lungs are newly wet or inflamed, which fits acute respiratory distress."
+        },
+        {
+          "id": "s3",
+          "text": "She is restless and fighting the ventilator. ",
+          "selectable": true,
+          "rationale": "Fighting the ventilator wastes oxygen and raises the work of breathing."
+        },
+        {
+          "id": "s4",
+          "text": "The heart size on the film is normal and she has no heart-failure history. ",
+          "selectable": true,
+          "rationale": "This makes cardiogenic edema less likely. It is useful, but it is not itself the sign that oxygenation is failing, so it is not selected as a failure cue."
+        }
+      ],
+      "correct": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "step": "recognize-cues"
+    },
+    {
+      "id": "case-ards-2",
+      "type": "multiple-choice",
+      "category": "physiological",
+      "subcategory": "physiological-adaptation",
+      "difficulty": 4,
+      "specialty": "critical-care",
+      "stem": "Which explanation fits these findings best?",
+      "rationale": "Refractory hypoxemia and bilateral infiltrates after pancreatitis, with a normal heart size, fit acute respiratory distress syndrome. It is not treated by flooding her with fluid or by removing the oxygen.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ordinary pneumonia that should be treated by taking her off the ventilator to walk.",
+          "rationale": "She cannot oxygenate on high support. Walking off the ventilator is unsafe."
+        },
+        {
+          "id": "b",
+          "text": "Acute respiratory distress syndrome related to pancreatitis.",
+          "rationale": "A systemic insult, bilateral infiltrates, and hypoxemia that does not correct with high oxygen are the pattern."
+        },
+        {
+          "id": "c",
+          "text": "A pneumothorax, because both lungs have infiltrates.",
+          "rationale": "A pneumothorax is air and absent sounds on one side, not bilateral infiltrates."
+        },
+        {
+          "id": "d",
+          "text": "Opioid withdrawal, because the heart rate is 118.",
+          "rationale": "Nothing in the story points to opioid withdrawal. The gas and the film do."
+        }
+      ],
+      "correct": "b",
+      "step": "analyze-cues"
+    },
+    {
+      "id": "case-ards-3",
+      "type": "multiple-choice",
+      "category": "physiological",
+      "subcategory": "physiological-adaptation",
+      "difficulty": 4,
+      "specialty": "critical-care",
+      "stem": "Elena's PaO2 remains low on high oxygen and she is fighting the ventilator. What is the priority problem?",
+      "rationale": "The priority is hypoxemia with poor ventilator synchrony. Family teaching about pancreatitis diet can wait until she is oxygenating.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Refractory hypoxemia and ventilator dyssynchrony.",
+          "rationale": "The blood gas and the restless breathing name the immediate threat."
+        },
+        {
+          "id": "b",
+          "text": "A need to discuss her favorite meals.",
+          "rationale": "Diet teaching is not the priority on 80 percent oxygen."
+        },
+        {
+          "id": "c",
+          "text": "Dehydration as the only problem, so a large fluid bolus is the goal.",
+          "rationale": "Extra fluid can worsen the infiltrates. She is not described as in shock."
+        },
+        {
+          "id": "d",
+          "text": "A stable chronic lung disease that needs no change.",
+          "rationale": "This picture is new and severe. It is not her baseline."
+        }
+      ],
+      "correct": "a",
+      "step": "prioritize-hypotheses"
+    },
+    {
+      "id": "case-ards-4",
+      "type": "sata",
+      "category": "physiological",
+      "subcategory": "physiological-adaptation",
+      "difficulty": 4,
+      "specialty": "critical-care",
+      "stem": "Which actions should the nurse expect? Select all that apply.",
+      "rationale": "The team may raise PEEP, sedate her so she can accept the ventilator, and avoid extra fluid. The nurse does not turn the oxygen off or lay her flat for a long bath.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Prepare for an ordered increase in PEEP and watch the blood pressure when it rises.",
+          "rationale": "PEEP can improve oxygen and can also drop the blood pressure. Both are watched."
+        },
+        {
+          "id": "b",
+          "text": "Turn the oxygen to room air so she does not become dependent.",
+          "rationale": "Room air would worsen an already low PaO2."
+        },
+        {
+          "id": "c",
+          "text": "Give the ordered sedation so she stops fighting the ventilator.",
+          "rationale": "Synchrony lets the set breaths actually deliver oxygen."
+        },
+        {
+          "id": "d",
+          "text": "Avoid an extra fluid bolus unless she is in shock.",
+          "rationale": "More fluid can flood the injured lungs. Shock would be a separate problem."
+        },
+        {
+          "id": "e",
+          "text": "Leave her supine and flat for the rest of the shift.",
+          "rationale": "Flat positioning worsens oxygenation. Prone positioning may be ordered later. Flat is not the plan."
+        }
+      ],
+      "correct": [
+        "a",
+        "c",
+        "d"
+      ],
+      "step": "generate-solutions"
+    },
+    {
+      "id": "case-ards-5",
+      "type": "ordered-response",
+      "category": "physiological",
+      "subcategory": "physiological-adaptation",
+      "difficulty": 4,
+      "specialty": "critical-care",
+      "stem": "PEEP is increased and her blood pressure falls to 82/50. Place the nurse's actions in order.",
+      "rationale": "A pressure drop after more PEEP is a known effect. The nurse stays, supports the pressure as ordered, and tells the provider. The PEEP is not increased again, and the alarm is not silenced and ignored.",
+      "options": [
+        {
+          "id": "stay",
+          "text": "Stay with her and recheck the blood pressure and the oxygen saturation.",
+          "rationale": "The new pressure is confirmed and she is not left alone."
+        },
+        {
+          "id": "call",
+          "text": "Tell the provider about the pressure drop that followed the PEEP change.",
+          "rationale": "The provider may lower PEEP, give volume, or add a pressure-supporting drug."
+        },
+        {
+          "id": "do",
+          "text": "Carry out the new order, which may include a fluid bolus or a PEEP adjustment.",
+          "rationale": "The response is specific. The nurse does not invent a second PEEP increase."
+        },
+        {
+          "id": "note",
+          "text": "Document the PEEP, the pressure, and the response.",
+          "rationale": "The note comes after she is supported."
+        }
+      ],
+      "correct": [
+        "stay",
+        "call",
+        "do",
+        "note"
+      ],
+      "update": {
+        "note": "Four hours later the PEEP has been adjusted and a low-dose pressure support infusion is running.",
+        "tabs": [
+          {
+            "id": "vitals",
+            "title": "Ventilator and vitals",
+            "columns": [
+              "Measure",
+              "Value"
+            ],
+            "rows": [
+              [
+                "Oxygen saturation",
+                "93 percent"
+              ],
+              [
+                "Set oxygen",
+                "50 percent"
+              ],
+              [
+                "PEEP",
+                "10 cm H2O"
+              ],
+              [
+                "Blood pressure",
+                "104/62"
+              ]
+            ]
+          },
+          {
+            "id": "gas",
+            "title": "Gas",
+            "body": "PaO2 is 78 mm Hg. She is synchronous with the ventilator. Urine output is present. The family has been updated."
+          }
+        ]
+      },
+      "step": "take-action"
+    },
+    {
+      "id": "case-ards-6",
+      "type": "sata",
+      "category": "physiological",
+      "subcategory": "physiological-adaptation",
+      "difficulty": 3,
+      "specialty": "critical-care",
+      "stem": "Which findings show the respiratory plan is helping? Select all that apply.",
+      "rationale": "A higher PaO2 on less oxygen, a safer blood pressure, and synchrony with the ventilator are improvement. A plan to remove all PEEP at once is not.",
+      "options": [
+        {
+          "id": "a",
+          "text": "PaO2 78 mm Hg while the set oxygen is down to 50 percent.",
+          "rationale": "She is oxygenating on less oxygen than the 80 percent she needed before."
+        },
+        {
+          "id": "b",
+          "text": "Blood pressure 104/62 on the current support.",
+          "rationale": "The earlier drop to 82/50 has been corrected."
+        },
+        {
+          "id": "c",
+          "text": "The nurse plans to drop PEEP to zero in one step because the saturation looks better.",
+          "rationale": "PEEP is weaned gradually. A sudden drop can collapse alveoli again."
+        },
+        {
+          "id": "d",
+          "text": "She is breathing in sync with the ventilator.",
+          "rationale": "Synchrony means the set breaths are reaching her."
+        },
+        {
+          "id": "e",
+          "text": "Saturation is 86 percent again and she is restless.",
+          "rationale": "That would be a return of the original problem, not improvement."
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "d"
+      ],
+      "step": "evaluate-outcomes"
+    }
+  ]
+}

@@ -1,0 +1,272 @@
+{
+  "id": "case-si",
+  "title": "Jonah Ellis, 22: a plan and a bag of pills",
+  "specialty": "psych",
+  "tabs": [
+    {
+      "id": "history",
+      "title": "History",
+      "body": "Jonah Ellis, 22, is admitted after telling a friend he planned to die tonight and had collected pills. He is awake, ashamed, and says he still wishes he were dead. He has no physical injury. Belongings have not yet been searched."
+    },
+    {
+      "id": "exam",
+      "title": "Exam",
+      "body": "Affect is flat. He avoids eye contact. He will answer questions. He has not eaten. There is no alcohol on his breath. Vital signs are within usual adult limits."
+    },
+    {
+      "id": "note",
+      "title": "Quote",
+      "body": "He says, 'I still have a plan. I just do not want to talk about the details in front of everyone.'"
+    }
+  ],
+  "items": [
+    {
+      "id": "case-si-1",
+      "type": "highlight-text",
+      "category": "psychosocial",
+      "subcategory": "psychosocial",
+      "difficulty": 3,
+      "specialty": "psych",
+      "stem": "Select the findings that make Jonah's suicide risk high right now.",
+      "rationale": "A current plan, collected pills, and saying he still wishes to die are high risk. Shame and a flat affect matter but the plan and the means are the safety cues. Normal vital signs do not lower the risk.",
+      "segments": [
+        {
+          "id": "s1",
+          "text": "He planned to die tonight and collected pills. ",
+          "selectable": true,
+          "rationale": "A plan plus means is high risk, even though he is physically unhurt."
+        },
+        {
+          "id": "s2",
+          "text": "He says he still wishes he were dead and still has a plan. ",
+          "selectable": true,
+          "rationale": "The wish did not end at the door. The plan is current."
+        },
+        {
+          "id": "s3",
+          "text": "Vital signs are within usual adult limits. ",
+          "selectable": true,
+          "rationale": "A stable body does not mean a stable wish to die."
+        },
+        {
+          "id": "s4",
+          "text": "Belongings have not yet been searched. ",
+          "selectable": true,
+          "rationale": "Pills or other means may still be with him. The search is part of safety, not a punishment."
+        }
+      ],
+      "correct": [
+        "s1",
+        "s2",
+        "s4"
+      ],
+      "step": "recognize-cues"
+    },
+    {
+      "id": "case-si-2",
+      "type": "multiple-choice",
+      "category": "psychosocial",
+      "subcategory": "psychosocial",
+      "difficulty": 3,
+      "specialty": "psych",
+      "stem": "He does not want to describe the plan in a crowded day room. What should the nurse do?",
+      "rationale": "The nurse asks the details in private, directly, and does not drop the question because he is ashamed. A no-suicide contract is not protection. The crowd is moved, not the question.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Take him to a private space and ask directly about the plan, the means, and the timing.",
+          "rationale": "Privacy respects him. The direct question is still required. Asking does not plant the idea."
+        },
+        {
+          "id": "b",
+          "text": "Agree not to ask, because talking about it will make him do it.",
+          "rationale": "Avoiding the question hides the means. It does not cause the wish."
+        },
+        {
+          "id": "c",
+          "text": "Have him sign a promise not to die, and then leave him alone.",
+          "rationale": "A signed promise is not observation. He is not left alone with an active plan."
+        },
+        {
+          "id": "d",
+          "text": "Discuss the plan at the nursing station where other clients can hear.",
+          "rationale": "A public discussion shames him and breaks privacy. The content is still assessed, in private."
+        }
+      ],
+      "correct": "a",
+      "step": "analyze-cues"
+    },
+    {
+      "id": "case-si-3",
+      "type": "multiple-choice",
+      "category": "psychosocial",
+      "subcategory": "psychosocial",
+      "difficulty": 4,
+      "specialty": "psych",
+      "stem": "Jonah has a current plan and the means may still be in his bag. What is the priority?",
+      "rationale": "Safety is the priority: a staff member with him, means removed, and a search. A long life-story interview can follow. He is not punished and he is not discharged.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Discharge, because his vital signs are normal.",
+          "rationale": "Normal vital signs do not treat a plan to die tonight."
+        },
+        {
+          "id": "b",
+          "text": "A two-hour interview about his childhood before anyone looks in the bag.",
+          "rationale": "The bag may hold the pills. The search and observation come first."
+        },
+        {
+          "id": "c",
+          "text": "Constant observation and removal of means, including a search of belongings.",
+          "rationale": "Someone stays. Pills, belts, and other means are removed. That is the safety plan."
+        },
+        {
+          "id": "d",
+          "text": "A group lecture on positive thinking as the only intervention.",
+          "rationale": "A lecture does not replace observation when a plan is active."
+        }
+      ],
+      "correct": "c",
+      "step": "prioritize-hypotheses"
+    },
+    {
+      "id": "case-si-4",
+      "type": "sata",
+      "category": "psychosocial",
+      "subcategory": "psychosocial",
+      "difficulty": 3,
+      "specialty": "psych",
+      "stem": "Which actions belong in the safety plan? Select all that apply.",
+      "rationale": "One-to-one observation, a search, removal of means, and telling the provider. A contract and a private room with the door shut and no checks are not the plan. He is offered food, but food is not instead of observation.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Assign a staff member to stay with him and keep him in sight, including in the bathroom.",
+          "rationale": "An active plan is not left unwatched. Bathroom privacy is balanced with safety."
+        },
+        {
+          "id": "b",
+          "text": "Search belongings and remove pills, belts, and other means.",
+          "rationale": "The method he named was pills. Other means are removed too."
+        },
+        {
+          "id": "c",
+          "text": "Shut him in a room alone so he can think, and check in four hours.",
+          "rationale": "Four unsupervised hours are how a plan is carried out."
+        },
+        {
+          "id": "d",
+          "text": "Tell the provider the plan, the means, and the timing.",
+          "rationale": "The level of observation and any medicine are provider decisions based on this report."
+        },
+        {
+          "id": "e",
+          "text": "Promise that if he signs a contract he can keep the pills.",
+          "rationale": "A contract does not make pills safe."
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "d"
+      ],
+      "step": "generate-solutions"
+    },
+    {
+      "id": "case-si-5",
+      "type": "ordered-response",
+      "category": "psychosocial",
+      "subcategory": "psychosocial",
+      "difficulty": 3,
+      "specialty": "psych",
+      "stem": "A plastic bag of pills is found in his backpack during the search. Place the actions in order.",
+      "rationale": "The pills are removed and he is not left. The provider is told. A lecture about willpower is not the sequence. He is told what is happening in a calm way.",
+      "options": [
+        {
+          "id": "take",
+          "text": "Remove the pills and stay with him.",
+          "rationale": "The means leave, and he is not alone while that happens."
+        },
+        {
+          "id": "tell",
+          "text": "Tell him calmly what was found and that he will be kept safe.",
+          "rationale": "He is not tricked. The tone is matter-of-fact, not shaming."
+        },
+        {
+          "id": "prov",
+          "text": "Notify the provider of the pills and the current plan.",
+          "rationale": "The observation level is confirmed with the provider."
+        },
+        {
+          "id": "doc",
+          "text": "Document the quote, the pills, and who is observing him.",
+          "rationale": "The record supports the next shift. It follows the removal."
+        }
+      ],
+      "correct": [
+        "take",
+        "tell",
+        "prov",
+        "doc"
+      ],
+      "update": {
+        "note": "The next afternoon.",
+        "tabs": [
+          {
+            "id": "note",
+            "title": "Quote",
+            "body": "He says, 'I still feel hopeless, but I do not have a plan for today. I gave you the rest of the pills that were in my coat.'"
+          },
+          {
+            "id": "exam",
+            "title": "Exam",
+            "body": "He ate lunch with the observer present. He attended part of a group and asked to call his friend. No pills remain in the searched belongings."
+          }
+        ]
+      },
+      "step": "take-action"
+    },
+    {
+      "id": "case-si-6",
+      "type": "highlight-text",
+      "category": "psychosocial",
+      "subcategory": "psychosocial",
+      "difficulty": 3,
+      "specialty": "psych",
+      "stem": "Select the findings that show the immediate risk is lower, while care continues.",
+      "rationale": "Giving up the remaining pills, eating, and having no plan for today are movement. Hopelessness is still present, so observation is not cancelled by one better sentence.",
+      "segments": [
+        {
+          "id": "s1",
+          "text": "He gave up the remaining pills and says he has no plan for today. ",
+          "selectable": true,
+          "rationale": "Means were surrendered and the plan is not current for today. That is a real change."
+        },
+        {
+          "id": "s2",
+          "text": "He ate lunch and asked to call a friend. ",
+          "selectable": true,
+          "rationale": "Eating and reaching for a person are engagement, not isolation."
+        },
+        {
+          "id": "s3",
+          "text": "He still feels hopeless. ",
+          "selectable": true,
+          "rationale": "Hopelessness means the illness is not gone. It is not selected as proof that the risk is lower."
+        },
+        {
+          "id": "s4",
+          "text": "The observer can leave because he had one better afternoon.",
+          "selectable": true,
+          "rationale": "One afternoon does not end observation after a plan and collected pills."
+        }
+      ],
+      "correct": [
+        "s1",
+        "s2"
+      ],
+      "step": "evaluate-outcomes"
+    }
+  ]
+}

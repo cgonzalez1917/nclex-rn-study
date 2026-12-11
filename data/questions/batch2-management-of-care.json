@@ -1,0 +1,1751 @@
+[
+  {
+    "id": "b2-moc-01",
+    "type": "multiple-choice",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 2,
+    "specialty": "fundamentals",
+    "stem": "A nurse is asked to insert a central line, a task the state nurse practice act reserves for providers and for nurses with a specific credential this nurse does not hold. What should the nurse do?",
+    "rationale": "The nurse practice act is the legal scope of nursing in that state. A facility cannot widen it. The nurse declines the task and tells the person who assigned it.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Insert the line because the charge nurse asked and the unit is busy.",
+        "rationale": "A busy unit does not expand the legal scope of practice."
+      },
+      {
+        "id": "b",
+        "text": "Decline the task, tell the charge nurse it is outside this nurse's legal scope, and help find a qualified person.",
+        "rationale": "The nurse protects the client by refusing work the practice act does not allow and by handing the need to someone who may do it."
+      },
+      {
+        "id": "c",
+        "text": "Insert the line this once and then read the practice act after the shift.",
+        "rationale": "Doing the task first and reading the law later still puts the client at risk."
+      },
+      {
+        "id": "d",
+        "text": "Ask the client to sign a note that waives the nurse practice act.",
+        "rationale": "A client cannot waive the legal limits on a nurse's license."
+      }
+    ],
+    "correct": "b"
+  },
+  {
+    "id": "b2-moc-02",
+    "type": "multiple-choice",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 1,
+    "specialty": "fundamentals",
+    "stem": "Which setting is the best example of tertiary care?",
+    "rationale": "Tertiary care is highly specialized treatment, such as a burn center or transplant service. Primary care is everyday and preventive care. Secondary care is usual hospital diagnosis and treatment.",
+    "options": [
+      {
+        "id": "a",
+        "text": "A neighborhood clinic visit for a blood-pressure check and a flu shot.",
+        "rationale": "That is primary care: ongoing and preventive services close to home."
+      },
+      {
+        "id": "b",
+        "text": "An overnight stay on a general hospital unit for pneumonia treatment.",
+        "rationale": "Usual hospital treatment of an acute illness is secondary care."
+      },
+      {
+        "id": "c",
+        "text": "Transfer to a regional burn center for specialized wound and critical care.",
+        "rationale": "A burn center is tertiary care because the treatment is highly specialized."
+      },
+      {
+        "id": "d",
+        "text": "A pharmacy counter where a client picks up a refill.",
+        "rationale": "Picking up a refill is not a level of acute or specialty care."
+      }
+    ],
+    "correct": "c"
+  },
+  {
+    "id": "b2-moc-03",
+    "type": "matrix-mc",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 2,
+    "specialty": "fundamentals",
+    "stem": "For each nursing action, choose the ethical principle it best supports.",
+    "rationale": "The principle has to match the action. Autonomy is the client's informed choice. Beneficence is doing good. Nonmaleficence is avoiding harm. Veracity is truthfulness. Fidelity is keeping a promise.",
+    "columns": [
+      {
+        "id": "aut",
+        "text": "Autonomy"
+      },
+      {
+        "id": "ben",
+        "text": "Beneficence"
+      },
+      {
+        "id": "non",
+        "text": "Nonmaleficence"
+      },
+      {
+        "id": "ver",
+        "text": "Veracity"
+      },
+      {
+        "id": "fid",
+        "text": "Fidelity"
+      }
+    ],
+    "rows": [
+      {
+        "id": "r1",
+        "text": "Honoring a capacitated client's informed refusal of a recommended medicine.",
+        "rationale": "The client who understands the choice is exercising autonomy."
+      },
+      {
+        "id": "r2",
+        "text": "Offering ordered pain relief before a painful dressing change.",
+        "rationale": "Acting to relieve suffering is beneficence."
+      },
+      {
+        "id": "r3",
+        "text": "Holding a dose after realizing it is twice the ordered amount.",
+        "rationale": "Stopping a harmful dose is nonmaleficence."
+      },
+      {
+        "id": "r4",
+        "text": "Telling a client the test result is not back yet instead of guessing that it is normal.",
+        "rationale": "Refusing to invent a result is veracity."
+      }
+    ],
+    "correct": {
+      "r1": "aut",
+      "r2": "ben",
+      "r3": "non",
+      "r4": "ver"
+    }
+  },
+  {
+    "id": "b2-moc-04",
+    "type": "multiple-choice",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 2,
+    "specialty": "fundamentals",
+    "stem": "A client is ready to sign consent for a scheduled procedure. The provider has already explained the procedure, alternatives, and risks, and the client can describe them. What is the nurse's role with the signature?",
+    "rationale": "The nurse witnesses that the client is signing and that the client still appears to understand. The nurse does not replace the provider's explanation of risks and alternatives.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Witness the signature and confirm that the client can still describe the procedure in everyday words.",
+        "rationale": "Witnessing the signature and checking ongoing understanding is the nurse's role."
+      },
+      {
+        "id": "b",
+        "text": "Explain the surgical risks for the first time and then sign as the person who obtained consent.",
+        "rationale": "Obtaining informed consent by explaining risks and alternatives is the provider's duty, not a task the nurse takes over at the signature line."
+      },
+      {
+        "id": "c",
+        "text": "Have a family member sign because the nurse is too busy to watch the client sign.",
+        "rationale": "A capacitated client signs for themself. A family member does not replace that signature."
+      },
+      {
+        "id": "d",
+        "text": "Tell the client that signing is optional paperwork with no legal meaning.",
+        "rationale": "Consent is not meaningless paperwork. The nurse should not dismiss it."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b2-moc-05",
+    "type": "multiple-choice",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 4,
+    "specialty": "psych",
+    "stem": "A client on a psychiatric unit says, 'When I leave tomorrow I am going to shoot my neighbor, Dana Ruiz. The gun is in my closet.' What should the nurse do?",
+    "rationale": "A credible threat against an identifiable person is an exception to confidentiality. The nurse reports it at once so the team can follow the law and the facility policy. The nurse does not promise secrecy and does not post the story publicly.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Promise not to tell anyone, because everything said in the hospital is confidential.",
+        "rationale": "Confidentiality yields when there is a credible threat to an identifiable person."
+      },
+      {
+        "id": "b",
+        "text": "Tell the treatment team immediately so the threat can be handled under the law and facility policy.",
+        "rationale": "The nurse reports a specific, credible threat so a warning and a safety plan can follow the legal path."
+      },
+      {
+        "id": "c",
+        "text": "Post a description of the client and the threat on a community social media page.",
+        "rationale": "Public posting is not the duty to warn. It spreads private information without a proper process."
+      },
+      {
+        "id": "d",
+        "text": "Wait until discharge and then decide whether the client still sounds upset.",
+        "rationale": "A stated plan, a named person, and access to a weapon cannot wait until discharge."
+      }
+    ],
+    "correct": "b"
+  },
+  {
+    "id": "b2-moc-06",
+    "type": "multiple-choice",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 3,
+    "specialty": "psych",
+    "stem": "Which situation is the strongest usual grounds for an emergency psychiatric hold?",
+    "rationale": "Emergency holds are for imminent danger to self or others, or for being unable to meet basic needs because of a mental illness. A diagnosis alone, or a capacitated refusal, is not enough. Exact rules follow state law.",
+    "options": [
+      {
+        "id": "a",
+        "text": "A calm client has a diagnosis of schizophrenia and is eating, talking, and asking to go home.",
+        "rationale": "A diagnosis by itself is not grounds to hold a person who is safe and making a choice."
+      },
+      {
+        "id": "b",
+        "text": "A capacitated client refuses one dose of medicine and can explain the refusal.",
+        "rationale": "A reasoned refusal is a right, not an emergency hold."
+      },
+      {
+        "id": "c",
+        "text": "The family is embarrassed that the client wants to wear mismatched clothes.",
+        "rationale": "Family embarrassment is not a danger to the client or to others."
+      },
+      {
+        "id": "d",
+        "text": "A client is gripping a broken bottle, threatening to stab anyone who comes closer, and will not put it down.",
+        "rationale": "An immediate threat of violence is the usual basis for an emergency hold. The exact process follows state law."
+      }
+    ],
+    "correct": "d"
+  },
+  {
+    "id": "b2-moc-07",
+    "type": "sata",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 2,
+    "specialty": "fundamentals",
+    "stem": "Which actions protect a client's privacy? Select all that apply.",
+    "rationale": "Privacy means the care team shares only what is needed for care, and does not discuss a client where others can overhear. Friends and social media are not part of the care team.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Close the curtain and speak quietly while discussing a new diagnosis.",
+        "rationale": "A private space and a quiet voice keep the conversation from the rest of the unit."
+      },
+      {
+        "id": "b",
+        "text": "Tell a curious roommate the diagnosis so the roommate can be supportive.",
+        "rationale": "A roommate is not entitled to another client's diagnosis."
+      },
+      {
+        "id": "c",
+        "text": "Log out of the chart before walking away from the computer.",
+        "rationale": "An open chart lets the next person see information they may not need."
+      },
+      {
+        "id": "d",
+        "text": "Post a photo of the client's wound in a nursing-school group chat with the client's first name.",
+        "rationale": "Photos and names in a group chat are a privacy breach, even for school."
+      },
+      {
+        "id": "e",
+        "text": "Share the plan for today's procedure with the assigned nurse who is taking over care.",
+        "rationale": "The nurse who is taking over needs the information to give safe care."
+      }
+    ],
+    "correct": [
+      "a",
+      "c",
+      "e"
+    ]
+  },
+  {
+    "id": "b2-moc-08",
+    "type": "ordered-response",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 2,
+    "specialty": "fundamentals",
+    "stem": "A nurse is calling a provider about a client with new chest pain. Place the handoff pieces in SBAR order, first to last.",
+    "rationale": "SBAR is Situation, Background, Assessment, Recommendation. The listener hears what is happening now, then the relevant history, then the nurse's assessment, then what the nurse is asking for.",
+    "options": [
+      {
+        "id": "s",
+        "text": "Situation: the client has new crushing chest pain that started 10 minutes ago.",
+        "rationale": "Situation is the current problem, stated first so the listener knows why you are calling."
+      },
+      {
+        "id": "b",
+        "text": "Background: the client was admitted yesterday after a fall and has a history of coronary disease.",
+        "rationale": "Background is the short history that helps the listener interpret the situation."
+      },
+      {
+        "id": "a",
+        "text": "Assessment: the pain is 8 out of 10, the skin is sweaty, and the pulse is 110.",
+        "rationale": "Assessment is what the nurse found while evaluating the client."
+      },
+      {
+        "id": "r",
+        "text": "Recommendation: ask the provider to see the client now and to order an immediate evaluation for a cardiac cause.",
+        "rationale": "Recommendation is the specific request, and it comes last."
+      }
+    ],
+    "correct": [
+      "s",
+      "b",
+      "a",
+      "r"
+    ]
+  },
+  {
+    "id": "b2-moc-09",
+    "type": "multiple-choice",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 3,
+    "specialty": "community",
+    "stem": "A client with advanced cancer has stopped curative treatment and wants care aimed at comfort. The provider documents that the expected course of the illness is limited. Which service fits this goal?",
+    "rationale": "Hospice is comfort-focused care when curative treatment is no longer the plan and the expected course is limited. Home health is aimed at treatment and recovery. The exact prognosis rule follows the payer and the program.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Home health ordered to deliver daily intravenous chemotherapy and lab draws for a cure.",
+        "rationale": "That plan is still aimed at disease treatment, which is not this client's goal."
+      },
+      {
+        "id": "b",
+        "text": "Hospice, with a plan centered on symptom relief and support at home.",
+        "rationale": "Hospice matches a comfort goal when curative treatment has stopped and the expected course is limited."
+      },
+      {
+        "id": "c",
+        "text": "An intensive care unit admission so every organ can be supported indefinitely.",
+        "rationale": "Indefinite organ support is the opposite of the comfort goal the client chose."
+      },
+      {
+        "id": "d",
+        "text": "Discharge with no services, because comfort care means the nurses stop calling.",
+        "rationale": "Comfort care still includes nursing, medicines for symptoms, and support. It is not abandonment."
+      }
+    ],
+    "correct": "b"
+  },
+  {
+    "id": "b2-moc-10",
+    "type": "dropdown-cloze",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 2,
+    "specialty": "fundamentals",
+    "stem": "Complete the teaching about advance directives.",
+    "rationale": "A living will records treatment wishes. A health care proxy is a person who decides only when the client cannot decide. A capacitated client's current decision still leads.",
+    "parts": [
+      {
+        "kind": "text",
+        "text": "A living will "
+      },
+      {
+        "kind": "blank",
+        "id": "b1",
+        "aria": "living will",
+        "options": [
+          {
+            "id": "wish",
+            "text": "records the person's wishes about treatment",
+            "rationale": "A living will is a written statement of wishes, such as whether the person would want a ventilator."
+          },
+          {
+            "id": "person",
+            "text": "names a neighbor to sign all hospital consents today while the client is awake",
+            "rationale": "Naming a decision-maker is the proxy role, and that person does not take over while the client can decide."
+          },
+          {
+            "id": "incident",
+            "text": "is the form used to report a fall",
+            "rationale": "A fall is documented in an incident report, which is not an advance directive."
+          }
+        ]
+      },
+      {
+        "kind": "text",
+        "text": ", and a health care proxy "
+      },
+      {
+        "kind": "blank",
+        "id": "b2",
+        "aria": "proxy",
+        "options": [
+          {
+            "id": "incap",
+            "text": "makes health decisions only when the person cannot make them",
+            "rationale": "The proxy's authority starts when the client lacks capacity, not while the client is deciding."
+          },
+          {
+            "id": "always",
+            "text": "overrides the client even when the client is awake and refusing",
+            "rationale": "A capacitated client's own decision leads. The proxy does not overrule it."
+          },
+          {
+            "id": "nurse",
+            "text": "requires the nurse to choose the treatment the nurse prefers",
+            "rationale": "The nurse does not become the decision-maker by witnessing paperwork."
+          }
+        ]
+      },
+      {
+        "kind": "text",
+        "text": "."
+      }
+    ],
+    "correct": {
+      "b1": "wish",
+      "b2": "incap"
+    }
+  },
+  {
+    "id": "b2-moc-11",
+    "type": "multiple-choice",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 1,
+    "specialty": "fundamentals",
+    "stem": "A nurse is sorting data from a new admission. Which finding is objective data?",
+    "rationale": "Objective data are observed or measured by the nurse. A client's report of a feeling is subjective, even when it is important.",
+    "options": [
+      {
+        "id": "a",
+        "text": "The client says, 'I feel dizzy when I stand.'",
+        "rationale": "A feeling the client describes is subjective."
+      },
+      {
+        "id": "b",
+        "text": "The client rates pain at 8 out of 10.",
+        "rationale": "A pain rating is the client's report, so it is subjective."
+      },
+      {
+        "id": "c",
+        "text": "The nurse counts a respiratory rate of 28 breaths per minute.",
+        "rationale": "A rate the nurse measures is objective."
+      },
+      {
+        "id": "d",
+        "text": "The spouse says, 'He seems more anxious today.'",
+        "rationale": "A family impression is a secondary report, not a measurement the nurse made."
+      }
+    ],
+    "correct": "c"
+  },
+  {
+    "id": "b2-moc-12",
+    "type": "highlight-text",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 3,
+    "specialty": "med-surg",
+    "stem": "An assistive person leaves this note about Mr. Ellis after a walk. Select the findings the RN must follow up on now.",
+    "rationale": "Chest heaviness with sweating can be cardiac ischemia. A new refusal to bear weight can be pain, a clot, or a fracture problem. A finished bath and a television request are not urgent dangers.",
+    "segments": [
+      {
+        "text": "The assistive person writes: ",
+        "selectable": false
+      },
+      {
+        "id": "s1",
+        "text": "Mr. Ellis said his chest felt heavy and he was sweaty during the walk, ",
+        "selectable": true,
+        "rationale": "Chest heaviness plus sweating needs an RN assessment now, not at the next routine round."
+      },
+      {
+        "text": "so I finished the hallway and put him back to bed. ",
+        "selectable": false
+      },
+      {
+        "id": "s2",
+        "text": "He would not put weight on the left leg, which he had been using this morning. ",
+        "selectable": true,
+        "rationale": "A new refusal to bear weight is a change. The RN needs to see the leg and the pain."
+      },
+      {
+        "id": "s3",
+        "text": "I completed his bath. ",
+        "selectable": true,
+        "rationale": "A completed bath on a stable task is not an urgent finding."
+      },
+      {
+        "id": "s4",
+        "text": "He asked to watch the news.",
+        "selectable": true,
+        "rationale": "A television request is not a danger that needs the RN immediately."
+      }
+    ],
+    "correct": [
+      "s1",
+      "s2"
+    ]
+  },
+  {
+    "id": "b2-moc-13",
+    "type": "matrix-mc",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 4,
+    "specialty": "critical-care",
+    "stem": "Resources are overwhelmed after a building collapse. Using these sorting rules, match each person. Immediate means a life-threatening problem that treatment can still help. Delayed means serious injuries but the person can wait. Minor means walking wounded. Expectant means the person is not breathing after the airway is opened.",
+    "rationale": "Mass-casualty sorting puts scarce time where it can still save a life. Opening the airway is the check that separates an immediate breathing problem from an expectant one when resources are overwhelmed.",
+    "columns": [
+      {
+        "id": "imm",
+        "text": "Immediate"
+      },
+      {
+        "id": "del",
+        "text": "Delayed"
+      },
+      {
+        "id": "min",
+        "text": "Minor"
+      },
+      {
+        "id": "exp",
+        "text": "Expectant"
+      }
+    ],
+    "rows": [
+      {
+        "id": "r1",
+        "text": "Person is not breathing. After a jaw thrust, the person is still not breathing.",
+        "rationale": "No breathing after the airway is opened is sorted as expectant when many people need care at once."
+      },
+      {
+        "id": "r2",
+        "text": "Person is breathing 36 times a minute and has a weak radial pulse.",
+        "rationale": "Very fast breathing and poor perfusion are immediate when treatment can still help."
+      },
+      {
+        "id": "r3",
+        "text": "Person walks over, has a small scalp cut, and follows commands.",
+        "rationale": "A walking person with a minor wound is the minor group."
+      },
+      {
+        "id": "r4",
+        "text": "Person has a deformed closed leg, bleeding is controlled, breathing is 18, and the person follows commands.",
+        "rationale": "A serious injury that is stable enough to wait is delayed, not minor and not immediate."
+      }
+    ],
+    "correct": {
+      "r1": "exp",
+      "r2": "imm",
+      "r3": "min",
+      "r4": "del"
+    }
+  },
+  {
+    "id": "b2-moc-14",
+    "type": "multiple-choice",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 5,
+    "specialty": "peds",
+    "stem": "A 3-year-old in the emergency department is grunting and has oxygen saturation of 84 percent. The parent says, 'Do not touch my child. We are leaving.' What should the nurse do?",
+    "rationale": "A parent usually decides for a child, but the nurse does not send a child in respiratory failure out the door. The nurse stays with the child, supports breathing, and activates the emergency and child-protection process.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Let the parent leave with the child, because parents may refuse any care.",
+        "rationale": "A refusal that leaves a child in respiratory failure is not simply honored and forgotten. The nurse escalates it."
+      },
+      {
+        "id": "b",
+        "text": "Tell the parent the child will be taken away forever if they do not sit down.",
+        "rationale": "A threat is not the emergency process, and it can make the parent flee."
+      },
+      {
+        "id": "c",
+        "text": "Stay with the child, support breathing, and have another nurse notify the provider now so emergency treatment and the child-protection policy can proceed.",
+        "rationale": "The child is in danger. The nurse does not abandon the child, and the provider plus the facility policy address treatment when a parent refuses emergency care."
+      },
+      {
+        "id": "d",
+        "text": "Ask the parent to sign discharge papers and schedule a clinic visit next week.",
+        "rationale": "A saturation of 84 percent with grunting cannot wait for a routine clinic visit."
+      }
+    ],
+    "correct": "c"
+  },
+  {
+    "id": "b2-moc-15",
+    "type": "drag-cloze",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 4,
+    "specialty": "maternity",
+    "stem": "Four clients are on a postpartum unit. Complete the sentence about who is seen first.",
+    "rationale": "A pad soaked through in a short time can be hemorrhage. Circulation comes before a comfort request or a routine teaching visit.",
+    "sentence": [
+      {
+        "kind": "text",
+        "text": "The nurse sees first the client who has "
+      },
+      {
+        "kind": "blank",
+        "id": "b1",
+        "aria": "client"
+      },
+      {
+        "kind": "text",
+        "text": " because "
+      },
+      {
+        "kind": "blank",
+        "id": "b2",
+        "aria": "reason"
+      },
+      {
+        "kind": "text",
+        "text": "."
+      }
+    ],
+    "options": [
+      {
+        "id": "pad",
+        "text": "a perineal pad soaked through in the last 15 minutes",
+        "rationale": "Rapid soaking of a pad is a sign of heavy bleeding and cannot wait."
+      },
+      {
+        "id": "shock",
+        "text": "that amount of bleeding can progress to shock",
+        "rationale": "The reason to go first is the risk of losing circulation, not convenience."
+      },
+      {
+        "id": "brush",
+        "text": "a request for a toothbrush",
+        "rationale": "A hygiene request matters, but it is not the first visit."
+      },
+      {
+        "id": "teach",
+        "text": "a scheduled discharge class that starts in an hour",
+        "rationale": "A class can be delayed. Active bleeding cannot."
+      },
+      {
+        "id": "wait",
+        "text": "teaching can be done at a convenient time later today",
+        "rationale": "This phrase explains why the class can wait, so it does not belong in the reason for going first."
+      }
+    ],
+    "correct": {
+      "b1": "pad",
+      "b2": "shock"
+    }
+  },
+  {
+    "id": "b2-moc-16",
+    "type": "bowtie",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 5,
+    "specialty": "critical-care",
+    "stem": "A visitor in the clinic lobby collapses. The nurse finds the person unresponsive, not breathing, and without a pulse. Complete the bowtie.",
+    "rationale": "No pulse and no breathing is cardiac arrest. The nurse calls for help and starts compressions. The measures that matter are return of a pulse and whether the chest is being ventilated once help and a bag are there.",
+    "actions": [
+      {
+        "id": "a1",
+        "text": "Send someone to activate the emergency response and bring the defibrillator.",
+        "rationale": "Help and a defibrillator are activated immediately. The nurse does not leave the person if no one else can go."
+      },
+      {
+        "id": "a2",
+        "text": "Start chest compressions.",
+        "rationale": "Compressions circulate blood during arrest and start without waiting for a perfect setup."
+      },
+      {
+        "id": "a3",
+        "text": "Walk to the cafeteria to see whether the person skipped lunch.",
+        "rationale": "Leaving an unresponsive, pulseless person to investigate a meal is a delay."
+      },
+      {
+        "id": "a4",
+        "text": "Sit the person upright and offer a cup of water.",
+        "rationale": "Water and an upright position are useless and unsafe when the person has no pulse and is not breathing."
+      },
+      {
+        "id": "a5",
+        "text": "Finish documenting the last clinic visit before touching the person.",
+        "rationale": "Documentation waits. The arrest does not."
+      }
+    ],
+    "conditions": [
+      {
+        "id": "c1",
+        "text": "Cardiac arrest",
+        "rationale": "Unresponsive, no breathing, and no pulse is cardiac arrest."
+      },
+      {
+        "id": "c2",
+        "text": "Mild dehydration from a long wait",
+        "rationale": "Dehydration does not erase the pulse and the breathing all at once in this way, and it is not the finding in front of the nurse."
+      },
+      {
+        "id": "c3",
+        "text": "A request for a quieter waiting room",
+        "rationale": "Comfort in the lobby is not the condition of a pulseless person."
+      }
+    ],
+    "parameters": [
+      {
+        "id": "p1",
+        "text": "Return of a palpable pulse",
+        "rationale": "A returning pulse is evidence that circulation has resumed."
+      },
+      {
+        "id": "p2",
+        "text": "Chest rise once ventilations are started by the team",
+        "rationale": "Chest rise shows that breaths are entering the lungs."
+      },
+      {
+        "id": "p3",
+        "text": "Whether the lobby television is on",
+        "rationale": "The television is not a clinical parameter."
+      },
+      {
+        "id": "p4",
+        "text": "The brand of the person's shoes",
+        "rationale": "Shoes do not measure the response to resuscitation."
+      },
+      {
+        "id": "p5",
+        "text": "How many magazines are on the table",
+        "rationale": "Magazines are unrelated to the arrest."
+      }
+    ],
+    "correct": {
+      "actions": [
+        "a1",
+        "a2"
+      ],
+      "condition": "c1",
+      "parameters": [
+        "p1",
+        "p2"
+      ]
+    }
+  },
+  {
+    "id": "b2-moc-17",
+    "type": "sata",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 2,
+    "specialty": "fundamentals",
+    "stem": "A charge nurse is dividing today's work. Which of these tasks stay with the RN? Select all that apply.",
+    "rationale": "The RN keeps judgment: the care plan, evaluation of new teaching, and titration of a drip that requires ongoing assessment. A stable bath and a routine vital sign can be delegated, and the RN still interprets abnormal results.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Writing the nursing plan of care for a new admission.",
+        "rationale": "Planning care is an RN responsibility and is not delegated."
+      },
+      {
+        "id": "b",
+        "text": "Bathing a stable client who can turn with one assistant.",
+        "rationale": "Hygiene for a stable client can be delegated to an assistive person."
+      },
+      {
+        "id": "c",
+        "text": "Evaluating whether a client who just learned insulin injections can demonstrate them safely.",
+        "rationale": "Judging whether new teaching worked is evaluation, which the RN keeps."
+      },
+      {
+        "id": "d",
+        "text": "Titrating a vasoactive infusion based on blood pressure.",
+        "rationale": "Changing a drip that supports blood pressure requires ongoing RN assessment."
+      },
+      {
+        "id": "e",
+        "text": "Taking a routine blood pressure on a stable client who is reading the paper.",
+        "rationale": "A routine vital sign on a stable client can be delegated. The RN follows up if it is abnormal."
+      }
+    ],
+    "correct": [
+      "a",
+      "c",
+      "d"
+    ]
+  },
+  {
+    "id": "b2-moc-18",
+    "type": "multiple-choice",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 3,
+    "specialty": "med-surg",
+    "stem": "The charge nurse is assigning clients. Which client should stay with the experienced RN rather than move to a new graduate who is working alone?",
+    "rationale": "The least predictable client stays with the nurse who can manage a sudden change. A new graduate working alone is a better fit for a stable, expected course.",
+    "options": [
+      {
+        "id": "a",
+        "text": "A client admitted an hour ago with gastrointestinal bleeding, a heart rate of 128, and a blood pressure of 88/52.",
+        "rationale": "Active bleeding with a fast heart rate and low blood pressure is unstable and needs an experienced RN."
+      },
+      {
+        "id": "b",
+        "text": "A client on day 4 after a knee replacement who is walking in the hall and waiting for a ride home.",
+        "rationale": "A stable client who is ready for discharge is an appropriate assignment for a new graduate."
+      },
+      {
+        "id": "c",
+        "text": "A client with well-controlled high blood pressure who is admitted for a routine medicine reconciliation.",
+        "rationale": "A predictable medicine review is a stable assignment."
+      },
+      {
+        "id": "d",
+        "text": "A client who had a cataract repair yesterday, is comfortable, and is eating breakfast.",
+        "rationale": "A comfortable postoperative client with an expected course does not need to be pulled away from the new graduate."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b2-moc-19",
+    "type": "ordered-response",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 3,
+    "specialty": "fundamentals",
+    "stem": "The laboratory calls with a critical potassium result. Place the nurse's actions in order from first to last.",
+    "rationale": "The nurse confirms the result by reading it back, then tells the provider promptly, then acts on any new orders, and documents after the client is being treated. Writing the note is not the first move.",
+    "options": [
+      {
+        "id": "read",
+        "text": "Write down the value and the client identifiers, then read them back to the caller.",
+        "rationale": "Read-back confirms that the critical value was heard for the right client."
+      },
+      {
+        "id": "call",
+        "text": "Notify the provider of the critical result as soon as the read-back is done.",
+        "rationale": "The provider needs the result promptly so treatment can be ordered."
+      },
+      {
+        "id": "act",
+        "text": "Carry out the new orders and recheck the client.",
+        "rationale": "Treatment and a bedside check come before sitting down to finish the long note."
+      },
+      {
+        "id": "doc",
+        "text": "Document the value, the time, the read-back, and the provider who was notified.",
+        "rationale": "Documentation records what already happened. It does not delay the call or the treatment."
+      }
+    ],
+    "correct": [
+      "read",
+      "call",
+      "act",
+      "doc"
+    ]
+  },
+  {
+    "id": "b2-moc-20",
+    "type": "matrix-mr",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 4,
+    "specialty": "fundamentals",
+    "stem": "For each situation, select every action the RN should take. More than one action may apply.",
+    "rationale": "Delegation still leaves the RN accountable. Abnormal reports are assessed by the RN. A clearly unsafe order is not carried out. A stable task can be handed off with instructions.",
+    "columns": [
+      {
+        "id": "see",
+        "text": "See the client"
+      },
+      {
+        "id": "hold",
+        "text": "Do not carry out the unsafe act"
+      },
+      {
+        "id": "hand",
+        "text": "Hand off the stable task with clear limits"
+      },
+      {
+        "id": "ignore",
+        "text": "Ignore the report until the end of the shift"
+      }
+    ],
+    "rows": [
+      {
+        "id": "r1",
+        "text": "An assistive person reports that a delegated walk ended with new chest pain.",
+        "rationale": "The RN sees the client. The report is not ignored, and the walk is not simply handed off again."
+      },
+      {
+        "id": "r2",
+        "text": "A stable client needs a routine bath and has no new symptoms.",
+        "rationale": "A routine bath can be handed off with limits. The RN does not need to be the person holding the washcloth."
+      },
+      {
+        "id": "r3",
+        "text": "A written dose is ten times the usual amount and does not match the intended order the provider just confirmed.",
+        "rationale": "An unsafe dose is not given. The RN clarifies it and sees that the client is not harmed by a delay."
+      }
+    ],
+    "correct": {
+      "r1": [
+        "see"
+      ],
+      "r2": [
+        "hand"
+      ],
+      "r3": [
+        "see",
+        "hold"
+      ]
+    }
+  },
+  {
+    "id": "b2-moc-21",
+    "type": "highlight-table",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 3,
+    "specialty": "med-surg",
+    "stem": "A float nurse from a rehabilitation unit is arriving for one shift and has never managed insulin drips or fresh postoperative bleeding. Select the clients this float nurse should not take alone.",
+    "rationale": "Assignment follows competence. Unfamiliar high-risk care stays with a nurse who has been trained for it. Stable rehabilitation-type needs are a better fit.",
+    "columns": [
+      "Client",
+      "Current need"
+    ],
+    "rows": [
+      {
+        "cells": [
+          {
+            "text": "Client 1",
+            "selectable": false
+          },
+          {
+            "id": "c1",
+            "text": "Insulin infusion for ketoacidosis, with hourly titration",
+            "selectable": true,
+            "rationale": "An insulin infusion that is titrated hourly is outside this float nurse's experience and should not be taken alone."
+          }
+        ]
+      },
+      {
+        "cells": [
+          {
+            "text": "Client 2",
+            "selectable": false
+          },
+          {
+            "id": "c2",
+            "text": "Walking practice with a knee brace, pain rated 2 out of 10",
+            "selectable": true,
+            "rationale": "Supervised walking of a comfortable client fits rehabilitation experience."
+          }
+        ]
+      },
+      {
+        "cells": [
+          {
+            "text": "Client 3",
+            "selectable": false
+          },
+          {
+            "id": "c3",
+            "text": "One hour after bowel surgery, with new bloody drainage filling the dressing",
+            "selectable": true,
+            "rationale": "Fresh postoperative bleeding needs a nurse who can manage that complication."
+          }
+        ]
+      },
+      {
+        "cells": [
+          {
+            "text": "Client 4",
+            "selectable": false
+          },
+          {
+            "id": "c4",
+            "text": "Reinforcement of a transfer technique the client has already practiced",
+            "selectable": true,
+            "rationale": "Reinforcing a known transfer is appropriate for this float nurse."
+          }
+        ]
+      }
+    ],
+    "correct": [
+      "c1",
+      "c3"
+    ]
+  },
+  {
+    "id": "b2-moc-22",
+    "type": "multiple-choice",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 2,
+    "specialty": "fundamentals",
+    "stem": "A capacitated client refuses an injection. The nurse says, 'If you refuse, I will hold you down and give it anyway,' and then gives the injection. Which pair of legal terms fits?",
+    "rationale": "A threat of unwanted touching is assault. Carrying out that touching without consent is battery. Both happened here.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Libel, because the words were spoken out loud.",
+        "rationale": "Libel is written defamation, not a threat or an unwanted injection."
+      },
+      {
+        "id": "b",
+        "text": "Slander only. Giving the injection does not add a second problem.",
+        "rationale": "The threat may be assault, but the unconsented injection is battery. It is not 'only' the spoken words."
+      },
+      {
+        "id": "c",
+        "text": "A privacy breach only, because the curtain was open.",
+        "rationale": "An open curtain may be a privacy problem, but it is not the main legal issue in the threat and the forced injection."
+      },
+      {
+        "id": "d",
+        "text": "Assault for the threat, and battery for the injection given after a capacitated refusal.",
+        "rationale": "Threatening unwanted touching is assault. Doing it without consent is battery."
+      }
+    ],
+    "correct": "d"
+  },
+  {
+    "id": "b2-moc-23",
+    "type": "multiple-choice",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 3,
+    "specialty": "psych",
+    "stem": "A capacitated client on a psychiatric unit refuses the evening dose of an antipsychotic and can state what the medicine is for. There is no emergency and no separate court order for medication. What should the nurse do?",
+    "rationale": "A capacitated client may refuse medication. The nurse does not hide it in food or force it. The nurse tells the provider, documents the refusal, and continues to offer care.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Hide the tablet in applesauce and stay while the client eats it.",
+        "rationale": "Concealing a refused medicine is not consent. It is a deception."
+      },
+      {
+        "id": "b",
+        "text": "Accept the refusal, tell the provider, document what the client understood, and keep checking on the client.",
+        "rationale": "The refusal stands. The team still needs to know, and the nurse does not abandon the client."
+      },
+      {
+        "id": "c",
+        "text": "Tell the client that all rights were lost at admission, so refusal is impossible.",
+        "rationale": "Admission, even an involuntary one, does not erase every right. Forced medication needs an emergency or a legal order."
+      },
+      {
+        "id": "d",
+        "text": "Ask three staff members to hold the client down for the dose because the unit schedule is behind.",
+        "rationale": "Staff convenience is not an emergency. Forcing the dose is battery."
+      }
+    ],
+    "correct": "b"
+  },
+  {
+    "id": "b2-moc-24",
+    "type": "dropdown-cloze",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 3,
+    "specialty": "community",
+    "stem": "Complete the description of a case manager's work.",
+    "rationale": "A case manager coordinates services and resources across settings. The case manager does not replace the bedside assessment or promise a payment the plan will not cover.",
+    "parts": [
+      {
+        "kind": "text",
+        "text": "The case manager "
+      },
+      {
+        "kind": "blank",
+        "id": "b1",
+        "aria": "role",
+        "options": [
+          {
+            "id": "coord",
+            "text": "coordinates services, supplies, and follow-up across settings",
+            "rationale": "Case management connects the plan, the payers, and the next setting so care does not fall apart at discharge."
+          },
+          {
+            "id": "replace",
+            "text": "replaces the bedside nurse's assessment of a new shortness of breath",
+            "rationale": "Coordination is not a substitute for assessing a new symptom."
+          },
+          {
+            "id": "bill",
+            "text": "guarantees that every treatment will be free",
+            "rationale": "A case manager helps the client use benefits. The case manager cannot promise that every bill disappears."
+          }
+        ]
+      },
+      {
+        "kind": "text",
+        "text": ", and when a barrier appears the case manager "
+      },
+      {
+        "kind": "blank",
+        "id": "b2",
+        "aria": "response",
+        "options": [
+          {
+            "id": "plan",
+            "text": "works with the client and the team to remove the barrier or find another safe plan",
+            "rationale": "Removing obstacles, such as a missing ride or a medicine the plan will not cover, is the work."
+          },
+          {
+            "id": "drop",
+            "text": "closes the chart so the barrier is no longer visible",
+            "rationale": "Closing the chart hides the problem. It does not solve it."
+          },
+          {
+            "id": "wait",
+            "text": "waits for the client to be readmitted and then starts over",
+            "rationale": "Waiting for a failure wastes the chance to arrange care before discharge."
+          }
+        ]
+      },
+      {
+        "kind": "text",
+        "text": "."
+      }
+    ],
+    "correct": {
+      "b1": "coord",
+      "b2": "plan"
+    }
+  },
+  {
+    "id": "b2-moc-25",
+    "type": "multiple-choice",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 2,
+    "specialty": "fundamentals",
+    "stem": "A client asks, 'Did my biopsy show cancer?' The result is not back. Which response best shows veracity?",
+    "rationale": "Veracity is truthfulness. The nurse does not invent a result and does not pretend the news is good. The nurse says the result is not back and who will review it.",
+    "options": [
+      {
+        "id": "a",
+        "text": "I do not have the result yet, so I will not guess. The provider will review it with you when it is back.",
+        "rationale": "Saying that the result is unknown is the truth. It also names the next step."
+      },
+      {
+        "id": "b",
+        "text": "I am sure it is benign. Try not to think about it.",
+        "rationale": "A made-up reassurance is not the truth, and the nurse cannot know the result."
+      },
+      {
+        "id": "c",
+        "text": "It is probably cancer, so you should start telling your family tonight.",
+        "rationale": "Guessing that the result is cancer is also not veracity. It may be false and harmful."
+      },
+      {
+        "id": "d",
+        "text": "Ask me again next month. Results are not something nurses discuss.",
+        "rationale": "Delaying a month and refusing to talk is not honesty about the status of the result."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b2-moc-26",
+    "type": "sata",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 4,
+    "specialty": "fundamentals",
+    "stem": "An RN delegates ambulation of a stable client to an assistive person. Which actions are required supervision? Select all that apply.",
+    "rationale": "Supervision means the RN gives a clear task, is available, and checks the outcome. The RN does not disappear, and the RN does not ignore a report of a new symptom.",
+    "options": [
+      {
+        "id": "a",
+        "text": "State how far to walk, what equipment to use, and which changes to report immediately.",
+        "rationale": "A clear task, the method, and the report-back items are part of a safe handoff."
+      },
+      {
+        "id": "b",
+        "text": "Be available on the unit while the walk happens.",
+        "rationale": "The delegating nurse remains reachable. Delegation is not abandonment."
+      },
+      {
+        "id": "c",
+        "text": "Tell the assistive person to decide alone whether new chest pain can wait until the next shift.",
+        "rationale": "Judging a new chest pain is not something the RN leaves to an assistive person."
+      },
+      {
+        "id": "d",
+        "text": "Follow up to see whether the walk happened and whether anything unexpected was found.",
+        "rationale": "The RN checks the outcome. That is supervision."
+      },
+      {
+        "id": "e",
+        "text": "Document that the task was delegated and then skip any further contact with the client today.",
+        "rationale": "A note that work was handed off does not replace follow-up."
+      }
+    ],
+    "correct": [
+      "a",
+      "b",
+      "d"
+    ]
+  },
+  {
+    "id": "b2-moc-27",
+    "type": "multiple-choice",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 3,
+    "specialty": "fundamentals",
+    "stem": "A client has died, and the family asks the bedside nurse, 'You decide whether we should donate organs. We cannot think.' The facility requires a referral to the organ-procurement organization for eligible deaths. What should the nurse do?",
+    "rationale": "The nurse does not pressure the family or make the donation decision for them. The nurse makes the required referral and lets the trained requestor talk with the family when they are ready.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Tell the family that a good person would donate, and ask them to sign now.",
+        "rationale": "Pressuring a grieving family is not the nurse's role and can harm trust."
+      },
+      {
+        "id": "b",
+        "text": "Refuse the required referral because the family is sad.",
+        "rationale": "Sadness does not cancel a required referral. The request itself is handled by the trained team, not by skipping the call."
+      },
+      {
+        "id": "c",
+        "text": "Make the required referral and let the organ-procurement team speak with the family, without pushing them to decide tonight.",
+        "rationale": "The bedside nurse completes the referral and leaves the request to people trained for it. The family is not rushed."
+      },
+      {
+        "id": "d",
+        "text": "Sign the donation papers for the family so they do not have to choose.",
+        "rationale": "The nurse cannot consent to donation on a family's behalf."
+      }
+    ],
+    "correct": "c"
+  },
+  {
+    "id": "b2-moc-28",
+    "type": "bowtie",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 5,
+    "specialty": "peds",
+    "stem": "On a pediatric unit, a 6-year-old who had a tonsillectomy this morning is swallowing repeatedly and has a heart rate of 138. The parent says the child is only thirsty. Complete the bowtie for the charge nurse.",
+    "rationale": "Frequent swallowing after a tonsillectomy can mean bleeding in the throat. The charge nurse gets an RN to the bedside and keeps the child from being left with only a drink order. Airway and the amount of bleeding are the measures that matter.",
+    "actions": [
+      {
+        "id": "a1",
+        "text": "Send an RN to assess the throat and vital signs now.",
+        "rationale": "Repeated swallowing and a fast heart rate need a nurse's assessment, not a later round."
+      },
+      {
+        "id": "a2",
+        "text": "Keep suction and the provider-notification path ready while the child is assessed.",
+        "rationale": "If the throat is bleeding, suction and a rapid call are part of staying ready. The child is not left alone."
+      },
+      {
+        "id": "a3",
+        "text": "Ask the parent to give a full cup of red juice to test swallowing.",
+        "rationale": "Red juice hides blood and a large drink is not the test. This delays assessment."
+      },
+      {
+        "id": "a4",
+        "text": "Move the child to the playroom so the swallowing can be watched from across the room.",
+        "rationale": "A child with possible throat bleeding does not go to the playroom."
+      },
+      {
+        "id": "a5",
+        "text": "Assign only an assistive person to decide whether the throat is bleeding.",
+        "rationale": "Judging bleeding is an RN assessment, not an assistive-person decision."
+      }
+    ],
+    "conditions": [
+      {
+        "id": "c1",
+        "text": "Possible bleeding at the surgical site",
+        "rationale": "Frequent swallowing after tonsillectomy is a classic cue for blood trickling in the throat, and the fast heart rate fits blood loss or distress."
+      },
+      {
+        "id": "c2",
+        "text": "Ordinary thirst only",
+        "rationale": "Thirst can exist, but repeated swallowing plus tachycardia is not explained by thirst alone."
+      },
+      {
+        "id": "c3",
+        "text": "A need for a louder television",
+        "rationale": "Entertainment does not fit these findings."
+      }
+    ],
+    "parameters": [
+      {
+        "id": "p1",
+        "text": "Signs of ongoing bleeding, including repeated swallowing and vomited blood",
+        "rationale": "These are the cues that the bleeding is continuing."
+      },
+      {
+        "id": "p2",
+        "text": "Airway patency and oxygen saturation",
+        "rationale": "Blood in the throat can obstruct the airway, so breathing is watched."
+      },
+      {
+        "id": "p3",
+        "text": "The child's favorite cartoon",
+        "rationale": "A cartoon preference is not a safety parameter."
+      },
+      {
+        "id": "p4",
+        "text": "How many stickers are left on the reward chart",
+        "rationale": "Stickers do not measure bleeding."
+      },
+      {
+        "id": "p5",
+        "text": "The brand of the parent's coffee",
+        "rationale": "Coffee brand is unrelated."
+      }
+    ],
+    "correct": {
+      "actions": [
+        "a1",
+        "a2"
+      ],
+      "condition": "c1",
+      "parameters": [
+        "p1",
+        "p2"
+      ]
+    }
+  },
+  {
+    "id": "b2-moc-29",
+    "type": "drag-cloze",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 2,
+    "specialty": "fundamentals",
+    "stem": "A nurse has not assessed a newly admitted client who is grimacing. An analgesic is ordered. Complete the sentence about the nursing process.",
+    "rationale": "Assessment comes before the intervention when the nurse has not yet seen the client. The medicine may still be given after the nurse knows the pain, the vitals, and any reason to hold the dose.",
+    "sentence": [
+      {
+        "kind": "text",
+        "text": "The nurse first "
+      },
+      {
+        "kind": "blank",
+        "id": "b1",
+        "aria": "first step"
+      },
+      {
+        "kind": "text",
+        "text": ", and then "
+      },
+      {
+        "kind": "blank",
+        "id": "b2",
+        "aria": "next step"
+      },
+      {
+        "kind": "text",
+        "text": "."
+      }
+    ],
+    "options": [
+      {
+        "id": "assess",
+        "text": "assesses pain, vital signs, and any reason to hold the medicine",
+        "rationale": "The first step is assessment. The nurse does not give a new client's analgesic without seeing the client."
+      },
+      {
+        "id": "give",
+        "text": "gives the ordered analgesic if the assessment supports it",
+        "rationale": "The intervention follows the assessment. The order is used, not ignored, when it is safe."
+      },
+      {
+        "id": "roommate",
+        "text": "asks the roommate to decide the dose",
+        "rationale": "A roommate is not part of the nursing process and cannot choose a dose."
+      },
+      {
+        "id": "chart",
+        "text": "documents a bath that has not happened yet",
+        "rationale": "Charting care that was not done is false documentation, and it is not the first step."
+      },
+      {
+        "id": "skip",
+        "text": "skips both the assessment and the medicine until tomorrow",
+        "rationale": "Leaving a grimacing client unseen until tomorrow is not a plan."
+      }
+    ],
+    "correct": {
+      "b1": "assess",
+      "b2": "give"
+    }
+  },
+  {
+    "id": "b2-moc-30",
+    "type": "matrix-mc",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 1,
+    "specialty": "fundamentals",
+    "stem": "For each sentence, choose the part of the nursing process it shows.",
+    "rationale": "Assessment is collecting data. The nursing diagnosis is the nurse's clinical judgment about the response. Planning sets the goal. Implementation is the action. Evaluation asks whether the goal was met.",
+    "columns": [
+      {
+        "id": "ass",
+        "text": "Assessment"
+      },
+      {
+        "id": "dia",
+        "text": "Diagnosis"
+      },
+      {
+        "id": "plan",
+        "text": "Planning"
+      },
+      {
+        "id": "imp",
+        "text": "Implementation"
+      },
+      {
+        "id": "eva",
+        "text": "Evaluation"
+      }
+    ],
+    "rows": [
+      {
+        "id": "r1",
+        "text": "The nurse asks the client to rate pain and watches the incision while the client turns.",
+        "rationale": "Gathering subjective and objective data is assessment."
+      },
+      {
+        "id": "r2",
+        "text": "The nurse writes: acute pain related to the incision, as evidenced by guarding and a pain rating of 8.",
+        "rationale": "Naming the client's response, the cause, and the evidence is a nursing diagnosis."
+      },
+      {
+        "id": "r3",
+        "text": "The nurse and the client set a goal that pain will be at or below 3 during turning by the end of the shift.",
+        "rationale": "A measurable goal is planning."
+      },
+      {
+        "id": "r4",
+        "text": "An hour after the analgesic and a position change, the client rates pain at 2 while turning.",
+        "rationale": "Comparing the result with the goal is evaluation."
+      }
+    ],
+    "correct": {
+      "r1": "ass",
+      "r2": "dia",
+      "r3": "plan",
+      "r4": "eva"
+    }
+  },
+  {
+    "id": "b2-moc-31",
+    "type": "highlight-text",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 4,
+    "specialty": "psych",
+    "stem": "Select the parts of this restraint note that are problems the charge nurse must correct. The client was placed in wrist restraints during an immediate threat, and a proper order was later obtained.",
+    "rationale": "Restraints are a last resort for an immediate safety threat, with a time-limited order, circulation checks, and release as soon as the client is safe. Staff convenience, a missing check, and an open-ended plan are not acceptable. Exact renewal times follow law and facility policy.",
+    "segments": [
+      {
+        "text": "The note says: ",
+        "selectable": false
+      },
+      {
+        "id": "s1",
+        "text": "Restraints were applied so the night shift would not have to sit with the client. ",
+        "selectable": true,
+        "rationale": "Staff convenience is not a reason for restraints."
+      },
+      {
+        "id": "s2",
+        "text": "No circulation check is recorded for the last 3 hours. ",
+        "selectable": true,
+        "rationale": "A restrained limb needs regular circulation checks. A 3-hour gap is a problem."
+      },
+      {
+        "id": "s3",
+        "text": "The order is written to continue until the staff feel the unit is calm, with no time limit. ",
+        "selectable": true,
+        "rationale": "Restraint orders are time-limited. An open-ended order does not meet the legal standard."
+      },
+      {
+        "id": "s4",
+        "text": "The client was offered water and toileting at the last check, and both wrists were warm with capillary refill under 3 seconds.",
+        "selectable": true,
+        "rationale": "Offering fluids and toileting, plus warm hands and brisk refill, are expected safety cares, not problems."
+      }
+    ],
+    "correct": [
+      "s1",
+      "s2",
+      "s3"
+    ]
+  },
+  {
+    "id": "b2-moc-32",
+    "type": "multiple-choice",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 1,
+    "specialty": "fundamentals",
+    "stem": "Which statement correctly separates Medicare and Medicaid?",
+    "rationale": "Medicare is the federal program that mainly covers people 65 and older and some younger people with disabilities. Medicaid is a joint federal and state program for people who qualify, often based on income, and the details vary by state.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Medicaid is only for people over 65, and Medicare is only for children.",
+        "rationale": "That reverses the programs. Medicare is the one mainly tied to age 65 or to certain disabilities."
+      },
+      {
+        "id": "b",
+        "text": "Medicare is a federal program mainly for people 65 and older and some people with disabilities. Medicaid is a joint program, and eligibility rules vary by state.",
+        "rationale": "This is the basic split. Coverage details and cost rules are more specific than this sentence, but the split is right."
+      },
+      {
+        "id": "c",
+        "text": "Both names refer to the same private insurance card sold by employers.",
+        "rationale": "Employer insurance is private coverage. Medicare and Medicaid are public programs."
+      },
+      {
+        "id": "d",
+        "text": "Medicare pays every long-term nursing-home stay in full, with no qualifying rules.",
+        "rationale": "Nursing-home coverage has rules. It is not an automatic full payment for every stay."
+      }
+    ],
+    "correct": "b"
+  },
+  {
+    "id": "b2-moc-33",
+    "type": "sata",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 2,
+    "specialty": "maternity",
+    "stem": "A client on the maternity unit wants family included in care. Which actions fit family-centered care? Select all that apply.",
+    "rationale": "Family-centered care follows the client's wishes about who is family. The support person can be taught. The client who is awake is still the decision-maker.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ask the client who should be in the room for discharge teaching.",
+        "rationale": "The client defines who participates. The nurse does not assume."
+      },
+      {
+        "id": "b",
+        "text": "Let the partner refuse a medicine the awake client has already agreed to take.",
+        "rationale": "An awake client's decision is not overruled by a partner."
+      },
+      {
+        "id": "c",
+        "text": "Teach the support person how to help with a newborn diaper change if the client wants that.",
+        "rationale": "Including the chosen support person in newborn care is family-centered."
+      },
+      {
+        "id": "d",
+        "text": "Offer the same safety teaching to the person the client chooses, in words that person understands.",
+        "rationale": "Teaching the chosen partner supports the client without replacing the client."
+      },
+      {
+        "id": "e",
+        "text": "Tell the client that visitors are banned because new parents should cope alone.",
+        "rationale": "Banning support is the opposite of family-centered care."
+      }
+    ],
+    "correct": [
+      "a",
+      "c",
+      "d"
+    ]
+  },
+  {
+    "id": "b2-moc-34",
+    "type": "multiple-choice",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 3,
+    "specialty": "med-surg",
+    "stem": "Which quality-improvement activity is the nurse leading?",
+    "rationale": "Quality improvement looks at a local process, changes it, and remeasures. It is not a research trial of a new drug, and it is not a single client's complaint left uncounted.",
+    "options": [
+      {
+        "id": "a",
+        "text": "The unit counts how often discharge papers are missing a follow-up appointment, changes the checklist, and counts again next month.",
+        "rationale": "Measuring a process, changing it, and measuring again is quality improvement."
+      },
+      {
+        "id": "b",
+        "text": "A company asks the nurse to enroll clients in a trial of an unreleased drug and send the data to the sponsor.",
+        "rationale": "A sponsor's drug trial is research, with a different consent process. It is not unit quality improvement."
+      },
+      {
+        "id": "c",
+        "text": "The nurse tells one client 'we will try to do better' and does not look at any other charts.",
+        "rationale": "A single apology without a look at the process does not improve the system."
+      },
+      {
+        "id": "d",
+        "text": "The nurse copies another hospital's slogan onto a poster and does not review the unit's own numbers.",
+        "rationale": "A poster without measurement is not a test of whether care got better."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b2-moc-35",
+    "type": "bowtie",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 5,
+    "specialty": "community",
+    "stem": "A home-health nurse arrives and finds the client on the floor, awake, with a new crooked left leg and pain at 9 out of 10. The client lives alone. Complete the bowtie.",
+    "rationale": "A new deformity and severe pain after a fall is an acute injury, not a routine home visit. The nurse stays, gets emergency help, and does not haul the client into a chair. Pain, circulation, and sensation in the leg are the measures to watch.",
+    "actions": [
+      {
+        "id": "a1",
+        "text": "Stay with the client and call emergency services.",
+        "rationale": "A likely fracture in a person who lives alone needs emergency transport. The nurse does not leave to finish the rest of the day's visits."
+      },
+      {
+        "id": "a2",
+        "text": "Keep the leg still and check the foot for color, warmth, and sensation while waiting.",
+        "rationale": "Splinting by not moving the leg, and checking the foot, protects circulation until help arrives."
+      },
+      {
+        "id": "a3",
+        "text": "Pull the client up into a soft chair so the visit can continue.",
+        "rationale": "Moving a crooked, severely painful leg can worsen a fracture or the circulation."
+      },
+      {
+        "id": "a4",
+        "text": "Reschedule the visit for next week and lock the door on the way out.",
+        "rationale": "Leaving an injured client alone is abandonment of the immediate need."
+      },
+      {
+        "id": "a5",
+        "text": "Ask the client to walk to the car so the nurse can save an ambulance bill.",
+        "rationale": "Walking on a newly deformed leg is unsafe."
+      }
+    ],
+    "conditions": [
+      {
+        "id": "c1",
+        "text": "Possible fracture after a fall",
+        "rationale": "A new crooked leg and severe pain after being found on the floor point to a fracture until proven otherwise."
+      },
+      {
+        "id": "c2",
+        "text": "Ordinary muscle soreness from exercise",
+        "rationale": "Exercise soreness does not make a leg newly crooked."
+      },
+      {
+        "id": "c3",
+        "text": "A paperwork problem with the home-health order",
+        "rationale": "The order may need attention later. It is not the condition causing the crooked leg."
+      }
+    ],
+    "parameters": [
+      {
+        "id": "p1",
+        "text": "Pain and the position of the leg",
+        "rationale": "Worsening pain or a change in alignment matters while waiting for help."
+      },
+      {
+        "id": "p2",
+        "text": "Color, warmth, and sensation of the foot",
+        "rationale": "These show whether circulation and nerves are intact distal to the injury."
+      },
+      {
+        "id": "p3",
+        "text": "The client's magazine subscription",
+        "rationale": "Reading material is not a safety parameter."
+      },
+      {
+        "id": "p4",
+        "text": "How many plants are in the window",
+        "rationale": "Plants are unrelated to the injury."
+      },
+      {
+        "id": "p5",
+        "text": "The color of the mailbox",
+        "rationale": "The mailbox does not measure the client's condition."
+      }
+    ],
+    "correct": {
+      "actions": [
+        "a1",
+        "a2"
+      ],
+      "condition": "c1",
+      "parameters": [
+        "p1",
+        "p2"
+      ]
+    }
+  },
+  {
+    "id": "b2-moc-36",
+    "type": "matrix-mr",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 4,
+    "specialty": "critical-care",
+    "stem": "A disaster has just been declared and the emergency department is receiving people. For each role, select every duty that fits that person right now. More than one duty may apply.",
+    "rationale": "In a disaster, people do the work they are prepared for. The RN sorts and reassesses. The assistive person carries messages and transports stable walking people. Nobody ignores a person who stops breathing.",
+    "columns": [
+      {
+        "id": "sort",
+        "text": "Help with initial sorting using directions already given"
+      },
+      {
+        "id": "re",
+        "text": "Reassess a person whose breathing changes"
+      },
+      {
+        "id": "brief",
+        "text": "Get a briefing before taking an independent assignment"
+      },
+      {
+        "id": "transport",
+        "text": "Transport a stable walking person along a directed route"
+      }
+    ],
+    "rows": [
+      {
+        "id": "rn",
+        "text": "Experienced emergency RN",
+        "rationale": "The RN can sort and can reassess a breathing change. The RN does not ignore an arrest."
+      },
+      {
+        "id": "uap",
+        "text": "Assistive person who has been told the route to the minor-care area",
+        "rationale": "Transport of a stable walking person and carrying out a directed task fit. Independent sorting and ignoring an arrest do not."
+      },
+      {
+        "id": "new",
+        "text": "Nurse who arrived from home and has not been briefed",
+        "rationale": "An unbriefed nurse gets directions before an independent assignment, and still responds if someone stops breathing or breathing changes. That is two duties: get briefed, and reassess a breathing change rather than walk past it."
+      }
+    ],
+    "correct": {
+      "rn": [
+        "sort",
+        "re"
+      ],
+      "uap": [
+        "transport"
+      ],
+      "new": [
+        "brief",
+        "re"
+      ]
+    }
+  }
+]

@@ -1,0 +1,311 @@
+{
+  "id": "case-nas",
+  "title": "Baby Sofia, 36 hours: high-pitched cry and tremors",
+  "specialty": "maternity",
+  "tabs": [
+    {
+      "id": "history",
+      "title": "History",
+      "body": "Baby Sofia is 36 hours old. Her mother took a prescribed opioid through the pregnancy and is in a treatment program. Sofia is sneezing, irritable, has a high-pitched cry, and has loose stools. The nursery uses a withdrawal scoring tool and treats by the score and the symptoms, not by a single homemade cutoff."
+    },
+    {
+      "id": "vitals",
+      "title": "Vital signs",
+      "columns": [
+        "Measure",
+        "Value"
+      ],
+      "rows": [
+        [
+          "Heart rate",
+          "170"
+        ],
+        [
+          "Respiratory rate",
+          "70"
+        ],
+        [
+          "Temperature",
+          "37.6 C"
+        ],
+        [
+          "Oxygen saturation",
+          "96 percent"
+        ]
+      ]
+    },
+    {
+      "id": "exam",
+      "title": "Exam",
+      "body": "Difficult to console. Tremors when undisturbed. Poor feeding with an uncoordinated suck. No seizure seen. Skin is intact but the diaper area is red from loose stool."
+    }
+  ],
+  "items": [
+    {
+      "id": "case-nas-1",
+      "type": "highlight-text",
+      "category": "physiological",
+      "subcategory": "physiological-adaptation",
+      "difficulty": 3,
+      "specialty": "maternity",
+      "stem": "Select the findings that fit neonatal opioid withdrawal.",
+      "rationale": "A high-pitched cry, tremors at rest, sneezing, loose stools, and a poor suck in a baby exposed to opioids are withdrawal. A saturation of 96 percent is not the syndrome. The mother's treatment program is context, not a reason to skip scoring.",
+      "segments": [
+        {
+          "id": "s1",
+          "text": "High-pitched cry, sneezing, and tremors when she is not being touched. ",
+          "selectable": true,
+          "rationale": "Tremors at rest and a neuro cry are withdrawal signs, not only a startle from care."
+        },
+        {
+          "id": "s2",
+          "text": "Loose stools and a red diaper area. ",
+          "selectable": true,
+          "rationale": "The gut is irritable. Skin breakdown follows if the stools are not managed."
+        },
+        {
+          "id": "s3",
+          "text": "Oxygen saturation 96 percent. ",
+          "selectable": true,
+          "rationale": "This saturation is not the withdrawal finding."
+        },
+        {
+          "id": "s4",
+          "text": "Poor, uncoordinated suck and a heart rate of 170. ",
+          "selectable": true,
+          "rationale": "Feeding disorganization and a fast heart rate are part of the autonomic picture."
+        }
+      ],
+      "correct": [
+        "s1",
+        "s2",
+        "s4"
+      ],
+      "step": "recognize-cues"
+    },
+    {
+      "id": "case-nas-2",
+      "type": "multiple-choice",
+      "category": "physiological",
+      "subcategory": "physiological-adaptation",
+      "difficulty": 3,
+      "specialty": "maternity",
+      "stem": "Sofia's mother is ashamed and says the baby should be left to cry it out. What should the nurse explain?",
+      "rationale": "Withdrawal is a medical condition, not a behavior to punish. The baby is scored, swaddled, fed, and medicated if the protocol says so. The mother is supported, not shamed. Crying it out worsens the distress.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Crying it out will teach the baby not to withdraw.",
+          "rationale": "Withdrawal is not a habit. Leaving her to cry increases stimulation and distress."
+        },
+        {
+          "id": "b",
+          "text": "This is opioid withdrawal. Scoring, a quiet environment, and the protocol's medicine if the score is high are the care, and the mother is included without shame.",
+          "rationale": "The syndrome is treated. The mother remains part of the care and is not punished."
+        },
+        {
+          "id": "c",
+          "text": "The baby should be given an adult opioid tablet from home.",
+          "rationale": "Adult tablets are not the neonatal protocol and can kill an infant."
+        },
+        {
+          "id": "d",
+          "text": "No scoring is needed because the mother is already in treatment.",
+          "rationale": "The mother's treatment does not replace the baby's assessment."
+        }
+      ],
+      "correct": "b",
+      "step": "analyze-cues"
+    },
+    {
+      "id": "case-nas-3",
+      "type": "multiple-choice",
+      "category": "physiological",
+      "subcategory": "physiological-adaptation",
+      "difficulty": 3,
+      "specialty": "maternity",
+      "stem": "Sofia is tremulous, tachypneic, and feeding poorly at 36 hours. What is the priority problem?",
+      "rationale": "Withdrawal affecting breathing, feeding, and neurologic comfort is the priority. A lecture to the mother is not first. She is not simply hungry for water.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Neonatal opioid withdrawal with poor feeding and a fast respiratory rate.",
+          "rationale": "The exposure plus the cluster of signs names the problem. Breathing and feeding are the functions at risk."
+        },
+        {
+          "id": "b",
+          "text": "A need to scold the mother before any care.",
+          "rationale": "Shame does not treat the baby and drives the mother away."
+        },
+        {
+          "id": "c",
+          "text": "Ordinary newborn hiccups.",
+          "rationale": "Hiccups do not cause tremors at rest, loose stools, and a rate of 70."
+        },
+        {
+          "id": "d",
+          "text": "A reason to give plain water and skip scoring.",
+          "rationale": "Water is not a feeding, and scoring guides the medicine."
+        }
+      ],
+      "correct": "a",
+      "step": "prioritize-hypotheses"
+    },
+    {
+      "id": "case-nas-4",
+      "type": "sata",
+      "category": "physiological",
+      "subcategory": "physiological-adaptation",
+      "difficulty": 2,
+      "specialty": "maternity",
+      "stem": "Which actions help Sofia? Select all that apply.",
+      "rationale": "Swaddle, dim the room, offer frequent small feeds, protect the skin, and give the protocol medicine if the score requires it. Do not overstimulate. Do not use an adult pill.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Swaddle her and keep the room dim and quiet.",
+          "rationale": "Less stimulation lowers the neurologic distress."
+        },
+        {
+          "id": "b",
+          "text": "Play loud music and pass her from person to person so she stays alert.",
+          "rationale": "Extra handling and noise worsen withdrawal."
+        },
+        {
+          "id": "c",
+          "text": "Offer frequent small feeds and protect the diaper skin.",
+          "rationale": "Calories and skin care address the poor suck and the loose stools."
+        },
+        {
+          "id": "d",
+          "text": "Give the medication the protocol orders when the score is high enough.",
+          "rationale": "Some babies need a medicine, usually an opioid wean, when nonpharmacologic care is not enough. The protocol sets that point."
+        },
+        {
+          "id": "e",
+          "text": "Crush an adult opioid tablet into the bottle.",
+          "rationale": "An adult dose is dangerous. Only the neonatal order is used."
+        }
+      ],
+      "correct": [
+        "a",
+        "c",
+        "d"
+      ],
+      "step": "generate-solutions"
+    },
+    {
+      "id": "case-nas-5",
+      "type": "ordered-response",
+      "category": "physiological",
+      "subcategory": "physiological-adaptation",
+      "difficulty": 3,
+      "specialty": "maternity",
+      "stem": "Her withdrawal score is above the protocol's treatment line and she is still inconsolable after swaddling. Place the actions in order.",
+      "rationale": "Nonpharmacologic care is already in place. The nurse confirms the score, gives the ordered medicine, and rechecks. A lecture is not inserted before the dose.",
+      "options": [
+        {
+          "id": "score",
+          "text": "Confirm the score with a second nurse if the protocol requires it.",
+          "rationale": "A high score that starts medicine is checked so the dose is based on a real exam."
+        },
+        {
+          "id": "give",
+          "text": "Give the ordered neonatal dose and keep her swaddled.",
+          "rationale": "The medicine and the quiet environment work together. The adult tablet is not substituted."
+        },
+        {
+          "id": "watch",
+          "text": "Watch breathing and the suck after the dose.",
+          "rationale": "The drug can affect breathing. Feeding and respirations are rechecked."
+        },
+        {
+          "id": "repeat",
+          "text": "Rescore on the protocol's interval.",
+          "rationale": "The next score decides whether the dose is working."
+        }
+      ],
+      "correct": [
+        "score",
+        "give",
+        "watch",
+        "repeat"
+      ],
+      "update": {
+        "note": "Twelve hours later.",
+        "tabs": [
+          {
+            "id": "exam",
+            "title": "Exam",
+            "body": "She can be consoled. Tremors are milder. She took three small feeds. Respiratory rate is 48. The diaper area is less red. The score is down but still being followed."
+          },
+          {
+            "id": "vitals",
+            "title": "Vital signs",
+            "columns": [
+              "Measure",
+              "Value"
+            ],
+            "rows": [
+              [
+                "Heart rate",
+                "148"
+              ],
+              [
+                "Respiratory rate",
+                "48"
+              ],
+              [
+                "Temperature",
+                "37.0 C"
+              ]
+            ]
+          }
+        ]
+      },
+      "step": "take-action"
+    },
+    {
+      "id": "case-nas-6",
+      "type": "highlight-text",
+      "category": "physiological",
+      "subcategory": "physiological-adaptation",
+      "difficulty": 2,
+      "specialty": "maternity",
+      "stem": "Select the findings that show Sofia is more comfortable than yesterday.",
+      "rationale": "Consolability, milder tremors, successful feeds, and a slower respiratory rate are improvement. Stopping the scoring because she looks better is not the success.",
+      "segments": [
+        {
+          "id": "s1",
+          "text": "She can be consoled and the tremors are milder. ",
+          "selectable": true,
+          "rationale": "The neurologic distress is easing."
+        },
+        {
+          "id": "s2",
+          "text": "She took three small feeds and the diaper area is less red. ",
+          "selectable": true,
+          "rationale": "Feeding and skin are recovering."
+        },
+        {
+          "id": "s3",
+          "text": "Respiratory rate 48, down from 70. ",
+          "selectable": true,
+          "rationale": "The work of breathing has eased."
+        },
+        {
+          "id": "s4",
+          "text": "Scoring will be stopped tonight because she had one good hour.",
+          "selectable": true,
+          "rationale": "One good hour does not end the protocol. Withdrawal can rebound."
+        }
+      ],
+      "correct": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "step": "evaluate-outcomes"
+    }
+  ]
+}

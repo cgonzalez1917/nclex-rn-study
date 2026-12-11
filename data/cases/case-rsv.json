@@ -1,0 +1,345 @@
+{
+  "id": "case-rsv",
+  "title": "Noah Kim, 4 months: fast breathing and mucus",
+  "specialty": "peds",
+  "tabs": [
+    {
+      "id": "history",
+      "title": "History",
+      "body": "Noah Kim, 4 months, has had a runny nose for two days and is now breathing fast, with a wet cough. He is taking less formula. His older sibling has a cold. He was born at term and has no heart disease."
+    },
+    {
+      "id": "vitals",
+      "title": "Vital signs",
+      "columns": [
+        "Measure",
+        "Value"
+      ],
+      "rows": [
+        [
+          "Temperature",
+          "37.9 C"
+        ],
+        [
+          "Heart rate",
+          "168"
+        ],
+        [
+          "Respiratory rate",
+          "62"
+        ],
+        [
+          "Oxygen saturation",
+          "91 percent on room air"
+        ]
+      ]
+    },
+    {
+      "id": "exam",
+      "title": "Exam",
+      "body": "Copious nasal mucus. Mild retractions. Wheeze and coarse sounds. He is awake and fussy. A bulb suction is at the bedside. The unit uses contact and droplet precautions for bronchiolitis."
+    }
+  ],
+  "items": [
+    {
+      "id": "case-rsv-1",
+      "type": "highlight-text",
+      "category": "physiological",
+      "subcategory": "physiological-adaptation",
+      "difficulty": 2,
+      "specialty": "peds",
+      "stem": "Select the findings that show Noah is working too hard to breathe.",
+      "rationale": "A respiratory rate of 62, retractions, and a saturation of 91 percent are the work of breathing and the gas exchange. A sibling's cold explains exposure. Fussiness alone is not the danger.",
+      "segments": [
+        {
+          "id": "s1",
+          "text": "Respiratory rate 62 with mild retractions. ",
+          "selectable": true,
+          "rationale": "That rate, with retractions, is labored breathing for a 4-month-old."
+        },
+        {
+          "id": "s2",
+          "text": "Saturation 91 percent on room air. ",
+          "selectable": true,
+          "rationale": "He is hypoxic and needs oxygen support while the mucus is managed."
+        },
+        {
+          "id": "s3",
+          "text": "Copious nasal mucus and poor feeding. ",
+          "selectable": true,
+          "rationale": "Infants breathe through the nose. Mucus plus poor feeding is how they tire."
+        },
+        {
+          "id": "s4",
+          "text": "His sibling has a cold.",
+          "selectable": true,
+          "rationale": "The exposure explains the illness. It is not itself a sign that Noah is tiring."
+        }
+      ],
+      "correct": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "step": "recognize-cues"
+    },
+    {
+      "id": "case-rsv-2",
+      "type": "matrix-mc",
+      "category": "physiological",
+      "subcategory": "physiological-adaptation",
+      "difficulty": 3,
+      "specialty": "peds",
+      "stem": "For each action, choose whether it belongs in Noah's care.",
+      "rationale": "Suction before feeds, oxygen to the ordered saturation, and droplet plus contact precautions fit bronchiolitis. A tongue blade, aspirin, and a large bottle lying flat do not.",
+      "columns": [
+        {
+          "id": "do",
+          "text": "Do this"
+        },
+        {
+          "id": "dont",
+          "text": "Do not do this"
+        }
+      ],
+      "rows": [
+        {
+          "id": "r1",
+          "text": "Suction the nose before offering a small feed.",
+          "rationale": "A clear nose lets him breathe while he eats. Feeds stay small so he does not tire."
+        },
+        {
+          "id": "r2",
+          "text": "Look in the throat with a tongue blade to see the wheeze.",
+          "rationale": "A tongue blade does not show a wheeze and can upset a struggling infant."
+        },
+        {
+          "id": "r3",
+          "text": "Start contact and droplet precautions.",
+          "rationale": "Bronchiolitis spreads by droplets and contaminated hands. The unit's sign is followed."
+        },
+        {
+          "id": "r4",
+          "text": "Give aspirin for the temperature of 37.9 C.",
+          "rationale": "Aspirin is avoided in infants and children with viral illness because of Reye syndrome. This temperature may not even need a drug."
+        }
+      ],
+      "correct": {
+        "r1": "do",
+        "r2": "dont",
+        "r3": "do",
+        "r4": "dont"
+      },
+      "step": "analyze-cues"
+    },
+    {
+      "id": "case-rsv-3",
+      "type": "multiple-choice",
+      "category": "physiological",
+      "subcategory": "physiological-adaptation",
+      "difficulty": 3,
+      "specialty": "peds",
+      "stem": "Noah is retracting, saturating 91 percent, and feeding poorly. What is the priority problem?",
+      "rationale": "Gas exchange and the work of breathing come before a discussion of which formula brand the family prefers. He is not in epiglottitis. He has a prodrome and wheeze, and he is not drooling in a tripod.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Bronchiolitis with hypoxia and increased work of breathing.",
+          "rationale": "The age, the mucus, the wheeze, the rate, and the saturation fit viral bronchiolitis."
+        },
+        {
+          "id": "b",
+          "text": "Epiglottitis, so the nurse should force him flat and look in the throat.",
+          "rationale": "He is not the drooling, sitting-forward, muffled-voice picture. Forcing a look is the epiglottitis error."
+        },
+        {
+          "id": "c",
+          "text": "A need to choose a new formula brand before any oxygen.",
+          "rationale": "Brand talk waits. Oxygen and suction do not."
+        },
+        {
+          "id": "d",
+          "text": "Dehydration only, with no breathing problem.",
+          "rationale": "The rate and the saturation are a breathing problem. Feeding trouble is part of it, not the whole story."
+        }
+      ],
+      "correct": "a",
+      "step": "prioritize-hypotheses"
+    },
+    {
+      "id": "case-rsv-4",
+      "type": "drag-cloze",
+      "category": "physiological",
+      "subcategory": "physiological-adaptation",
+      "difficulty": 2,
+      "specialty": "peds",
+      "stem": "Noah is hypoxic, congested, and feeding poorly. Complete the feeding plan for him.",
+      "rationale": "The nose is suctioned first, the feed is small, and he is held upright. A full bottle lying flat tires him and raises aspiration risk. Antibiotics are not automatic for viral bronchiolitis.",
+      "sentence": [
+        {
+          "kind": "text",
+          "text": "Before a feed the nurse "
+        },
+        {
+          "kind": "blank",
+          "id": "b1",
+          "aria": "before"
+        },
+        {
+          "kind": "text",
+          "text": " and then "
+        },
+        {
+          "kind": "blank",
+          "id": "b2",
+          "aria": "feed"
+        },
+        {
+          "kind": "text",
+          "text": "."
+        }
+      ],
+      "options": [
+        {
+          "id": "suction",
+          "text": "suctions the nose",
+          "rationale": "Infants are nose breathers. Mucus has to move before a nipple is offered."
+        },
+        {
+          "id": "small",
+          "text": "offers a small feed with him held upright",
+          "rationale": "A short upright feed lets him breathe between swallows. The nurse stops if he tires."
+        },
+        {
+          "id": "flat",
+          "text": "gives a full bottle while he lies flat",
+          "rationale": "A flat, large feed fills the stomach and the airway risk at the same time."
+        },
+        {
+          "id": "abx",
+          "text": "starts an antibiotic the family brought from home",
+          "rationale": "Viral bronchiolitis does not get a leftover antibiotic. The provider decides if a bacterial illness is actually present."
+        },
+        {
+          "id": "walk",
+          "text": "sends him to the play area alone",
+          "rationale": "A hypoxic infant is not left alone, and he is too young for a play area."
+        }
+      ],
+      "correct": {
+        "b1": "suction",
+        "b2": "small"
+      },
+      "step": "generate-solutions"
+    },
+    {
+      "id": "case-rsv-5",
+      "type": "multiple-choice",
+      "category": "physiological",
+      "subcategory": "physiological-adaptation",
+      "difficulty": 4,
+      "specialty": "peds",
+      "stem": "During a feed Noah has a long pause in breathing and his saturation falls to 80 percent. What should the nurse do first?",
+      "rationale": "A pause and a falling saturation are apnea until he breathes again. The nurse stops the feed, stimulates him, gives oxygen, and calls for help if he does not recover at once. The feed is not continued.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Keep feeding so he does not lose calories.",
+          "rationale": "The bottle comes out. Breathing comes first."
+        },
+        {
+          "id": "b",
+          "text": "Stop the feed, stimulate him, apply oxygen, and call for help if the pause continues.",
+          "rationale": "Apnea in bronchiolitis is an emergency. Stimulation and oxygen are immediate. A code is called if he does not resume breathing."
+        },
+        {
+          "id": "c",
+          "text": "Document the pause and finish the bath.",
+          "rationale": "A pause to 80 percent is not a note to write first."
+        },
+        {
+          "id": "d",
+          "text": "Give aspirin and lay him prone on a soft pillow.",
+          "rationale": "Aspirin is avoided, and prone sleep on a soft surface is unsafe."
+        }
+      ],
+      "correct": "b",
+      "update": {
+        "note": "He responded to stimulation. He is now on oxygen.",
+        "tabs": [
+          {
+            "id": "vitals",
+            "title": "Vital signs",
+            "columns": [
+              "Measure",
+              "Value"
+            ],
+            "rows": [
+              [
+                "Respiratory rate",
+                "48"
+              ],
+              [
+                "Heart rate",
+                "150"
+              ],
+              [
+                "Oxygen saturation",
+                "95 percent on oxygen"
+              ]
+            ]
+          },
+          {
+            "id": "exam",
+            "title": "Exam",
+            "body": "No further pauses. Retractions are milder after nasal suction. He took 20 mL and stayed pink. Precautions remain in place."
+          }
+        ]
+      },
+      "step": "take-action"
+    },
+    {
+      "id": "case-rsv-6",
+      "type": "sata",
+      "category": "physiological",
+      "subcategory": "physiological-adaptation",
+      "difficulty": 2,
+      "specialty": "peds",
+      "stem": "Which findings show he is safer than during the pause? Select all that apply.",
+      "rationale": "No further apnea, a saturation in a safer range on oxygen, and a tolerated small feed are improvement. Removing the oxygen to 'test him' in the hallway is not the success measure.",
+      "options": [
+        {
+          "id": "a",
+          "text": "No further breathing pauses.",
+          "rationale": "The apnea has not recurred. That is the outcome that mattered most."
+        },
+        {
+          "id": "b",
+          "text": "Saturation 95 percent on oxygen, with milder retractions.",
+          "rationale": "He is oxygenating with less work than the rate of 62 he arrived with."
+        },
+        {
+          "id": "c",
+          "text": "He finished a small upright feed and stayed pink.",
+          "rationale": "A short feed without a desaturation means the plan is tolerable."
+        },
+        {
+          "id": "d",
+          "text": "The nurse removes the oxygen and sends him to the waiting room to see if he turns blue.",
+          "rationale": "A provocation test in a waiting room is not a safe evaluation."
+        },
+        {
+          "id": "e",
+          "text": "Aspirin was given and he is prone on a pillow.",
+          "rationale": "Those are unsafe actions, not signs of recovery."
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "c"
+      ],
+      "step": "evaluate-outcomes"
+    }
+  ]
+}

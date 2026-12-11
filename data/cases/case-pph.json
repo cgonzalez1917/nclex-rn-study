@@ -1,0 +1,334 @@
+{
+  "id": "case-pph",
+  "title": "Nora Bennett, 29: soaking pads after birth",
+  "specialty": "maternity",
+  "tabs": [
+    {
+      "id": "history",
+      "title": "History",
+      "body": "Nora Bennett, 29, gave birth vaginally an hour ago. The placenta is out and appeared complete. She is soaking a pad every 10 minutes. The uterus feels boggy and is above the umbilicus, shifted to the right."
+    },
+    {
+      "id": "vitals",
+      "title": "Vital signs",
+      "columns": [
+        "Measure",
+        "Value"
+      ],
+      "rows": [
+        [
+          "Blood pressure",
+          "88/52"
+        ],
+        [
+          "Heart rate",
+          "126"
+        ],
+        [
+          "Respiratory rate",
+          "22"
+        ],
+        [
+          "Oxygen saturation",
+          "96 percent"
+        ]
+      ]
+    },
+    {
+      "id": "exam",
+      "title": "Exam",
+      "body": "Skin is cool. She feels dizzy. The bladder is palpable above the pubic bone. Lochia is bright red with clots. She has no chest pain."
+    }
+  ],
+  "items": [
+    {
+      "id": "case-pph-1",
+      "type": "highlight-text",
+      "category": "physiological",
+      "subcategory": "physiological-adaptation",
+      "difficulty": 4,
+      "specialty": "maternity",
+      "stem": "Select the findings of postpartum hemorrhage and a likely reason the uterus is boggy.",
+      "rationale": "A pad every 10 minutes, a boggy high fundus, dizziness, and a full bladder are the picture. A complete-appearing placenta does not rule out atony. No chest pain is not the emergency.",
+      "segments": [
+        {
+          "id": "s1",
+          "text": "A pad soaked every 10 minutes, with clots. ",
+          "selectable": true,
+          "rationale": "That rate of bleeding is hemorrhage, not ordinary lochia."
+        },
+        {
+          "id": "s2",
+          "text": "A boggy fundus above the umbilicus, shifted to the right. ",
+          "selectable": true,
+          "rationale": "A soft, high, shifted fundus often means atony plus a full bladder."
+        },
+        {
+          "id": "s3",
+          "text": "She has no chest pain. ",
+          "selectable": true,
+          "rationale": "The absence of chest pain does not make the bleeding safe."
+        },
+        {
+          "id": "s4",
+          "text": "Blood pressure 88/52, heart rate 126, and dizziness. ",
+          "selectable": true,
+          "rationale": "She is losing volume. The vital signs have already changed."
+        }
+      ],
+      "correct": [
+        "s1",
+        "s2",
+        "s4"
+      ],
+      "step": "recognize-cues"
+    },
+    {
+      "id": "case-pph-2",
+      "type": "multiple-choice",
+      "category": "physiological",
+      "subcategory": "physiological-adaptation",
+      "difficulty": 3,
+      "specialty": "maternity",
+      "stem": "Why is the fundus shifted to the right and sitting high?",
+      "rationale": "A full bladder pushes the uterus up and to the side and keeps it from contracting. Emptying the bladder is part of fixing the boggy fundus. It is not a sign that the bleeding is menstrual and can wait.",
+      "options": [
+        {
+          "id": "a",
+          "text": "The bladder is full and is displacing a uterus that is not contracting.",
+          "rationale": "The palpable bladder and the shift go together. The bladder is emptied and the fundus is massaged."
+        },
+        {
+          "id": "b",
+          "text": "The shift means the bleeding is ordinary menstrual flow.",
+          "rationale": "She gave birth an hour ago. This volume is not a period."
+        },
+        {
+          "id": "c",
+          "text": "A right shift means the placenta is still covering the cervix.",
+          "rationale": "Previa is a pregnancy finding. The placenta is already out."
+        },
+        {
+          "id": "d",
+          "text": "The fundus should be ignored if the pad is only changed often.",
+          "rationale": "Frequent pad changes are the bleeding. They are not a reason to ignore the fundus."
+        }
+      ],
+      "correct": "a",
+      "step": "analyze-cues"
+    },
+    {
+      "id": "case-pph-3",
+      "type": "multiple-choice",
+      "category": "physiological",
+      "subcategory": "physiological-adaptation",
+      "difficulty": 4,
+      "specialty": "maternity",
+      "stem": "Nora is soaking pads and her blood pressure is 88/52. What is the priority problem?",
+      "rationale": "Hemorrhage with low volume is the priority. Teaching about cord care and a walk to the nursery wait. She is not left to 'bond' while dizzy.",
+      "options": [
+        {
+          "id": "a",
+          "text": "A newborn bathing lesson.",
+          "rationale": "Teaching waits until she is not bleeding out."
+        },
+        {
+          "id": "b",
+          "text": "Postpartum hemorrhage from uterine atony, worsened by a full bladder.",
+          "rationale": "The boggy fundus, the bladder, and the vital signs name it."
+        },
+        {
+          "id": "c",
+          "text": "A need to walk to the nursery to see the baby.",
+          "rationale": "Walking while hypotensive causes a fall and delays massage."
+        },
+        {
+          "id": "d",
+          "text": "Mild afterpains that need a warm drink only.",
+          "rationale": "Afterpains do not drop the blood pressure to 88/52."
+        }
+      ],
+      "correct": "b",
+      "step": "prioritize-hypotheses"
+    },
+    {
+      "id": "case-pph-4",
+      "type": "ordered-response",
+      "category": "physiological",
+      "subcategory": "physiological-adaptation",
+      "difficulty": 3,
+      "specialty": "maternity",
+      "stem": "Help has been called. Place the immediate actions in a sensible order.",
+      "rationale": "The uterus is massaged while the bladder is emptied and the intravenous fluid is open. A uterotonic is given as ordered. The pad count continues. She is not sent to the shower.",
+      "options": [
+        {
+          "id": "massage",
+          "text": "Massage the fundus and call out the bleeding so help stays.",
+          "rationale": "Massage is the hands-on treatment of atony. Help is already coming and is kept in the room."
+        },
+        {
+          "id": "bladder",
+          "text": "Empty the bladder with a catheter if she cannot void immediately.",
+          "rationale": "A full bladder blocks contraction. If she cannot void now, a catheter is the fast route."
+        },
+        {
+          "id": "drug",
+          "text": "Give the ordered uterotonic and keep the intravenous fluid open.",
+          "rationale": "The drug and the volume follow the massage. Oxytocin is common. Methylergonovine is avoided if the pressure is high. Hers is low, and the nurse still gives only what is ordered."
+        },
+        {
+          "id": "count",
+          "text": "Keep a pad count and recheck the blood pressure.",
+          "rationale": "The response is measured. Documentation uses those numbers."
+        }
+      ],
+      "correct": [
+        "massage",
+        "bladder",
+        "drug",
+        "count"
+      ],
+      "step": "generate-solutions"
+    },
+    {
+      "id": "case-pph-5",
+      "type": "multiple-choice",
+      "category": "physiological",
+      "subcategory": "physiological-adaptation",
+      "difficulty": 4,
+      "specialty": "maternity",
+      "stem": "Methylergonovine is in the medication drawer. Her blood pressure is now 150/100 after fluids, and the fundus is still boggy. What should the nurse do?",
+      "rationale": "Methylergonovine raises blood pressure and is not given when the pressure is already high. The nurse holds it and asks for a different uterotonic. Oxytocin does not have that blood-pressure warning.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Give the methylergonovine quickly because the fundus is boggy.",
+          "rationale": "The boggy fundus needs a drug, but not one that will push a pressure of 150/100 higher."
+        },
+        {
+          "id": "b",
+          "text": "Give a double dose so it works faster.",
+          "rationale": "A double dose is not the order and adds danger."
+        },
+        {
+          "id": "c",
+          "text": "Hold the methylergonovine, tell the provider the blood pressure, and give the uterotonic that was ordered for this situation.",
+          "rationale": "The blood-pressure warning is the point. Another agent, often more oxytocin, is the provider's choice."
+        },
+        {
+          "id": "d",
+          "text": "Send her to the shower to relax the uterus.",
+          "rationale": "A shower while bleeding is unsafe, and relaxation of the uterus is the opposite of the goal."
+        }
+      ],
+      "correct": "c",
+      "update": {
+        "note": "After fundal massage, a catheter, and additional oxytocin.",
+        "tabs": [
+          {
+            "id": "vitals",
+            "title": "Vital signs",
+            "columns": [
+              "Measure",
+              "Value"
+            ],
+            "rows": [
+              [
+                "Blood pressure",
+                "110/68"
+              ],
+              [
+                "Heart rate",
+                "96"
+              ]
+            ]
+          },
+          {
+            "id": "exam",
+            "title": "Exam",
+            "body": "The fundus is firm and at the umbilicus. Bleeding has slowed to a moderate red flow. She is dizzy less often. Urine is draining from the catheter."
+          }
+        ]
+      },
+      "step": "take-action"
+    },
+    {
+      "id": "case-pph-6",
+      "type": "highlight-table",
+      "category": "physiological",
+      "subcategory": "physiological-adaptation",
+      "difficulty": 3,
+      "specialty": "maternity",
+      "stem": "Select the findings that show the hemorrhage is coming under control.",
+      "rationale": "A firm fundus, slower bleeding, and a better blood pressure are control. A plan to skip the next fundal check is not.",
+      "columns": [
+        "Finding",
+        "Now"
+      ],
+      "rows": [
+        {
+          "cells": [
+            {
+              "text": "Fundus",
+              "selectable": false
+            },
+            {
+              "id": "c1",
+              "text": "Firm and at the umbilicus",
+              "selectable": true,
+              "rationale": "A firm fundus means the muscle is contracting and closing the vessels."
+            }
+          ]
+        },
+        {
+          "cells": [
+            {
+              "text": "Bleeding",
+              "selectable": false
+            },
+            {
+              "id": "c2",
+              "text": "Moderate red flow, no longer a pad every 10 minutes",
+              "selectable": true,
+              "rationale": "The rate has slowed. She still needs checks, but this is improvement."
+            }
+          ]
+        },
+        {
+          "cells": [
+            {
+              "text": "Pressure",
+              "selectable": false
+            },
+            {
+              "id": "c3",
+              "text": "Blood pressure 110/68 and heart rate 96",
+              "selectable": true,
+              "rationale": "The circulation is less shocked than 88/52 and 126."
+            }
+          ]
+        },
+        {
+          "cells": [
+            {
+              "text": "Plan",
+              "selectable": false
+            },
+            {
+              "id": "c4",
+              "text": "Skip fundal checks for the next 6 hours because she feels better",
+              "selectable": true,
+              "rationale": "Feeling better does not cancel checks. Atony can return."
+            }
+          ]
+        }
+      ],
+      "correct": [
+        "c1",
+        "c2",
+        "c3"
+      ],
+      "step": "evaluate-outcomes"
+    }
+  ]
+}

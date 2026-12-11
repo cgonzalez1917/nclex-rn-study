@@ -21,6 +21,15 @@ const SUBS = {
   "reduction-of-risk": "physiological",
   "physiological-adaptation": "physiological"
 };
+const SPECIALTIES = [
+  "med-surg",
+  "critical-care",
+  "peds",
+  "maternity",
+  "psych",
+  "community",
+  "fundamentals"
+];
 const TYPES = [
   "multiple-choice",
   "sata",
@@ -108,6 +117,9 @@ function validateItem(item, where) {
     else item.tags.forEach(function (tag) {
       if (!/^[a-z0-9-]+$/.test(tag)) fail(where + " has a bad tag " + tag);
     });
+  }
+  if (item.specialty != null && item.specialty !== "" && !SPECIALTIES.includes(item.specialty)) {
+    fail(where + " has specialty " + item.specialty);
   }
   if (item.exhibit) {
     if (!item.exhibit.title) fail(where + " exhibit needs a title");
@@ -321,6 +333,9 @@ for (const relative of manifest.cases || []) {
   cases.push(data);
   walk(data, relative);
   if (!data.id || !/^[a-z0-9-]{3,80}$/.test(data.id)) fail(relative + " has a bad case id");
+  if (data.specialty != null && data.specialty !== "" && !SPECIALTIES.includes(data.specialty)) {
+    fail(relative + " has specialty " + data.specialty);
+  }
   if (!data.title || !Array.isArray(data.tabs) || data.tabs.length < 2) fail(relative + " needs a title and at least 2 tabs");
   const tabIds = new Set();
   (data.tabs || []).forEach(function (tab, index) {
@@ -386,7 +401,9 @@ function tally(items, key) {
 const bySub = tally(questions, "subcategory");
 const byType = tally(questions, "type");
 const byDiff = tally(questions, "difficulty");
+const bySpec = tally(questions.filter(function (item) { return item.specialty; }), "specialty");
 const caseTypes = tally(caseItems, "type");
+const caseSpec = tally(cases, "specialty");
 const decks = tally(cards, "deck");
 
 if (errors.length) {
@@ -409,5 +426,10 @@ console.log("Flashcards: " + cards.length);
 printCounts("Standalone by subcategory:", bySub);
 printCounts("Standalone by type:", byType);
 printCounts("Standalone by difficulty:", byDiff);
+printCounts("Standalone by specialty:", bySpec);
+console.log("Standalone without a specialty: " + questions.filter(function (item) { return !item.specialty; }).length);
+printCounts("Cases by specialty:", caseSpec);
 printCounts("Case items by type:", caseTypes);
 printCounts("Flashcards by deck:", decks);
+const medTitles = cards.filter(function (card) { return card.deck === "meds"; }).length;
+console.log("Medication flashcards: " + medTitles);

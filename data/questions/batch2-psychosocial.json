@@ -1,0 +1,891 @@
+[
+  {
+    "id": "b2-psi-01",
+    "type": "multiple-choice",
+    "category": "psychosocial",
+    "subcategory": "psychosocial",
+    "difficulty": 1,
+    "specialty": "psych",
+    "stem": "A student nurse is afraid to ask a client whether they are thinking about suicide. What should the nurse be taught?",
+    "rationale": "Asking directly about suicide does not put the idea into a client's head. It gives the client a chance to tell the truth. Vague comfort is not a substitute for the question.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Never say the word suicide. If the client had the idea, the question would make them do it.",
+        "rationale": "A direct question does not create suicidal intent. Avoiding the word leaves the risk hidden."
+      },
+      {
+        "id": "b",
+        "text": "Ask in plain words whether the client is thinking about killing themself and whether there is a plan.",
+        "rationale": "Plain questions about thoughts, plan, and means are the assessment. They are safe to ask."
+      },
+      {
+        "id": "c",
+        "text": "Agree that the client should not talk about sad topics on this unit.",
+        "rationale": "Shutting down the topic is how a plan stays secret."
+      },
+      {
+        "id": "d",
+        "text": "Tell the client that only a psychiatrist is allowed to hear the answer, so the nurse should change the subject.",
+        "rationale": "The nurse who is with the client asks. The provider is told the answer. The subject is not changed to protect the nurse's comfort."
+      }
+    ],
+    "correct": "b"
+  },
+  {
+    "id": "b2-psi-02",
+    "type": "matrix-mc",
+    "category": "psychosocial",
+    "subcategory": "psychosocial",
+    "difficulty": 2,
+    "specialty": "psych",
+    "stem": "For each statement, choose the defense mechanism it best shows.",
+    "rationale": "Projection puts the person's own feeling onto someone else. Rationalization invents a respectable reason. Repression leaves a painful memory out of awareness. Sublimation turns the urge into a safer action.",
+    "columns": [
+      {
+        "id": "proj",
+        "text": "Projection"
+      },
+      {
+        "id": "rat",
+        "text": "Rationalization"
+      },
+      {
+        "id": "rep",
+        "text": "Repression"
+      },
+      {
+        "id": "sub",
+        "text": "Sublimation"
+      }
+    ],
+    "rows": [
+      {
+        "id": "r1",
+        "text": "A client who is furious says, 'I am calm. You are the one who looks angry.'",
+        "rationale": "The client's own anger is assigned to the nurse. That is projection."
+      },
+      {
+        "id": "r2",
+        "text": "A client who skipped every class says, 'I failed because the classroom chairs were uncomfortable.'",
+        "rationale": "A minor excuse is used to avoid the real reason. That is rationalization."
+      },
+      {
+        "id": "r3",
+        "text": "A client cannot recall a car crash at all, even though others describe the client as awake during it.",
+        "rationale": "A painful memory kept out of awareness is repression. This is not the same as choosing not to discuss it."
+      },
+      {
+        "id": "r4",
+        "text": "A client who wants to hit someone goes for a hard run instead.",
+        "rationale": "The urge is redirected into an acceptable activity. That is sublimation."
+      }
+    ],
+    "correct": {
+      "r1": "proj",
+      "r2": "rat",
+      "r3": "rep",
+      "r4": "sub"
+    }
+  },
+  {
+    "id": "b2-psi-03",
+    "type": "multiple-choice",
+    "category": "psychosocial",
+    "subcategory": "psychosocial",
+    "difficulty": 5,
+    "specialty": "psych",
+    "stem": "An 80-year-old who was alert yesterday is inattentive today, picks at the air, and has a fever and foul-smelling urine. The family says, 'This must be dementia. Stop the tests.' What should the nurse explain?",
+    "rationale": "A sudden change in attention is delirium until a cause is found. Infection is a common cause. Dementia is gradual and is not diagnosed from one febrile day. The workup is not cancelled because of age.",
+    "options": [
+      {
+        "id": "a",
+        "text": "New confusion in anyone over 75 is dementia, and a fever is unrelated.",
+        "rationale": "Age does not turn a sudden confusional state into dementia. The fever needs attention."
+      },
+      {
+        "id": "b",
+        "text": "The family is right to refuse all care, because delirium is a choice.",
+        "rationale": "Delirium is not a choice, and cancelling the evaluation leaves the cause untreated."
+      },
+      {
+        "id": "c",
+        "text": "This sudden inattention, with a fever and signs of a urinary infection, fits delirium. The cause needs treatment. It is not a new diagnosis of dementia.",
+        "rationale": "Acute, fluctuating attention plus a medical trigger is delirium. Treating the infection is part of the mental-status plan."
+      },
+      {
+        "id": "d",
+        "text": "Tell the family the client is permanently disabled and should be sedated until discharge.",
+        "rationale": "Sedation can worsen delirium. The nurse does not declare a permanent disability from one day of confusion."
+      }
+    ],
+    "correct": "c"
+  },
+  {
+    "id": "b2-psi-04",
+    "type": "sata",
+    "category": "psychosocial",
+    "subcategory": "psychosocial",
+    "difficulty": 3,
+    "specialty": "psych",
+    "stem": "A client with post-traumatic stress disorder startles when a door slams and says a nightmare felt real. Which actions should the nurse use? Select all that apply.",
+    "rationale": "The nurse lowers sudden stimuli, asks before touching, and helps the client orient to the present. The nurse does not force a detailed retelling or dismiss the nightmare.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Speak before touching, and avoid grabbing the client's arm to get attention.",
+        "rationale": "An unexpected touch can feel like the trauma. The nurse asks and approaches from where the client can see."
+      },
+      {
+        "id": "b",
+        "text": "Help the client name the current place, the date, and that the nightmare was a memory.",
+        "rationale": "Orientation to the present is grounding. It does not argue that the memory never happened."
+      },
+      {
+        "id": "c",
+        "text": "Insist on a minute-by-minute account of the trauma before breakfast.",
+        "rationale": "A forced retelling can flood the client. Processing is planned, not sprung on someone who just woke from a nightmare."
+      },
+      {
+        "id": "d",
+        "text": "Reduce unnecessary noise and tell the client before a loud cart comes through.",
+        "rationale": "Lowering surprise reduces startle and helps the client stay in the present."
+      },
+      {
+        "id": "e",
+        "text": "Say the nightmare is silly and turn on a bright comedy to prove it.",
+        "rationale": "Mocking the symptom damages trust. A television is not treatment."
+      }
+    ],
+    "correct": [
+      "a",
+      "b",
+      "d"
+    ]
+  },
+  {
+    "id": "b2-psi-05",
+    "type": "multiple-choice",
+    "category": "psychosocial",
+    "subcategory": "psychosocial",
+    "difficulty": 3,
+    "specialty": "psych",
+    "stem": "A client with obsessive-compulsive disorder washes until the hands bleed and becomes panicked if asked to stop immediately. What is the best nursing approach?",
+    "rationale": "Stopping a ritual all at once spikes anxiety and does not treat the disorder. The nurse protects the skin and works with the client and the treatment plan on a gradual limit. Unlimited washing that causes injury is not left alone either.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Lock the client out of every sink with no explanation.",
+        "rationale": "A sudden block, with no plan, panics the client and does not teach a new response."
+      },
+      {
+        "id": "b",
+        "text": "Tell the client the behavior is ridiculous and to use willpower.",
+        "rationale": "Shame increases anxiety, which often increases the ritual."
+      },
+      {
+        "id": "c",
+        "text": "Allow the washing to continue all night, including on open skin, so the client never feels anxious.",
+        "rationale": "Protecting injured skin matters. Unlimited washing is not a treatment plan."
+      },
+      {
+        "id": "d",
+        "text": "Treat the broken skin, stay calm, and agree on a gradual reduction with the client as the treatment plan directs.",
+        "rationale": "Skin care plus a collaborative, gradual limit respects both safety and the way this disorder is treated."
+      }
+    ],
+    "correct": "d"
+  },
+  {
+    "id": "b2-psi-06",
+    "type": "sata",
+    "category": "psychosocial",
+    "subcategory": "psychosocial",
+    "difficulty": 4,
+    "specialty": "psych",
+    "stem": "A teen with anorexia nervosa has been in a structured eating program for 2 weeks. Which findings suggest the plan is helping? Select all that apply.",
+    "rationale": "Helpful change is a steady move toward the agreed weight, stable vital signs, and less fight around the planned meals. A sudden large gain overnight can be fluid or hidden weights. A falling weight is not success.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Weight is rising slowly toward the treatment goal on the same scale, similarly dressed, over several days.",
+        "rationale": "A slow trend on consistent measurements is the useful weight finding. One number is not."
+      },
+      {
+        "id": "b",
+        "text": "Weight jumps 4 kg overnight after the client drinks a large amount of water just before the weigh-in.",
+        "rationale": "A sudden jump from water-loading hides the true weight. It is not recovery."
+      },
+      {
+        "id": "c",
+        "text": "Pulse and blood pressure stay in the range the team set, and the client is less dizzy on standing.",
+        "rationale": "Safer circulation is a sign the body is recovering, not only the number on the scale."
+      },
+      {
+        "id": "d",
+        "text": "The client completes the planned meals with less bargaining and stays for the agreed observation time.",
+        "rationale": "Following the meal plan and the observation is behavior change, which is part of effective treatment."
+      },
+      {
+        "id": "e",
+        "text": "The client lost weight this week but says the loss shows strong self-control.",
+        "rationale": "Ongoing weight loss is the illness, not a success, even if the client is proud of it."
+      }
+    ],
+    "correct": [
+      "a",
+      "c",
+      "d"
+    ]
+  },
+  {
+    "id": "b2-psi-07",
+    "type": "dropdown-cloze",
+    "category": "psychosocial",
+    "subcategory": "psychosocial",
+    "difficulty": 2,
+    "specialty": "psych",
+    "stem": "Complete the comparison of delirium and dementia.",
+    "rationale": "Delirium starts quickly, fluctuates, and clouds attention. It is often from a medical cause and can improve when that cause is treated. Dementia is gradual, and attention is relatively spared until late. A person with dementia can also develop delirium.",
+    "parts": [
+      {
+        "kind": "text",
+        "text": "Delirium usually "
+      },
+      {
+        "kind": "blank",
+        "id": "b1",
+        "aria": "delirium",
+        "options": [
+          {
+            "id": "acute",
+            "text": "starts over hours or days and makes it hard to focus",
+            "rationale": "The speed and the loss of attention are the hallmarks. The client may be sleepy at one check and agitated at the next."
+          },
+          {
+            "id": "slow",
+            "text": "develops over years with a steady memory loss and clear attention early on",
+            "rationale": "That pattern fits dementia, not delirium."
+          },
+          {
+            "id": "choice",
+            "text": "is a deliberate way to get attention",
+            "rationale": "Delirium is not a behavior the client picks."
+          }
+        ]
+      },
+      {
+        "kind": "text",
+        "text": ", while dementia usually "
+      },
+      {
+        "kind": "blank",
+        "id": "b2",
+        "aria": "dementia",
+        "options": [
+          {
+            "id": "gradual",
+            "text": "develops gradually, and a sudden worsening still needs a search for delirium on top of it",
+            "rationale": "Dementia is slow. A sudden drop is not 'just the dementia.' Look for infection, drugs, pain, and other triggers."
+          },
+          {
+            "id": "hours",
+            "text": "always begins in a single afternoon in a previously well person",
+            "rationale": "A single afternoon is delirium's pace, or delirium added to dementia."
+          },
+          {
+            "id": "young",
+            "text": "is expected in every healthy adolescent",
+            "rationale": "Dementia is not an expected adolescent stage."
+          }
+        ]
+      },
+      {
+        "kind": "text",
+        "text": "."
+      }
+    ],
+    "correct": {
+      "b1": "acute",
+      "b2": "gradual"
+    }
+  },
+  {
+    "id": "b2-psi-08",
+    "type": "drag-cloze",
+    "category": "psychosocial",
+    "subcategory": "psychosocial",
+    "difficulty": 3,
+    "specialty": "psych",
+    "stem": "A client says, 'My family would be better off if I were gone.' Complete the nurse's first response.",
+    "rationale": "This sentence can mean suicide. The nurse asks directly and stays. The nurse does not scold, change the subject, or leave the client alone to finish a task.",
+    "sentence": [
+      {
+        "kind": "text",
+        "text": "The nurse "
+      },
+      {
+        "kind": "blank",
+        "id": "b1",
+        "aria": "first response"
+      },
+      {
+        "kind": "text",
+        "text": " and "
+      },
+      {
+        "kind": "blank",
+        "id": "b2",
+        "aria": "safety"
+      },
+      {
+        "kind": "text",
+        "text": "."
+      }
+    ],
+    "options": [
+      {
+        "id": "ask",
+        "text": "asks whether the client is thinking of suicide and has a plan",
+        "rationale": "A direct question is the assessment. The sentence is not treated as a figure of speech until the client answers."
+      },
+      {
+        "id": "stay",
+        "text": "stays with the client rather than leaving them alone",
+        "rationale": "A client who may be suicidal is not left alone while the nurse finishes other work."
+      },
+      {
+        "id": "why",
+        "text": "asks why the client is being selfish",
+        "rationale": "A 'why' question blames the client and is not the assessment."
+      },
+      {
+        "id": "fine",
+        "text": "says the family would never think that, so the feeling is wrong",
+        "rationale": "Arguing with the feeling shuts the client down. It does not make anyone safer."
+      },
+      {
+        "id": "later",
+        "text": "promises to talk next week if the shift stays busy",
+        "rationale": "A possible suicidal statement cannot wait a week."
+      }
+    ],
+    "correct": {
+      "b1": "ask",
+      "b2": "stay"
+    }
+  },
+  {
+    "id": "b2-psi-09",
+    "type": "highlight-text",
+    "category": "psychosocial",
+    "subcategory": "psychosocial",
+    "difficulty": 3,
+    "specialty": "psych",
+    "stem": "A client whose partner died last month describes the week. Select the statements that show withdrawal as a coping response the nurse should ask more about.",
+    "rationale": "Pulling back from people can be a grief response. It still needs a gentle question, because isolation can deepen depression. Going to one support visit and cooking a meal are steps toward connection, not withdrawal.",
+    "segments": [
+      {
+        "text": "The client says: ",
+        "selectable": false
+      },
+      {
+        "id": "s1",
+        "text": "'I stopped answering my friends and I sit in the dark after work.' ",
+        "selectable": true,
+        "rationale": "Leaving supportive contact and sitting alone in the dark is withdrawal. The nurse asks about mood and safety."
+      },
+      {
+        "id": "s2",
+        "text": "'I skipped the support group because being around people feels impossible.' ",
+        "selectable": true,
+        "rationale": "Avoiding the group that was helping is distancing. The nurse explores it without forcing attendance that day."
+      },
+      {
+        "id": "s3",
+        "text": "'I went to my sister's house for an hour and ate dinner.' ",
+        "selectable": true,
+        "rationale": "A short visit and a meal are connection, not withdrawal."
+      },
+      {
+        "id": "s4",
+        "text": "'I set an alarm so I would not sleep all day.'",
+        "selectable": true,
+        "rationale": "A plan to protect a daily routine is coping that moves toward health."
+      }
+    ],
+    "correct": [
+      "s1",
+      "s2"
+    ]
+  },
+  {
+    "id": "b2-psi-10",
+    "type": "bowtie",
+    "category": "psychosocial",
+    "subcategory": "psychosocial",
+    "difficulty": 5,
+    "specialty": "psych",
+    "stem": "The night after surgery, an 82-year-old who was oriented at noon is trying to climb out of bed, does not know the hospital, and has oxygen saturation of 89 percent on room air. Complete the bowtie.",
+    "rationale": "New confusion plus low oxygen is delirium with a medical driver. The nurse stays, corrects oxygen, checks other common triggers, and does not lead with restraints. Attention and oxygen are the measures of whether this is improving.",
+    "actions": [
+      {
+        "id": "a1",
+        "text": "Stay with the client and help oxygen as ordered so the saturation comes up.",
+        "rationale": "Hypoxia can cause this picture. Oxygen and a person at the bedside come before a restraint."
+      },
+      {
+        "id": "a2",
+        "text": "Check for other triggers, including pain, a full bladder, infection signs, and new medicines.",
+        "rationale": "Delirium is often a stack of causes. The nurse looks for ones that can be fixed tonight."
+      },
+      {
+        "id": "a3",
+        "text": "Apply wrist restraints so the night shift can finish charting.",
+        "rationale": "Restraints for staff convenience worsen delirium and are not the first action."
+      },
+      {
+        "id": "a4",
+        "text": "Tell the client to stop acting confused because the surgery was minor.",
+        "rationale": "The client cannot choose to stop being delirious. Arguing does not raise the oxygen."
+      },
+      {
+        "id": "a5",
+        "text": "Move the client to a dark, unsupervised room to reduce stimulation.",
+        "rationale": "A dark unsupervised room is how a climbing client falls. Stimulation is reduced without abandoning the client."
+      }
+    ],
+    "conditions": [
+      {
+        "id": "c1",
+        "text": "Delirium, with low oxygen as one likely contributor",
+        "rationale": "The onset is acute, attention is gone, and the saturation is low. That is delirium with a cause to fix."
+      },
+      {
+        "id": "c2",
+        "text": "Lifelong dementia that started this evening",
+        "rationale": "Dementia does not start between noon and night. A sudden change is delirium, even if dementia was already present."
+      },
+      {
+        "id": "c3",
+        "text": "A personality conflict with the night nurse",
+        "rationale": "A low saturation and loss of orientation are not a personality clash."
+      }
+    ],
+    "parameters": [
+      {
+        "id": "p1",
+        "text": "Oxygen saturation and respiratory effort",
+        "rationale": "Saturation should improve, and the work of breathing should ease, if hypoxia was the driver."
+      },
+      {
+        "id": "p2",
+        "text": "Whether the client can attend and knows the place",
+        "rationale": "Clearer attention is the mental-status outcome."
+      },
+      {
+        "id": "p3",
+        "text": "The name on the roommate's flowers",
+        "rationale": "Flowers are not a parameter for this client."
+      },
+      {
+        "id": "p4",
+        "text": "How many forms are left to sign",
+        "rationale": "Paperwork does not measure delirium."
+      },
+      {
+        "id": "p5",
+        "text": "The time the cafeteria closes",
+        "rationale": "The cafeteria is unrelated."
+      }
+    ],
+    "correct": {
+      "actions": [
+        "a1",
+        "a2"
+      ],
+      "condition": "c1",
+      "parameters": [
+        "p1",
+        "p2"
+      ]
+    }
+  },
+  {
+    "id": "b2-psi-11",
+    "type": "ordered-response",
+    "category": "psychosocial",
+    "subcategory": "psychosocial",
+    "difficulty": 2,
+    "specialty": "psych",
+    "stem": "A client walks into the clinic shaking after being evicted an hour ago and cannot decide what to do. Place the crisis steps in order, first to last.",
+    "rationale": "Crisis help starts with safety, then a narrow statement of the problem, then one next step the client can do, then a plan for follow-up. A long history of childhood is not the first task while the client has nowhere to sleep tonight.",
+    "options": [
+      {
+        "id": "safe",
+        "text": "Make sure the client is physically safe and not alone with a plan to die.",
+        "rationale": "Safety is first. A crisis visit still includes a direct check for suicide."
+      },
+      {
+        "id": "name",
+        "text": "Help the client name the immediate problem in one or two sentences.",
+        "rationale": "A crisis feels global. Narrowing it to the eviction makes the next step possible."
+      },
+      {
+        "id": "step",
+        "text": "Choose one concrete next step, such as tonight's shelter, and help the client do it.",
+        "rationale": "Crisis work aims at the next hours, not a rebuilt life in one visit."
+      },
+      {
+        "id": "follow",
+        "text": "Agree on who the client will contact and when the next check will happen.",
+        "rationale": "A named follow-up keeps the client from leaving with no bridge."
+      }
+    ],
+    "correct": [
+      "safe",
+      "name",
+      "step",
+      "follow"
+    ]
+  },
+  {
+    "id": "b2-psi-12",
+    "type": "matrix-mr",
+    "category": "psychosocial",
+    "subcategory": "psychosocial",
+    "difficulty": 3,
+    "specialty": "peds",
+    "stem": "For each child, select every approach that fits. More than one may apply.",
+    "rationale": "Autism-friendly care is concrete and visual, and it does not force eye contact. A child with ADHD does better with a predictable sequence and short clear steps. Sarcasm and public shame do not help either child.",
+    "columns": [
+      {
+        "id": "visual",
+        "text": "Use a visual schedule"
+      },
+      {
+        "id": "concrete",
+        "text": "Use short, concrete phrases"
+      },
+      {
+        "id": "eyes",
+        "text": "Withhold help until the child makes eye contact"
+      },
+      {
+        "id": "shame",
+        "text": "Correct the child with sarcasm in front of peers"
+      }
+    ],
+    "rows": [
+      {
+        "id": "aut",
+        "text": "A 7-year-old with autism spectrum disorder who is coming for a blood draw",
+        "rationale": "A picture schedule and literal, short phrases lower surprise. Forced eye contact and sarcasm do not show respect and can overwhelm the child."
+      },
+      {
+        "id": "adhd",
+        "text": "A 9-year-old with ADHD who is getting ready for a procedure",
+        "rationale": "A visible order of steps and short directions help the child start and finish. Shame and forced eye contact do not treat ADHD."
+      }
+    ],
+    "correct": {
+      "aut": [
+        "visual",
+        "concrete"
+      ],
+      "adhd": [
+        "visual",
+        "concrete"
+      ]
+    }
+  },
+  {
+    "id": "b2-psi-13",
+    "type": "multiple-choice",
+    "category": "psychosocial",
+    "subcategory": "psychosocial",
+    "difficulty": 3,
+    "specialty": "peds",
+    "stem": "The parent of a 7-year-old with well-controlled asthma dresses the child, answers every question for the child, and will not let the child walk in the hall. The child is able to do these things. What should the nurse do?",
+    "rationale": "Parents of a chronically ill child sometimes overprotect. The illness still needs a real plan, and the child also needs ordinary developmental tasks. The nurse coaches the parent to let the child do what is safe.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Coach the parent to let the child answer and do the tasks the child can do safely, while keeping the asthma plan in place.",
+        "rationale": "Independence that matches the child's ability supports development. The asthma plan stays."
+      },
+      {
+        "id": "b",
+        "text": "Tell the parent to stop all medicines so the child can feel normal.",
+        "rationale": "Stopping asthma medicines is not how the nurse treats overprotection."
+      },
+      {
+        "id": "c",
+        "text": "Ask the parent to continue dressing and speaking for the child so the parent feels needed.",
+        "rationale": "Doing every task the child can do keeps the child from growing skills."
+      },
+      {
+        "id": "d",
+        "text": "Tell the child the parent is the reason the asthma will never improve.",
+        "rationale": "Blaming the parent in front of the child harms the relationship and is not true."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b2-psi-14",
+    "type": "multiple-choice",
+    "category": "psychosocial",
+    "subcategory": "psychosocial",
+    "difficulty": 2,
+    "specialty": "psych",
+    "stem": "A client is unsure about cutting down on alcohol. Which nurse statement fits motivational interviewing?",
+    "rationale": "Motivational interviewing helps the client hear their own reasons. It uses open questions and reflections. It does not argue, shame, or label the client.",
+    "options": [
+      {
+        "id": "a",
+        "text": "If you loved your family, you would have stopped already.",
+        "rationale": "Shame and a guilt bind increase resistance. They are not motivational interviewing."
+      },
+      {
+        "id": "b",
+        "text": "You are in denial. I will list the reasons you are wrong.",
+        "rationale": "Arguing the client's case for them is the opposite of this method. The client voices the reasons."
+      },
+      {
+        "id": "c",
+        "text": "What do you enjoy about drinking, and what worries you about it?",
+        "rationale": "Looking at both sides, in the client's words, is the spirit of this approach."
+      },
+      {
+        "id": "d",
+        "text": "I have decided you will attend a meeting every night, and your opinion is not useful.",
+        "rationale": "The client is the person who changes. A unilateral order is not motivational interviewing."
+      }
+    ],
+    "correct": "c"
+  },
+  {
+    "id": "b2-psi-15",
+    "type": "sata",
+    "category": "psychosocial",
+    "subcategory": "psychosocial",
+    "difficulty": 3,
+    "specialty": "psych",
+    "stem": "A family is grieving a death on the unit and asks to pray, wash the body, and keep a religious object at the bedside. Which actions are respectful? Select all that apply.",
+    "rationale": "The nurse asks what the family needs and makes room for safe practices. The nurse does not impose a personal ritual, rush the family, or remove a sacred object without asking. Safety rules, such as infection control, are explained and adapted when possible.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ask who the family wants present and what practices are important.",
+        "rationale": "The family defines the ritual. The nurse does not assume from a chart label."
+      },
+      {
+        "id": "b",
+        "text": "Tell the family their grief is lasting too long and they should cheer up for the staff.",
+        "rationale": "Grief has no single timetable. Telling people to cheer up dismisses it."
+      },
+      {
+        "id": "c",
+        "text": "Arrange a private space and, if it is safe, time for the washing and the prayer they requested.",
+        "rationale": "Making the requested care possible is culturally respectful. If a safety rule applies, the nurse explains it and looks for an adaptation."
+      },
+      {
+        "id": "d",
+        "text": "Remove the religious object while the family is out and throw it away as clutter.",
+        "rationale": "A sacred object is not discarded. The nurse asks before moving it."
+      },
+      {
+        "id": "e",
+        "text": "Let the family's own faith leader lead the prayer rather than insisting on the nurse's tradition.",
+        "rationale": "The family's tradition leads. The nurse does not replace it with a personal one."
+      }
+    ],
+    "correct": [
+      "a",
+      "c",
+      "e"
+    ]
+  },
+  {
+    "id": "b2-psi-16",
+    "type": "highlight-table",
+    "category": "psychosocial",
+    "subcategory": "psychosocial",
+    "difficulty": 3,
+    "specialty": "peds",
+    "stem": "A nurse is watching play. Select the moments that need a safety follow-up before the session ends.",
+    "rationale": "Play can show feelings. A make-believe soup is ordinary. A child describing a real plan to hurt someone, or play that recreates ongoing abuse with a request not to tell, needs follow-up. The nurse does not ignore a threat because it happened in a playroom.",
+    "columns": [
+      "Play",
+      "What the child does"
+    ],
+    "rows": [
+      {
+        "cells": [
+          {
+            "text": "Pretend kitchen",
+            "selectable": false
+          },
+          {
+            "id": "c1",
+            "text": "Serves imaginary soup and says the bear is hungry",
+            "selectable": true,
+            "rationale": "Ordinary nurturing play does not need a safety report."
+          }
+        ]
+      },
+      {
+        "cells": [
+          {
+            "text": "Dollhouse",
+            "selectable": false
+          },
+          {
+            "id": "c2",
+            "text": "Says, 'I am going to hurt my brother tonight when we get home, the same way this doll gets hurt'",
+            "selectable": true,
+            "rationale": "A specific plan to hurt a real person is a safety issue even though a doll was used."
+          }
+        ]
+      },
+      {
+        "cells": [
+          {
+            "text": "Drawing",
+            "selectable": false
+          },
+          {
+            "id": "c3",
+            "text": "Draws a large sun and asks the nurse to hang it up",
+            "selectable": true,
+            "rationale": "A sun drawing is not a threat."
+          }
+        ]
+      },
+      {
+        "cells": [
+          {
+            "text": "Figures",
+            "selectable": false
+          },
+          {
+            "id": "c4",
+            "text": "Whispers, 'Don't tell, or I get hurt at home,' while hiding a figure",
+            "selectable": true,
+            "rationale": "A request for secrecy plus fear of being hurt at home needs a private assessment and the child-protection process."
+          }
+        ]
+      }
+    ],
+    "correct": [
+      "c2",
+      "c4"
+    ]
+  },
+  {
+    "id": "b2-psi-17",
+    "type": "multiple-choice",
+    "category": "psychosocial",
+    "subcategory": "psychosocial",
+    "difficulty": 3,
+    "specialty": "psych",
+    "stem": "A client in treatment for bulimia nervosa finishes a large meal and heads toward the bathroom alone. The plan includes observation after meals. What should the nurse do?",
+    "rationale": "The high-risk time for purging is after eating. Staying with the client is part of the plan and is done matter-of-factly, not as a punishment. The nurse does not bargain the observation away.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Let the client go alone and agree not to ask what happens in the bathroom.",
+        "rationale": "Privacy for purging defeats the plan. The nurse does not promise not to ask."
+      },
+      {
+        "id": "b",
+        "text": "Stay with the client for the agreed time after the meal, in a calm and matter-of-fact way.",
+        "rationale": "Observation after meals reduces the chance to purge. The tone is neutral, not shaming."
+      },
+      {
+        "id": "c",
+        "text": "Tell the client the meal will be withheld tomorrow if they need observation.",
+        "rationale": "Food is not a punishment. Withholding the next meal worsens the disorder."
+      },
+      {
+        "id": "d",
+        "text": "Send the client to exercise immediately so the calories are offset.",
+        "rationale": "Exercise to offset a meal is a purging behavior. The nurse does not prescribe it."
+      }
+    ],
+    "correct": "b"
+  },
+  {
+    "id": "b2-psi-18",
+    "type": "dropdown-cloze",
+    "category": "psychosocial",
+    "subcategory": "psychosocial",
+    "difficulty": 4,
+    "specialty": "psych",
+    "stem": "A client has major depression and alcohol use disorder. Complete the plan.",
+    "rationale": "Both conditions are treated. Waiting to treat depression until a long period of sobriety leaves the client untreated. Detox alone does not finish the depression care. The exact medicines depend on the client and are not started to 'replace' one illness with another.",
+    "parts": [
+      {
+        "kind": "text",
+        "text": "The plan addresses "
+      },
+      {
+        "kind": "blank",
+        "id": "b1",
+        "aria": "substance",
+        "options": [
+          {
+            "id": "both",
+            "text": "the alcohol use and the depression in the same period of care",
+            "rationale": "Each illness makes the other harder. Treating only one is an incomplete plan."
+          },
+          {
+            "id": "wait",
+            "text": "only the depression, after a full year of sobriety with no support in between",
+            "rationale": "A year of untreated alcohol use, or a year of untreated depression, is not a safe sequence."
+          },
+          {
+            "id": "caffeine",
+            "text": "the depression with extra caffeine and no other treatment",
+            "rationale": "Caffeine is not a treatment for major depression or for alcohol use disorder."
+          }
+        ]
+      },
+      {
+        "kind": "text",
+        "text": ", and discharge teaching includes "
+      },
+      {
+        "kind": "blank",
+        "id": "b2",
+        "aria": "follow-up",
+        "options": [
+          {
+            "id": "follow",
+            "text": "a follow-up for both the mood and the substance-use plan",
+            "rationale": "The client leaves with somewhere to go for both problems, not only a detox bed that already ended."
+          },
+          {
+            "id": "none",
+            "text": "no follow-up, because finishing detox means both illnesses are cured",
+            "rationale": "Detox is not cure of either depression or alcohol use disorder."
+          },
+          {
+            "id": "secret",
+            "text": "a promise that the depression will be kept secret from the substance-use counselor",
+            "rationale": "The treating teams need a coordinated plan. Hiding one illness from the other team splits the care."
+          }
+        ]
+      },
+      {
+        "kind": "text",
+        "text": "."
+      }
+    ],
+    "correct": {
+      "b1": "both",
+      "b2": "follow"
+    }
+  }
+]

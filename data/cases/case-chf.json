@@ -1,0 +1,329 @@
+{
+  "id": "case-chf",
+  "title": "Robert Nguyen, 74: weight gain and swollen legs",
+  "specialty": "med-surg",
+  "tabs": [
+    {
+      "id": "history",
+      "title": "History",
+      "body": "Robert Nguyen, 74, has heart failure. At home he gained 2.5 kg in three days, sleeps in a chair, and ran out of furosemide four days ago. He is not coughing pink foam. His legs are swollen."
+    },
+    {
+      "id": "vitals",
+      "title": "Vital signs",
+      "columns": [
+        "Measure",
+        "Value"
+      ],
+      "rows": [
+        [
+          "Blood pressure",
+          "158/92"
+        ],
+        [
+          "Heart rate",
+          "104"
+        ],
+        [
+          "Respiratory rate",
+          "24"
+        ],
+        [
+          "Oxygen saturation",
+          "91 percent on room air"
+        ]
+      ]
+    },
+    {
+      "id": "exam",
+      "title": "Exam",
+      "body": "Crackles in the lower third of both lungs. Jugular veins visible while he sits up. Pitting edema of both legs. He can speak in short sentences."
+    }
+  ],
+  "items": [
+    {
+      "id": "case-chf-1",
+      "type": "highlight-text",
+      "category": "physiological",
+      "subcategory": "physiological-adaptation",
+      "difficulty": 2,
+      "specialty": "med-surg",
+      "stem": "Select the home findings that show his heart failure is worse.",
+      "rationale": "A rapid weight gain, needing a chair to sleep, running out of the diuretic, crackles, and swelling are the cues. A plan to watch a film is not.",
+      "segments": [
+        {
+          "id": "s1",
+          "text": "He gained 2.5 kg in three days and now sleeps in a chair. ",
+          "selectable": true,
+          "rationale": "Sudden weight is fluid. Needing the chair means he cannot lie flat."
+        },
+        {
+          "id": "s2",
+          "text": "He ran out of furosemide four days ago. ",
+          "selectable": true,
+          "rationale": "Stopping the diuretic explains the fluid gain and is fixable."
+        },
+        {
+          "id": "s3",
+          "text": "Crackles, visible neck veins while upright, and pitting edema. ",
+          "selectable": true,
+          "rationale": "Lungs and the right side are both backing up."
+        },
+        {
+          "id": "s4",
+          "text": "He wants to watch a film tonight.",
+          "selectable": true,
+          "rationale": "A film is not a sign of fluid overload."
+        }
+      ],
+      "correct": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "step": "recognize-cues"
+    },
+    {
+      "id": "case-chf-2",
+      "type": "matrix-mc",
+      "category": "physiological",
+      "subcategory": "physiological-adaptation",
+      "difficulty": 3,
+      "specialty": "med-surg",
+      "stem": "For each finding, choose the backup it shows.",
+      "rationale": "Crackles and orthopnea are left-sided. Neck veins and leg edema are right-sided. He has both. A film preference is neither.",
+      "columns": [
+        {
+          "id": "left",
+          "text": "Left-sided backup"
+        },
+        {
+          "id": "right",
+          "text": "Right-sided backup"
+        },
+        {
+          "id": "none",
+          "text": "Not heart-failure backup"
+        }
+      ],
+      "rows": [
+        {
+          "id": "r1",
+          "text": "Crackles and sleeping in a chair",
+          "rationale": "Fluid in the lungs and the need to sit up are left-sided backup."
+        },
+        {
+          "id": "r2",
+          "text": "Pitting leg edema",
+          "rationale": "Leg edema is right-sided backup into the body."
+        },
+        {
+          "id": "r3",
+          "text": "Neck veins visible while he is upright",
+          "rationale": "Jugular distension sitting up is right-sided backup."
+        },
+        {
+          "id": "r4",
+          "text": "Wanting to watch a film",
+          "rationale": "A movie is not a circulation finding."
+        }
+      ],
+      "correct": {
+        "r1": "left",
+        "r2": "right",
+        "r3": "right",
+        "r4": "none"
+      },
+      "step": "analyze-cues"
+    },
+    {
+      "id": "case-chf-3",
+      "type": "multiple-choice",
+      "category": "physiological",
+      "subcategory": "physiological-adaptation",
+      "difficulty": 3,
+      "specialty": "med-surg",
+      "stem": "Robert is short of breath with crackles and new swelling. What is the priority problem on arrival?",
+      "rationale": "He is short of breath with crackles and a low saturation, so oxygenation and fluid in the lungs lead. The film and a long teaching session wait until he can breathe in longer sentences.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Fluid overload with impaired gas exchange.",
+          "rationale": "Crackles, low saturation, and a fast respiratory rate are the immediate problem. The edema is part of the same fluid."
+        },
+        {
+          "id": "b",
+          "text": "A need for a movie and a late dinner.",
+          "rationale": "Comfort and food wait."
+        },
+        {
+          "id": "c",
+          "text": "Permanent kidney failure, because all edema means dialysis tonight.",
+          "rationale": "Edema here is explained by missed diuretic and heart failure. Dialysis is not the first conclusion."
+        },
+        {
+          "id": "d",
+          "text": "Dehydration, because he looks tired.",
+          "rationale": "Weight gain and edema are too much fluid, not too little."
+        }
+      ],
+      "correct": "a",
+      "step": "prioritize-hypotheses"
+    },
+    {
+      "id": "case-chf-4",
+      "type": "sata",
+      "category": "physiological",
+      "subcategory": "physiological-adaptation",
+      "difficulty": 3,
+      "specialty": "med-surg",
+      "stem": "Which actions should the nurse take? Select all that apply.",
+      "rationale": "Sit him up, give oxygen toward a normal saturation, give the ordered diuretic, and watch potassium and urine. He is not laid flat and he is not given a salt-heavy meal.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sit him upright and apply oxygen for the saturation of 91 percent.",
+          "rationale": "Upright position and oxygen address the gas exchange while the diuretic works."
+        },
+        {
+          "id": "b",
+          "text": "Give the ordered intravenous furosemide and measure urine output.",
+          "rationale": "The missed doses are why the fluid accumulated. Output shows whether it is moving."
+        },
+        {
+          "id": "c",
+          "text": "Lay him flat and offer broth that is high in sodium.",
+          "rationale": "Flat positioning and salt worsen both breathing and fluid."
+        },
+        {
+          "id": "d",
+          "text": "Ask about potassium and watch the level, because the diuretic wastes it.",
+          "rationale": "A loop diuretic can drop potassium. The level is part of the plan."
+        },
+        {
+          "id": "e",
+          "text": "Encourage a 2-liter water-drinking contest.",
+          "rationale": "Extra free water is not the treatment of fluid overload."
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "d"
+      ],
+      "step": "generate-solutions"
+    },
+    {
+      "id": "case-chf-5",
+      "type": "multiple-choice",
+      "category": "physiological",
+      "subcategory": "physiological-adaptation",
+      "difficulty": 3,
+      "specialty": "med-surg",
+      "stem": "An hour after furosemide he has made 600 mL of urine, his rate is 20, and the saturation is 95 percent on 2 liters. He is still talking in short sentences. What should the nurse do?",
+      "rationale": "The diuretic is working. The nurse keeps him upright, continues to watch output, potassium, and breathing, and does not stop oxygen abruptly or send him to walk the stairs.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Stop all monitoring because 600 mL means he is cured.",
+          "rationale": "One urine output is a start, not a cure. Breathing is still short."
+        },
+        {
+          "id": "b",
+          "text": "Keep him upright, continue the ordered oxygen, and recheck output, potassium, and lung sounds.",
+          "rationale": "Improvement is watched. Potassium can fall as urine flows."
+        },
+        {
+          "id": "c",
+          "text": "Give a second unprescribed dose immediately so he loses 3 more liters tonight.",
+          "rationale": "The nurse does not invent a second dose. Too-fast fluid loss can drop the pressure."
+        },
+        {
+          "id": "d",
+          "text": "Have him walk two flights to prove the heart is fine.",
+          "rationale": "Stairs are a later rehab goal, not the next hour."
+        }
+      ],
+      "correct": "b",
+      "update": {
+        "note": "The next morning.",
+        "tabs": [
+          {
+            "id": "vitals",
+            "title": "Vital signs",
+            "columns": [
+              "Measure",
+              "Value"
+            ],
+            "rows": [
+              [
+                "Blood pressure",
+                "132/78"
+              ],
+              [
+                "Heart rate",
+                "84"
+              ],
+              [
+                "Respiratory rate",
+                "18"
+              ],
+              [
+                "Oxygen saturation",
+                "95 percent on room air"
+              ]
+            ]
+          },
+          {
+            "id": "exam",
+            "title": "Exam",
+            "body": "Crackles are gone. He slept with one pillow. Weight is down 1.4 kg. Potassium on this report is 3.6 mEq/L, reference 3.5 to 5.0. He can name his diuretic and the number that means he should call."
+          }
+        ]
+      },
+      "step": "take-action"
+    },
+    {
+      "id": "case-chf-6",
+      "type": "highlight-text",
+      "category": "physiological",
+      "subcategory": "physiological-adaptation",
+      "difficulty": 2,
+      "specialty": "med-surg",
+      "stem": "Select the findings that show he is ready for the discharge teaching to stick.",
+      "rationale": "Clear lungs, a weight that is down, a potassium inside the report range, and being able to name the call-back rule show the acute problem has eased and teaching can land. Wanting to stop the diuretic again is not readiness.",
+      "segments": [
+        {
+          "id": "s1",
+          "text": "Crackles are gone and he slept with one pillow. ",
+          "selectable": true,
+          "rationale": "He can lie back, and the lungs are clear. The backup has eased."
+        },
+        {
+          "id": "s2",
+          "text": "Weight is down 1.4 kg and potassium is inside the report range. ",
+          "selectable": true,
+          "rationale": "Fluid came off without pushing potassium below the range on this report."
+        },
+        {
+          "id": "s3",
+          "text": "He says he will skip the diuretic whenever he wants to go out. ",
+          "selectable": true,
+          "rationale": "Planning to stop the drug again is the behavior that caused this admission. It is not success."
+        },
+        {
+          "id": "s4",
+          "text": "He can name the weight gain that means he should call. ",
+          "selectable": true,
+          "rationale": "A specific call-back rule is the teaching that prevents the next admission."
+        }
+      ],
+      "correct": [
+        "s1",
+        "s2",
+        "s4"
+      ],
+      "step": "evaluate-outcomes"
+    }
+  ]
+}

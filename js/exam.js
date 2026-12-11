@@ -66,6 +66,18 @@
     };
   }
 
+  function nextUnusedCase(state, bank) {
+    const order = Array.isArray(state.caseOrder) && state.caseOrder.length
+      ? state.caseOrder
+      : bank.cases.map(function (item) { return item.id; });
+    for (let i = 0; i < order.length; i += 1) {
+      if (state.casesUsed.indexOf(order[i]) !== -1) continue;
+      const found = bank.cases.find(function (item) { return item.id === order[i]; });
+      if (found) return found;
+    }
+    return null;
+  }
+
   function serveNext(state, bank) {
     if (state.status === "complete") return;
     if (Date.now() >= state.deadline) return finish(state, bank, "time");
@@ -94,7 +106,7 @@
     const started = state.casesUsed.length;
     if (started < slots.length && state.answers.length >= slots[started]) {
       const remaining = state.limit - state.answers.length;
-      const unused = bank.cases.find(function (item) { return state.casesUsed.indexOf(item.id) === -1; });
+      const unused = nextUnusedCase(state, bank);
       if (unused && remaining >= unused.items.length) {
         state.casesUsed.push(unused.id);
         state.caseCursor = { caseId: unused.id, index: 0 };
@@ -341,6 +353,7 @@
       const mode = new FormData(event.target).get("length");
       function begin() {
         const exam = newExam(mode);
+        exam.caseOrder = Harbor.shuffle(bank.cases.map(function (item) { return item.id; }));
         Harbor.saveActiveExam(exam);
         serveNext(exam, bank);
         renderRun(exam, bank);

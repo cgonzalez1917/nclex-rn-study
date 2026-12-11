@@ -1,0 +1,345 @@
+{
+  "id": "case-idm",
+  "title": "Baby Leo, 90 minutes: jittery after gestational diabetes",
+  "specialty": "maternity",
+  "tabs": [
+    {
+      "id": "history",
+      "title": "History",
+      "body": "Baby Leo is 90 minutes old. His mother had gestational diabetes that ran high in the last weeks. He is jittery, not interested in feeding, and his temperature is 36.2 C. The nursery protocol says to check glucose in a symptomatic newborn and to follow the protocol number, not a single memorized cutoff."
+    },
+    {
+      "id": "vitals",
+      "title": "Vital signs",
+      "columns": [
+        "Measure",
+        "Value"
+      ],
+      "rows": [
+        [
+          "Heart rate",
+          "150"
+        ],
+        [
+          "Respiratory rate",
+          "64"
+        ],
+        [
+          "Temperature",
+          "36.2 C"
+        ],
+        [
+          "Oxygen saturation",
+          "94 percent"
+        ]
+      ]
+    },
+    {
+      "id": "exam",
+      "title": "Exam",
+      "body": "Jittery at rest. Weak cry. Poor suck. No seizure activity seen. He is large for his dates. The glucose meter is at the bedside and the protocol is posted."
+    }
+  ],
+  "items": [
+    {
+      "id": "case-idm-1",
+      "type": "highlight-text",
+      "category": "physiological",
+      "subcategory": "physiological-adaptation",
+      "difficulty": 3,
+      "specialty": "maternity",
+      "stem": "Select the findings that put Leo at risk and need a glucose check now.",
+      "rationale": "Jitteriness, a weak suck, a low temperature, and a mother with high glucoses are the reasons to check. Being large is a risk context. A strong cry would be reassuring and is not what he has.",
+      "segments": [
+        {
+          "id": "s1",
+          "text": "He is jittery at rest and has a weak suck. ",
+          "selectable": true,
+          "rationale": "Jitteriness and a poor feed are symptoms that trigger a glucose check on the protocol."
+        },
+        {
+          "id": "s2",
+          "text": "Temperature 36.2 C. ",
+          "selectable": true,
+          "rationale": "A cool newborn uses glucose and can become hypoglycemic. He needs warming and a check."
+        },
+        {
+          "id": "s3",
+          "text": "His mother's glucose ran high late in pregnancy. ",
+          "selectable": true,
+          "rationale": "Babies of people with diabetes make extra insulin and can drop after the cord is cut."
+        },
+        {
+          "id": "s4",
+          "text": "He is 90 minutes old and has not had a seizure.",
+          "selectable": true,
+          "rationale": "No seizure is good. Age alone is not the risk finding to select."
+        }
+      ],
+      "correct": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "step": "recognize-cues"
+    },
+    {
+      "id": "case-idm-2",
+      "type": "dropdown-cloze",
+      "category": "physiological",
+      "subcategory": "physiological-adaptation",
+      "difficulty": 3,
+      "specialty": "maternity",
+      "stem": "Complete the reason Leo's glucose can fall.",
+      "rationale": "Before birth he was exposed to high maternal glucose and made extra insulin. After the cord is cut the glucose supply stops and the insulin continues for a while. The check follows the nursery protocol because the action number is not the same in every nursery.",
+      "parts": [
+        {
+          "kind": "text",
+          "text": "Before birth Leo made "
+        },
+        {
+          "kind": "blank",
+          "id": "b1",
+          "aria": "insulin",
+          "options": [
+            {
+              "id": "extra",
+              "text": "extra insulin because his mother's glucose was high",
+              "rationale": "The fetal pancreas responds to the mother's high glucose. The insulin does not stop the moment the cord is cut."
+            },
+            {
+              "id": "none",
+              "text": "no insulin at all, so he cannot become low",
+              "rationale": "He can make insulin. That is why he drops."
+            },
+            {
+              "id": "adult",
+              "text": "adult doses of metformin in the nursery",
+              "rationale": "Metformin is not the newborn pathway described here."
+            }
+          ]
+        },
+        {
+          "kind": "text",
+          "text": ", so the nurse "
+        },
+        {
+          "kind": "blank",
+          "id": "b2",
+          "aria": "check",
+          "options": [
+            {
+              "id": "check",
+              "text": "checks glucose per the posted protocol and does not wait for a seizure",
+              "rationale": "Symptoms plus risk are enough. The protocol, not a memorized single number, sets the action threshold."
+            },
+            {
+              "id": "wait",
+              "text": "waits until tomorrow because all newborns are jittery",
+              "rationale": "Jitteriness at rest with a poor suck is not dismissed."
+            },
+            {
+              "id": "water",
+              "text": "gives a bottle of plain water",
+              "rationale": "Plain water is not a glucose treatment and is not a newborn feeding."
+            }
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "."
+        }
+      ],
+      "correct": {
+        "b1": "extra",
+        "b2": "check"
+      },
+      "step": "analyze-cues"
+    },
+    {
+      "id": "case-idm-3",
+      "type": "multiple-choice",
+      "category": "physiological",
+      "subcategory": "physiological-adaptation",
+      "difficulty": 3,
+      "specialty": "maternity",
+      "stem": "The meter reads below the nursery protocol's action line, and Leo is jittery with a poor suck. What is the priority?",
+      "rationale": "He needs glucose by the route the protocol orders. If he cannot suck safely, that may be intravenous or a gel, not a wait. Warming happens too. Plain water is not the treatment.",
+      "options": [
+        {
+          "id": "a",
+          "text": "A lesson on formula brands before any glucose.",
+          "rationale": "Teaching waits. The glucose does not."
+        },
+        {
+          "id": "b",
+          "text": "Raise the glucose by the route the protocol orders, and warm him.",
+          "rationale": "A symptomatic baby below the protocol line is treated. Warming stops the cold stress that is using glucose."
+        },
+        {
+          "id": "c",
+          "text": "Give plain water and recheck tomorrow.",
+          "rationale": "Water does not treat hypoglycemia, and tomorrow is too late."
+        },
+        {
+          "id": "d",
+          "text": "Discharge now because the saturation is 94 percent.",
+          "rationale": "94 percent and jitteriness are not a discharge exam."
+        }
+      ],
+      "correct": "b",
+      "step": "prioritize-hypotheses"
+    },
+    {
+      "id": "case-idm-4",
+      "type": "sata",
+      "category": "physiological",
+      "subcategory": "physiological-adaptation",
+      "difficulty": 3,
+      "specialty": "maternity",
+      "stem": "Which actions fit the protocol-based plan? Select all that apply.",
+      "rationale": "Treat by the protocol, warm the baby, feed if he can suck safely, and recheck. Do not give water. Do not delay for a convenient time.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Give the protocol's glucose treatment now.",
+          "rationale": "The action line has been crossed and he is symptomatic. Treatment is not delayed."
+        },
+        {
+          "id": "b",
+          "text": "Offer a bottle of plain water.",
+          "rationale": "Water is not glucose and is not a safe newborn feeding."
+        },
+        {
+          "id": "c",
+          "text": "Dry him, put on a hat, and place him skin-to-skin if he is stable enough.",
+          "rationale": "Cold stress burns glucose. Warming is part of the same plan."
+        },
+        {
+          "id": "d",
+          "text": "Recheck the glucose on the protocol's clock after treatment.",
+          "rationale": "One treatment is confirmed with a repeat check. The clock is the protocol's, not a guess."
+        },
+        {
+          "id": "e",
+          "text": "Send him to the nursery window for photos before treatment.",
+          "rationale": "Photos wait. Jitteriness does not."
+        }
+      ],
+      "correct": [
+        "a",
+        "c",
+        "d"
+      ],
+      "step": "generate-solutions"
+    },
+    {
+      "id": "case-idm-5",
+      "type": "multiple-choice",
+      "category": "physiological",
+      "subcategory": "physiological-adaptation",
+      "difficulty": 3,
+      "specialty": "maternity",
+      "stem": "After treatment he is less jittery, suckling, and warm. The repeat glucose is above the protocol's action line. What should the nurse do?",
+      "rationale": "Improvement is real and is not the end. He still needs scheduled feeds and repeat checks because the insulin effect can continue. He is not discharged on the first good number.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Continue scheduled feeds and the protocol's repeat glucose checks.",
+          "rationale": "A single better number can fall again. Feeds and rechecks continue."
+        },
+        {
+          "id": "b",
+          "text": "Stop all checks because one better number means the risk is over.",
+          "rationale": "The extra insulin can outlast one reading."
+        },
+        {
+          "id": "c",
+          "text": "Give plain water instead of the next feed.",
+          "rationale": "Water replaces a feed he needs. It is not the plan."
+        },
+        {
+          "id": "d",
+          "text": "Give insulin so the glucose does not rise.",
+          "rationale": "He was low because of too much insulin effect. More insulin is the wrong direction."
+        }
+      ],
+      "correct": "a",
+      "update": {
+        "note": "At 4 hours of age.",
+        "tabs": [
+          {
+            "id": "vitals",
+            "title": "Vital signs",
+            "columns": [
+              "Measure",
+              "Value"
+            ],
+            "rows": [
+              [
+                "Temperature",
+                "36.8 C"
+              ],
+              [
+                "Respiratory rate",
+                "46"
+              ],
+              [
+                "Oxygen saturation",
+                "97 percent"
+              ]
+            ]
+          },
+          {
+            "id": "exam",
+            "title": "Exam",
+            "body": "No jitteriness. He fed well twice. The latest glucose is above the protocol action line. The mother is learning the feeding cues."
+          }
+        ]
+      },
+      "step": "take-action"
+    },
+    {
+      "id": "case-idm-6",
+      "type": "highlight-text",
+      "category": "physiological",
+      "subcategory": "physiological-adaptation",
+      "difficulty": 2,
+      "specialty": "maternity",
+      "stem": "Select the findings that show Leo is more stable than at 90 minutes of age.",
+      "rationale": "No jitteriness, successful feeds, a warmer temperature, and a glucose above the protocol line are stability. A plan to skip the next check is not.",
+      "segments": [
+        {
+          "id": "s1",
+          "text": "No jitteriness and two good feeds. ",
+          "selectable": true,
+          "rationale": "The symptoms that triggered the check have cleared, and he is taking milk."
+        },
+        {
+          "id": "s2",
+          "text": "Temperature 36.8 C. ",
+          "selectable": true,
+          "rationale": "He is warmer than 36.2 C, so cold stress has eased."
+        },
+        {
+          "id": "s3",
+          "text": "The latest glucose is above the protocol's action line. ",
+          "selectable": true,
+          "rationale": "The nursery's own line is the comparison. He is above it."
+        },
+        {
+          "id": "s4",
+          "text": "The nurse cancels the remaining checks because he looks cute.",
+          "selectable": true,
+          "rationale": "Looking well does not cancel the protocol's repeat checks."
+        }
+      ],
+      "correct": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "step": "evaluate-outcomes"
+    }
+  ]
+}

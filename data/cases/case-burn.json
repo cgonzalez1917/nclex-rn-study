@@ -1,0 +1,365 @@
+{
+  "id": "case-burn",
+  "title": "Marcus Bell, 33: soot, hoarseness, and burns",
+  "specialty": "critical-care",
+  "tabs": [
+    {
+      "id": "history",
+      "title": "History",
+      "body": "Marcus Bell, 33, was pulled from a kitchen fire. His eyebrows are singed, his voice is hoarse, and he has soot around the mouth. The team estimates a large partial-thickness burn across the chest and both arms. He is awake and coughing."
+    },
+    {
+      "id": "vitals",
+      "title": "Vital signs",
+      "columns": [
+        "Measure",
+        "Value"
+      ],
+      "rows": [
+        [
+          "Blood pressure",
+          "104/68"
+        ],
+        [
+          "Heart rate",
+          "120"
+        ],
+        [
+          "Respiratory rate",
+          "26"
+        ],
+        [
+          "Oxygen saturation",
+          "93 percent on room air"
+        ]
+      ]
+    },
+    {
+      "id": "exam",
+      "title": "Exam",
+      "body": "Hoarse voice. Soot in the nostrils. Burns on the chest and arms. The right radial pulse is present. He is shivering and rates pain at 9 out of 10."
+    }
+  ],
+  "items": [
+    {
+      "id": "case-burn-1",
+      "type": "highlight-text",
+      "category": "physiological",
+      "subcategory": "physiological-adaptation",
+      "difficulty": 4,
+      "specialty": "critical-care",
+      "stem": "Select the findings that threaten the airway.",
+      "rationale": "Singed brows, soot, a hoarse voice, and a fast respiratory rate are inhalation injury. Pain and shivering matter but are not the airway cues. A present radial pulse is a circulation finding, not the airway.",
+      "segments": [
+        {
+          "id": "s1",
+          "text": "Singed eyebrows, soot in the nostrils, and a hoarse voice. ",
+          "selectable": true,
+          "rationale": "These are signs the airway itself was burned and may swell shut."
+        },
+        {
+          "id": "s2",
+          "text": "Respiratory rate 26 and saturation 93 percent. ",
+          "selectable": true,
+          "rationale": "He is working to breathe and is already below a usual saturation goal."
+        },
+        {
+          "id": "s3",
+          "text": "Pain rated 9 out of 10 and shivering. ",
+          "selectable": true,
+          "rationale": "Pain and heat loss are real and will be treated. They are not the airway findings to select here."
+        },
+        {
+          "id": "s4",
+          "text": "The right radial pulse is present.",
+          "selectable": true,
+          "rationale": "A present pulse is reassuring for that hand. It is not an airway cue."
+        }
+      ],
+      "correct": [
+        "s1",
+        "s2"
+      ],
+      "step": "recognize-cues"
+    },
+    {
+      "id": "case-burn-2",
+      "type": "bowtie",
+      "category": "physiological",
+      "subcategory": "physiological-adaptation",
+      "difficulty": 5,
+      "specialty": "critical-care",
+      "stem": "Marcus has soot in the nose and a hoarse voice after a fire. Complete the bowtie for his first hour.",
+      "rationale": "Inhalation injury can close the airway after the person still looks awake. The nurse gives oxygen, prepares for intubation, and starts the ordered fluids through large lines. Butter, ice, and a delay for photos are harmful.",
+      "actions": [
+        {
+          "id": "a1",
+          "text": "Give oxygen and prepare for early intubation while the airway is still open.",
+          "rationale": "Hoarseness and soot mean the airway may swell. Intubation is easier before it closes."
+        },
+        {
+          "id": "a2",
+          "text": "Start two large-bore lines and the ordered fluid resuscitation.",
+          "rationale": "Large burns shift fluid out of the vessels. The provider's fluid plan is started. The nurse does not invent a formula dose."
+        },
+        {
+          "id": "a3",
+          "text": "Spread butter on the burns and cover them with ice.",
+          "rationale": "Butter holds heat and contaminates the wound. Ice worsens the injury."
+        },
+        {
+          "id": "a4",
+          "text": "Wait two hours for family photos before any oxygen.",
+          "rationale": "The airway does not wait for photographs."
+        },
+        {
+          "id": "a5",
+          "text": "Give him a large oral drink so the lines are unnecessary.",
+          "rationale": "He may lose the airway. Oral fluid is not resuscitation, and he should be nothing by mouth if intubation is coming."
+        }
+      ],
+      "conditions": [
+        {
+          "id": "c1",
+          "text": "Inhalation injury with a major burn",
+          "rationale": "Soot, hoarseness, and a large burn together are inhalation injury plus a systemic burn."
+        },
+        {
+          "id": "c2",
+          "text": "A minor sunburn",
+          "rationale": "Sunburn does not include soot and a hoarse voice."
+        },
+        {
+          "id": "c3",
+          "text": "Simple thirst",
+          "rationale": "Thirst does not singe the eyebrows."
+        }
+      ],
+      "parameters": [
+        {
+          "id": "p1",
+          "text": "Voice, work of breathing, and oxygen saturation",
+          "rationale": "A tighter voice or a falling saturation means the airway is closing."
+        },
+        {
+          "id": "p2",
+          "text": "Heart rate, blood pressure, and urine output once fluids start",
+          "rationale": "These show whether the circulation is keeping up with the fluid shift."
+        },
+        {
+          "id": "p3",
+          "text": "The color of the kitchen in the story",
+          "rationale": "The story is not a parameter."
+        },
+        {
+          "id": "p4",
+          "text": "How many photos the family takes",
+          "rationale": "Photos do not measure the airway."
+        },
+        {
+          "id": "p5",
+          "text": "The brand of butter in the house",
+          "rationale": "Butter is not a treatment and not a parameter."
+        }
+      ],
+      "correct": {
+        "actions": [
+          "a1",
+          "a2"
+        ],
+        "condition": "c1",
+        "parameters": [
+          "p1",
+          "p2"
+        ]
+      },
+      "step": "analyze-cues"
+    },
+    {
+      "id": "case-burn-3",
+      "type": "multiple-choice",
+      "category": "physiological",
+      "subcategory": "physiological-adaptation",
+      "difficulty": 4,
+      "specialty": "critical-care",
+      "stem": "Marcus is hoarse with soot in the nose and a large chest burn. What is the priority?",
+      "rationale": "The airway can close from swelling. Pain medicine is given, but not before the airway is secured or being secured. Photos and butter are not care.",
+      "options": [
+        {
+          "id": "a",
+          "text": "A photo session so the wounds are documented by the family first.",
+          "rationale": "Documentation of that kind waits. The airway does not."
+        },
+        {
+          "id": "b",
+          "text": "Protecting the airway before swelling closes it.",
+          "rationale": "Hoarseness and soot are the warning that intubation should happen early."
+        },
+        {
+          "id": "c",
+          "text": "A large meal to replace calories lost in the fire.",
+          "rationale": "He is nothing by mouth while the airway is in doubt."
+        },
+        {
+          "id": "d",
+          "text": "Ice baths for the chest so the burn reverses.",
+          "rationale": "Ice deepens tissue injury. It is not used."
+        }
+      ],
+      "correct": "b",
+      "step": "prioritize-hypotheses"
+    },
+    {
+      "id": "case-burn-4",
+      "type": "sata",
+      "category": "physiological",
+      "subcategory": "physiological-adaptation",
+      "difficulty": 3,
+      "specialty": "critical-care",
+      "stem": "Which actions belong in the first phase of burn care? Select all that apply.",
+      "rationale": "Oxygen, large-bore access, the ordered fluids, covering the burns with clean dry dressings, and pain medicine once the airway plan is underway. Ice, butter, and a delay are excluded.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cover the burns with clean dry dressings after the airway is addressed.",
+          "rationale": "Dry clean cover limits heat loss and contamination. Wet ice is not the cover."
+        },
+        {
+          "id": "b",
+          "text": "Apply ice and butter to pull the heat out.",
+          "rationale": "Both worsen the wound."
+        },
+        {
+          "id": "c",
+          "text": "Infuse the ordered fluids and track urine output.",
+          "rationale": "Urine output is the practical measure that resuscitation is reaching the kidneys. The nurse follows the order rather than a homemade formula."
+        },
+        {
+          "id": "d",
+          "text": "Offer a bottle of water and a sandwich.",
+          "rationale": "The airway is not secure. He stays nothing by mouth."
+        },
+        {
+          "id": "e",
+          "text": "Give the ordered pain medicine and keep him warm.",
+          "rationale": "Burn pain is severe, and heat loss is rapid. Both are treated once breathing is supported."
+        }
+      ],
+      "correct": [
+        "a",
+        "c",
+        "e"
+      ],
+      "step": "generate-solutions"
+    },
+    {
+      "id": "case-burn-5",
+      "type": "multiple-choice",
+      "category": "physiological",
+      "subcategory": "physiological-adaptation",
+      "difficulty": 4,
+      "specialty": "critical-care",
+      "stem": "He has been intubated. The right hand, below a circumferential arm burn, becomes pale and the radial pulse disappears. What should the nurse do?",
+      "rationale": "A burn that wraps the limb can act like a tourniquet as it swells. A lost pulse is reported immediately for possible escharotomy. The nurse does not wrap the arm tighter.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Wrap the arm tighter so the swelling stays in.",
+          "rationale": "Tighter wrapping worsens the ischemia."
+        },
+        {
+          "id": "b",
+          "text": "Document the absent pulse and recheck at the next shift.",
+          "rationale": "A lost pulse does not wait a shift."
+        },
+        {
+          "id": "c",
+          "text": "Notify the provider immediately and prepare for escharotomy of the tight burn.",
+          "rationale": "The tight burn is released surgically so the hand can be perfused. This is an emergency."
+        },
+        {
+          "id": "d",
+          "text": "Elevate the arm above the head and apply ice.",
+          "rationale": "Extreme elevation and ice are not the release of a tight eschar, and ice harms the burn."
+        }
+      ],
+      "correct": "c",
+      "update": {
+        "note": "After escharotomy and ongoing fluids.",
+        "tabs": [
+          {
+            "id": "vitals",
+            "title": "Vital signs",
+            "columns": [
+              "Measure",
+              "Value"
+            ],
+            "rows": [
+              [
+                "Blood pressure",
+                "110/70"
+              ],
+              [
+                "Heart rate",
+                "100"
+              ],
+              [
+                "Oxygen saturation",
+                "99 percent on the ventilator"
+              ]
+            ]
+          },
+          {
+            "id": "exam",
+            "title": "Exam",
+            "body": "The right hand is pink and the radial pulse has returned. Urine output is present and not tea-colored. He is sedated and the tube is secure."
+          }
+        ]
+      },
+      "step": "take-action"
+    },
+    {
+      "id": "case-burn-6",
+      "type": "sata",
+      "category": "physiological",
+      "subcategory": "physiological-adaptation",
+      "difficulty": 3,
+      "specialty": "critical-care",
+      "stem": "Which findings show the immediate threats are being managed? Select all that apply.",
+      "rationale": "A secure airway with a good saturation, a returned pulse, and urine that is flowing and not full of myoglobin are the right direction. Tea-colored urine or a lost pulse would be setbacks.",
+      "options": [
+        {
+          "id": "a",
+          "text": "The breathing tube is secure and the saturation is 99 percent.",
+          "rationale": "The airway that was threatening to close is now protected and oxygenating."
+        },
+        {
+          "id": "b",
+          "text": "The radial pulse returned and the hand is pink.",
+          "rationale": "The escharotomy restored flow to the hand."
+        },
+        {
+          "id": "c",
+          "text": "The urine turns tea-colored and then stops.",
+          "rationale": "Tea-colored urine that stops is muscle pigment and kidney trouble, not success."
+        },
+        {
+          "id": "d",
+          "text": "Urine output is present and not tea-colored.",
+          "rationale": "Flowing clear-enough urine suggests the kidneys are being perfused and are not full of myoglobin."
+        },
+        {
+          "id": "e",
+          "text": "The hand is pale again and pulseless.",
+          "rationale": "That is the emergency returning, not resolution."
+        }
+      ],
+      "correct": [
+        "a",
+        "b",
+        "d"
+      ],
+      "step": "evaluate-outcomes"
+    }
+  ]
+}
