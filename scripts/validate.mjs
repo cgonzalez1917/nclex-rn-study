@@ -1,5 +1,10 @@
 import fs from "node:fs/promises";
 import path from "node:path";
+import { createRequire } from "node:module";
+
+const require = createRequire(import.meta.url);
+require("../js/rhythm.js");
+const RHYTHM_PATTERNS = globalThis.Harbor.RHYTHM_PATTERNS;
 
 const root = path.resolve(path.dirname(new URL(import.meta.url).pathname), "..");
 const errors = [];
@@ -40,7 +45,27 @@ const TYPES = [
   "drag-cloze",
   "highlight-text",
   "highlight-table",
-  "ordered-response"
+  "ordered-response",
+  "numeric-entry",
+  "rhythm-strip"
+];
+const SOURCE_HOSTS = [
+  "ncsbn.org",
+  "nclex.com",
+  "cdc.gov",
+  "fda.gov",
+  "dailymed.nlm.nih.gov",
+  "accessdata.fda.gov",
+  "uspreventiveservicestaskforce.org",
+  "heart.org",
+  "stroke.org",
+  "cms.gov",
+  "nih.gov",
+  "medlineplus.gov",
+  "ncbi.nlm.nih.gov",
+  "openstax.org",
+  "who.int",
+  "ahrq.gov"
 ];
 const BANNED = [/uworld/i, /archer review/i, /saunders/i, /\bATI\b/, /kaplan/i, /bootcamp/i, /ncsbn test plan/i];
 
@@ -72,6 +97,43 @@ function uniqueIds(list, label) {
     if (seen.has(id)) fail("Duplicate id " + id + " in " + label);
     seen.add(id);
   });
+}
+
+function sourceHostOk(urlString) {
+  let parsed;
+  try {
+    parsed = new URL(urlString);
+  } catch (err) {
+    return false;
+  }
+  if (parsed.protocol !== "https:") return false;
+  const host = parsed.hostname.toLowerCase().replace(/^www\./, "");
+  return SOURCE_HOSTS.some(function (allowed) {
+    return host === allowed || host.endsWith("." + allowed);
+  });
+}
+
+function validateSources(list, where, required) {
+  if (list == null) {
+    if (required) fail(where + " needs sources");
+    return;
+  }
+  if (!Array.isArray(list) || list.length < 1) {
+    fail(where + " sources must be a non-empty array");
+    return;
+  }
+  list.forEach(function (source, index) {
+    if (!source || typeof source.label !== "string" || source.label.trim().length < 3) {
+      fail(where + " source " + index + " needs a label");
+    }
+    if (!source || typeof source.url !== "string" || !sourceHostOk(source.url)) {
+      fail(where + " source " + index + " needs an https URL on an allowed host");
+    }
+  });
+}
+
+function wordCount(text) {
+  return String(text || "").trim().split(/\s+/).filter(Boolean).length;
 }
 
 function optionShape(option, where) {
@@ -121,6 +183,7 @@ function validateItem(item, where) {
   if (item.specialty != null && item.specialty !== "" && !SPECIALTIES.includes(item.specialty)) {
     fail(where + " has specialty " + item.specialty);
   }
+  validateSources(item.sources, where, false);
   if (item.exhibit) {
     if (!item.exhibit.title) fail(where + " exhibit needs a title");
     if (item.exhibit.columns) {
@@ -266,6 +329,38 @@ function validateItem(item, where) {
     });
     if (cells.length <= item.correct.length) fail(where + " needs a selectable distractor cell");
   }
+  if (item.type === "numeric-entry") {
+    if (typeof item.answer !== "number" || !Number.isFinite(item.answer)) fail(where + " numeric answer must be a finite number");
+    if (typeof item.tolerance !== "number" || !Number.isFinite(item.tolerance) || item.tolerance < 0) {
+      fail(where + " numeric tolerance must be a number of zero or more");
+    }
+    if (typeof item.unit !== "string" || item.unit.trim().length < 1) fail(where + " numeric item needs a unit");
+    if (typeof item.rounding !== "string" || item.rounding.trim().length < 8) fail(where + " numeric item needs a rounding rule");
+    if (!/round/i.test(item.stem || "")) fail(where + " must state the rounding rule in the stem");
+    if (typeof item.work !== "string" || item.work.trim().length < 20) fail(where + " needs a worked solution");
+  }
+  if (item.type === "rhythm-strip") {
+    if (item.mode !== "multiple-choice" && item.mode !== "sata") fail(where + " rhythm mode must be multiple-choice or sata");
+    if (!item.rhythm || !RHYTHM_PATTERNS[item.rhythm.pattern]) fail(where + " rhythm pattern is missing or unknown");
+    else if (item.rhythm.rate != null && globalThis.Harbor.rhythmTrace(item.rhythm) == null) {
+      fail(where + " rhythm rate is outside the pattern");
+    }
+    const asChoice = item.mode === "sata" ? "sata" : "multiple-choice";
+    if (asChoice === "multiple-choice") {
+      if (!Array.isArray(item.options) || item.options.length < 4) fail(where + " needs at least 4 options");
+      (item.options || []).forEach(function (option, index) { optionShape(option, where + " option " + index); });
+      uniqueIds(idsOf(item.options), where);
+      if (typeof item.correct !== "string") fail(where + " correct must be one id");
+      else expectIds(item.correct, item.options, where);
+    } else {
+      if (!Array.isArray(item.options) || item.options.length < 4) fail(where + " needs at least 4 options");
+      (item.options || []).forEach(function (option, index) { optionShape(option, where + " option " + index); });
+      uniqueIds(idsOf(item.options), where);
+      if (!Array.isArray(item.correct) || item.correct.length < 1) fail(where + " needs correct options");
+      expectIds(item.correct, item.options, where);
+      if (item.correct && item.options && item.correct.length >= item.options.length) fail(where + " SATA cannot mark every option correct");
+    }
+  }
   if (item.type === "ordered-response") {
     if (!Array.isArray(item.options) || item.options.length < 4) fail(where + " needs at least 4 steps");
     (item.options || []).forEach(function (option, index) { optionShape(option, where + " step " + index); });
@@ -382,11 +477,49 @@ for (const relative of manifest.flashcards || []) {
       const labels = (card.lines || []).map(function (line) { return line.label.toLowerCase(); }).join(" ");
       if (!/range|reference/.test(labels)) fail(where + " lab card needs a reference range line");
     }
+    validateSources(card.sources, where, false);
     cards.push(card);
   });
 }
 
-const allItemIds = questions.map(function (item) { return item.id; }).concat(caseItems.map(function (item) { return item.id; }), cards.map(function (card) { return card.id; }));
+const noteFiles = await listJson("data/notes");
+const listedNotes = (manifest.notes || []).map(function (item) { return path.basename(item); }).sort();
+if (JSON.stringify(noteFiles) !== JSON.stringify(listedNotes)) {
+  fail("Manifest notes does not match files in data/notes");
+}
+const notes = [];
+for (const relative of manifest.notes || []) {
+  const data = await readJson(relative);
+  if (!Array.isArray(data)) {
+    fail(relative + " must be an array of notes");
+    continue;
+  }
+  data.forEach(function (note, index) {
+    const where = relative + " [" + index + "]";
+    walk(note, where);
+    if (!note.id || !/^[a-z0-9-]{3,80}$/.test(note.id)) fail(where + " has a bad id");
+    if (!note.title || note.title.trim().length < 8) fail(where + " needs a title");
+    if (!SUBS[note.subcategory]) fail(where + " has subcategory " + note.subcategory);
+    if (!Array.isArray(note.topics) || note.topics.length < 1) fail(where + " needs topics");
+    (note.topics || []).forEach(function (topic) {
+      if (!/^[a-z0-9-]+$/.test(topic)) fail(where + " has a bad topic " + topic);
+    });
+    if (!Array.isArray(note.paragraphs) || note.paragraphs.length < 2) fail(where + " needs paragraphs");
+    const count = wordCount((note.paragraphs || []).join(" "));
+    if (count < 300 || count > 600) fail(where + " must be 300 to 600 words, got " + count);
+    if (!Array.isArray(note.practice) || note.practice.length < 1) fail(where + " needs a practice link");
+    (note.practice || []).forEach(function (link, linkIndex) {
+      if (!link.label || typeof link.href !== "string" || !/^practice\.html\?/.test(link.href)) {
+        fail(where + " practice link " + linkIndex + " must point at practice.html");
+      }
+    });
+    validateSources(note.sources, where, true);
+    notes.push(note);
+  });
+}
+uniqueIds(notes.map(function (note) { return note.id; }), "notes");
+
+const allItemIds = questions.map(function (item) { return item.id; }).concat(caseItems.map(function (item) { return item.id; }), cards.map(function (card) { return card.id; }), notes.map(function (note) { return note.id; }));
 uniqueIds(allItemIds, "all content");
 
 function tally(items, key) {
@@ -423,6 +556,7 @@ console.log("Harborlight content check passed.");
 console.log("Standalone questions: " + questions.length);
 console.log("Unfolding cases: " + cases.length + " (" + caseItems.length + " items)");
 console.log("Flashcards: " + cards.length);
+console.log("Study notes: " + notes.length);
 printCounts("Standalone by subcategory:", bySub);
 printCounts("Standalone by type:", byType);
 printCounts("Standalone by difficulty:", byDiff);

@@ -38,7 +38,13 @@
     {"label": "Class", "text": "Cardiac glycoside."},
     {"label": "Key use", "text": "Heart failure and rate control in some arrhythmias."},
     {"label": "Nursing care", "text": "Count the apical pulse for a full minute. Hold an adult dose for a rate under 60 unless the order sets another number. Low potassium raises toxicity. Nausea and vision changes are warning signs. The label links levels under 0.5 ng/mL with less effect and levels above 2 ng/mL with more toxicity. Heart-failure plans often aim for about 0.5 to less than 0.9 ng/mL."}
-  ]},
+  ],
+    "sources": [
+      {
+        "label": "DailyMed digoxin tablet label",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5b2d10d0-6e9d-4c39-a025-6b2f30ff6243"
+      }
+    ]},
   {"id": "med-warfarin", "deck": "meds", "title": "Warfarin", "lines": [
     {"label": "Class", "text": "Vitamin K antagonist anticoagulant."},
     {"label": "Key use", "text": "Prevention and treatment of clots, including some heart-valve and atrial fibrillation plans."},
@@ -173,7 +179,13 @@
     {"label": "Class", "text": "SSRI antidepressant."},
     {"label": "Key use", "text": "Depression, anxiety, and some other mood disorders."},
     {"label": "Nursing care", "text": "It takes weeks to help mood. Watch for suicidal thoughts early. Do not combine it with an MAOI. After stopping sertraline, wait at least 14 days before an MAOI, and wait at least 14 days after stopping an MAOI before starting sertraline. Report signs of serotonin syndrome. Do not stop it suddenly."}
-  ]},
+  ],
+    "sources": [
+      {
+        "label": "DailyMed sertraline label",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c0cc1b03-ba35-4a2c-be95-2d9b7f4c3499"
+      }
+    ]},
   {"id": "med-haloperidol", "deck": "meds", "title": "Haloperidol", "lines": [
     {"label": "Class", "text": "First-generation antipsychotic."},
     {"label": "Key use", "text": "Psychosis and severe agitation."},

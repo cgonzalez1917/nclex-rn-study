@@ -8,7 +8,7 @@
     return null;
   }
 
-  function indexBank(questions, cases, cards) {
+  function indexBank(questions, cases, cards, notes) {
     const byId = new Map();
     questions.forEach(function (item) {
       byId.set(item.id, { item: item, caseObj: null, caseIndex: null });
@@ -22,6 +22,7 @@
       questions: questions,
       cases: cases,
       cards: cards,
+      notes: notes || [],
       byId: byId,
       find: function (id) { return findInBank(this, id); }
     };
@@ -39,9 +40,11 @@
       const questionGroups = await Promise.all(manifest.questions.map(fetchJson));
       const cases = await Promise.all(manifest.cases.map(fetchJson));
       const cardGroups = await Promise.all(manifest.flashcards.map(fetchJson));
+      const noteGroups = manifest.notes ? await Promise.all(manifest.notes.map(fetchJson)) : [];
       const questions = questionGroups.flat();
       const cards = cardGroups.flat();
-      return indexBank(questions, cases, cards);
+      const notes = noteGroups.flat();
+      return indexBank(questions, cases, cards, notes);
     });
     return pending;
   }

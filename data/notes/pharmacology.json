@@ -1,0 +1,278 @@
+[
+  {
+    "id": "note-med-rights",
+    "title": "Medication rights and safe administration",
+    "subcategory": "pharmacology",
+    "topics": [
+      "medication-safety",
+      "rights"
+    ],
+    "paragraphs": [
+      "Before a dose leaves your hand, match the client, the drug, the dose, the route, the time, and the reason. Many nurses add the right documentation, the right to refuse, and the right response afterward. The list is a habit, not a poster. You still look at the armband, you still look at the label, and you still ask the client to state their name and date of birth when they can. A room number is not an identifier.",
+      "Routes matter because the same milligrams are not the same drug in a vein, a muscle, or the mouth. Do not crush a long-acting tablet. Do not put an oral liquid into an intravenous line. If the order and the package disagree, stop and reconcile them. High-alert drugs, such as insulin, opioids, anticoagulants, and concentrated electrolytes, deserve a second check where the policy requires one. Never give potassium as an intravenous push. It is infused only as ordered, diluted, and on a pump.",
+      "The client may refuse. Ask why, explain the purpose in plain words, and tell the prescriber if the refusal puts them at risk. Document the refusal and what you taught. Do not hide a medicine in food unless there is a specific, lawful plan for a client who cannot consent. After the dose, watch the effect you expected: pain down, glucose down, blood pressure in the ordered range, or a rash that means stop.",
+      "Traps: giving a dose because \"it was already pulled,\" borrowing a drug from another client's drawer, and charting before you give. Another trap is skipping the allergy check because the client has been here for days. Allergies change, and a new drug can still be the cousin of an old one. If you are interrupted mid-pour, start the check again. The interruption is where the wrong client happens."
+    ],
+    "practice": [
+      {
+        "label": "Pharmacology practice",
+        "href": "practice.html?sub=pharmacology&autostart=1&n=10"
+      }
+    ],
+    "sources": [
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      },
+      {
+        "label": "NCSBN public examination outline (2026)",
+        "url": "https://www.nclex.com/test-plans"
+      }
+    ]
+  },
+  {
+    "id": "note-dosage-calc",
+    "title": "Dosage and IV rate calculation",
+    "subcategory": "pharmacology",
+    "topics": [
+      "calculation",
+      "iv-rate"
+    ],
+    "paragraphs": [
+      "Every calculation starts with the order, the supply on the label, and the unit the answer must wear. Convert first so both sides use the same unit. A pump is programmed in milliliters per hour. Divide the volume in milliliters by the hours. Five hundred milliliters over four hours is 125 mL/hr. You do not need a drop factor for a pump.",
+      "Gravity tubing needs the drop factor printed on the package, often 10, 15, or 20 drops per milliliter. Drops per minute equal the hourly rate times the drop factor, divided by 60. A partial drop cannot fall, so you round to a whole number the way the question or the policy says. Using the wrong tubing's drop factor is the usual error, not the arithmetic.",
+      "Weight-based doses are milligrams per kilogram times the weight, then divided by the concentration on the vial. If the child weighs 12 kilograms and the order is 15 mg/kg, the dose is 180 mg. A vial labeled 100 mg/mL means you draw 1.8 mL. Check that the result sits inside the safe range for that drug and that age before you draw it up. If the number looks huge or tiny, you probably skipped a conversion.",
+      "Show your work on scrap paper even when you feel sure, and have a second nurse check high-alert math when policy says so. The question will tell you how to round. Nearest whole number and nearest tenth are different answers. Do not add the unit into the numeric box on this site. Type the number only. In practice, the unit still goes on the pump and on the label. Label the syringe with the drug, the dose, and the time before you leave the medication room. A correct rate on scrap paper still has to match the pump screen."
+    ],
+    "practice": [
+      {
+        "label": "Numeric calculation items",
+        "href": "practice.html?sub=pharmacology&type=numeric-entry&autostart=1&n=10"
+      }
+    ],
+    "sources": [
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      }
+    ]
+  },
+  {
+    "id": "note-iv-therapy",
+    "title": "IV fluids, complications, and central lines",
+    "subcategory": "pharmacology",
+    "topics": [
+      "iv-therapy",
+      "central-line"
+    ],
+    "paragraphs": [
+      "Intravenous fluids replace volume or carry a drug. Isotonic fluids stay roughly where you put them in the vessels and are the usual first choice for volume. Hypotonic fluids shift water into cells and are not the fluid you grab for a client with rising intracranial pressure. Hypertonic fluids pull water out of cells and are given carefully, often for a specific sodium problem, never as a casual bolus. The order names the fluid. You do not swap one bag for another because the shelf was empty.",
+      "Local trouble at a peripheral site includes infiltration (cool, swollen, the fluid is in the tissue), phlebitis (a warm, red, cordlike vein), and extravasation when the drug itself damages tissue. Stop the infusion, leave the catheter in place if the drug needs an antidote through it, otherwise remove it, elevate the limb, and tell the provider. A burning complaint during a push is a reason to stop and look, not to push faster.",
+      "Fluid overload looks like shortness of breath, crackles, a rising respiratory rate, and sometimes jugular veins that stand out. Slow or stop the infusion as the order and the situation require, raise the head of the bed, and get help. Air in the line is prevented by priming. A large air embolism is an emergency: clamp the line, put the client on the left side with the head down if that is the local protocol, and call for help.",
+      "Central lines and implanted ports need sterile access. Scrub the hub and let it dry. A central-line bundle is about insertion technique, daily need, and dressing care, not about a lucky antibiotic. Never use a hemodialysis catheter for routine medicines unless the dialysis team has said so. Traps: running a potassium bag wide open, ignoring a pump alarm, and restarting an infiltrated site without looking at the arm."
+    ],
+    "practice": [
+      {
+        "label": "Pharmacology practice",
+        "href": "practice.html?sub=pharmacology&autostart=1&n=10"
+      }
+    ],
+    "sources": [
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      },
+      {
+        "label": "CDC isolation and device-care guidance",
+        "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/index.html"
+      }
+    ]
+  },
+  {
+    "id": "note-anticoagulants",
+    "title": "Anticoagulants and antidotes",
+    "subcategory": "pharmacology",
+    "topics": [
+      "anticoagulant",
+      "antidote"
+    ],
+    "paragraphs": [
+      "Anticoagulants slow clotting. They do not dissolve a clot that is already there. Heparin and the low-molecular-weight heparins work on the clotting cascade quickly. Warfarin blocks vitamin K-dependent factors and takes days, so it is often overlapped with a faster drug at the start. Direct oral anticoagulants are their own class. Do not treat them as if they were warfarin, and do not check an INR to manage them.",
+      "Bleeding is the shared risk: new bruises, gum bleeding, black or bloody stool, a sudden severe headache, a fall with a head strike. Hold the dose and call the provider when bleeding is more than a nick. The reversal drug, if one is ordered, matches the anticoagulant. Protamine is the reversal associated with heparin. Vitamin K is the reversal associated with warfarin. Do not swap them. Some direct oral agents have specific reversals. Know which drug the client is on before you ask for a reversal.",
+      "This site does not teach one therapeutic aPTT for every hospital. Heparin infusions follow the protocol on the unit and the range the lab prints. Warfarin follow-up uses the INR the prescriber set for that person, often tighter or looser than a neighbor's. Teach a steady intake of vitamin K foods with warfarin, not a ban on every green vegetable. A sudden spinach binge is the problem, not a normal salad.",
+      "Before surgery or a spinal procedure, these drugs are held on a schedule the prescriber writes. The nurse does not restart them because the client \"seems fine.\" Falls prevention matters more once clotting is slowed. A trap is giving an intramuscular injection to a fully anticoagulated client, or adding aspirin and an NSAID without asking, and stacking bleed risk. Ask what the client took at home, including supplements, before the first inpatient dose of the day."
+    ],
+    "practice": [
+      {
+        "label": "Pharmacology practice",
+        "href": "practice.html?sub=pharmacology&autostart=1&n=10"
+      }
+    ],
+    "sources": [
+      {
+        "label": "MedlinePlus: blood thinners",
+        "url": "https://medlineplus.gov/bloodthinners.html"
+      },
+      {
+        "label": "NCSBN public examination outline (2026)",
+        "url": "https://www.nclex.com/test-plans"
+      }
+    ]
+  },
+  {
+    "id": "note-insulin",
+    "title": "Insulin, other diabetes medicines, and low glucose",
+    "subcategory": "pharmacology",
+    "topics": [
+      "insulin",
+      "hypoglycemia"
+    ],
+    "paragraphs": [
+      "Insulin moves glucose into cells. Lispro, aspart, and glulisine are rapid. Give them when the meal is there, not an hour before, or the glucose falls while the tray is still in the kitchen. Regular insulin is short-acting. NPH is intermediate and cloudy. Roll it. Do not shake it into foam. Glargine and detemir are long-acting and are not mixed in the same syringe with other insulins. When regular and NPH are mixed, air goes into the cloudy vial first, then air into the clear, then you draw clear, then cloudy.",
+      "Hypoglycemia feels sweaty, shaky, hungry, and confused, and the fingerstick is low for that person. If they can swallow, give a fast sugar, recheck, and then give a longer carbohydrate so it does not fall again. If they cannot swallow, this is an emergency: glucagon if that is what is ordered and available, or intravenous dextrose. Do not pour juice into the mouth of a person who cannot protect their airway.",
+      "Other diabetes drugs are not insulin. Metformin rarely causes hypoglycemia by itself. Hold it when the client is dehydrated or the kidneys are worsening. Around iodinated contrast, there is no single kidney cutoff that every label and every radiology department share, so follow the order and recheck kidney function before a held dose restarts. Sulfonylureas can cause hypoglycemia. They are a reason to watch the glucose even when the client did not take insulin.",
+      "Sick days still need a plan. Illness can raise glucose. The client does not stop all insulin because they are not eating, unless the prescriber has written that plan. Traps: mixing glargine, using the same syringe for two clients, and treating a low glucose with a high-fat snack that absorbs too slowly to fix the sweat and confusion in front of you. Recheck the glucose after treatment, not only before."
+    ],
+    "practice": [
+      {
+        "label": "Pharmacology practice",
+        "href": "practice.html?sub=pharmacology&tag=insulin&autostart=1&n=10"
+      }
+    ],
+    "sources": [
+      {
+        "label": "MedlinePlus: diabetes",
+        "url": "https://medlineplus.gov/diabetes.html"
+      },
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      }
+    ]
+  },
+  {
+    "id": "note-cardiac-drugs",
+    "title": "ACE inhibitors, digoxin, beta blockers, and diuretics",
+    "subcategory": "pharmacology",
+    "topics": [
+      "cardiac-drugs",
+      "digoxin"
+    ],
+    "paragraphs": [
+      "ACE inhibitors such as lisinopril lower blood pressure and ease the work of a failing heart. A dry cough is common. Swelling of the tongue or lips is angioedema and is an emergency: stop the drug and get help for the airway. A rising potassium or a rising creatinine is reported. These drugs are not started or continued casually in pregnancy. ARBs are a related class used when an ACE inhibitor is not. They are not a free substitute you choose on your own.",
+      "Beta blockers slow the heart and lower blood pressure. Hold and call if the ordered pulse or pressure limit is crossed. Do not stop them suddenly. They can hide the fast heartbeat of hypoglycemia, so a client with diabetes learns to watch for sweat and confusion instead. They are used carefully in asthma and in a client who is already in shock.",
+      "Loop diuretics such as furosemide dump fluid and potassium. Teach a morning dose so sleep is not spent in the bathroom, daily weights, and which foods carry potassium if the prescriber wants them. Report cramps, weakness, and a thready irregular pulse. Thiazides also waste potassium. Potassium-sparing diuretics do the opposite and are a risk when potassium is already high or when an ACE inhibitor is on the list.",
+      "Digoxin slows and strengthens the heart. Count an adult apical pulse for a full minute. Hold the dose if the rate is under 60 unless the order sets another number, and tell the provider. Nausea, vision changes, and a low potassium raise concern for toxicity. The product label links serum levels under 0.5 ng/mL with less effect and levels above 2 ng/mL with more toxicity. Read the level with the symptoms, not as a single switch. Draw it at the time the lab asks, often before a dose or at least several hours after one."
+    ],
+    "practice": [
+      {
+        "label": "Pharmacology practice",
+        "href": "practice.html?sub=pharmacology&autostart=1&n=10"
+      }
+    ],
+    "sources": [
+      {
+        "label": "DailyMed digoxin tablet label",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5b2d10d0-6e9d-4c39-a025-6b2f30ff6243"
+      },
+      {
+        "label": "MedlinePlus: heart failure",
+        "url": "https://medlineplus.gov/heartfailure.html"
+      }
+    ]
+  },
+  {
+    "id": "note-opioids",
+    "title": "Opioids, PCA, and naloxone",
+    "subcategory": "pharmacology",
+    "topics": [
+      "opioid",
+      "naloxone"
+    ],
+    "paragraphs": [
+      "Opioids treat moderate and severe pain. They also slow breathing, slow the gut, and drop blood pressure. The early warning is a client who is hard to wake and breathing slowly, not a client who is merely drowsy after a night of poor sleep. Count the respiratory rate. If it is very low and you cannot wake them, stop the opioid, support breathing, and give naloxone if it is ordered or if it is the emergency plan on the unit. Stay, because naloxone can wear off before the opioid does, and the sleepiness can return.",
+      "A client with opioid use disorder still deserves pain treatment after surgery. Do not withhold ordered analgesia because of a history. Use the plan the team wrote, watch sedation, and do not add extra sedatives on your own. Constipation is expected. A bowel plan starts with the opioid, not after three days of ileus.",
+      "Patient-controlled analgesia lets the client press a button for a small dose, with a lockout so they cannot stack doses by holding the button down. Only the client presses it. Family members do not \"help\" a sleeping person by pressing the button. That is how people stop breathing. The nurse programs the pump from the order, checks the settings with a second nurse when policy says so, and watches sedation and rate.",
+      "Traps: treating itching and a normal blood pressure during a vancomycin infusion as if it were an opioid overdose, and giving a full extra opioid dose to a client whose rate is already 8. Itching without a slow rate is not naloxone's job. A slow rate with unresponsiveness is. Also do not promise that pain will be zero. The goal is function: they can breathe, move, and rest. Reassess pain and breathing after the dose, on the schedule the policy sets."
+    ],
+    "practice": [
+      {
+        "label": "Pharmacology practice",
+        "href": "practice.html?sub=pharmacology&autostart=1&n=10"
+      }
+    ],
+    "sources": [
+      {
+        "label": "MedlinePlus: pain relievers",
+        "url": "https://medlineplus.gov/painrelievers.html"
+      },
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      }
+    ]
+  },
+  {
+    "id": "note-psychotropics",
+    "title": "Lithium, antipsychotics, SSRIs, and MAOIs",
+    "subcategory": "pharmacology",
+    "topics": [
+      "lithium",
+      "ssri",
+      "maoi"
+    ],
+    "paragraphs": [
+      "Lithium steadies mood in bipolar disorder. The client keeps salt and fluid intake steady, because dehydration and low salt raise the level. Vomiting, diarrhea, coarse tremor, confusion, and an unsteady walk suggest toxicity. Hold the drug and check a level. Draw the level at the time the lab requests, often about half a day after a dose. Labels do not all print the same maintenance window, so use the range on the report and the prescriber's target rather than one number from memory. NSAIDs and thiazide diuretics can raise the level.",
+      "Antipsychotics treat psychosis and, for some second-generation drugs, mood. Watch for stiffness, fever, and confusion that could be neuroleptic malignant syndrome, and for uncontrollable movements. Second-generation drugs are more linked with weight gain and a higher glucose. The client still needs movement and a diet plan. Do not stop these drugs abruptly unless there is a dangerous reaction.",
+      "SSRIs such as sertraline and fluoxetine take weeks to lift mood. Energy can return before hope does, and that early window is a suicide risk, especially in young people. Do not stop them suddenly. They are not combined with an MAOI. After sertraline, the label requires at least 14 days in either direction before an MAOI. After fluoxetine is stopped, wait at least 5 weeks before an MAOI, because fluoxetine stays in the body. After an MAOI is stopped, wait at least 14 days before fluoxetine. The danger of starting too soon is serotonin syndrome: agitation, fever, stiff muscles, diarrhea, and a swinging blood pressure.",
+      "MAOIs such as phenelzine plus tyramine can cause a hypertensive crisis. Aged cheese, cured meats, and tap beer are the classic foods. A sudden severe headache is an emergency. The prescriber manages any switch onto or off an MAOI. The nurse does not overlap the pills \"just for a day.\""
+    ],
+    "practice": [
+      {
+        "label": "Pharmacology practice",
+        "href": "practice.html?sub=pharmacology&autostart=1&n=10"
+      }
+    ],
+    "sources": [
+      {
+        "label": "DailyMed fluoxetine label",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dcebc7cf-6f95-4f7a-a22b-c7d2e0f04d74"
+      },
+      {
+        "label": "DailyMed sertraline label",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c0cc1b03-ba35-4a2c-be95-2d9b7f4c3499"
+      }
+    ]
+  },
+  {
+    "id": "note-antibiotics-blood",
+    "title": "Antibiotic monitoring and blood transfusion",
+    "subcategory": "pharmacology",
+    "topics": [
+      "antibiotic",
+      "transfusion"
+    ],
+    "paragraphs": [
+      "Antibiotics are matched to the organism when a culture exists. You still start the ordered drug on time. Finish the course unless the prescriber stops it. Teach that leftover pills are not a future cold remedy. Allergies are specific: a rash to penicillin is not the same story as nausea. Report a new rash, especially with trouble breathing.",
+      "Some antibiotics need levels or organ checks. Aminoglycosides and vancomycin are watched for kidney harm and hearing change. This site does not teach one vancomycin trough for every hospital. Use the protocol and the level the lab reports. Metronidazole plus alcohol can cause flushing, vomiting, headache, and a fast heart rate. The label says to avoid alcohol and propylene glycol during treatment and for at least three days after the last dose. Peak and trough, when ordered, are drawn at the times the lab names, not whenever the phlebotomist arrives.",
+      "A red-cell transfusion starts only after you match the blood to the client with another qualified person, using the identifiers on the band and the bag. Stay with the client for the first minutes. Back pain, fever, chest tightness, and a falling blood pressure are a possible hemolytic reaction. Stop the blood, keep the vein open with normal saline through new tubing, check vital signs, and notify the provider and the blood bank. Do not restart that unit.",
+      "Mild itching without fever or a pressure change can be a simpler allergic picture, but you still stop and ask. You do not decide alone that it is \"just a rash\" and keep the blood running. Traps: warming blood in a microwave, adding a drug into the blood tubing, and leaving the room for the whole first quarter hour. Also do not use the same tubing to chase the blood with a dextrose solution."
+    ],
+    "practice": [
+      {
+        "label": "Pharmacology practice",
+        "href": "practice.html?sub=pharmacology&autostart=1&n=10"
+      }
+    ],
+    "sources": [
+      {
+        "label": "DailyMed metronidazole label",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a2883ca1-5a9a-4259-9d80-46ab67274384"
+      },
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      }
+    ]
+  }
+]

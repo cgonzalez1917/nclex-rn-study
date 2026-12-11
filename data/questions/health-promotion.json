@@ -33,7 +33,8 @@
     ],
     "correct": "a",
     "rationale": "People who could become pregnant are taught to take folic acid before conception. The usual amount for most is 400 micrograms a day. A higher dose is a provider decision after a prior neural tube defect. Large doses of vitamin A are avoided."
-  },
+  ,
+    "specialty": "maternity"},
   {
     "id": "hpm-02",
     "type": "multiple-choice",
@@ -68,7 +69,8 @@
     ],
     "correct": "b",
     "rationale": "Teach back to sleep, a firm mattress, a bare sleep space, and room-sharing without bed-sharing. Avoid pillows, loose blankets, and routine sleep in a car seat."
-  },
+  ,
+    "specialty": "maternity"},
   {
     "id": "hpm-03",
     "type": "multiple-choice",
@@ -103,7 +105,8 @@
     ],
     "correct": "b",
     "rationale": "Pregnancy is a time for inactivated influenza vaccine and for Tdap during each pregnancy. Live vaccines, including MMR, varicella, and live nasal flu vaccine, are deferred."
-  },
+  ,
+    "specialty": "maternity"},
   {
     "id": "hpm-04",
     "type": "multiple-choice",
@@ -138,7 +141,8 @@
     ],
     "correct": "b",
     "rationale": "Preschoolers think in concrete ways and may fear that a procedure will damage the body. Use simple words, let them see safe equipment, and correct the fear without shame."
-  },
+  ,
+    "specialty": "peds"},
   {
     "id": "hpm-05",
     "type": "multiple-choice",
@@ -173,7 +177,8 @@
     ],
     "correct": "a",
     "rationale": "Teens are building identity and want privacy and participation. Speak to the teen, offer time without the parent when it is safe, and keep the parent involved as the teen and the situation require."
-  },
+  ,
+    "specialty": "peds"},
   {
     "id": "hpm-06",
     "type": "multiple-choice",
@@ -208,7 +213,8 @@
     ],
     "correct": "b",
     "rationale": "Fracture prevention in older adults combines safe activity, enough calcium and vitamin D, and fall-proofing the home. Sedating drugs and inactivity work against that goal."
-  },
+  ,
+    "specialty": "community"},
   {
     "id": "hpm-07",
     "type": "multiple-choice",
@@ -243,7 +249,8 @@
     ],
     "correct": "a",
     "rationale": "For average risk, colon cancer screening is commonly started at 45. Higher-risk clients may start sooner. The nurse encourages a choice made with the provider because guidelines can change."
-  },
+  ,
+    "specialty": "community"},
   {
     "id": "hpm-08",
     "type": "sata",
@@ -288,7 +295,8 @@
       "e"
     ],
     "rationale": "Teach urgent calls for headache with visual change, bleeding, leaking fluid, less fetal movement, and epigastric pain. Mild end-of-day ankle swelling is often ordinary, but sudden face or hand swelling is not."
-  },
+  ,
+    "specialty": "maternity"},
   {
     "id": "hpm-09",
     "type": "sata",
@@ -332,7 +340,8 @@
       "e"
     ],
     "rationale": "Report low temperature, poor feeding with jitteriness, and signs of respiratory distress. A heart rate in the usual newborn range and a quiet respiratory rate without distress can be expected. Nursery glucose cutoffs differ, so follow that unit's protocol."
-  },
+  ,
+    "specialty": "maternity"},
   {
     "id": "hpm-10",
     "type": "sata",
@@ -376,7 +385,8 @@
       "d"
     ],
     "rationale": "Health teaching for adults includes activity, stopping tobacco, and injury prevention such as seat belts and car seats. Severely high blood pressure is not a watch-and-wait finding, and heavy drinking is not advised."
-  },
+  ,
+    "specialty": "community"},
   {
     "id": "hpm-11",
     "type": "dropdown-cloze",
@@ -450,7 +460,8 @@
       "b2": "int"
     },
     "rationale": "Toddlers practice autonomy. Older adults review life for integrity. Identity belongs to adolescence, trust to infancy, and initiative to the preschool years."
-  },
+  ,
+    "specialty": "fundamentals"},
   {
     "id": "hpm-12",
     "type": "drag-cloze",
@@ -517,7 +528,8 @@
       "b2": "o2"
     },
     "rationale": "Unsensitized Rh-negative clients usually receive Rh immune globulin at about 28 weeks and again after birth if the baby is Rh-positive. It is also used after some procedures that can mix blood. It is not a live vaccine."
-  },
+  ,
+    "specialty": "maternity"},
   {
     "id": "hpm-13",
     "type": "ordered-response",
@@ -557,7 +569,8 @@
       "d"
     ],
     "rationale": "Shake, breathe out, inhale slowly as the canister is pressed, then hold the breath briefly. A spacer is often easier for children. If the medicine is a steroid, the mouth is rinsed afterward."
-  },
+  ,
+    "specialty": "peds"},
   {
     "id": "hpm-14",
     "type": "multiple-choice",
@@ -592,7 +605,8 @@
     ],
     "correct": "b",
     "rationale": "A glycated hemoglobin under 5.7 percent is the usual nondiabetic range, 5.7 to 6.4 percent is the prediabetes range, and 6.5 percent or higher supports diabetes. The provider confirms the result and plans next steps. Many nonpregnant adults who already have diabetes aim for a result under 7 percent unless frailty or hypoglycemia changes the goal."
-  },
+  ,
+    "specialty": "community"},
   {
     "id": "hpm-15",
     "type": "multiple-choice",
@@ -627,5 +641,12 @@
     ],
     "correct": "a",
     "rationale": "For average risk, screening mammography is biennial from age 40 through 74. Clients with a gene change, chest radiation at a young age, or a prior high-risk breast finding need a different plan. A new lump is not watched until the next screening date."
-  }
+  ,
+    "specialty": "community",
+    "sources": [
+      {
+        "label": "USPSTF breast cancer screening recommendation, April 30, 2024",
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/breast-cancer-screening"
+      }
+    ]}
 ]

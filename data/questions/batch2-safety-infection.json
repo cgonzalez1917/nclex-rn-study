@@ -1208,5 +1208,11 @@
     ],
     "correct": "a",
     "rationale": "CDC protective environment is for allogeneic hematopoietic stem-cell transplant. The room is positive pressure relative to the corridor, with filtered air, and plants are not brought in. Airborne infection isolation is negative pressure. A client who needs both uses a plan that keeps the air balances separate, often with an anteroom."
-  }
+  ,
+    "sources": [
+      {
+        "label": "CDC isolation precautions: protective environment",
+        "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/precautions.html"
+      }
+    ]}
 ]

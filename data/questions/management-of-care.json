@@ -33,7 +33,8 @@
     ],
     "correct": "b",
     "rationale": "Delegate stable, routine care. Keep new assessments, unstable clients, and first-time teaching with the RN."
-  },
+  ,
+    "specialty": "fundamentals"},
   {
     "id": "moc-02",
     "type": "multiple-choice",
@@ -68,7 +69,8 @@
     ],
     "correct": "b",
     "rationale": "See the client with a possible airway obstruction first. Stridor after thyroid surgery is an emergency until proven otherwise."
-  },
+  ,
+    "specialty": "fundamentals"},
   {
     "id": "moc-03",
     "type": "multiple-choice",
@@ -103,7 +105,8 @@
     ],
     "correct": "c",
     "rationale": "The nurse does not provide the main explanation of surgical risk. If the client cannot say what is planned, the nurse pauses the signature and calls the surgeon."
-  },
+  ,
+    "specialty": "fundamentals"},
   {
     "id": "moc-04",
     "type": "multiple-choice",
@@ -138,7 +141,8 @@
     ],
     "correct": "b",
     "rationale": "Autonomy means a capacitated client decides. The current informed refusal is followed, the provider is notified, and the conversation is documented."
-  },
+  ,
+    "specialty": "fundamentals"},
   {
     "id": "moc-05",
     "type": "multiple-choice",
@@ -173,7 +177,8 @@
     ],
     "correct": "a",
     "rationale": "Assess the client first, notify the provider, document the facts in the record, and file the incident report through the facility system. Do not hide the fall."
-  },
+  ,
+    "specialty": "fundamentals"},
   {
     "id": "moc-06",
     "type": "multiple-choice",
@@ -208,7 +213,8 @@
     ],
     "correct": "c",
     "rationale": "Disaster triage puts limited help toward clients who have a chance of survival and unstable breathing or circulation. The confused, tachypneic client is immediate. The walking wounded and the controlled fracture can wait. A pulseless client who does not breathe after the airway is opened is expectant in this multi-victim setting."
-  },
+  ,
+    "specialty": "community"},
   {
     "id": "moc-07",
     "type": "sata",
@@ -252,7 +258,8 @@
       "e"
     ],
     "rationale": "The RN keeps initial assessment, first teaching, and decisions about unexpected instability. Routine collection of intake and output, and a stable oral medication within the LPN role, can be delegated with clear directions."
-  },
+  ,
+    "specialty": "fundamentals"},
   {
     "id": "moc-08",
     "type": "multiple-choice",
@@ -287,7 +294,8 @@
     ],
     "correct": "c",
     "rationale": "Capacity plus an informed refusal allows a client to leave against advice. The nurse does not detain the client, does not coerce, and does document the discussion and the provider notification."
-  },
+  ,
+    "specialty": "fundamentals"},
   {
     "id": "moc-09",
     "type": "multiple-choice",
@@ -322,7 +330,8 @@
     ],
     "correct": "b",
     "rationale": "Nurses accept assignments they are competent to perform. The safe step is to tell the charge nurse and rearrange care, while remaining available for clients within their skill."
-  },
+  ,
+    "specialty": "fundamentals"},
   {
     "id": "moc-10",
     "type": "multiple-choice",
@@ -357,7 +366,8 @@
     ],
     "correct": "b",
     "rationale": "A capacitated client controls who hears their health information. The nurse declines politely and does not hint at the result."
-  },
+  ,
+    "specialty": "fundamentals"},
   {
     "id": "moc-11",
     "type": "multiple-choice",
@@ -392,7 +402,8 @@
     ],
     "correct": "b",
     "rationale": "Suspected impairment is a client-safety issue. Stop the unsafe medication pass and notify the supervisor. Do not gossip and do not ignore it."
-  },
+  ,
+    "specialty": "fundamentals"},
   {
     "id": "moc-12",
     "type": "ordered-response",
@@ -432,7 +443,8 @@
       "d"
     ],
     "rationale": "After a medication error, assess the client, notify the provider, continue monitoring and document, then file the incident report. The form never comes before the client."
-  },
+  ,
+    "specialty": "fundamentals"},
   {
     "id": "moc-13",
     "type": "multiple-choice",
@@ -467,7 +479,8 @@
     ],
     "correct": "a",
     "rationale": "Honoring an informed refusal supports autonomy. The nurse still explains, documents, and keeps the client safe within that decision."
-  },
+  ,
+    "specialty": "fundamentals"},
   {
     "id": "moc-14",
     "type": "multiple-choice",
@@ -502,7 +515,8 @@
     ],
     "correct": "c",
     "rationale": "New graduates need clients that match their skills and a preceptor who can step in. High-risk devices, a full unstable team, and the charge role are not first-week work."
-  },
+  ,
+    "specialty": "fundamentals"},
   {
     "id": "moc-15",
     "type": "sata",
@@ -546,7 +560,8 @@
       "d"
     ],
     "rationale": "The RN assesses learning needs, gives the first teaching, and checks understanding. Creating the plan is not given to an assistive person. An LPN may reinforce teaching after the RN has done the initial teaching."
-  },
+  ,
+    "specialty": "med-surg"},
   {
     "id": "moc-16",
     "type": "matrix-mc",
@@ -600,7 +615,8 @@
       "teach": "rn"
     },
     "rationale": "Match the task to the role. The RN keeps new assessment and first teaching. The LPN can give a stable oral medication where rules allow. The assistive person can provide hygiene for a stable client."
-  },
+  ,
+    "specialty": "fundamentals"},
   {
     "id": "moc-17",
     "type": "bowtie",
@@ -699,7 +715,8 @@
       ]
     },
     "rationale": "The condition is airway obstruction. The nurse stays, calls for help, and acts to clear the airway. The useful checks are voice or cough, color, and oxygenation. Comfort tasks for another client wait."
-  },
+  ,
+    "specialty": "fundamentals"},
   {
     "id": "moc-18",
     "type": "dropdown-cloze",
@@ -773,7 +790,8 @@
       "b2": "u1"
     },
     "rationale": "A useful handoff leads with the problem, then the background, then the assessment numbers, then a clear request. Saturated dressing is the situation. The blood pressure and heart rate are the assessment."
-  },
+  ,
+    "specialty": "med-surg"},
   {
     "id": "moc-19",
     "type": "highlight-text",
@@ -815,7 +833,8 @@
       "h3"
     ],
     "rationale": "Assistive persons report observations. The RN interprets them. Chest tightness, sweating, and gray color are urgent. Comfort requests are not."
-  },
+  ,
+    "specialty": "fundamentals"},
   {
     "id": "moc-20",
     "type": "drag-cloze",
@@ -882,7 +901,8 @@
       "b2": "o2"
     },
     "rationale": "Priority goes to the client whose airway may close. Hoarseness plus swelling at a neck incision is the evidence. Comfort requests wait."
-  },
+  ,
+    "specialty": "fundamentals"},
   {
     "id": "moc-21",
     "type": "multiple-choice",
@@ -917,7 +937,8 @@
     ],
     "correct": "b",
     "rationale": "A caught error is a near miss. Report it so the cause can be fixed. The client was not harmed, but the risk was real."
-  },
+  ,
+    "specialty": "fundamentals"},
   {
     "id": "moc-22",
     "type": "multiple-choice",
@@ -952,7 +973,8 @@
     ],
     "correct": "b",
     "rationale": "Follow the notification policy. Do not pressure the family. Support them while the designated requestor handles donation conversations."
-  },
+  ,
+    "specialty": "fundamentals"},
   {
     "id": "moc-23",
     "type": "sata",
@@ -996,7 +1018,8 @@
       "d"
     ],
     "rationale": "A complete delegation names the task, the circumstances, what to report, and how the RN will follow up. It does not hand over nursing judgment or order changes."
-  },
+  ,
+    "specialty": "fundamentals"},
   {
     "id": "moc-24",
     "type": "multiple-choice",
@@ -1031,7 +1054,8 @@
     ],
     "correct": "b",
     "rationale": "LPNs, where the rules allow, care for stable clients with expected courses and give many routine medications. New, unstable, or first-teaching situations stay with the RN. State and facility rules can narrow this further."
-  },
+  ,
+    "specialty": "fundamentals"},
   {
     "id": "moc-25",
     "type": "multiple-choice",
@@ -1066,7 +1090,8 @@
     ],
     "correct": "a",
     "rationale": "Document the refusal, the teaching or understanding, the provider notification, and the assessment. Never chart a medicine as given if the client refused it."
-  },
+  ,
+    "specialty": "fundamentals"},
   {
     "id": "moc-26",
     "type": "ordered-response",
@@ -1106,7 +1131,8 @@
       "d"
     ],
     "rationale": "Telephone orders are written, read back, confirmed, and then documented. Read-back is what makes the verbal order safer."
-  },
+  ,
+    "specialty": "fundamentals"},
   {
     "id": "moc-27",
     "type": "matrix-mr",
@@ -1163,7 +1189,8 @@
       ]
     },
     "rationale": "More than one role can perform a stable, routine task. Reinforcement of teaching already given belongs to licensed nurses. A new unstable assessment stays with the RN. Local rules can be stricter."
-  },
+  ,
+    "specialty": "fundamentals"},
   {
     "id": "moc-28",
     "type": "multiple-choice",
@@ -1198,7 +1225,8 @@
     ],
     "correct": "a",
     "rationale": "START uses four colors: red for immediate, yellow for delayed, green for minor, and black for expectant or dead. Someone who can walk is green. A person who is not breathing after the airway is opened is black. Other triage systems use their own rules."
-  },
+  ,
+    "specialty": "community"},
   {
     "id": "moc-29",
     "type": "multiple-choice",
@@ -1234,5 +1262,11 @@
     ],
     "correct": "a",
     "rationale": "Medicare hospice requires physician certification that the prognosis is a life expectancy of 6 months or less if the terminal illness runs its normal course. Living longer than expected does not, by itself, end the benefit. The client still chooses hospice and can revoke that choice."
-  }
+  ,
+    "sources": [
+      {
+        "label": "CMS Medicare hospice benefit",
+        "url": "https://www.cms.gov/medicare/payment/fee-for-service-providers/hospice"
+      }
+    ]}
 ]

@@ -24,11 +24,12 @@
       subs: (query.get("subs") || "").split(",").filter(Boolean),
       type: query.get("type") || "",
       specialty: query.get("specialty") || "",
+      tag: query.get("tag") || "",
       n: Number(query.get("n")) || 10,
       focus: query.get("focus") || "",
       caseId: query.get("case") || "",
       item: query.get("item") || "",
-      autostart: query.get("autostart") === "1" || query.has("case") || query.has("item") || query.has("focus") || query.has("type")
+      autostart: query.get("autostart") === "1" || query.has("case") || query.has("item") || query.has("focus") || query.has("type") || query.has("tag")
     };
   }
 
@@ -124,6 +125,11 @@
     }
     if (params.type) pool = pool.filter(function (item) { return item.type === params.type; });
     if (params.specialty) pool = pool.filter(function (item) { return item.specialty === params.specialty; });
+    if (params.tag) {
+      pool = pool.filter(function (item) {
+        return Array.isArray(item.tags) && item.tags.indexOf(params.tag) !== -1;
+      });
+    }
     if (!pool.length) return { error: "No questions match those filters." };
     pool = Harbor.shuffle(pool).slice(0, params.n || 10);
     const names = subs.map(function (id) {

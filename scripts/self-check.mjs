@@ -5,6 +5,7 @@ import { createRequire } from "node:module";
 const require = createRequire(import.meta.url);
 require("../js/labels.js");
 require("../js/score.js");
+require("../js/rhythm.js");
 require("../js/cat.js");
 const Harbor = globalThis.Harbor;
 
@@ -35,6 +36,11 @@ function perfect(item) {
   if (item.type === "dropdown-cloze" || item.type === "drag-cloze") return { blanks: Object.assign({}, item.correct) };
   if (item.type === "highlight-text" || item.type === "highlight-table") return { ids: item.correct.slice() };
   if (item.type === "ordered-response") return { order: item.correct.slice() };
+  if (item.type === "numeric-entry") return { value: String(item.answer) };
+  if (item.type === "rhythm-strip") {
+    if (item.mode === "sata") return { choices: item.correct.slice() };
+    return { choice: item.correct };
+  }
   return {};
 }
 
@@ -45,6 +51,11 @@ function empty(item) {
   if (item.type === "bowtie") return { actions: [], condition: null, parameters: [] };
   if (item.type === "dropdown-cloze" || item.type === "drag-cloze") return { blanks: {} };
   if (item.type === "highlight-text" || item.type === "highlight-table") return { ids: [] };
+  if (item.type === "numeric-entry") return { value: "" };
+  if (item.type === "rhythm-strip") {
+    if (item.mode === "sata") return { choices: [] };
+    return { choice: null };
+  }
   return { order: [] };
 }
 
@@ -53,6 +64,21 @@ assert(weightSum === 100, "category weights must sum to 100, got " + weightSum);
 Harbor.SUBCATEGORIES.forEach(function (sub) {
   assert(Harbor.WEIGHTS[sub.id] === sub.weight, "weight mismatch for " + sub.id);
 });
+
+const numericClose = Harbor.scoreItem({ type: "numeric-entry", answer: 21, tolerance: 0.5 }, { value: "21.4" });
+assert(numericClose.earned === 1 && numericClose.possible === 1, "numeric tolerance failed");
+const numericFar = Harbor.scoreItem({ type: "numeric-entry", answer: 21, tolerance: 0 }, { value: "22" });
+assert(numericFar.earned === 0, "numeric exact miss failed");
+assert(Harbor.responseReady({ type: "numeric-entry" }, { value: "21" }), "numeric ready");
+assert(!Harbor.responseReady({ type: "numeric-entry" }, { value: "about 21" }), "numeric rejects words");
+Object.keys(Harbor.RHYTHM_PATTERNS).forEach(function (name) {
+  const trace = Harbor.rhythmTrace({ pattern: name });
+  assert(trace && trace.points.split(" ").length > 200, name + " trace is too short");
+  assert(trace.caption.indexOf("not a real electrocardiogram") !== -1, name + " caption");
+});
+assert(Harbor.rhythmTrace({ pattern: "sinus-bradycardia", rate: 140 }) === null, "bradycardia rate guard");
+assert(Harbor.TYPES.some(function (item) { return item.id === "numeric-entry"; }), "numeric type label");
+assert(Harbor.TYPES.some(function (item) { return item.id === "rhythm-strip"; }), "rhythm type label");
 
 const plus = Harbor.scorePlusMinus(["a", "c"], ["a", "b"]);
 assert(plus.earned === 0 && plus.possible === 2, "plus/minus penalty failed " + JSON.stringify(plus));

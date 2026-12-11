@@ -82,6 +82,20 @@
             document.createTextNode(line.text)
           ]));
         });
+        if (card.sources && card.sources.length) {
+          const line = h("p", { class: "source-line" });
+          line.appendChild(document.createTextNode("Source: "));
+          card.sources.forEach(function (source, index) {
+            if (index) line.appendChild(document.createTextNode(" · "));
+            line.appendChild(h("a", {
+              href: source.url,
+              rel: "noopener noreferrer",
+              target: "_blank",
+              text: source.label
+            }));
+          });
+          face.appendChild(line);
+        }
       } else {
         face.appendChild(h("p", { text: "Tap Flip to see the teaching points." }));
       }

@@ -41,7 +41,8 @@
     });
     const counts = document.getElementById("bank-counts");
     const caseItems = bank.cases.reduce(function (sum, item) { return sum + item.items.length; }, 0);
-    counts.textContent = "This copy has " + bank.questions.length + " standalone questions, " + bank.cases.length + " unfolding cases (" + caseItems + " items), and " + bank.cards.length + " flashcards.";
+    const noteCount = bank.notes ? bank.notes.length : 0;
+    counts.textContent = "This copy has " + bank.questions.length + " standalone questions, " + bank.cases.length + " unfolding cases (" + caseItems + " items), " + bank.cards.length + " flashcards, and " + noteCount + " study notes.";
   }).catch(function (err) {
     Harbor.setStatus("The question files did not load. Use a local server or the Pages preview. " + err.message);
   });

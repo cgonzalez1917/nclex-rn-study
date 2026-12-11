@@ -15,7 +15,8 @@
     "data/questions/batch2-basic-care.json",
     "data/questions/batch2-pharmacology.json",
     "data/questions/batch2-reduction-of-risk.json",
-    "data/questions/batch2-physiological-adaptation.json"
+    "data/questions/batch2-physiological-adaptation.json",
+    "data/questions/item-samples.json"
   ],
   "cases": [
     "data/cases/case-dka.json",
@@ -37,6 +38,14 @@
     "data/cases/case-si.json",
     "data/cases/case-mania.json",
     "data/cases/case-home.json"
+  ],
+  "notes": [
+    "data/notes/management.json",
+    "data/notes/pharmacology.json",
+    "data/notes/physiological.json",
+    "data/notes/safety.json",
+    "data/notes/reduction.json",
+    "data/notes/health-psych-basic.json"
   ],
   "flashcards": [
     "data/flashcards/meds.json",

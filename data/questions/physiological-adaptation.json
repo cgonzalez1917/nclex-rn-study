@@ -33,7 +33,8 @@
     ],
     "correct": "a",
     "rationale": "Left-sided failure backs fluid into the lungs. Sit the client up, apply oxygen, and get orders for a diuretic. Right-sided failure more often causes edema, jugular vein distention, and liver congestion. Daily weights and a call for a gain of about 2 to 3 pounds in a day are part of home teaching."
-  },
+  ,
+    "specialty": "critical-care"},
   {
     "id": "phys-02",
     "type": "multiple-choice",
@@ -68,7 +69,8 @@
     ],
     "correct": "a",
     "rationale": "In diabetic ketoacidosis, fluids and intravenous regular insulin are core treatment, but insulin is delayed when potassium is low until potassium is replaced and urine output is adequate. Potassium is watched because it falls as acidosis is corrected."
-  },
+  ,
+    "specialty": "critical-care"},
   {
     "id": "phys-03",
     "type": "multiple-choice",
@@ -103,7 +105,8 @@
     ],
     "correct": "a",
     "rationale": "Give oxygen to the ordered saturation. For many clients with chronic retention, that target is about 88 to 92 percent. Teach pursed-lip breathing and a tripoding position for dyspnea. Do not withhold oxygen from a hypoxic client."
-  },
+  ,
+    "specialty": "med-surg"},
   {
     "id": "phys-04",
     "type": "multiple-choice",
@@ -138,7 +141,14 @@
     ],
     "correct": "a",
     "rationale": "Sudden focal deficits are treated as stroke until proven otherwise. Note the last known well time, check glucose, keep the client nothing by mouth, and get emergency imaging. Intravenous alteplase is considered for eligible clients within 3 hours of last known well, and up to 4.5 hours for selected clients. Stroke-system goals include brain imaging within 20 minutes of arrival and a door-to-needle time within 60 minutes."
-  },
+  ,
+    "specialty": "critical-care",
+    "sources": [
+      {
+        "label": "AHA/ASA 2019 acute ischemic stroke guideline slides",
+        "url": "https://www.heart.org/-/media/Files/Professional/Quality-Improvement/Get-With-the-Guidelines/Get-With-The-Guidelines-Stroke/2019UpdateAHAASAAISGuidelineSlideDeckrevisedADL12919.pdf"
+      }
+    ]},
   {
     "id": "phys-05",
     "type": "multiple-choice",
@@ -173,7 +183,8 @@
     ],
     "correct": "a",
     "rationale": "Cushing triad is late increased intracranial pressure. Keep the head of the bed about 30 degrees, the neck midline, and avoid hip flexion and clustered care. Notify the provider. Mannitol or hypertonic saline is given only when ordered."
-  },
+  ,
+    "specialty": "critical-care"},
   {
     "id": "phys-06",
     "type": "multiple-choice",
@@ -208,7 +219,8 @@
     ],
     "correct": "a",
     "rationale": "Addison disease can present with low blood pressure, low sodium, high potassium, and, in primary disease, darker skin. Crisis after illness needs fluids and intravenous hydrocortisone. The client wears identification and does not stop steroids."
-  },
+  ,
+    "specialty": "critical-care"},
   {
     "id": "phys-07",
     "type": "multiple-choice",
@@ -243,7 +255,8 @@
     ],
     "correct": "a",
     "rationale": "SIADH causes low sodium, low serum osmolality, and concentrated urine. Restrict fluids and protect the client from seizures if the sodium is very low. For long-standing hyponatremia, keep the rise to no more than 8 mEq/L in 24 hours. Some guidance allows up to 10 mEq/L in the first day when the risk of osmotic demyelination is lower. Diabetes insipidus is the opposite: large amounts of dilute urine and rising sodium."
-  },
+  ,
+    "specialty": "med-surg"},
   {
     "id": "phys-08",
     "type": "multiple-choice",
@@ -278,7 +291,8 @@
     ],
     "correct": "a",
     "rationale": "Protect the fistula arm: no blood pressure, no sticks, no tight clothes. A thrill is felt and a bruit is heard. Report if either disappears. Diet limits, often potassium, phosphorus, and fluid, follow the renal plan."
-  },
+  ,
+    "specialty": "med-surg"},
   {
     "id": "phys-09",
     "type": "multiple-choice",
@@ -313,7 +327,8 @@
     ],
     "correct": "a",
     "rationale": "Septic shock is distributive: low pressure, often warm skin early, and high lactate. Treatment includes oxygen, fluids as ordered, cultures if they do not delay antibiotics, and prompt antibiotics. Cardiogenic shock is cool with pulmonary congestion. Neurogenic shock often includes bradycardia."
-  },
+  ,
+    "specialty": "critical-care"},
   {
     "id": "phys-10",
     "type": "multiple-choice",
@@ -348,7 +363,8 @@
     ],
     "correct": "a",
     "rationale": "Inhalation injury threatens the airway before the skin does. Give oxygen and prepare for a difficult airway. Fluid formulas are only an estimate and are adjusted to urine output. Remove jewelry and do not put ice on large burns."
-  },
+  ,
+    "specialty": "critical-care"},
   {
     "id": "phys-11",
     "type": "sata",
@@ -392,7 +408,8 @@
       "c"
     ],
     "rationale": "A silent chest, few words, and sweating are a severe asthma attack. Sit the client up, give rescue medicine and oxygen, and get help. Do not delay for teaching."
-  },
+  ,
+    "specialty": "critical-care"},
   {
     "id": "phys-12",
     "type": "sata",
@@ -435,7 +452,8 @@
       "b"
     ],
     "rationale": "Lactulose helps hepatic encephalopathy by producing a few soft stools and improving thinking. Constant diarrhea causes dehydration. Watch for bleeding, low sodium intake if there is ascites, and no alcohol."
-  },
+  ,
+    "specialty": "med-surg"},
   {
     "id": "phys-13",
     "type": "sata",
@@ -480,7 +498,8 @@
       "e"
     ],
     "rationale": "Acute pancreatitis care includes gut rest at first, fluids, pain control, and watching calcium, glucose, and breathing. Do not feed a high-fat meal during the acute phase. Gray-blue flanks or a bruised umbilicus are late bleeding signs."
-  },
+  ,
+    "specialty": "med-surg"},
   {
     "id": "phys-14",
     "type": "matrix-mc",
@@ -528,7 +547,8 @@
       "bee": "ana"
     },
     "rationale": "Hypovolemic shock loses volume. Cardiogenic shock is pump failure. Anaphylaxis is distributive and is treated with epinephrine first, plus airway support. Antihistamines are extra, not the first drug."
-  },
+  ,
+    "specialty": "critical-care"},
   {
     "id": "phys-15",
     "type": "matrix-mr",
@@ -583,7 +603,8 @@
       ]
     },
     "rationale": "A possible pulmonary embolus threatens both breathing and circulation. A sudden speech and arm change is a brain emergency. A soaked dressing with low blood pressure is bleeding until proven otherwise. Name every system that is failing, then treat airway and breathing while stopping the bleed or calling the stroke team."
-  },
+  ,
+    "specialty": "med-surg"},
   {
     "id": "phys-16",
     "type": "bowtie",
@@ -682,7 +703,8 @@
       ]
     },
     "rationale": "Stop the trigger, call for help, and give intramuscular epinephrine in the mid-outer thigh. Watch the airway and blood pressure. Antihistamines and steroids are extras. They do not replace epinephrine."
-  },
+  ,
+    "specialty": "critical-care"},
   {
     "id": "phys-17",
     "type": "dropdown-cloze",
@@ -756,7 +778,8 @@
       "b2": "status"
     },
     "rationale": "Protect, time, and do not restrain or insert objects. Afterward, place the client on the side if it is safe. A seizure lasting more than about 5 minutes, or repeated seizures without recovery, is status epilepticus."
-  },
+  ,
+    "specialty": "med-surg"},
   {
     "id": "phys-18",
     "type": "drag-cloze",
@@ -823,7 +846,8 @@
       "b2": "o2"
     },
     "rationale": "Ketoacidosis has ketones, acidosis, and often Kussmaul breathing. The hyperosmolar state is more often an older adult with type 2 diabetes, extremely high glucose, and dehydration without major ketones. Both need fluids and insulin, with potassium watched."
-  },
+  ,
+    "specialty": "med-surg"},
   {
     "id": "phys-19",
     "type": "highlight-text",
@@ -866,7 +890,8 @@
       "s4"
     ],
     "rationale": "Report a rapid weight gain, new rest dyspnea, and nighttime gasping. Usual activity without symptoms is reassuring. Weigh at the same time each morning."
-  },
+  ,
+    "specialty": "community"},
   {
     "id": "phys-20",
     "type": "highlight-table",
@@ -943,7 +968,8 @@
       "uo"
     ],
     "rationale": "Falling pressure, a faster pulse, and falling urine output mean the client is worse. The earlier set was closer to stable. Call for more help and reassess fluids, oxygen, and antibiotics."
-  },
+  ,
+    "specialty": "critical-care"},
   {
     "id": "phys-21",
     "type": "ordered-response",
@@ -983,7 +1009,8 @@
       "d"
     ],
     "rationale": "Oxygenate, insert without suction, suction briefly on the way out, and let the client recover. Use sterile technique for an open tracheostomy suction. Do not suction for long stretches."
-  },
+  ,
+    "specialty": "med-surg"},
   {
     "id": "phys-22",
     "type": "multiple-choice",
@@ -1055,5 +1082,11 @@
     ],
     "correct": "a",
     "rationale": "Intravenous alteplase is for eligible clients within 3 hours of last known well, and up to 4.5 hours for selected clients. Stroke-system goals include brain imaging within 20 minutes of arrival and a door-to-needle time within 60 minutes. Glucose is still checked, and swallowing is not tested with a drink before a screen."
-  }
+  ,
+    "sources": [
+      {
+        "label": "AHA/ASA 2019 acute ischemic stroke guideline slides",
+        "url": "https://www.heart.org/-/media/Files/Professional/Quality-Improvement/Get-With-the-Guidelines/Get-With-The-Guidelines-Stroke/2019UpdateAHAASAAISGuidelineSlideDeckrevisedADL12919.pdf"
+      }
+    ]}
 ]

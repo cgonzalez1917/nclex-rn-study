@@ -97,7 +97,13 @@
       }
     ],
     "correct": "c"
-  },
+  ,
+    "sources": [
+      {
+        "label": "DailyMed metronidazole label",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a2883ca1-5a9a-4259-9d80-46ab67274384"
+      }
+    ]},
   {
     "id": "b2-pharm-04",
     "type": "multiple-choice",
@@ -295,7 +301,13 @@
       }
     ],
     "correct": "b"
-  },
+  ,
+    "sources": [
+      {
+        "label": "FDA response on terbutaline tocolysis",
+        "url": "https://www.fda.gov/files/drugs/published/FDA-Response-to-Citizen-Petition-on-Terbutaline.pdf"
+      }
+    ]},
   {
     "id": "b2-pharm-10",
     "type": "multiple-choice",
@@ -1645,5 +1657,11 @@
     ],
     "correct": "a",
     "rationale": "Indomethacin tocolysis is generally limited to pregnancies before 32 weeks and to a short course, often no longer than 48 hours, because of fetal ductus closure and less amniotic fluid. It also irritates the stomach and affects kidneys and platelets. The nurse gives it with food when it is ordered and does not extend the course on her own."
-  }
+  ,
+    "sources": [
+      {
+        "label": "StatPearls: Tocolysis",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK562212/"
+      }
+    ]}
 ]
