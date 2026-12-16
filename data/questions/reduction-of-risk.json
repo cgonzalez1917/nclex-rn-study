@@ -8,7 +8,7 @@
     "tags": [
       "transfusion"
     ],
-    "stem": "Fifteen minutes into a red-cell transfusion, the client has back pain, fever, and blood pressure of 82/48. What should the nurse do first?",
+    "stem": "The nurse is caring for a client fifteen minutes into a red-cell transfusion. The client has back pain and a fever. Which action should the nurse take first?",
     "options": [
       {
         "id": "a",
@@ -32,9 +32,22 @@
       }
     ],
     "correct": "a",
-    "rationale": "Stop the blood, run saline with new tubing, take vital signs, and notify the provider and the blood bank. Do not restart that unit. Fever and flank pain with hypotension suggest an acute hemolytic reaction. Two nurses check the blood and the client before a transfusion starts, and a unit is completed within 4 hours."
-  ,
-    "specialty": "med-surg"},
+    "rationale": "Stop the blood, run saline with new tubing, take vital signs, and notify the provider and the blood bank. Do not restart that unit. Fever and flank pain with hypotension suggest an acute hemolytic reaction. Two nurses check the blood and the client before a transfusion starts, and a unit is completed within 4 hours.",
+    "specialty": "med-surg",
+    "exhibit": {
+      "title": "Current vital signs",
+      "columns": [
+        "Measure",
+        "Result"
+      ],
+      "rows": [
+        [
+          "Blood pressure",
+          "82/48 mm Hg"
+        ]
+      ]
+    }
+  },
   {
     "id": "risk-02",
     "type": "multiple-choice",
@@ -44,7 +57,7 @@
     "tags": [
       "potassium"
     ],
-    "stem": "A client's potassium is 6.6 mEq/L. The monitor shows peaked T waves. What is the priority?",
+    "stem": "The nurse is reviewing a client's laboratory result. The monitor shows peaked T waves. Which action should the nurse take first?",
     "options": [
       {
         "id": "a",
@@ -68,9 +81,22 @@
       }
     ],
     "correct": "b",
-    "rationale": "Peaked T waves and a high potassium are an emergency. Monitor the heart, hold potassium, and give the ordered treatment, which may include calcium to protect the heart and insulin with glucose to shift potassium into cells. Calcium does not remove potassium by itself."
-  ,
-    "specialty": "critical-care"},
+    "rationale": "Peaked T waves and a high potassium are an emergency. Monitor the heart, hold potassium, and give the ordered treatment, which may include calcium to protect the heart and insulin with glucose to shift potassium into cells. Calcium does not remove potassium by itself.",
+    "specialty": "critical-care",
+    "exhibit": {
+      "title": "Laboratory results",
+      "columns": [
+        "Test",
+        "Result"
+      ],
+      "rows": [
+        [
+          "Potassium",
+          "6.6 mEq/L (adult reference 3.5 to 5.0 mEq/L)"
+        ]
+      ]
+    }
+  },
   {
     "id": "risk-03",
     "type": "multiple-choice",
@@ -80,7 +106,7 @@
     "tags": [
       "evisceration"
     ],
-    "stem": "A client's abdominal incision opens and loops of bowel protrude. What should the nurse do?",
+    "stem": "The nurse is reviewing a client's abdominal incision opens and loops of bowel protrude. What should the nurse do?",
     "options": [
       {
         "id": "a",
@@ -104,9 +130,9 @@
       }
     ],
     "correct": "a",
-    "rationale": "Evisceration is an emergency. Low Fowler position with knees bent, sterile saline gauze, vital signs, nothing by mouth, and an immediate call to the provider. Do not push the organs back."
-  ,
-    "specialty": "med-surg"},
+    "rationale": "Evisceration is an emergency. Low Fowler position with knees bent, sterile saline gauze, vital signs, nothing by mouth, and an immediate call to the provider. Do not push the organs back.",
+    "specialty": "med-surg"
+  },
   {
     "id": "risk-04",
     "type": "multiple-choice",
@@ -116,7 +142,7 @@
     "tags": [
       "chest-tube"
     ],
-    "stem": "A client's chest tube is pulled out by accident. What should the nurse do first?",
+    "stem": "The nurse is reviewing a client's chest tube is pulled out by accident. What should the nurse do first?",
     "options": [
       {
         "id": "a",
@@ -140,9 +166,9 @@
       }
     ],
     "correct": "a",
-    "rationale": "If a chest tube comes out, cover the site with a sterile occlusive dressing taped on three sides and get help. If the drainage system cracks, place the end of the tube in sterile water. Keep the system below the chest. Gentle tidaling can be expected. Continuous bubbling in the water seal suggests a leak."
-  ,
-    "specialty": "med-surg"},
+    "rationale": "If a chest tube comes out, cover the site with a sterile occlusive dressing taped on three sides and get help. If the drainage system cracks, place the end of the tube in sterile water. Keep the system below the chest. Gentle tidaling can be expected. Continuous bubbling in the water seal suggests a leak.",
+    "specialty": "med-surg"
+  },
   {
     "id": "risk-05",
     "type": "multiple-choice",
@@ -152,7 +178,7 @@
     "tags": [
       "compartment"
     ],
-    "stem": "A client in a leg cast has pain that is worse with passive toe movement, a tight cast, and new numbness. The pulse is still present. What should the nurse do?",
+    "stem": "The nurse is caring for a client who in a leg cast has pain that is worse with passive toe movement, a tight cast, and new numbness. The pulse is still present. What should the nurse do?",
     "options": [
       {
         "id": "a",
@@ -176,9 +202,9 @@
       }
     ],
     "correct": "a",
-    "rationale": "Compartment syndrome causes severe pain, pain on passive stretch, and later paresthesia, pallor, and pulselessness. Act before the pulse disappears. Keep the limb at heart level and call the provider. Fasciotomy may be needed."
-  ,
-    "specialty": "med-surg"},
+    "rationale": "Compartment syndrome causes severe pain, pain on passive stretch, and later paresthesia, pallor, and pulselessness. Act before the pulse disappears. Keep the limb at heart level and call the provider. Fasciotomy may be needed.",
+    "specialty": "med-surg"
+  },
   {
     "id": "risk-06",
     "type": "multiple-choice",
@@ -188,7 +214,7 @@
     "tags": [
       "autonomic"
     ],
-    "stem": "A client with a spinal cord injury at T4 has a sudden pounding headache, blood pressure 198/110, and a slow pulse. The face is flushed. What should the nurse do first?",
+    "stem": "The nurse is caring for a client with a spinal cord injury at T4 has a sudden pounding headache, blood pressure 198/110, and a slow pulse. The face is flushed. What should the nurse do first?",
     "options": [
       {
         "id": "a",
@@ -212,9 +238,9 @@
       }
     ],
     "correct": "a",
-    "rationale": "Autonomic dysreflexia occurs with cord injuries at about T6 and above. Sit the client up, remove the stimulus, and notify the provider. Check the bladder first. An antihypertensive is given if ordered and the pressure stays high."
-  ,
-    "specialty": "med-surg"},
+    "rationale": "Autonomic dysreflexia occurs with cord injuries at about T6 and above. Sit the client up, remove the stimulus, and notify the provider. Check the bladder first. An antihypertensive is given if ordered and the pressure stays high.",
+    "specialty": "med-surg"
+  },
   {
     "id": "risk-07",
     "type": "multiple-choice",
@@ -274,9 +300,9 @@
       }
     ],
     "correct": "a",
-    "rationale": "A low pH with a low bicarbonate and a normal carbon dioxide is uncompensated metabolic acidosis. Usual adult ranges are pH 7.35 to 7.45, PaCO2 35 to 45 mm Hg, and HCO3 22 to 26 mEq/L."
-  ,
-    "specialty": "med-surg"},
+    "rationale": "A low pH with a low bicarbonate and a normal carbon dioxide is uncompensated metabolic acidosis. Usual adult ranges are pH 7.35 to 7.45, PaCO2 35 to 45 mm Hg, and HCO3 22 to 26 mEq/L.",
+    "specialty": "med-surg"
+  },
   {
     "id": "risk-08",
     "type": "multiple-choice",
@@ -310,9 +336,9 @@
       }
     ],
     "correct": "a",
-    "rationale": "After thyroidectomy, watch the airway, check behind the neck for bleeding, and keep emergency airway supplies ready. Tingling and muscle spasm can mean low calcium if the parathyroids were disturbed."
-  ,
-    "specialty": "med-surg"},
+    "rationale": "After thyroidectomy, watch the airway, check behind the neck for bleeding, and keep emergency airway supplies ready. Tingling and muscle spasm can mean low calcium if the parathyroids were disturbed.",
+    "specialty": "med-surg"
+  },
   {
     "id": "risk-09",
     "type": "sata",
@@ -355,9 +381,9 @@
       "b",
       "c"
     ],
-    "rationale": "Check the blood with a second person, get baseline vital signs, stay for the early minutes, use saline, and finish within 4 hours. Do not microwave blood or add medications to the blood line."
-  ,
-    "specialty": "med-surg"},
+    "rationale": "Check the blood with a second person, get baseline vital signs, stay for the early minutes, use saline, and finish within 4 hours. Do not microwave blood or add medications to the blood line.",
+    "specialty": "med-surg"
+  },
   {
     "id": "risk-10",
     "type": "sata",
@@ -367,7 +393,7 @@
     "tags": [
       "procedure"
     ],
-    "stem": "A client is scheduled for a paracentesis. Which actions should the nurse take? Select all that apply.",
+    "stem": "The nurse is caring for a client who is scheduled for a paracentesis. Which actions should the nurse take? Select all that apply.",
     "options": [
       {
         "id": "a",
@@ -400,9 +426,9 @@
       "b",
       "c"
     ],
-    "rationale": "Before paracentesis, empty the bladder, confirm consent, and record vital signs and weight. Afterward, watch for low blood pressure and bleeding."
-  ,
-    "specialty": "med-surg"},
+    "rationale": "Before paracentesis, empty the bladder, confirm consent, and record vital signs and weight. Afterward, watch for low blood pressure and bleeding.",
+    "specialty": "med-surg"
+  },
   {
     "id": "risk-11",
     "type": "sata",
@@ -412,7 +438,7 @@
     "tags": [
       "dvt"
     ],
-    "stem": "A client has a warm, swollen right calf and new shortness of breath. Which actions should the nurse take? Select all that apply.",
+    "stem": "The nurse is caring for a client who has a warm, swollen right calf and new shortness of breath. Which actions should the nurse take? Select all that apply.",
     "options": [
       {
         "id": "a",
@@ -445,9 +471,9 @@
       "b",
       "c"
     ],
-    "rationale": "Do not massage a suspected clot. Treat sudden breathing trouble as an emergency. Anticoagulate as ordered. Do not put a compression device on that leg or try to 'break up' the clot with exercise."
-  ,
-    "specialty": "med-surg"},
+    "rationale": "Do not massage a suspected clot. Treat sudden breathing trouble as an emergency. Anticoagulate as ordered. Do not put a compression device on that leg or try to 'break up' the clot with exercise.",
+    "specialty": "med-surg"
+  },
   {
     "id": "risk-12",
     "type": "matrix-mc",
@@ -484,9 +510,9 @@
       "high": "peak",
       "low": "u"
     },
-    "rationale": "Hyperkalemia peaks the T wave. Hypokalemia flattens it and can produce U waves. Both are reported. Do not give more potassium when the level is already high."
-  ,
-    "specialty": "med-surg"},
+    "rationale": "Hyperkalemia peaks the T wave. Hypokalemia flattens it and can produce U waves. Both are reported. Do not give more potassium when the level is already high.",
+    "specialty": "med-surg"
+  },
   {
     "id": "risk-13",
     "type": "bowtie",
@@ -496,7 +522,7 @@
     "tags": [
       "malignant-hyperthermia"
     ],
-    "stem": "During surgery a client who received a triggering anesthetic develops jaw rigidity, a rising end-tidal carbon dioxide, and a temperature that is climbing. Complete the bowtie.",
+    "stem": "During surgery a client who received a triggering anesthetic develops jaw rigidity, a rising end-tidal carbon dioxide, and a temperature that is climbing. Which actions, condition, and parameters should the nurse choose?",
     "actions": [
       {
         "id": "a1",
@@ -584,9 +610,9 @@
         "p2"
       ]
     },
-    "rationale": "Malignant hyperthermia is a rare reaction to certain anesthetics and succinylcholine. Stop the trigger, give oxygen and dantrolene, cool the client, and watch carbon dioxide, temperature, rhythm, and urine."
-  ,
-    "specialty": "critical-care"},
+    "rationale": "Malignant hyperthermia is a rare reaction to certain anesthetics and succinylcholine. Stop the trigger, give oxygen and dantrolene, cool the client, and watch carbon dioxide, temperature, rhythm, and urine.",
+    "specialty": "critical-care"
+  },
   {
     "id": "risk-14",
     "type": "dropdown-cloze",
@@ -596,7 +622,7 @@
     "tags": [
       "hypoglycemia"
     ],
-    "stem": "Complete the plan for a client whose fingerstick glucose is 48 mg/dL.",
+    "stem": "The nurse is caring for a client whose fingerstick glucose is 48 mg/dL (adult fasting reference about 70 to 99 mg/dL). Which actions should the nurse take?",
     "parts": [
       {
         "kind": "text",
@@ -659,9 +685,9 @@
       "b1": "carb",
       "b2": "iv"
     },
-    "rationale": "Use 15 grams of fast sugar and a 15-minute recheck when the client can swallow. If the client cannot swallow, use intravenous dextrose or glucagon and protect the airway."
-  ,
-    "specialty": "med-surg"},
+    "rationale": "Use 15 grams of fast sugar and a 15-minute recheck when the client can swallow. If the client cannot swallow, use intravenous dextrose or glucagon and protect the airway.",
+    "specialty": "med-surg"
+  },
   {
     "id": "risk-15",
     "type": "drag-cloze",
@@ -671,7 +697,7 @@
     "tags": [
       "postop"
     ],
-    "stem": "A client is 6 hours after abdominal surgery. Complete the sentence about the finding that needs the surgeon now.",
+    "stem": "The nurse is caring for a client who is 6 hours after abdominal surgery. Which finding requires immediate follow-up with the surgeon?",
     "sentence": [
       {
         "kind": "text",
@@ -727,9 +753,9 @@
       "b1": "o1",
       "b2": "o2"
     },
-    "rationale": "A newly saturated dressing, especially with a rising heart rate or falling blood pressure, is treated as bleeding. Reinforce the dressing, take vital signs, and call the surgeon. Do not remove the original dressing to look unless that is the order."
-  ,
-    "specialty": "med-surg"},
+    "rationale": "A newly saturated dressing, especially with a rising heart rate or falling blood pressure, is treated as bleeding. Reinforce the dressing, take vital signs, and call the surgeon. Do not remove the original dressing to look unless that is the order.",
+    "specialty": "med-surg"
+  },
   {
     "id": "risk-16",
     "type": "highlight-text",
@@ -770,9 +796,9 @@
       "s1",
       "s2"
     ],
-    "rationale": "After thyroidectomy, airway swelling and signs of low calcium are reported at once. Mild hoarseness with a clear airway is watched. Emergency airway equipment stays at the bedside."
-  ,
-    "specialty": "med-surg"},
+    "rationale": "After thyroidectomy, airway swelling and signs of low calcium are reported at once. Mild hoarseness with a clear airway is watched. Emergency airway equipment stays at the bedside.",
+    "specialty": "med-surg"
+  },
   {
     "id": "risk-17",
     "type": "highlight-table",
@@ -849,9 +875,9 @@
       "k",
       "g"
     ],
-    "rationale": "Potassium 6.2 and glucose 48 need action. Sodium 140 and platelets 250,000 are within common adult ranges. Always compare a result with the range printed by that laboratory."
-  ,
-    "specialty": "fundamentals"},
+    "rationale": "Potassium 6.2 and glucose 48 need action. Sodium 140 and platelets 250,000 are within common adult ranges. Always compare a result with the range printed by that laboratory.",
+    "specialty": "fundamentals"
+  },
   {
     "id": "risk-18",
     "type": "ordered-response",
@@ -861,7 +887,7 @@
     "tags": [
       "transfusion"
     ],
-    "stem": "A client reports chills and back pain during a transfusion. Place the nurse's actions in order.",
+    "stem": "The nurse is caring for a client who reports chills and back pain during a transfusion. Place the nurse's actions in order.",
     "options": [
       {
         "id": "a",
@@ -890,7 +916,7 @@
       "c",
       "d"
     ],
-    "rationale": "Stop the blood, keep the vein open with new saline tubing, assess, then notify. Do not restart the same unit."
-  ,
-    "specialty": "med-surg"}
+    "rationale": "Stop the blood, keep the vein open with new saline tubing, assess, then notify. Do not restart the same unit.",
+    "specialty": "med-surg"
+  }
 ]

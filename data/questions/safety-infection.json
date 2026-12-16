@@ -8,7 +8,7 @@
     "tags": [
       "isolation"
     ],
-    "stem": "A client with suspected pulmonary tuberculosis is admitted. Which room and protection should the nurse plan?",
+    "stem": "The nurse is caring for a client with suspected pulmonary tuberculosis is admitted. Which room and protection should the nurse plan?",
     "options": [
       {
         "id": "a",
@@ -32,9 +32,9 @@
       }
     ],
     "correct": "b",
-    "rationale": "Suspected or confirmed pulmonary tuberculosis needs airborne precautions: a closed negative-pressure room and a respirator. The door stays shut, and precautions continue until the infection team stops them."
-  ,
-    "specialty": "fundamentals"},
+    "rationale": "Suspected or confirmed pulmonary tuberculosis needs airborne precautions: a closed negative-pressure room and a respirator. The door stays shut, and precautions continue until the infection team stops them.",
+    "specialty": "fundamentals"
+  },
   {
     "id": "saf-02",
     "type": "multiple-choice",
@@ -44,7 +44,7 @@
     "tags": [
       "isolation"
     ],
-    "stem": "A client has confirmed Clostridioides difficile diarrhea. Which hand-hygiene step is required after removing gloves?",
+    "stem": "The nurse is caring for a client who has confirmed Clostridioides difficile diarrhea. Which hand-hygiene step is required after removing gloves?",
     "options": [
       {
         "id": "a",
@@ -68,9 +68,9 @@
       }
     ],
     "correct": "b",
-    "rationale": "C. difficile spores survive alcohol gel. After glove removal, wash with soap and water. The room also needs a sporicidal cleaner per facility policy, and contact precautions stay in place."
-  ,
-    "specialty": "fundamentals"},
+    "rationale": "C. difficile spores survive alcohol gel. After glove removal, wash with soap and water. The room also needs a sporicidal cleaner per facility policy, and contact precautions stay in place.",
+    "specialty": "fundamentals"
+  },
   {
     "id": "saf-03",
     "type": "sata",
@@ -80,7 +80,7 @@
     "tags": [
       "isolation"
     ],
-    "stem": "A client has a draining leg wound that grew methicillin-resistant Staphylococcus aureus. Which actions should the nurse use? Select all that apply.",
+    "stem": "The nurse is caring for a client who has a draining leg wound that grew methicillin-resistant Staphylococcus aureus. Which actions should the nurse use? Select all that apply.",
     "options": [
       {
         "id": "a",
@@ -113,9 +113,9 @@
       "c",
       "d"
     ],
-    "rationale": "Draining MRSA needs contact precautions plus standard precautions: gown, gloves, hand hygiene, and dedicated equipment when possible. It does not require an airborne isolation room, and it does not stop meals."
-  ,
-    "specialty": "fundamentals"},
+    "rationale": "Draining MRSA needs contact precautions plus standard precautions: gown, gloves, hand hygiene, and dedicated equipment when possible. It does not require an airborne isolation room, and it does not stop meals.",
+    "specialty": "fundamentals"
+  },
   {
     "id": "saf-04",
     "type": "multiple-choice",
@@ -149,9 +149,9 @@
       }
     ],
     "correct": "b",
-    "rationale": "Fall prevention uses a low locked bed, a reachable call light, clear floors, nonskid shoes, light at night, and regular rounding. Four rails or a tied sheet used to stop getting up are restraints, not simple safety aids."
-  ,
-    "specialty": "fundamentals"},
+    "rationale": "Fall prevention uses a low locked bed, a reachable call light, clear floors, nonskid shoes, light at night, and regular rounding. Four rails or a tied sheet used to stop getting up are restraints, not simple safety aids.",
+    "specialty": "fundamentals"
+  },
   {
     "id": "saf-05",
     "type": "multiple-choice",
@@ -185,9 +185,9 @@
       }
     ],
     "correct": "b",
-    "rationale": "Restraints are a last resort for immediate safety, with a proper order, never as needed. Less restrictive steps come first, and the restraint stops as soon as it is safe. For violent or self-destructive behavior, renewal limits are short and state law may be stricter."
-  ,
-    "specialty": "fundamentals"},
+    "rationale": "Restraints are a last resort for immediate safety, with a proper order, never as needed. Less restrictive steps come first, and the restraint stops as soon as it is safe. For violent or self-destructive behavior, renewal limits are short and state law may be stricter.",
+    "specialty": "fundamentals"
+  },
   {
     "id": "saf-06",
     "type": "ordered-response",
@@ -232,9 +232,9 @@
       "d",
       "e"
     ],
-    "rationale": "Clean the hands, then gown, mask, eye protection, and gloves. Match the pieces to the precaution. A respirator, when used, is fitted and checked. Take equipment off in a way that keeps the dirty outside away from the skin, and clean the hands again."
-  ,
-    "specialty": "fundamentals"},
+    "rationale": "Clean the hands, then gown, mask, eye protection, and gloves. Match the pieces to the precaution. A respirator, when used, is fitted and checked. Take equipment off in a way that keeps the dirty outside away from the skin, and clean the hands again.",
+    "specialty": "fundamentals"
+  },
   {
     "id": "saf-07",
     "type": "multiple-choice",
@@ -268,9 +268,9 @@
       }
     ],
     "correct": "b",
-    "rationale": "In the usual removal sequence, gloves come off first, then eye protection, gown, and mask, followed by hand hygiene. A respirator is removed after leaving the room and closing the door. Gown and gloves are sometimes removed together, but the gloves are still not worn into the hallway."
-  ,
-    "specialty": "fundamentals"},
+    "rationale": "In the usual removal sequence, gloves come off first, then eye protection, gown, and mask, followed by hand hygiene. A respirator is removed after leaving the room and closing the door. Gown and gloves are sometimes removed together, but the gloves are still not worn into the hallway.",
+    "specialty": "fundamentals"
+  },
   {
     "id": "saf-08",
     "type": "sata",
@@ -280,7 +280,7 @@
     "tags": [
       "oxygen"
     ],
-    "stem": "A client uses oxygen by nasal cannula at home. Which teaching should the nurse include? Select all that apply.",
+    "stem": "The nurse is caring for a client who uses oxygen by nasal cannula at home. Which teaching should the nurse include? Select all that apply.",
     "options": [
       {
         "id": "a",
@@ -313,9 +313,9 @@
       "b",
       "e"
     ],
-    "rationale": "Home oxygen teaching covers fire, secured tanks, and preventing trips. Petroleum jelly is avoided. The flow rate follows the order, not fatigue alone."
-  ,
-    "specialty": "community"},
+    "rationale": "Home oxygen teaching covers fire, secured tanks, and preventing trips. Petroleum jelly is avoided. The flow rate follows the order, not fatigue alone.",
+    "specialty": "community"
+  },
   {
     "id": "saf-09",
     "type": "multiple-choice",
@@ -349,9 +349,9 @@
       }
     ],
     "correct": "b",
-    "rationale": "Fire response starts by rescuing anyone in immediate danger. Then activate the alarm, contain the fire by closing doors, and extinguish it only if that can be done safely."
-  ,
-    "specialty": "fundamentals"},
+    "rationale": "Fire response starts by rescuing anyone in immediate danger. Then activate the alarm, contain the fire by closing doors, and extinguish it only if that can be done safely.",
+    "specialty": "fundamentals"
+  },
   {
     "id": "saf-10",
     "type": "ordered-response",
@@ -390,9 +390,9 @@
       "c",
       "d"
     ],
-    "rationale": "Use the extinguisher only after people are safe and help is coming. Pull the pin, aim at the base, squeeze, and sweep."
-  ,
-    "specialty": "fundamentals"},
+    "rationale": "Use the extinguisher only after people are safe and help is coming. Pull the pin, aim at the base, squeeze, and sweep.",
+    "specialty": "fundamentals"
+  },
   {
     "id": "saf-11",
     "type": "matrix-mc",
@@ -445,9 +445,9 @@
       "scabies": "con",
       "pertussis": "drop"
     },
-    "rationale": "Airborne illnesses such as measles, tuberculosis, and varicella need respirator protection and special airflow. Droplet illnesses such as influenza and pertussis need a mask for close care. Contact illnesses such as scabies and draining resistant wounds need gown and gloves."
-  ,
-    "specialty": "fundamentals"},
+    "rationale": "Airborne illnesses such as measles, tuberculosis, and varicella need respirator protection and special airflow. Droplet illnesses such as influenza and pertussis need a mask for close care. Contact illnesses such as scabies and draining resistant wounds need gown and gloves.",
+    "specialty": "fundamentals"
+  },
   {
     "id": "saf-12",
     "type": "highlight-text",
@@ -488,9 +488,9 @@
       "s1",
       "s3"
     ],
-    "rationale": "Do not wait for final cultures when the picture already suggests tuberculosis or C. difficile. Start the matching precautions and the right hand hygiene. Unrelated comfort details and old scars do not change the plan."
-  ,
-    "specialty": "fundamentals"},
+    "rationale": "Do not wait for final cultures when the picture already suggests tuberculosis or C. difficile. Start the matching precautions and the right hand hygiene. Unrelated comfort details and old scars do not change the plan.",
+    "specialty": "fundamentals"
+  },
   {
     "id": "saf-13",
     "type": "multiple-choice",
@@ -524,9 +524,9 @@
       }
     ],
     "correct": "a",
-    "rationale": "After a needlestick, wash with soap and water and report at once so the source and the exposed person can be evaluated. Do not recap the needle. Mucous-membrane splashes are flushed with water."
-  ,
-    "specialty": "fundamentals"},
+    "rationale": "After a needlestick, wash with soap and water and report at once so the source and the exposed person can be evaluated. Do not recap the needle. Mucous-membrane splashes are flushed with water.",
+    "specialty": "fundamentals"
+  },
   {
     "id": "saf-14",
     "type": "sata",
@@ -536,7 +536,7 @@
     "tags": [
       "seizure"
     ],
-    "stem": "A client with a seizure history is admitted. Which safety steps should the nurse have ready? Select all that apply.",
+    "stem": "The nurse is caring for a client with a seizure history is admitted. Which safety steps should the nurse have ready? Select all that apply.",
     "options": [
       {
         "id": "a",
@@ -569,9 +569,9 @@
       "b",
       "d"
     ],
-    "rationale": "Seizure safety means protecting the head, not putting objects in the mouth, not restraining the body, timing the event, and turning the client to the side afterward when it is safe. Suction and oxygen are ready. Privacy does not mean leaving the client locked in alone."
-  ,
-    "specialty": "fundamentals"},
+    "rationale": "Seizure safety means protecting the head, not putting objects in the mouth, not restraining the body, timing the event, and turning the client to the side afterward when it is safe. Suction and oxygen are ready. Privacy does not mean leaving the client locked in alone.",
+    "specialty": "fundamentals"
+  },
   {
     "id": "saf-15",
     "type": "sata",
@@ -581,7 +581,7 @@
     "tags": [
       "suicide"
     ],
-    "stem": "A client says, 'I have a plan to kill myself tonight.' Which actions should the nurse take? Select all that apply.",
+    "stem": "The nurse is caring for a client who says, 'I have a plan to kill myself tonight.' Which actions should the nurse take? Select all that apply.",
     "options": [
       {
         "id": "a",
@@ -614,9 +614,9 @@
       "b",
       "c"
     ],
-    "rationale": "When a client reports a suicide plan, stay with them, search and clear hazards, ask about the plan, and notify the provider. Do not promise secrecy and do not treat a no-harm contract as enough."
-  ,
-    "specialty": "psych"},
+    "rationale": "When a client reports a suicide plan, stay with them, search and clear hazards, ask about the plan, and notify the provider. Do not promise secrecy and do not treat a no-harm contract as enough.",
+    "specialty": "psych"
+  },
   {
     "id": "saf-16",
     "type": "bowtie",
@@ -626,7 +626,7 @@
     "tags": [
       "restraints"
     ],
-    "stem": "A confused client is picking at a new central-line dressing and almost pulled the line out once. Complete the bowtie for the safest immediate plan.",
+    "stem": "A confused client is picking at a new central-line dressing and almost pulled the line out once. Which actions, condition, and parameters should the nurse choose?",
     "actions": [
       {
         "id": "a1",
@@ -714,9 +714,9 @@
         "p2"
       ]
     },
-    "rationale": "The risk is losing the central line. Start with presence, reorientation, and securing the dressing. Watch the site and whether the client can stop pulling. Restraints are not the first move and are never as-needed."
-  ,
-    "specialty": "fundamentals"},
+    "rationale": "The risk is losing the central line. Start with presence, reorientation, and securing the dressing. Watch the site and whether the client can stop pulling. Restraints are not the first move and are never as-needed.",
+    "specialty": "fundamentals"
+  },
   {
     "id": "saf-17",
     "type": "matrix-mr",
@@ -774,9 +774,9 @@
         "mask"
       ]
     },
-    "rationale": "Match the barrier to the route. Tuberculosis needs a respirator. C. difficile care with stool needs gown and gloves, plus soap and water after. Influenza droplet care needs a surgical mask. Add more barriers if splashing is likely."
-  ,
-    "specialty": "fundamentals"},
+    "rationale": "Match the barrier to the route. Tuberculosis needs a respirator. C. difficile care with stool needs gown and gloves, plus soap and water after. Influenza droplet care needs a surgical mask. Add more barriers if splashing is likely.",
+    "specialty": "fundamentals"
+  },
   {
     "id": "saf-18",
     "type": "highlight-table",
@@ -786,7 +786,7 @@
     "tags": [
       "restraints"
     ],
-    "stem": "A client has a wrist restraint that was applied for an immediate safety threat with a proper order. Select the findings the nurse must act on now.",
+    "stem": "The nurse is caring for a client who has a wrist restraint that was applied for an immediate safety threat with a proper order. Select the findings the nurse must act on now.",
     "columns": [
       "Check",
       "Finding"
@@ -853,9 +853,9 @@
       "c1",
       "c2"
     ],
-    "rationale": "Restraint checks look for pallor, coolness, numbness, pain, and loss of movement. Those findings mean the device is harming circulation or nerves. Warm, moving fingers and two-finger slack are the expected picture."
-  ,
-    "specialty": "fundamentals"},
+    "rationale": "Restraint checks look for pallor, coolness, numbness, pain, and loss of movement. Those findings mean the device is harming circulation or nerves. Warm, moving fingers and two-finger slack are the expected picture.",
+    "specialty": "fundamentals"
+  },
   {
     "id": "saf-19",
     "type": "dropdown-cloze",
@@ -928,9 +928,9 @@
       "b1": "frame",
       "b2": "early"
     },
-    "rationale": "Use a quick-release knot on the bed frame, leave room for circulation, offer fluids and toileting, and remove the restraint as soon as it is safe. Do not tie it to the side rail."
-  ,
-    "specialty": "fundamentals"},
+    "rationale": "Use a quick-release knot on the bed frame, leave room for circulation, offer fluids and toileting, and remove the restraint as soon as it is safe. Do not tie it to the side rail.",
+    "specialty": "fundamentals"
+  },
   {
     "id": "saf-20",
     "type": "drag-cloze",
@@ -940,7 +940,7 @@
     "tags": [
       "falls"
     ],
-    "stem": "Complete the sentence about the client the nurse should help first during hourly rounds.",
+    "stem": "Which client should the nurse see first during hourly rounds?",
     "sentence": [
       {
         "kind": "text",
@@ -996,9 +996,9 @@
       "b1": "o1",
       "b2": "o2"
     },
-    "rationale": "See the client who is already trying to climb out of bed, especially after an opioid and with the alarm off. Comfort requests can follow once that client is safe."
-  ,
-    "specialty": "fundamentals"},
+    "rationale": "See the client who is already trying to climb out of bed, especially after an opioid and with the alarm off. Comfort requests can follow once that client is safe.",
+    "specialty": "fundamentals"
+  },
   {
     "id": "saf-21",
     "type": "ordered-response",
@@ -1043,13 +1043,13 @@
       "mask",
       "hands"
     ],
-    "rationale": "The usual removal order is gloves, then eye protection, then gown, then mask or respirator, then hand hygiene. Remove everything except a respirator before leaving the room. Take the respirator off after the door is closed. Gown and gloves can sometimes come off together, but gloves are not worn into the hallway."
-  ,
+    "rationale": "The usual removal order is gloves, then eye protection, then gown, then mask or respirator, then hand hygiene. Remove everything except a respirator before leaving the room. Take the respirator off after the door is closed. Gown and gloves can sometimes come off together, but gloves are not worn into the hallway.",
     "specialty": "fundamentals",
     "sources": [
       {
         "label": "CDC example of safe PPE removal",
         "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/appendix-a-figure.html"
       }
-    ]}
+    ]
+  }
 ]

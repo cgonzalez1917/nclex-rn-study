@@ -8,7 +8,7 @@
     "tags": [
       "calculation"
     ],
-    "stem": "An adult has an order for 1000 mL of intravenous fluid over 8 hours on a pump. How many mL/hr should the nurse set? Round to the nearest whole number.",
+    "stem": "An adult has an order for 1000 mL of intravenous fluid over 8 hours on a pump. How many mL/hr should the nurse set? Round the final answer to a whole number.",
     "rationale": "A pump is set in milliliters per hour. One thousand divided by eight is 125. No drop factor is used.",
     "sources": [
       {
@@ -32,7 +32,7 @@
     "tags": [
       "calculation"
     ],
-    "stem": "An antibiotic is ordered as 250 mL to infuse over 2 hours on a pump. How many mL/hr should the nurse program? Round to the nearest whole number.",
+    "stem": "An antibiotic is ordered as 250 mL to infuse over 2 hours on a pump. How many mL/hr should the nurse program? Round the final answer to a whole number.",
     "rationale": "Volume divided by hours is the pump rate. Two hundred fifty divided by two is 125.",
     "sources": [
       {
@@ -56,7 +56,7 @@
     "tags": [
       "calculation"
     ],
-    "stem": "The order is 500 mg of a tablet. The supply is 250 mg per tablet. How many tablets should the nurse give? Round to the nearest whole number.",
+    "stem": "The order is 500 mg of a tablet. The supply is 250 mg per tablet. How many tablets should the nurse give? Round the final answer to a whole number.",
     "rationale": "Desired dose divided by the strength on hand is two tablets. The nurse still checks the name and the client.",
     "sources": [
       {
@@ -80,7 +80,7 @@
     "tags": [
       "calculation"
     ],
-    "stem": "A child weighs 20 kg. The order is 10 mg/kg. The bottle is 100 mg in each 5 mL. How many mL should the nurse give? Round to the nearest whole number.",
+    "stem": "A child weighs 20 kg. The order is 10 mg/kg. The bottle is 100 mg in each 5 mL. How many mL should the nurse give? Round the final answer to a whole number.",
     "rationale": "Weight times the ordered milligrams per kilogram is 200 mg. At 100 mg per 5 mL, that volume is 10 mL. Check the safe range before you give it.",
     "sources": [
       {
@@ -104,7 +104,7 @@
     "tags": [
       "calculation"
     ],
-    "stem": "Gravity tubing must be used. The order is 100 mL over 60 minutes. The drop factor is 15 gtt/mL. How many drops per minute? Round to the nearest whole number.",
+    "stem": "Gravity tubing must be used. The order is 100 mL over 60 minutes. The drop factor is 15 gtt/mL. How many drops per minute? Round the final answer to a whole number.",
     "rationale": "Convert to an hourly rate, multiply by the drop factor, and divide by 60. A partial drop is rounded to a whole drop. Here the result is 25.",
     "sources": [
       {
@@ -128,7 +128,7 @@
     "tags": [
       "calculation"
     ],
-    "stem": "A 50 mL infusion is ordered over 30 minutes on a pump. How many mL/hr should the nurse set? Round to the nearest whole number.",
+    "stem": "A 50 mL infusion is ordered over 30 minutes on a pump. How many mL/hr should the nurse set? Round the final answer to a whole number.",
     "rationale": "The pump still wants milliliters per hour. Half an hour means the hourly rate is twice the 30-minute volume.",
     "sources": [
       {
@@ -152,7 +152,7 @@
     "tags": [
       "calculation"
     ],
-    "stem": "The order is 0.25 mg. Tablets on hand are 0.125 mg each. How many tablets should the nurse give? Round to the nearest whole number.",
+    "stem": "The order is 0.25 mg. Tablets on hand are 0.125 mg each. How many tablets should the nurse give? Round the final answer to a whole number.",
     "rationale": "The dose divided by the tablet strength is two. Do not give one tablet and call it close.",
     "sources": [
       {
@@ -176,7 +176,7 @@
     "tags": [
       "calculation"
     ],
-    "stem": "The order is 1 L of fluid over 10 hours on a pump. One liter is 1000 mL. How many mL/hr? Round to the nearest whole number.",
+    "stem": "The order is 1 L of fluid over 10 hours on a pump. One liter is 1000 mL. How many mL/hr? Round the final answer to a whole number.",
     "rationale": "Convert liters to milliliters first. One thousand divided by ten hours is 100 mL/hr.",
     "sources": [
       {
@@ -200,7 +200,7 @@
     "tags": [
       "calculation"
     ],
-    "stem": "The order is 40 mg intravenous. The vial is 10 mg/mL. How many mL should the nurse draw? Round to the nearest whole number.",
+    "stem": "The order is 40 mg intravenous. The vial is 10 mg/mL. How many mL should the nurse draw? Round the final answer to a whole number.",
     "rationale": "Dose divided by concentration is 4 mL. Read the vial before you draw.",
     "sources": [
       {
@@ -224,7 +224,7 @@
     "tags": [
       "calculation"
     ],
-    "stem": "An order reads 750 mL over 6 hours on a pump. How many mL/hr? Round to the nearest whole number.",
+    "stem": "An order reads 750 mL over 6 hours on a pump. How many mL/hr? Round the final answer to a whole number.",
     "rationale": "Seven hundred fifty divided by six hours is 125 mL/hr.",
     "sources": [
       {
@@ -248,7 +248,7 @@
     "tags": [
       "calculation"
     ],
-    "stem": "A pediatric infusion is 120 mL over 60 minutes by gravity. The drop factor is 10 gtt/mL. How many drops per minute? Round to the nearest whole number.",
+    "stem": "A pediatric infusion is 120 mL over 60 minutes by gravity. The drop factor is 10 gtt/mL. How many drops per minute? Round the final answer to a whole number.",
     "rationale": "Hourly rate times drop factor, divided by 60, is 20 whole drops per minute.",
     "sources": [
       {
@@ -272,7 +272,7 @@
     "tags": [
       "calculation"
     ],
-    "stem": "The order is 2.5 mg. The supply is 1 mg/mL. How many mL should the nurse draw? Round to the nearest tenth.",
+    "stem": "The order is 2.5 mg. The supply is 1 mg/mL. How many mL should the nurse draw? Round the final answer to 1 decimal place.",
     "rationale": "The concentration is 1 mg in each milliliter, so 2.5 mg is 2.5 mL. The stem asked for the nearest tenth, and the result is already a tenth.",
     "sources": [
       {
@@ -296,7 +296,7 @@
     "tags": [
       "amoxicillin"
     ],
-    "stem": "A client prescribed amoxicillin asks whether to save the last pills for a future cold. What should the nurse say?",
+    "stem": "The nurse is caring for a client who prescribed amoxicillin asks whether to save the last pills for a future cold. What should the nurse say?",
     "rationale": "Finish the ordered course. Do not save, share, or double amoxicillin. A rash is reported. Nausea alone is not the same as anaphylaxis.",
     "type": "multiple-choice",
     "options": [
@@ -332,7 +332,7 @@
     "tags": [
       "ciprofloxacin"
     ],
-    "stem": "A client on ciprofloxacin calls to report new pain in the back of the ankle. What should the nurse teach?",
+    "stem": "The nurse is caring for a client who on ciprofloxacin calls to report new pain in the back of the ankle. What should the nurse teach?",
     "rationale": "New tendon pain means unload the limb and call. Do not exercise through it, and separate antacids from the dose.",
     "type": "multiple-choice",
     "options": [
@@ -368,7 +368,7 @@
     "tags": [
       "nitrofurantoin"
     ],
-    "stem": "A client is prescribed nitrofurantoin for a bladder infection and asks what to expect. Which teaching is best?",
+    "stem": "The nurse is caring for a client who is prescribed nitrofurantoin for a bladder infection and asks what to expect. Which teaching is best?",
     "rationale": "Take nitrofurantoin with food, expect darker urine, and know it depends on working kidneys. Do not use old letter categories to decide pregnancy use.",
     "type": "multiple-choice",
     "options": [
@@ -404,7 +404,7 @@
     "tags": [
       "maoi"
     ],
-    "stem": "A client starting tranylcypromine asks what to eat. Which teaching is correct?",
+    "stem": "The nurse is caring for a client who starting tranylcypromine asks what to eat. Which teaching is correct?",
     "rationale": "Tyramine foods and a sudden severe headache are the teaching. Do not overlap an SSRI. The prescriber sets any switch.",
     "type": "multiple-choice",
     "options": [
@@ -440,7 +440,7 @@
     "tags": [
       "stjohns"
     ],
-    "stem": "A client on sertraline wants to add St. John's wort for mood. What should the nurse say?",
+    "stem": "The nurse is caring for a client who on sertraline wants to add St. John's wort for mood. What should the nurse say?",
     "rationale": "St. John's wort plus an SSRI can cause serotonin toxicity and changes other drug levels. Do not combine them on your own.",
     "type": "multiple-choice",
     "options": [
@@ -476,7 +476,7 @@
     "tags": [
       "opioid"
     ],
-    "stem": "A client who received hydromorphone is hard to wake and breathing 7 times a minute. What should the nurse do first?",
+    "stem": "The nurse is caring for a client who received hydromorphone is hard to wake and breathing 7 times a minute. What should the nurse do first?",
     "rationale": "Unresponsive and breathing very slowly after an opioid is a reversal-and-airway emergency. Do not give more drug and do not leave.",
     "type": "multiple-choice",
     "options": [
@@ -512,7 +512,7 @@
     "tags": [
       "sglt2"
     ],
-    "stem": "A client on empagliflozin is vomiting and not eating. What should the nurse expect?",
+    "stem": "The nurse is caring for a client who on empagliflozin is vomiting and not eating. What should the nurse expect?",
     "rationale": "Hold SGLT2 inhibitors when the client is acutely ill or not eating, and tell the prescriber. Ketoacidosis can occur without a very high glucose.",
     "type": "multiple-choice",
     "options": [
@@ -656,7 +656,7 @@
     "tags": [
       "lamotrigine"
     ],
-    "stem": "A client who just had a lamotrigine dose increase reports a new rash. What should the nurse do?",
+    "stem": "The nurse is caring for a client who just had a lamotrigine dose increase reports a new rash. What should the nurse do?",
     "rationale": "A new rash is a hold and a same-day call. Do not give the next dose while you wait.",
     "type": "multiple-choice",
     "options": [
@@ -773,7 +773,7 @@
     "tags": [
       "olanzapine"
     ],
-    "stem": "A client starting olanzapine asks what to watch at home. Which teaching is best?",
+    "stem": "The nurse is caring for a client who starting olanzapine asks what to watch at home. Which teaching is best?",
     "rationale": "Teach weight and glucose, and report fever with stiffness. Do not stop it abruptly and do not share it.",
     "type": "multiple-choice",
     "options": [

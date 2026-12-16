@@ -10,7 +10,7 @@
       "calculation",
       "nitroglycerin"
     ],
-    "stem": "A nitroglycerin infusion is mixed as 50 mg in 250 mL. The order is 15 mcg/min. How many mL/hr should the nurse set on the pump? Round to the nearest tenth.",
+    "stem": "A nitroglycerin infusion is mixed as 50 mg in 250 mL. The order is 15 mcg/min. How many mL/hr should the nurse set on the pump? Round the final answer to 1 decimal place.",
     "rationale": "Fifty milligrams in 250 mL is 0.2 mg/mL, which is 200 mcg/mL. Fifteen micrograms per minute divided by 200 micrograms per milliliter is 0.075 mL/min, and 0.075 times 60 is 4.5 mL/hr.",
     "sources": [
       {
@@ -39,7 +39,7 @@
       "calculation",
       "dobutamine"
     ],
-    "stem": "Dobutamine is mixed as 250 mg in 250 mL. An adult who weighs 80 kg has an order for 5 mcg/kg/min. How many mL/hr should the pump deliver? Round to the nearest whole number.",
+    "stem": "Dobutamine is mixed as 250 mg in 250 mL. An adult who weighs 80 kg has an order for 5 mcg/kg/min. How many mL/hr should the pump deliver? Round the final answer to a whole number.",
     "rationale": "Two hundred fifty milligrams in 250 mL is 1000 mcg/mL. Five micrograms per kilogram per minute times 80 kg is 400 mcg/min. Four hundred divided by 1000 is 0.4 mL/min, which is 24 mL/hr.",
     "sources": [
       {
@@ -68,7 +68,7 @@
       "calculation",
       "heparin"
     ],
-    "stem": "An adult who weighs 75 kg has a heparin infusion order of 18 units/kg/hr. The bag is 25,000 units in 250 mL. How many mL/hr should the nurse program? Round to the nearest tenth.",
+    "stem": "An adult who weighs 75 kg has a heparin infusion order of 18 units/kg/hr. The bag is 25,000 units in 250 mL. How many mL/hr should the nurse program? Round the final answer to 1 decimal place.",
     "rationale": "Eighteen units per kilogram per hour times 75 kg is 1350 units/hr. The bag has 100 units in each milliliter. One thousand three hundred fifty divided by 100 is 13.5 mL/hr. The nurse still checks the protocol and the recent clotting result before changing a rate.",
     "sources": [
       {
@@ -97,7 +97,7 @@
       "calculation",
       "iv-rate"
     ],
-    "stem": "After cardiac surgery, 1000 mL of maintenance fluid is ordered to infuse over 8 hours on a pump. How many mL/hr should the nurse set? Round to the nearest whole number.",
+    "stem": "After cardiac surgery, 1000 mL of maintenance fluid is ordered to infuse over 8 hours on a pump. How many mL/hr should the nurse set? Round the final answer to a whole number.",
     "rationale": "Pump rate is volume divided by hours. One thousand milliliters over eight hours is 125 mL/hr. A drop factor is not used when a pump is running.",
     "sources": [
       {
@@ -126,7 +126,7 @@
       "calculation",
       "iv-rate"
     ],
-    "stem": "An antibiotic piggyback of 150 mL is ordered to infuse over 45 minutes on a pump. How many mL/hr should the nurse program? Round to the nearest whole number.",
+    "stem": "An antibiotic piggyback of 150 mL is ordered to infuse over 45 minutes on a pump. How many mL/hr should the nurse program? Round the final answer to a whole number.",
     "rationale": "Forty-five minutes is three quarters of an hour. One hundred fifty divided by 0.75 is 200 mL/hr. The nurse still checks the drug, the rate, and the site.",
     "sources": [
       {
@@ -155,7 +155,7 @@
       "calculation",
       "gravity"
     ],
-    "stem": "No pump is free. The order is 500 mL of fluid over 5 hours. The tubing is labeled 15 gtt/mL. How many drops per minute should the nurse set? Round to the nearest whole number.",
+    "stem": "No pump is free. The order is 500 mL of fluid over 5 hours. The tubing is labeled 15 gtt/mL. How many drops per minute should the nurse set? Round the final answer to a whole number.",
     "rationale": "Five hundred milliliters over five hours is 100 mL/hr. Drops per minute equal the hourly rate times the drop factor, divided by 60. One hundred times 15 is 1500, and 1500 divided by 60 is 25 gtt/min.",
     "sources": [
       {
@@ -183,7 +183,7 @@
     "tags": [
       "icd"
     ],
-    "stem": "A client returns from placement of a new implantable cardioverter-defibrillator. The monitor shows a paced rhythm and the insertion site is dry. What is the priority before the client leaves the procedure area?",
+    "stem": "The nurse is caring for a client who returns from placement of a new implantable cardioverter-defibrillator. The monitor shows a paced rhythm and the insertion site is dry. What is the priority before the client leaves the procedure area?",
     "rationale": "A new defibrillator has to be confirmed on, with the rate and shock settings the cardiologist ordered, before the client is left. A dry site and a stable rhythm do not prove the device will treat a dangerous rhythm.",
     "sources": [
       {
@@ -229,7 +229,7 @@
     "tags": [
       "icd"
     ],
-    "stem": "A client is going home with an implantable cardioverter-defibrillator. Which teaching should the nurse include? Select all that apply.",
+    "stem": "The nurse is caring for a client who is going home with an implantable cardioverter-defibrillator. Which teaching should the nurse include? Select all that apply.",
     "rationale": "Home teaching covers medicines, what to do if a shock is felt, and avoiding strong magnets. Driving limits follow the cardiologist and local rules, not a number the nurse invents. Magnetic scanning follows the device card.",
     "sources": [
       {
@@ -422,7 +422,7 @@
     "tags": [
       "cath"
     ],
-    "stem": "A client just returned from a cardiac catheterization through the femoral artery. Place the checks in the order the nurse uses.",
+    "stem": "The nurse is caring for a client who just returned from a cardiac catheterization through the femoral artery. Place the checks in the order the nurse uses.",
     "rationale": "After an arterial puncture, the nurse looks at the site and the limb, keeps the limb still as ordered, and calls at once for an expanding hematoma or new chest pain. Charting does not come before those checks.",
     "sources": [
       {
@@ -519,7 +519,7 @@
     "tags": [
       "cath"
     ],
-    "stem": "A client asks what a cardiac catheterization will feel like. Which description is accurate?",
+    "stem": "The nurse is caring for a client who asks what a cardiac catheterization will feel like. Which description is accurate?",
     "rationale": "Teaching covers a local anesthetic, a firm table, and tiredness afterward. The exact length of the test varies, so the nurse does not promise a number of hours.",
     "sources": [
       {
@@ -565,7 +565,7 @@
     "tags": [
       "cabg"
     ],
-    "stem": "For each early action after open-heart surgery through the breastbone, select every description that fits. More than one may apply.",
+    "stem": "For each early action after open-heart surgery through the breastbone, select every description that applies. More than one may apply.",
     "rationale": "Early after a sternotomy the client splints the incision to cough, gets pain medicine before walking, and does not park a pillow under the knees or lift heavy objects. The written lifting limit is followed because sources do not share one pound number.",
     "sources": [
       {
@@ -686,7 +686,7 @@
     "tags": [
       "stockings"
     ],
-    "stem": "A client has antiembolism stockings ordered after heart surgery. Which action is correct?",
+    "stem": "The nurse is caring for a client who has antiembolism stockings ordered after heart surgery. Which action is correct?",
     "rationale": "Stockings go on before the client gets up, lie smooth, and have seams straight. Bunching creates a tourniquet. They do not replace walking.",
     "sources": [
       {
@@ -732,7 +732,7 @@
     "tags": [
       "ecg"
     ],
-    "stem": "The drawing is a study sketch, not a real tracing. The client has a fever and says the heart feels fast. The blood pressure is unchanged. Which reading fits the sketch?",
+    "stem": "The drawing is a study sketch, not a real tracing. The client has a fever and says the heart feels fast. The blood pressure is unchanged. Which reading is correct for the sketch?",
     "rationale": "A regular fast sinus rhythm with a wave before each narrow complex, in a client with a fever, is sinus tachycardia. The cause is treated. The sketch is not shocked.",
     "sources": [
       {
@@ -783,7 +783,7 @@
       "ecg",
       "afib"
     ],
-    "stem": "The drawing is a study sketch, not a real tracing. The client is dizzy and the blood pressure is 86/50. Which action fits this rhythm and this client?",
+    "stem": "The drawing is a study sketch, not a real tracing. The client is dizzy and the blood pressure is 86/50. Which action should the nurse take for this rhythm and this client?",
     "rationale": "An irregular rhythm without organized P waves, plus dizziness and a low pressure, is unstable atrial fibrillation until proven otherwise. The nurse stays, supports pressure as ordered, and calls. A comfortable client with a stable pressure is a different plan.",
     "sources": [
       {
@@ -892,7 +892,7 @@
     "tags": [
       "angina"
     ],
-    "stem": "A client with known angina has chest pressure while walking back from the bathroom. The oxygen saturation is 97% on room air. What should the nurse do first?",
+    "stem": "The nurse is caring for a client with known angina has chest pressure while walking back from the bathroom. The oxygen saturation is 97% on room air. What should the nurse do first?",
     "rationale": "The client stops, sits, and uses nitroglycerin if it is ordered and available. Oxygen is not started for a normal saturation. If the pain continues or the client becomes unstable, help is called.",
     "sources": [
       {
@@ -939,7 +939,7 @@
       "mi",
       "angina"
     ],
-    "stem": "Which chest-pain pattern fits a myocardial infarction more than typical angina?",
+    "stem": "Which chest-pain pattern indicates a myocardial infarction more than typical angina?",
     "rationale": "Typical angina eases with rest and nitroglycerin. Pain that continues anyway is treated as possible infarction until it is ruled out. The nurse does not send that client back to the hallway.",
     "sources": [
       {
@@ -985,7 +985,7 @@
     "tags": [
       "angina"
     ],
-    "stem": "For each angina pattern, choose the description that fits.",
+    "stem": "For each angina pattern, choose the description that applies.",
     "rationale": "Stable angina has a familiar exertional trigger and eases with rest or nitroglycerin. Unstable angina is new, worse, or present at rest. Variant angina is often from spasm and is treated with calcium-channel blockers rather than as simple exertional pain.",
     "sources": [
       {
@@ -1045,7 +1045,7 @@
       "pad",
       "venous"
     ],
-    "stem": "For each leg problem, select every action that fits. More than one may apply.",
+    "stem": "For each leg problem, select every action that applies. More than one may apply.",
     "rationale": "Arterial disease wants the limb down enough for blood to reach it, daily walking as ordered, and no heating pad. Venous disease wants the legs raised and skin protection. The two plans are not swapped.",
     "sources": [
       {
@@ -1107,7 +1107,7 @@
     "tags": [
       "dvt"
     ],
-    "stem": "A client with a new calf deep-vein thrombosis has just started anticoagulation. Which plan fits current practice? Select all that apply.",
+    "stem": "The nurse is caring for a client with a new calf deep-vein thrombosis has just started anticoagulation. Which plan should the nurse anticipate? Select all that apply.",
     "rationale": "The leg is raised rather than left hanging, warmth is preferred to ice, and walking often starts once anticoagulation has begun if the order allows it. Prolonged bed rest is not automatic. Warfarin teaching is a steady vitamin K intake, not a ban on every green vegetable. Sudden chest pain or shortness of breath is treated as possible pulmonary embolism.",
     "sources": [
       {
@@ -1163,7 +1163,7 @@
     "tags": [
       "heart-failure"
     ],
-    "stem": "A client with heart failure calls with a change. For each change, select every response that fits.",
+    "stem": "The nurse is caring for a client with heart failure calls with a change. For each change, select every response that applies.",
     "rationale": "Infection, a new rhythm, anemia, and a salty binge can tip heart failure. A sudden weight gain with breathlessness is reported, and the prescribed diuretic is not stopped. A tolerated short walk is not itself a reason to add salt or extra fluid.",
     "sources": [
       {
@@ -1225,7 +1225,7 @@
     "tags": [
       "pulmonary-edema"
     ],
-    "stem": "A client with heart failure is suddenly gasping, coughing up pink froth, and frightened. The oxygen saturation is 86% on room air. Complete the bowtie.",
+    "stem": "The nurse is caring for a client with heart failure who is suddenly gasping, coughing up pink froth, and frightened. Which actions, condition, and parameters should the nurse choose?",
     "rationale": "Pink froth, hypoxia, and panic are acute pulmonary edema. The client sits up, receives oxygen, and the provider is called. A fluid bolus and a flat position make the backup worse. Anxiety is real and is not dismissed, but the airway and breathing come first.",
     "sources": [
       {
@@ -1313,6 +1313,19 @@
         "p1",
         "p2"
       ]
+    },
+    "exhibit": {
+      "title": "Current vital signs",
+      "columns": [
+        "Measure",
+        "Result"
+      ],
+      "rows": [
+        [
+          "Oxygen saturation",
+          "86 percent on room air"
+        ]
+      ]
     }
   },
   {
@@ -1371,7 +1384,7 @@
     "tags": [
       "tamponade"
     ],
-    "stem": "A client with tamponade just had fluid removed from the pericardial sac. Which finding shows the procedure helped?",
+    "stem": "The nurse is caring for a client with tamponade just had fluid removed from the pericardial sac. Which finding shows the procedure helped?",
     "rationale": "Removing the fluid lets the heart fill again, so blood pressure rises and the signs of tamponade ease. A lower pressure and more distant heart sounds would mean the problem remains.",
     "sources": [
       {
@@ -1418,7 +1431,7 @@
       "metformin",
       "contrast"
     ],
-    "stem": "A client who takes metformin is scheduled for a contrast procedure. Which plan is sound?",
+    "stem": "The nurse is caring for a client who takes metformin is scheduled for a contrast procedure. Which plan is sound?",
     "rationale": "Whether to hold metformin depends on kidney function and the prescriber's plan for that procedure. A single rule of holding it a day before and two days after for every person is not used.",
     "sources": [
       {
@@ -1464,7 +1477,7 @@
     "tags": [
       "raynaud"
     ],
-    "stem": "A client with Raynaud phenomenon is learning finger protection. For each instruction, select every judgment that fits.",
+    "stem": "The nurse is caring for a client with Raynaud phenomenon is learning finger protection. For each instruction, select every judgment that applies.",
     "rationale": "Cold and nicotine trigger the spasm. Gloves and stopping smoking are taught. A high heating pad on numb fingers can burn. A sore or a color change that does not recover is reported. The attack starts pale or blue, not warm and red.",
     "sources": [
       {
@@ -1531,7 +1544,7 @@
       "mi",
       "vagal"
     ],
-    "stem": "A client strains hard on the bedpan two days after a myocardial infarction, then feels lightheaded and the heart rate slows. What happened?",
+    "stem": "The nurse is caring for a client who strains hard on the bedpan two days after a myocardial infarction, then feels lightheaded and the heart rate slows. What happened?",
     "rationale": "Bearing down stimulates the vagus nerve and can slow the heart. After an infarction the nurse helps the client avoid hard straining, with the bowel plan and positioning already ordered. The slow rate is assessed, not ignored.",
     "sources": [
       {
@@ -1577,7 +1590,7 @@
     "tags": [
       "cardioversion"
     ],
-    "stem": "A client is being prepared for a synchronized cardioversion of a fast rhythm, and is still awake with a pulse. Which preparation is correct?",
+    "stem": "The nurse is caring for a client who is being prepared for a synchronized cardioversion of a fast rhythm, and is still awake with a pulse. Which preparation is correct?",
     "rationale": "Synchronized mode must be on so the shock avoids the vulnerable part of the cycle. Oxygen is moved away from the pads at the moment of the shock because of fire risk. The starting energy depends on the device and the rhythm, so no single joule number is taught. Holding digoxin for a fixed number of hours is not a universal rule.",
     "sources": [
       {
@@ -1674,7 +1687,7 @@
     "tags": [
       "valve"
     ],
-    "stem": "For each valve problem, choose the description that fits.",
+    "stem": "For each valve problem, choose the description that applies.",
     "rationale": "Mitral stenosis is a tight valve between the left atrium and the left ventricle. Aortic regurgitation lets blood leak back into the left ventricle after it has been ejected. Neither description is a hole between the ventricles.",
     "sources": [
       {

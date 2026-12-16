@@ -6,8 +6,11 @@
     "subcategory": "pharmacology",
     "difficulty": 2,
     "specialty": "fundamentals",
-    "tags": ["calculation", "iv-rate"],
-    "stem": "An adult has an order for 500 mL of intravenous fluid to infuse over 4 hours on a pump. How many mL/hr should the nurse program? Round to the nearest whole number.",
+    "tags": [
+      "calculation",
+      "iv-rate"
+    ],
+    "stem": "An adult has an order for 500 mL of intravenous fluid to infuse over 4 hours on a pump. How many mL/hr should the nurse program? Round the final answer to a whole number.",
     "unit": "mL/hr",
     "answer": 125,
     "tolerance": 0,
@@ -28,8 +31,11 @@
     "subcategory": "pharmacology",
     "difficulty": 3,
     "specialty": "peds",
-    "tags": ["calculation", "weight-based"],
-    "stem": "A child who weighs 12 kg has an order for cefazolin 15 mg/kg intravenous once. The vial on hand is 100 mg/mL. How many mL should the nurse draw? Round to the nearest tenth.",
+    "tags": [
+      "calculation",
+      "weight-based"
+    ],
+    "stem": "A child who weighs 12 kg has an order for cefazolin 15 mg/kg intravenous once. The vial on hand is 100 mg/mL. How many mL should the nurse draw? Round the final answer to 1 decimal place.",
     "unit": "mL",
     "answer": 1.8,
     "tolerance": 0,
@@ -50,8 +56,11 @@
     "subcategory": "pharmacology",
     "difficulty": 4,
     "specialty": "fundamentals",
-    "tags": ["calculation", "gravity"],
-    "stem": "A pump is not available. The order is 1000 mL of fluid over 8 hours. The tubing drop factor is 10 gtt/mL. How many drops per minute should the nurse set? Round to the nearest whole number.",
+    "tags": [
+      "calculation",
+      "gravity"
+    ],
+    "stem": "A pump is not available. The order is 1000 mL of fluid over 8 hours. The tubing drop factor is 10 gtt/mL. How many drops per minute should the nurse set? Round the final answer to a whole number.",
     "unit": "gtt/min",
     "answer": 21,
     "tolerance": 0,
@@ -73,8 +82,13 @@
     "subcategory": "reduction-of-risk",
     "difficulty": 2,
     "specialty": "med-surg",
-    "tags": ["ecg", "sinus"],
-    "rhythm": { "pattern": "normal-sinus" },
+    "tags": [
+      "ecg",
+      "sinus"
+    ],
+    "rhythm": {
+      "pattern": "normal-sinus"
+    },
     "stem": "The drawing shows a client's cardiac monitor. The client is awake and talking, and the blood pressure is unchanged. Which rhythm does the drawing illustrate?",
     "options": [
       {
@@ -109,9 +123,15 @@
     "subcategory": "reduction-of-risk",
     "difficulty": 3,
     "specialty": "med-surg",
-    "tags": ["ecg", "atrial-fibrillation"],
-    "rhythm": { "pattern": "atrial-fibrillation", "rate": 118 },
-    "stem": "A client with new palpitations has this monitor drawing. The pulse is irregular when you count it. Which interpretation fits the drawing?",
+    "tags": [
+      "ecg",
+      "atrial-fibrillation"
+    ],
+    "rhythm": {
+      "pattern": "atrial-fibrillation",
+      "rate": 118
+    },
+    "stem": "The nurse is caring for a client with new palpitations has this monitor drawing. The pulse is irregular when you count it. Which interpretation of the drawing is correct?",
     "options": [
       {
         "id": "a",
@@ -145,9 +165,14 @@
     "subcategory": "physiological-adaptation",
     "difficulty": 4,
     "specialty": "critical-care",
-    "tags": ["ecg", "ventricular-fibrillation"],
-    "rhythm": { "pattern": "ventricular-fibrillation" },
-    "stem": "A client who was talking a moment ago is now unresponsive and has no pulse. The monitor shows this drawing. What should the nurse do first?",
+    "tags": [
+      "ecg",
+      "ventricular-fibrillation"
+    ],
+    "rhythm": {
+      "pattern": "ventricular-fibrillation"
+    },
+    "stem": "The nurse is caring for a client who was talking a moment ago is now unresponsive and has no pulse. The monitor shows this drawing. What should the nurse do first?",
     "options": [
       {
         "id": "a",
@@ -181,8 +206,14 @@
     "subcategory": "reduction-of-risk",
     "difficulty": 3,
     "specialty": "med-surg",
-    "tags": ["ecg", "heart-block"],
-    "rhythm": { "pattern": "first-degree-av-block", "rate": 66 },
+    "tags": [
+      "ecg",
+      "heart-block"
+    ],
+    "rhythm": {
+      "pattern": "first-degree-av-block",
+      "rate": 66
+    },
     "stem": "The drawing shows a regular rhythm. A P wave comes before every QRS, but the gap between the P wave and the QRS is long. The client feels well and the blood pressure is at the client's usual number. Which statement is correct?",
     "options": [
       {
@@ -217,8 +248,13 @@
     "subcategory": "reduction-of-risk",
     "difficulty": 4,
     "specialty": "med-surg",
-    "tags": ["ecg", "pvc"],
-    "rhythm": { "pattern": "pvcs" },
+    "tags": [
+      "ecg",
+      "pvc"
+    ],
+    "rhythm": {
+      "pattern": "pvcs"
+    },
     "stem": "The drawing shows a mostly regular narrow rhythm with two early, wide, bizarre beats and a pause after each of those beats. Which descriptions fit this drawing? Select all that apply.",
     "options": [
       {
@@ -247,7 +283,11 @@
         "rationale": "A sketch is not a diagnosis. Symptoms, the pulse, and the ordered plan decide the next action."
       }
     ],
-    "correct": ["a", "b", "e"],
+    "correct": [
+      "a",
+      "b",
+      "e"
+    ],
     "rationale": "Premature ventricular complexes are early wide beats in an otherwise sinus rhythm, often followed by a pause. The nurse assesses the client. Frequent new PVCs, especially with chest pain or a low potassium, are reported. Flutter waves and a flat line are different drawings. This strip is an illustration, not a caliper measurement."
   },
   {
@@ -258,9 +298,15 @@
     "subcategory": "physiological-adaptation",
     "difficulty": 5,
     "specialty": "critical-care",
-    "tags": ["ecg", "ventricular-tachycardia"],
-    "rhythm": { "pattern": "ventricular-tachycardia", "rate": 170 },
-    "stem": "A client becomes pale and dizzy. The pulse is weak and fast, and the blood pressure is 78/46. The monitor matches this drawing: a regular run of wide complexes and no P waves. Which action fits?",
+    "tags": [
+      "ecg",
+      "ventricular-tachycardia"
+    ],
+    "rhythm": {
+      "pattern": "ventricular-tachycardia",
+      "rate": 170
+    },
+    "stem": "The nurse is caring for a client who becomes pale and dizzy. The pulse is weak and fast, and the blood pressure is 78/46. The monitor matches this drawing: a regular run of wide complexes and no P waves. Which action should the nurse take?",
     "options": [
       {
         "id": "a",
