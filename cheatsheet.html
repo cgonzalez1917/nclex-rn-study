@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cheat sheet · Harborlight</title>
+  <meta name="description" content="A searchable sheet of the lab ranges, drug facts, and priority rules Harborlight already teaches.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="cheatsheet">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><path fill="currentColor" d="M15 3h2v4h-2zM8 8h16l-2 6H10L8 8zm2 8h12v2H10zm1 4h10l2 9H9l2-9z"/></svg>
+        <span>Harborlight</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav id="site-nav" class="site-nav" aria-label="Primary">
+        <a href="practice.html" data-nav="practice">Practice</a>
+        <a href="exam.html" data-nav="exam">Mock exam</a>
+        <a href="dashboard.html" data-nav="dashboard">Progress</a>
+        <a href="readiness.html" data-nav="readiness">Readiness</a>
+        <a href="review.html" data-nav="review">Missed</a>
+        <a href="flashcards.html" data-nav="flashcards">Flashcards</a>
+        <a href="notes.html" data-nav="notes">Study notes</a>
+        <a href="cheatsheet.html" data-nav="cheatsheet">Cheat sheet</a>
+        <a href="strategy.html" data-nav="strategy">Strategy</a>
+        <a href="plan.html" data-nav="plan">Study plan</a>
+        <a href="sources.html" data-nav="sources">Sources</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="wrap cheat-page">
+    <h1>Cheat sheet</h1>
+    <p id="cheat-intro" class="lede"></p>
+    <p class="cheat-sources"><a href="sources.html">Sources for these facts</a></p>
+    <div class="cheat-tools">
+      <label class="field cheat-search" for="cheat-query">Search
+        <input id="cheat-query" type="search" autocomplete="off" placeholder="Try potassium, mask, or Parkland">
+      </label>
+      <button type="button" class="btn" id="cheat-print">Print</button>
+    </div>
+    <p id="cheat-count" class="kicker" aria-live="polite"></p>
+    <nav id="cheat-jumps" class="cheat-jumps" aria-label="Topics"></nav>
+    <div id="cheat-sections"></div>
+    <p id="cheat-empty" class="banner" hidden>No lines match that search.</p>
+  </main>
+  <footer class="site-footer"><div class="wrap"><p>Harborlight is a study aid, not medical advice. It is not affiliated with or endorsed by NCSBN. <a href="sources.html">Sources</a></p></div></footer>
+  <script src="js/nav.js"></script>
+  <script src="js/cheatsheet.js"></script>
+  <script src="js/suggest.js"></script>
+</body>
+</html>

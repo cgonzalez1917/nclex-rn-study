@@ -601,6 +601,36 @@ const caseTypes = tally(caseItems, "type");
 const caseSpec = tally(cases, "specialty");
 const decks = tally(cards, "deck");
 
+const cheatFiles = manifest.cheatsheet || ["data/cheatsheet.json"];
+for (const relative of cheatFiles) {
+  const sheet = await readJson(relative);
+  if (!sheet) continue;
+  walk(sheet, relative);
+  if (!Array.isArray(sheet.sections) || sheet.sections.length < 1) {
+    fail(relative + " needs sections");
+    continue;
+  }
+  const sectionIds = new Set();
+  sheet.sections.forEach(function (section, index) {
+    const where = relative + " section " + index;
+    if (!section || !section.id || !section.title) fail(where + " needs an id and title");
+    if (section && sectionIds.has(section.id)) fail(where + " repeats id " + section.id);
+    if (section) sectionIds.add(section.id);
+    if (!section || !Array.isArray(section.entries) || section.entries.length < 1) {
+      fail(where + " needs entries");
+      return;
+    }
+    section.entries.forEach(function (entry, entryIndex) {
+      const entryWhere = where + " entry " + entryIndex;
+      ["topic", "label", "value"].forEach(function (key) {
+        if (!entry || typeof entry[key] !== "string" || entry[key].trim().length < 1) {
+          fail(entryWhere + " needs " + key);
+        }
+      });
+    });
+  });
+}
+
 if (errors.length) {
   console.error("Validation failed with " + errors.length + " error(s):");
   errors.forEach(function (error) { console.error("- " + error); });

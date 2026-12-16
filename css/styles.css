@@ -543,6 +543,79 @@ th { background: #f7f3eb; }
   .suggest-row .btn { width: 100%; }
 }
 
+.cheat-tools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: end;
+  margin: 1rem 0 0.4rem;
+}
+.cheat-search { flex: 1 1 16rem; margin: 0; }
+.cheat-search input { width: 100%; }
+.cheat-sources { margin-top: 0; }
+.cheat-jumps {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 0.8rem 0 1.2rem;
+}
+.cheat-jumps a {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  color: var(--accent-dark);
+  padding: 0.25rem 0.7rem;
+  text-decoration: none;
+  font-size: 0.92rem;
+}
+.cheat-jumps a:hover { background: var(--soft); }
+.cheat-section {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  box-shadow: var(--shadow);
+  margin: 0 0 1rem;
+  padding: 0.2rem 1.1rem 0.8rem;
+}
+.cheat-section h2 { margin-bottom: 0.4rem; }
+.cheat-list { margin: 0; }
+.cheat-entry {
+  display: grid;
+  grid-template-columns: minmax(9rem, 16rem) 1fr;
+  gap: 0.35rem 1rem;
+  border-top: 1px solid var(--line);
+  padding: 0.55rem 0;
+}
+.cheat-entry dt { font-weight: 650; }
+.cheat-entry dd { margin: 0; }
+.cheat-entry.is-hidden,
+.cheat-section.is-hidden,
+.cheat-jumps a.is-hidden { display: none; }
+
+@media (max-width: 700px) {
+  .cheat-entry { grid-template-columns: 1fr; gap: 0.1rem; }
+}
+
+@media print {
+  .site-header, .site-footer, .cheat-tools, .cheat-jumps, .skip, .nav-toggle, #suggest-root, .suggest { display: none !important; }
+  body { background: #fff; color: #000; font-size: 11pt; }
+  .wrap { width: auto; }
+  .cheat-section {
+    break-before: page;
+    box-shadow: none;
+    border: 0;
+    border-radius: 0;
+    padding: 0;
+    margin: 0;
+  }
+  .cheat-section:first-of-type { break-before: auto; }
+  .cheat-entry.is-hidden,
+  .cheat-section.is-hidden { display: grid !important; }
+  .cheat-section.is-hidden { display: block !important; }
+  .cheat-entry { break-inside: avoid; }
+  a { color: #000; text-decoration: none; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
 }
