@@ -731,10 +731,11 @@
 
   function mountHighlightText(box, item, draft, onDraft) {
     const chosen = new Set((draft && draft.ids) || []);
+    box.appendChild(h("p", { class: "hint", text: "Dashed phrases can be selected. Plain text cannot." }));
     const para = h("div", { class: "highlight-pass" });
     item.segments.forEach(function (segment) {
       if (!segment.selectable) {
-        para.appendChild(h("span", { text: segment.text }));
+        para.appendChild(h("span", { class: "hl-plain", text: segment.text }));
         return;
       }
       const button = h("button", {
@@ -758,6 +759,7 @@
 
   function mountHighlightTable(box, item, draft, onDraft) {
     const chosen = new Set((draft && draft.ids) || []);
+    box.appendChild(h("p", { class: "hint", text: "Dashed cells can be selected. Plain cells cannot." }));
     const table = h("table", { class: "hl-table" });
     const head = h("thead");
     head.appendChild(h("tr", {}, item.columns.map(function (column) {

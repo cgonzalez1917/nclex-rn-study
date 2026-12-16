@@ -5,7 +5,7 @@
   "tabs": [
     {
       "id": "history",
-      "title": "History",
+      "title": "History and Physical",
       "body": "Harold Brooks, 78, was admitted yesterday for pneumonia. He has no known heart failure. He is allergic to strawberries, not to antibiotics. This morning the nurse finds him newly confused."
     },
     {
@@ -45,7 +45,7 @@
       "rows": [
         [
           "WBC",
-          "18,400/mm3"
+          "18,400/mm3 (adult reference 5,000 to 10,000 per mm3)"
         ],
         [
           "Lactate",
@@ -53,7 +53,7 @@
         ],
         [
           "Creatinine",
-          "1.6 mg/dL, was 0.9 yesterday"
+          "1.6 mg/dL, was 0.9 yesterday (adult reference about 0.6 to 1.2 mg/dL)"
         ]
       ]
     }
@@ -66,7 +66,7 @@
       "subcategory": "physiological-adaptation",
       "difficulty": 3,
       "step": "recognize-cues",
-      "stem": "Which findings are cues that Harold is getting worse? Select all that apply.",
+      "stem": "The nurse is reviewing the client record. Which findings are cues that Harold is getting worse? Select all that apply.",
       "options": [
         {
           "id": "a",
@@ -109,7 +109,7 @@
       "subcategory": "physiological-adaptation",
       "difficulty": 3,
       "step": "analyze-cues",
-      "stem": "Which explanation best links these findings?",
+      "stem": "The nurse is reviewing the client record. Which explanation best links these findings?",
       "options": [
         {
           "id": "a",
@@ -214,7 +214,7 @@
       "subcategory": "reduction-of-risk",
       "difficulty": 4,
       "step": "generate-solutions",
-      "stem": "Which actions belong in the immediate plan? Select all that apply.",
+      "stem": "The nurse is reviewing the client record. Which actions belong in the immediate plan? Select all that apply.",
       "options": [
         {
           "id": "a",
@@ -343,7 +343,7 @@
           }
         ]
       },
-      "stem": "For each finding, choose whether it shows improvement.",
+      "stem": "The nurse is reviewing the client record. For each finding, choose whether it shows improvement.",
       "columns": [
         {
           "id": "better",

@@ -7,19 +7,43 @@
     "difficulty": 5,
     "specialty": "med-surg",
     "step": "take-action",
-    "tags": ["suicide"],
+    "tags": [
+      "suicide"
+    ],
     "stem": "The nurse is caring for a client on a medical unit who says, 'I have a plan to take these pills tonight. They are in my bag.' Which action should the nurse take first?",
     "rationale": "A stated plan and the pills in the bag are an emergency. The nurse stays, moves the pills out of reach, and gets help. A promise not to act, without removing the means and without staying, is not enough. The conversation is not postponed until tomorrow.",
     "sources": [
-      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
-      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      },
+      {
+        "label": "NCSBN public examination outline (2026)",
+        "url": "https://www.nclex.com/test-plans"
+      }
     ],
     "correct": "stay",
     "options": [
-      {"id": "stay", "text": "Stay with the client, secure the pills, and notify the provider now.", "rationale": "Presence, removal of the means, and immediate help are the first actions."},
-      {"id": "promise", "text": "Ask the client to promise not to take the pills, then leave to finish the medication round.", "rationale": "A promise does not replace staying and securing the pills."},
-      {"id": "later", "text": "Write a note to ask about mood at tomorrow's routine visit.", "rationale": "Tomorrow is too late when the plan is for tonight and the pills are here."},
-      {"id": "joke", "text": "Tell the client the plan is only a joke and change the subject.", "rationale": "Dismissing a plan leaves the means in the room."}
+      {
+        "id": "stay",
+        "text": "Stay with the client, secure the pills, and notify the provider now.",
+        "rationale": "Presence, removal of the means, and immediate help are the first actions."
+      },
+      {
+        "id": "promise",
+        "text": "Ask the client to promise not to take the pills, then leave to finish the medication round.",
+        "rationale": "A promise does not replace staying and securing the pills."
+      },
+      {
+        "id": "later",
+        "text": "Write a note to ask about mood at tomorrow's routine visit.",
+        "rationale": "Tomorrow is too late when the plan is for tonight and the pills are here."
+      },
+      {
+        "id": "joke",
+        "text": "Tell the client the plan is only a joke and change the subject.",
+        "rationale": "Dismissing a plan leaves the means in the room."
+      }
     ]
   },
   {
@@ -30,32 +54,109 @@
     "difficulty": 5,
     "specialty": "psych",
     "step": "take-action",
-    "tags": ["hallucination", "safety"],
+    "tags": [
+      "hallucination",
+      "safety"
+    ],
     "stem": "The nurse is caring for a client who says a voice is ordering them to hurt the roommate, and the roommate is in the room. Which actions, condition, and parameters should the nurse choose?",
     "rationale": "A command to harm a named person who is present is a safety emergency. The nurse stays, separates the two clients, and notifies the provider. Exploring the voice's history and leaving the room come after both people are safe.",
     "sources": [
-      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
-      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      },
+      {
+        "label": "NCSBN public examination outline (2026)",
+        "url": "https://www.nclex.com/test-plans"
+      }
     ],
     "actions": [
-      {"id": "separate", "text": "Stay with the client and move the roommate to a safe distance.", "rationale": "Both people are protected while the command is active."},
-      {"id": "notify", "text": "Notify the provider and keep both clients accounted for.", "rationale": "The provider needs to know, and neither client is left unaccounted for."},
-      {"id": "history", "text": "Spend the next hour asking what the voice was like in childhood.", "rationale": "A history interview is not the first step while a roommate is in reach."},
-      {"id": "joke", "text": "Tell the roommate the client is joking and leave the room.", "rationale": "Calling it a joke and leaving both people together is unsafe."},
-      {"id": "meds", "text": "Leave to pass medications for the rest of the unit.", "rationale": "The medication round can wait. This command cannot."}
+      {
+        "id": "separate",
+        "text": "Stay with the client and move the roommate to a safe distance.",
+        "rationale": "Both people are protected while the command is active."
+      },
+      {
+        "id": "notify",
+        "text": "Notify the provider and keep both clients accounted for.",
+        "rationale": "The provider needs to know, and neither client is left unaccounted for."
+      },
+      {
+        "id": "history",
+        "text": "Spend the next hour asking what the voice was like in childhood.",
+        "rationale": "A history interview is not the first step while a roommate is in reach."
+      },
+      {
+        "id": "joke",
+        "text": "Tell the roommate the client is joking and leave the room.",
+        "rationale": "Calling it a joke and leaving both people together is unsafe."
+      },
+      {
+        "id": "meds",
+        "text": "Leave to pass medications for the rest of the unit.",
+        "rationale": "The medication round can wait. This command cannot."
+      }
     ],
     "conditions": [
-      {"id": "harm", "text": "Risk of harm from a command hallucination", "rationale": "The voice is ordering harm to a person who is here."},
-      {"id": "snack", "text": "A request for a snack", "rationale": "A snack request does not include an order to hurt someone."},
-      {"id": "lonely", "text": "Ordinary loneliness", "rationale": "Loneliness does not explain a command to harm the roommate."}
+      {
+        "id": "harm",
+        "text": "Risk of harm from a command hallucination",
+        "rationale": "The voice is ordering harm to a person who is here."
+      },
+      {
+        "id": "snack",
+        "text": "A request for a snack",
+        "rationale": "A snack request does not include an order to hurt someone."
+      },
+      {
+        "id": "lonely",
+        "text": "Ordinary loneliness",
+        "rationale": "Loneliness does not explain a command to harm the roommate."
+      },
+      {
+        "id": "cnear",
+        "text": "A bad dream the client knows is not real",
+        "rationale": "A dream the client can dismiss is not a command to harm someone who is nearby."
+      }
     ],
     "parameters": [
-      {"id": "command", "text": "Whether the client still reports the command to harm someone", "rationale": "The command itself is rechecked."},
-      {"id": "room", "text": "Where the roommate is and whether that person is safe", "rationale": "The other client's safety is part of the same emergency."},
-      {"id": "tv", "text": "Which channel is on the television", "rationale": "The television channel is not the safety parameter."},
-      {"id": "menu", "text": "Tomorrow's menu", "rationale": "The menu does not show that the risk has eased."}
+      {
+        "id": "command",
+        "text": "Whether the client still reports the command to harm someone",
+        "rationale": "The command itself is rechecked."
+      },
+      {
+        "id": "room",
+        "text": "Where the roommate is and whether that person is safe",
+        "rationale": "The other client's safety is part of the same emergency."
+      },
+      {
+        "id": "tv",
+        "text": "The time of tomorrow's routine laboratory draw",
+        "rationale": "That detail does not show whether this problem is resolving."
+      },
+      {
+        "id": "menu",
+        "text": "Whether yesterday's mail was delivered",
+        "rationale": "That detail does not show whether this problem is resolving."
+      },
+      {
+        "id": "proutine",
+        "text": "The date of the next routine clinic visit",
+        "rationale": "A later routine visit does not show whether the problem in front of the nurse is resolving."
+      }
     ],
-    "correct": {"actions": ["separate", "notify"], "condition": "harm", "parameters": ["command", "room"]}
+    "correct": {
+      "actions": [
+        "separate",
+        "notify"
+      ],
+      "condition": "harm",
+      "parameters": [
+        "command",
+        "room"
+      ]
+    }
   },
   {
     "id": "b7-psi-03",
@@ -65,20 +166,51 @@
     "subcategory": "psychosocial",
     "difficulty": 3,
     "specialty": "psych",
-    "tags": ["therapeutic"],
+    "tags": [
+      "therapeutic"
+    ],
     "stem": "The nurse is caring for a client who says, 'I failed everyone in my family.' Which two responses should the nurse use?",
     "rationale": "Naming the feeling and inviting the client to say more are therapeutic. Asking why, and telling the client to cheer up because others have it worse, shut the feeling down.",
     "sources": [
-      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
-      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      },
+      {
+        "label": "NCSBN public examination outline (2026)",
+        "url": "https://www.nclex.com/test-plans"
+      }
     ],
-    "correct": ["name", "more"],
+    "correct": [
+      "name",
+      "more"
+    ],
     "options": [
-      {"id": "name", "text": "You sound as if you are carrying a lot of guilt.", "rationale": "Naming the feeling shows the nurse heard it without arguing."},
-      {"id": "more", "text": "Tell me what has been happening.", "rationale": "An open invitation lets the client continue."},
-      {"id": "why", "text": "Why would you say something so negative?", "rationale": "A why question puts the client on the defensive."},
-      {"id": "worse", "text": "Other people have it worse, so cheer up.", "rationale": "Comparing suffering dismisses the client's words."},
-      {"id": "false", "text": "That is not true, so stop thinking it.", "rationale": "A flat denial does not explore the feeling."}
+      {
+        "id": "name",
+        "text": "You sound as if you are carrying a lot of guilt.",
+        "rationale": "Naming the feeling shows the nurse heard it without arguing."
+      },
+      {
+        "id": "more",
+        "text": "Tell me what has been happening.",
+        "rationale": "An open invitation lets the client continue."
+      },
+      {
+        "id": "why",
+        "text": "Why would you say something so negative?",
+        "rationale": "A why question puts the client on the defensive."
+      },
+      {
+        "id": "worse",
+        "text": "Other people have it worse, so cheer up.",
+        "rationale": "Comparing suffering dismisses the client's words."
+      },
+      {
+        "id": "false",
+        "text": "That is not true, so stop thinking it.",
+        "rationale": "A flat denial does not explore the feeling."
+      }
     ]
   },
   {
@@ -88,19 +220,43 @@
     "subcategory": "psychosocial",
     "difficulty": 3,
     "specialty": "psych",
-    "tags": ["grief"],
+    "tags": [
+      "grief"
+    ],
     "stem": "The nurse is caring for a client whose partner died eight months ago. The client still talks about the partner most days and is working and sleeping. A colleague says, 'Tell them grief should be finished by now.' Which response should the nurse make?",
     "rationale": "Grief does not have a required end date. Talking about the person while still working and sleeping is not, by itself, a reason to order the client to stop. The nurse does not set a six-month or eight-month deadline.",
     "sources": [
-      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
-      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      },
+      {
+        "label": "NCSBN public examination outline (2026)",
+        "url": "https://www.nclex.com/test-plans"
+      }
     ],
     "correct": "noend",
     "options": [
-      {"id": "noend", "text": "There is no required end date. Do not tell the client that eight months means grief should be over.", "rationale": "A calendar rule is not how grief is judged. Function here is intact."},
-      {"id": "done", "text": "Eight months is the official end of grief, so insist they stop mentioning the partner.", "rationale": "There is no such official end date."},
-      {"id": "photos", "text": "Remove every photo so the client will forget faster.", "rationale": "Taking memories away is not a treatment for grief."},
-      {"id": "party", "text": "Plan a party and ban any mention of the partner.", "rationale": "Forced cheer and a ban on the person's name do not help."}
+      {
+        "id": "noend",
+        "text": "There is no required end date. Do not tell the client that eight months means grief should be over.",
+        "rationale": "A calendar rule is not how grief is judged. Function here is intact."
+      },
+      {
+        "id": "done",
+        "text": "Eight months is the official end of grief, so insist they stop mentioning the partner.",
+        "rationale": "There is no such official end date."
+      },
+      {
+        "id": "photos",
+        "text": "Remove every photo so the client will forget faster.",
+        "rationale": "Taking memories away is not a treatment for grief."
+      },
+      {
+        "id": "party",
+        "text": "Plan a party and ban any mention of the partner.",
+        "rationale": "Forced cheer and a ban on the person's name do not help."
+      }
     ]
   },
   {
@@ -111,12 +267,20 @@
     "difficulty": 4,
     "specialty": "psych",
     "step": "generate-solutions",
-    "tags": ["restraint"],
+    "tags": [
+      "restraint"
+    ],
     "stem": "The nurse is caring for a client who was shouting and stopped when offered a walk and a snack. The client is not threatening anyone. A coworker wants wrist restraints so the unit is quieter. Which decision and reason should the nurse choose?",
     "rationale": "Restraints are for imminent harm when less restrictive steps fail. Noise that stops with a walk and a snack is not that situation. Staff convenience is not an indication.",
     "sources": [
-      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
-      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      },
+      {
+        "label": "NCSBN public examination outline (2026)",
+        "url": "https://www.nclex.com/test-plans"
+      }
     ],
     "pairs": [
       {
@@ -126,18 +290,45 @@
         "reasonId": "why",
         "bridge": "because",
         "actions": [
-          {"id": "no", "text": "not apply restraints", "rationale": "The client is redirectable and is not harming anyone."},
-          {"id": "yes", "text": "apply wrist restraints for the rest of the shift", "rationale": "Quiet for the unit is not a reason for restraints."},
-          {"id": "prn", "text": "ask for an order that allows restraints whenever anyone raises their voice", "rationale": "A standing order for yelling is not an acceptable plan."}
+          {
+            "id": "no",
+            "text": "not apply restraints",
+            "rationale": "The client is redirectable and is not harming anyone."
+          },
+          {
+            "id": "yes",
+            "text": "apply wrist restraints for the rest of the shift",
+            "rationale": "Quiet for the unit is not a reason for restraints."
+          },
+          {
+            "id": "prn",
+            "text": "ask for an order that allows restraints whenever anyone raises their voice",
+            "rationale": "A standing order for yelling is not an acceptable plan."
+          }
         ],
         "reasons": [
-          {"id": "safe", "text": "redirection worked and there is no imminent harm", "rationale": "Less restrictive care succeeded. Restraints are not indicated."},
-          {"id": "tv", "text": "the other clients want to watch television", "rationale": "Convenience is not an indication for restraints."},
-          {"id": "short", "text": "the unit is short-staffed", "rationale": "Staffing does not create an indication for restraints."}
+          {
+            "id": "safe",
+            "text": "redirection worked and there is no imminent harm",
+            "rationale": "Less restrictive care succeeded. Restraints are not indicated."
+          },
+          {
+            "id": "tv",
+            "text": "the other clients want to watch television",
+            "rationale": "Convenience is not an indication for restraints."
+          },
+          {
+            "id": "short",
+            "text": "the unit is short-staffed",
+            "rationale": "Staffing does not create an indication for restraints."
+          }
         ]
       }
     ],
-    "correct": {"act": "no", "why": "safe"}
+    "correct": {
+      "act": "no",
+      "why": "safe"
+    }
   },
   {
     "id": "b7-psi-06",
@@ -146,19 +337,43 @@
     "subcategory": "psychosocial",
     "difficulty": 2,
     "specialty": "med-surg",
-    "tags": ["therapeutic"],
+    "tags": [
+      "therapeutic"
+    ],
     "stem": "The nurse is caring for a client who is crying quietly after bad news. A colleague says, 'Ignore it so the client will stop.' Which action should the nurse take?",
     "rationale": "Sitting nearby and offering presence acknowledges the feeling. Ignoring the client, joking, or demanding that the tears stop does not.",
     "sources": [
-      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
-      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      },
+      {
+        "label": "NCSBN public examination outline (2026)",
+        "url": "https://www.nclex.com/test-plans"
+      }
     ],
     "correct": "sit",
     "options": [
-      {"id": "sit", "text": "Sit nearby and say, 'I will stay with you for a few minutes.'", "rationale": "Presence without forcing a long talk respects the crying."},
-      {"id": "ignore", "text": "Walk past the room until the client is silent.", "rationale": "Ignoring distress is not therapeutic."},
-      {"id": "joke", "text": "Tell a joke so the client will feel silly for crying.", "rationale": "Humor that shames the feeling is not support."},
-      {"id": "stop", "text": "Say, 'Stop crying or I will not come back.'", "rationale": "A threat ties care to hiding emotion."}
+      {
+        "id": "sit",
+        "text": "Sit nearby and say, 'I will stay with you for a few minutes.'",
+        "rationale": "Presence without forcing a long talk respects the crying."
+      },
+      {
+        "id": "ignore",
+        "text": "Walk past the room until the client is silent.",
+        "rationale": "Ignoring distress is not therapeutic."
+      },
+      {
+        "id": "joke",
+        "text": "Tell a joke so the client will feel silly for crying.",
+        "rationale": "Humor that shames the feeling is not support."
+      },
+      {
+        "id": "stop",
+        "text": "Say, 'Stop crying or I will not come back.'",
+        "rationale": "A threat ties care to hiding emotion."
+      }
     ]
   }
 ]

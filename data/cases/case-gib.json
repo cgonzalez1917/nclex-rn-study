@@ -5,12 +5,12 @@
   "tabs": [
     {
       "id": "history",
-      "title": "History",
+      "title": "History and Physical",
       "body": "Luis Ortega, 58, came to the emergency department after two days of black stools and dizziness when he stands. He takes ibuprofen several times a day for a bad back. He has no history of liver disease. He is pale and thirsty."
     },
     {
       "id": "vitals",
-      "title": "Vital signs",
+      "title": "Vital Signs",
       "columns": [
         "Measure",
         "Value"
@@ -40,7 +40,7 @@
     },
     {
       "id": "labs",
-      "title": "Labs on this report",
+      "title": "Laboratory Results",
       "columns": [
         "Test",
         "Result",
@@ -49,17 +49,17 @@
       "rows": [
         [
           "Hemoglobin",
-          "7.4 g/dL",
+          "7.4 g/dL (adult reference 14 to 18 g/dL for men and 12 to 16 g/dL for women)",
           "14.0 to 18.0"
         ],
         [
           "BUN",
-          "34 mg/dL",
+          "34 mg/dL (adult reference 10 to 20 mg/dL)",
           "10 to 20"
         ],
         [
           "Platelets",
-          "210,000",
+          "210,000 (adult reference about 150,000 to 400,000 per mm3)",
           "150,000 to 400,000"
         ]
       ]
@@ -73,7 +73,7 @@
       "subcategory": "physiological-adaptation",
       "difficulty": 3,
       "specialty": "med-surg",
-      "stem": "Select the findings that matter for this visit.",
+      "stem": "The nurse is reviewing the client record. Select the findings that matter for this visit.",
       "rationale": "Black stool, dizziness on standing, a fast heart rate, and a low blood pressure suggest bleeding and low volume. Daily ibuprofen can cause an ulcer. A favorite sport and a normal temperature are not the emergency.",
       "segments": [
         {
@@ -119,7 +119,7 @@
       "subcategory": "physiological-adaptation",
       "difficulty": 3,
       "specialty": "med-surg",
-      "stem": "For each finding, decide whether it supports acute upper gastrointestinal bleeding with low volume.",
+      "stem": "The nurse is reviewing the client record. For each finding, decide whether it supports acute upper gastrointestinal bleeding with low volume.",
       "rationale": "Melena, tachycardia, hypotension, and a hemoglobin below this report's range support bleeding and low volume. A normal platelet count does not explain the stool, and a sports preference does not support the diagnosis.",
       "columns": [
         {
@@ -168,7 +168,7 @@
       "subcategory": "physiological-adaptation",
       "difficulty": 4,
       "specialty": "med-surg",
-      "stem": "Luis is dizzy, hypotensive, and passing black stool. What is the priority problem right now?",
+      "stem": "The nurse is caring for this client. Luis is dizzy, hypotensive, and passing black stool. What is the priority problem right now?",
       "rationale": "Circulation comes before the chronic back pain. The black stool and the vital signs make bleeding with low volume the problem to treat first.",
       "options": [
         {
@@ -245,7 +245,7 @@
       "subcategory": "physiological-adaptation",
       "difficulty": 4,
       "specialty": "med-surg",
-      "stem": "The client vomits a cup of bright red blood. Place the actions in order, first to last.",
+      "stem": "The nurse is caring for this client. The client vomits a cup of bright red blood. Place the actions in order, first to last.",
       "rationale": "Airway and position come before the paperwork. The provider is called while access is running. A stool sample is not the first task while he is vomiting blood.",
       "options": [
         {
@@ -280,7 +280,7 @@
         "tabs": [
           {
             "id": "vitals",
-            "title": "Vital signs",
+            "title": "Vital Signs",
             "columns": [
               "Measure",
               "Value"
@@ -316,7 +316,7 @@
       "subcategory": "physiological-adaptation",
       "difficulty": 3,
       "specialty": "med-surg",
-      "stem": "Select the findings that show he is more stable than at arrival.",
+      "stem": "The nurse is reviewing the client record. Select the findings that show he is more stable than at arrival.",
       "rationale": "A higher blood pressure, a slower heart rate, and no further vomiting show the volume is responding. Asking for a spicy meal is not proof of stability, and a new drop in pressure would be worse.",
       "columns": [
         "Finding",

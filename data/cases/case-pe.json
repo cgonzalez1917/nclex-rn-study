@@ -5,12 +5,12 @@
   "tabs": [
     {
       "id": "history",
-      "title": "History",
+      "title": "History and Physical",
       "body": "Anita Shah, 46, had pelvic surgery 5 days ago. This morning she has sudden chest pain and shortness of breath. Her right calf has been swollen since yesterday. She is anxious and says she cannot get a full breath."
     },
     {
       "id": "vitals",
-      "title": "Vital signs",
+      "title": "Vital Signs",
       "columns": [
         "Measure",
         "Value"
@@ -48,7 +48,7 @@
       "subcategory": "physiological-adaptation",
       "difficulty": 3,
       "specialty": "critical-care",
-      "stem": "Select the findings that raise concern for a pulmonary embolus.",
+      "stem": "The nurse is reviewing the client record. Select the findings that raise concern for a pulmonary embolus.",
       "rationale": "Sudden chest pain, hypoxia, a fast heart rate, recent surgery, and a swollen calf are the pattern. Clear lungs do not rule it out. A wish for tea is not a cue.",
       "segments": [
         {
@@ -90,7 +90,7 @@
       "subcategory": "physiological-adaptation",
       "difficulty": 4,
       "specialty": "critical-care",
-      "stem": "The lungs are clear. A colleague says that means it cannot be a clot. What is the best response?",
+      "stem": "The nurse is caring for this client. The lungs are clear. A colleague says that means it cannot be a clot. What is the best response?",
       "rationale": "Pulmonary embolus often has clear lungs because the problem is blood flow, not fluid in the airways. Clear lungs plus sudden hypoxia and a swollen calf still fit a clot. The colleague's reassurance is not a reason to walk her to the bathroom.",
       "options": [
         {
@@ -124,7 +124,7 @@
       "subcategory": "physiological-adaptation",
       "difficulty": 4,
       "specialty": "critical-care",
-      "stem": "Anita is hypoxic with sudden chest pain after surgery. What is the priority problem?",
+      "stem": "The nurse is caring for this client. Anita is hypoxic with sudden chest pain after surgery. What is the priority problem?",
       "rationale": "Oxygenation is failing because blood is not reaching part of the lung. That leads over a tea request and over massaging the calf.",
       "options": [
         {
@@ -231,7 +231,7 @@
         "tabs": [
           {
             "id": "vitals",
-            "title": "Vital signs",
+            "title": "Vital Signs",
             "columns": [
               "Measure",
               "Value"
@@ -267,7 +267,7 @@
       "subcategory": "physiological-adaptation",
       "difficulty": 3,
       "specialty": "critical-care",
-      "stem": "Select the findings that show she is safer than during the blood-pressure drop.",
+      "stem": "The nurse is reviewing the client record. Select the findings that show she is safer than during the blood-pressure drop.",
       "rationale": "Pressure restored, saturation up, less pain, and no surgical-site bleeding mean the immediate shock has eased and the anticoagulant is not obviously causing hemorrhage. A plan to massage the calf is not a safe outcome.",
       "segments": [
         {

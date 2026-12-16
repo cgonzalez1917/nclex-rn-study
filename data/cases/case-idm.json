@@ -5,12 +5,12 @@
   "tabs": [
     {
       "id": "history",
-      "title": "History",
+      "title": "History and Physical",
       "body": "Baby Leo is 90 minutes old. His mother had gestational diabetes that ran high in the last weeks. He is jittery, not interested in feeding, and his temperature is 36.2 C. The nursery protocol says to check glucose in a symptomatic newborn and to follow the protocol number, not a single memorized cutoff."
     },
     {
       "id": "vitals",
-      "title": "Vital signs",
+      "title": "Vital Signs",
       "columns": [
         "Measure",
         "Value"
@@ -48,7 +48,7 @@
       "subcategory": "physiological-adaptation",
       "difficulty": 3,
       "specialty": "maternity",
-      "stem": "Select the findings that put Leo at risk and need a glucose check now.",
+      "stem": "The nurse is reviewing the client record. Select the findings that put Leo at risk and need a glucose check now.",
       "rationale": "Jitteriness, a weak suck, a low temperature, and a mother with high glucoses are the reasons to check. Being large is a risk context. A strong cry would be reassuring and is not what he has.",
       "segments": [
         {
@@ -90,7 +90,7 @@
       "subcategory": "physiological-adaptation",
       "difficulty": 3,
       "specialty": "maternity",
-      "stem": "Complete the reason Leo's glucose can fall.",
+      "stem": "The nurse is reviewing the client record. Complete the reason Leo's glucose can fall.",
       "rationale": "Before birth he was exposed to high maternal glucose and made extra insulin. After the cord is cut the glucose supply stops and the insulin continues for a while. The check follows the nursery protocol because the action number is not the same in every nursery.",
       "parts": [
         {
@@ -163,7 +163,7 @@
       "subcategory": "physiological-adaptation",
       "difficulty": 3,
       "specialty": "maternity",
-      "stem": "The meter reads below the nursery protocol's action line, and Leo is jittery with a poor suck. What is the priority?",
+      "stem": "The nurse is caring for this client. The meter reads below the nursery protocol's action line, and Leo is jittery with a poor suck. What is the priority?",
       "rationale": "He needs glucose by the route the protocol orders. If he cannot suck safely, that may be intravenous or a gel, not a wait. Warming happens too. Plain water is not the treatment.",
       "options": [
         {
@@ -270,7 +270,7 @@
         "tabs": [
           {
             "id": "vitals",
-            "title": "Vital signs",
+            "title": "Vital Signs",
             "columns": [
               "Measure",
               "Value"
@@ -306,7 +306,7 @@
       "subcategory": "physiological-adaptation",
       "difficulty": 2,
       "specialty": "maternity",
-      "stem": "Select the findings that show Leo is more stable than at 90 minutes of age.",
+      "stem": "The nurse is reviewing the client record. Select the findings that show Leo is more stable than at 90 minutes of age.",
       "rationale": "No jitteriness, successful feeds, a warmer temperature, and a glucose above the protocol line are stability. A plan to skip the next check is not.",
       "segments": [
         {

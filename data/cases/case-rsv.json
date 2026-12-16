@@ -5,12 +5,12 @@
   "tabs": [
     {
       "id": "history",
-      "title": "History",
+      "title": "History and Physical",
       "body": "Noah Kim, 4 months, has had a runny nose for two days and is now breathing fast, with a wet cough. He is taking less formula. His older sibling has a cold. He was born at term and has no heart disease."
     },
     {
       "id": "vitals",
-      "title": "Vital signs",
+      "title": "Vital Signs",
       "columns": [
         "Measure",
         "Value"
@@ -48,7 +48,7 @@
       "subcategory": "physiological-adaptation",
       "difficulty": 2,
       "specialty": "peds",
-      "stem": "Select the findings that show Noah is working too hard to breathe.",
+      "stem": "The nurse is reviewing the client record. Select the findings that show Noah is working too hard to breathe.",
       "rationale": "A respiratory rate of 62, retractions, and a saturation of 91 percent are the work of breathing and the gas exchange. A sibling's cold explains exposure. Fussiness alone is not the danger.",
       "segments": [
         {
@@ -90,7 +90,7 @@
       "subcategory": "physiological-adaptation",
       "difficulty": 3,
       "specialty": "peds",
-      "stem": "For each action, choose whether it belongs in Noah's care.",
+      "stem": "The nurse is reviewing the client record. For each action, choose whether it belongs in Noah's care.",
       "rationale": "Suction before feeds, oxygen to the ordered saturation, and droplet plus contact precautions fit bronchiolitis. A tongue blade, aspirin, and a large bottle lying flat do not.",
       "columns": [
         {
@@ -139,7 +139,7 @@
       "subcategory": "physiological-adaptation",
       "difficulty": 3,
       "specialty": "peds",
-      "stem": "Noah is retracting, saturating 91 percent, and feeding poorly. What is the priority problem?",
+      "stem": "The nurse is caring for this client. Noah is retracting, saturating 91 percent, and feeding poorly. What is the priority problem?",
       "rationale": "Gas exchange and the work of breathing come before a discussion of which formula brand the family prefers. He is not in epiglottitis. He has a prodrome and wheeze, and he is not drooling in a tripod.",
       "options": [
         {
@@ -173,7 +173,7 @@
       "subcategory": "physiological-adaptation",
       "difficulty": 2,
       "specialty": "peds",
-      "stem": "Noah is hypoxic, congested, and feeding poorly. Complete the feeding plan for him.",
+      "stem": "The nurse is caring for this client. Noah is hypoxic, congested, and feeding poorly. Complete the feeding plan for him.",
       "rationale": "The nose is suctioned first, the feed is small, and he is held upright. A full bottle lying flat tires him and raises aspiration risk. Antibiotics are not automatic for viral bronchiolitis.",
       "sentence": [
         {
@@ -269,7 +269,7 @@
         "tabs": [
           {
             "id": "vitals",
-            "title": "Vital signs",
+            "title": "Vital Signs",
             "columns": [
               "Measure",
               "Value"
@@ -305,7 +305,7 @@
       "subcategory": "physiological-adaptation",
       "difficulty": 2,
       "specialty": "peds",
-      "stem": "Which findings show he is safer than during the pause? Select all that apply.",
+      "stem": "The nurse is reviewing the client record. Which findings show he is safer than during the pause? Select all that apply.",
       "rationale": "No further apnea, a saturation in a safer range on oxygen, and a tolerated small feed are improvement. Removing the oxygen to 'test him' in the hallway is not the success measure.",
       "options": [
         {

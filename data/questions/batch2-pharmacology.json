@@ -690,7 +690,7 @@
     "subcategory": "pharmacology",
     "difficulty": 4,
     "specialty": "med-surg",
-    "stem": "For each drug, select every teaching point that applies. More than one may apply.",
+    "stem": "The nurse is reviewing the client record. For each drug, select every teaching point that applies. More than one may apply.",
     "rationale": "Rifampin stains fluids and induces enzymes that lower contraceptive hormone levels. Metronidazole interacts with alcohol. A statin such as atorvastatin is a reason to report unexplained muscle pain. The points are not interchangeable.",
     "columns": [
       {
@@ -1222,7 +1222,7 @@
     "subcategory": "pharmacology",
     "difficulty": 3,
     "specialty": "peds",
-    "stem": "A child weighs 18 kg. The order is 5 mg of medicine per kilogram. The bottle is 50 mg per mL. Complete the dose.",
+    "stem": "The nurse is caring for this client. A child weighs 18 kg. The order is 5 mg of medicine per kilogram. The bottle is 50 mg per mL. Complete the dose.",
     "rationale": "Eighteen kilograms times 5 mg is 90 mg. Ninety milligrams divided by 50 mg per mL is 1.8 mL. The nurse multiplies weight by the ordered amount per kilogram first, then divides by the concentration. Rounding happens once, at the end, the way the order asks.",
     "sentence": [
       {
@@ -1287,7 +1287,7 @@
     "subcategory": "pharmacology",
     "difficulty": 2,
     "specialty": "fundamentals",
-    "stem": "An order says to infuse 1,000 mL of 0.9 percent sodium chloride over 8 hours. No drop factor is given. Complete the rate.",
+    "stem": "The nurse is caring for this client. An order says to infuse 1,000 mL of 0.9 percent sodium chloride over 8 hours. No drop factor is given. Complete the rate.",
     "rationale": "Volume divided by hours is the pump rate. 1,000 divided by 8 is 125 mL per hour. Drops per minute cannot be calculated without a drop factor, so that answer is a trap.",
     "sentence": [
       {
@@ -1352,7 +1352,7 @@
     "subcategory": "pharmacology",
     "difficulty": 2,
     "specialty": "med-surg",
-    "stem": "Select the statements that are correct teaching about a fentanyl patch.",
+    "stem": "The nurse is reviewing the client record. Select the statements that are correct teaching about a fentanyl patch.",
     "rationale": "The patch goes on intact skin, the old patch comes off, and heat is avoided. The patch is not cut. A used patch is folded sticky sides together. A drug take-back program is preferred, and the patch is flushed only if no take-back option is available.",
     "segments": [
       {
@@ -1525,7 +1525,7 @@
     "subcategory": "pharmacology",
     "difficulty": 4,
     "specialty": "med-surg",
-    "stem": "The laboratory report prints its own reference ranges. Select the results that are outside the range on this report and need the prescriber.",
+    "stem": "The nurse is caring for this client. The laboratory report prints its own reference ranges. Select the results that are outside the range on this report and need the prescriber.",
     "rationale": "Use the range printed on the report. A result inside that range is not called toxic just because a different book uses a different number. Theophylline and phenytoin on this report are above the printed range. Lithium and potassium on this report are inside it.",
     "columns": [
       "Test",
@@ -1601,7 +1601,7 @@
     "subcategory": "pharmacology",
     "difficulty": 1,
     "specialty": "fundamentals",
-    "stem": "Place the steps for giving an eye drop in order, first to last.",
+    "stem": "The nurse is reviewing the client record. Place the steps for giving an eye drop in order, first to last.",
     "rationale": "The nurse cleans the hands, pulls the lower lid down to make a pocket, drops the medicine into that pocket without touching the eye, and then presses the inner corner so less drug drains into the throat.",
     "options": [
       {

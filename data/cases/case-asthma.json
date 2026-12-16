@@ -5,12 +5,12 @@
   "tabs": [
     {
       "id": "history",
-      "title": "History",
+      "title": "History and Physical",
       "body": "Jamal Wright, 8 years old, has asthma. He has used his albuterol inhaler four times today. He can speak only one word at a time. His chest is quiet, with little wheeze, and he is sweaty."
     },
     {
       "id": "vitals",
-      "title": "Vital signs",
+      "title": "Vital Signs",
       "columns": [
         "Measure",
         "Value"
@@ -48,7 +48,7 @@
       "subcategory": "physiological-adaptation",
       "difficulty": 4,
       "specialty": "peds",
-      "stem": "Select the findings that mean this asthma attack is severe.",
+      "stem": "The nurse is reviewing the client record. Select the findings that mean this asthma attack is severe.",
       "rationale": "One-word speech, a quiet chest, hypoxia, sweating, and fatigue mean air is barely moving. A loud wheeze would actually mean some air is still moving. Quiet is worse.",
       "segments": [
         {
@@ -90,7 +90,7 @@
       "subcategory": "physiological-adaptation",
       "difficulty": 4,
       "specialty": "peds",
-      "stem": "A classmate says the quiet chest means the wheeze is better. What is the best response?",
+      "stem": "The nurse is caring for this client. A classmate says the quiet chest means the wheeze is better. What is the best response?",
       "rationale": "Losing the wheeze while he can barely speak is worsening, not improvement. Air is not moving. Treatment is escalated, not stopped.",
       "options": [
         {
@@ -124,7 +124,7 @@
       "subcategory": "physiological-adaptation",
       "difficulty": 4,
       "specialty": "peds",
-      "stem": "Jamal is hypoxic, tired, and barely moving air. What is the priority problem?",
+      "stem": "The nurse is caring for this client. Jamal is hypoxic, tired, and barely moving air. What is the priority problem?",
       "rationale": "Airway and breathing are failing. A discussion of trigger avoidance is for after he is moving air again.",
       "options": [
         {
@@ -201,7 +201,7 @@
       "subcategory": "physiological-adaptation",
       "difficulty": 3,
       "specialty": "peds",
-      "stem": "The nebulizer is ready and he is still hypoxic. Place the actions in order.",
+      "stem": "The nurse is caring for this client. The nebulizer is ready and he is still hypoxic. Place the actions in order.",
       "rationale": "Oxygen and the nebulizer happen while help is in the room. A peak flow that he cannot perform is not forced. Documentation follows.",
       "options": [
         {
@@ -236,7 +236,7 @@
         "tabs": [
           {
             "id": "vitals",
-            "title": "Vital signs",
+            "title": "Vital Signs",
             "columns": [
               "Measure",
               "Value"
@@ -272,7 +272,7 @@
       "subcategory": "physiological-adaptation",
       "difficulty": 3,
       "specialty": "peds",
-      "stem": "Select the findings that show air is moving better than at arrival.",
+      "stem": "The nurse is reviewing the client record. Select the findings that show air is moving better than at arrival.",
       "rationale": "A returning wheeze, short sentences, a slower rate, and a higher saturation mean air is moving again. A quiet chest now would be a relapse, not the goal.",
       "segments": [
         {

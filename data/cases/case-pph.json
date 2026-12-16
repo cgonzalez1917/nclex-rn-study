@@ -5,12 +5,12 @@
   "tabs": [
     {
       "id": "history",
-      "title": "History",
+      "title": "History and Physical",
       "body": "Nora Bennett, 29, gave birth vaginally an hour ago. The placenta is out and appeared complete. She is soaking a pad every 10 minutes. The uterus feels boggy and is above the umbilicus, shifted to the right."
     },
     {
       "id": "vitals",
-      "title": "Vital signs",
+      "title": "Vital Signs",
       "columns": [
         "Measure",
         "Value"
@@ -48,7 +48,7 @@
       "subcategory": "physiological-adaptation",
       "difficulty": 4,
       "specialty": "maternity",
-      "stem": "Select the findings of postpartum hemorrhage and a likely reason the uterus is boggy.",
+      "stem": "The nurse is reviewing the client record. Select the findings of postpartum hemorrhage and a likely reason the uterus is boggy.",
       "rationale": "A pad every 10 minutes, a boggy high fundus, dizziness, and a full bladder are the picture. A complete-appearing placenta does not rule out atony. No chest pain is not the emergency.",
       "segments": [
         {
@@ -90,7 +90,7 @@
       "subcategory": "physiological-adaptation",
       "difficulty": 3,
       "specialty": "maternity",
-      "stem": "Why is the fundus shifted to the right and sitting high?",
+      "stem": "The nurse is caring for this client. Why is the fundus shifted to the right and sitting high?",
       "rationale": "A full bladder pushes the uterus up and to the side and keeps it from contracting. Emptying the bladder is part of fixing the boggy fundus. It is not a sign that the bleeding is menstrual and can wait.",
       "options": [
         {
@@ -124,7 +124,7 @@
       "subcategory": "physiological-adaptation",
       "difficulty": 4,
       "specialty": "maternity",
-      "stem": "Nora is soaking pads and her blood pressure is 88/52. What is the priority problem?",
+      "stem": "The nurse is caring for this client. Nora is soaking pads and her blood pressure is 88/52. What is the priority problem?",
       "rationale": "Hemorrhage with low volume is the priority. Teaching about cord care and a walk to the nursery wait. She is not left to 'bond' while dizzy.",
       "options": [
         {
@@ -158,7 +158,7 @@
       "subcategory": "physiological-adaptation",
       "difficulty": 3,
       "specialty": "maternity",
-      "stem": "Help has been called. Place the immediate actions in a sensible order.",
+      "stem": "The nurse is caring for this client. Help has been called. Place the immediate actions in a sensible order.",
       "rationale": "The uterus is massaged while the bladder is emptied and the intravenous fluid is open. A uterotonic is given as ordered. The pad count continues. She is not sent to the shower.",
       "options": [
         {
@@ -227,7 +227,7 @@
         "tabs": [
           {
             "id": "vitals",
-            "title": "Vital signs",
+            "title": "Vital Signs",
             "columns": [
               "Measure",
               "Value"
@@ -259,7 +259,7 @@
       "subcategory": "physiological-adaptation",
       "difficulty": 3,
       "specialty": "maternity",
-      "stem": "Select the findings that show the hemorrhage is coming under control.",
+      "stem": "The nurse is reviewing the client record. Select the findings that show the hemorrhage is coming under control.",
       "rationale": "A firm fundus, slower bleeding, and a better blood pressure are control. A plan to skip the next fundal check is not.",
       "columns": [
         "Finding",

@@ -5,7 +5,7 @@
   "tabs": [
     {
       "id": "history",
-      "title": "History",
+      "title": "History and Physical",
       "body": "Alicia Nguyen, 29, had a cesarean birth two days ago. This morning she has a fever, uterine tenderness, and foul-smelling lochia. The fundus is firm. She is breastfeeding and worried she must stop."
     },
     {
@@ -45,7 +45,7 @@
       "tags": [
         "postpartum"
       ],
-      "stem": "Which findings require follow-up? Select all that apply.",
+      "stem": "The nurse is reviewing the client record. Which findings require follow-up? Select all that apply.",
       "rationale": "Fever and uterine tenderness with foul lochia require follow-up. A wish to keep breastfeeding is a preference, not an abnormal finding. A firm fundus and a closed incision are not the infection cues.",
       "type": "sata",
       "options": [
@@ -90,7 +90,7 @@
       "tags": [
         "endometritis"
       ],
-      "stem": "What is the most likely meaning of fever, a tender uterus, and foul lochia?",
+      "stem": "The nurse is caring for this client. What is the most likely meaning of fever, a tender uterus, and foul lochia?",
       "rationale": "This is endometritis until the provider says otherwise. It is not mastitis and it is not ordinary cramps.",
       "type": "multiple-choice",
       "options": [
@@ -164,7 +164,7 @@
       "tags": [
         "antibiotic"
       ],
-      "stem": "Antibiotics are ordered. Which nursing action is correct? No dose is stated here.",
+      "stem": "The nurse is caring for this client. Antibiotics are ordered. Which nursing action is correct? No dose is stated here.",
       "rationale": "Give the ordered antibiotic and watch for a reaction. Do not delay, substitute, or double it.",
       "type": "multiple-choice",
       "options": [
@@ -238,7 +238,7 @@
       "tags": [
         "postpartum"
       ],
-      "stem": "The next morning her temperature is lower and the lochia is less foul. What is the best evaluation?",
+      "stem": "The nurse is caring for this client. The next morning her temperature is lower and the lochia is less foul. What is the best evaluation?",
       "rationale": "She is improving. Finish the ordered course and keep watching.",
       "type": "multiple-choice",
       "options": [

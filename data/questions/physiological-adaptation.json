@@ -560,7 +560,7 @@
     "tags": [
       "shock"
     ],
-    "stem": "For each client, choose the shock type that is most likely.",
+    "stem": "The nurse is reviewing the client record. For each client, choose the shock type that is most likely.",
     "columns": [
       {
         "id": "hypo",
@@ -609,7 +609,7 @@
     "tags": [
       "priority"
     ],
-    "stem": "For each client, select every body system that is in immediate trouble. More than one system may apply.",
+    "stem": "The nurse is reviewing the client record. For each client, select every body system that is in immediate trouble. More than one system may apply.",
     "columns": [
       {
         "id": "air",
@@ -765,7 +765,7 @@
     "tags": [
       "seizure"
     ],
-    "stem": "Complete the actions for a client who is having a generalized seizure.",
+    "stem": "The nurse is reviewing the client record. Complete the actions for a client who is having a generalized seizure.",
     "parts": [
       {
         "kind": "text",
@@ -840,7 +840,7 @@
     "tags": [
       "dka"
     ],
-    "stem": "Complete the comparison of two high-glucose emergencies.",
+    "stem": "The nurse is reviewing the client record. Complete the comparison of two high-glucose emergencies.",
     "sentence": [
       {
         "kind": "text",
@@ -908,7 +908,7 @@
     "tags": [
       "heart-failure"
     ],
-    "stem": "Select the home findings a client with heart failure should report.",
+    "stem": "The nurse is reviewing the client record. Select the home findings a client with heart failure should report.",
     "segments": [
       {
         "id": "s1",
@@ -952,7 +952,7 @@
     "tags": [
       "shock"
     ],
-    "stem": "Select the vital signs that show the client is getting worse, not better, after fluids for suspected sepsis.",
+    "stem": "The nurse is reviewing the client record. Select the vital signs that show the client is getting worse, not better, after fluids for suspected sepsis.",
     "columns": [
       "Time",
       "Blood pressure",

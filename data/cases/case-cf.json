@@ -5,7 +5,7 @@
   "tabs": [
     {
       "id": "history",
-      "title": "History",
+      "title": "History and Physical",
       "body": "Maya Ortiz, 9, has cystic fibrosis and was admitted with a worse cough and thicker sputum. She uses airway clearance at home and takes pancreatic enzymes with meals. A cousin with a cold visited yesterday."
     },
     {
@@ -45,7 +45,7 @@
       "tags": [
         "cf"
       ],
-      "stem": "Which findings require follow-up for this admission? Select all that apply.",
+      "stem": "The nurse is reviewing the client record. Which findings require follow-up for this admission? Select all that apply.",
       "rationale": "Breathing effort, sputum, missed enzymes, and a sick visitor are the cues. Age is not.",
       "type": "sata",
       "options": [
@@ -92,7 +92,7 @@
       "tags": [
         "cf"
       ],
-      "stem": "What do the thicker sputum and the increased work of breathing mean together?",
+      "stem": "The nurse is caring for this client. What do the thicker sputum and the increased work of breathing mean together?",
       "rationale": "This is a pulmonary exacerbation. Clear the airway and treat infection. Enzymes stay with meals.",
       "type": "multiple-choice",
       "options": [
@@ -129,7 +129,7 @@
       "tags": [
         "cf"
       ],
-      "stem": "What is the priority problem this morning?",
+      "stem": "The nurse is caring for this client. What is the priority problem this morning?",
       "rationale": "The priority is the airway and keeping infection from spreading, with enzymes given before she eats.",
       "type": "multiple-choice",
       "options": [
@@ -166,7 +166,7 @@
       "tags": [
         "cf"
       ],
-      "stem": "Which actions could help? Select all that apply.",
+      "stem": "The nurse is reviewing the client record. Which actions could help? Select all that apply.",
       "rationale": "Clearance, enzymes with food, and calories. Do not share equipment or skip the meal.",
       "type": "sata",
       "options": [
@@ -249,7 +249,7 @@
       "tags": [
         "cf"
       ],
-      "stem": "Later, Maya's work of breathing is easier and she cleared sputum during chest physiotherapy. Which statement is the best evaluation?",
+      "stem": "The nurse is caring for this client. Later, Maya's work of breathing is easier and she cleared sputum during chest physiotherapy. Which statement is the best evaluation?",
       "rationale": "Easier work of breathing means the clearance helped. It does not end the plan.",
       "type": "multiple-choice",
       "options": [

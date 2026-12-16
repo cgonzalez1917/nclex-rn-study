@@ -5,12 +5,12 @@
   "tabs": [
     {
       "id": "history",
-      "title": "History",
+      "title": "History and Physical",
       "body": "Ruth Feldman, 71, has been vomiting for two days and has hardly urinated. She takes an ACE inhibitor at home. She feels weak. A basic metabolic panel is back."
     },
     {
       "id": "labs",
-      "title": "Labs",
+      "title": "Laboratory Results",
       "columns": [
         "Test",
         "Result"
@@ -18,7 +18,7 @@
       "rows": [
         [
           "Potassium",
-          "6.4 mEq/L"
+          "6.4 mEq/L (adult reference 3.5 to 5.0 mEq/L)"
         ],
         [
           "Creatinine",
@@ -41,7 +41,7 @@
       "tags": [
         "potassium"
       ],
-      "stem": "Which findings require immediate follow-up? Select all that apply.",
+      "stem": "The nurse is reviewing the client record. Which findings require immediate follow-up? Select all that apply.",
       "rationale": "The potassium, the low urine, the weakness, and the ACE inhibitor are the cues.",
       "type": "sata",
       "options": [
@@ -88,7 +88,7 @@
       "tags": [
         "potassium"
       ],
-      "stem": "What is the danger of this potassium? Base the answer on the client record.",
+      "stem": "The nurse is caring for this client. What is the danger of this potassium? Base the answer on the client record.",
       "rationale": "High potassium threatens the heart. Do not give potassium. Call and follow the ordered treatment.",
       "type": "multiple-choice",
       "options": [
@@ -162,7 +162,7 @@
       "tags": [
         "potassium"
       ],
-      "stem": "Which actions could help? Select all that apply. Do not invent a dose.",
+      "stem": "The nurse is reviewing the client record. Which actions could help? Select all that apply. Do not invent a dose.",
       "rationale": "Monitor, give the ordered treatment, and recheck. No potassium push and no high-potassium tray.",
       "type": "sata",
       "options": [
@@ -245,7 +245,7 @@
       "tags": [
         "potassium"
       ],
-      "stem": "After treatment her weakness is less and the monitor shows no peaked T waves. A repeat potassium is lower. What is the evaluation?",
+      "stem": "The nurse is caring for this client. After treatment her weakness is less and the monitor shows no peaked T waves. A repeat potassium is lower. What is the evaluation?",
       "rationale": "She is safer, but she still needs cardiac monitoring and a repeat potassium. Keep watching her urine output.",
       "type": "multiple-choice",
       "options": [
@@ -285,7 +285,7 @@
             "rows": [
               [
                 "Potassium",
-                "5.2 mEq/L"
+                "5.2 mEq/L (adult reference 3.5 to 5.0 mEq/L)"
               ],
               [
                 "Monitor",
