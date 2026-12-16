@@ -8,29 +8,29 @@
     "tags": [
       "ostomy"
     ],
-    "stem": "The nurse is caring for a client with a new ileostomy who has had 1200 mL of watery output since midnight and now feels dizzy when sitting up. Which action should the nurse take?",
-    "rationale": "High ileostomy output plus dizziness when sitting up is fluid loss. The nurse checks vital signs, replaces fluid as ordered, and notifies the provider. The nurse does not clamp the stoma or give a large solid meal.",
+    "stem": "The nurse is caring for a client with a new ileostomy who has had 1200 mL of watery output since midnight and now feels dizzy when sitting up. Which action should the nurse take first?",
+    "rationale": "Dizziness with 1200 mL of watery ileostomy output is treated as fluid loss. The nurse checks vital signs, records the output, and notifies the provider. Extra oral fluid with a recheck only at the next shift leaves the dizziness unassessed for hours. A meal of pasta and bread may thicken output later, but it does not replace volume in a client who is dizzy now. Recording 1200 mL as expected and only slowing the sit-up treats a reportable loss as routine. Takeaway: Large watery ileostomy output plus dizziness is checked and reported now.",
     "type": "multiple-choice",
     "options": [
       {
         "id": "a",
         "text": "Check vital signs, record the output, and notify the provider about the high watery output and dizziness.",
-        "rationale": "Dizziness with a large watery output is volume loss until proven otherwise."
+        "rationale": "Dizziness with a large watery output is volume loss until vital signs and the provider say otherwise. Recording the amount is part of that report, not a reason to wait."
       },
       {
         "id": "b",
-        "text": "Clamp the pouch so no more fluid can leave.",
-        "rationale": "Clamping does not treat dehydration and can injure the stoma."
+        "text": "Have the client drink extra fluid, record the output, and recheck the dizziness at the next shift.",
+        "rationale": "Oral fluid and a record are part of ileostomy care after the provider has been told and treatment has started. Waiting until the next shift is too long when the client is dizzy now."
       },
       {
         "id": "c",
-        "text": "Give a large solid meal so the output slows at once.",
-        "rationale": "A large meal is not the treatment for acute fluid loss."
+        "text": "Encourage a meal of pasta and bread to thicken the output, and call if the dizziness is still present tonight.",
+        "rationale": "Some foods thicken output over time and are reasonable for a stable client with a moderately high output. They do not treat dizziness from a large watery loss today."
       },
       {
         "id": "d",
-        "text": "Tell the client the output is always this high and no call is needed.",
-        "rationale": "New dizziness with a large output is reported."
+        "text": "Record 1200 mL as expected for a new ileostomy and help the client sit up more slowly.",
+        "rationale": "A new ileostomy can have a high output, and sitting up slowly is reasonable when vital signs are stable and the provider already knows. Dizziness with this volume is reported, not filed as expected."
       }
     ],
     "correct": "a"
@@ -44,29 +44,29 @@
     "tags": [
       "ng"
     ],
-    "stem": "The nurse is caring for a client with a new nasogastric tube for decompression who has a sudden increase in bright red drainage. What should the nurse do?",
-    "rationale": "New bright-red output is assessed and reported. Do not force fluid in or pull the tube on your own.",
+    "stem": "The nurse is caring for a client with a new nasogastric tube for decompression who has a sudden increase in bright red drainage. What should the nurse do first?",
+    "rationale": "New bright-red nasogastric drainage is measured and reported promptly. The nurse checks vital signs, notes the amount and color, and notifies the provider. Irrigating with the ordered flush can clear a clog of the usual darker drainage, but it is not the first move when the color has just turned bright red. Raising the suction above the ordered setting can injure the lining and does not treat the bleeding. Noting the color and waiting for the next routine vital-sign check delays care that is needed now. Takeaway: New bright-red tube drainage is assessed and reported before any flush or a routine wait.",
     "type": "multiple-choice",
     "options": [
       {
         "id": "a",
         "text": "Check vital signs, note the amount and color of the drainage, and notify the provider promptly.",
-        "rationale": "New bright-red drainage is measured and reported. The nurse does not decide it is old coffee-ground fluid."
+        "rationale": "New bright-red drainage is measured and reported. The nurse does not decide it is old coffee-ground fluid or wait for it to declare itself."
       },
       {
         "id": "b",
-        "text": "Irrigate the tube forcefully to clear the color.",
-        "rationale": "Forceful irrigation can worsen bleeding. It is not the first move."
+        "text": "Irrigate with the ordered flush to see whether the red drainage clears.",
+        "rationale": "An ordered flush is reasonable for a blockage of older dark drainage when the order allows it. New bright-red drainage is assessed and reported before fluid is pushed in."
       },
       {
         "id": "c",
-        "text": "Lower the suction canister below the bed so it drains faster onto the floor.",
-        "rationale": "The canister is managed. It is not dropped on the floor."
+        "text": "Increase the suction setting so the blood leaves the stomach faster.",
+        "rationale": "The ordered suction level is the one to use. Turning it up can injure the lining and is not a substitute for telling the provider about new bleeding."
       },
       {
         "id": "d",
-        "text": "Remove the tube and tell the client to drink water.",
-        "rationale": "The nurse does not pull a decompression tube and give water without an order."
+        "text": "Note the color and amount, and reassess the canister at the next routine vital-sign check.",
+        "rationale": "Noting color and amount is right, and a routine recheck is reasonable for stable dark drainage the provider already knows about. Waiting for the next round delays care of new bright-red drainage."
       }
     ],
     "correct": "a"
@@ -81,28 +81,28 @@
       "incontinence"
     ],
     "stem": "The nurse is caring for an older client at home leaks urine on the way to the bathroom. Which plan is best?",
-    "rationale": "Prompted voiding, a clear path, and easy clothing are the first plan. Fluid restriction and a catheter are not.",
+    "rationale": "Leaking on the way to the bathroom is addressed first with prompted voiding, a clear path, and clothing that is easy to open. Limiting fluids after dinner can help nighttime leaking once daytime intake is adequate, but a fluid cut is not the opening plan for leaks on the way to the toilet. A voiding schedule is useful, and an indwelling catheter is not justified by one leak. Pelvic-floor exercises can help some leakage, yet they miss the schedule, the path, and the clothing when the client cannot get there in time. Takeaway: Urgency leaks are managed first by a schedule, a clear path, and clothing that opens easily.",
     "type": "multiple-choice",
     "options": [
       {
         "id": "a",
         "text": "Prompted voiding on a schedule, a clear path, and clothing that is easy to open.",
-        "rationale": "A schedule and an easy path prevent the rush that causes leaks."
+        "rationale": "A schedule, a clear path, and clothing that is easy to open prevent the rush that causes leaks on the way to the bathroom."
       },
       {
         "id": "b",
-        "text": "Drink nothing after breakfast so the bladder stays empty.",
-        "rationale": "Dehydration causes other harm and does not fix the pattern."
+        "text": "Limit fluids after dinner and keep the daytime amount the same, so nights are drier.",
+        "rationale": "A modest evening fluid limit is sometimes used for nighttime leaking after daytime intake is adequate. It is not the first plan for leaking on the way to the toilet."
       },
       {
         "id": "c",
-        "text": "A permanent catheter as the first idea.",
-        "rationale": "A catheter is not the first step for urge or functional leaking."
+        "text": "Start a voiding schedule and insert an indwelling catheter if the client leaks on the way once.",
+        "rationale": "A schedule is part of the right plan. An indwelling catheter is reasonable for retention or a wound that must stay dry, not for one leak on the way to the bathroom."
       },
       {
         "id": "d",
-        "text": "Tell the client leaking is normal and not to mention it.",
-        "rationale": "It is common and still worth a plan. Shame keeps people from asking."
+        "text": "Teach pelvic-floor exercises as the only step, and skip a toileting schedule because the client can feel the urge.",
+        "rationale": "Pelvic-floor work can help some leakage and is more reasonable when the path to the toilet is already clear and quick. Leaking on the way also needs the schedule, the path, and the clothing."
       }
     ],
     "correct": "a"
@@ -116,29 +116,29 @@
     "tags": [
       "diet"
     ],
-    "stem": "The nurse is caring for a client who is a few hours after abdominal surgery and is nauseated, with no bowel sounds. The tray that arrives is a regular diet. What should the nurse do?",
-    "rationale": "A silent nauseated abdomen does not get a regular tray. Follow the order and advance when the gut is working.",
+    "stem": "The nurse is caring for a client who is a few hours after abdominal surgery and is nauseated, with no bowel sounds. The tray that arrives is a regular diet. What is the best next action for the nurse?",
+    "rationale": "A client who is nauseated with no bowel sounds a few hours after abdominal surgery does not get the regular tray that happened to arrive. The nurse holds that tray and follows the ordered diet advance. Offering the regular tray and stepping back only if the client vomits skips the stage the gut has not shown it can handle. Soup and gelatin are reasonable when the order is a clear-liquid diet, not when they are pulled off an unordered regular tray. An ordered antiemetic can treat nausea, and a quiet abdomen is still not ready for a regular tray the moment nausea eases. Takeaway: Advance the diet only when the gut and the order agree, not because a regular tray arrived.",
     "type": "multiple-choice",
     "options": [
       {
         "id": "a",
         "text": "Hold the regular tray and follow the ordered diet advance. Do not push food on a nauseated client whose gut is not working.",
-        "rationale": "Diet advance follows the gut and the order, not the tray that happened to arrive."
+        "rationale": "Diet advance follows the gut and the order. A nauseated client with no bowel sounds is not pushed to eat the tray that happened to arrive."
       },
       {
         "id": "b",
-        "text": "Insist the client eat the regular tray to prevent hunger.",
-        "rationale": "Forcing a full tray on nausea risks vomiting and aspiration."
+        "text": "Offer the regular tray, and return to clear liquids at the next meal if the client vomits.",
+        "rationale": "Trying the next stage is reasonable after the current stage is going well. A nauseated client with no bowel sounds has not shown that a regular tray is tolerated."
       },
       {
         "id": "c",
-        "text": "Start a tube feed without an order because the tray was wrong.",
-        "rationale": "A tube feed needs an order and a confirmed tube."
+        "text": "Give the soup and gelatin from the regular tray and save the solid food until this evening.",
+        "rationale": "Soup and gelatin are reasonable when the order is a clear-liquid diet. Pulling them off a regular tray skips the ordered advance."
       },
       {
         "id": "d",
-        "text": "Give the client water in large gulps while they are vomiting.",
-        "rationale": "Large gulps during vomiting are not hydration. Treat the nausea."
+        "text": "If an antiemetic is ordered, give it, then offer the regular tray as soon as nausea eases, even with no bowel sounds.",
+        "rationale": "Treating nausea is appropriate when an antiemetic is ordered. The ordered diet stage is reasonable after bowel function returns, not as soon as nausea dips while the abdomen is still quiet."
       }
     ],
     "correct": "a"
@@ -153,28 +153,28 @@
       "hemorrhoid"
     ],
     "stem": "The nurse is caring for a client on the first postpartum day who has hemorrhoid pain. Which teaching is best?",
-    "rationale": "Fiber, fluid, soaks, and no straining. Straining and dehydration make the pain worse.",
+    "rationale": "Hemorrhoid pain on the first postpartum day is eased by fiber, fluids, a sitz soak if it helps, and not straining. A daily stimulant laxative can be added later if the provider orders it after fiber and fluids are not enough. Delaying the first bowel movement for several days makes the next stool harder, even if a soft seat helps for short periods. Witch-hazel pads and a warm soak are fair comfort measures, and straining to finish in one try worsens the hemorrhoids. Takeaway: Soft stool and less straining are the first comfort plan for postpartum hemorrhoids.",
     "type": "multiple-choice",
     "options": [
       {
         "id": "a",
         "text": "Fiber, fluids, a sitz soak if it helps, and do not strain on the toilet.",
-        "rationale": "Soft stool and less straining are the comfort plan."
+        "rationale": "Fiber, fluids, a sitz soak, and not straining keep the stool soft and reduce the pressure that worsens hemorrhoid pain."
       },
       {
         "id": "b",
-        "text": "Strain harder so the bowel empties in one push.",
-        "rationale": "Straining worsens hemorrhoids."
+        "text": "Take a daily stimulant laxative so the bowel empties quickly and straining is not needed.",
+        "rationale": "A laxative can be part of a provider's plan when fiber and fluids are not enough. The client should not start one to force a fast emptying."
       },
       {
         "id": "c",
-        "text": "Stop all fluids so stools are smaller.",
-        "rationale": "Low fluid makes hard stool and more pain."
+        "text": "Delay the first bowel movement for several days and sit on a soft ring for most of the day.",
+        "rationale": "A brief rest on a soft seat is reasonable. Delaying the bowel movement for several days makes the next stool harder and is not the comfort plan."
       },
       {
         "id": "d",
-        "text": "Use a leftover steroid cream from a friend indefinitely.",
-        "rationale": "A friend's cream and an open-ended steroid are not the plan."
+        "text": "Use witch-hazel pads and a warm sitz soak, and strain a little so the stool passes in one try.",
+        "rationale": "Witch hazel and a sitz soak are reasonable comfort measures. Straining, even a little, worsens hemorrhoids and is not added so the stool finishes faster."
       }
     ],
     "correct": "a"
@@ -188,29 +188,29 @@
     "tags": [
       "herbal"
     ],
-    "stem": "The nurse is caring for a client on warfarin who wants to start ginkgo and a large garlic supplement. What should the nurse do?",
-    "rationale": "Bleeding risk goes up when those supplements are added to warfarin. The client asks the prescriber. The nurse does not adjust the dose.",
+    "stem": "The nurse is caring for a client on warfarin who wants to start ginkgo and a large garlic supplement. What should the nurse do first?",
+    "rationale": "Ginkgo and a large garlic supplement can add to bleeding risk with warfarin, so the nurse tells the client to check with the prescriber before starting them. Calling the supplements natural does not mean they leave warfarin unchanged. Keeping the prescribed warfarin dose is right, and starting both products until the next routine INR leaves a new bleeding risk unreviewed. Garlic in food is not the same as a concentrated supplement, so starting the garlic product alone is still a prescriber question. Takeaway: Bleeding-risk supplements are not added to warfarin until the prescriber has reviewed them.",
     "type": "multiple-choice",
     "options": [
       {
         "id": "a",
         "text": "Tell the client these can add to bleeding risk and to check with the prescriber before starting them.",
-        "rationale": "Ginkgo and garlic supplements can increase bleeding with warfarin. The prescriber decides."
+        "rationale": "Ginkgo and garlic supplements can increase bleeding with warfarin. The prescriber decides whether they can be started. The nurse does not change the warfarin dose."
       },
       {
         "id": "b",
-        "text": "Say supplements are natural so they cannot affect warfarin.",
-        "rationale": "Natural does not mean safe with an anticoagulant."
+        "text": "Say these supplements are natural, so they cannot change the way warfarin works.",
+        "rationale": "A food flavor in cooking is a different situation from a concentrated supplement. Natural does not mean a product cannot change the way warfarin works."
       },
       {
         "id": "c",
-        "text": "Double the warfarin so the supplements are covered.",
-        "rationale": "The nurse does not change the warfarin dose."
+        "text": "Keep the warfarin dose unchanged, start both supplements, and check the INR at the next routine visit.",
+        "rationale": "Keeping the prescribed dose is right, and a routine INR is reasonable when the medicines are already stable. A new bleeding-risk product is a prescriber question before it is started."
       },
       {
         "id": "d",
-        "text": "Stop the warfarin today so the supplements can start.",
-        "rationale": "Stopping warfarin without the prescriber can clot a client who needs it."
+        "text": "Start the garlic supplement only, because garlic in food is safe, and add ginkgo later if the client feels well.",
+        "rationale": "Garlic in meals is reasonable. A concentrated garlic supplement can still add to bleeding with warfarin, so it is not started alone while ginkgo waits."
       }
     ],
     "correct": "a"
@@ -225,28 +225,28 @@
       "hydration"
     ],
     "stem": "The nurse is caring for a client who asks how to watch hydration at home. Which teaching is best?",
-    "rationale": "Thirst, urine color, and dizziness are home clues. Follow a fluid limit when one exists. A sudden weight change is reported.",
+    "rationale": "Home hydration teaching uses thirst, a dry mouth, darker urine, and dizziness on standing, and the client drinks unless a fluid limit was ordered. On a fluid limit, soup, ice, and juice count, so tracking water only underestimates intake. Drinking extra on a hot day and skipping fluids the next morning does not undo today's extra fluid. Clinic weights are useful, and a home weight gain the client was taught to report should not wait for the next visit just because the client is thirsty. Takeaway: Use thirst, urine color, and dizziness at home, and follow a fluid limit when one was ordered.",
     "type": "multiple-choice",
     "options": [
       {
         "id": "a",
         "text": "Notice thirst, a dry mouth, darker urine, and dizziness on standing, and drink unless a fluid limit was ordered.",
-        "rationale": "Those are practical signs. A fluid limit, if ordered, still wins."
+        "rationale": "Thirst, a dry mouth, darker urine, and dizziness on standing are practical home signs. A fluid limit, if one was ordered, still wins over drinking to thirst."
       },
       {
         "id": "b",
-        "text": "Drink nothing unless a laboratory number is in hand.",
-        "rationale": "Waiting for a lab at home is not how ordinary hydration works."
+        "text": "On a fluid limit, count water only, and leave soup, ice, and juice out of the daily total.",
+        "rationale": "Tracking the largest drink is a start. A fluid limit includes soup, ice, and juice, so counting only plain water underestimates the daily total."
       },
       {
         "id": "c",
-        "text": "A fluid limit for heart failure means drink as much as possible.",
-        "rationale": "A limit means the opposite."
+        "text": "If a fluid limit was ordered, drink extra on a hot day and skip fluids the next morning to make up for it.",
+        "rationale": "A hot day can be a reason to ask whether the limit should change. It is not a reason to ignore the limit and skip fluids the next morning to make up for it."
       },
       {
         "id": "d",
-        "text": "Weight does not matter if the client feels thirsty.",
-        "rationale": "A sudden weight jump can be fluid, not thirst. Heart-failure clients were taught to report it."
+        "text": "Weigh at clinic visits only, and wait to report a home weight gain if the client is thirsty.",
+        "rationale": "Clinic weights are a useful check. Thirst can mean the client needs fluid, and a sudden weight gain can mean retained fluid that should be reported before the next visit."
       }
     ],
     "correct": "a"
@@ -261,28 +261,28 @@
       "comfort"
     ],
     "stem": "The nurse is caring for a client who is anxious and in pain after a procedure. The ordered analgesic is not due for an hour. What else can the nurse do?",
-    "rationale": "Position, bladder, linens, quiet, and breathing are real interventions. They do not replace the next dose, and they do not justify an early dose or a restraint.",
+    "rationale": "While the ordered analgesic is not due for an hour, the nurse can still reposition the client, treat a full bladder or a wrinkled sheet, dim the room, and breathe with the client. Asking the provider about an earlier dose is reasonable if those measures are not enough, and giving half the next tablet before there is an order is still an early dose. Telling the client to wait quietly while leaving a bad position or a full bladder untreated withholds comfort that is available now. A dim room can help, and leaving an anxious client alone until the dose is due is not a pain plan. Takeaway: Non-drug comfort is real care while the next dose is not yet due, and it does not justify giving part of that dose early.",
     "type": "multiple-choice",
     "options": [
       {
         "id": "a",
         "text": "Reposition, treat a full bladder or a wrinkled sheet, dim the room, and breathe with the client.",
-        "rationale": "Non-drug comfort still counts and may lower the pain enough to wait safely."
+        "rationale": "Repositioning, a full bladder, wrinkled linen, a quieter room, and paced breathing are real interventions that may lower pain enough to wait safely for the next dose."
       },
       {
         "id": "b",
-        "text": "Give the next dose early without an order.",
-        "rationale": "The clock and the order still bind."
+        "text": "Ask the provider for an earlier dose, and give half of the next tablet now while waiting for the answer.",
+        "rationale": "Calling the provider is reasonable when comfort measures are not enough. Giving part of the next tablet before there is an order is still an early dose."
       },
       {
         "id": "c",
-        "text": "Tell the client the pain is not real.",
-        "rationale": "Pain is what the client says. Denying it is not care."
+        "text": "Tell the client the dose works better if they wait quietly, and leave the position and the room unchanged.",
+        "rationale": "Waiting for a scheduled dose is reasonable. Quiet does not mean a bad position or a full bladder is left untreated for the hour."
       },
       {
         "id": "d",
-        "text": "Restrain the client so they cannot feel restless.",
-        "rationale": "Restlessness is not a reason for restraints."
+        "text": "Dim the room and leave so the client is not prompted to think about the pain until the dose is due.",
+        "rationale": "A dim room can help, and stepping out after the client is settled with the call light in reach is reasonable. Staying away until the dose is due leaves an anxious client alone."
       }
     ],
     "correct": "a"
@@ -297,33 +297,33 @@
       "tube-feed"
     ],
     "stem": "The nurse is giving medications through a feeding tube that was already confirmed by x-ray. Which actions are required? Select all that apply.",
-    "rationale": "Each drug is given separately, the tube is flushed as the drug instructions and the policy say, and extended-release tablets are not crushed. The nurse does not mix every drug into the formula bag.",
+    "rationale": "Medications through a confirmed feeding tube are given one at a time, with a water flush before and after as the policy and the drug instructions say, and the feeding is held for the time those instructions require. Crushing an extended-release tablet so it will pass through the tube destroys the release and is not done. Mixing every medication into the formula bag for the shift delivers the drugs too early and hides which dose was given if the tube clogs. Takeaway: Give tube medications separately, flush as directed, and do not crush extended-release tablets or park them in the formula bag.",
     "type": "sata",
     "options": [
       {
         "id": "a",
         "text": "Flush the tube with water before and after the medications, as the policy and the drug instructions say.",
-        "rationale": "A flush keeps the drug from sticking in the tube."
+        "rationale": "A water flush before and after, as the policy and the drug instructions say, keeps the drug from sticking in the tube. The flush volume follows those instructions."
       },
       {
         "id": "b",
         "text": "Give one medication at a time.",
-        "rationale": "Separate doses make it clear which drug was given if the tube clogs."
+        "rationale": "One medication at a time makes it clear which drug was given if the tube clogs. Combining doses is reasonable only when the drug instructions and the pharmacist allow that specific mix."
       },
       {
         "id": "c",
-        "text": "Crush an extended-release tablet so it fits the tube.",
-        "rationale": "Extended-release tablets are not crushed. The nurse asks for another form."
+        "text": "Crush an extended-release tablet so it will pass through the tube.",
+        "rationale": "Extended-release tablets are not crushed. Another form is requested. Intact beads sprinkled on soft food are a different product instruction, not a crushed extended-release tablet."
       },
       {
         "id": "d",
         "text": "Hold the feeding for the time the drug instructions require around that dose.",
-        "rationale": "Some drugs cannot sit in formula. The instructions set the pause."
+        "rationale": "Some drugs cannot sit in formula. The pause is the one the drug instructions require, not a guess that every drug needs the same hold."
       },
       {
         "id": "e",
         "text": "Mix all of the medications into the formula bag for the whole shift.",
-        "rationale": "Drugs are not added to a formula bag for later delivery."
+        "rationale": "A formula bag delivers drug over hours. Medications are given at the scheduled time, not mixed into the bag for the whole shift."
       }
     ],
     "correct": [
@@ -342,28 +342,28 @@
       "feeding"
     ],
     "stem": "The nurse is caring for this client. A toddler is recovering from gastroenteritis and will drink. Which fluid is the best first choice unless an order says otherwise?",
-    "rationale": "Small frequent sips of oral rehydration solution are the first step when the child will drink. Juice as the only fluid and a bottle in a sleepy flat child are the errors.",
+    "rationale": "A toddler recovering from gastroenteritis who will drink is offered an oral rehydration solution in small frequent sips, unless an order says otherwise. Diluted apple juice is a familiar taste and can worsen diarrhea without replacing salts. Flat clear soda in small sips is an old suggestion that does not replace the salts in a rehydration solution. Plain water while the child sits upright is safe positioning, and water does not replace the sodium lost in diarrhea. Takeaway: When a toddler with gastroenteritis will drink, small sips of oral rehydration solution come before juice, soda, or plain water.",
     "type": "multiple-choice",
     "options": [
       {
         "id": "a",
         "text": "An oral rehydration solution in small frequent sips.",
-        "rationale": "Small sips of a rehydration solution replace salts and water."
+        "rationale": "Small sips of an oral rehydration solution replace both water and the salts lost in diarrhea. That is the first fluid unless an order says otherwise."
       },
       {
         "id": "b",
-        "text": "Only apple juice in large amounts.",
-        "rationale": "Juice can worsen diarrhea."
+        "text": "Diluted apple juice in small sips, because the familiar taste is easier to take.",
+        "rationale": "Small sips are the right pace. A familiar taste is reasonable when it is the rehydration solution. Juice, even diluted, can worsen diarrhea and does not replace salts."
       },
       {
         "id": "c",
-        "text": "No fluids, so the vomiting urge stays quiet.",
-        "rationale": "A child who will drink needs fluid. Withholding it prolongs dehydration."
+        "text": "Flat clear soda in small frequent sips until a meal sounds appealing.",
+        "rationale": "Small frequent sips are right. Soda does not replace the salts in an oral rehydration solution and can worsen stool. It is not the first fluid when the solution is available."
       },
       {
         "id": "d",
-        "text": "A bottle of water given while the child is lying flat and sleepy.",
-        "rationale": "A sleepy child lying flat should not be given a bottle. Aspiration is the risk."
+        "text": "Plain water in small sips while the child sits upright and is awake.",
+        "rationale": "Upright and awake is the safe way to drink. Water is a short bridge only if rehydration solution is truly unavailable and the child is stable. It does not replace sodium."
       }
     ],
     "correct": "a"
@@ -377,29 +377,29 @@
     "tags": [
       "sleep-comfort"
     ],
-    "stem": "A hospitalized toddler will not settle at bedtime. Which action should the nurse take?",
-    "rationale": "A familiar object and a short routine help. Lectures, false promises, and a disabled call light do not.",
+    "stem": "A hospitalized toddler will not settle at bedtime. Which action is best for the nurse to take?",
+    "rationale": "A hospitalized toddler who will not settle is offered a familiar blanket or a short parent routine if infection rules allow it. A new toy and a long story from the nurse can be an extra, and they do not replace the home routine that already settles the child. The intravenous site is checked on the ordered schedule, not by waking the child every hour through the night. Sending the parent away so the child practices settling alone removes the familiar person when that person may stay. Takeaway: A hospitalized toddler settles with a familiar object and a short parent routine, not a new nighttime program.",
     "type": "multiple-choice",
     "options": [
       {
         "id": "a",
         "text": "Offer a familiar blanket or a short parent routine if infection rules allow it.",
-        "rationale": "Familiar comfort settles a toddler better than a new explanation."
+        "rationale": "A familiar blanket or a short parent routine, when infection rules allow it, matches how a toddler settles. A new explanation does not."
       },
       {
         "id": "b",
-        "text": "Explain the unit schedule in detail for twenty minutes.",
-        "rationale": "A long explanation does not settle a toddler."
+        "text": "Offer a new toy and a long story from the nurse in place of the home bedtime routine.",
+        "rationale": "A story and a comfort object can help, and a new toy is reasonable as an extra. A brand-new routine does not replace the parent's short routine when the parent may stay."
       },
       {
         "id": "c",
-        "text": "Promise the IV will be removed if the child sleeps.",
-        "rationale": "A false promise breaks trust."
+        "text": "Wake the child every hour through the night to inspect the intravenous site.",
+        "rationale": "More frequent intravenous checks are reasonable if the site is suspect. Waking the child every hour through the night is not the bedtime plan and prevents sleep."
       },
       {
         "id": "d",
-        "text": "Turn off the call light so the crying is not heard.",
-        "rationale": "The call light stays available. Crying is assessed, not silenced by disabling the light."
+        "text": "Ask the parent to leave for the night so the child can practice settling alone in the hospital.",
+        "rationale": "A parent stepping out briefly is reasonable. Sending the parent away for the night so the child practices settling alone is not the plan for a hospitalized toddler."
       }
     ],
     "correct": "a"
@@ -414,28 +414,28 @@
       "dehydration"
     ],
     "stem": "The nurse is caring for this client. A toddler with diarrhea has a dry mouth, no tears, and no wet diaper for many hours. What is the priority?",
-    "rationale": "Dry mouth, no tears, and hours without urine are treated now with the ordered rehydration. Do not send this child home on juice.",
+    "rationale": "A toddler with diarrhea, a dry mouth, no tears, and no wet diaper for many hours needs the ordered rehydration now, with the nurse staying. Starting oral rehydration and waiting until morning if there is still no urine is too late for this picture. Crackers and an ordered antiemetic can follow once fluid is going in, and they do not replace rehydration. Documenting the dry mouth and reassessing urine at the next scheduled round records the problem without treating it. Takeaway: Dry mouth, no tears, and hours without urine in a toddler are treated now, not at the next routine check.",
     "type": "multiple-choice",
     "options": [
       {
         "id": "a",
         "text": "Start the ordered rehydration and stay with the child. This is not a wait-until-morning finding.",
-        "rationale": "No urine for many hours plus dry signs is dehydration that is treated now."
+        "rationale": "No urine for many hours plus a dry mouth and no tears is dehydration that is treated now with the ordered rehydration. The nurse stays with the child."
       },
       {
         "id": "b",
-        "text": "Offer only crackers and wait overnight.",
-        "rationale": "Solids do not replace the fluid deficit in a child with no urine."
+        "text": "Start oral rehydration and have the child seen in the morning if there is still no wet diaper.",
+        "rationale": "Oral rehydration is part of care when the child will drink. A morning visit is reasonable for a child who is wet, alert, and keeping fluids down, not for hours without urine plus dry signs."
       },
       {
         "id": "c",
-        "text": "Give an anti-diarrheal from home without an order.",
-        "rationale": "A leftover drug is not the plan, and some of those drugs are wrong in children."
+        "text": "Offer crackers and an antiemetic if one is ordered, and recheck the diaper at the next vital-sign round.",
+        "rationale": "Crackers and an ordered antiemetic can follow once fluid is going in. A routine recheck is reasonable after treatment has started, not instead of rehydration."
       },
       {
         "id": "d",
-        "text": "Encourage apple juice until the next clinic day.",
-        "rationale": "Juice can worsen the stool, and this child should not wait."
+        "text": "Document the dry mouth and no tears, and reassess urine output at the next scheduled round.",
+        "rationale": "Documentation is required and is not the action. A later reassessment is reasonable after fluids have been started. The child needs rehydration now."
       }
     ],
     "correct": "a"
@@ -449,29 +449,29 @@
     "tags": [
       "breast"
     ],
-    "stem": "A postpartum client says breastfeeding hurts and wants to stop on the sore side. The breast is full, not red, and she has no fever. What should the nurse teach?",
-    "rationale": "Fix the latch and keep emptying the breast. Mastitis is a different picture: fever and a red painful wedge.",
+    "stem": "A postpartum client says breastfeeding hurts and wants to stop on the sore side. The breast is full, not red, and she has no fever. What is the best teaching for the nurse to give?",
+    "rationale": "A full breast that hurts, without redness or fever, is a latch and emptying problem, not a reason to stop that side. The nurse teaches a latch check, continued emptying, and comfort measures. Resting the sore breast for the rest of the day leads to more fullness. Being seen today matters if fever or a red wedge appears, and stopping that side until mastitis is ruled out worsens engorgement when those signs are absent. Formula for the rest of the day can be part of a lactation plan for damaged nipples, and routine replacement of a full, non-red breast reduces the stimulation it needs. Takeaway: With no fever and no red wedge, fix the latch and keep emptying the breast.",
     "type": "multiple-choice",
     "options": [
       {
         "id": "a",
         "text": "Check the latch, keep emptying the breast, and use comfort measures. Stopping that side will make engorgement worse.",
-        "rationale": "A painful latch is fixed. Emptying continues when there is no fever or red wedge."
+        "rationale": "A painful latch is corrected and the breast keeps being emptied when there is no fever and no red wedge. Stopping that side makes engorgement worse."
       },
       {
         "id": "b",
-        "text": "Bind both breasts and drink nothing.",
-        "rationale": "Binding and dehydration worsen engorgement."
+        "text": "Rest the sore breast for the rest of the day and pump only if it becomes hard.",
+        "rationale": "A short position change can ease nipple pain. Resting the breast for the day, and pumping only if it becomes hard, leads to more fullness when there is no infection sign."
       },
       {
         "id": "c",
-        "text": "Assume mastitis and stop all feeding.",
-        "rationale": "No fever and no red wedge is not mastitis. Stopping all feeding is the wrong first step."
+        "text": "Be seen today and stop feeding on the sore side until a provider says it is not mastitis.",
+        "rationale": "Being seen is right if fever or a red wedge appears. This breast is full, not red, and there is no fever, so the latch and emptying come before stopping that side."
       },
       {
         "id": "d",
-        "text": "Give the baby only water for two days.",
-        "rationale": "Water is not nutrition for a newborn, and it does not fix the latch."
+        "text": "Use formula for the rest of the day so the nipple can rest, then resume breastfeeding tomorrow.",
+        "rationale": "A short rest with supplementation can be part of a plan a lactation specialist recommends for damaged nipples. Routine formula for a full, non-red breast reduces stimulation."
       }
     ],
     "correct": "a"
@@ -486,28 +486,28 @@
       "perineum"
     ],
     "stem": "The nurse is caring for a client who, after a vaginal birth, has perineal pain and swelling, no heavy bleeding, and a firm fundus. Which comfort measure should the nurse use?",
-    "rationale": "Ice, a sitz bath when it is time, and a peri bottle are the comfort measures. Keep massaging only if the fundus is boggy or bleeding is heavy.",
+    "rationale": "Perineal pain and swelling after a vaginal birth, with light bleeding and a firm fundus, is treated with ice early if the unit uses it, a sitz soak later, and a peri bottle with warm water during urination. Fundal massage every five minutes is for a boggy uterus or heavy bleeding, not a firm fundus. A warm sitz soak is the later comfort measure, and skipping ice in the first hour because the client prefers warmth misses the early swelling plan. An ordered analgesic is appropriate, and a firm fundus is not a reason to skip the peri bottle. Takeaway: Local ice, a later sitz soak, and a peri bottle ease perineal pain when the fundus is already firm.",
     "type": "multiple-choice",
     "options": [
       {
         "id": "a",
         "text": "Ice early if the unit uses it, a sitz soak later, and a peri bottle with warm water during urination.",
-        "rationale": "Those measures ease swelling and the sting of urine. The fundus is already firm."
+        "rationale": "Ice early if the unit uses it, a sitz soak later, and a peri bottle during urination ease swelling and the sting of urine. The fundus is already firm, so massage is not the comfort measure."
       },
       {
         "id": "b",
         "text": "Fundal massage every five minutes even though the uterus is firm and bleeding is light.",
-        "rationale": "Massage of a firm uterus with light bleeding is unnecessary and painful."
+        "rationale": "Fundal massage is reasonable when the uterus is boggy or bleeding is heavy. Massage every five minutes of a firm uterus with light bleeding is unnecessary and painful."
       },
       {
         "id": "c",
-        "text": "A heating pad on the highest setting directly on the stitches in the first hour.",
-        "rationale": "High heat on fresh stitches is not the early plan."
+        "text": "Offer a warm sitz soak now, in the first hour, and skip ice because the client prefers warmth.",
+        "rationale": "Honoring a warmth preference is reasonable when both choices fit the timing. In the first hour, ice is the early local measure if the unit uses it, and the sitz soak comes later."
       },
       {
         "id": "d",
-        "text": "Tell her pain means she is not trying hard enough.",
-        "rationale": "Pain is treated. It is not a character flaw."
+        "text": "Give the ordered analgesic and skip the peri bottle, because the fundus is firm and bleeding is light.",
+        "rationale": "An ordered analgesic is appropriate for pain. A firm fundus means massage is not needed. The peri bottle, and ice or a later soak, are still the perineal plan."
       }
     ],
     "correct": "a"
@@ -522,28 +522,28 @@
       "cane"
     ],
     "stem": "The nurse is teaching a 12-year-old with a weak right leg to walk with a cane. Place the steps in order.",
-    "rationale": "Cane on the strong side, cane and weak leg together, then the strong leg. Looking down at the feet the whole time throws the child off balance.",
+    "rationale": "The cane is held on the strong side so it can share the load with the weak right leg. The cane and the weak leg move together, then the strong leg follows. Looking ahead, rather than down at the feet the whole time, keeps balance. Putting the cane on the weak side, moving the weak leg before the cane is down, or stepping with the strong leg first leaves the weak leg unsupported. Takeaway: Cane on the strong side, move it with the weak leg, then the strong leg, and look ahead.",
     "type": "ordered-response",
     "options": [
       {
         "id": "hold",
         "text": "Hold the cane on the strong side.",
-        "rationale": "The cane and the weak leg share the load. The cane is on the strong side."
+        "rationale": "The cane is held on the strong side so it and the weak leg share the load. Placing it on the weak side is the step that comes first to correct, before any walking pattern."
       },
       {
         "id": "move",
         "text": "Move the cane and the weak leg together.",
-        "rationale": "They move as a pair."
+        "rationale": "The cane and the weak leg move together so the cane is on the ground when the weak leg bears weight. Moving the weak leg alone leaves it unsupported."
       },
       {
         "id": "strong",
         "text": "Then move the strong leg.",
-        "rationale": "The strong leg follows."
+        "rationale": "The strong leg follows after the cane and the weak leg have moved. Stepping with the strong leg first changes the support the cane was placed to give."
       },
       {
         "id": "look",
         "text": "Look ahead, not down at the feet the whole time.",
-        "rationale": "Looking down throws balance."
+        "rationale": "Looking ahead keeps balance. A brief glance at the feet while learning the pattern is reasonable. Looking down the whole time throws the child off balance."
       }
     ],
     "correct": [
@@ -562,29 +562,29 @@
     "tags": [
       "pressure"
     ],
-    "stem": "A child has a reddened area under a splint strap that does not blanch. Which action should the nurse take?",
-    "rationale": "A nonblanchable red area under a device is pressure injury until proven otherwise. The nurse removes the pressure, protects the skin, and tells the provider. The nurse does not tighten the strap.",
+    "stem": "A child has a reddened area under a splint strap that does not blanch. Which action should the nurse take first?",
+    "rationale": "A reddened area under a splint strap that does not blanch is pressure injury until proven otherwise. The nurse loosens or removes the source of pressure, protects the skin, and notifies the provider. Padding the skin while leaving the strap at the same tightness lets the pressure continue. Documenting the color and leaving the strap until tomorrow leaves the injury in place overnight. Shifting the strap onto the same red skin and waiting for the next hourly round does not take the pressure off now. Takeaway: Nonblanchable redness under a device means the pressure comes off and the provider is told now.",
     "type": "multiple-choice",
     "options": [
       {
         "id": "a",
         "text": "Loosen or remove the source of pressure, protect the skin, and notify the provider.",
-        "rationale": "Device pressure is taken off the skin and reported."
+        "rationale": "Device pressure is taken off the skin, the area is protected, and the provider is notified. A nonblanchable red area is not watched in place."
       },
       {
         "id": "b",
-        "text": "Tighten the strap so the splint does not shift.",
-        "rationale": "More pressure makes the injury worse."
+        "text": "Pad the reddened skin and leave the strap at the same tightness so the splint does not shift.",
+        "rationale": "Padding can protect intact skin, and keeping alignment is reasonable while the pressure is moved off the red area. Leaving the same tightness on a nonblanchable area lets the injury continue."
       },
       {
         "id": "c",
         "text": "Document the color and leave the strap as it is until tomorrow.",
-        "rationale": "A nonblanchable area is not left under pressure overnight."
+        "rationale": "A note about color is part of the record. A nonblanchable area is not left under pressure until tomorrow. A later check is reasonable after the pressure is off and the provider knows."
       },
       {
         "id": "d",
-        "text": "Massage the red area firmly and then reapply the strap.",
-        "rationale": "Massage of a pressure area is not the treatment."
+        "text": "Document the color, shift the strap to a new spot on the same red skin, and recheck at the next hourly round.",
+        "rationale": "An hourly recheck is reasonable after the pressure is relieved and the provider is notified. Moving the strap onto the same red skin leaves the pressure on the injured area."
       }
     ],
     "correct": "a"
@@ -599,33 +599,33 @@
       "elimination"
     ],
     "stem": "The nurse is caring for a client on a psychiatric unit who has not voided for 10 hours, has a firm bulge above the pubic bone, and is uncomfortable. Which actions should the nurse include? Select all that apply.",
-    "rationale": "A firm suprapubic bulge and hours without urine are a full bladder. Try a safe private position, then scan or catheterize as allowed. Do not dismiss it as behavior.",
+    "rationale": "Ten hours without urine, a firm bulge above the pubic bone, and discomfort are a full bladder. The nurse helps the client to a private toilet position if it is safe, assesses the bulge instead of offering more water as the only action, and catheterizes or scans as the order and policy allow if the client still cannot void. Another liter of fluid with a recheck in four hours adds volume to a bladder that is not emptying. An ordered anxiety medicine may treat anxiety, and it does not empty a firm bladder. Takeaway: A firm suprapubic bulge after hours without urine is emptied, not treated as thirst or anxiety alone.",
     "type": "sata",
     "options": [
       {
         "id": "a",
         "text": "Help the client to a private toilet position if it is safe.",
-        "rationale": "Position and privacy often start the stream."
+        "rationale": "A private toilet position, when it is safe, often starts the stream. Privacy is the first try before a scan or a catheter."
       },
       {
         "id": "b",
         "text": "Assess the bulge and the discomfort instead of offering more water as the only action.",
-        "rationale": "A full bladder is the problem. More water without emptying it adds pain."
+        "rationale": "The bulge and the discomfort are assessed as a full bladder. More water is reasonable when the bladder is empty and the client is dry, not as the only action here."
       },
       {
         "id": "c",
-        "text": "Ignore it because psychiatric clients do not get urinary retention.",
-        "rationale": "Retention happens on every unit, including after some medications."
+        "text": "Encourage another liter of fluid and recheck the bladder in 4 hours.",
+        "rationale": "Fluids are reasonable when the client is dry and the bladder is empty. Adding a liter to a firm suprapubic bulge increases pain. A later recheck follows emptying, not a four-hour wait."
       },
       {
         "id": "d",
         "text": "Catheterize or scan as the order and policy allow if the client still cannot void.",
-        "rationale": "If position fails, the bladder is measured or emptied as ordered."
+        "rationale": "If a safe position does not produce urine, the bladder is measured or emptied as the order and policy allow. A scan or catheter is not the first try when the client can use the toilet."
       },
       {
         "id": "e",
-        "text": "Tell the client discomfort is attention-seeking and walk away.",
-        "rationale": "Pain and a full bladder are not a personality problem."
+        "text": "Offer an as-needed anxiety medicine if one is ordered, and treat the discomfort as anxiety until the next void.",
+        "rationale": "An ordered anxiety medicine may be appropriate for anxiety after retention is addressed. A firm bulge and 10 hours without urine are a full bladder, not anxiety until the next void."
       }
     ],
     "correct": [
@@ -644,7 +644,7 @@
       "intake"
     ],
     "stem": "The nurse is caring for this client. A toddler's flowsheet is shown. Select the findings that mean the child is not keeping up with fluid loss.",
-    "rationale": "Refusing drinks, no urine for hours, a dry mouth, and no tears are the dehydration findings. A short nap with a child who wakes, pink and warm, is not the danger by itself.",
+    "rationale": "The toddler is not keeping up with fluid loss when drinks are refused, there has been no wet diaper since 0800, and the mouth is dry with no tears. Those three findings are the ones to select. A short nap at 1300, in a child who wakes to a parent's voice and is pink and warm, is not by itself a sign of failing hydration. Playing with a wet diaper at 0800 was the earlier, better picture. Takeaway: Refused drinks, hours without urine, and a dry mouth with no tears are the dehydration findings, not a short nap in a child who wakes and is pink.",
     "type": "highlight-table",
     "columns": [
       "Time",
@@ -678,19 +678,19 @@
             "id": "no-po",
             "text": "refused all drinks",
             "selectable": true,
-            "rationale": "Refusing all drinks while diarrhea continues is a fluid problem."
+            "rationale": "Refusing all drinks while diarrhea continues is a fluid problem and is selected. A child who is drinking the rehydration solution is a different picture."
           },
           {
             "id": "no-urine",
             "text": "no wet diaper since 0800",
             "selectable": true,
-            "rationale": "Hours without urine in a toddler is a dehydration sign."
+            "rationale": "No wet diaper since 0800 is hours without urine and is a dehydration sign in this toddler. A wet diaper at the earlier check was the better finding."
           },
           {
             "id": "dry",
             "text": "dry mouth, no tears",
             "selectable": true,
-            "rationale": "Dry mouth and no tears support dehydration."
+            "rationale": "A dry mouth and no tears support dehydration and are selected with the refused drinks and the absent urine."
           }
         ]
       },
@@ -703,7 +703,7 @@
             "id": "nap",
             "text": "asleep after a short nap",
             "selectable": true,
-            "rationale": "A short nap in a child who wakes, pink and warm, is not by itself a sign of failing hydration."
+            "rationale": "A short nap is reasonable in a child who then wakes, is pink and warm, and responds to a parent's voice. Sleep alone is not the sign that fluid loss is winning."
           },
           {
             "text": "wakes to a parent's voice"

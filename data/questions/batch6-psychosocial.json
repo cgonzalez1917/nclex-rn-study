@@ -11,7 +11,7 @@
       "transference"
     ],
     "stem": "The nurse is caring for a client who scowls and says, 'You are just like my sister. You only pretend to care.' Which response is most therapeutic?",
-    "rationale": "The feeling is named and the client is asked about what is happening now. Arguing that the nurse is different, or digging into the sister before the client is ready, misses the present feeling.",
+    "rationale": "When the client says the nurse is just like the sister and only pretends to care, the nurse names the anger and asks what is happening between them right now. Saying the nurse is nothing like the sister makes the talk about the nurse. Asking why the client would say something rude scolds and puts the client on the defensive. Moving the hour to the sister's usual behavior leaves the feeling that is in the room now. Takeaway: Name the feeling and stay with what is happening now, rather than defending yourself or shifting to the sister's past.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -32,17 +32,17 @@
       {
         "id": "deny",
         "text": "I am nothing like your sister, so that comment is unfair.",
-        "rationale": "Defending oneself shuts the feeling down and makes the conversation about the nurse."
+        "rationale": "Defending yourself shuts the feeling down and makes the talk about the nurse. Correcting a factual mix-up is reasonable after the feeling is acknowledged, if the client asks who the nurse is."
       },
       {
         "id": "why",
         "text": "Why would you say something that rude to someone who is helping you?",
-        "rationale": "Why questions and scolding put the client on the defensive."
+        "rationale": "A why question paired with scolding puts the client on the defensive. Asking what happened is reasonable when the wording stays with the present feeling and does not judge the client."
       },
       {
         "id": "past",
-        "text": "We should spend this hour listing every conflict you have ever had with your sister.",
-        "rationale": "A long history hunt ignores the anger that is in the room now."
+        "text": "Tell me about your sister and what she usually does that makes you angry.",
+        "rationale": "Moving the talk to the sister's past behavior leaves the feeling that is in the room now. That history is reasonable later, when the client wants to discuss the relationship and the present feeling has been heard."
       }
     ]
   },
@@ -58,7 +58,7 @@
       "crisis"
     ],
     "stem": "An adult arrives after a sexual assault and is willing to stay for care. The client is shaking and says, 'Do not make me talk, and do not let anyone else in.' What should the nurse do?",
-    "rationale": "The client keeps as much control as possible. The nurse stays nearby, offers choices, and does not force a story. If a forensic exam is being considered, washing and changing can wait until that choice is made.",
+    "rationale": "After a sexual assault, when the adult is willing to stay and asks not to be made to talk and not to have anyone else in, the nurse provides a private space, stays available, offers choices, and does not push the client to wash or retell the event. A detailed account now so the record can be finished in one sitting removes control. A shower and a change of clothes can destroy evidence if a forensic exam is still a choice. A sedative so the client can sleep and talk tomorrow ignores the request for control and can affect a later exam. Takeaway: Offer privacy, presence, and choices, and do not push washing or a retelling while a forensic exam is still undecided.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -78,18 +78,18 @@
       },
       {
         "id": "group",
-        "text": "Bring several staff in so the client can tell the whole story once to everyone.",
-        "rationale": "A crowd and a forced account take control away from the client."
+        "text": "Ask the client to describe the assault in detail now so the record can be completed in one sitting.",
+        "rationale": "A forced account removes control, and the client asked not to talk. A detailed history is reasonable later if the client chooses a forensic exam and is ready to speak."
       },
       {
         "id": "shower",
         "text": "Send the client to shower and change so they will feel better before any exam.",
-        "rationale": "Washing first can destroy evidence if the client later chooses a forensic exam."
+        "rationale": "Washing and changing can destroy evidence if the client later chooses a forensic exam. A shower is reasonable after that choice is made and evidence is no longer a concern."
       },
       {
         "id": "leave",
-        "text": "Leave the client alone in the hall so they have space to calm down.",
-        "rationale": "The client should not be left alone and exposed. Privacy is a room, not abandonment."
+        "text": "Offer a sedative so the client can sleep and talk about the assault tomorrow.",
+        "rationale": "A sedative for the nurse's convenience ignores the request for control and can affect a later exam. Medicine for anxiety is reasonable when the client asks for it and the provider orders it."
       }
     ]
   },
@@ -105,7 +105,7 @@
       "safety"
     ],
     "stem": "The nurse is caring for a client who has been hopeless for weeks and now suddenly seems calm. The client says, 'I gave my dog to my neighbor so he will be loved.' What is the nurse's priority?",
-    "rationale": "Giving away something precious, plus a sudden calm after despair, can mean a suicide plan. The nurse asks directly and stays with the client. The calm is not treated as recovery.",
+    "rationale": "Giving a dog to a neighbor so the dog will be loved, after weeks of hopelessness and a sudden calm, can mean a suicide plan. The nurse asks directly whether the client is thinking of suicide and stays with the client. Saying the calm is a relief and ending the visit, thanking the client for the dog's new home, or waiting for the next group leaves a possible plan in place. Takeaway: Ask directly about suicide and stay when hopelessness turns suddenly calm and the client gives away something precious.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -126,17 +126,17 @@
       {
         "id": "glad",
         "text": "Say, 'I am glad you finally feel peaceful,' and end the visit.",
-        "rationale": "Sudden peace after hopelessness is a warning, not a reason to leave."
+        "rationale": "Sudden peace after weeks of hopelessness is a warning, not a reason to end the visit. Sharing gladness is reasonable when the calm follows treatment and there is no plan, gift of belongings, or other warning."
       },
       {
         "id": "dog",
-        "text": "Spend the visit discussing dog-training tips so the neighbor does well.",
-        "rationale": "The dog is a clue. Pet advice does not address safety."
+        "text": "Thank the client for finding the dog a home and ask how the neighbor will care for it.",
+        "rationale": "Giving away the dog is a warning, not a topic for pet-care talk. Asking about the pet is reasonable after the client has been asked directly about suicide and is safe."
       },
       {
         "id": "later",
-        "text": "Write a note to ask about mood at the next routine appointment.",
-        "rationale": "Waiting for another day leaves a possible plan in place."
+        "text": "Note the calm mood and reassess suicide risk at the next scheduled group.",
+        "rationale": "Sudden calm after hopelessness, plus giving away the dog, is assessed now. A later group note is reasonable after a direct question and a safety plan are already in place."
       }
     ]
   },
@@ -152,7 +152,7 @@
       "withdrawal"
     ],
     "stem": "The nurse is caring for a client in alcohol withdrawal who is tremulous. A family member arrives with a beer and says, 'One drink will stop the shakes.' What should the nurse do?",
-    "rationale": "Alcohol is not the treatment on the unit. The nurse refuses the drink without shaming the client, and uses the ordered withdrawal plan.",
+    "rationale": "Alcohol is not the treatment for tremulous withdrawal on the unit. The nurse refuses the beer, explains that the ordered treatment is used instead, and does not shame the client. Letting the client drink because the tremor is easy to see replaces monitored care with alcohol. Telling the family the shakes are harmless and that no medicine is needed skips treatment. Locking the beer at the desk and offering it if the tremor gets worse keeps alcohol as a backup. Takeaway: Refuse the drink without shaming the client, and use the ordered withdrawal plan.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -167,23 +167,23 @@
     "options": [
       {
         "id": "refuse",
-        "text": "Do not allow the beer. Explain that the ordered treatment is used instead, without shaming the client.",
-        "rationale": "A drink is not the hospital treatment. Respect stays, and the medical plan continues."
+        "text": "Refuse the beer. Explain that the ordered treatment is used instead, and speak without shaming the client.",
+        "rationale": "A drink is not the hospital treatment. The beer is refused, the ordered plan continues, and the client is not shamed."
       },
       {
         "id": "allow",
-        "text": "Let the client drink it in the room if the tremor is visible.",
-        "rationale": "Supplying alcohol does not replace monitored withdrawal care."
+        "text": "Let the client drink the beer in the room if the tremor is easy to see.",
+        "rationale": "Supplying alcohol does not replace monitored withdrawal care. A conversation about craving is reasonable while the drink itself is refused and the ordered plan continues."
       },
       {
         "id": "shame",
-        "text": "Tell the family they are foolish and send them away without an explanation.",
-        "rationale": "The drink is refused, but insulting the family does not teach the plan."
+        "text": "Tell the family the beer is forbidden, the shakes are harmless, and no medicine is needed.",
+        "rationale": "Calling the shakes harmless and skipping treatment is unsafe. Explaining the unit rule is reasonable when it is paired with the ordered withdrawal plan."
       },
       {
         "id": "hide",
-        "text": "Hide the beer and tell the client it was never here.",
-        "rationale": "Deceit breaks trust. The refusal should be honest."
+        "text": "Lock the beer at the desk and tell the client it can be used if the tremor gets worse.",
+        "rationale": "Keeping alcohol as a backup is not the treatment and misleads the client about the plan. Securing an unsafe item is reasonable when the client is told it will not be used and the ordered treatment is given."
       }
     ]
   },
@@ -200,7 +200,7 @@
       "opioid"
     ],
     "stem": "The nurse is reviewing the client record. For each client, select every priority that applies. More than one may apply.",
-    "rationale": "Alcohol withdrawal can progress to seizures, so precautions and comfort treatment both matter. Opioid withdrawal with stable vitals is treated for comfort. Stimulant toxicity needs a cool quiet setting and heart monitoring.",
+    "rationale": "Heavy daily alcohol stopped two days ago, with sweating, a coarse tremor, and a fast pulse, needs seizure precautions and ordered comfort measures and fluids. Heroin stopped yesterday, with yawning, a runny nose, dilated pupils, and cramps, and with pulse and blood pressure near the client's usual numbers, needs comfort measures and fluids, not seizure precautions as the lead plan and not a cool monitored room as the priority. Cocaine an hour ago, with hot skin, a pulse of 140, and frightened pacing, needs a calm cool room and heart monitoring. Cooling is not the lead plan for alcohol withdrawal, and seizure precautions are not the defining plan for this stimulant picture. Takeaway: Alcohol withdrawal gets seizure precautions and comfort care, stable opioid withdrawal gets comfort care, and stimulant toxicity gets a cool quiet room and heart monitoring.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -229,17 +229,17 @@
       {
         "id": "alc",
         "text": "Stopped heavy daily alcohol two days ago. Now sweating, with a coarse tremor and a fast pulse.",
-        "rationale": "Alcohol withdrawal can seize. Comfort care is part of the same plan. Cooling is not the lead priority."
+        "rationale": "Alcohol withdrawal can seize, so seizure precautions and ordered comfort measures both apply. A calm cool room with heart monitoring is the stimulant plan, not the lead priority here."
       },
       {
         "id": "opi",
         "text": "Stopped heroin yesterday. Yawning, runny nose, dilated pupils, and cramps. Pulse and blood pressure are near the client's usual numbers.",
-        "rationale": "This picture is uncomfortable opioid withdrawal. It does not carry the same seizure risk as alcohol withdrawal when vitals are stable."
+        "rationale": "Yawning, a runny nose, cramps, and stable vital signs are uncomfortable opioid withdrawal. Comfort measures and fluids are the priority. Seizure precautions are the alcohol plan, and a cool monitored room is the stimulant plan."
       },
       {
         "id": "stim",
         "text": "Used cocaine an hour ago. The skin is hot, the pulse is 140, and the client is pacing and frightened.",
-        "rationale": "Stimulant toxicity is managed with a quiet cool setting and heart monitoring, not with seizure precautions as the defining plan."
+        "rationale": "Hot skin, a pulse of 140, and frightened pacing after cocaine need a calm cool room and heart monitoring. Seizure precautions and comfort fluids are not the defining plan for this picture."
       }
     ],
     "correct": {
@@ -266,7 +266,7 @@
       "grief"
     ],
     "stem": "A colleague says, 'Tell that family to move on. It has been six months since the death.' What should the nurse teach?",
-    "rationale": "Grief does not have a required end date. The nurse does not set one for the family. Support continues, and complicated grief is a separate concern if function is collapsing, not a calendar rule.",
+    "rationale": "Grief has no fixed deadline, so the nurse does not tell a family that six months means they should be finished. Pushing them to stop talking about the person at six months invents an official end. Suggesting they put photos away so they think about the person less, or encouraging them to stay busy and avoid the person's name, sets a timetable the family did not choose. Support continues. Complicated grief is a separate concern if function is collapsing, not a calendar rule. Takeaway: Do not put an end date on grief, and let the family keep memories and say the person's name.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -287,17 +287,17 @@
       {
         "id": "done",
         "text": "Six months is the official end of normal grief, so push them to stop talking about the person.",
-        "rationale": "There is no such official end date."
+        "rationale": "There is no official date when grief is supposed to be finished. Checking how grief is affecting daily life is reasonable at any time, without a six-month cutoff."
       },
       {
         "id": "hide",
-        "text": "Hide any photos of the person so the family will forget faster.",
-        "rationale": "Removing memories is not a treatment for grief."
+        "text": "Suggest they put photos away so they will think about the person less.",
+        "rationale": "Putting memories away on a timetable is not support for grief. Changing a room is reasonable when the family themselves ask for help with a task they have chosen."
       },
       {
         "id": "party",
-        "text": "Plan a party and insist that nobody mention the death.",
-        "rationale": "Forced cheer and a ban on the person's name do not help."
+        "text": "Encourage them to stay busy and to avoid saying the person's name.",
+        "rationale": "Avoiding the name does not help grief. Staying busy is reasonable when the family chooses activity and can still talk about the person."
       }
     ]
   },
@@ -312,8 +312,8 @@
       "neglect",
       "older-adult"
     ],
-    "stem": "On a home visit an older client has a deep untreated pressure injury and an empty refrigerator. The client whispers, 'I am hungry, but do not tell my caregiver or they will be angry.' What should the nurse do?",
-    "rationale": "This is suspected neglect. The nurse reports the suspicion through the mandated process and does not leave the client without a safety plan. The caregiver is not confronted in a way that leaves the client alone and afraid.",
+    "stem": "On a home visit an older client has a deep untreated pressure injury and an empty refrigerator. The client whispers, 'I am hungry, but do not tell my caregiver or they will be angry.' What should the nurse do first?",
+    "rationale": "A deep untreated pressure injury, an empty refrigerator, and a whispered fear of the caregiver are suspected neglect. The nurse reports through the required process and arranges a safety plan before leaving. Documenting and reassessing at the next scheduled visit leaves hunger and the wound in place. Telling the caregiver and leaving after a promise to buy food does not protect a frightened client. Skipping the report because the client is afraid cancels a duty the fear does not erase. Takeaway: Report suspected neglect through the required process and make a safety plan before leaving.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -333,18 +333,18 @@
       },
       {
         "id": "wait",
-        "text": "Wait to see if the refrigerator is stocked on a visit next month.",
-        "rationale": "Hunger and an untreated wound cannot wait a month."
+        "text": "Document the wound and the empty refrigerator, and reassess both at the next scheduled visit.",
+        "rationale": "Hunger and an untreated deep wound cannot wait for the next routine visit. Documentation and a later visit are reasonable after a report is made and a same-day safety plan is in place."
       },
       {
         "id": "yell",
-        "text": "Accuse the caregiver in the doorway, then leave the client there.",
-        "rationale": "A confrontation that abandons the client can increase the danger."
+        "text": "Tell the caregiver about the wound and the empty kitchen, then leave once the caregiver promises to buy food.",
+        "rationale": "A promise does not protect a frightened client, and the suspicion is still reported. Speaking with a caregiver is reasonable when the client is safe and the required report has been made."
       },
       {
         "id": "ignore",
-        "text": "Tell the client that family matters stay inside the family.",
-        "rationale": "Neglect is not a private matter the nurse keeps secret."
+        "text": "Ask the client whether they want a report, and make no report if they are afraid of the caregiver.",
+        "rationale": "Fear does not cancel the duty to report suspected neglect. Asking what the client wants is reasonable for preferences about care, not for whether a mandated report is made."
       }
     ]
   },
@@ -360,7 +360,7 @@
       "eating"
     ],
     "stem": "The nurse is caring for a client in a structured program for anorexia nervosa who finishes the meal and starts doing sit-ups on the floor. The plan limits exercise after meals. What should the nurse do?",
-    "rationale": "Hidden or extra exercise works against the meal plan. The nurse stops the sit-ups kindly and stays for the observation period. Bargaining the meal away is not the plan.",
+    "rationale": "Sit-ups right after a meal undo a plan that limits exercise after meals in anorexia nervosa. The nurse stops the sit-ups, stays for the observation period, and follows the meal plan. Praising the finished meal and allowing the sit-ups because the calories were replaced still adds the forbidden exercise. Shortening the observation period as a bargain changes the plan. A ten-minute walk instead of sit-ups is still exercise the plan limits after meals. Takeaway: Stop post-meal exercise and stay for the observation period the plan already sets.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -380,18 +380,18 @@
       },
       {
         "id": "praise",
-        "text": "Praise the sit-ups as a healthy fitness habit and leave the room.",
-        "rationale": "This exercise is part of the illness pattern, not a habit to praise, and the client should not be left."
+        "text": "Praise the client for finishing the meal and allow the sit-ups because the calories were replaced.",
+        "rationale": "Exercise right after the meal works against the plan, even when the meal was finished. Praise for eating is reasonable when the client then stays for the observation period."
       },
       {
         "id": "deal",
-        "text": "Offer to skip tomorrow's breakfast if the client stops at fifty sit-ups.",
-        "rationale": "Trading away meals is not the treatment."
+        "text": "Offer a shorter observation period if the client stops the sit-ups now.",
+        "rationale": "The observation period is part of the plan and is not shortened as a bargain. A shorter period would be reasonable only if the written plan already allowed it."
       },
       {
         "id": "join",
-        "text": "Join the sit-ups so the client does not feel singled out.",
-        "rationale": "Joining reinforces the behavior the plan is limiting."
+        "text": "Suggest a ten-minute walk instead of sit-ups and count the walk as part of the meal plan.",
+        "rationale": "A walk still adds exercise the plan limits after meals. Walking is reasonable at the time the program allows activity, not in place of the post-meal observation."
       }
     ]
   },
@@ -406,7 +406,7 @@
       "psychosis"
     ],
     "stem": "The nurse is caring for a client with a psychotic disorder who sits mute, stares at the wall, and has not eaten. What is the best nursing approach right now?",
-    "rationale": "A quiet presence and a simple choice are enough. A demand for insight or a long interview is too much when the client cannot engage.",
+    "rationale": "A client with a psychotic disorder who sits mute, stares, and has not eaten needs a quiet presence, a simple food choice, and short words. Asking for an explanation of the staring before any food, leaving the tray without speaking, or telling the client to concentrate harder treats the symptom as a choice and delays food. Takeaway: Sit nearby, offer a simple food choice, and keep words short when the client is mute and has not eaten.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -426,18 +426,18 @@
       },
       {
         "id": "insight",
-        "text": "Require a one-hour talk about insight before any food is offered.",
-        "rationale": "Insight work is not the priority over eating, and an hour of talk is unrealistic."
+        "text": "Ask the client to explain the meaning of the staring before any food is offered.",
+        "rationale": "A demand for an explanation comes before the client can engage, and food should not wait on that talk. Talking about symptoms is reasonable later, when the client is eating and able to converse."
       },
       {
         "id": "ignore",
-        "text": "Ignore the client until they speak a full sentence.",
-        "rationale": "Withdrawal is not treated by withholding contact and food."
+        "text": "Leave the tray without speaking and return after the client has had time to eat.",
+        "rationale": "Silence and absence do not help a client who is mute and has not been eating. Leaving a tray is reasonable for a client who is already engaged and prefers to eat quietly, with the nurse still checking in."
       },
       {
         "id": "laugh",
-        "text": "Laugh and say the staring is a game the client should stop.",
-        "rationale": "Mocking the symptom is not therapeutic."
+        "text": "Tell the client the staring will stop if they concentrate harder on the conversation.",
+        "rationale": "Urging more effort dismisses a symptom the client cannot simply stop. Encouragement is reasonable when the client is able to participate and asks for help staying with a task."
       }
     ]
   },
@@ -453,7 +453,7 @@
       "mood"
     ],
     "stem": "The nurse is caring for a client with bipolar disorder who stopped taking lithium last week and says, 'I feel too normal and boring.' The client is not in clinic for a level today. What teaching should the nurse include?",
-    "rationale": "Stopping a mood stabilizer because life feels ordinary can let the episode return. The client calls the prescriber rather than staying off the drug alone. This visit is not about guessing a serum level.",
+    "rationale": "Feeling steady on lithium is a goal of treatment, not a reason to stop. The nurse teaches the client not to stop on their own and to call the prescriber before more doses are skipped. Agreeing that a boring mood means the medicine should stay stopped, restarting the usual dose tomorrow without a call, or skipping future levels because the client drinks extra water and feels steady all leave the prescriber out of a drug that needs a plan and monitoring. This visit is not about guessing a serum level. Takeaway: A steady mood is the point of the medicine, so call the prescriber rather than stopping or restarting lithium alone.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -473,18 +473,18 @@
       },
       {
         "id": "agree",
-        "text": "Agree that a boring life means the medicine should stay stopped.",
-        "rationale": "That reason is not a safe plan for stopping a mood stabilizer."
+        "text": "Agree that a boring, steady mood means the medicine has worked and should stay stopped.",
+        "rationale": "A boring, steady feeling is not a safe reason to stay off a mood stabilizer. Agreeing with a client's goal is reasonable when the goal does not include stopping a needed medicine alone."
       },
       {
         "id": "double",
-        "text": "Tell the client to take two doses tonight to catch up.",
-        "rationale": "Doubling is not the fix for missed doses. The prescriber gives the restart plan."
+        "text": "Restart the usual dose tomorrow without calling, because the client feels well today.",
+        "rationale": "Feeling well after stopping lithium is not a reason to restart alone. The usual dose is reasonable when the prescriber has agreed to the restart plan."
       },
       {
         "id": "level",
-        "text": "Promise that no lab is ever needed again if the client feels fine.",
-        "rationale": "Monitoring is still part of lithium care. This question is about not stopping alone."
+        "text": "Skip future lithium levels if the client drinks extra water and continues to feel steady.",
+        "rationale": "Extra water does not replace lithium monitoring. Hydration teaching is reasonable together with the ordered lab schedule, not instead of it."
       }
     ]
   },
@@ -499,7 +499,7 @@
       "restraint"
     ],
     "stem": "The nurse is caring for a client on a mental-health unit who is shouting but stops when the nurse offers a walk and a snack. The client is not hitting anyone or threatening harm. A coworker wants wrist restraints so the unit is quieter. What should the nurse say?",
-    "rationale": "Restraints are for imminent danger when less restrictive steps fail. Noise that stops with redirection is not a reason. Staff convenience is never the indication.",
+    "rationale": "The client stops shouting when offered a walk and a snack, is not hitting anyone, and is not threatening harm, so restraints are not indicated. Applying restraints because shouting can distress others, requesting a standing order for later shouting, or using a lap belt so the client stays seated for group are restraints for noise or convenience. Redirection is working. Takeaway: Restraints are for imminent harm when less restrictive steps have failed, not for noise that stops with a walk and a snack.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -519,18 +519,18 @@
       },
       {
         "id": "yes",
-        "text": "Apply restraints now so the other clients can watch television.",
-        "rationale": "Convenience and quiet are not indications."
+        "text": "Apply restraints because shouting can distress other clients even when redirection has worked.",
+        "rationale": "Another client's comfort is not a reason for restraints when this client can be redirected and is not dangerous. A quieter activity is reasonable for the unit. Restraints are for imminent harm when less restrictive steps have failed."
       },
       {
         "id": "prn",
-        "text": "Ask for an order that says restraints as needed whenever anyone raises their voice.",
-        "rationale": "A standing as-needed restraint order for yelling is not an acceptable plan."
+        "text": "Request a standing order so restraints can be applied if the client shouts again later in the shift.",
+        "rationale": "A standing order for possible later shouting is not an indication. An order is reasonable in the moment of imminent danger, after less restrictive steps fail, and it is time-limited."
       },
       {
         "id": "tie",
-        "text": "Tie a sheet around the client's waist for the rest of the shift.",
-        "rationale": "A sheet used this way is a restraint without a proper indication."
+        "text": "Use a lap belt for the rest of the evening so the client stays seated during the group.",
+        "rationale": "A lap belt used so a redirectable client will stay seated is a restraint for staff convenience. A belt the client uses for their own mobility, or a transport device the client can release, is a different situation."
       }
     ]
   },
@@ -545,7 +545,7 @@
       "seclusion"
     ],
     "stem": "The nurse is caring for a client who was secluded after hitting a roommate and is now sitting quietly. Which actions are appropriate? Select all that apply.",
-    "rationale": "Seclusion still needs observation, fluids, toileting, and a record of why it started and what else was tried. It ends when the release criteria are met. It is not extended for staff convenience.",
+    "rationale": "After seclusion for hitting a roommate, the nurse offers fluids, food, and toileting on the required schedule, documents the dangerous behavior and the less restrictive steps that were tried, and keeps the observation schedule even though the client is now quiet. Hourly checks because the client is quiet lengthen the interval the policy requires. Continuing seclusion until the shift ends because staffing is short, after the release criteria are met, extends seclusion for convenience. Takeaway: Seclusion still needs fluids, toileting, documentation, and the required observation, and it ends when the release criteria are met.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -579,13 +579,13 @@
       },
       {
         "id": "shift",
-        "text": "Leave the client until the next shift because the door is locked.",
-        "rationale": "A locked door is not a substitute for observation and care."
+        "text": "Check the client hourly, because a quiet client in a locked room does not need the full observation schedule.",
+        "rationale": "Quiet does not lengthen the interval the policy requires. Hourly checks may match a different observation level after the client is released and stable."
       },
       {
         "id": "easy",
-        "text": "Keep seclusion going for staff convenience after the release criteria are met.",
-        "rationale": "Convenience is not a reason to continue seclusion."
+        "text": "Continue seclusion until the shift ends if staffing is short, even though the release criteria are met.",
+        "rationale": "Short staffing is not a reason to continue seclusion after the criteria are met. Adjusting assignments is reasonable so observation continues until release, not so seclusion is extended."
       }
     ]
   },
@@ -601,7 +601,7 @@
       "grounding"
     ],
     "stem": "The nurse is caring for a client with post-traumatic stress who is awake after a nightmare, oriented, and sweating. Complete the nurse's response.",
-    "rationale": "Grounding uses the room the client can see right now. The nurse stays. The client is not forced to retell the trauma in this moment, and the nightmare is not dismissed.",
+    "rationale": "After a nightmare, with the client awake, oriented, and sweating, the nurse stays and asks the client to name five things they can see in the room, and does not insist on a full retelling of the trauma before the client can have water. Naming five sounds from the traumatic event pulls the client back into the trauma. Holding the breath for 30 seconds is not grounding. Sending the client straight back to sleep does not reorient them, and the nurse stays. Takeaway: Ground the client in the room they can see now, stay, and do not force a retelling of the trauma.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -649,18 +649,18 @@
       },
       {
         "id": "forget",
-        "text": "tell them to forget it because nightmares are not real",
-        "rationale": "Dismissing the fear does not ground the client."
+        "text": "name five sounds they remember from the traumatic event",
+        "rationale": "Pulling up sounds from the trauma is not grounding in the room that is here now. Talking about the event is reasonable later, in therapy, when the client chooses that work and is not just waking from a nightmare."
       },
       {
         "id": "tie",
-        "text": "apply restraints until the sweating stops",
-        "rationale": "An oriented client who is sweating after a nightmare does not need restraints."
+        "text": "hold their breath for 30 seconds to stop the sweating",
+        "rationale": "Breath-holding is not grounding and can increase distress. A slow breath the client controls is reasonable when the client agrees to try it, without a demand to retell the trauma."
       },
       {
         "id": "leave",
-        "text": "leave the room so the client can figure it out alone",
-        "rationale": "The nurse stays. Leaving the client alone is not the response."
+        "text": "go back to sleep immediately so the dream will fade",
+        "rationale": "Sending the client straight back to sleep does not reorient them, and the nurse stays. Resting again is reasonable after the client is grounded and feels ready."
       }
     ],
     "correct": {
@@ -680,7 +680,7 @@
       "postpartum"
     ],
     "stem": "Ten days after birth a client says the baby would be better off without her. She has a plan to take the leftover pills tonight. The infant is with her. Which actions, condition, and parameters should the nurse choose?",
-    "rationale": "A plan and the means make this an emergency, not a routine postpartum visit. The nurse stays, secures the pills, gets emergency evaluation, and makes sure the infant is with a safe adult.",
+    "rationale": "Ten days after birth, a statement that the baby would be better off without her, plus a plan to take leftover pills tonight, is suicide risk with a current plan and access to means. The nurse stays, moves the pills out of reach, arranges emergency evaluation now, and makes sure the infant is with a safe adult. Praising the calm voice and booking only a routine visit next month, suggesting a nap and leaving the pills on the nightstand, or changing the subject to the feeding schedule misses the plan and the means. Ordinary baby blues, fatigue that needs one nap, and sad feelings that can wait for six weeks do not include a method and the pills. Whether she is left alone with the pills, and whether the infant is with a safe adult, are the checks that matter. Feeding times, hours slept, and a six-week mood visit do not show that tonight's plan has been interrupted. Takeaway: Stay, secure the pills, get emergency evaluation, and place the infant with a safe adult when there is a plan and the means.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -705,17 +705,17 @@
       {
         "id": "praise",
         "text": "Praise the calm voice and book a routine visit next month as the only step.",
-        "rationale": "Calm with a plan is not reassurance. A routine visit is not enough."
+        "rationale": "A calm voice with a plan and the means is not reassurance, and a routine visit is not enough. Praise for coping is reasonable after emergency care is in place and the client is safe."
       },
       {
         "id": "nap",
-        "text": "Leave her to nap with the pills on the nightstand.",
-        "rationale": "Leaving her with the means is unsafe."
+        "text": "Suggest a nap and leave the pills on the nightstand in case sleep is hard.",
+        "rationale": "Sleep tips do not address a plan to take the pills tonight, and the pills should not stay within reach. Sleep teaching is reasonable after the means are secured and emergency evaluation is underway."
       },
       {
         "id": "scold",
-        "text": "Tell her she is ungrateful and should be happy.",
-        "rationale": "Shame does not reduce the risk and can silence her."
+        "text": "Point out that the baby is doing well and change the subject to the feeding schedule.",
+        "rationale": "Shifting to infant care dismisses a suicide plan. Feeding teaching is reasonable after the parent is safe and the infant is with a safe adult."
       }
     ],
     "conditions": [
@@ -727,17 +727,17 @@
       {
         "id": "blues",
         "text": "Ordinary baby blues that need no same-day plan",
-        "rationale": "Baby blues do not include a plan to take the pills tonight."
+        "rationale": "Baby blues do not include a plan to take the pills tonight. Reassurance and follow-up are reasonable for mild postpartum sadness without a plan, means, or intent."
       },
       {
         "id": "hunger",
-        "text": "Hunger from skipping lunch",
-        "rationale": "Hunger does not explain a suicide plan."
+        "text": "Postpartum fatigue that will improve with one nap.",
+        "rationale": "Fatigue does not include a plan and the means to take leftover pills tonight. A nap is reasonable for ordinary tiredness when there is no suicide plan."
       },
       {
         "id": "cnear",
-        "text": "A long-standing problem that does not explain today's sudden change",
-        "rationale": "A chronic diagnosis does not, by itself, account for the new emergency."
+        "text": "Sad feelings about the birth that can wait for the six-week visit.",
+        "rationale": "Sad feelings without a method and means are not this picture. A six-week visit is reasonable for low mood that does not include a plan to act tonight."
       }
     ],
     "parameters": [
@@ -753,18 +753,18 @@
       },
       {
         "id": "length",
-        "text": "The infant's length on a growth chart",
-        "rationale": "Length is not the parameter for this crisis."
+        "text": "Whether she can list the infant's feeding times.",
+        "rationale": "Feeding times do not show that the pills are out of reach and that she is not alone. Feeding recall is reasonable during ordinary teaching once safety is established."
       },
       {
         "id": "snack",
-        "text": "What snack she wants tomorrow",
-        "rationale": "A snack preference does not show that the crisis is resolving."
+        "text": "How many hours she slept last night.",
+        "rationale": "Last night's sleep does not show whether tonight's plan has been interrupted. A sleep history is useful for ordinary fatigue after the crisis plan is in place."
       },
       {
         "id": "plater",
-        "text": "The date of the next routine clinic visit",
-        "rationale": "A future routine visit does not show whether this acute problem is easing."
+        "text": "Whether a routine mood check is booked at six weeks.",
+        "rationale": "A six-week visit is not the response to a plan for tonight. That visit is reasonable follow-up after emergency care has addressed the immediate risk."
       }
     ],
     "correct": {

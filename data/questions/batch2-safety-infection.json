@@ -7,17 +7,17 @@
     "difficulty": 3,
     "specialty": "peds",
     "stem": "A 5-year-old is admitted with chickenpox. The lesions are widespread and new ones are still appearing. Which room plan should the nurse use?",
-    "rationale": "Chickenpox spreads by the airborne route and by contact with lesions. The child needs a negative-pressure room, a respirator for staff, and contact precautions. A regular room with the door open is not enough.",
+    "rationale": "Widespread chickenpox with new lesions still appearing needs a negative-pressure room, a respirator for staff, and a gown and gloves for lesion contact. Chickenpox spreads by the airborne route and by contact with lesions. A private room with the door closed, a surgical mask, and gloves for lesion contact is closer to droplet precautions, which fit influenza or meningococcus, not varicella. A positive-pressure protective room pushes air out of the room and is the wrong direction for an airborne infection. A negative-pressure room with a surgical mask, and a gown only if the lesions are draining heavily, uses the wrong mask and skips contact precautions for light drainage; a surgical mask is the choice for droplet illnesses. Takeaway: Chickenpox needs airborne and contact precautions: negative pressure, a respirator, and gown and gloves for lesions.",
     "options": [
       {
         "id": "a",
-        "text": "A regular room with the door open, and gloves only if the nurse expects a mess.",
-        "rationale": "Open airflow lets airborne virus leave the room. Gloves alone are not enough."
+        "text": "A private room with the door closed, a surgical mask for staff, and gloves for lesion contact.",
+        "rationale": "A closed door and a surgical mask are not airborne precautions for chickenpox. That setup is closer to droplet precautions, which fit influenza or meningococcus, not varicella."
       },
       {
         "id": "b",
         "text": "A negative-pressure room, with a respirator for staff and gown and gloves for lesion contact.",
-        "rationale": "Airborne plus contact precautions match widespread chickenpox."
+        "rationale": "Airborne plus contact precautions match widespread chickenpox. Negative pressure, a respirator, and gown and gloves for lesion contact are airborne plus contact precautions for widespread chickenpox."
       },
       {
         "id": "c",
@@ -26,8 +26,8 @@
       },
       {
         "id": "d",
-        "text": "A shared room with another child who has a broken arm and no mask for either child.",
-        "rationale": "A susceptible roommate should not share the air with chickenpox."
+        "text": "A negative-pressure room, a surgical mask for staff, and a gown only if the lesions are draining heavily.",
+        "rationale": "Negative pressure is right, but staff need a respirator, and a gown and gloves are used for lesion contact even when drainage is light. A surgical mask is the choice for droplet illnesses."
       }
     ],
     "correct": "b"
@@ -40,7 +40,7 @@
     "difficulty": 2,
     "specialty": "med-surg",
     "stem": "The nurse is caring for a client who has suspected meningococcal meningitis. Which precaution does the nurse add to standard precautions?",
-    "rationale": "Neisseria meningitidis spreads by large respiratory droplets. Droplet precautions, including a mask for close care, are used until the client has been on effective antibiotics long enough to follow the protocol. A negative-pressure room is not the main plan.",
+    "rationale": "Suspected meningococcal meningitis adds droplet precautions to standard precautions: a mask for close contact and a private room, until effective antibiotics have been given long enough to follow the protocol. Airborne precautions with a respirator and negative pressure only, and no mask for visitors at the bedside, treats this like measles. Close contacts need droplet protection. Stopping droplet precautions after the first antibiotic dose, with the door left open, uses the wrong interval; precautions come off after an effective course, not after a single dose, and the timing follows the protocol. Contact precautions with a gown and gloves, and a mask only if the client is coughing, misses that large respiratory droplets require a mask for close care even without a cough. Takeaway: Meningococcal meningitis is droplet precautions: a mask for close contact and a private room, not a negative-pressure room.",
     "options": [
       {
         "id": "a",
@@ -54,13 +54,13 @@
       },
       {
         "id": "c",
-        "text": "No added precautions, because meningitis spreads only by blood transfusions.",
-        "rationale": "Respiratory droplets are the concern, not a transfusion myth."
+        "text": "Droplet precautions that are stopped after the first antibiotic dose, with the door left open.",
+        "rationale": "One dose is not the period used before droplet precautions come off, and the timing follows the protocol. Stopping precautions after an effective course, not after a single dose, is the later step."
       },
       {
         "id": "d",
-        "text": "Enteric contact precautions with soap-and-water signs and no mask.",
-        "rationale": "A soap-and-water sign fits spore-forming diarrhea, not meningococcus."
+        "text": "Contact precautions with a gown and gloves, and a mask only if the client is coughing.",
+        "rationale": "This organism spreads by large respiratory droplets, so a mask is used for close care even without a cough. Contact precautions fit draining wounds or stool pathogens more than this meningitis."
       }
     ],
     "correct": "a"
@@ -73,7 +73,7 @@
     "difficulty": 2,
     "specialty": "med-surg",
     "stem": "The nurse is reviewing the client record. For each hepatitis virus, choose the usual way it spreads.",
-    "rationale": "Hepatitis A and E spread by the fecal-oral route. Hepatitis B, C, and D spread by blood and body fluids. Hepatitis D occurs with hepatitis B. The vaccine questions are separate from the route.",
+    "rationale": "Hepatitis A spreads by the fecal-oral route, including contaminated food or hands. Hepatitis B spreads by blood and body fluids, including sex and from a pregnant person to the baby. It is not a foodborne virus. Hepatitis C spreads by blood and body fluids, mainly blood, including shared needles. Hepatitis E spreads by the fecal-oral route, often through contaminated water. Calling hepatitis A a bloodborne virus, or hepatitis B a foodborne virus, reverses the route. Takeaway: Hepatitis A and E are fecal-oral; hepatitis B and C are blood and body fluids.",
     "columns": [
       {
         "id": "fecal",
@@ -88,7 +88,7 @@
       {
         "id": "a",
         "text": "Hepatitis A",
-        "rationale": "Hepatitis A spreads from stool to mouth, including contaminated food or hands."
+        "rationale": "Hepatitis A spreads from stool to mouth, including contaminated food or hands. That is the fecal-oral route."
       },
       {
         "id": "b",
@@ -98,7 +98,7 @@
       {
         "id": "c",
         "text": "Hepatitis C",
-        "rationale": "Hepatitis C spreads mainly by blood, including shared needles."
+        "rationale": "Hepatitis C spreads mainly by blood, including shared needles. That is blood and body fluids."
       },
       {
         "id": "e",
@@ -121,17 +121,17 @@
     "difficulty": 3,
     "specialty": "med-surg",
     "stem": "The nurse is caring for a client who is on protective precautions because the neutrophil count is below the facility threshold after a stem-cell transplant. Which actions should the nurse use? Select all that apply.",
-    "rationale": "Protective precautions keep germs away from the client. Hand hygiene, no sick visitors, no standing water or fresh flowers, and a mask outside the room are typical. When the reason is an allogeneic stem-cell transplant, the protective environment uses positive pressure so air flows from the room toward the corridor. That is the opposite of a negative-pressure airborne room. The goal is not to isolate the client from all human contact.",
+    "rationale": "For protective precautions after a stem-cell transplant, with neutrophils below the facility threshold, the nurse performs hand hygiene before touching the client or the supplies, removes fresh flowers and a vase of water, and puts a mask on the client for transport outside the room. A negative-pressure room so air from the corridor cannot reach the client pulls corridor air in and is used for airborne infections such as tuberculosis. After an allogeneic transplant, the protective room uses positive pressure so air flows out toward the corridor. Taking a rectal temperature every hour because it is more accurate can tear the mucosa and is avoided when neutrophils are very low. Takeaway: Protect the client with clean hands, no flowers or standing water, and a mask outside the room; do not use a negative-pressure tuberculosis room.",
     "options": [
       {
         "id": "a",
         "text": "Perform hand hygiene before touching the client or the supplies.",
-        "rationale": "Clean hands are the main way to avoid bringing germs into the room."
+        "rationale": "Clean hands are the main way to avoid bringing germs into the room. Hand hygiene before touching the client or the supplies is the main way to keep germs out of a protective room."
       },
       {
         "id": "b",
-        "text": "Invite the sibling who has a fever and a new rash to sit on the bed.",
-        "rationale": "A visitor with a contagious illness does not enter."
+        "text": "Use a negative-pressure room so air from the corridor cannot reach the client.",
+        "rationale": "Negative pressure pulls corridor air into the room and is used for airborne infections such as tuberculosis. After an allogeneic transplant, the protective room uses positive pressure so air flows out toward the corridor."
       },
       {
         "id": "c",
@@ -163,27 +163,27 @@
     "difficulty": 2,
     "specialty": "fundamentals",
     "stem": "The nurse is opening a sterile kit on a dry table. Place the package steps in order after hand hygiene, first to last.",
-    "rationale": "The outer flap is opened away from the nurse so the nurse does not reach over the sterile field. Side flaps come next. The near flap is opened last.",
+    "rationale": "After hand hygiene, the nurse opens the flap that folds away first, then the side flaps outward without leaning over the center, then the near flap last while stepping back, and then drops a sterile item onto the field from a short height without touching the one-inch border. Opening the near flap first, or reaching across the center to open a side, contaminates the field before it is fully open. Dropping supplies before the flaps are open, or dragging them across the outer inch, treats the border as sterile. Takeaway: Open the far flap, then the sides, then the near flap, and drop sterile items onto the field without touching the one-inch border.",
     "options": [
       {
         "id": "away",
         "text": "Open the flap that folds away from the nurse, letting it fall outward.",
-        "rationale": "Opening away first keeps the nurse's arm from crossing the field."
+        "rationale": "The flap that folds away is opened first so the nurse's arm does not cross the field."
       },
       {
         "id": "side",
         "text": "Open the side flaps outward without leaning over the center.",
-        "rationale": "Side flaps are next, and the hands stay on the outside of the wrapper."
+        "rationale": "The side flaps are opened next, outward, without leaning over the center. The hands stay on the outside of the wrapper."
       },
       {
         "id": "near",
         "text": "Open the near flap last, stepping back so the wrapper does not touch the scrub top.",
-        "rationale": "The near flap is last because it is the one most likely to brush the nurse."
+        "rationale": "The near flap is opened last, and the nurse steps back so the wrapper does not touch the scrub top."
       },
       {
         "id": "drop",
         "text": "Drop a sterile item onto the field from a short height without touching the one-inch border.",
-        "rationale": "Items go onto the field only after it is open. The outer inch of the field is treated as contaminated."
+        "rationale": "A sterile item is dropped from a short height only after the field is open, and the one-inch border is not touched. That border is treated as contaminated."
       }
     ],
     "correct": [
@@ -201,32 +201,32 @@
     "difficulty": 2,
     "specialty": "med-surg",
     "stem": "The nurse is reviewing the client record. Which actions help prevent a catheter-associated urinary tract infection? Select all that apply.",
-    "rationale": "The catheter stays in only as long as there is a real indication. The system stays closed, the bag stays below the bladder and off the floor, and the tubing is secured so it does not tug.",
+    "rationale": "Catheter-associated infection is reduced by keeping the drainage bag below the level of the bladder and off the floor, asking every day whether the catheter is still needed, and securing the tubing to the leg so it does not pull. Changing the indwelling catheter and the drainage bag every day opens the system; changing the catheter is reasonable when it is obstructed or leaking, or when it is no longer needed. Hanging the bag on the side rail above the bladder so it is easier to see lets urine run backward. Takeaway: Keep the bag below the bladder, ask daily whether the catheter is still needed, and secure the tubing; do not change a working system every day.",
     "options": [
       {
         "id": "a",
         "text": "Keep the drainage bag below the level of the bladder and off the floor.",
-        "rationale": "Urine should not flow back into the bladder, and the bag should not sit in floor dirt."
+        "rationale": "The drainage bag stays below the bladder and off the floor so urine does not flow back and the bag does not sit in floor dirt."
       },
       {
         "id": "b",
         "text": "Ask every day whether the catheter is still needed.",
-        "rationale": "Removing the catheter when the reason is gone is the strongest prevention."
+        "rationale": "Asking every day whether the catheter is still needed is the strongest prevention. It comes out when the reason is gone."
       },
       {
         "id": "c",
-        "text": "Disconnect the bag every 4 hours to rinse it with tap water.",
-        "rationale": "Opening the system and rinsing with tap water pushes germs in."
+        "text": "Change the indwelling catheter and the drainage bag every day so the system stays clean.",
+        "rationale": "Routine daily changes open the system and do not prevent infection. Changing the catheter is reasonable when it is obstructed or leaking, or when it is no longer needed."
       },
       {
         "id": "d",
         "text": "Hang the bag on the side rail above the bladder so it is easier to see.",
-        "rationale": "A bag above the bladder lets urine run backward."
+        "rationale": "A bag above the bladder lets urine run backward. A drainage bag on the side rail above the bladder lets urine run backward. The bag stays below the bladder."
       },
       {
         "id": "e",
         "text": "Secure the tubing to the leg so it does not pull.",
-        "rationale": "Securing the catheter reduces urethral trauma, which is a way germs enter."
+        "rationale": "Securing the tubing to the leg so it does not pull reduces urethral trauma, which is a way germs enter."
       }
     ],
     "correct": [
@@ -243,17 +243,17 @@
     "difficulty": 3,
     "specialty": "critical-care",
     "stem": "The nurse is reviewing the client record. Which actions reduce the chance of a central-line infection? Select all that apply.",
-    "rationale": "Clean hands, a scrub of the hub before entry, and a dry intact dressing are the bedside pieces. The line comes out when it is no longer needed. The dressing interval itself follows the product and the policy.",
+    "rationale": "Central-line infection risk falls when the nurse scrubs the needleless connector and lets it dry before each entry, changes the dressing sooner than scheduled if it is damp, loose, or soiled, and reviews every day whether the line is still needed. Changing the needleless connector every shift, even when it is new, dry, and still capped, opens the line without a benefit; changing a connector is reasonable when it is soiled, leaking, or due on the facility schedule. Leaving a slightly damp dressing in place until the scheduled change day, if the edges are still stuck, leaves a path for germs; waiting is reasonable only when the dressing is dry, intact, and not yet due. Takeaway: Scrub the hub and let it dry, change a damp dressing when you find it, and remove the line when it is no longer needed.",
     "options": [
       {
         "id": "a",
         "text": "Scrub the needleless connector and let it dry before each entry.",
-        "rationale": "A scrubbed, dry hub is how the nurse keeps organisms out of the lumen."
+        "rationale": "A scrubbed, dry hub is how the nurse keeps organisms out of the lumen. The needleless connector is scrubbed and allowed to dry before each entry so organisms are not pushed into the lumen."
       },
       {
         "id": "b",
-        "text": "Draw blood cultures from a freshly disconnected cap that fell on the bed.",
-        "rationale": "A cap on the bed is contaminated. It is not a culture technique."
+        "text": "Change the needleless connector every shift, even when it is new, dry, and still capped.",
+        "rationale": "Extra connector changes open the line without a benefit. Changing a connector is reasonable when it is soiled, leaking, or due on the facility schedule."
       },
       {
         "id": "c",
@@ -263,12 +263,12 @@
       {
         "id": "d",
         "text": "Review every day whether the line is still needed.",
-        "rationale": "The shortest safe dwell time is the best prevention."
+        "rationale": "The shortest safe dwell time is the best prevention. Reviewing every day whether the central line is still needed keeps the dwell time as short as is safe."
       },
       {
         "id": "e",
-        "text": "Reinforce a soiled transparent dressing with extra tape and leave it for a week.",
-        "rationale": "Tape over a soiled dressing hides the problem and leaves a dirty dressing in place."
+        "text": "Leave a slightly damp dressing in place until the scheduled change day if the edges are still stuck.",
+        "rationale": "A damp dressing is changed when it is found, not on the routine day. Waiting is reasonable only when the dressing is dry, intact, and not yet due."
       }
     ],
     "correct": [
@@ -285,7 +285,7 @@
     "difficulty": 2,
     "specialty": "critical-care",
     "stem": "The nurse is caring for a client who is intubated and on a ventilator. Which nursing action belongs in the plan to lower the risk of ventilator-associated pneumonia?",
-    "rationale": "Keeping the head of the bed elevated, unless a condition forbids it, and doing the ordered oral care reduce aspiration of secretions. Routine changes of a clean circuit are not helpful.",
+    "rationale": "Ventilator-associated pneumonia risk is lowered by keeping the head of the bed elevated, unless contraindicated, and providing the ordered oral care. Laying the bed flat at all times so secretions drain toward the mouth makes aspiration easier. Instilling saline down the tube before every suction pass as a routine can wash germs deeper and is not pneumonia prevention. Changing the ventilator circuit every day, even when it is clean and dry, can introduce contamination; a circuit is changed when it is soiled or when the policy interval is reached. Takeaway: Keep the head of the bed up unless a condition forbids it, and give the ordered oral care.",
     "options": [
       {
         "id": "a",
@@ -299,8 +299,8 @@
       },
       {
         "id": "c",
-        "text": "Change the ventilator circuit every hour, even when it is clean and dry.",
-        "rationale": "Circuits are changed when soiled or according to policy, not every hour."
+        "text": "Change the ventilator circuit every day, even when it is clean and dry.",
+        "rationale": "A daily circuit change is not pneumonia prevention and can introduce contamination. A circuit is changed when it is soiled or when the policy interval is reached."
       },
       {
         "id": "d",
@@ -317,28 +317,28 @@
     "subcategory": "safety-infection",
     "difficulty": 1,
     "specialty": "peds",
-    "stem": "The nurse is caring for this client. A parent is discharging with a 10-month-old who still fits the car seat's rear-facing height and weight limits. Which teaching is best?",
-    "rationale": "A child stays rear-facing until they outgrow the seat's rear-facing limits. A first birthday is not an automatic reason to turn the seat around. The child does not ride in front of an active airbag.",
+    "stem": "The nurse is caring for this client. A parent is discharging with a 10-month-old who is still within the car seat's rear-facing height and weight limits. Which teaching is best?",
+    "rationale": "A 10-month-old who is still within the car seat's rear-facing height and weight limits stays rear-facing in the back seat until the child outgrows those limits. Turning the seat forward on the first birthday, even if the child is well within the rear-facing limits, uses age instead of the seat's limits. Turning forward is reasonable only after the child outgrows those limits. Turning the seat forward once the child sits well alone, and keeping the seat in the back seat, uses a motor skill instead of the seat's limits. The back seat is the right place, and the direction stays rear-facing. Adding a thick winter coat under the harness so the straps sit loosely keeps the harness from fitting. The straps should be snug on the child, not on the coat. Takeaway: Keep the child rear-facing in the back seat until the seat's rear-facing limits are outgrown.",
     "options": [
       {
         "id": "a",
         "text": "Keep the child rear-facing in the back seat until the child outgrows that seat's rear-facing limits.",
-        "rationale": "Rear-facing as long as the seat allows is the safer plan. The back seat is the place for the seat."
+        "rationale": "The child stays rear-facing in the back seat until the seat's rear-facing height and weight limits are outgrown. A birthday is not the turning point."
       },
       {
         "id": "b",
         "text": "Turn the seat forward on the first birthday, even if the child is well within the rear-facing limits.",
-        "rationale": "Age one is not a reason to turn a child who still fits rear-facing."
+        "rationale": "A first birthday is not a reason to turn a child who is still within the rear-facing limits. Turning forward is reasonable only after those limits are outgrown."
       },
       {
         "id": "c",
-        "text": "Put the rear-facing seat in the front seat and turn the airbag on.",
-        "rationale": "A rear-facing seat in front of an active airbag is dangerous."
+        "text": "Turn the seat forward once the child sits well alone, and keep the seat in the back seat.",
+        "rationale": "Sitting well alone is not the limit that turns the seat. The child stays rear-facing until the seat's height or weight limit is outgrown. The back seat is still the right place."
       },
       {
         "id": "d",
         "text": "Add a thick winter coat under the harness so the straps sit loosely.",
-        "rationale": "A thick coat keeps the harness from fitting. The straps should be snug on the child, not on the coat."
+        "rationale": "A thick winter coat under the harness keeps the straps from fitting snugly on the child. The harness should be snug on the child, not on the coat."
       }
     ],
     "correct": "a"
@@ -351,17 +351,17 @@
     "difficulty": 3,
     "specialty": "maternity",
     "stem": "The newborn security alarm sounds on the maternity unit. What should the nurse do?",
-    "rationale": "The nurse protects the infants already assigned, watches exits, and stops anyone trying to leave with a baby until identity is confirmed. The nurse does not announce that it is probably a drill and ignore it.",
+    "rationale": "When the newborn security alarm sounds, the nurse stays aware of the assigned newborns, moves toward the exits as the unit plan directs, and does not let an unidentified person leave with an infant. Closing the nursery, finishing the bath already underway, and then walking the unit leaves the exits uncovered; completing hygiene is reasonable after the infants are accounted for and the exits are watched. Asking anyone carrying an infant to wait while the current medication pass is finished, then comparing the bands, puts the medication pass ahead of stopping an unidentified person. Comparing bands is the right check, and it is done immediately. Silencing the alarm and finishing the bath because alarms usually mean a loose band treats a possible abduction as a nuisance. Takeaway: Treat the alarm as a possible abduction: account for the assigned newborns and cover the exits.",
     "options": [
       {
         "id": "a",
-        "text": "Prop the stairwell door open so visitors can leave faster.",
-        "rationale": "An open stairwell is an exit path. It is not propped open during an infant-security alarm."
+        "text": "Close the nursery, finish the bath already underway, and then walk the unit to find the source of the alarm.",
+        "rationale": "Finishing a bath before the exits are covered leaves a gap. Completing hygiene is reasonable after the infants are accounted for and the exits are watched."
       },
       {
         "id": "b",
-        "text": "Hand a crying newborn to a visitor in street clothes who offers to help walk the baby.",
-        "rationale": "A newborn goes only with a person whose identity band matches and who is allowed to have that baby."
+        "text": "Ask anyone carrying an infant to wait in the room while the current medication pass is finished, then compare the bands.",
+        "rationale": "A medication pass does not come before stopping an unidentified person who has an infant. Comparing bands is the right check, and it is done immediately."
       },
       {
         "id": "c",
@@ -384,7 +384,7 @@
     "difficulty": 4,
     "specialty": "med-surg",
     "stem": "A chemotherapy bag has leaked on the floor and on the nurse's gown. Which actions are correct? Select all that apply.",
-    "rationale": "Hazardous-drug spills are cleaned with the spill kit and the designated PPE, not with a paper towel and bare hands. Contaminated clothing comes off. A nurse who is pregnant should not be the one cleaning the spill.",
+    "rationale": "A chemotherapy spill on the floor and on the gown is handled by keeping people out of the area and getting the hazardous-drug spill kit, putting on the gown, double gloves, and eye protection specified for hazardous drugs before cleaning, and removing the contaminated gown so the drug is not carried into the hallway. Cleaning with the unit's usual surface wipes and placing the waste in a chemotherapy container uses the right waste stream and the wrong cleaning method; routine wipes are for ordinary surfaces. Leaving the spill for environmental services on their next scheduled round, and keeping giving care in the room, leaves the drug on the floor; environmental services may help under the spill plan, and a routine round is not that plan. A nurse who is pregnant should not be the one cleaning the spill. Takeaway: Contain a chemotherapy spill with the spill kit and the specified protective equipment, and take off contaminated clothing.",
     "options": [
       {
         "id": "a",
@@ -394,22 +394,22 @@
       {
         "id": "b",
         "text": "Put on the gown, double gloves, and eye protection specified for hazardous drugs before cleaning.",
-        "rationale": "Chemo PPE is specific. Ordinary thin gloves are not the plan."
+        "rationale": "Chemo PPE is specific. Ordinary thin gloves are not the plan. The gown, double gloves, and eye protection specified for hazardous drugs go on before the spill is cleaned. Ordinary thin gloves are not that equipment."
       },
       {
         "id": "c",
-        "text": "Wipe the spill with a dry paper towel and throw it in the regular trash.",
-        "rationale": "A paper towel spreads the drug, and regular trash is the wrong waste stream."
+        "text": "Clean the spill with the unit's usual surface wipes and place the waste in a chemotherapy container.",
+        "rationale": "A chemotherapy container is the right waste stream, but ordinary wipes are not the spill-kit method. Routine wipes are for ordinary surfaces, not a hazardous-drug spill."
       },
       {
         "id": "d",
-        "text": "Ask the pregnant colleague to clean it because that colleague is closest.",
-        "rationale": "Pregnancy is a reason to be excused from cleaning a hazardous spill, not a reason to be chosen."
+        "text": "Leave the spill for environmental services on their next scheduled round, and keep giving care in the room.",
+        "rationale": "A chemotherapy spill is contained now, and people stay out of the area. Environmental services may help under the spill plan. A routine round leaves the drug on the floor."
       },
       {
         "id": "e",
         "text": "Remove the contaminated gown so the drug is not carried into the hallway.",
-        "rationale": "Contaminated clothing is removed so the drug stays in the spill area."
+        "rationale": "Contaminated clothing is removed so the drug stays in the spill area. The contaminated gown comes off so chemotherapy is not carried into the hallway. Clothing is not worn out of the spill area."
       }
     ],
     "correct": [
@@ -426,7 +426,7 @@
     "difficulty": 5,
     "specialty": "med-surg",
     "stem": "The nurse is reviewing the client record. Complete the safety plan for a client with a sealed internal radiation implant.",
-    "rationale": "Time, distance, and shielding limit exposure. A dislodged source is picked up with long forceps and placed in the lead container. It is never touched with bare hands. Linens stay in the room until the source is accounted for.",
+    "rationale": "With a sealed internal radiation implant, the nurse limits time in the room and stands as far from the implant as the care allows. If the source is lying in the bed, the nurse uses long forceps to place it in the lead container in the room. Standing at the bedside for long periods so the client does not feel alone raises exposure; long visits are reasonable for a client who does not have an internal radiation source. Standing just outside an open doorway, without a lead shield, lets exposure leave the controlled area; watching from the door can be part of care when the door stays closed and time near the client stays short. Putting on gloves and placing the source in a kidney basin on the counter does not shield a sealed source; gloves are appropriate for body fluids, not for picking up this source. Covering the source with a sheet and having the client lie still until the provider arrives leaves the source in the bed; having the client lie still is reasonable while the nurse moves the source into the lead container with long forceps. Takeaway: Limit time, keep distance, and if the source is out, use long forceps and the lead container; never use bare hands.",
     "parts": [
       {
         "kind": "text",
@@ -444,13 +444,13 @@
           },
           {
             "id": "close",
-            "text": "pressed against the implant site to keep the source warm",
-            "rationale": "Close, prolonged contact raises the nurse's exposure and is not a warming method."
+            "text": "at the bedside for long periods so the client does not feel alone",
+            "rationale": "Long bedside time raises the nurse's exposure. Visits are clustered and kept short. Sitting for long periods is reasonable for a client who does not have an internal radiation source."
           },
           {
             "id": "hall",
-            "text": "in the hallway with the door propped open and no shield",
-            "rationale": "An open door without a plan lets radiation and, if the source is dislodged, the source itself leave the controlled area."
+            "text": "just outside the open doorway, without a lead shield, so the client can be seen",
+            "rationale": "An open door without shielding lets exposure leave the controlled area. Watching from the door can be part of care when the door stays closed and time near the client stays short."
           }
         ]
       },
@@ -470,13 +470,13 @@
           },
           {
             "id": "hand",
-            "text": "picks it up with bare hands and takes it to the nurses' station",
-            "rationale": "Carrying a source in a bare hand exposes the nurse and contaminates the unit."
+            "text": "puts on gloves and places the source in a kidney basin on the counter",
+            "rationale": "Gloves do not shield a sealed source, and a basin is not the lead container. Gloves are appropriate for body fluids, not for picking up this source."
           },
           {
             "id": "trash",
-            "text": "throws it in the regular sharps box in the hallway",
-            "rationale": "A hallway sharps box is not a shielded container, and the source would leave the room."
+            "text": "covers the source with a sheet and has the client lie still until the provider arrives",
+            "rationale": "A sheet does not contain the source, and waiting leaves it in the bed. Having the client lie still is reasonable while the nurse moves the source into the lead container with long forceps."
           }
         ]
       },
@@ -498,12 +498,12 @@
     "difficulty": 2,
     "specialty": "fundamentals",
     "stem": "The nurse is caring for a client who says, 'Bananas and avocados make my mouth itch, and I wheeze around party balloons.' Which plan is safest?",
-    "rationale": "Itching with banana or avocado and wheezing around latex balloons suggest a latex allergy. The nurse uses latex-free supplies and tells the team. The allergy is not tested by blowing up a latex balloon.",
+    "rationale": "Itching with bananas and avocados, plus wheezing around party balloons, is treated as a latex allergy. The nurse uses latex-free gloves and supplies, puts the allergy on the record, and tells the surgical team before any procedure. Scheduling the procedure in the usual room and asking for powder-free latex gloves still uses latex; powder-free gloves are a reasonable request when the concern is powder irritation and there is no latex allergy. Recording a food sensitivity and using latex gloves because the itching was from fruit rather than from gloves misses the link between those foods, balloons, and latex. Wiping latex gloves with alcohol so the proteins are removed does not remove latex proteins; wiping a surface with alcohol is reasonable for ordinary disinfection, not for making latex safe. Takeaway: Treat banana or avocado itching plus balloon wheezing as latex allergy, and use latex-free supplies.",
     "options": [
       {
         "id": "a",
-        "text": "Blow up a latex balloon at the bedside to see whether the story is true.",
-        "rationale": "A deliberate latex exposure can cause anaphylaxis. It is not a test."
+        "text": "Schedule the procedure in the usual room and ask for powder-free latex gloves.",
+        "rationale": "Powder-free latex is still latex. Powder-free gloves are a reasonable request when the concern is powder irritation and there is no latex allergy."
       },
       {
         "id": "b",
@@ -512,13 +512,13 @@
       },
       {
         "id": "c",
-        "text": "Ignore it, because food itching has nothing to do with gloves.",
-        "rationale": "Banana, avocado, kiwi, and chestnut reactions are associated with latex allergy. They are not ignored."
+        "text": "Record a food sensitivity and use latex gloves, because the itching was from fruit rather than from gloves.",
+        "rationale": "Itching with banana or avocado, plus wheezing around balloons, is treated as a latex allergy. The food reaction belongs in the record, and the supplies used are latex-free."
       },
       {
         "id": "d",
-        "text": "Double-glove with powdered latex gloves so less powder escapes.",
-        "rationale": "More latex is more exposure. Powder can spread latex proteins."
+        "text": "Use latex gloves after wiping them with alcohol so the proteins are removed.",
+        "rationale": "Alcohol does not remove latex proteins, and the gloves are still latex. Wiping a surface with alcohol is reasonable for ordinary disinfection, not for making latex safe."
       }
     ],
     "correct": "b"
@@ -531,7 +531,7 @@
     "difficulty": 3,
     "specialty": "peds",
     "stem": "A 4-year-old has bruises in several stages of healing on the back and upper arms. The child says, 'I get hit when I spill milk,' and then stops talking. What should the nurse do?",
-    "rationale": "Nurses report suspected child abuse. They do not need courtroom proof. They document what they saw and the child's words, and they do not promise to keep the secret.",
+    "rationale": "Bruises in several stages of healing on the back and upper arms, and the child's words 'I get hit when I spill milk,' are reasonable suspicion of abuse. The nurse documents the injuries and the child's words and makes the required report to child protective services. Promising the child that no one will be told, so the child will keep talking, is a promise the nurse cannot keep, and it delays protection. Waiting for a confession from the parent and a photograph from home waits for courtroom proof the nurse does not need. Asking the parent, in private, to explain each bruise before deciding whether a report is required lets the explanation decide the report; a private history is appropriate for ordinary care and is not the step that decides whether suspicion is reported. Takeaway: Document what you saw and what the child said, and report suspected abuse; do not wait for proof or promise secrecy.",
     "options": [
       {
         "id": "a",
@@ -550,8 +550,8 @@
       },
       {
         "id": "d",
-        "text": "Accuse the parent in the crowded waiting room and demand an explanation.",
-        "rationale": "A public accusation can escalate danger and is not the reporting process."
+        "text": "Ask the parent, in private, to explain each bruise before deciding whether a report is required.",
+        "rationale": "The report does not wait for a parent's explanation. A private history from a parent is appropriate for ordinary care. It is not the step that decides whether suspicion is reported."
       }
     ],
     "correct": "a"
@@ -564,7 +564,7 @@
     "difficulty": 3,
     "specialty": "maternity",
     "stem": "A pregnant client has a partner who answers every question and will not leave the room. The nurse needs to screen for intimate partner violence. What should the nurse do?",
-    "rationale": "Violence screening is done in private. The nurse does not ask in front of the partner and does not force a capacitated adult to leave the relationship. Reporting rules for adults vary by state, so the immediate step is a private conversation and then the required follow-up.",
+    "rationale": "Intimate-partner violence screening is done by arranging a private moment without the partner, asking the questions then, and following the facility and state process for safety planning. Reporting rules for adults vary by state. Asking the screening questions now, with the partner listening so the partner can correct the answers, is unsafe and will not get an honest answer. Telling the partner the client's answers after the partner steps out can increase danger. Asking in private and then inviting the partner back to hear the answers and help make the plan brings the possible abuser into the disclosure; a shared plan is appropriate for teaching the client wants shared, not for a violence screen. Takeaway: Screen for violence in private, and follow the safety process; do not ask or share the answers in front of the partner.",
     "options": [
       {
         "id": "a",
@@ -574,12 +574,12 @@
       {
         "id": "b",
         "text": "Tell the partner the client's answers after the partner steps out.",
-        "rationale": "Sharing the client's disclosure with the partner can increase danger."
+        "rationale": "Sharing the client's disclosure with the partner can increase danger. Telling the partner the client's answers after a private screen can increase danger. The disclosure stays with the safety plan."
       },
       {
         "id": "c",
-        "text": "Insist the client move out tonight and refuse to continue prenatal care until that happens.",
-        "rationale": "The nurse offers support and resources. The nurse does not ultimatum a capacitated adult out of care."
+        "text": "Ask the screening questions in private, then invite the partner back to hear the answers and help make the plan.",
+        "rationale": "Bringing the partner into the answers can increase danger. A shared plan is appropriate for teaching the client wants shared, not for a violence screen."
       },
       {
         "id": "d",
@@ -597,7 +597,7 @@
     "difficulty": 3,
     "specialty": "community",
     "stem": "A home-health nurse visits an older client. Select the findings that suggest possible elder mistreatment and need a closer look.",
-    "rationale": "Injuries in different stages, a caregiver who will not allow a private conversation, and an empty kitchen plus unpaid utilities are concerning together. A hearing aid and a favorite chair are not signs of mistreatment.",
+    "rationale": "Bruises on both upper arms in yellow, green, and purple, a caregiver who refuses to leave the room even when the client is asked, and an empty refrigerator with the power shut off for an unpaid bill suggest possible elder mistreatment and need a closer look. A hearing aid is an accommodation, not a sign of mistreatment. Liking the blue chair by the window is a furniture preference and is ordinary. Takeaway: Different-aged bruises, a caregiver who blocks a private conversation, and unmet basic needs need a closer look; a hearing aid and a favorite chair do not.",
     "segments": [
       {
         "text": "The nurse notes: ",
@@ -625,13 +625,13 @@
         "id": "s4",
         "text": "The client wears a hearing aid ",
         "selectable": true,
-        "rationale": "A hearing aid is an accommodation, not a sign of mistreatment."
+        "rationale": "A hearing aid is an accommodation, not a sign of mistreatment, so it is not selected."
       },
       {
         "id": "s5",
         "text": "and likes the blue chair by the window.",
         "selectable": true,
-        "rationale": "A furniture preference is ordinary."
+        "rationale": "Liking the blue chair by the window is an ordinary preference, so it is not selected."
       }
     ],
     "correct": [
@@ -648,32 +648,32 @@
     "difficulty": 2,
     "specialty": "community",
     "stem": "The nurse is reviewing the client record. Which home changes help an older client who has fallen once avoid another fall? Select all that apply.",
-    "rationale": "Most home falls are prevented by light, clear floors, and something to hold. Throw rugs and a dark path to the bathroom do the opposite. Four side rails are not a home plan.",
+    "rationale": "Home fall prevention includes removing throw rugs and coiling electrical cords away from the walking path, installing a grab bar by the toilet and a nonslip surface in the shower, and putting a night light on the path from the bed to the bathroom. Using a night light in the bathroom only, and keeping the bedroom and the hallway dark, leaves the path dark; a bathroom light helps once the client is there, and the path itself needs light too. Placing a small rug beside the bed so bare feet are not on a cold floor adds a trip hazard; warm socks or firm-soled slippers meet the same need. Takeaway: Clear the path, light the way from bed to bathroom, and add a grab bar and a nonslip shower surface.",
     "options": [
       {
         "id": "a",
         "text": "Remove throw rugs and coil electrical cords away from the walking path.",
-        "rationale": "Rugs and cords catch feet. Clearing the path is a direct fix."
+        "rationale": "Throw rugs and electrical cords catch feet. Removing the rugs and coiling the cords away from the walking path is a direct fix."
       },
       {
         "id": "b",
-        "text": "Keep the bedroom dark at night so the client sleeps better.",
-        "rationale": "A dark path to the bathroom is a fall setup. A night light is safer."
+        "text": "Use a night light in the bathroom only, and keep the bedroom and the hallway dark.",
+        "rationale": "A dark path from the bed to the bathroom is where many falls happen. A bathroom light helps once the client is there. The path itself needs light too."
       },
       {
         "id": "c",
         "text": "Install a grab bar by the toilet and a nonslip surface in the shower.",
-        "rationale": "Bars and a nonslip surface give support where the floor is wet and the client is changing position."
+        "rationale": "A grab bar by the toilet and a nonslip surface in the shower give support where the floor is wet and the client is changing position."
       },
       {
         "id": "d",
         "text": "Put a night light on the path from the bed to the bathroom.",
-        "rationale": "Seeing the path at night prevents missteps."
+        "rationale": "A night light on the path from the bed to the bathroom lets the client see the path. A bathroom light alone leaves the hallway dark."
       },
       {
         "id": "e",
-        "text": "Ask the client to wear long pants that drag on the floor so the ankles stay warm.",
-        "rationale": "Dragging hems are a trip hazard. Warmth can be handled without extra fabric on the floor."
+        "text": "Place a small rug beside the bed so bare feet are not on a cold floor at night.",
+        "rationale": "A bedside rug can catch a foot. Warm socks or firm-soled slippers meet the same need without adding something to trip on."
       }
     ],
     "correct": [
@@ -690,7 +690,7 @@
     "difficulty": 1,
     "specialty": "fundamentals",
     "stem": "The nurse is reviewing the client record. For each nursing action, choose the link in the chain of infection it most directly interrupts.",
-    "rationale": "The chain is agent, reservoir, exit, transmission, entry, and a susceptible host. The action has to break the link it actually touches. Hand hygiene breaks transmission. A dressing covers an exit and an entry. A vaccine changes the host.",
+    "rationale": "Giving a recommended vaccine before exposure changes the susceptible host. Cleaning hands before and after client contact interrupts the mode of transmission. Covering a draining wound with a dry intact dressing blocks a portal of exit or entry. Giving the antibiotic that actually kills the organism attacks the infectious agent. Calling hand hygiene a change in the host, or a vaccine a break in transmission, mismatches the link the action touches. Takeaway: Match the action to the link it breaks: the host, transmission, a portal, or the organism itself.",
     "columns": [
       {
         "id": "agent",
@@ -713,22 +713,22 @@
       {
         "id": "r1",
         "text": "Giving a recommended vaccine before exposure.",
-        "rationale": "A vaccine changes the susceptible host so the person is less likely to get that disease."
+        "rationale": "A recommended vaccine before exposure changes the susceptible host so the person is less likely to get that disease."
       },
       {
         "id": "r2",
         "text": "Cleaning hands before and after client contact.",
-        "rationale": "Hands are a common vehicle. Cleaning them interrupts transmission."
+        "rationale": "Cleaning hands before and after client contact interrupts transmission. Hands are a common vehicle."
       },
       {
         "id": "r3",
         "text": "Covering a draining wound with a dry intact dressing.",
-        "rationale": "A covered wound blocks the path out of the reservoir and the path into the next person."
+        "rationale": "A dry intact dressing over a draining wound blocks a portal of exit or entry."
       },
       {
         "id": "r4",
         "text": "Giving the antibiotic that actually kills the organism causing the infection.",
-        "rationale": "Treating the organism attacks the infectious agent itself."
+        "rationale": "An antibiotic that kills the organism attacks the infectious agent itself."
       }
     ],
     "correct": {
@@ -746,7 +746,7 @@
     "difficulty": 1,
     "specialty": "fundamentals",
     "stem": "The nurse is caring for this client. A used needle must be dealt with at the bedside. Which action is correct?",
-    "rationale": "A used needle goes straight into a puncture-resistant sharps container at the point of use. It is not recapped with two hands, not stuck into the mattress, and not carried down the hall in a pocket.",
+    "rationale": "A used needle is dropped, uncapped, into a puncture-resistant sharps container that is not overfilled, right at the point of use. Recapping it with both hands and walking it to the charting room is how nurses get stuck. Recapping it with a one-handed scoop and carrying it to the charting room if the bedside container is full still walks a needle down the hall; a one-handed technique is only a backup when no container is at the point of use and policy still allows it, and a full container is replaced at the bedside. Dropping it into a container filled past the full line because the next container is down the hall forces a needle into an overfilled box; walking away is reasonable only to fetch a new container, not to push one more needle in. Takeaway: Dispose of a used needle at once, uncapped, into a sharps container that is not past the full line.",
     "options": [
       {
         "id": "a",
@@ -755,8 +755,8 @@
       },
       {
         "id": "b",
-        "text": "Stick the needle into the client's mattress so it is not lost.",
-        "rationale": "A needle in the mattress will stick the next person who touches the bed."
+        "text": "Recap it with a one-handed scoop, then carry it to the charting room if the bedside container is full.",
+        "rationale": "A full container is replaced at the bedside. The needle is not recapped and walked down the hall. A one-handed technique is only a backup when no container is at the point of use and policy still allows it."
       },
       {
         "id": "c",
@@ -765,8 +765,8 @@
       },
       {
         "id": "d",
-        "text": "Put it in the regular trash bag inside a glove so housekeeping can throw it out.",
-        "rationale": "Regular trash is not puncture-resistant. Housekeeping should not discover a needle by feel."
+        "text": "Drop it into a sharps container that is filled past the full line, because the next container is down the hall.",
+        "rationale": "Forcing a needle into an overfilled container causes sticks. A new container is brought to the point of use. Walking away is reasonable only to fetch that container, not to push one more needle in."
       }
     ],
     "correct": "c"
@@ -779,12 +779,12 @@
     "difficulty": 5,
     "specialty": "med-surg",
     "stem": "The nurse is caring for a client on protective precautions after a stem-cell transplant who has a new temperature of 38.6 C and is shivering. The neutrophil count was already below the facility threshold. Which actions, condition, and parameters should the nurse choose?",
-    "rationale": "Fever with very few neutrophils can be a life-threatening infection with few local signs. The nurse assesses, gets help, and does not wait for the client to look septic. Cultures and antibiotics follow the fever protocol. Vital signs and the next temperature are the measures to watch.",
+    "rationale": "A new temperature of 38.6 C with shivering, after a stem-cell transplant, with neutrophils already below the facility threshold, is possible serious infection with few neutrophils. The nurse assesses the client now and notifies the provider, and prepares to draw the ordered cultures and start antibiotics without a long delay. The parameters are temperature and blood pressure, and mental status and the next set of vital signs after antibiotics. Giving acetaminophen and rechecking the temperature at the next shift hides the fever and delays antibiotics. Encouraging extra fluids and rechecking in four hours before calling the provider waits too long; extra fluids are reasonable for a client with a normal neutrophil count and a mild fever. Removing protective precautions because the client is already sick drops protection from new organisms. A viral illness watched overnight, a drug fever from a medicine started last week, and mouth pain from conditioning are considered after infection is addressed, not instead of it. How much the client eats, how many visitors came, and the morning weight do not show whether this fever is progressing. Takeaway: Fever with very few neutrophils is an emergency: assess, call, and prepare cultures and antibiotics; do not hide the fever until the next shift.",
     "actions": [
       {
         "id": "a1",
         "text": "Assess the client now and notify the provider about the fever.",
-        "rationale": "A fever in profound neutropenia is an emergency. The provider is told promptly."
+        "rationale": "A fever in profound neutropenia is an emergency. The client is assessed now and the provider is told promptly."
       },
       {
         "id": "a2",
@@ -794,12 +794,12 @@
       {
         "id": "a3",
         "text": "Give acetaminophen and recheck the temperature at the next shift.",
-        "rationale": "Hiding the fever until the next shift delays antibiotics."
+        "rationale": "Acetaminophen and a temperature check at the next shift hide the fever and delay antibiotics. That is not the fever plan when neutrophils are already very low."
       },
       {
         "id": "a4",
-        "text": "Take the client to the crowded day room to walk it off.",
-        "rationale": "A crowded room exposes a defenseless client to more germs and delays care."
+        "text": "Encourage extra fluids and recheck the temperature in four hours before calling the provider.",
+        "rationale": "Fluids do not replace the fever workup, and four hours is too long when neutrophils are already very low. Extra fluids are reasonable for a client with a normal neutrophil count and a mild fever."
       },
       {
         "id": "a5",
@@ -815,45 +815,45 @@
       },
       {
         "id": "c2",
-        "text": "Ordinary overdressing from too many blankets",
-        "rationale": "Blankets may warm a client, but shivering and 38.6 C in this setting are not blamed on blankets first."
+        "text": "A viral illness that can be watched on the unit overnight",
+        "rationale": "Overnight watching can be reasonable for a client with a normal neutrophil count and mild symptoms. It is not the plan when the count is already below the facility threshold."
       },
       {
         "id": "c3",
-        "text": "A request to talk about tomorrow's menu after the emergency is controlled.",
-        "rationale": "Menu planning is not the condition causing this emergency."
+        "text": "A drug fever from a medicine started last week",
+        "rationale": "A drug fever is considered after infection has been addressed. With very few neutrophils, fever is treated as infection first. A drug cause is a later question."
       },
       {
         "id": "cnear",
-        "text": "A long-standing problem that does not explain today's sudden change",
-        "rationale": "A chronic diagnosis does not, by itself, account for the new emergency."
+        "text": "Mouth pain from the medicines used to prepare for transplant",
+        "rationale": "Mouth pain is common after conditioning, but it does not explain a new fever and shivering when neutrophils are already low. Pain care is reasonable once infection has been addressed."
       }
     ],
     "parameters": [
       {
         "id": "p1",
         "text": "Temperature and blood pressure",
-        "rationale": "A falling pressure or a persistent fever shows the infection may be worsening."
+        "rationale": "Temperature and blood pressure are watched because a falling pressure or a persistent fever shows the infection may be worsening."
       },
       {
         "id": "p2",
         "text": "Mental status and the next set of vital signs after antibiotics",
-        "rationale": "New confusion or worsening vitals mean the plan is not enough."
+        "rationale": "New confusion or worsening vitals mean the plan is not enough. Mental status and the vital signs after antibiotics show whether the plan is enough. New confusion means it is not."
       },
       {
         "id": "p3",
-        "text": "The pattern on the hospital gown",
-        "rationale": "Gown pattern is not a clinical parameter."
+        "text": "How much the client eats at the next meal",
+        "rationale": "Appetite is part of the larger picture later. Temperature, blood pressure, and mental status show whether this fever is progressing."
       },
       {
         "id": "p4",
-        "text": "How many cards are on the window",
-        "rationale": "Cards are unrelated."
+        "text": "How many visitors came to the room today",
+        "rationale": "Visitor limits are a prevention issue. They do not measure whether this fever is responding after antibiotics are started."
       },
       {
         "id": "p5",
-        "text": "The channel on the television",
-        "rationale": "Television choice does not measure infection."
+        "text": "The morning weight compared with yesterday",
+        "rationale": "Daily weight tracks fluid over time. It is not the parameter for a new fever when neutrophils are very low. Weight is useful on a routine day when vital signs are stable."
       }
     ],
     "correct": {
@@ -876,7 +876,7 @@
     "difficulty": 3,
     "specialty": "peds",
     "stem": "The nurse is caring for this client. A toddler is found with a small toy part missing and is coughing weakly, with dusky lips, and cannot cry. Which words complete the statements?",
-    "rationale": "A weak cough, dusky color, and no cry mean a severe airway obstruction. The nurse starts the emergency steps for choking and calls for help. A calm child who is coughing loudly is watched, but this child is not that child.",
+    "rationale": "A toddler with a missing toy part, a weak cough, dusky lips, and no cry has a severe airway obstruction. The nurse calls for help while starting the emergency choking steps for the child's age. Calling it a mild cough that should be watched from the doorway describes a child with a strong cough and good color, which this child does not have. Encouraging the child to keep coughing while the parent pats the back is right for a mild obstruction with a strong cry and good color. Sweeping a finger through the mouth, then waiting ten minutes to see if the color returns, can push the object deeper; a sweep is used only when an object is seen, while the emergency steps are already underway. Takeaway: A weak cough, no cry, and dusky lips are severe obstruction; call for help and start the age-based choking steps.",
     "sentence": [
       {
         "kind": "text",
@@ -905,27 +905,27 @@
       {
         "id": "severe",
         "text": "a severe airway obstruction",
-        "rationale": "Weak cough, no cry, and dusky lips mean air is not moving. This is severe obstruction."
+        "rationale": "A weak cough, dusky lips, and no cry mean air is not moving. This is a severe airway obstruction, not a mild cough to watch."
       },
       {
         "id": "help",
         "text": "calls for help while starting the emergency choking steps for the child's age",
-        "rationale": "Help and immediate airway maneuvers happen together. The nurse does not leave the child to find a form."
+        "rationale": "The nurse calls for help while starting the emergency choking steps for the child's age. The child is not left to find a form."
       },
       {
         "id": "mild",
         "text": "a mild cough that should be watched from the doorway",
-        "rationale": "A mild obstruction has a strong cough and good color. This child has neither."
+        "rationale": "A mild obstruction has a strong cough and good color. This child has a weak cough, dusky lips, and cannot cry."
       },
       {
         "id": "juice",
-        "text": "offers a cup of juice to wash the toy down",
-        "rationale": "A drink can push the object tighter or cause aspiration. It is not the treatment."
+        "text": "encourages the child to keep coughing while the parent pats the back",
+        "rationale": "Coaching a cough while a parent pats the back is right for a mild obstruction with a strong cry and good color. It is not the plan for a weak cough and dusky lips."
       },
       {
         "id": "later",
-        "text": "plans to look in the mouth after the nap",
-        "rationale": "Waiting through a nap is how a partial obstruction becomes an arrest."
+        "text": "sweeps a finger through the mouth, then waits ten minutes to see if the color returns",
+        "rationale": "A blind finger sweep can push the object deeper, and ten minutes is too long. A sweep is used only when an object is seen, while the emergency steps are already underway."
       }
     ],
     "correct": {
@@ -941,7 +941,7 @@
     "difficulty": 2,
     "specialty": "fundamentals",
     "stem": "The nurse is reviewing the client record. Select the actions that contaminate a sterile field.",
-    "rationale": "A wet field, a turned back, and reaching across the field contaminate it. Holding gloved hands above the waist, in front of the body, keeps them sterile.",
+    "rationale": "Turning away from the field to answer a question, spilling sterile saline so the drape is soaked through, and reaching an ungloved arm across the instruments contaminate a sterile field. Keeping sterile gloves above the waist and in view is the correct sterile position and is not selected. Takeaway: A turned back, a soaked drape, and an arm reaching across the field contaminate it; hands above the waist and in sight do not.",
     "segments": [
       {
         "text": "During the procedure the nurse ",
@@ -951,25 +951,25 @@
         "id": "s1",
         "text": "turns away from the field to answer a question ",
         "selectable": true,
-        "rationale": "A sterile field is contaminated when it is out of the nurse's sight."
+        "rationale": "Turning away from the field puts it out of the nurse's sight, which contaminates it, so this action is selected."
       },
       {
         "id": "s2",
         "text": "and spills sterile saline so the drape is soaked through. ",
         "selectable": true,
-        "rationale": "A wet field wicks germs up from the unsterile table. It is contaminated."
+        "rationale": "A drape soaked through with sterile saline wicks germs up from the unsterile table. The field is contaminated, so this is selected."
       },
       {
         "id": "s3",
         "text": "The nurse then reaches an ungloved arm across the instruments. ",
         "selectable": true,
-        "rationale": "Reaching over a sterile field drags an unsterile arm across it."
+        "rationale": "Reaching an ungloved arm across the instruments drags an unsterile arm over the field, so this action is selected."
       },
       {
         "id": "s4",
         "text": "Earlier, the sterile gloves were kept above the waist and in view.",
         "selectable": true,
-        "rationale": "Hands above the waist and in sight are the correct sterile position, not a contamination."
+        "rationale": "Sterile gloves kept above the waist and in view are the correct sterile position. This is not selected as contamination."
       }
     ],
     "correct": [
@@ -986,7 +986,7 @@
     "difficulty": 4,
     "specialty": "med-surg",
     "stem": "The nurse is reviewing the client record. Select the room setups that are unsafe and must be changed.",
-    "rationale": "Airborne illness needs negative pressure and the door shut. A client with C. difficile needs a private space and a soap-and-water reminder, not alcohol gel as the only hand product. A client with droplets needs a mask available. A standard-precaution room with supplies outside is acceptable.",
+    "rationale": "Smear-positive pulmonary tuberculosis in a regular room with the door propped open and surgical masks only is unsafe. Tuberculosis needs a negative-pressure room, the door closed, and a respirator. Confirmed C. difficile diarrhea with alcohol gel as the only product, and a sign that says gel replaces handwashing, is unsafe. Soap and water are required after glove removal because alcohol gel does not reliably kill the spores. Influenza in a private room, with surgical masks at the door and the client masked for transport, is an appropriate droplet setup and is not selected. A closed fracture with no infection, standard precautions, gloves available, and no extra isolation sign is acceptable and is not selected. Takeaway: Change an open tuberculosis room with surgical masks, and a C. difficile room that relies on alcohol gel; droplet influenza and standard precautions for a closed fracture can stand.",
     "columns": [
       "Client",
       "Setup the nurse sees"
@@ -1030,7 +1030,7 @@
             "id": "c3",
             "text": "Private room, surgical masks at the door, client masked for transport",
             "selectable": true,
-            "rationale": "This is an appropriate droplet setup."
+            "rationale": "A private room, surgical masks at the door, and a mask for transport are an appropriate droplet setup for influenza, so this row is not selected as unsafe."
           }
         ]
       },
@@ -1044,7 +1044,7 @@
             "id": "c4",
             "text": "Standard precautions, gloves available, no extra isolation sign",
             "selectable": true,
-            "rationale": "A closed fracture without infection needs standard precautions only."
+            "rationale": "Standard precautions with gloves available, and no extra isolation sign, are appropriate for a closed fracture without infection, so this row is not selected."
           }
         ]
       }
@@ -1062,27 +1062,27 @@
     "difficulty": 1,
     "specialty": "fundamentals",
     "stem": "The nurse finds a small fire that is in a client's trash can. The client can walk. Place the actions in the order they should happen.",
-    "rationale": "Rescue the client first, then alarm, then contain, then extinguish if it is safe. This is the RACE sequence. The extinguisher is not the first move while the client is still in the room.",
+    "rationale": "For a small fire in a trash can, with a client who can walk, the nurse walks the client out of the room to a safe area, activates the fire alarm and calls the facility fire number, closes the door to the room after everyone is out, and uses the extinguisher if the fire is still small and the exit is at the nurse's back. Fighting the fire before the client is out, or closing the door while the client is still inside, reverses rescue and containment. Takeaway: Rescue, then alarm, then contain, then extinguish if it is safe and the exit is behind you.",
     "options": [
       {
         "id": "r",
         "text": "Walk the client out of the room to a safe area.",
-        "rationale": "Rescue comes before fighting the fire."
+        "rationale": "The client who can walk is walked out of the room first. Rescue comes before fighting the fire."
       },
       {
         "id": "a",
         "text": "Activate the fire alarm and call the facility fire number.",
-        "rationale": "The alarm brings help and warns the building."
+        "rationale": "The fire alarm is activated and the facility fire number is called after the client is out, so help is coming."
       },
       {
         "id": "c",
         "text": "Close the door to the room after everyone is out.",
-        "rationale": "A closed door contains smoke and flame."
+        "rationale": "The door to the room is closed after everyone is out, which contains smoke and flame."
       },
       {
         "id": "e",
         "text": "Use the extinguisher if the fire is still small and the exit is at your back.",
-        "rationale": "Extinguishing is last, and only if it is safe. The exit stays behind the nurse."
+        "rationale": "The extinguisher is used last, and only if the fire is still small and the exit is at the nurse's back."
       }
     ],
     "correct": [
@@ -1100,7 +1100,7 @@
     "difficulty": 1,
     "specialty": "fundamentals",
     "stem": "The nurse sees a frayed electrical cord sparking in a client's room. The client is not touching it. What should the nurse do?",
-    "rationale": "A sparking cord is a fire and shock hazard. The nurse keeps people away, unplugs it at the outlet if that can be done safely, and reports it. Taping the cord and continuing to use it is not a repair.",
+    "rationale": "A frayed electrical cord that is sparking, with the client not touching it, is kept away from the client, disconnected safely if possible, and taken out of service. Wrapping the frayed spot with tape and plugging the device back in does not fix damaged wiring. Unplugging by pulling the cord, covering the frayed spot, and putting the device back into use is not a repair. Moving the client into the hall, leaving the device plugged in, and asking maintenance to see it on the next routine round leaves a sparking device energized; moving the client away is right, and maintenance is called now, after a safe disconnect if that can be done. Takeaway: Keep people away from a sparking cord, disconnect it safely, and take the device out of service; tape is not a repair.",
     "options": [
       {
         "id": "a",
@@ -1114,13 +1114,13 @@
       },
       {
         "id": "c",
-        "text": "Pour water on the outlet to cool it.",
-        "rationale": "Water on a live outlet can electrocute the nurse."
+        "text": "Unplug the device by pulling the cord, cover the frayed spot, and put the device back into use.",
+        "rationale": "Pulling the cord and covering the fray does not repair damaged wiring. The device stays out of service. Covering a cord is not an electrical repair."
       },
       {
         "id": "d",
-        "text": "Ask the client to hold the cord still so the sparking stops.",
-        "rationale": "A person holding a sparking cord can become the path to the ground."
+        "text": "Move the client into the hall, leave the device plugged in, and ask maintenance to see it on the next routine round.",
+        "rationale": "A sparking device is not left energized until a routine round. Moving the client away is right, and maintenance is called now, after a safe disconnect if that can be done."
       }
     ],
     "correct": "b"
@@ -1133,7 +1133,7 @@
     "difficulty": 3,
     "specialty": "peds",
     "stem": "The nurse is reviewing the client record. For each toy offered to a 10-month-old, select every label that applies. More than one label may apply.",
-    "rationale": "Infants put objects in their mouths. Small parts and deflated balloons are choking hazards. A crib mobile with long ribbons can strangle. A soft book the child can hold is appropriate.",
+    "rationale": "A balloon that has lost its air, left on the floor, is a choking hazard for a 10-month-old and is not appropriate. A crib toy with long ribbons tied to the rail is both a choking hazard, if small knots come off, and a strangulation hazard. A small board book with thick pages and no loose pieces is appropriate for this age and is not a choking or strangulation hazard. Takeaway: Deflated balloons and long crib ribbons are hazards; a sturdy board book without loose pieces is appropriate.",
     "columns": [
       {
         "id": "choke",
@@ -1152,17 +1152,17 @@
       {
         "id": "r1",
         "text": "A balloon that has lost its air, left on the floor",
-        "rationale": "A broken balloon is a classic choking hazard. It does not strangle from the floor, and it is not appropriate."
+        "rationale": "A balloon that has lost its air is a classic choking hazard. It does not strangle from the floor, and it is not appropriate for a 10-month-old."
       },
       {
         "id": "r2",
         "text": "A crib toy with long ribbons tied to the rail",
-        "rationale": "Ribbons around the neck or rail are a strangulation hazard. Small knots can also come off and be choked on."
+        "rationale": "Long ribbons tied to a crib rail are a strangulation hazard, and small knots can come off and be choked on. The toy is not appropriate."
       },
       {
         "id": "r3",
         "text": "A small board book with thick pages and no loose pieces",
-        "rationale": "A sturdy book without detachable parts is an appropriate infant toy."
+        "rationale": "A small board book with thick pages and no loose pieces is appropriate for this age. It is not a choking or strangulation hazard."
       }
     ],
     "correct": {
@@ -1202,17 +1202,17 @@
       },
       {
         "id": "c",
-        "text": "A shared room with the door propped open and a vase of fresh flowers on the table.",
-        "rationale": "An open door and flowers work against a protective environment. Fresh flowers and potted plants are not placed in that room."
+        "text": "A positive-pressure room with the door propped open for visitors and fresh flowers if the water is changed daily.",
+        "rationale": "Positive pressure is right, but an open door and flowers work against the protection. Flowers can be used in an ordinary room. They are kept out of a protective environment."
       },
       {
         "id": "d",
-        "text": "Any private room is enough, and airflow does not matter for an allogeneic transplant.",
-        "rationale": "The protective environment for allogeneic transplant includes positive pressure. A private room without that airflow is not the same plan."
+        "text": "A private room at neutral pressure, with no plants and the door kept closed.",
+        "rationale": "No plants and a closed door help, but protection after an allogeneic transplant also uses positive pressure. A neutral room does not provide that airflow."
       }
     ],
     "correct": "a",
-    "rationale": "CDC protective environment is for allogeneic hematopoietic stem-cell transplant. The room is positive pressure relative to the corridor, with filtered air, and plants are not brought in. Airborne infection isolation is negative pressure. A client who needs both uses a plan that keeps the air balances separate, often with an anteroom.",
+    "rationale": "An allogeneic hematopoietic stem-cell transplant needs a protective environment: a positive-pressure room, so filtered air flows from the room toward the corridor, with no fresh flowers or potted plants. A negative-pressure airborne room, the same plan used for tuberculosis, keeps the client's air inside and is the opposite of a protective environment. A positive-pressure room with the door propped open and fresh flowers if the water is changed daily keeps the right pressure and then works against it; flowers can be used in an ordinary room and are kept out of a protective environment. A private room at neutral pressure, with no plants and the door kept closed, helps and still misses the positive-pressure airflow. Takeaway: A protective environment after allogeneic transplant is positive pressure with filtered air, and plants stay out.",
     "sources": [
       {
         "label": "CDC isolation precautions: protective environment",

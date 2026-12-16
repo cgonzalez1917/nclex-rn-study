@@ -53,7 +53,7 @@
       "difficulty": 3,
       "specialty": "community",
       "stem": "Select the findings the home-health nurse must act on during this visit.",
-      "rationale": "Weight up, edema, hypoxia, a low sitting pressure, confusion about a doubled diuretic, a low potassium on the last report, and a throw rug are the actionable findings. Usual television habits are not.",
+      "rationale": "Weight up 2 kg with ankle edema and a saturation of 90 percent, a blood pressure of 96/60 after she doubled a pill she cannot name, and a throw rug on the path she uses at night while she is unsteady are the findings the nurse must act on. Walking to the mailbox yesterday without having to stop describes a recent baseline. It is not the new weight, the low saturation, the low pressure, or the rug. Takeaway: Act on the new fluid and hypoxia, the uncertain extra pill with a low pressure, and the rug; yesterday's walk is not today's change.",
       "segments": [
         {
           "id": "s1",
@@ -69,9 +69,9 @@
         },
         {
           "id": "s3",
-          "text": "The couch is blue. ",
+          "text": "She walked to the mailbox yesterday without having to stop. ",
           "selectable": true,
-          "rationale": "Furniture color is not clinical."
+          "rationale": "Yesterday's walk describes a recent baseline. It is not the new weight, the low saturation, the low pressure, or the rug. A sudden loss of that walking distance would be a change to report, which is not what this line says."
         },
         {
           "id": "s4",
@@ -95,7 +95,7 @@
       "difficulty": 4,
       "specialty": "community",
       "stem": "The nurse is caring for this client. Helen may have doubled a heart medicine and cannot say which one. Complete the medication concern.",
-      "rationale": "She may have doubled furosemide, which would worsen a potassium that was already below the last report's range, or she may have doubled lisinopril, which would drop the pressure. The nurse does not guess a double dose for tonight. The provider is called.",
+      "rationale": "Because she cannot say which pill she doubled, the nurse calls the provider rather than telling her to double another dose tonight, and the potassium from two days ago was already below that report's range, so more diuretic without a plan is unsafe. Having her take both usual evening doses and calling only if she feels worse is reasonable when the list is clear and the pressure and potassium are acceptable. She cannot say what she already took, the pressure is low, and the last potassium was below range. Telling her to stop only the blood pressure pill and to take the diuretic because her ankles are swollen is a hold worth discussing at a pressure of 96/60, and it ignores a potassium that was already low and a dose she may have already repeated. Reading the potassium as inside that report's range, so another diuretic tonight is reasonable if the swelling bothers her, would fit a value inside the range. The last value was below it. Repeating the potassium at the next routine lab next month because the swelling is the problem to solve today would be reasonable for a client at baseline with an acceptable last value. A low value plus a possible extra diuretic is part of today's call. Takeaway: Call the provider about an unknown extra heart pill, and treat the last potassium as already low; do not give both evening doses, choose the diuretic yourself, or wait a month.",
       "parts": [
         {
           "kind": "text",
@@ -109,17 +109,17 @@
             {
               "id": "call",
               "text": "calls the provider rather than telling her to double another dose tonight",
-              "rationale": "An unknown extra dose plus a low pressure and a low prior potassium is a provider call, not another double."
+              "rationale": "An unknown extra dose, a low pressure, and a low prior potassium are a provider call. Another double is not instructed tonight."
             },
             {
               "id": "double",
-              "text": "tells her to double both pills tonight to catch up",
-              "rationale": "Doubling both could drop the pressure and the potassium further."
+              "text": "has her take both usual evening doses tonight and calls only if she feels worse",
+              "rationale": "Usual doses are reasonable when the list is clear and the pressure and potassium are acceptable. She cannot say what she already took, the pressure is low, and the last potassium was below range. Another set of doses is not given on a guess."
             },
             {
               "id": "stop",
-              "text": "tells her to stop every heart medicine forever",
-              "rationale": "Stopping everything is not the fix for one confused day. The provider adjusts the plan."
+              "text": "tells her to stop only the blood pressure pill and to take the diuretic, because her ankles are swollen",
+              "rationale": "Holding the blood pressure pill is worth discussing when the sitting pressure is 96/60. Telling her to take the diuretic anyway ignores a potassium that was already low and a dose she may have already repeated. The provider sorts which drug to hold."
             }
           ]
         },
@@ -135,17 +135,17 @@
             {
               "id": "low",
               "text": "was already below that report's range, so more diuretic without a plan is unsafe",
-              "rationale": "3.3 was under the printed range. Another unplanned diuretic dose could push it lower."
+              "rationale": "The potassium from two days ago was 3.3 mEq/L, under the range printed on that report. Another unplanned diuretic dose could push it lower."
             },
             {
               "id": "high",
-              "text": "was dangerously high, so she needs polystyrene sulfonate at home tonight",
-              "rationale": "3.3 is not high. The resin is not the home treatment."
+              "text": "was inside that report's range, so another diuretic tonight is reasonable if the swelling bothers her",
+              "rationale": "A potassium inside the range would make a confirmed diuretic dose safer, with a plan to recheck. The last value was below the printed range. More diuretic without a plan can push it lower."
             },
             {
               "id": "ignore",
-              "text": "can be ignored because home clients do not need potassium checks",
-              "rationale": "The diuretic is the reason the level matters."
+              "text": "can be repeated at the next routine lab next month, because the swelling is the problem to solve today",
+              "rationale": "A routine lab is reasonable when the client is at baseline and the last value was acceptable. A low value from two days ago, plus a possible extra diuretic, is part of today's call. It is not filed for next month."
             }
           ]
         },
@@ -168,27 +168,27 @@
       "difficulty": 3,
       "specialty": "community",
       "stem": "The nurse is caring for this client. Helen is hypoxic, heavier, hypotensive, and unsteady, and she lives alone. What is the priority?",
-      "rationale": "Breathing and circulation, plus not leaving her alone if she may fall or worsen, come before rearranging photos. The nurse does not leave a saturation of 90 percent and a pressure of 96/60 as a routine visit.",
+      "rationale": "The priority is fluid overload with hypoxia, an uncertain extra medicine, and fall risk in someone who lives alone. Straightening the living room so the path looks less cluttered includes moving the throw rug with her agreement, and rearranging the rest of the room does not treat hypoxia or a pressure of 96/60. A fluid limit of nothing by mouth until the swelling is gone is not a heart-failure fluid plan. A limit, if any, is what the provider writes, and nothing by mouth is unsafe in an older adult at home. Dehydration because she is dizzy when she stands and the pressure is low would describe a client whose weight is down and whose membranes are dry. Weight gain and ankle edema are too much fluid. Takeaway: Hypoxia, extra fluid, an unknown extra pill, and a fall risk at home come before tidying, a ban on all fluids, or a dehydration label.",
       "options": [
         {
           "id": "a",
-          "text": "Rearranging the photo frames.",
-          "rationale": "Decorating the room does not treat hypoxia, low blood pressure, or fall risk."
+          "text": "Straightening the living room so the walking path looks less cluttered.",
+          "rationale": "A clear path matters, and the throw rug is moved with her agreement. Rearranging the rest of the room does not treat hypoxia or a pressure of 96/60. Tidying would be the task if the only finding were clutter."
         },
         {
           "id": "b",
           "text": "Fluid overload with hypoxia, an uncertain extra medicine, and fall risk in someone who lives alone.",
-          "rationale": "All three are active. The visit cannot end as a social call."
+          "rationale": "Hypoxia, weight gain, an uncertain extra medicine, and unsteadiness in someone who lives alone are all active. The visit cannot end as a social call."
         },
         {
           "id": "c",
-          "text": "A need to stop all liquids forever.",
-          "rationale": "Fluids are managed, not banned forever, and the provider sets the limit."
+          "text": "A fluid limit of nothing by mouth until the swelling is gone.",
+          "rationale": "A fluid limit is sometimes part of a heart-failure plan the provider writes. Nothing by mouth until the swelling disappears is not that plan, and it is unsafe in an older adult at home. The provider sets any limit."
         },
         {
           "id": "d",
-          "text": "Dehydration, because she feels dizzy.",
-          "rationale": "Weight gain and edema are too much fluid. The dizziness fits the low pressure or the extra pill."
+          "text": "Dehydration, because she is dizzy when she stands and the pressure is low.",
+          "rationale": "Dizziness and a low pressure can be dehydration when the weight is down and the mucous membranes are dry. Weight gain and ankle edema are too much fluid. The dizziness here goes with the low pressure or the extra pill."
         }
       ],
       "correct": "b",
@@ -202,7 +202,7 @@
       "difficulty": 3,
       "specialty": "community",
       "stem": "Which actions should the nurse take before leaving? Select all that apply.",
-      "rationale": "Call the provider about the weight, the saturation, the pressure, and the unknown extra dose. Remove the rug hazard. Do not leave her without a plan if she is unsafe alone. Do not tell her to double the pills.",
+      "rationale": "Before leaving, the nurse calls the provider with the weight change, the saturation, the blood pressure, and the uncertain extra dose, moves the throw rug off the walking path with her permission, and stays until there is a safe plan, which may mean emergency care if she remains hypoxic and hypotensive alone. Having her take both evening pills and skip dinner so the swelling moves can drop the pressure and the potassium further after an unknown extra dose. A confirmed dose with a meal plan is reasonable only when the prescriber has set it. Telling her home health will recheck tomorrow because this visit cannot send anyone to the hospital would be reasonable for a client who is safe and whose provider agrees to a next-day check. Home health does arrange emergency care when the home is no longer safe. Takeaway: Call, move the rug, and stay for a safe plan; do not give both evening pills or promise that no one goes to the hospital.",
       "options": [
         {
           "id": "a",
@@ -211,8 +211,8 @@
         },
         {
           "id": "b",
-          "text": "Tell her to double both pills tonight and skip dinner.",
-          "rationale": "That is how the pressure and the potassium get worse."
+          "text": "Have her take both evening pills tonight and skip dinner so the swelling moves.",
+          "rationale": "A confirmed dose with a meal plan is reasonable when the prescriber has set it. Taking both pills after an unknown extra dose, and skipping dinner, can drop the pressure and the potassium further."
         },
         {
           "id": "c",
@@ -226,8 +226,8 @@
         },
         {
           "id": "e",
-          "text": "Promise she will not be evaluated today because home health never sends anyone to the hospital.",
-          "rationale": "Home health calls for a higher level of care when the home is no longer safe."
+          "text": "Tell her home health will recheck tomorrow, because this visit cannot send anyone to the hospital.",
+          "rationale": "A next-day recheck is reasonable when the client is safe and the provider agrees. Home health does arrange emergency care when the home is no longer safe. A promise that no one goes to the hospital is not the plan."
         }
       ],
       "correct": [
@@ -244,8 +244,8 @@
       "subcategory": "physiological-adaptation",
       "difficulty": 4,
       "specialty": "community",
-      "stem": "While the nurse is on the phone she becomes more short of breath and the saturation is 86 percent. What should the nurse do?",
-      "rationale": "The visit has become an emergency. The nurse stays, calls emergency services, and sits her up. The next scheduled client waits. The nurse does not drive her personally if emergency care is the safer transport.",
+      "stem": "While the nurse is on the phone she becomes more short of breath and the saturation is 86 percent. What should the nurse do first?",
+      "rationale": "When she becomes more short of breath and the saturation is 86 percent, the nurse stays, sits her up, and calls emergency services. Finishing the call, asking a neighbor to check her in an hour, and going to the next visit abandons a client who is worsening. A neighbor check can support a stable client between visits. Walking her to the car so the nurse can drive her avoids an ambulance wait for a stable clinic transfer. Walking and an unmonitored ride are unsafe at 86 percent. Giving the next scheduled lisinopril so the heart failure is treated before the ambulance arrives is part of her plan when the pressure can tolerate it. The sitting pressure is already 96/60 and she may have taken an extra dose. Another blood pressure pill is not given while she is worsening. Takeaway: Stay, sit her up, and call emergency services; do not leave her with a neighbor, drive her yourself, or give another lisinopril.",
       "options": [
         {
           "id": "a",
@@ -254,18 +254,18 @@
         },
         {
           "id": "b",
-          "text": "Finish the call, then drive to the next client and come back tonight.",
-          "rationale": "Leaving her hypoxic and alone is abandonment of the immediate need."
+          "text": "Finish the call, ask a neighbor to check her in an hour, and go to the next scheduled visit.",
+          "rationale": "A neighbor check can support a stable client between visits. Leaving her more short of breath, at 86 percent, with a check an hour later, abandons the immediate need. The next visit waits."
         },
         {
           "id": "c",
-          "text": "Have her walk to the car so the nurse can drive her and save an ambulance.",
-          "rationale": "Walking and an unmonitored car ride are unsafe. Emergency services bring oxygen and monitoring."
+          "text": "Have her walk to the car so the nurse can drive her and avoid an ambulance wait.",
+          "rationale": "A car ride with a nurse is sometimes used for a stable clinic transfer. Walking and an unmonitored ride are unsafe at 86 percent. Emergency services bring oxygen and monitoring."
         },
         {
           "id": "d",
-          "text": "Give her neighbor's furosemide from next door.",
-          "rationale": "Another person's medicine is not given. The dose and the potassium are unknown."
+          "text": "Give the next scheduled lisinopril now so the heart failure is treated before the ambulance arrives.",
+          "rationale": "Lisinopril is part of her heart-failure plan when the pressure can tolerate it. The sitting pressure is already 96/60 and she may have taken an extra dose. Another blood pressure pill is not given while she is worsening. The emergency team and the provider decide the next dose."
         }
       ],
       "correct": "a",
@@ -311,7 +311,7 @@
       "difficulty": 2,
       "specialty": "community",
       "stem": "Select the parts of the handoff that the emergency nurse needs.",
-      "rationale": "The weight gain, the unknown extra medicine, the low potassium on the last report, and the fact that she lives alone change the emergency plan. The couch color does not.",
+      "rationale": "The emergency nurse needs the weight gain, the edema, and the hypoxia at home, the possibility that she doubled furosemide or lisinopril with a last potassium below that report's range, and the fact that she lives alone. A daughter who usually calls on Sundays and can be reached then is a later discharge contact. A Sunday call does not help tonight, and it is not a substitute for living alone. A person who can come now would be the support fact to include. Takeaway: Hand off the fluid overload, the unknown extra medicine with the low potassium, and living alone; a Sunday family call is not the emergency fact.",
       "segments": [
         {
           "id": "s1",
@@ -333,9 +333,9 @@
         },
         {
           "id": "s4",
-          "text": "The couch is blue.",
+          "text": "Her daughter usually calls on Sundays and can be reached then.",
           "selectable": true,
-          "rationale": "Color is not a clinical handoff item."
+          "rationale": "A family contact is useful for a later discharge plan. A Sunday call does not help the emergency nurse tonight, and it is not a substitute for the fact that she lives alone. The name of a person who can come now would be the support fact to include."
         }
       ],
       "correct": [

@@ -9,28 +9,28 @@
       "ms"
     ],
     "stem": "The nurse is caring for a client with multiple sclerosis who says a hot shower left them unable to walk for an hour, then the strength returned. What should the nurse teach?",
-    "rationale": "Heat and infection worsen multiple sclerosis symptoms for a time. Cool, prevent infection, and report deficits that stay.",
+    "rationale": "Heat can temporarily worsen multiple sclerosis symptoms, as in this hour of weakness after a hot shower that then returned. The client cools down, prevents infection, and reports a change that does not fade. Strength that returns after cooling is not a cure. Longer hot showers do not train the body to tolerate the trigger. Several days of bed rest after strength has already returned is more restriction than this episode needs. Takeaway: Cool down after heat-related weakness, and report a change that stays after cooling.",
     "type": "multiple-choice",
     "options": [
       {
         "id": "a",
         "text": "Heat can temporarily worsen symptoms. Cool down, prevent infection, and report a change that does not fade.",
-        "rationale": "Uhthoff-type worsening with heat is temporary. A lasting change is reported."
+        "rationale": "Heat can temporarily worsen symptoms. Cooling down, preventing infection, and reporting a change that does not fade is the teaching."
       },
       {
         "id": "b",
-        "text": "The disease is cured if strength returns.",
-        "rationale": "Return of strength is not a cure."
+        "text": "The symptoms are gone for good if strength returns after the client cools down.",
+        "rationale": "Strength that returns after cooling is a temporary heat effect. It is not a cure. A change that stays after cooling is the finding to report."
       },
       {
         "id": "c",
-        "text": "Exercise in a hot room to build tolerance.",
-        "rationale": "Heat is the trigger. A hot room is the wrong training."
+        "text": "Practice longer hot showers so the body learns to tolerate heat.",
+        "rationale": "Heat is the trigger for this temporary worsening. Cooler water is the useful change. Building heat tolerance with longer hot showers is not the plan."
       },
       {
         "id": "d",
-        "text": "Stop all mobility forever after one hot shower.",
-        "rationale": "Temporary worsening is not a reason to stop all movement once cooled."
+        "text": "Stay on bed rest for several days after one brief episode of weakness.",
+        "rationale": "Rest while the person is weak is reasonable. Several days of bed rest after strength has returned is more restriction than one brief episode needs."
       }
     ],
     "correct": "a"
@@ -45,28 +45,28 @@
       "gbs"
     ],
     "stem": "The nurse is caring for a client who has weakness that started in the feet and has reached the thighs after a recent illness. The cough is weak. What is the priority?",
-    "rationale": "Guillain-Barr\u00e9 can climb to the breathing muscles. A weak cough is a call. Saturation drops late.",
+    "rationale": "Weakness that started in the feet and has reached the thighs after a recent illness, with a weak cough, is watched as a threat to breathing. In Guillain-Barré the breathing muscles can fail before the oxygen number looks terrible, so the nurse gets help now. Physical therapy for bed mobility is useful once the airway is safe. Calories and oral fluids matter later, and a weak cough makes a meal an aspiration risk. Nothing by mouth is right for a working stroke diagnosis, and this ascending pattern still needs respiratory help now rather than only a swallow hold. Takeaway: A weak cough in ascending weakness is a call for airway help now.",
     "type": "multiple-choice",
     "options": [
       {
         "id": "a",
-        "text": "Watch the airway and get help. In Guillain-Barr\u00e9 the breathing muscles can fail before the oxygen number looks terrible.",
-        "rationale": "A weak cough is the warning. Do not wait for a low saturation."
+        "text": "Watch the airway and get help. In Guillain-Barré the breathing muscles can fail before the oxygen number looks terrible.",
+        "rationale": "A weak cough is the warning that breathing muscles may be failing. Help is obtained now. The nurse does not wait for a low saturation."
       },
       {
         "id": "b",
-        "text": "Send the client to physical therapy to walk it off.",
-        "rationale": "Ascending weakness with a weak cough is not a walk."
+        "text": "Arrange physical therapy for bed mobility today, and reassess the cough on the next shift.",
+        "rationale": "Therapy for bed mobility is useful once the airway is safe. A weak cough in ascending weakness is reassessed now, not left until the next shift."
       },
       {
         "id": "c",
-        "text": "Offer a large meal and leave.",
-        "rationale": "A weak cough plus a meal is an aspiration risk, and leaving is wrong."
+        "text": "Start a high-calorie diet and encourage oral fluids, then check swallowing on the next day shift.",
+        "rationale": "Calories matter later. A weak cough makes a meal an aspiration risk. Swallowing is assessed before feeding, and the airway is watched now."
       },
       {
         "id": "d",
-        "text": "Diagnose a stroke and give nothing else.",
-        "rationale": "The pattern is ascending after an illness, which fits Guillain-Barr\u00e9. Airway still comes first either way."
+        "text": "Treat the pattern as an ischemic stroke and keep the client from eating, without calling respiratory help.",
+        "rationale": "Nothing by mouth is right when a stroke is the working diagnosis and a swallow screen has not been passed. This pattern is ascending after an illness. Either way the weak cough needs respiratory help now."
       }
     ],
     "correct": "a"
@@ -80,29 +80,29 @@
     "tags": [
       "craniotomy"
     ],
-    "stem": "After a craniotomy a client is less awake than an hour ago. What should the nurse do?",
-    "rationale": "New sleepiness after cranial surgery is reported immediately. Keep the neck neutral and use the ordered head height.",
+    "stem": "After a craniotomy a client is less awake than an hour ago. What should the nurse do first?",
+    "rationale": "A client who is less awake an hour after a craniotomy is compared with the last neuro check, kept with the neck midline, and reported to the provider now. The head of the bed stays at the ordered height. A thick pillow that flexes the neck can raise intracranial pressure. Repeating the neuro check in four hours is the interval for a stable exam that has not changed. Lowering the bed flat to support blood pressure is sometimes ordered for a perfusion problem, and it is not done here without that order while the nurse leaves to finish the call. Takeaway: New sleepiness after cranial surgery is reported now, with the neck neutral and the head at the ordered height.",
     "type": "multiple-choice",
     "options": [
       {
         "id": "a",
         "text": "Compare with the last neuro check, keep the neck midline, and notify the provider now. Follow the ordered head position. Do not flex the neck.",
-        "rationale": "A decrease in wakefulness is reported. Neck flexion is avoided. The degree of head elevation follows the order."
+        "rationale": "A decrease in wakefulness is compared with the last check and reported now. The neck stays midline, and the head height follows the order."
       },
       {
         "id": "b",
         "text": "Flex the neck with a thick pillow so the client looks comfortable.",
-        "rationale": "Neck flexion can raise intracranial pressure."
+        "rationale": "A pillow for comfort is reasonable when it does not flex the neck. Neck flexion can raise intracranial pressure and is not the positioning."
       },
       {
         "id": "c",
-        "text": "Wait until the next shift to mention it.",
-        "rationale": "A drop in wakefulness is not a shift-change item."
+        "text": "Repeat the neuro check in four hours at the next scheduled assessment, and call if wakefulness is still down.",
+        "rationale": "A four-hour interval is reasonable for a stable neuro check that has not changed. A decrease since the last hour is reported now."
       },
       {
         "id": "d",
-        "text": "Lower the head of the bed flat without an order and go to lunch.",
-        "rationale": "Position changes follow the order, and the nurse does not leave."
+        "text": "Lower the head of the bed flat to support blood pressure, then notify the provider when the assessment is finished.",
+        "rationale": "Flat positioning is sometimes used for perfusion problems when that is the order. After cranial surgery the head height follows the order, and the nurse does not leave a client who is less awake."
       }
     ],
     "correct": "a"
@@ -117,28 +117,28 @@
       "pericarditis"
     ],
     "stem": "The nurse is caring for a client who has chest pain that is worse when lying flat and better when sitting and leaning forward. A rub is heard. Which problem is most likely?",
-    "rationale": "Pain worse flat and better leaning forward, with a rub, fits pericarditis. Report it and follow the ordered treatment.",
+    "rationale": "Chest pain that is worse lying flat and better sitting and leaning forward, with a rub, is most consistent with pericarditis. The provider is told, and the ordered anti-inflammatory plan is followed. A chest film and incentive spirometry fit a lung infection with cough and fever, which is not this positional rub. An electrocardiogram is often obtained for chest pain, and reperfusion is not the first assumption when the pain eases leaning forward and a rub is heard. An antacid and head elevation can ease reflux, which is also worse when flat, and reflux does not cause a rub. Takeaway: Positional pain plus a rub is reported as pericarditis, not treated first as reflux, a lung infection, or a blocked artery.",
     "type": "multiple-choice",
     "options": [
       {
         "id": "a",
         "text": "Pericarditis. Sitting up and forward often eases the pain. The provider is told, and the ordered anti-inflammatory plan is followed.",
-        "rationale": "The position clue and the rub point to the pericardium."
+        "rationale": "The position clue and the rub point to the pericardium. Sitting up and forward often eases pericarditis pain. The provider is told, and the ordered plan is followed."
       },
       {
         "id": "b",
-        "text": "Hunger. Give a large meal and discharge.",
-        "rationale": "Hunger is not positional with a rub."
+        "text": "Pleuritic pain from a lung infection. Request a chest film this morning and start incentive spirometry.",
+        "rationale": "A film and spirometry fit a client with a cough and fever whose pain is not positional in this way. A rub and relief when leaning forward are reported now as a pericardial picture."
       },
       {
         "id": "c",
-        "text": "A desire for attention. Offer a magazine only.",
-        "rationale": "Positional pain and a rub are physical findings."
+        "text": "Myocardial ischemia. Obtain an electrocardiogram now and prepare for a possible reperfusion plan.",
+        "rationale": "An electrocardiogram is often obtained for chest pain. Pain that eases leaning forward, with a rub, is more consistent with pericarditis than with a blocked artery. Reperfusion is not the first assumption."
       },
       {
         "id": "d",
-        "text": "Asthma. Start only a steroid inhaler and ignore the pain.",
-        "rationale": "The pain story is not bronchospasm."
+        "text": "Reflux. Give an antacid and raise the head of the bed for the night.",
+        "rationale": "Antacid and head elevation can ease reflux, which is also worse when flat. A rub is not a reflux finding. The provider is told about the positional pain and the rub."
       }
     ],
     "correct": "a"
@@ -153,28 +153,28 @@
       "endocarditis"
     ],
     "stem": "The nurse is caring for a client who is being treated for infective endocarditis and asks about dental work next month. What should the nurse teach?",
-    "rationale": "Dental care is coordinated with the heart team. The nurse does not invent a prophylaxis dose or tell the client to pull a tooth.",
+    "rationale": "Before dental work next month, the client who is being treated for infective endocarditis tells the dentist and the heart team. Any antibiotic plan is the prescriber's, not a dose the nurse invents. Routine cleaning is not postponed for a year because the heart infection was treated. An extra dose of the current antibiotic before the visit is not the client's or the nurse's addition. Scheduling an extraction this week and stopping antibiotics that morning so a culture will be accurate is not the dental plan. Takeaway: Coordinate dental care with the dentist and the heart team, and do not invent a prophylaxis dose.",
     "type": "multiple-choice",
     "options": [
       {
         "id": "a",
         "text": "Tell the dentist and the heart team before the visit. Any antibiotic plan is the prescriber's, not a dose the nurse invents.",
-        "rationale": "The teams coordinate. No invented prophylaxis dose."
+        "rationale": "The dentist and the heart team coordinate the visit. No prophylaxis dose is invented by the nurse."
       },
       {
         "id": "b",
-        "text": "Dental work never matters once an infection has been treated.",
-        "rationale": "Mouth bacteria still matter. The prescriber decides."
+        "text": "Routine dental cleaning can wait until next year because the heart infection has already been treated.",
+        "rationale": "Elective dental work is coordinated, not delayed for a year. Mouth bacteria still matter after endocarditis. The teams decide the timing."
       },
       {
         "id": "c",
-        "text": "The client should pull an infected tooth at home.",
-        "rationale": "Home extraction is dangerous."
+        "text": "The client should take an extra dose of the current antibiotic before any dental visit.",
+        "rationale": "Prophylaxis, if it is used, is the prescriber's order. The right step is to tell the dentist and the heart team before the visit, not to add a dose."
       },
       {
         "id": "d",
-        "text": "Stop the antibiotics the day of the dental visit no matter the plan.",
-        "rationale": "Stopping antibiotics is the prescriber's decision."
+        "text": "Schedule the extraction this week and stop the antibiotics that morning so a culture will be accurate.",
+        "rationale": "Stopping antibiotics for a culture is a prescriber decision in a different situation. It is not the plan before dental work. The teams coordinate any antibiotic change."
       }
     ],
     "correct": "a"
@@ -189,33 +189,33 @@
       "ibd"
     ],
     "stem": "The nurse is reviewing the client record. Which statements correctly separate ulcerative colitis and Crohn disease for teaching? Select all that apply.",
-    "rationale": "Colitis is colonic and often bloody. Crohn can skip along the whole tract. Either can perforate. Heat and a skipped meal are not the treatment of a rigid abdomen.",
+    "rationale": "Ulcerative colitis involves the colon and often causes bloody diarrhea. Crohn disease can occur in patches anywhere from the mouth to the anus. Both can flare, and a rigid silent abdomen with fever is reported as possible perforation. A clear-liquid diet is not the response to that rigid abdomen. Crohn disease is not limited to the colon, so a fistula or a mouth sore can be part of that picture. Takeaway: Colitis is colonic and often bloody, Crohn can skip along the tract, and a rigid silent abdomen is an emergency in either disease.",
     "type": "sata",
     "options": [
       {
         "id": "a",
         "text": "Ulcerative colitis involves the colon and often causes bloody diarrhea.",
-        "rationale": "That is the usual teaching contrast."
+        "rationale": "Ulcerative colitis involves the colon and often causes bloody diarrhea. That is the usual teaching contrast with Crohn disease."
       },
       {
         "id": "b",
         "text": "Crohn disease can occur in patches anywhere from mouth to anus.",
-        "rationale": "Skip lesions along the tract are the Crohn picture."
+        "rationale": "Crohn disease can occur in patches anywhere from mouth to anus. Skip lesions along the tract are the Crohn picture."
       },
       {
         "id": "c",
         "text": "Both can flare, and a rigid silent abdomen with fever is reported as possible perforation.",
-        "rationale": "Perforation is an emergency in either disease."
+        "rationale": "Both diseases can flare. A rigid silent abdomen with fever is reported as possible perforation in either one."
       },
       {
         "id": "d",
-        "text": "A heating pad is the only treatment for a rigid abdomen.",
-        "rationale": "A rigid silent abdomen needs a surgical evaluation, not only heat."
+        "text": "A clear-liquid diet is the right response to a rigid, silent abdomen with fever.",
+        "rationale": "Liquids may be used during an ordinary flare. A rigid silent abdomen with fever can be perforation and needs urgent evaluation, not a diet change alone."
       },
       {
         "id": "e",
-        "text": "Both are cured by skipping one meal.",
-        "rationale": "A skipped meal is not a cure."
+        "text": "Crohn disease stays in the colon, so a fistula or a mouth sore is not part of that picture.",
+        "rationale": "That statement mixes the two diseases. Crohn can skip from mouth to anus, and a fistula is part of that picture. Ulcerative colitis is the one limited to the colon."
       }
     ],
     "correct": [
@@ -234,28 +234,28 @@
       "diverticulitis"
     ],
     "stem": "The nurse is caring for a client on a medical unit who has an anxiety diagnosis and now has left lower abdominal pain, fever, and a history of diverticular disease. What should the nurse expect in the acute phase?",
-    "rationale": "Acute diverticulitis: rest the bowel as ordered, no laxative, no enema. Anxiety does not explain the fever.",
+    "rationale": "Acute left lower abdominal pain and fever in a client with diverticular disease are treated by resting the gut as ordered. A strong laxative or an enema can perforate acutely inflamed diverticula. Walking in the hall can ease ordinary gas in a client without fever or focal tenderness. A high-fiber meal is later teaching, not the acute inflamed phase. The anxiety diagnosis does not explain the fever. Takeaway: Rest the bowel in acute diverticulitis, and do not give a laxative or an enema.",
     "type": "multiple-choice",
     "options": [
       {
         "id": "a",
         "text": "Rest the gut as ordered. Do not give a laxative or an enema for acute diverticulitis pain.",
-        "rationale": "Acute inflammation is rested. A laxative or enema can perforate."
+        "rationale": "Acute inflammation is rested as ordered. A laxative or an enema can perforate. That rest is the acute-phase plan."
       },
       {
         "id": "b",
         "text": "Give a strong laxative so the colon empties today.",
-        "rationale": "That is the wrong acute move."
+        "rationale": "A laxative that empties the colon can be the plan for ordinary constipation. It is the wrong move in acute diverticulitis pain and can perforate."
       },
       {
         "id": "c",
-        "text": "Attribute the fever to anxiety and skip an abdominal exam.",
-        "rationale": "Anxiety does not cause this fever and focal pain."
+        "text": "Have the client walk in the hall to relieve gas, and reassess the fever at the next vital-sign round.",
+        "rationale": "Walking can ease ordinary gas pain in a client without fever or focal tenderness. Fever plus left lower pain and a diverticular history is rested, not walked off until the next round."
       },
       {
         "id": "d",
         "text": "Feed a high-fiber meal during the acute pain.",
-        "rationale": "Fiber is a later teaching, not the acute inflamed phase."
+        "rationale": "Fiber is a later teaching once the acute inflammation has settled. A high-fiber meal is not fed during the acute pain."
       }
     ],
     "correct": "a"
@@ -270,28 +270,28 @@
       "glomerulonephritis"
     ],
     "stem": "The nurse is caring for this client. A child has dark, cola- or tea-colored urine, a puffy face, and a high blood pressure two weeks after a sore throat. Which problem is most likely?",
-    "rationale": "Dark, cola- or tea-colored urine, puffiness, and high pressure after a throat infection fit glomerulonephritis. Watch pressure and fluid.",
+    "rationale": "Dark cola- or tea-colored urine, a puffy face, and high blood pressure two weeks after a sore throat are the picture of acute glomerulonephritis. Blood pressure, urine, and swelling are watched. Extra oral fluids and a blood-pressure check tomorrow fit a dry child with a low pressure, and unlimited water can overload this child. A protein increase belongs to a dietitian plan for nephrotic syndrome, which is foamy urine and low albumin, not this cola-colored picture. A resolving sore throat is rechecked at a well-child visit when urine and pressure are normal. Takeaway: Cola-colored urine, puffiness, and high pressure after a throat infection are reported as acute glomerulonephritis.",
     "type": "multiple-choice",
     "options": [
       {
         "id": "a",
         "text": "Acute glomerulonephritis. Watch blood pressure, urine, and swelling.",
-        "rationale": "The timing after a throat infection and the dark, cola- or tea-colored urine are the picture."
+        "rationale": "The timing after a throat infection and the dark cola- or tea-colored urine, with puffiness and high pressure, are acute glomerulonephritis. Pressure, urine, and swelling are watched."
       },
       {
         "id": "b",
-        "text": "Ordinary dehydration. Push unlimited water and ignore the pressure.",
-        "rationale": "Unlimited water with high pressure and low urine output can overload the child."
+        "text": "Dehydration. Encourage extra oral fluids and recheck the blood pressure tomorrow.",
+        "rationale": "Extra fluids are the plan for a dry child with a low pressure. Dark urine, a puffy face, and a high pressure are not simple dehydration. Unlimited water can overload this child."
       },
       {
         "id": "c",
-        "text": "A need for an immediate high-protein bodybuilding diet.",
-        "rationale": "Diet follows the prescriber. A fad diet is not the treatment."
+        "text": "Nephrotic syndrome. Increase dietary protein this week to replace what the urine is losing.",
+        "rationale": "Protein loss and a dietitian plan belong to nephrotic syndrome, which is foamy urine and low albumin. Cola-colored urine after a throat infection is the nephritic picture. The diet is not increased on the nurse's own."
       },
       {
         "id": "d",
-        "text": "A rash that only needs lotion.",
-        "rationale": "The urine and the pressure are the illness."
+        "text": "Ordinary recovery from a sore throat. Recheck the urine at the next well-child visit.",
+        "rationale": "A resolving sore throat is watched at a routine visit when the urine and pressure are normal. Dark urine, puffiness, and high pressure are reported now."
       }
     ],
     "correct": "a"
@@ -306,28 +306,28 @@
       "nephrotic"
     ],
     "stem": "The nurse is caring for a child who has generalized edema, very foamy urine, and a low serum albumin. Which risk should the nurse include in the teaching?",
-    "rationale": "Nephrotic syndrome is protein loss, edema, and a higher clot and infection risk. It is not the same as post-strep glomerulonephritis.",
+    "rationale": "Generalized edema, very foamy urine, and a low serum albumin are nephrotic syndrome. Protein loss includes proteins that limit clotting, so clots are a risk along with infection and swelling. This is not the same disease as glomerulonephritis, and dark cola-colored urine is not required. A total protein ban without a dietitian is not the teaching. A few bubbles from a fast stream are ordinary, and foam that persists with low albumin and edema is protein in the urine. Takeaway: Nephrotic syndrome is protein loss with edema, infection risk, and clot risk, and it is not post-strep glomerulonephritis.",
     "type": "multiple-choice",
     "options": [
       {
         "id": "a",
         "text": "Nephrotic syndrome loses protein, including proteins that limit clotting, so clots are a risk along with infection and swelling.",
-        "rationale": "Foamy urine, low albumin, and edema are the nephrotic picture. Clots are part of the risk."
+        "rationale": "Foamy urine, low albumin, and edema are the nephrotic picture. Protein loss includes proteins that limit clotting, so clots are taught along with infection and swelling."
       },
       {
         "id": "b",
         "text": "This is the same disease as glomerulonephritis, so dark, cola- or tea-colored urine is required.",
-        "rationale": "They are not the same. Dark, cola- or tea-colored urine is the nephritic picture."
+        "rationale": "Dark cola- or tea-colored urine is the nephritic picture. Nephrotic syndrome and glomerulonephritis are not the same disease, and cola-colored urine is not required here."
       },
       {
         "id": "c",
-        "text": "Swelling means the child should stop all protein forever without a dietitian.",
-        "rationale": "Protein plans are individualized. A forever ban is not the teaching."
+        "text": "Restrict protein completely until the swelling is gone, and do not involve a dietitian.",
+        "rationale": "A short supervised protein plan can be part of care. A total ban until the swelling is gone, without a dietitian, is not the teaching. Clot and infection risk are still included."
       },
       {
         "id": "d",
-        "text": "Foamy urine is always from soap on the skin.",
-        "rationale": "Foam that persists with low albumin is protein in the urine."
+        "text": "Foamy urine in a child is usually from a fast stream, so albumin and clot risk do not need teaching.",
+        "rationale": "A fast stream can make a few bubbles. Foam that persists with low albumin and edema is protein in the urine, so albumin and clot risk are part of the teaching."
       }
     ],
     "correct": "a"
@@ -342,28 +342,28 @@
       "cushing"
     ],
     "stem": "The nurse is caring for a client on long-term prednisone who has a round face, thin skin, a high glucose, and no fever with a new cough. What should the nurse remember?",
-    "rationale": "Long steroids change appearance, raise glucose, hide infection, and must not be stopped abruptly.",
+    "rationale": "Long-term prednisone can round the face, thin the skin, and raise glucose, and it can hide infection, so a new cough is reported even without fever. The drug is not stopped today because the face is round. A normal temperature would be reassuring in a client who is not on steroids, and it does not make this cough a routine-visit finding. Asking the prescriber to raise the dose so a higher steroid will keep the cough from becoming an infection is not the nurse's request. Takeaway: Report a new cough on long-term steroids even without fever, and do not stop the drug suddenly.",
     "type": "multiple-choice",
     "options": [
       {
         "id": "a",
         "text": "Steroids can hide infection. A new cough is still reported. The drug is not stopped suddenly.",
-        "rationale": "Cushingoid changes and masked infection are the teaching. Taper, do not stop."
+        "rationale": "Steroids can hide infection, so a new cough is still reported. Cushingoid changes are expected on long-term prednisone. The drug is tapered, not stopped suddenly."
       },
       {
         "id": "b",
-        "text": "No fever means infection is impossible.",
-        "rationale": "Steroids blunt fever. The cough still counts."
+        "text": "The cough can be reported at the next routine visit because the temperature is normal.",
+        "rationale": "A normal temperature would be reassuring in a client who is not on steroids. Steroids can hide fever. A new cough is still reported. The drug is not stopped suddenly."
       },
       {
         "id": "c",
         "text": "Stop the prednisone today because the face is round.",
-        "rationale": "A sudden stop can cause adrenal crisis."
+        "rationale": "A sudden stop can cause adrenal crisis. A round face is not a reason to stop prednisone today. Any change is a prescriber taper."
       },
       {
         "id": "d",
-        "text": "The round face means the dose should be doubled.",
-        "rationale": "The nurse does not double a steroid."
+        "text": "Ask the prescriber to raise the dose so a higher steroid will keep the cough from becoming an infection.",
+        "rationale": "A higher dose is not the nurse's request for a new cough. Steroids can mask infection. The cough is reported and the current dose is not changed by the nurse."
       }
     ],
     "correct": "a"
@@ -378,28 +378,28 @@
       "dic"
     ],
     "stem": "The nurse is caring for a client in septic shock who starts oozing from every puncture site and has new purple patches. What should the nurse suspect?",
-    "rationale": "Oozing plus patches in sepsis fits DIC. Treat the cause, replace as ordered, and limit needless sticks.",
+    "rationale": "Oozing from every puncture site and new purple patches in septic shock are concerning for disseminated intravascular coagulation. Sepsis is treated, and blood products are given only as ordered. Hourly new sticks until the oozing slows add bleeding. Purple patches are not written off as blood-pressure-cuff marks when every puncture is oozing. Holding the antibiotics until the bleeding stops removes the treatment of the cause. Takeaway: Treat the sepsis, give products only as ordered, and limit needless sticks when clotting and bleeding are happening together.",
     "type": "multiple-choice",
     "options": [
       {
         "id": "a",
         "text": "Disseminated intravascular coagulation. Treat the sepsis and give products only as ordered. Do not keep sticking the client without a plan.",
-        "rationale": "Clotting and bleeding together in sepsis is DIC."
+        "rationale": "Clotting and bleeding together in sepsis is concerning for disseminated intravascular coagulation. Sepsis is treated, products are given only as ordered, and needless sticks are limited."
       },
       {
         "id": "b",
-        "text": "A need for more needle sticks so the lab can be curious.",
-        "rationale": "Extra sticks worsen bleeding."
+        "text": "Draw a new coagulation sample from a fresh site every hour until the oozing slows.",
+        "rationale": "Scheduled labs are drawn when the plan needs them. Hourly new sticks in a client who is oozing from every site add bleeding."
       },
       {
         "id": "c",
-        "text": "Ordinary bruising from a blood pressure cuff only.",
-        "rationale": "Oozing from every site is not a cuff mark."
+        "text": "The purple patches are from the blood pressure cuff. Document them and continue the current sepsis plan.",
+        "rationale": "A cuff can leave a mark. Oozing from every puncture site plus new patches in sepsis is not documented as a cuff artifact and left on the current plan without telling the provider."
       },
       {
         "id": "d",
-        "text": "A reason to stop all sepsis treatment.",
-        "rationale": "The cause is still treated. Products are added as ordered."
+        "text": "Hold the antibiotics until the bleeding stops so treatment does not worsen the clotting problem.",
+        "rationale": "The clotting problem is treated by treating the sepsis and replacing products as ordered. Holding antibiotics removes the treatment of the cause. A hold is a prescriber order in a different situation."
       }
     ],
     "correct": "a"
@@ -414,33 +414,33 @@
       "cf"
     ],
     "stem": "A child with cystic fibrosis is admitted with a worse cough. Which actions should the nurse include? Select all that apply.",
-    "rationale": "Clear the airway, give enzymes with food, do not share equipment, and report harder breathing. Nutrition follows the dietitian.",
+    "rationale": "A child with cystic fibrosis and a worse cough still gets airway clearance, enzymes with meals, a report if work of breathing increases, and the higher salt and calories the dietitian planned. A cough suppressant so the child can rest, with clearance skipped until the cough is quieter, stops the treatment that moves mucus. The cough is not optional because the child is tired of it. Takeaway: Clear the airway, give enzymes with food, and report harder breathing. Do not suppress the cough.",
     "type": "sata",
     "options": [
       {
         "id": "a",
         "text": "Airway clearance is not skipped because the child is tired of it.",
-        "rationale": "Clearance is the treatment, not an optional extra."
+        "rationale": "Airway clearance is the treatment, not an optional extra. It is not skipped because the child is tired of it."
       },
       {
         "id": "b",
         "text": "Enzymes are given with meals.",
-        "rationale": "Enzymes match the food."
+        "rationale": "Enzymes are given with meals so they meet the food. A dose separated from the meal does not digest that meal."
       },
       {
         "id": "c",
-        "text": "The child can share a nebulizer with a roommate who has an infection.",
-        "rationale": "Respiratory equipment is not shared."
+        "text": "Give a cough suppressant so the child can rest, and skip airway clearance until the cough is quieter.",
+        "rationale": "A suppressant and a skipped treatment might suit a dry cough that is not this disease. In cystic fibrosis the cough moves mucus, so clearance is not skipped because the child is tired."
       },
       {
         "id": "d",
         "text": "A sudden increase in work of breathing is reported.",
-        "rationale": "Breathing effort is the priority finding."
+        "rationale": "A sudden increase in work of breathing is reported. That finding outranks waiting to see if rest quiets the cough."
       },
       {
         "id": "e",
         "text": "Salt and calories are often higher than for other children, as the dietitian planned.",
-        "rationale": "CF nutrition is usually high calorie. Follow the plan, do not invent a gram target."
+        "rationale": "Cystic fibrosis nutrition is usually higher in salt and calories than for other children, as the dietitian planned. The nurse does not invent a gram target."
       }
     ],
     "correct": [
@@ -460,28 +460,28 @@
       "sickle"
     ],
     "stem": "The nurse is caring for this client. A teenager with sickle cell disease has severe limb pain and has not been drinking. What is the priority nursing plan?",
-    "rationale": "Hydration, warmth, and ordered analgesia. No meperidine, no ice as the treatment, and no dismissal of the pain.",
+    "rationale": "Severe limb pain in a teenager with sickle cell disease who has not been drinking is treated with the ordered pain medicine, the ordered fluids, and warmth. Meperidine is not the drug. Delaying intravenous fluids until the pain score falls leaves dehydration, which worsens sickling. Ice packs on the painful limb can worsen sickling. Distraction can sit beside the analgesic and does not replace it while the teen finds more words for the pain. Takeaway: Give the ordered analgesic and fluids, keep the teen warm, and do not use ice or meperidine.",
     "type": "multiple-choice",
     "options": [
       {
         "id": "a",
         "text": "Give the ordered pain medicine and the ordered fluids, and keep the teen warm. Do not use meperidine.",
-        "rationale": "Pain, hydration, and warmth. Meperidine is not the drug."
+        "rationale": "The ordered pain medicine and the ordered fluids are given, and the teen is kept warm. Meperidine is not the drug used for this pain."
       },
       {
         "id": "b",
-        "text": "Withhold fluids so the blood stays thick.",
-        "rationale": "Dehydration worsens sickling. Fluids are part of the plan."
+        "text": "Give the ordered analgesic and delay intravenous fluids until the pain score falls.",
+        "rationale": "The analgesic is part of the plan. Fluids are not delayed until the pain score falls. Dehydration worsens sickling in a teen who has not been drinking."
       },
       {
         "id": "c",
         "text": "Apply ice packs to the painful limb for an hour.",
-        "rationale": "Cold can worsen sickling. Warmth is preferred."
+        "rationale": "Cold can worsen sickling. Warmth is preferred. Ice is not applied to the painful limb as the treatment."
       },
       {
         "id": "d",
-        "text": "Tell the teen the pain is not real.",
-        "rationale": "Sickle pain is real and is treated."
+        "text": "Use distraction first, and hold the opioid until the teen can describe the pain in more detail.",
+        "rationale": "Distraction can sit beside medication. It does not replace the ordered analgesic for severe sickle pain. The pain is treated while fluids and warmth continue."
       }
     ],
     "correct": "a"
@@ -496,28 +496,28 @@
       "pph"
     ],
     "stem": "The nurse is caring for this client. An hour after birth the uterus is soft and the pad is soaked. What is the first nursing action?",
-    "rationale": "Fundal massage is the first nursing action for a boggy, bleeding uterus. Then the ordered uterotonic and a provider if it does not firm.",
+    "rationale": "An hour after birth, a soft uterus and a soaked pad are treated first by massaging the fundus and calling for help. The ordered uterotonic is given if massage does not firm the uterus. Vital signs and a provider call matter, and they do not come before massage of a fundus that is already soft. Helping the client void can help a uterus contract and is done along with massage, not instead of it with a 30-minute wait. A pad count is ongoing assessment and does not delay the first massage until the next 15-minute check. Takeaway: Massage a boggy, bleeding fundus first, then the ordered uterotonic and help if it stays soft.",
     "type": "multiple-choice",
     "options": [
       {
         "id": "a",
         "text": "Massage the fundus and call for help. Give the ordered uterotonic if massage does not firm it.",
-        "rationale": "A boggy uterus is massaged. Help and the ordered drug follow."
+        "rationale": "A boggy uterus is massaged as soon as it is found. Help is called, and the ordered uterotonic is given if massage does not firm it."
       },
       {
         "id": "b",
-        "text": "Leave to warm a blanket first.",
-        "rationale": "A soaked pad and a soft uterus are not left."
+        "text": "Take vital signs and call the provider before massaging the fundus.",
+        "rationale": "The provider is called if massage does not firm the uterus. Vital signs matter, and a boggy, bleeding fundus is massaged as soon as it is found rather than after the call is placed first."
       },
       {
         "id": "c",
-        "text": "Give the baby a bottle and recheck in an hour.",
-        "rationale": "An hour is too long."
+        "text": "Help the client empty her bladder, then recheck the fundus in 30 minutes if the pad is still soaked.",
+        "rationale": "An empty bladder helps the uterus contract and is done along with massage. Waiting 30 minutes to recheck a soaked pad is too long. Massage is the first action."
       },
       {
         "id": "d",
-        "text": "Ask the client to walk to the bathroom to see if the bleeding stops.",
-        "rationale": "Walking a hemorrhaging client is unsafe."
+        "text": "Start a pad count and massage only if the fundus is still soft at the next 15-minute check.",
+        "rationale": "A pad count is part of ongoing bleeding assessment. It does not come before massage of a fundus that is already soft. The next 15-minute check is too late for the first action."
       }
     ],
     "correct": "a"

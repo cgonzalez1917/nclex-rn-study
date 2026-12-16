@@ -49,7 +49,7 @@
       "difficulty": 3,
       "specialty": "maternity",
       "stem": "The nurse is reviewing the client record. Select the findings that put Leo at risk and need a glucose check now.",
-      "rationale": "Jitteriness, a weak suck, a low temperature, and a mother with high glucoses are the reasons to check. Being large is a risk context. A strong cry would be reassuring and is not what he has.",
+      "rationale": "Jitteriness at rest with a weak suck, a temperature of 36.2 C, and a mother whose glucose ran high late in pregnancy put Leo at risk and need a glucose check now. Crying during the exam and then quieting when he was swaddled is ordinary newborn behavior. Irritability that continues at rest would be the neurologic finding to select. This line is not jitteriness at rest or a weak suck. Takeaway: Check glucose now for jitteriness at rest, a poor suck, cold stress, and a mother with high glucose; crying that settles in a swaddle is not the risk finding.",
       "segments": [
         {
           "id": "s1",
@@ -71,9 +71,9 @@
         },
         {
           "id": "s4",
-          "text": "He is 90 minutes old and has not had a seizure.",
+          "text": "He cried during the exam and then quieted when he was swaddled.",
           "selectable": true,
-          "rationale": "No seizure is good. Age alone is not the risk finding to select."
+          "rationale": "Crying with an exam and settling in a swaddle is ordinary. It is not jitteriness at rest or a weak suck. Irritability that continues at rest would be the neurologic finding to select."
         }
       ],
       "correct": [
@@ -91,7 +91,7 @@
       "difficulty": 3,
       "specialty": "maternity",
       "stem": "The nurse is reviewing the client record. Complete the reason Leo's glucose can fall.",
-      "rationale": "Before birth he was exposed to high maternal glucose and made extra insulin. After the cord is cut the glucose supply stops and the insulin continues for a while. The check follows the nursery protocol because the action number is not the same in every nursery.",
+      "rationale": "Before birth Leo made extra insulin because his mother's glucose was high, so the nurse checks glucose per the posted protocol and does not wait for a seizure. Saying he made only the insulin a newborn needs for feedings, which stops as soon as the cord is cut, misses the extra insulin that continues after the mother's glucose supply stops. Saying he made enough insulin to cover a full feeding, so a low glucose is unlikely in the first hours, treats the extra insulin as protection. Extra insulin is why he can drop. Rechecking only at the next feeding because jitteriness is common in newborns would be reasonable for a well, warm baby whose protocol interval is the next feed. Jitteriness at rest with a weak suck is checked now. Warming him and waiting to check until he has slept, because cold babies look jittery, includes warming, which is part of care, and skips the check the symptoms already triggered. The glucose is checked while he is warmed. Takeaway: High maternal glucose led to extra fetal insulin that continues after birth; check glucose by the protocol now; do not wait for a seizure, the next feeding, or a nap.",
       "parts": [
         {
           "kind": "text",
@@ -105,17 +105,17 @@
             {
               "id": "extra",
               "text": "extra insulin because his mother's glucose was high",
-              "rationale": "The fetal pancreas responds to the mother's high glucose. The insulin does not stop the moment the cord is cut."
+              "rationale": "His mother's high glucose made his pancreas produce extra insulin. That insulin does not stop the moment the cord is cut, so his glucose can fall."
             },
             {
               "id": "none",
-              "text": "no insulin at all, so he cannot become low",
-              "rationale": "He can make insulin. That is why he drops."
+              "text": "only the insulin a newborn needs for feedings, which stops as soon as the cord is cut",
+              "rationale": "Insulin does not stop the moment the cord is cut. He made extra insulin because his mother's glucose was high, and that effect continues. A feeding-only amount would not explain a drop this early."
             },
             {
               "id": "adult",
-              "text": "adult doses of metformin in the nursery",
-              "rationale": "Metformin is not the newborn pathway described here."
+              "text": "enough insulin to cover a full feeding, so a low glucose is unlikely in the first hours",
+              "rationale": "Extra insulin is why he can drop, not a reason he is protected. Covering a feeding is a later concern. The first hours are when the mother's glucose supply has stopped and his insulin has not."
             }
           ]
         },
@@ -131,17 +131,17 @@
             {
               "id": "check",
               "text": "checks glucose per the posted protocol and does not wait for a seizure",
-              "rationale": "Symptoms plus risk are enough. The protocol, not a memorized single number, sets the action threshold."
+              "rationale": "Symptoms plus this risk are enough to check glucose by the nursery protocol now. The protocol sets the action line. A seizure is not the starting point."
             },
             {
               "id": "wait",
-              "text": "waits until tomorrow because all newborns are jittery",
-              "rationale": "Jitteriness at rest with a poor suck is not dismissed."
+              "text": "rechecks the glucose at the next feeding only, because jitteriness is common in newborns",
+              "rationale": "A scheduled recheck at a feeding is reasonable when he is well, warm, and feeding, and the protocol says that interval. Jitteriness at rest with a weak suck is not dismissed until the next feeding. The protocol check happens now."
             },
             {
               "id": "water",
-              "text": "gives a bottle of plain water",
-              "rationale": "Plain water is not a glucose treatment and is not a newborn feeding."
+              "text": "warms him and waits to check the glucose until he has slept, because cold babies look jittery",
+              "rationale": "Warming is part of care, and cold stress does use glucose. Waiting through a sleep period skips the check the symptoms already triggered. The glucose is checked while he is warmed, not after a delay."
             }
           ]
         },
@@ -164,12 +164,12 @@
       "difficulty": 3,
       "specialty": "maternity",
       "stem": "The nurse is caring for this client. The meter reads below the nursery protocol's action line, and Leo is jittery with a poor suck. What is the priority?",
-      "rationale": "He needs glucose by the route the protocol orders. If he cannot suck safely, that may be intravenous or a gel, not a wait. Warming happens too. Plain water is not the treatment.",
+      "rationale": "The priority is to raise the glucose by the route the protocol orders and to warm him, because the meter is below the nursery action line and he is jittery with a poor suck. A feeding lesson for the parents before any glucose is given is reasonable once he is safe and can suck. It does not come before treatment. Warming him and rechecking at the next care time without a glucose treatment now gets the warming right and leaves a symptomatic baby below the action line. A later recheck follows treatment. It does not replace it. Discharge with a feeding plan because the oxygen saturation is acceptable supports breathing on a later discharge exam. It does not clear jitteriness and a glucose below the protocol line. Takeaway: A symptomatic baby below the protocol line gets glucose by the ordered route and warming; teaching, a delayed recheck, and discharge do not come first.",
       "options": [
         {
           "id": "a",
-          "text": "A lesson on formula brands before any glucose.",
-          "rationale": "Teaching waits. The glucose does not."
+          "text": "A feeding lesson for the parents before any glucose is given.",
+          "rationale": "Teaching the feed is reasonable once he is safe and can suck. It does not come before treatment when the meter is below the action line and he is jittery. The lesson follows the glucose."
         },
         {
           "id": "b",
@@ -178,13 +178,13 @@
         },
         {
           "id": "c",
-          "text": "Give plain water and recheck tomorrow.",
-          "rationale": "Water does not treat hypoglycemia, and tomorrow is too late."
+          "text": "Warm him and recheck the glucose at the next care time, without a glucose treatment now.",
+          "rationale": "Warming is right, and a later recheck is part of the protocol after treatment. Skipping the treatment because the next care time is soon leaves a symptomatic baby below the action line. Treatment and warming happen now."
         },
         {
           "id": "d",
-          "text": "Discharge now because the saturation is 94 percent.",
-          "rationale": "94 percent and jitteriness are not a discharge exam."
+          "text": "Discharge with a feeding plan, because the oxygen saturation is acceptable for a newborn.",
+          "rationale": "A saturation in an acceptable range supports breathing and is part of a discharge exam later. It does not clear jitteriness and a glucose below the protocol line. Discharge waits until the protocol checks are met."
         }
       ],
       "correct": "b",
@@ -198,7 +198,7 @@
       "difficulty": 3,
       "specialty": "maternity",
       "stem": "Which actions should the nurse include in the protocol-based plan? Select all that apply.",
-      "rationale": "Treat by the protocol, warm the baby, feed if he can suck safely, and recheck. Do not give water. Do not delay for a convenient time.",
+      "rationale": "The protocol-based plan gives the glucose treatment now, dries him, puts on a hat, and places him skin-to-skin if he is stable enough, then rechecks on the protocol's clock. A small bottle of sterile water if he will not suck formula or milk is not a glucose treatment and is not a newborn feeding. A careful feeding of milk or formula, or gel or intravenous dextrose, is used as the protocol orders. Letting the parents take photos at the warmer before the glucose treatment delays care so he looks calm. Photos are reasonable once he is treated and stable. A parent can stay during treatment. Takeaway: Give the protocol glucose, warm him, and recheck on the protocol clock; do not substitute water or delay treatment for photos.",
       "options": [
         {
           "id": "a",
@@ -207,13 +207,13 @@
         },
         {
           "id": "b",
-          "text": "Offer a bottle of plain water.",
-          "rationale": "Water is not glucose and is not a safe newborn feeding."
+          "text": "Offer a small bottle of sterile water if he will not suck formula or milk.",
+          "rationale": "A careful feeding attempt is reasonable when he can suck and the protocol includes a feed. Sterile water is not a glucose treatment and is not a newborn feeding. Milk, formula, gel, or intravenous dextrose is used as the protocol orders."
         },
         {
           "id": "c",
           "text": "Dry him, put on a hat, and place him skin-to-skin if he is stable enough.",
-          "rationale": "Cold stress burns glucose. Warming is part of the same plan."
+          "rationale": "Cold stress burns glucose. Drying him, a hat, and skin-to-skin when he is stable enough are part of the same plan as the glucose treatment."
         },
         {
           "id": "d",
@@ -222,8 +222,8 @@
         },
         {
           "id": "e",
-          "text": "Send him to the nursery window for photos before treatment.",
-          "rationale": "Photos wait. Jitteriness does not."
+          "text": "Let the parents take a few photos at the warmer before the glucose treatment, so he is calm.",
+          "rationale": "Photos are reasonable once he is treated and stable. Jitteriness below the action line is not delayed for pictures. Treatment can happen with a parent present. The pictures wait."
         }
       ],
       "correct": [
@@ -240,28 +240,28 @@
       "subcategory": "physiological-adaptation",
       "difficulty": 3,
       "specialty": "maternity",
-      "stem": "After treatment he is less jittery, suckling, and warm. The repeat glucose is above the protocol's action line. What should the nurse do?",
-      "rationale": "Improvement is real and is not the end. He still needs scheduled feeds and repeat checks because the insulin effect can continue. He is not discharged on the first good number.",
+      "stem": "After treatment he is less jittery, suckling, and warm. The repeat glucose is above the protocol's action line. What should the nurse do next?",
+      "rationale": "After he is less jittery, suckling, and warm, with a repeat glucose above the protocol's action line, the nurse continues scheduled feeds and the protocol's repeat glucose checks. Stopping further glucose checks because this number is above the action line and he looks well treats one better reading as the end. The extra insulin effect can outlast one reading. Checks stop only when the protocol says they are done. Spacing the feeds to every four hours now that one glucose is above the action line can be a later pattern for a baby who is feeding well and whose glucoses are stable. Stretching the interval after a single better number lets the glucose fall again. A small dose of insulin so the glucose does not climb too high after the feeds is the hormone that made him low. Insulin would be considered only under a separate order for a different problem, such as a persistently high glucose. It is not given to cap a recovery glucose. Takeaway: One glucose above the action line means keep the feeds and the protocol rechecks; do not stop checking, stretch the feeds, or give insulin.",
       "options": [
         {
           "id": "a",
           "text": "Continue scheduled feeds and the protocol's repeat glucose checks.",
-          "rationale": "A single better number can fall again. Feeds and rechecks continue."
+          "rationale": "A single glucose above the action line can fall again. Scheduled feeds and the protocol's repeat checks continue until that protocol says they are done."
         },
         {
           "id": "b",
-          "text": "Stop all checks because one better number means the risk is over.",
-          "rationale": "The extra insulin can outlast one reading."
+          "text": "Stop further glucose checks because this number is above the action line and he looks well.",
+          "rationale": "Looking well and one better number are real progress. The extra insulin effect can outlast one reading, so the protocol's repeat checks continue. Checks stop only when that protocol says they are done."
         },
         {
           "id": "c",
-          "text": "Give plain water instead of the next feed.",
-          "rationale": "Water replaces a feed he needs. It is not the plan."
+          "text": "Space the feeds to every four hours now that one glucose is above the action line.",
+          "rationale": "Four-hour feeds can be the later pattern for a baby who is feeding well and whose glucoses are stable. Stretching the interval after a single better number lets the glucose fall again. The current feeding schedule continues."
         },
         {
           "id": "d",
-          "text": "Give insulin so the glucose does not rise.",
-          "rationale": "He was low because of too much insulin effect. More insulin is the wrong direction."
+          "text": "Give a small dose of insulin so the glucose does not climb too high after the feeds.",
+          "rationale": "Insulin is the reason he became low, not the treatment for this event. It would be considered only under a separate order for a different problem, such as a persistently high glucose with a prescriber's plan. It is not given to cap a recovery glucose."
         }
       ],
       "correct": "a",
@@ -307,7 +307,7 @@
       "difficulty": 2,
       "specialty": "maternity",
       "stem": "The nurse is reviewing the client record. Select the findings that show Leo is more stable than at 90 minutes of age.",
-      "rationale": "No jitteriness, successful feeds, a warmer temperature, and a glucose above the protocol line are stability. A plan to skip the next check is not.",
+      "rationale": "No jitteriness with two good feeds, a temperature of 36.8 C, and a latest glucose above the protocol's action line show he is more stable than at 90 minutes of age. A full head of hair and parents taking photos are ordinary appearance and bonding. They do not show that the glucose is stable. The protocol's remaining checks still happen. Takeaway: Stability is cleared symptoms, feeds, warmth, and a glucose above the nursery's own action line; hair and photos are not that evaluation.",
       "segments": [
         {
           "id": "s1",
@@ -319,19 +319,19 @@
           "id": "s2",
           "text": "Temperature 36.8 C. ",
           "selectable": true,
-          "rationale": "He is warmer than 36.2 C, so cold stress has eased."
+          "rationale": "A temperature of 36.8 C is warmer than the 36.2 C at 90 minutes, so cold stress has eased. Warmth is part of why the glucose plan can hold."
         },
         {
           "id": "s3",
           "text": "The latest glucose is above the protocol's action line. ",
           "selectable": true,
-          "rationale": "The nursery's own line is the comparison. He is above it."
+          "rationale": "The latest glucose is compared with the nursery's own action line, not with an adult fasting range. He is above that line."
         },
         {
           "id": "s4",
-          "text": "The nurse cancels the remaining checks because he looks cute.",
+          "text": "He has a full head of hair and the parents are taking photos.",
           "selectable": true,
-          "rationale": "Looking well does not cancel the protocol's repeat checks."
+          "rationale": "Hair and photos are ordinary and do not show that the glucose is stable. They would matter in a question about appearance or family bonding, not about whether the hypoglycemia plan is working."
         }
       ],
       "correct": [

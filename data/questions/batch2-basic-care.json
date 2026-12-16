@@ -6,28 +6,28 @@
     "subcategory": "basic-care",
     "difficulty": 1,
     "specialty": "peds",
-    "stem": "A 9-month-old is in pain after surgery and cannot use a number scale. Which tool should the nurse use?",
-    "rationale": "Preverbal children are scored by what the nurse sees: face, legs, activity, cry, and how easily they are comforted. A 0-to-10 question and a faces scale that requires the child to point are for older children.",
+    "stem": "A 9-month-old is in pain after surgery and cannot use a number scale. Which pain tool is best for the nurse to use?",
+    "rationale": "A 9-month-old cannot give a number or point to a picture, so the nurse uses a behavioral scale that scores the face, legs, activity, cry, and consolability. Having the parent give a 0-to-10 score and charting that number as the infant's own rating records an adult impression; a numeric self-report is reasonable for an older child who understands the scale. Asking the infant to point to a faces scale requires a preschooler who can match a picture to a feeling. Scoring the face and the cry only, and skipping the legs, activity, and how easily the infant is comforted, misses pain that shows in the body; a glance at the cry can cue the full scale, but it is not the score. Takeaway: Before a child can describe pain, score the full set of behaviors.",
     "options": [
       {
         "id": "a",
-        "text": "Ask the infant to rate the pain from 0 to 10.",
-        "rationale": "An infant cannot use a numeric scale. The answer would be the adult's guess, not the infant's report."
+        "text": "Have the parent give a 0-to-10 score and chart that number as the infant's own rating.",
+        "rationale": "A parent's impression is useful context. It is not the infant's self-report, and a 9-month-old cannot use numbers. A numeric score is reasonable for an older child who understands the scale."
       },
       {
         "id": "b",
-        "text": "Ask the infant to point to a faces scale.",
-        "rationale": "Pointing to faces is for a preschool child who can understand the pictures, not for a 9-month-old."
+        "text": "Ask the infant to point to a faces scale and chart the face the infant chooses.",
+        "rationale": "Pointing to a faces scale is for a preschool child who can match a picture to a feeling, not for a 9-month-old. That scale is reasonable once the child understands the pictures."
       },
       {
         "id": "c",
         "text": "Use a behavioral scale that scores the face, legs, activity, cry, and consolability.",
-        "rationale": "Those observations are how pain is assessed before a child can describe it."
+        "rationale": "Face, legs, activity, cry, and consolability are how pain is scored before a child can describe it. This 9-month-old needs that full behavioral scale."
       },
       {
         "id": "d",
-        "text": "Record zero, because infants do not feel pain.",
-        "rationale": "Infants feel pain. A zero that was never assessed hides it."
+        "text": "Score the face and the cry only, and skip the legs, activity, and how easily the infant is comforted.",
+        "rationale": "Cry and face are only part of the behavioral score. Leaving out the body and consolability misses pain. A quick look at the cry can be a cue to start the full scale. It is not the score itself."
       }
     ],
     "correct": "c"
@@ -40,7 +40,7 @@
     "difficulty": 2,
     "specialty": "fundamentals",
     "stem": "The nurse is caring for a client who uses crutches and has a weak left leg and a strong right leg. How should the nurse teach stair climbing?",
-    "rationale": "The stronger leg leads going up. The crutches and the weaker leg lead going down. Weight stays on the hands, not in the armpits.",
+    "rationale": "With a weak left leg and a strong right leg, the stronger leg steps up first so it can lift the body, and the crutches with the weaker leg move first going down so the stronger leg can lower the body. Moving the weaker leg and the crutches first on the way up and on the way down uses the downhill pattern for both trips and asks the weak leg to lift the body. Moving the crutches and the weaker leg first going up, then stepping with the stronger leg first going down, reverses both halves of the pattern. Sitting on each step to scoot, and using the crutches only on level ground, is a reasonable backup when stair climbing has not been cleared; once it has, the strong-leg pattern is the method to teach. Takeaway: The strong leg leads going up, and the crutches with the weak leg lead going down.",
     "options": [
       {
         "id": "a",
@@ -49,18 +49,18 @@
       },
       {
         "id": "b",
-        "text": "Lead with the weaker leg both up and down, and rest the armpits on the pads.",
-        "rationale": "The weak leg cannot lift the body up the stair. Weight in the armpits can injure nerves."
+        "text": "Going up and going down, move the weaker leg and the crutches first, then bring the stronger leg up to them.",
+        "rationale": "That order is the pattern for going down. Using it to go up asks the weak leg to lift the body. It is the reasonable sequence on the way down, with the strong leg following."
       },
       {
         "id": "c",
-        "text": "Hop up the stairs on the weaker leg without the crutches.",
-        "rationale": "Hopping on the weak leg is unsafe and abandons the crutches."
+        "text": "Going up, move the crutches and the weaker leg first. Going down, step with the stronger leg first.",
+        "rationale": "This is the stair pattern reversed. The strong leg has to lead going up, and the crutches with the weak leg lead going down. Each half would be right on the opposite trip."
       },
       {
         "id": "d",
-        "text": "Sit on each step and slide, even when the physical therapist has cleared crutch walking.",
-        "rationale": "If crutch walking on stairs has been cleared, the strong-leg pattern is the method. Sliding is not required for every client."
+        "text": "Sit on each step and scoot, and use the crutches only when walking on level ground.",
+        "rationale": "Scooting is a reasonable backup when stair climbing with crutches has not been cleared. Once it has been cleared, the strong-leg pattern is the method to teach."
       }
     ],
     "correct": "a"
@@ -73,32 +73,32 @@
     "difficulty": 3,
     "specialty": "med-surg",
     "stem": "The nurse is caring for a client who is receiving a tube feeding. Which actions reduce aspiration risk? Select all that apply.",
-    "rationale": "The head of the bed stays up during the feed and for a period afterward, as the order says. Placement is confirmed by the unit's method before the feed runs. A client who is coughing and dropping their oxygen saturation does not keep getting formula. Residual-volume cutoffs differ by facility, so the nurse follows the order rather than a single memorized number.",
+    "rationale": "Aspiration risk falls when the head of the bed stays elevated during the feeding, tube placement is confirmed by the method the facility uses before formula starts, and the feeding stops if the client coughs, drops oxygen saturation, or has formula in the mouth. Lowering the head of the bed to about 20 degrees after the first 15 minutes because the client is comfortable leaves formula running into a low airway; lowering the head is reasonable after the feeding is stopped for a procedure that requires it. Confirming placement only by injecting air and listening over the stomach can sound normal even when the tube is in the lung; listening can be an extra observation, but the facility method still comes before the formula. Takeaway: Keep the head up, confirm placement the facility's way, and stop the feeding at the first sign of aspiration.",
     "options": [
       {
         "id": "a",
         "text": "Keep the head of the bed elevated during the feeding unless a condition forbids it.",
-        "rationale": "An upright position uses gravity to keep formula in the stomach."
+        "rationale": "An upright position uses gravity to keep formula in the stomach during the feeding, unless a condition forbids the head elevation. That position is kept for the whole feeding, not only the first minutes."
       },
       {
         "id": "b",
-        "text": "Lay the client flat and continue the feeding so it finishes on time.",
-        "rationale": "A flat position during a feeding raises the chance of aspiration."
+        "text": "Lower the head of the bed to about 20 degrees after the first 15 minutes if the client says they are comfortable.",
+        "rationale": "Comfort matters, and a low head position while formula is running raises aspiration risk. Lowering the head is reasonable after the feeding is stopped for a procedure that requires it."
       },
       {
         "id": "c",
         "text": "Confirm tube placement by the method the facility uses before starting the formula.",
-        "rationale": "A tube in the lung will deliver formula into the airway. Placement is checked. Auscultation of air alone is not the reliable check."
+        "rationale": "A tube in the lung would deliver formula into the airway, so placement is confirmed by the method the facility uses before the formula starts. Listening for air is not that check by itself."
       },
       {
         "id": "d",
         "text": "Stop the feeding and assess if the client coughs, drops oxygen saturation, or has formula in the mouth.",
-        "rationale": "Those signs can mean aspiration or a misplaced tube. More formula is not given while that is happening."
+        "rationale": "Coughing, a drop in oxygen saturation, or formula in the mouth can mean aspiration or a misplaced tube. The feeding stops and the client is assessed before any more formula is given."
       },
       {
         "id": "e",
-        "text": "Speed the pump so a large volume goes in during the few minutes the client is lying down for a bath.",
-        "rationale": "A bolus while flat is an aspiration setup. The bath can wait, or the feed can be paused."
+        "text": "Confirm placement only by injecting air and listening over the stomach, then start the formula.",
+        "rationale": "Air and a swoosh can be heard even when the tube is in the lung. Listening can be an extra observation. The facility's required method is still done before formula starts."
       }
     ],
     "correct": [
@@ -114,23 +114,23 @@
     "subcategory": "basic-care",
     "difficulty": 2,
     "specialty": "fundamentals",
-    "stem": "The nurse is caring for an adult client is to receive a cleansing enema. Place the actions in order, first to last.",
-    "rationale": "The client is identified and the procedure is explained. Left side-lying with the right knee flexed is the usual position. The tip is lubricated and aimed toward the umbilicus. If cramping starts, the flow is slowed or stopped, then restarted more slowly. Exact insertion depth follows the procedure.",
+    "stem": "The nurse is caring for an adult client who is to receive a cleansing enema. Place the actions in order, first to last.",
+    "rationale": "The nurse first identifies the client, explains the enema, and provides privacy, so the right person receives a treatment they understand. The client then lies on the left side with the right knee flexed so fluid can flow into the colon. The tip is lubricated and inserted gently toward the umbilicus, only to the distance the procedure describes; forcing it causes trauma. The flow starts slowly and is slowed or paused if cramping begins, because pushing through severe pain is more harmful than a brief pause. Inserting the tip before identification, or starting the flow before the client is positioned, skips the safety step and the anatomy the position is meant to serve. Takeaway: Identify and explain, position on the left side, insert gently toward the umbilicus, then run the fluid slowly.",
     "options": [
       {
         "id": "id",
         "text": "Identify the client, explain the enema, and provide privacy.",
-        "rationale": "The client should know what will happen, and the right client gets the treatment."
+        "rationale": "The client is identified, the enema is explained, and privacy is provided before any fluid is given, so the right person receives the treatment."
       },
       {
         "id": "pos",
         "text": "Help the client lie on the left side with the right knee flexed.",
-        "rationale": "This position lets the fluid flow into the colon."
+        "rationale": "Left side-lying with the right knee flexed lets the fluid flow into the colon. This position comes after identification and before the tip is inserted."
       },
       {
         "id": "tip",
         "text": "Lubricate the tip and insert it gently, aiming toward the umbilicus, to the distance the procedure describes.",
-        "rationale": "Lubrication and the correct direction reduce trauma. The nurse does not force the tip."
+        "rationale": "Lubrication and aiming toward the umbilicus reduce trauma. The nurse inserts only to the distance the procedure describes and does not force the tip."
       },
       {
         "id": "flow",
@@ -153,7 +153,7 @@
     "difficulty": 2,
     "specialty": "med-surg",
     "stem": "The nurse is reviewing the client record. For each client, choose the eating pattern that matches the current order.",
-    "rationale": "Dumping syndrome is managed with small meals, limited concentrated sweets, and fluids apart from meals. Heart-failure teaching limits sodium. A full-liquid order is not a regular tray. A client with no restriction can have a regular diet.",
+    "rationale": "The client who dumps food quickly after a gastrectomy and gets sweaty and dizzy after sweet drinks needs small meals, few concentrated sweets, and fluids between meals. The client with heart failure who is short of breath and was told to limit salt needs lower-sodium choices, not a sweet-drink restriction as the main plan. The client whose order was just advanced from clear liquids to full liquids, with no nausea, receives full liquids; a regular diet is a later step. The client with a healed ankle sprain and no diet order other than a regular diet has no restriction and eats a regular diet. Giving the dumping pattern, a sodium limit, or a liquid stage to the wrong client mismatches the order in front of the nurse. Takeaway: Match the plate to the problem: dumping, sodium, the ordered liquid stage, or no restriction.",
     "columns": [
       {
         "id": "dump",
@@ -176,22 +176,22 @@
       {
         "id": "r1",
         "text": "A client who dumps food quickly after a gastrectomy and gets sweaty and dizzy after sweet drinks.",
-        "rationale": "Small, drier meals and fewer simple sugars slow the dump into the intestine."
+        "rationale": "Small, drier meals and fewer simple sugars slow the dump into the intestine. Fluids are taken between meals, not with a large sweet drink."
       },
       {
         "id": "r2",
         "text": "A client with heart failure who is short of breath and was told to limit salt.",
-        "rationale": "Sodium holds fluid. The pattern is lower salt, not a sweet-drink restriction as the main point."
+        "rationale": "Sodium holds fluid, so this client needs lower-sodium choices. A sweet-drink restriction is not the main plan for heart failure."
       },
       {
         "id": "r3",
         "text": "A client whose order was just advanced from clear liquids to full liquids, with no nausea.",
-        "rationale": "Full liquids match the new order. A regular tray is a later step."
+        "rationale": "Full liquids match the new order. A regular tray is a later step after this stage is tolerated."
       },
       {
         "id": "r4",
         "text": "A client with a healed ankle sprain and no diet order other than a regular diet.",
-        "rationale": "No restriction means a regular diet."
+        "rationale": "A healed ankle sprain with no diet restriction means a regular diet. No sodium limit or liquid stage was ordered."
       }
     ],
     "correct": {
@@ -209,12 +209,12 @@
     "difficulty": 2,
     "specialty": "med-surg",
     "stem": "The nurse is reviewing the client record. Which statement shows that a client at risk for dumping syndrome understands the teaching?",
-    "rationale": "Small meals, protein and complex foods rather than a large sweet drink, and fluids separated from the meal reduce dumping. Lying down briefly after eating is sometimes taught because it slows gastric emptying. The client should not drink a milkshake with the meal.",
+    "rationale": "The client who understands dumping will eat smaller meals, keep sugary drinks away from mealtime, and drink fluids between meals. Eating six small meals and drinking a milkshake with each one keeps the small-meal idea and then triggers dumping with a concentrated sweet plus fluid; extra calories are reasonable from protein foods, not from a sweet drink at the meal. Drinking most fluids with meals and resting upright in a chair afterward is reflux teaching; for dumping, fluids are separated from the meal, and a short rest lying down is sometimes used. Keeping the usual three large meals, limiting sweets to dessert, and sipping water all through the meal still dumps a large volume plus fluid; that pattern is closer to ordinary eating for a client who does not dump. Takeaway: Small meals, sweets away from the meal, and fluids between meals are the dumping plan.",
     "options": [
       {
         "id": "a",
-        "text": "I will drink a large milkshake with my biggest meal of the day.",
-        "rationale": "A large sweet liquid with a meal is a classic trigger for dumping."
+        "text": "I will eat six small meals and drink a milkshake with each one so I get enough calories.",
+        "rationale": "Small meals are part of the plan. A milkshake with each meal is a concentrated sweet plus fluid, which triggers dumping. Extra calories are reasonable from protein foods, not from a sweet drink at the meal."
       },
       {
         "id": "b",
@@ -223,13 +223,13 @@
       },
       {
         "id": "c",
-        "text": "I will lie flat and drink water only during the meal, as much as I can.",
-        "rationale": "Extra fluid during the meal speeds emptying. The fluid belongs between meals."
+        "text": "I will drink most of my fluids with meals and rest upright in a chair for an hour afterward.",
+        "rationale": "Fluids with the meal rush the stomach. Sitting upright after eating is reasonable for reflux. For dumping, fluids are separated from the meal, and a short rest lying down is sometimes used."
       },
       {
         "id": "d",
-        "text": "I will skip protein and eat candy so the food leaves the stomach faster.",
-        "rationale": "Faster emptying is the problem, not the goal. Protein is usually better tolerated than candy."
+        "text": "I will keep my usual three large meals, limit sweets to dessert, and sip water all through the meal.",
+        "rationale": "Limiting dessert can help. Large meals and water during the meal still trigger dumping. This pattern is closer to ordinary teaching for a client who does not dump."
       }
     ],
     "correct": "b"
@@ -241,28 +241,28 @@
     "subcategory": "basic-care",
     "difficulty": 2,
     "specialty": "med-surg",
-    "stem": "The nurse is caring for a client who returns from an upper endoscopy. The throat was sprayed, and the gag reflex has not returned. What should the nurse do?",
-    "rationale": "Nothing is given by mouth until the gag reflex returns, because the numb throat cannot protect the airway. A sip of water 'to test' is the test that can cause aspiration. Vital signs and the drive to swallow are checked.",
+    "stem": "The nurse is caring for a client who returns from an upper endoscopy. The throat was sprayed, and the gag reflex has not returned. What should the nurse do first?",
+    "rationale": "The throat spray is still working and the gag reflex has not returned, so the nurse keeps the client nothing by mouth until the gag reflex returns, then starts the ordered sips. Offering a few ice chips to test the swallow, even while staying at the bedside, still puts fluid in a throat that cannot protect the airway; ice chips are reasonable after the gag returns and the order allows them. Starting with soft foods such as eggs does not bring the reflex back; a soft diet is reasonable later, after the reflex returns and the diet order advances. Keeping the client nothing by mouth for 15 minutes and then giving the lunch tray if the client is hungry uses the clock and appetite instead of the gag; a timed wait is reasonable only when the reflex is checked at the end of it. Takeaway: Nothing by mouth until the gag reflex returns, then the ordered sips.",
     "options": [
       {
         "id": "a",
         "text": "Keep the client nothing by mouth until the gag reflex returns, then start with the ordered sips.",
-        "rationale": "A numb throat cannot guard the airway. The first drink waits for the gag."
+        "rationale": "A numb throat cannot guard the airway, so the first drink waits until the gag reflex returns. The ordered sips start only after that check."
       },
       {
         "id": "b",
-        "text": "Offer water immediately so the client can practice swallowing while numb.",
-        "rationale": "Practicing while numb is how fluid enters the lungs."
+        "text": "Offer a few ice chips to test the swallow, and stay at the bedside while the client tries them.",
+        "rationale": "Staying at the bedside is right. Ice chips are still oral intake, and a numb throat cannot protect the airway. Ice chips are reasonable after the gag reflex returns and the order allows them."
       },
       {
         "id": "c",
-        "text": "Give the lunch tray, because hunger means the gag reflex is back.",
-        "rationale": "Hunger does not prove the gag reflex has returned. The nurse checks the reflex."
+        "text": "Start with soft foods such as eggs, because a soft texture is safer than thin liquids while the throat is numb.",
+        "rationale": "Soft food does not bring the gag reflex back. A soft diet is reasonable later, after the reflex returns and the diet order advances. Until then the client stays nothing by mouth."
       },
       {
         "id": "d",
-        "text": "Place the client flat and offer toast to scrape the anesthetic off the throat.",
-        "rationale": "Toast and a flat position add an obstruction and aspiration risk."
+        "text": "Keep the client nothing by mouth for 15 minutes after return, then give the lunch tray if the client is hungry.",
+        "rationale": "A clock time does not prove the gag reflex is back, and hunger is not the test. A timed wait is reasonable only when the reflex is checked at the end of it."
       }
     ],
     "correct": "a"
@@ -275,7 +275,7 @@
     "difficulty": 2,
     "specialty": "med-surg",
     "stem": "The nurse is teaching a client how to keep carbohydrate intake consistent. Complete the teaching.",
-    "rationale": "Counting carbohydrate and keeping portions consistent help keep glucose steady. One starch serving can replace another with about the same carbohydrate in the planned portion. It does not freely replace a concentrated sweet or a large serving of fat.",
+    "rationale": "One planned starch serving may be traded for a different starch food with about the same carbohydrate, in the planned portion, and the client keeps the portion sizes in the meal plan. A serving of juice with about the same carbohydrate, taken along with the planned starch, adds carbohydrate instead of trading it; a swap is reasonable only when the juice replaces the starch and the portion matches the plan. Holding the mealtime insulin whenever one starch is traded for another starch of the same size cancels a dose the carbohydrate still requires; holding a dose is reasonable only when the provider's plan already says to hold it, such as when the client is not eating. Making the starch portions larger on days that feel more active adds carbohydrate the plan did not count; a planned extra portion is reasonable when the meal plan already built it in for activity. Choosing portions by hunger, as long as some starch is included, lets the carbohydrate drift; hunger can time a meal, but the portion still has to match the plan. Takeaway: Trade starch for a similar starch in the planned portion, and do not resize the meal or drop the insulin because of that trade.",
     "parts": [
       {
         "kind": "text",
@@ -293,13 +293,13 @@
           },
           {
             "id": "cake",
-            "text": "an unlimited slice of frosted cake",
-            "rationale": "An unlimited slice of cake is not the same carbohydrate as a planned starch portion."
+            "text": "a serving of juice with about the same carbohydrate, taken along with the planned starch",
+            "rationale": "Adding juice on top of the starch raises the carbohydrate. A swap is reasonable only when the juice replaces the starch and the portion matches the plan."
           },
           {
             "id": "skip",
-            "text": "skipping insulin whenever a starch is skipped",
-            "rationale": "Insulin changes are a provider plan. The client does not invent them from one meal."
+            "text": "holding the mealtime insulin whenever one starch is traded for another starch of the same size",
+            "rationale": "A trade that keeps the carbohydrate about the same does not cancel mealtime insulin. Holding a dose is reasonable only when the provider's plan already says to hold it, such as when the client is not eating."
           }
         ]
       },
@@ -315,17 +315,17 @@
           {
             "id": "measure",
             "text": "keep the portion sizes in the meal plan",
-            "rationale": "Carbohydrate stays consistent only if the portion is the planned amount."
+            "rationale": "Carbohydrate stays consistent only if the portion is the planned amount. Hunger or a busier day does not enlarge the starch by itself."
           },
           {
             "id": "double",
-            "text": "double every portion on days that feel stressful",
-            "rationale": "Doubling portions raises the carbohydrate. Stress does not cancel the carbohydrate count."
+            "text": "make the starch portions larger on days that feel more active",
+            "rationale": "A larger portion is more carbohydrate, even on a busy day. A planned extra portion is reasonable when the meal plan already built it in for activity."
           },
           {
             "id": "guess",
-            "text": "guess portions by hunger only and ignore the list",
-            "rationale": "Hunger is real, and the planned portions are what keep carbohydrate consistent."
+            "text": "choose portions by hunger, as long as some starch is included",
+            "rationale": "Hunger is a real signal, and it does not keep the carbohydrate consistent. Using hunger to time a meal is reasonable. The portion still has to match the plan."
           }
         ]
       },
@@ -347,7 +347,7 @@
     "difficulty": 3,
     "specialty": "peds",
     "stem": "The nurse is caring for this client. A newborn with a cleft lip and palate is bottle-feeding before repair. Complete the feeding plan.",
-    "rationale": "The baby is held upright, uses a nipple made for cleft feeding, and is burped often because extra air is swallowed. The baby is not fed flat, and the formula is not rushed through a wide opening that the baby cannot control.",
+    "rationale": "A newborn with a cleft lip and palate is held upright, with the head supported, and the nurse uses the cleft feeder and stops often to burp, because extra air is swallowed and milk can come out the nose. Holding the baby slightly reclined, with the head lower than the chest, lets milk flow into the nose and the airway; a mild recline can be reasonable for an awake baby without a cleft. Cutting a larger hole in a regular nipple so the feeding finishes faster floods a baby who cannot pace the flow; a faster flow is reasonable only with a feeder the baby can still control. Burping the baby only at the end so the feeding is not interrupted misses air swallowed during the feed; saving the burp for the end is reasonable for a baby who feeds easily and does not have a cleft. Takeaway: Hold a baby with a cleft upright, use the cleft feeder, and burp often.",
     "sentence": [
       {
         "kind": "text",
@@ -376,7 +376,7 @@
       {
         "id": "up",
         "text": "upright, with the head supported",
-        "rationale": "An upright position reduces the chance of milk coming out the nose and of choking."
+        "rationale": "An upright hold, with the head supported, reduces milk coming out the nose and the chance of choking. A reclined hold is for a baby without a cleft."
       },
       {
         "id": "burp",
@@ -385,18 +385,18 @@
       },
       {
         "id": "flat",
-        "text": "flat on the back with the bottle propped",
-        "rationale": "A propped bottle and a flat position are aspiration risks, and a propped bottle is unsafe for any newborn."
+        "text": "slightly reclined, with the head lower than the chest and the bottle held",
+        "rationale": "A lower head lets milk flow into the nose and the airway. A mild recline can be reasonable for an awake baby without a cleft who is being held. This baby needs a more upright hold."
       },
       {
         "id": "rush",
-        "text": "cuts a large hole in a regular nipple so the milk pours out",
-        "rationale": "An oversized hole floods the airway. The flow should be one the baby can manage."
+        "text": "cuts a larger hole in a regular nipple so the feeding finishes faster",
+        "rationale": "A faster flow is reasonable only with a feeder the baby can still pace. An enlarged hole the baby cannot control floods the airway."
       },
       {
         "id": "solid",
-        "text": "offers a spoon of rice cereal at this feeding",
-        "rationale": "A newborn is not ready for cereal. Milk feeding is the task."
+        "text": "burps the baby only at the end so the feeding is not interrupted",
+        "rationale": "One burp at the end misses the air this baby swallows during the feed. Saving the burp for the end is reasonable for a baby who feeds easily and does not have a cleft."
       }
     ],
     "correct": {
@@ -412,32 +412,32 @@
     "difficulty": 2,
     "specialty": "fundamentals",
     "stem": "The nurse is reviewing the client record. Which steps are part of mouth care for an unconscious client? Select all that apply.",
-    "rationale": "The client is positioned so secretions drain out, suction is ready, and only a small amount of fluid is used. A full cup poured into the mouth will be aspirated. Fingers are not placed between the teeth.",
+    "rationale": "Mouth care for an unconscious client uses a side-lying position so fluid can drain from the mouth, suction ready before any fluid is introduced, and only a small amount of moistener or cleaning solution. Swabbing the mouth and then rinsing with a medicine cup of water, even with the client on the side, is still too much fluid for someone who cannot swallow; a rinse and spit is reasonable for an awake client. Pressing a gloved finger on the back teeth to open the mouth risks a bite; a padded tongue blade holds the mouth open, and a finger may steady the chin from the outside. Takeaway: Side-lying, suction ready, and a small amount of fluid protect the airway during unconscious mouth care.",
     "options": [
       {
         "id": "a",
         "text": "Position the client on the side so fluid can drain from the mouth.",
-        "rationale": "Side-lying lets fluid come out instead of going down the throat."
+        "rationale": "Side-lying lets fluid drain out of the mouth instead of going down the throat. This position is used before any cleaning fluid is introduced."
       },
       {
         "id": "b",
         "text": "Have suction ready before any fluid is introduced.",
-        "rationale": "Suction is how the nurse removes fluid the client cannot swallow."
+        "rationale": "Suction is ready before fluid is introduced so the nurse can remove what the client cannot swallow. It is not brought in after the mouth is already full."
       },
       {
         "id": "c",
-        "text": "Pour a cup of water into the mouth and wait for a swallow.",
-        "rationale": "An unconscious client cannot protect the airway. A poured cup is an aspiration."
+        "text": "Swab the mouth, then rinse with a medicine cup of water while the client stays on their side.",
+        "rationale": "Side-lying is right. A cup of water is too much fluid for a client who cannot swallow. A rinse and spit is reasonable for an awake client. A moist swab is the method here."
       },
       {
         "id": "d",
-        "text": "Put the nurse's fingers between the teeth to hold the mouth open.",
-        "rationale": "A bite reflex can injure the nurse. A padded tool is used if the mouth must be held open."
+        "text": "Press a gloved finger on the back teeth to open the mouth if no padded blade is nearby.",
+        "rationale": "A bite can injure the finger. A padded tongue blade is used when the mouth must be held open. A finger may steady the chin from the outside. It does not go between the teeth."
       },
       {
         "id": "e",
         "text": "Use a small amount of a moistener or cleaning solution, not a mouthful.",
-        "rationale": "Minimal fluid does the cleaning without filling the airway."
+        "rationale": "A small amount of moistener or cleaning solution cleans the mouth without filling the airway. A medicine cup of water is too much for an unconscious client."
       }
     ],
     "correct": [
@@ -454,7 +454,7 @@
     "difficulty": 2,
     "specialty": "med-surg",
     "stem": "The nurse is caring for a client who was taught a low-fat eating pattern. Select the foods on this tray that are not part of that teaching.",
-    "rationale": "Frying, cream, and pastry add a large amount of fat. Grilled fish, plain rice, and steamed vegetables fit a low-fat plate. The teaching is about the pattern, not about removing every gram of fat from the diet.",
+    "rationale": "Fried chicken with the skin left on, cream of mushroom soup, and a glazed doughnut fall outside a low-fat pattern because frying, skin, cream, and pastry add fat. Grilled fish without a cream sauce matches the pattern and is not selected. Plain rice and steamed vegetables are low-fat sides and are not selected. Takeaway: On a low-fat tray, select the fried, creamed, and pastry foods, and leave the grilled fish, rice, and steamed vegetables.",
     "segments": [
       {
         "text": "The tray holds ",
@@ -464,31 +464,31 @@
         "id": "s1",
         "text": "fried chicken with the skin left on, ",
         "selectable": true,
-        "rationale": "Frying and skin add fat the low-fat pattern is trying to limit."
+        "rationale": "Frying and the skin add fat the low-fat pattern is trying to limit, so fried chicken with the skin on is selected."
       },
       {
         "id": "s2",
         "text": "cream of mushroom soup, ",
         "selectable": true,
-        "rationale": "Cream soup is a high-fat liquid. A broth would fit better."
+        "rationale": "Cream of mushroom soup is a high-fat liquid and is selected. A broth would match the pattern better."
       },
       {
         "id": "s3",
         "text": "a glazed doughnut, ",
         "selectable": true,
-        "rationale": "The glaze and the frying make this a poor fit for a low-fat plate."
+        "rationale": "The glaze and the frying make a glazed doughnut a poor match for a low-fat plate, so it is selected."
       },
       {
         "id": "s4",
         "text": "grilled fish, ",
         "selectable": true,
-        "rationale": "Grilled fish without a cream sauce fits the pattern."
+        "rationale": "Grilled fish without a cream sauce matches the low-fat pattern, so it is not one of the foods to select."
       },
       {
         "id": "s5",
         "text": "plain rice, and steamed vegetables.",
         "selectable": true,
-        "rationale": "Plain starch and steamed vegetables are low-fat sides."
+        "rationale": "Plain rice and steamed vegetables are low-fat sides, so they are not selected as foods outside the teaching."
       }
     ],
     "correct": [
@@ -505,7 +505,7 @@
     "difficulty": 3,
     "specialty": "med-surg",
     "stem": "The nurse is caring for a client who has continuous bladder irrigation after prostate surgery. Select the findings the nurse should act on now.",
-    "rationale": "The irrigation is adjusted so the urine is light pink and flowing. Clots that stop the outflow, bladder pain, and a dry bag while irrigant is still going in mean the catheter may be blocked. Pale pink output that is dripping steadily can be watched.",
+    "rationale": "Ketchup-red urine with large clots needs action now because the goal after prostate surgery is light pink urine that keeps moving, and the nurse checks flow and tells the provider. Sudden bladder pain and no output while irrigant continues to infuse suggests a blocked catheter and a bladder that can become painfully full. Light pink urine dripping steadily into the bag is the usual target and is watched, not treated as an emergency. A client who is comfortable, with the irrigant and the output both moving, is the picture the irrigation is meant to produce. Takeaway: Act on bright-red clots and on pain with no output; steady light pink flow can be watched.",
     "columns": [
       "Check",
       "Finding"
@@ -549,7 +549,7 @@
             "id": "c3",
             "text": "Light pink urine dripping steadily into the bag",
             "selectable": true,
-            "rationale": "Light pink, continuous output is the usual target after this surgery."
+            "rationale": "Light pink urine dripping steadily is the usual target after this surgery, so it is not a finding to act on now."
           }
         ]
       },
@@ -563,7 +563,7 @@
             "id": "c4",
             "text": "Client is comfortable and the irrigant and output are both moving",
             "selectable": true,
-            "rationale": "Comfort plus moving fluid is the picture the nurse wants."
+            "rationale": "Comfort plus irrigant and output that are both moving is the picture the nurse wants, so this row is not selected."
           }
         ]
       }
@@ -581,81 +581,81 @@
     "difficulty": 4,
     "specialty": "med-surg",
     "stem": "During a tube feeding a client coughs, oxygen saturation falls from 97 percent to 88 percent, and formula is seen in the mouth. Which actions, condition, and parameters should the nurse choose?",
-    "rationale": "Coughing, a falling saturation, and formula in the mouth mean the feed should stop. The nurse protects the airway, suctions, and gets help. The feeding is not sped up to finish the can.",
+    "rationale": "The nurse stops the feeding and positions the client on the side, suctions the airway, and notifies the provider, because coughing, a drop from 97 percent to 88 percent, and formula in the mouth are aspiration of formula. The parameters to watch are oxygen saturation and work of breathing, plus lung sounds and further coughing. Raising the head of the bed, slowing the rate, and restarting the same feeding in 10 minutes if the cough eases leaves formula running during possible aspiration; a short pause and a slower restart can be reasonable for nausea when oxygen and the airway are normal. Checking a gastric residual and holding only if the residual is over the ordered limit does not clear the airway; a residual hold is reasonable when delayed emptying is the problem the order describes. Suctioning the mouth and restarting when the saturation returns to baseline skips a provider check of the tube; a restart is reasonable after the provider says placement is safe. A feeding tube that has moved, with no aspiration, should be rechecked, but formula in the mouth plus the sudden oxygen drop is aspiration, and placement is checked after the airway is protected. Reflux of formula without entry into the airway can bring formula to the mouth but does not drop saturation from 97 percent to 88 percent. Pneumonia that has been developing over several days can lower saturation but does not suddenly put formula in the mouth during a feeding. Gastric residual volume, abdominal girth and nausea, and bowel sounds with the next stool guide feeding tolerance later; they do not show whether breathing is recovering now. Takeaway: Stop the feed, protect the airway, and watch breathing and lung sounds after formula aspiration.",
     "actions": [
       {
         "id": "a1",
         "text": "Stop the feeding.",
-        "rationale": "More formula will only add to what may already be in the airway. The pump stops first."
+        "rationale": "More formula would add to what may already be in the airway, so the feeding stops first. A slower rate is not a substitute while the client is coughing and desaturating."
       },
       {
         "id": "a2",
         "text": "Position the client on the side, suction the airway, and notify the provider.",
-        "rationale": "Side-lying and suction clear the mouth and throat. The provider needs to know."
+        "rationale": "Side-lying and suction clear the mouth and throat, and the provider is notified. Those steps follow stopping the pump."
       },
       {
         "id": "a3",
-        "text": "Increase the rate so the can finishes before the cough gets worse.",
-        "rationale": "A faster rate pushes more formula upward."
+        "text": "Raise the head of the bed, slow the rate, and restart the same feeding in 10 minutes if the cough eases.",
+        "rationale": "Slowing the rate leaves formula running while the client may be aspirating. A short pause and a slower restart can be reasonable for nausea when oxygen and the airway are normal."
       },
       {
         "id": "a4",
-        "text": "Lay the client flat and offer a cup of water to wash the formula down.",
-        "rationale": "Flat positioning and a drink worsen aspiration."
+        "text": "Check a gastric residual and hold the feeding only if the residual is over the ordered limit.",
+        "rationale": "A residual check does not clear formula from the airway. Holding for a high residual is reasonable when delayed emptying is the problem the order describes."
       },
       {
         "id": "a5",
-        "text": "Document that the cough is normal and leave the room.",
-        "rationale": "A saturation of 88 percent with formula in the mouth is not a normal cough."
+        "text": "Suction the mouth and restart the feeding when the saturation returns to the baseline.",
+        "rationale": "Suction is right. Restarting as soon as the number recovers skips a provider check of the tube. A restart is reasonable after the provider says placement is safe."
       }
     ],
     "conditions": [
       {
         "id": "c1",
         "text": "Aspiration of formula",
-        "rationale": "Formula in the mouth, coughing, and a sudden drop in oxygen fit aspiration."
+        "rationale": "Formula in the mouth, coughing, and a sudden drop in oxygen are aspiration of formula. Placement is rechecked after the airway is protected."
       },
       {
         "id": "c2",
-        "text": "Hunger, because the feeding is too slow",
-        "rationale": "Hunger does not drop the saturation or fill the mouth with formula."
+        "text": "A feeding tube that has moved, with no aspiration",
+        "rationale": "A moved tube can lead to this picture and should be rechecked. Formula in the mouth plus a sudden drop in oxygen is aspiration. Placement is checked after the airway is protected."
       },
       {
         "id": "c3",
-        "text": "A need for a larger tube-feeding can",
-        "rationale": "The can size is not the condition causing respiratory distress."
+        "text": "Reflux of formula without entry into the airway",
+        "rationale": "Reflux can bring formula to the mouth. It does not drop the saturation from 97 percent to 88 percent. Reflux precautions are reasonable when oxygen stays normal."
       },
       {
         "id": "cnear",
-        "text": "A long-standing problem that does not explain today's sudden change",
-        "rationale": "A chronic diagnosis does not, by itself, account for the new emergency."
+        "text": "Pneumonia that has been developing over several days",
+        "rationale": "Pneumonia can lower saturation. It does not suddenly put formula in the mouth during a feeding. Infection treatment is reasonable for a gradual change with fever."
       }
     ],
     "parameters": [
       {
         "id": "p1",
         "text": "Oxygen saturation and work of breathing",
-        "rationale": "Saturation should recover, and breathing should ease, after the airway is cleared."
+        "rationale": "Oxygen saturation and work of breathing should recover after the airway is cleared. Those are the immediate measures, not a residual volume."
       },
       {
         "id": "p2",
         "text": "Lung sounds and further coughing",
-        "rationale": "New crackles or persistent coughing show whether formula reached the lungs."
+        "rationale": "Lung sounds and further coughing show whether formula reached the lungs. Bowel sounds do not answer that question."
       },
       {
         "id": "p3",
-        "text": "The flavor of the formula",
-        "rationale": "Flavor is not a safety parameter."
+        "text": "Gastric residual volume at the next check",
+        "rationale": "A residual can guide a later restart. It does not show whether breathing is recovering now. Residual checks are reasonable once the client is stable."
       },
       {
         "id": "p4",
-        "text": "How many cans are in the supply room",
-        "rationale": "Inventory does not measure the client's breathing."
+        "text": "Abdominal girth and nausea",
+        "rationale": "Girth and nausea matter for feeding tolerance. They do not show whether formula reached the airway. They are reasonable when the concern is delayed emptying."
       },
       {
         "id": "p5",
-        "text": "The brand name printed on the feeding pump",
-        "rationale": "The pump's brand is not a sign that the feeding is safe."
+        "text": "Bowel sounds and the next stool",
+        "rationale": "Bowel sounds are part of a routine abdominal exam. They do not measure oxygen or airway clearance. They are reasonable when the question is whether the gut is moving."
       }
     ],
     "correct": {
@@ -678,15 +678,15 @@
     "difficulty": 3,
     "specialty": "med-surg",
     "stem": "The nurse is reviewing the client record. For each food, select every description that applies. More than one may apply.",
-    "rationale": "A low-fat pattern limits fried and cream-based foods. Concentrated sweets worsen dumping after gastrectomy. A food can be both high in fat and a dumping trigger. Grilled fish fits a low-fat plate and is not a concentrated sweet.",
+    "rationale": "A glazed doughnut is fried and sugary, so it does not match a low-fat plate and is likely to worsen dumping as a concentrated sweet. Grilled fish without sauce matches a low-fat plate and is not a concentrated sweet, so it is not marked as high fat or as a dumping trigger. Regular soda is not a fatty food, so it is not marked as missing a low-fat plate, but a large sweet drink is a common dumping trigger. Takeaway: A fried sweet can miss a low-fat plate and trigger dumping; plain fish does neither, and soda triggers dumping without being a high-fat food.",
     "columns": [
       {
         "id": "low",
-        "text": "Fits a low-fat plate"
+        "text": "Matches a low-fat plate"
       },
       {
         "id": "high",
-        "text": "Does not fit a low-fat plate"
+        "text": "Does not match a low-fat plate"
       },
       {
         "id": "dump",
@@ -697,17 +697,17 @@
       {
         "id": "r1",
         "text": "Glazed doughnut",
-        "rationale": "A doughnut is fried and sugary, so it misses a low-fat plate and can trigger dumping."
+        "rationale": "A glazed doughnut is fried and sugary, so it does not match a low-fat plate and can trigger dumping as a concentrated sweet."
       },
       {
         "id": "r2",
         "text": "Grilled fish without sauce",
-        "rationale": "Plain grilled fish fits a low-fat plate. It is not a concentrated sweet."
+        "rationale": "Plain grilled fish matches a low-fat plate. It is not a concentrated sweet and is not a dumping trigger."
       },
       {
         "id": "r3",
         "text": "Regular soda",
-        "rationale": "Soda is not a fatty food, but a large sweet drink is a common dumping trigger."
+        "rationale": "Regular soda is not a fatty food, but a large sweet drink is a common dumping trigger, so only the dumping description applies."
       }
     ],
     "correct": {
@@ -731,7 +731,7 @@
     "difficulty": 2,
     "specialty": "fundamentals",
     "stem": "A postoperative client is tolerating clear liquids. The provider orders the diet advanced as tolerated. Place the nurse's actions in order, first to last.",
-    "rationale": "The nurse confirms the order, checks that the current stage is being tolerated, then offers the next stage, and stops if vomiting or worse distension appears. Tolerance is judged by the client in front of the nurse, not by the clock alone.",
+    "rationale": "The nurse confirms the order to advance the diet before offering food, then assesses nausea, abdominal distension, and how the clear liquids were tolerated. Only then is the next ordered stage offered, with the head of the bed up. If the client vomits or the abdomen becomes more distended, the nurse stops and tells the provider and returns to the stage that was tolerated. Offering the next stage before the order is confirmed, or before clear liquids are checked, advances on habit rather than on the gut in front of the nurse. Pushing ahead after vomiting, and saving the provider call for later, ignores signs that the gut is not ready. Takeaway: Confirm the order, check tolerance, offer the next stage upright, and stop if vomiting or worse distension appears.",
     "options": [
       {
         "id": "order",
@@ -769,27 +769,27 @@
     "difficulty": 1,
     "specialty": "peds",
     "stem": "A nurse is measuring urine output from an infant's diaper. Which method is correct?",
-    "rationale": "One gram of urine weighs about one milliliter. The nurse subtracts the dry diaper's weight from the wet diaper's weight. The weight of the dry diaper is not counted as urine.",
+    "rationale": "Urine output from a diaper is the weight difference: weigh the dry diaper and the wet diaper, and count each extra gram as about 1 mL of urine. Counting every wet diaper as 100 mL, no matter the size, ignores the actual void and misleads the fluid balance; a wetness mark can cue a diaper change when exact output is not required. Weighing the wet diaper and recording that whole number, including the diaper, counts the diaper itself as urine. Counting the wetness marks and recording that count as the urine output shows that the diaper is wet, not how many milliliters it holds. Takeaway: Subtract the dry diaper's weight from the wet diaper's weight, and treat each extra gram as about 1 mL.",
     "options": [
       {
         "id": "a",
-        "text": "Count every wet diaper as 100 mL, whatever its size.",
-        "rationale": "Diapers are not a fixed volume. Guessing 100 mL will mislead the fluid balance."
+        "text": "Count every wet diaper as 100 mL of urine, no matter the size of the diaper.",
+        "rationale": "Diapers are not a fixed volume, so counting every wet diaper as 100 mL misleads the fluid balance. A wet diaper is a cue to weigh it, not a preset milliliter amount."
       },
       {
         "id": "b",
         "text": "Weigh the dry diaper and the wet diaper, and count each extra gram as about 1 mL of urine.",
-        "rationale": "The difference in grams is the urine output in milliliters."
+        "rationale": "The difference in grams between the dry diaper and the wet diaper is the urine output in milliliters, about 1 mL per extra gram."
       },
       {
         "id": "c",
         "text": "Weigh the wet diaper and record that whole number, including the diaper, as milliliters.",
-        "rationale": "The diaper itself is heavy. Including it inflates the output."
+        "rationale": "The diaper itself is heavy, so recording the whole wet weight, including the diaper, inflates the output. Subtract the dry weight first."
       },
       {
         "id": "d",
-        "text": "Squeeze the diaper into a cup with bare hands and estimate by looking.",
-        "rationale": "Squeezing is inaccurate and contaminates the nurse. The scale method is the measurement."
+        "text": "Count the wetness marks on the diaper and record that count as the urine output.",
+        "rationale": "Wetness marks show that the diaper is wet. They are not milliliters. A mark can cue a diaper change when exact output is not required; the record uses the weight difference."
       }
     ],
     "correct": "b"
@@ -801,13 +801,13 @@
     "subcategory": "basic-care",
     "difficulty": 3,
     "specialty": "med-surg",
-    "stem": "The nurse is caring for a client with right-sided facial weakness who has passed a swallow screen and is ready to eat. Which setup should the nurse use?",
-    "rationale": "The client sits upright, the head is slightly flexed, and food is offered from the stronger side. A straw can send fluid to the back of the throat before the client is ready. The weak side is not the side to place the food.",
+    "stem": "The nurse is caring for a client with right-sided facial weakness who has passed a swallow screen and is ready to eat. Which setup is best for the nurse to use?",
+    "rationale": "After right-sided facial weakness and a passed swallow screen, the client sits upright, flexes the chin slightly, and takes small bites from the stronger side. Sitting upright and placing each bite on the weaker side pockets food and raises aspiration risk; practice on the weak side can be a later goal with a swallowing specialist. Offering thin water through a straw while the client sits fully upright can send liquid back before the client is ready; a straw is reasonable only if the swallowing plan specifically allows it. Tipping the chin up so each bite moves down with gravity opens the airway; a slight chin tuck is the safer cue, and a chin-up swallow is sometimes used for a structural problem under a specialist's plan. Takeaway: Sit upright, use a slight chin tuck, and offer small bites from the stronger side.",
     "options": [
       {
         "id": "a",
-        "text": "Lay the client flat and place food on the weaker side so that side gets practice.",
-        "rationale": "A flat position and food on the weak side increase the chance of pocketing and aspiration."
+        "text": "Sit the client upright and place each bite on the weaker side so that side gets sensory practice.",
+        "rationale": "Upright is right. Food on the weak side pockets and is easier to aspirate. Practice on the weak side can be a later therapy goal with a swallowing specialist. First meals come from the stronger side."
       },
       {
         "id": "b",
@@ -816,13 +816,13 @@
       },
       {
         "id": "c",
-        "text": "Give thin water through a straw while the client reclines, to save time.",
-        "rationale": "A straw and a reclined position make thin liquids harder to control."
+        "text": "Offer thin water through a straw while the client sits fully upright, to make drinking faster.",
+        "rationale": "Upright is right. A straw can send thin liquid back before the client is ready. A straw is reasonable only if the swallowing plan specifically allows it."
       },
       {
         "id": "d",
-        "text": "Ask the client to throw the head back so gravity carries each bite.",
-        "rationale": "Throwing the head back opens the airway and raises aspiration risk."
+        "text": "Have the client tip the chin up slightly so each bite moves down with gravity.",
+        "rationale": "A chin-up position opens the airway and raises aspiration risk. A slight chin tuck is the safer cue. Chin-up swallowing is sometimes used for a structural problem under a specialist's plan, not as the general cue here."
       }
     ],
     "correct": "b"
@@ -835,7 +835,7 @@
     "difficulty": 1,
     "specialty": "fundamentals",
     "stem": "The nurse is caring for a client who says they cannot sleep in the hospital. Complete the useful teaching.",
-    "rationale": "A regular wake time, a dark quiet room, and limiting late caffeine help sleep. Long naps, a bright television all night, and exercising hard just before bed usually do not.",
+    "rationale": "The useful teaching is dimming the lights and keeping a regular morning wake time, and avoiding a large caffeinated drink in the late evening. Leaving the television on all night for company adds light and noise that fragment sleep, so it is not the helpful step; a quiet, dim room is the suggestion. A 3-hour evening nap as the main fix steals night sleep; a brief earlier rest can be reasonable for some people, but a long late nap is not the advice. A hard workout in the last 15 minutes before lights out wakes many people; daytime activity is reasonable, and vigorous exercise immediately before bed is not the helpful step. Takeaway: Dim light and a steady morning wake time help sleep, and late caffeine works against them.",
     "sentence": [
       {
         "kind": "text",
@@ -869,22 +869,22 @@
       {
         "id": "caff",
         "text": "a large caffeinated drink in the late evening",
-        "rationale": "Caffeine late in the day makes it harder to fall asleep."
+        "rationale": "A large caffeinated drink in the late evening makes it harder to fall asleep, so it is the habit to avoid. Morning caffeine, well before bed, is a different question."
       },
       {
         "id": "tv",
         "text": "leaving the television on all night for company",
-        "rationale": "All-night light and noise fragment sleep. It is not the helpful step."
+        "rationale": "Leaving the television on all night adds light and noise that fragment sleep, so it is not the helpful step. A dim, quiet room is the suggestion."
       },
       {
         "id": "nap",
         "text": "a 3-hour evening nap as the main fix",
-        "rationale": "A long late nap steals night sleep. It is not the advice to follow."
+        "rationale": "A 3-hour evening nap steals night sleep, so it is not the advice to follow. A short rest earlier in the day can be reasonable for some people."
       },
       {
         "id": "run",
         "text": "a hard workout in the last 15 minutes before lights out",
-        "rationale": "Vigorous exercise immediately before bed wakes many people up."
+        "rationale": "A hard workout in the last 15 minutes before lights out wakes many people, so it is not the helpful step. Daytime exercise is reasonable when it is not right at bedtime."
       }
     ],
     "correct": {

@@ -28,13 +28,13 @@
       "difficulty": 3,
       "specialty": "psych",
       "stem": "The nurse is reviewing the client record. Select the findings of a manic episode that put her at risk.",
-      "rationale": "No sleep, pressured speech, grandiose spending, irritability, and stopping lithium are the episode. Stable vital signs do not mean she can be left to sell her home. Refusing food and water is a physical risk.",
+      "rationale": "No sleep for two nights with speech she cannot pause, a plan to buy three cars and sell her apartment, and stopping lithium while refusing food and fluids are the manic episode and the risk. Saying she has always been a high-energy person who likes to start projects describes a long-standing style. It would be relevant in a question about personality. It is not the new danger of two sleepless nights, pressured speech, and the spending plan. Takeaway: Select sleep loss, pressured speech, grandiose spending, a stopped mood stabilizer, and refused intake; a lifelong high-energy style is not the episode.",
       "segments": [
         {
           "id": "s1",
           "text": "No sleep for two nights and speech she cannot pause. ",
           "selectable": true,
-          "rationale": "Sleep loss and pressured speech are core manic findings."
+          "rationale": "Two nights without sleep and speech she cannot pause are core manic findings. They are the episode, not her description of always being energetic."
         },
         {
           "id": "s2",
@@ -44,9 +44,9 @@
         },
         {
           "id": "s3",
-          "text": "Vital signs are stable. ",
+          "text": "She says she has always been a high-energy person who likes to start projects. ",
           "selectable": true,
-          "rationale": "A stable pulse does not make the mania safe."
+          "rationale": "A long-standing high-energy style is not, by itself, mania. It would be relevant in a question about personality. Two nights without sleep, pressured speech, and the spending plan are the episode."
         },
         {
           "id": "s4",
@@ -70,7 +70,7 @@
       "difficulty": 3,
       "specialty": "psych",
       "stem": "The nurse is reviewing the client record. For each nursing idea, choose whether it helps a manic client.",
-      "rationale": "Low stimulation, offered fluids, and firm limits help. Arguing about the cars, and a crowded noisy group, do not. Lithium is not restarted at a random double dose.",
+      "rationale": "A quiet space, short sentences, and finger foods she can eat while pacing are helpful, and offering water often while watching intake is helpful. A debate about why three cars are a bad investment is not helpful. Arguing with grandiosity escalates her. Limits are set without a debate. Restarting lithium tonight at the home dose, before a level, because she already knows the pill is not helpful. Restarting a mood stabilizer is the prescriber's plan, usually after a level and kidney checks. A catch-up dose is not used either. Takeaway: Low stimulation, easy calories, and offered fluids help; a debate about the cars, and a home-dose lithium restart before a level, do not.",
       "columns": [
         {
           "id": "help",
@@ -95,12 +95,12 @@
         {
           "id": "r3",
           "text": "Offering water often and watching intake.",
-          "rationale": "She may not sit to drink. Dehydration is a real risk."
+          "rationale": "She may not sit long enough to drink, so water is offered often and intake is watched. Dehydration is a real risk while she paces and refuses fluids."
         },
         {
           "id": "r4",
-          "text": "A double dose of lithium tonight because she skipped a week.",
-          "rationale": "Lithium is not doubled to catch up. The prescriber restarts it with the usual checks."
+          "text": "Restart lithium tonight at the home dose, before a level, because she already knows the pill.",
+          "rationale": "Restarting the mood stabilizer is the prescriber's plan, usually after a level and kidney checks. Giving the home dose tonight because she skipped days skips those checks. A larger catch-up dose is not used either."
         }
       ],
       "correct": {
@@ -119,12 +119,12 @@
       "difficulty": 3,
       "specialty": "psych",
       "stem": "The nurse is caring for this client. Priya has not slept, is not drinking, and is making large purchases. What is the priority?",
-      "rationale": "Physical safety and limits come first: fluids, a calm space, and protection from harmful decisions. A long insight group will not land tonight. She is not left to complete the car purchase.",
+      "rationale": "The priority is the risk of exhaustion and dehydration, plus impulsive decisions that need limits, because she has not slept, is not drinking, and is making large purchases. A two-hour insight group about childhood events before fluids or rest can help later, when speech has slowed and she can use it. She cannot use that group tonight. Helping her compare car prices so the purchase is a smaller one is practical problem-solving when judgment is intact. Comparing prices still assists a manic purchase. Limits protect the finances. Poor sleep treated with a nighttime sedative and a plan to discharge in the morning may include a prescriber's sleep medicine, and rest is a goal. Discharge in the morning after one dose misses the spending risk and the stopped lithium. Takeaway: Exhaustion, dehydration, and impulsive spending come before insight group, help with the car purchase, and a morning discharge.",
       "options": [
         {
           "id": "a",
-          "text": "A two-hour insight group about her childhood.",
-          "rationale": "She cannot use insight while speech is this pressured. The group can come later."
+          "text": "A two-hour insight group about childhood events, scheduled before fluids or rest.",
+          "rationale": "Insight work can help later, when speech has slowed and she can use it. She cannot use a two-hour group tonight. Fluids, a calm space, and limits come first. The group is reasonable on a later day."
         },
         {
           "id": "b",
@@ -133,13 +133,13 @@
         },
         {
           "id": "c",
-          "text": "A need to encourage the car purchase so she feels respected.",
-          "rationale": "Respect does not include helping a manic client wreck her finances."
+          "text": "Helping her compare car prices so the purchase, if she makes it, is a smaller one.",
+          "rationale": "Practical problem-solving is reasonable when judgment is intact. Comparing prices still helps a manic purchase. Limits protect the finances. Respect does not include assisting the sale."
         },
         {
           "id": "d",
-          "text": "Discharge, because vital signs are normal.",
-          "rationale": "Normal vital signs do not treat mania or the missed lithium."
+          "text": "Poor sleep, treated with a nighttime sedative and a plan to discharge in the morning.",
+          "rationale": "A prescriber may order sleep medicine, and rest is a goal. Discharge in the morning, after one dose, misses the spending risk and the stopped lithium. Sleep is supported here. The discharge decision waits."
         }
       ],
       "correct": "b",
@@ -152,8 +152,8 @@
       "subcategory": "psychosocial",
       "difficulty": 4,
       "specialty": "psych",
-      "stem": "She is pacing, refusing fluids, and shouting at another client. Which actions, condition, and parameters should the nurse choose?",
-      "rationale": "The nurse lowers stimulation, offers a drink in a way she can accept, and separates her from the other client without a power struggle. A crowded room and a double lithium dose are not the actions.",
+      "stem": "She is pacing, refusing fluids, and shouting at another client. Which priority actions, condition, and parameters should the nurse choose?",
+      "rationale": "The priority actions are moving her to a quieter area and speaking in short, calm phrases, and offering water and finger foods without insisting she sit for a full tray. The condition is mania with risk of exhaustion and conflict. The parameters are sleep, intake, and whether the shouting stops, plus any order the prescriber writes to restart a mood stabilizer. Taking her to the crowded day room so the group can debate the cars adds stimulation and argument. Restarting lithium now at the home dose, before the prescriber sees her, skips the level and the kidney checks. The nurse can ask for the order and does not start the drug alone. Setting a goal to stay awake until midnight so she can finish planning the purchase worsens mania. A shared goal is reasonable when it supports sleep or intake, not more wakefulness. Ordinary ambition and a new business idea can be encouraged when sleep and judgment are intact. Two nights without sleep, pressured speech, and shouting are not that. Lithium toxicity from too much mood stabilizer would be vomiting, coarse tremor, and confusion, and she stopped the drug. Anxiety about money treated with a long budget talk can help when she can use it. A long talk tonight speeds pressured speech. Counting how many car listings she can describe does not show whether she slept, drank, or stopped shouting. A clinic appointment next month matters for later follow-up, not for tonight's safety. Whether she received personal mail yesterday can matter for a later social-work plan, and it does not show that she and the other client are safe tonight. Takeaway: Lower stimulation, offer intake she can accept while pacing, and watch sleep, fluids, and conflict; do not debate the cars, start lithium alone, or set a goal of staying awake.",
       "actions": [
         {
           "id": "a1",
@@ -163,22 +163,22 @@
         {
           "id": "a2",
           "text": "Offer water and finger foods without insisting she sit for a full tray.",
-          "rationale": "Calories and fluid are accepted more easily while she paces."
+          "rationale": "Water and finger foods are accepted more easily while she paces. Insisting on a full tray is a fight she will not win tonight."
         },
         {
           "id": "a3",
           "text": "Take her to the crowded day room so the group can debate the cars.",
-          "rationale": "A crowd and a debate are fuel."
+          "rationale": "A crowded day room and a debate about the cars add noise and argument. That fuel escalates mania rather than settling it."
         },
         {
           "id": "a4",
-          "text": "Give a double dose of lithium on the nurse's own decision.",
-          "rationale": "Lithium changes belong to the prescriber, with levels and kidney checks. A double dose can be toxic."
+          "text": "Restart lithium now at the home dose, before the prescriber sees her, so the episode can settle.",
+          "rationale": "Restarting a mood stabilizer is the prescriber's decision, with a level and kidney checks. Giving the home dose before that order skips the checks. The nurse can ask for the order. The nurse does not start the drug alone."
         },
         {
           "id": "a5",
-          "text": "Challenge her to prove she can stay awake another night.",
-          "rationale": "More sleep loss worsens mania."
+          "text": "Set a goal with her to stay awake until midnight so she can finish planning the purchase.",
+          "rationale": "A shared goal is reasonable when it supports sleep or intake. A goal of more wakefulness worsens mania. The useful goal is a few minutes of rest and a drink, not another sleepless night."
         }
       ],
       "conditions": [
@@ -189,45 +189,45 @@
         },
         {
           "id": "c2",
-          "text": "Ordinary ambition",
-          "rationale": "Ambition does not include two sleepless nights and an inability to stop talking."
+          "text": "Ordinary ambition and a new business idea.",
+          "rationale": "Ambition and energy are not illness by themselves, and a real business plan can be encouraged when sleep and judgment are intact. Two nights without sleep, pressured speech, and shouting are mania, not ordinary drive."
         },
         {
           "id": "c3",
-          "text": "Lithium toxicity",
+          "text": "Lithium toxicity from too much mood stabilizer",
           "rationale": "She stopped the drug. Toxicity would be vomiting, coarse tremor, and confusion, which are not described."
         },
         {
           "id": "cnear",
-          "text": "A long-standing problem that does not explain today's sudden change",
-          "rationale": "A chronic diagnosis does not, by itself, account for the new emergency."
+          "text": "Anxiety about money that is best treated with a long talk about her budget.",
+          "rationale": "Money anxiety is real, and a budget talk can help when she can use it. A long talk tonight speeds pressured speech. Short limits and a calm room come first. The budget conversation waits."
         }
       ],
       "parameters": [
         {
           "id": "p1",
           "text": "Sleep, intake, and whether the shouting stops",
-          "rationale": "Minutes of rest, some fluid, and less conflict are the early outcomes."
+          "rationale": "Minutes of rest, some fluid, and less shouting are the early outcomes. Those show whether exhaustion and conflict are easing."
         },
         {
           "id": "p2",
           "text": "Any order the prescriber writes to restart a mood stabilizer",
-          "rationale": "The drug plan is watched once it exists. The nurse does not invent the dose."
+          "rationale": "Any order the prescriber writes to restart a mood stabilizer is watched once it exists. The nurse does not invent the dose or give a catch-up amount."
         },
         {
           "id": "p3",
-          "text": "How many cars are advertised online",
-          "rationale": "The advertisements are not a clinical parameter."
+          "text": "How many car listings she can still describe in detail.",
+          "rationale": "The content of the spending plan is noted. Counting listings does not show whether she slept, drank, or stopped shouting. Those are the early outcomes."
         },
         {
           "id": "p4",
-          "text": "Whether her routine clinic visit is next month",
-          "rationale": "A later clinic date does not show that the acute problem is easing."
+          "text": "Whether her routine clinic appointment is still on the calendar for next month.",
+          "rationale": "A future appointment matters for follow-up after discharge. It does not show that tonight's exhaustion, intake, or conflict is improving."
         },
         {
           "id": "p5",
-          "text": "Whether yesterday's mail was delivered",
-          "rationale": "Mail delivery does not show that the client and others are safe."
+          "text": "Whether she received personal mail yesterday.",
+          "rationale": "Mail can matter if it contains a bill or a legal paper that needs a social-work plan later. It does not show whether she and the other client are safe tonight."
         }
       ],
       "correct": {
@@ -250,28 +250,28 @@
       "subcategory": "psychosocial",
       "difficulty": 3,
       "specialty": "psych",
-      "stem": "She calms slightly in the quiet room and drinks a cup of water, then tries to leave to buy the cars. What should the nurse do?",
-      "rationale": "The nurse keeps the limit: she is not discharged to make the purchase, and the calm is used to offer more fluid and rest. The door is not locked without a legal basis, and she is not shamed. Staff stay with the unit's observation plan.",
+      "stem": "She calms slightly in the quiet room and drinks a cup of water, then tries to leave to buy the cars. What should the nurse do next?",
+      "rationale": "She has calmed slightly and drunk a cup of water, and she is still trying to leave to buy the cars, so the nurse restates the limit that she stays tonight, offers more fluid, and tells the provider she is still trying to leave to spend money. Offering to review the car contract so the purchase is delayed until morning aims at delay and still engages the grandiose plan. It can be heard as help with the purchase. Praising the water, reducing checks to the routine schedule, and discussing the leaving attempt after she has slept treats one calm drink as the end of the risk. Lowering observation would be reasonable after she is sleeping, not trying to leave, and the team has changed the precaution. Telling nearby clients she is having a hard night so they will give her space tries to reduce stimulation and breaks privacy. Staff can redirect others without a story. Takeaway: One cup of water does not clear an attempt to leave and spend money; restate the limit, offer more fluid, and tell the provider; do not join the purchase, drop the checks, or brief the other clients.",
       "options": [
         {
           "id": "a",
           "text": "Restate the limit that she stays tonight, offer more fluid, and tell the provider she is still trying to leave to spend money.",
-          "rationale": "The limit is clear and kind. The provider knows the elopement and spending risk."
+          "rationale": "The limit that she stays tonight is restated in a clear, kind way, more fluid is offered, and the provider is told she is still trying to leave to spend money."
         },
         {
           "id": "b",
-          "text": "Drive her to the dealership so she does not feel controlled.",
-          "rationale": "Helping the purchase is not therapeutic."
+          "text": "Offer to review the car contract with her so the purchase is delayed until morning.",
+          "rationale": "Delaying a harmful purchase is the right goal. Reviewing the contract engages the grandiose plan and can be heard as help. The limit is that she stays. The provider hears about the attempt to leave."
         },
         {
           "id": "c",
-          "text": "Ignore the leaving attempt because she drank water.",
-          "rationale": "One cup does not end the risk. Leaving is addressed."
+          "text": "Praise the cup of water, reduce checks to the routine schedule, and discuss the leaving attempt after she has slept.",
+          "rationale": "One cup of water and a quieter moment are real progress and can be praised. They do not clear an active attempt to leave. Routine checks would be reasonable after she is sleeping and no longer trying to go, and the team has changed the precaution. The leaving attempt is addressed now."
         },
         {
           "id": "d",
-          "text": "Tell the other clients she is ridiculous so they will laugh.",
-          "rationale": "Public shame escalates mania and is cruel."
+          "text": "Tell the nearby clients she is having a hard night so they will give her space.",
+          "rationale": "Giving her space from a crowd is reasonable, and staff can redirect others without a story. Describing her to other clients breaks privacy and can shame her. The limit is kept without an audience."
         }
       ],
       "correct": "a",
@@ -295,32 +295,32 @@
       "difficulty": 3,
       "specialty": "psych",
       "stem": "The nurse is reviewing the client record. Which findings show the mania is easing? Select all that apply.",
-      "rationale": "Some sleep, slower speech, a meal, and insight that the purchase was unsafe are improvement. A demand to leave for the dealership would not be.",
+      "rationale": "Three hours of sleep with slower speech, eating breakfast, and being able to say the car purchase would have been a problem show the mania is easing. Standing at the door demanding the car keys is the impulsive plan continuing. Speaking quickly about a new business and not taking fluids since breakfast can look like a better mood. Fast speech and no fluids are the episode continuing. Fluids and slower speech are the outcomes that count. Takeaway: Easing looks like some sleep, slower speech, a meal, and a little insight; demanding the keys, or fast speech with no fluids, is not easing.",
       "options": [
         {
           "id": "a",
           "text": "She slept three hours and her speech is slower.",
-          "rationale": "Sleep and a slower rate are the core change."
+          "rationale": "Three hours of sleep and slower speech are the core change from two sleepless nights and speech she could not pause."
         },
         {
           "id": "b",
           "text": "She ate breakfast.",
-          "rationale": "She is accepting food, which she refused on arrival."
+          "rationale": "Eating breakfast means she is accepting food she refused on arrival. Intake is part of whether exhaustion is easing."
         },
         {
           "id": "c",
           "text": "She is at the door demanding the car keys.",
-          "rationale": "That is the impulsive plan continuing."
+          "rationale": "Demanding the car keys at the door is the impulsive spending plan continuing. It is not insight and it is not safety."
         },
         {
           "id": "d",
           "text": "She can say the car purchase would have been a problem.",
-          "rationale": "A little insight is returning. It is not required to be complete."
+          "rationale": "Saying the car purchase would have been a problem is a little insight returning. The statement does not have to be complete to count as easing."
         },
         {
           "id": "e",
-          "text": "The nurse doubled the lithium because she slept.",
-          "rationale": "Sleep does not justify a double dose. That action would be a problem, not an outcome."
+          "text": "She is speaking quickly about a new business and has not taken fluids since breakfast.",
+          "rationale": "A new idea can look like a better mood. Fast speech and no fluids since the meal are the episode continuing, not easing. Fluids and slower speech are the outcomes that count."
         }
       ],
       "correct": [

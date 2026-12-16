@@ -46,33 +46,33 @@
         "gbs"
       ],
       "stem": "The nurse is reviewing the client record. Which findings require immediate follow-up? Select all that apply.",
-      "rationale": "Ascending weakness, a weaker cough, and the recent illness are the cues.",
+      "rationale": "Weakness that has climbed from the feet, a cough that is getting weaker, and a stomach illness two weeks ago require immediate follow-up. Speaking in sentences right now does not cancel the weak cough. Numbness in the toes that has been the same since yesterday is part of the neuro exam, and it is not the finding that needs immediate follow-up. New ascending weakness and a weaker cough do. Takeaway: Follow ascending weakness, a weaker cough, and a recent illness; current speech and stable toe numbness do not clear the airway risk.",
       "type": "sata",
       "options": [
         {
           "id": "a",
           "text": "Weakness that has climbed from the feet.",
-          "rationale": "Ascending weakness is the pattern."
+          "rationale": "Weakness that has climbed from the feet is the ascending pattern of Guillain-Barré. It is not ordinary fatigue after a stomach illness."
         },
         {
           "id": "b",
           "text": "A cough that is getting weaker.",
-          "rationale": "The breathing muscles may be next."
+          "rationale": "A cough that is getting weaker means the breathing muscles may be next. That change is followed immediately."
         },
         {
           "id": "c",
           "text": "He can still speak in sentences.",
-          "rationale": "Speech now does not cancel the weak cough."
+          "rationale": "Speaking in sentences right now is reassuring for the moment. It does not cancel a cough that is getting weaker."
         },
         {
           "id": "d",
           "text": "A stomach illness two weeks ago.",
-          "rationale": "A recent illness often comes before Guillain-Barr\u00e9."
+          "rationale": "A stomach illness two weeks ago often comes before Guillain-Barré. That history belongs with the ascending weakness."
         },
         {
           "id": "e",
-          "text": "The date of his next well-child visit.",
-          "rationale": "A future well-child visit is not the parameter for this breathing emergency."
+          "text": "Numbness in the toes that has been the same since yesterday.",
+          "rationale": "Stable toe numbness is part of the story and is included in the neuro exam. It is not the finding that needs immediate follow-up. New ascending weakness and a weaker cough do. Worsening numbness over hours would be reported with those."
         }
       ],
       "correct": [
@@ -92,28 +92,28 @@
         "gbs"
       ],
       "stem": "The nurse is caring for this client. The client is most likely experiencing which problem?",
-      "rationale": "This pattern fits Guillain-Barr\u00e9. The danger is respiratory failure, not a one-sided stroke.",
+      "rationale": "Ascending weakness after a recent illness, with a weaker cough, is most likely Guillain-Barré syndrome, which can reach the muscles of breathing. A stroke on one side of the brain is usually sudden and one-sided. Symmetric weakness that climbed from the feet after an illness is not that pattern, even though a weak cough can follow a brainstem event. Deconditioning after a stomach illness, with a therapy evaluation later this week, matches days in bed once the diagnosis is stable. Weakness that climbs with a weaker cough is not booked for later in the week. Spinal cord compression can weaken both legs and is imaged urgently when sensation, bowel, or bladder findings support it. An urgent spine image as the only next step, before any respiratory check, misses a cough that is already weaker. Takeaway: Upward weakness after an illness, with a weaker cough, is Guillain-Barré until proven otherwise; do not call it a one-sided stroke, ordinary deconditioning, or a scan that comes before the breathing check.",
       "type": "multiple-choice",
       "options": [
         {
           "id": "a",
-          "text": "Guillain-Barr\u00e9 syndrome, which can reach the muscles of breathing.",
+          "text": "Guillain-Barré syndrome, which can reach the muscles of breathing.",
           "rationale": "The ascent after an illness is the picture. Airway failure is the risk."
         },
         {
           "id": "b",
-          "text": "A stroke in one brain side.",
-          "rationale": "A stroke is usually one-sided and sudden, not a symmetric climb up both legs."
+          "text": "A stroke on one side of the brain, because the legs are weak and the cough is poor.",
+          "rationale": "A stroke is usually sudden and one-sided, and a weak cough can follow a brainstem event. Symmetric weakness that climbed from the feet after an illness is not that pattern. A stroke workup would be reasonable if the deficit were one-sided and sudden."
         },
         {
           "id": "c",
-          "text": "Ordinary fatigue from poor sleep.",
-          "rationale": "Fatigue does not climb from the feet with a weaker cough."
+          "text": "Deconditioning after a stomach illness, so a therapy evaluation later this week is enough.",
+          "rationale": "Deconditioning is real after days in bed, and therapy is appropriate once the diagnosis is stable. Weakness that climbs from the feet with a weaker cough is not ordinary fatigue, and it is not booked for later in the week."
         },
         {
           "id": "d",
-          "text": "A need for immediate amputation.",
-          "rationale": "Nothing in the story suggests amputation."
+          "text": "Spinal cord compression, so an urgent spine image is the only next step before any respiratory check.",
+          "rationale": "Cord compression can weaken both legs and is imaged urgently when sensation, bowel, or bladder findings support it. Imaging does not come before a respiratory check when the cough is already weaker. The recent illness and the upward climb point to Guillain-Barré."
         }
       ],
       "correct": "a",
@@ -129,28 +129,28 @@
         "priority"
       ],
       "stem": "Which action should the nurse take first?",
-      "rationale": "Priority is breathing. A weak cough is reported now.",
+      "rationale": "The first action is the airway and calling for help before the oxygen number looks terrible, because the cough is getting weaker. A walk in the hall to document remaining leg strength can exhaust the breathing muscles. A brief strength exam at the bedside is reasonable. Therapy comes after the airway is stable. A full meal now, because he may not eat well later, raises aspiration risk when the cough is weak. Calories are reasonable when the cough is strong and he is sitting up. A detailed family and travel history before anyone listens to the cough or counts the rate helps the diagnosis and can be gathered in parallel. It does not come before a respiratory check. Takeaway: A weaker cough is assessed and help is called before a walk, a large meal, or a long history.",
       "type": "multiple-choice",
       "options": [
         {
           "id": "a",
           "text": "The airway and calling for help before the oxygen number looks terrible.",
-          "rationale": "The weak cough is the priority."
+          "rationale": "The weak cough is the priority. Help is called before the oxygen number looks terrible, because the breathing muscles may be failing."
         },
         {
           "id": "b",
-          "text": "A walk to prove the legs still work.",
-          "rationale": "Walking a rapidly weakening client is unsafe."
+          "text": "A walk in the hall to document how much strength is left in the legs.",
+          "rationale": "A brief strength exam at the bedside is reasonable. Walking a client whose weakness is climbing, with a weaker cough, can exhaust the breathing muscles. Therapy comes after the airway is stable."
         },
         {
           "id": "c",
-          "text": "Lunch.",
-          "rationale": "Lunch waits That choice does not fit this client."
+          "text": "A full meal now, because he may not eat well if the weakness continues.",
+          "rationale": "Calories matter, and a meal is reasonable when the cough is strong and he is sitting up. A weaker cough raises aspiration risk. He is not given a large meal before the breathing plan is set."
         },
         {
           "id": "d",
-          "text": "A detailed family history before any respiratory check.",
-          "rationale": "History can wait behind the cough."
+          "text": "A detailed family and travel history before anyone listens to the cough or counts the rate.",
+          "rationale": "History helps the diagnosis and can be gathered in parallel. It does not come before a respiratory check when the cough is getting weaker. The history would lead if breathing were clearly adequate."
         }
       ],
       "correct": "a",
@@ -166,33 +166,33 @@
         "gbs"
       ],
       "stem": "The nurse is reviewing the client record. Which actions could help while the provider confirms the plan? Select all that apply. Do not invent a dose.",
-      "rationale": "Airway support, a call, and no large meal. No paralytic and no dismissal.",
+      "rationale": "While the provider confirms the plan, the nurse supports the airway and has suction ready, notifies the provider of the weaker cough, and keeps him from eating a large meal. A dose of lorazepam so the leg symptoms settle is reasonable for a seizure or for severe anxiety when breathing is adequate and a prescriber has ordered it. These legs are weak, not seizing, and a sedative can further reduce respiratory effort. Reassurance that the weakness is from fear and will pass once he calms down dismisses ascending weakness and a weaker cough. Calm support is reasonable alongside a real workup, not instead of it. Takeaway: Keep suction ready, report the weaker cough, and hold a large meal; do not sedate the legs or call the weakness fear.",
       "type": "sata",
       "options": [
         {
           "id": "a",
           "text": "Support the airway and have suction ready.",
-          "rationale": "Airway tools are ready."
+          "rationale": "Suction and airway support are ready because the cough is getting weaker and secretions may not be cleared."
         },
         {
           "id": "b",
           "text": "Notify the provider of the weaker cough.",
-          "rationale": "The change is reported."
+          "rationale": "The weaker cough is reported to the provider now. The change is not left for the next routine round."
         },
         {
           "id": "c",
-          "text": "Start a random paralytic so the legs stop shaking.",
-          "rationale": "A paralytic would remove the remaining breathing. The legs are weak, not shaking from a seizure."
+          "text": "Give a dose of lorazepam so the leg symptoms settle while the provider is coming.",
+          "rationale": "Lorazepam is reasonable for a seizure or for severe anxiety when breathing is adequate and a prescriber has ordered it. These legs are weak, not seizing. A sedative can further reduce respiratory effort."
         },
         {
           "id": "d",
           "text": "Keep him from eating a large meal while the cough is weak.",
-          "rationale": "Aspiration risk is real."
+          "rationale": "A large meal is avoided while the cough is weak because aspiration is a real risk. Small, supervised intake can be reconsidered when the cough is stronger."
         },
         {
           "id": "e",
-          "text": "Tell him the weakness is imaginary.",
-          "rationale": "The weakness is real."
+          "text": "Reassure him that the weakness is from fear and will pass once he calms down.",
+          "rationale": "Reassurance is reasonable alongside a real workup. Telling him the weakness is only fear dismisses ascending weakness and a weaker cough. Calm support continues while help is called."
         }
       ],
       "correct": [
@@ -211,29 +211,29 @@
       "tags": [
         "airway"
       ],
-      "stem": "Andre can no longer cough up secretions and his voice is quieter. What should the nurse do?",
-      "rationale": "Escalate now. Do not send him alone and do not wait for the end of the shift.",
+      "stem": "Andre can no longer cough up secretions and his voice is quieter. What should the nurse do first?",
+      "rationale": "When he can no longer cough up secretions and his voice is quieter, the nurse stays, calls the rapid response or the provider now, and prepares for airway support. Coaching coughing and deep breathing, then reassessing the voice in 30 minutes before calling, is reasonable when he can still clear secretions and his voice is strong. Thirty minutes is too long when the cough no longer clears. Sending him for a chest film before calling the provider may be ordered later, with a nurse going along. The film does not come before the call when he cannot clear secretions. Oxygen at 2 liters with a note for the provider to read on rounds is reasonable support while help is coming, and a note for later rounds delays the response. The provider or rapid response is told now. Takeaway: A lost cough and a quieter voice are an immediate call and airway preparation, not coaching, a trip to imaging, or a note for rounds.",
       "type": "multiple-choice",
       "options": [
         {
           "id": "a",
           "text": "Stay, call the rapid response or provider now, and prepare for airway support.",
-          "rationale": "A lost cough is the moment to escalate."
+          "rationale": "A cough that no longer clears secretions is the moment to stay, call the rapid response or the provider, and prepare for airway support."
         },
         {
           "id": "b",
-          "text": "Offer a cough drop and recheck in four hours.",
-          "rationale": "Four hours is too long."
+          "text": "Coach coughing and deep breathing, then reassess the voice in 30 minutes before calling.",
+          "rationale": "Cough coaching is reasonable when he can still clear secretions and the voice is strong. A cough that no longer clears, with a quieter voice, is escalated now. Thirty minutes is too long to wait."
         },
         {
           "id": "c",
-          "text": "Send him to radiology alone.",
-          "rationale": "He should not travel alone while the airway is failing."
+          "text": "Send him with a nurse for a chest film before calling the provider, so the film can explain the weak cough.",
+          "rationale": "A film may be ordered and a nurse should go with him if he travels. It does not come before the call when he cannot clear secretions. The provider and the airway plan are notified first."
         },
         {
           "id": "d",
-          "text": "Document the voice change at the end of the shift only.",
-          "rationale": "The change is reported now."
+          "text": "Apply oxygen at 2 liters and leave a note for the provider to read on rounds.",
+          "rationale": "Oxygen is reasonable support while help is coming. A note for later rounds delays the response to a lost cough. The provider or rapid response is told now, and the oxygen stays on."
         }
       ],
       "correct": "a",
@@ -249,28 +249,28 @@
         "airway"
       ],
       "stem": "The nurse is caring for this client. After the team arrives he is on oxygen and can clear a small cough with help. What is the best evaluation?",
-      "rationale": "He is a little safer but still needs close watching. Stay with him and recheck his cough, voice, and breathing often.",
+      "rationale": "Oxygen and one small cough with help mean he is safer for this moment and still needs close watching. One better cough does not end the admission. Going home this afternoon if the family is ready to drive would be reasonable for a client whose breathing, cough, and strength are stable and whom the provider has discharged. One assisted cough is not that point. Waiting until the next shift for airway checks because he coughed with help spaces checks only after a long stable period with a strong cough. Surveillance continues. Deciding the weakness was overstated because he produced one cough with help erases ascending weakness on a single assisted cough. A stronger cough over time would support improvement. Takeaway: One assisted cough on oxygen is partial improvement; do not send him home, skip airway checks, or drop the diagnosis.",
       "type": "multiple-choice",
       "options": [
         {
           "id": "a",
           "text": "He is safer for this moment and still needs close watching. One better cough does not end the admission.",
-          "rationale": "Improvement is partial. Surveillance continues."
+          "rationale": "He is a little safer with oxygen and one assisted cough, and the watch continues. Partial improvement is not discharge."
         },
         {
           "id": "b",
-          "text": "He can be discharged now.",
-          "rationale": "A single assisted cough is not discharge."
+          "text": "He can go home this afternoon if the family is ready to drive.",
+          "rationale": "Discharge with a ride is reasonable when breathing, cough, and strength are stable and the provider has discharged him. One assisted cough is not that point."
         },
         {
           "id": "c",
-          "text": "Airway checks can stop.",
-          "rationale": "Checks continue."
+          "text": "Airway checks can wait until the next shift because he coughed with help.",
+          "rationale": "Spacing checks is reasonable after a long stable period with a strong cough. One assisted cough does not end surveillance. The cough, voice, and breathing are rechecked often."
         },
         {
           "id": "d",
-          "text": "The diagnosis was wrong because he coughed once.",
-          "rationale": "One cough does not erase the pattern."
+          "text": "The weakness was overstated, because he produced one cough with help.",
+          "rationale": "A stronger cough over time would support improvement. One cough with help does not erase ascending weakness. The diagnosis is not dropped because of a single assisted cough."
         }
       ],
       "correct": "a",

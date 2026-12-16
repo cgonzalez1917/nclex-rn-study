@@ -76,22 +76,22 @@
         {
           "id": "b",
           "text": "Blood pressure 86/48 and pulse 122.",
-          "rationale": "Low pressure and a fast pulse mean poor perfusion."
+          "rationale": "A blood pressure of 86/48 and a pulse of 122 mean poor perfusion. Those vital signs are a cue that he is getting worse, not a baseline for age."
         },
         {
           "id": "c",
           "text": "Lactate 4.2 mmol/L and urine output falling.",
-          "rationale": "A high lactate and low urine output show tissue perfusion is poor."
+          "rationale": "A lactate of 4.2 mmol/L and falling urine output show tissue perfusion is poor. Both are followed as signs of shock, not as a lab to file."
         },
         {
           "id": "d",
           "text": "Oxygen saturation 91 percent on 2 liters with a respiratory rate of 28.",
-          "rationale": "He is hypoxic and working hard to breathe."
+          "rationale": "A saturation of 91 percent on 2 liters with a respiratory rate of 28 means he is hypoxic and working hard to breathe."
         },
         {
           "id": "e",
-          "text": "An allergy to strawberries.",
-          "rationale": "The allergy matters for the diet, but it is not a sign that the infection is worsening this morning."
+          "text": "A penicillin allergy listed from a prior visit.",
+          "rationale": "The allergy is checked before an antibiotic is chosen, and it would be the key finding in a question about which drug is safe. It is not a new sign that perfusion or breathing is worse this morning."
         }
       ],
       "correct": [
@@ -100,7 +100,7 @@
         "c",
         "d"
       ],
-      "rationale": "Confusion, shock-range vital signs, high lactate, low urine, and hypoxia are the cues. The strawberry allergy is background, not a new deterioration."
+      "rationale": "New confusion, a blood pressure of 86/48 with a pulse of 122, a lactate of 4.2 mmol/L with falling urine output, and a saturation of 91 percent on 2 liters with a respiratory rate of 28 are cues that Harold is getting worse. A penicillin allergy listed from a prior visit is checked before an antibiotic is chosen, and it would be the key finding in a question about which drug is safe. It is not a new sign that perfusion or breathing is worse this morning. Takeaway: New confusion, shock-range vital signs, a high lactate with falling urine, and hypoxia with a fast rate are worsening; the old allergy is a drug-safety fact, not today's deterioration."
     },
     {
       "id": "case-sep-2",
@@ -128,12 +128,12 @@
         },
         {
           "id": "d",
-          "text": "The lactate is high because he ate breakfast.",
-          "rationale": "A lactate of 4.2 mmol/L is not explained by a meal. It signals poor perfusion."
+          "text": "The lactate is high because the specimen sat too long, so the vital signs can be rechecked before any fluids.",
+          "rationale": "A spoiled specimen can raise lactate, and a repeat is reasonable when the client looks well and the draw was delayed. He is hypotensive, confused, and hypoxic. Fluids and help are not held for a debate about the tube. A repeat can be drawn while treatment starts."
         }
       ],
       "correct": "a",
-      "rationale": "The source is pneumonia, and the new shock picture is sepsis. Warm flushed skin early in sepsis differs from the cool, wet skin of cardiogenic shock."
+      "rationale": "Pneumonia progressing to septic shock, with poor perfusion, links the infection, the fever, the low pressure, the warm flushed skin, the confusion, and the high lactate. Calling this only cardiogenic shock because any fast pulse means pump failure misses the warm flushed skin and the lack of a heart-failure history. Cardiogenic shock is usually cool and clammy with pulmonary edema. Saying confusion in anyone over 75 is expected and needs no action dismisses a new change in thinking. Age does not make new confusion harmless. Blaming the lactate on a specimen that sat too long, and rechecking vital signs before any fluids, can explain a high lactate when the client looks well and the draw was delayed. He is hypotensive, confused, and hypoxic. Fluids and help are not held for a debate about the tube. A repeat can be drawn while treatment starts. Takeaway: Infection, warm flushed skin, low pressure, confusion, and a high lactate are septic shock; do not call every fast pulse pump failure, dismiss confusion as age, or delay fluids for a spoiled-specimen theory."
     },
     {
       "id": "case-sep-3",
@@ -156,17 +156,17 @@
             {
               "id": "ox",
               "text": "low oxygen and low blood pressure",
-              "rationale": "Breathing and circulation are failing and come before routine care."
+              "rationale": "Low oxygen and low blood pressure are failing breathing and circulation. They come before routine care, a meal, or a lab trend."
             },
             {
               "id": "bath",
-              "text": "a delayed bath",
-              "rationale": "Hygiene can wait."
+              "text": "new confusion, which can be reassessed after he has eaten",
+              "rationale": "New confusion can be hospital delirium, and a calm reassessment is reasonable when the vital signs are stable. Here the pressure is low and the oxygen is low. Eating is not the test. Breathing and circulation come first."
             },
             {
               "id": "menu",
-              "text": "which dessert is listed on today's tray",
-              "rationale": "A dessert listing is not a sign that shock is improving."
+              "text": "a white-cell count that should be trended before any treatment starts",
+              "rationale": "The white-cell count supports infection and is followed. Trending it before treatment delays fluids and antibiotics in shock. The count is resulted while care is already moving."
             }
           ]
         },
@@ -182,17 +182,17 @@
             {
               "id": "help",
               "text": "raise the head of the bed, increase oxygen, and call for help to start fluids and antibiotics",
-              "rationale": "Support breathing and perfusion and get the sepsis bundle moving."
+              "rationale": "The head of the bed is raised, oxygen is increased, and help is called to start fluids and antibiotics. That moves the sepsis plan while breathing is supported."
             },
             {
               "id": "walk",
-              "text": "walk him to radiology before oxygen is changed",
-              "rationale": "He is too unstable to walk, and oxygen comes first."
+              "text": "obtain a chest x-ray on the unit before the oxygen or the fluids are changed",
+              "rationale": "A film helps confirm pneumonia and can be done portably. It does not come before oxygen in a client saturating 91 percent at a rate of 28. Oxygen and a call for help happen first. The film follows."
             },
             {
               "id": "wait",
-              "text": "wait two hours to see if the confusion clears",
-              "rationale": "Septic shock is not watched for hours without treatment."
+              "text": "give a diuretic for the crackles and recheck the blood pressure in one hour",
+              "rationale": "A diuretic is reasonable for fluid overload from heart failure, with crackles and a high pressure. These crackles are the pneumonia, and the pressure is already low. A diuretic can worsen perfusion. Fluids and antibiotics are the direction, not an hour of waiting."
             }
           ]
         },
@@ -205,7 +205,7 @@
         "b1": "ox",
         "b2": "help"
       },
-      "rationale": "Prioritize hypoxia and shock. Raise the head of the bed, increase oxygen toward a safe saturation, and get help for fluids and antibiotics. Do not delay for a bath or a walk."
+      "rationale": "The first threats are low oxygen and low blood pressure, so the nurse raises the head of the bed, increases oxygen, and calls for help to start fluids and antibiotics. New confusion that can be reassessed after he has eaten can be hospital delirium when the vital signs are stable. Here the pressure is low and the oxygen is low. Eating is not the test. A white-cell count that should be trended before any treatment starts supports infection and is followed. Trending it before treatment delays fluids and antibiotics in shock. A chest x-ray on the unit before the oxygen or the fluids are changed helps confirm pneumonia and can be done portably. It does not come before oxygen when he is saturating 91 percent at a rate of 28. A diuretic for the crackles with a blood-pressure recheck in one hour is reasonable for fluid overload from heart failure with a high pressure. These crackles are the pneumonia, and the pressure is already low. A diuretic can worsen perfusion. Takeaway: Handle low oxygen and low blood pressure first with position, oxygen, and a call for fluids and antibiotics; do not wait for a meal, a white-cell trend, a film, or a diuretic."
     },
     {
       "id": "case-sep-4",
@@ -224,7 +224,7 @@
         {
           "id": "b",
           "text": "Give a broad-spectrum antibiotic as soon as it is ordered.",
-          "rationale": "Antibiotics for sepsis are urgent."
+          "rationale": "A broad-spectrum antibiotic is given as soon as it is ordered. Sepsis antibiotics are urgent and are not saved for the next routine medication time."
         },
         {
           "id": "c",
@@ -239,7 +239,7 @@
         {
           "id": "e",
           "text": "Keep him nothing by mouth until he is more alert.",
-          "rationale": "A confused client in respiratory distress should not be fed."
+          "rationale": "He stays nothing by mouth until he is more alert. A confused client in respiratory distress should not be fed."
         }
       ],
       "correct": [
@@ -248,7 +248,7 @@
         "c",
         "e"
       ],
-      "rationale": "The immediate plan is oxygen, fluids, cultures if they do not delay care, and prompt antibiotics. Do not lead with a diuretic. Do not feed him while he is confused and working to breathe."
+      "rationale": "The immediate plan draws blood cultures if that will not delay the antibiotic, gives a broad-spectrum antibiotic as soon as it is ordered, gives an isotonic fluid bolus as ordered with rechecks of pressure and urine, and keeps him nothing by mouth until he is more alert. Starting a diuretic first to clear the crackles treats pneumonia crackles as fluid overload. A diuretic in shock can worsen perfusion. Feeding him while he is confused and working to breathe is held. Nothing by mouth continues until he is more alert. A meal would be reasonable after he is protecting his airway and breathing more easily. Takeaway: Cultures that do not delay care, prompt antibiotics, ordered fluids, and nothing by mouth belong in the immediate plan; a diuretic first does not."
     },
     {
       "id": "case-sep-5",
@@ -286,7 +286,7 @@
         "c",
         "d"
       ],
-      "rationale": "Support breathing and get help, secure access for fluids, obtain cultures if that is immediate, and give the antibiotic. None of these steps waits on a bath or a meal."
+      "rationale": "In the first minute the nurse sits him up and increases oxygen while calling for help. A large intravenous line is made available for fluids once help is coming and oxygen is on. Cultures are collected if they are ready and will not delay the antibiotic. The ordered antibiotic is started next. A bath or a meal does not enter this sequence, and the antibiotic is not postponed for a nonurgent task. Takeaway: Support breathing and call for help, secure access for fluids, collect cultures only if they will not delay the antibiotic, then start the antibiotic."
     },
     {
       "id": "case-sep-6",
@@ -358,7 +358,7 @@
         {
           "id": "bp",
           "text": "Blood pressure 104/66 and pulse 98.",
-          "rationale": "Pressure has come up from 86/48 and the pulse has slowed. Perfusion is better."
+          "rationale": "Blood pressure of 104/66 and a pulse of 98 have come up from 86/48 and a pulse of 122. Perfusion is better."
         },
         {
           "id": "lac",
@@ -368,7 +368,7 @@
         {
           "id": "mind",
           "text": "He knows he is in the hospital.",
-          "rationale": "Clearer thinking is improvement from being unable to name the month."
+          "rationale": "Knowing he is in the hospital is clearer thinking than being unable to name the month. That change is improvement."
         },
         {
           "id": "goal",
@@ -382,7 +382,7 @@
         "mind": "better",
         "goal": "worse"
       },
-      "rationale": "Better pressure, a slower pulse, a falling lactate, more urine, and clearer thinking show the first treatments are helping. Antibiotics are not stopped the same day just because he looks better."
+      "rationale": "A blood pressure of 104/66 with a pulse of 98, a lactate down from 4.2 to 2.4 mmol/L, and knowing he is in the hospital show improvement. A plan to stop antibiotics tonight because he looks better is not improvement. One better set of vital signs does not end the antibiotic course. Stopping early risks relapse. Takeaway: A higher pressure, a slower pulse, a falling lactate, and clearer thinking are improvement; stopping antibiotics tonight because he looks better is not."
     }
   ]
 }

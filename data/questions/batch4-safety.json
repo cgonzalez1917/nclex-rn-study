@@ -11,7 +11,7 @@
       "safety"
     ],
     "stem": "The nurse is caring for a client who cannot see or hear. Which actions keep this client safer in a new room? Select all that apply.",
-    "rationale": "A client who cannot see or hear needs a stable room, a guided introduction to the call light and the bathroom, and a way to know when someone has arrived. Shouting from the hall and moving the furniture undo that plan.",
+    "rationale": "A client who cannot see or hear is safer when the nurse guides the client's hand along the bed rail, the call light, and the path to the bathroom, keeps the chair, water, and call light in those same places, and approaches from the front, touching the hand to announce presence before using the client's own communication method. Relying on the roommate and leaving no personal signal device fails when the roommate is asleep or out. Letting the roommate move the chair during the day removes the map even if it returns at night. Takeaway: Give a stable map of the room, a way to signal, and a front approach with the client's own communication method.",
     "sources": [
       {
         "label": "OpenStax Fundamentals of Nursing",
@@ -26,27 +26,27 @@
       {
         "id": "a",
         "text": "Guide the client's hand along the bed rail, the call light, and the path to the bathroom before leaving.",
-        "rationale": "A guided tour gives a map the client can use without sight or hearing."
+        "rationale": "A guided hand tour of the bed rail, the call light, and the path to the bathroom gives a map the client can use without sight or hearing."
       },
       {
         "id": "b",
         "text": "Keep the chair, water, and call light in the same places after they are shown.",
-        "rationale": "A stable layout prevents a search that can end in a fall."
+        "rationale": "The chair, water, and call light stay where they were shown. A stable layout prevents a search that can end in a fall."
       },
       {
         "id": "c",
-        "text": "Leave the client with no signal device because speaking from the hallway is enough.",
-        "rationale": "A client who cannot hear a shout has no way to call. A signal that can be felt or seen up close is part of the plan."
+        "text": "Rely on the roommate to call for help, and do not leave a personal signal device.",
+        "rationale": "A roommate can be an extra set of eyes when present. The client still needs a signal that can be found by touch when the roommate is asleep or out. Shouting from the hall is not that signal."
       },
       {
         "id": "d",
-        "text": "Tell the roommate to rearrange the furniture whenever it looks nicer.",
-        "rationale": "A surprise layout removes the map the client just learned."
+        "text": "Let the roommate move the chair during the day if it is returned to the same spot before night.",
+        "rationale": "A layout that changes, even for part of the day, removes the map the client just learned. Furniture stays where it was shown. A new arrangement needs a new guided tour."
       },
       {
         "id": "e",
         "text": "Approach from the front, touch the client's hand to announce you are there, and then use the communication method the client already uses.",
-        "rationale": "A sudden touch from behind startles. The client's own method, such as palm spelling or a written card held close, is used after you are announced."
+        "rationale": "The nurse approaches from the front, touches the client's hand to announce presence, and then uses the method the client already uses. A sudden touch from behind startles."
       }
     ],
     "correct": [
@@ -66,7 +66,7 @@
       "identification"
     ],
     "stem": "A nonverbal child is due for a medicine and has no identification band. A parent in the room says the child's name. What should the nurse do before giving the dose?",
-    "rationale": "A missing band is replaced before a medicine is given. Two identifiers are checked against the order. A parent's spoken name can support that process. It is not enough by itself, and the facility decides which pair of identifiers it uses.",
+    "rationale": "A nonverbal child with no identification band does not receive the medicine until the band is replaced using two identifiers and the new band matches the order. A parent's spoken name is not the only check. Spelling the name and date of birth can support identification and does not replace the band. Writing the name on tape, giving the dose, and requesting an official band later uses tape instead of the facility band. Takeaway: Replace the missing band with two identifiers, and give the medicine only after the new band matches the order.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -77,22 +77,22 @@
       {
         "id": "a",
         "text": "Give the dose now. A parent's spoken name is the only check required.",
-        "rationale": "One spoken name is not two identifiers, and a missing band is not ignored."
+        "rationale": "One spoken name is not two identifiers, and a missing band is not ignored. The dose is not given on a parent's voice alone."
       },
       {
         "id": "b",
         "text": "Replace the identification band using two identifiers, then give the medicine only after the new band matches the order.",
-        "rationale": "The missing band is replaced before the dose. Two identifiers are used. A parent's statement can help, but it does not replace the band."
+        "rationale": "The missing band is replaced using two identifiers before the dose. A parent's statement can help, and it does not replace the band. The medicine is given only after the new band matches the order."
       },
       {
         "id": "c",
-        "text": "Ask a different visitor to guess the name, then give the medicine.",
-        "rationale": "A guess is not identification."
+        "text": "Have the parent spell the name and date of birth, then give the dose before a new band is applied.",
+        "rationale": "The parent's spelling can support identification. It does not replace the band. The dose waits until the new band is on and matches the order."
       },
       {
         "id": "d",
-        "text": "Write the name on a piece of tape and skip the official band because the child is quiet.",
-        "rationale": "Tape is not the facility identification band. The dose waits until the real band is on and checked."
+        "text": "Write the name the parent gives on a piece of tape, give the dose, and request an official band from registration.",
+        "rationale": "Tape is not the facility identification band. Registration can make the band, and the dose waits until that band is on and checked against the order. A quiet child is not a reason to skip it."
       }
     ],
     "correct": "b"
@@ -109,7 +109,7 @@
       "pep"
     ],
     "stem": "A nurse has a needlestick from a client whose HIV status is not yet known. Place the first actions in order.",
-    "rationale": "Wash the site, report at once, and start a three-drug post-exposure course as soon as possible without waiting for the source test. The usual length is 28 days. A single-drug plan from older teaching is not the current course. Named tablet combinations change, so the item does not lock one brand.",
+    "rationale": "After a needlestick from a client whose HIV status is unknown, the site is washed with soap and water first. The exposure is reported to occupational health at once. A three-drug antiretroviral course is started as soon as possible, without waiting for the source client's test. The course is planned for 28 days unless occupational health stops it because the source client is HIV negative. Squeezing the site to make it bleed is not the first step. A single-drug plan from older teaching is not this course. Waiting for the source result, or starting later than the window occupational health uses, delays the medicine. Named tablet brands are not locked to one product. Takeaway: Wash, report at once, and start the three-drug course promptly for 28 days unless the source is shown not to have HIV.",
     "sources": [
       {
         "label": "CDC clinical guidance for HIV post-exposure prophylaxis",
@@ -120,22 +120,22 @@
       {
         "id": "a",
         "text": "Wash the stick site with soap and water.",
-        "rationale": "The wound is washed first. Squeezing to 'bleed it out' is not the step."
+        "rationale": "The stick site is washed with soap and water first. Squeezing to make it bleed is not the step. Washing comes before the report."
       },
       {
         "id": "b",
         "text": "Report the exposure to occupational health at once.",
-        "rationale": "The exposure is reported immediately so evaluation and medicine can start."
+        "rationale": "The exposure is reported to occupational health immediately so evaluation and medicine can start. The report follows the wash and comes before the course is delayed."
       },
       {
         "id": "c",
         "text": "Start a three-drug antiretroviral course as soon as possible. Do not wait for the source client's test.",
-        "rationale": "PEP is a combination, not a single older drug. It is started promptly. Waiting for the source result delays it. It is not started later than 72 hours for a routine exposure."
+        "rationale": "A three-drug course is started as soon as possible. Waiting for the source client's test delays it. It is not a single older drug, and it is not started by waiting past the time window for a routine exposure."
       },
       {
         "id": "d",
         "text": "Plan to take the course for 28 days unless occupational health stops it because the source client is HIV negative.",
-        "rationale": "The usual course is 28 days. It can be stopped if the source is shown not to have HIV."
+        "rationale": "The usual course is 28 days. It can be stopped if the source is shown not to have HIV. Planning that length follows the start of the course."
       }
     ],
     "correct": [
@@ -156,7 +156,7 @@
       "poison"
     ],
     "stem": "A parent calls and says a toddler just swallowed a household cleaner and is awake and crying. What should the nurse say to do first?",
-    "rationale": "For a child who swallowed a cleaner and is awake, call Poison Help at 1-800-222-1222. Do not induce vomiting and do not invent a home antidote. If the child collapses or stops breathing, emergency services are called.",
+    "rationale": "A toddler who swallowed a household cleaner and is awake and crying is helped first by calling Poison Help at 1-800-222-1222. The child is not made to vomit. A small amount of milk is sometimes what Poison Help recommends for a specific product, and it is not a home rule before the call. Mixing water into the cup to weaken stomach contents can spread a burn if it is done before the product is identified. Watching for an hour and calling only if the child will not drink or mouth burns appear postpones the call. If the child collapses or stops breathing, emergency services are called. Takeaway: Call Poison Help before giving anything, and do not induce vomiting.",
     "sources": [
       {
         "label": "MedlinePlus: poisoning first aid",
@@ -171,22 +171,22 @@
       {
         "id": "a",
         "text": "Call Poison Help at 1-800-222-1222 and do not make the child vomit.",
-        "rationale": "Poison Help gives directions for that product. Vomiting can burn the throat again on the way up."
+        "rationale": "Poison Help at 1-800-222-1222 gives directions for that product. Vomiting can burn the throat again on the way up and is not induced."
       },
       {
         "id": "b",
-        "text": "Give syrup of ipecac so the cleaner comes back up.",
-        "rationale": "Ipecac is not used. Vomiting is not induced unless Poison Help or a clinician specifically says to."
+        "text": "Give a small amount of milk to dilute the cleaner, then watch the child at home.",
+        "rationale": "Milk or water is sometimes what Poison Help recommends for a specific product. It is not a home rule for every cleaner, and the call comes before any dilution."
       },
       {
         "id": "c",
-        "text": "Mix the cleaner with vinegar to neutralize it at home.",
-        "rationale": "Home neutralization is not done unless Poison Help says so."
+        "text": "Mix water into what is left in the cup so the stomach contents are weaker, without calling first.",
+        "rationale": "Dilution is sometimes advised by Poison Help after the product is identified. Mixing water in first, for an unknown cleaner, can spread a burn. The call is the first step."
       },
       {
         "id": "d",
-        "text": "Wait to see if the child develops burns before calling anyone.",
-        "rationale": "Do not wait for symptoms after a known ingestion."
+        "text": "Watch for an hour, and call Poison Help only if the child will not drink or mouth burns appear.",
+        "rationale": "The call comes right after a known ingestion while the child is awake. Waiting an hour for burns or refusal to drink postpones it. Emergency services are used if the child collapses or stops breathing."
       }
     ],
     "correct": "a"
@@ -203,7 +203,7 @@
       "droplet"
     ],
     "stem": "The nurse is caring for this client. A young adult arrives with a sudden fever, a stiff neck, and a new petechial rash. Place the nursing actions in order.",
-    "rationale": "Fever, neck stiffness, and a petechial rash are treated as possible meningococcal disease. Droplet precautions start at once, antibiotics are not delayed, and cultures are drawn only if they do not slow the first dose. Droplet precautions continue until 24 hours of effective therapy.",
+    "rationale": "A young adult with a sudden fever, a stiff neck, and a new petechial rash is treated as possible meningococcal disease. Droplet precautions, including a mask for close care, start first, along with standard precautions. The provider is told immediately and the ordered antibiotics are readied. Cultures are drawn only if they do not hold up the first antibiotic dose. Droplet precautions continue until 24 hours after effective antibiotics have started, not only until the first dose. Takeaway: Start droplet precautions, do not delay antibiotics, and keep droplet precautions until 24 hours of effective therapy.",
     "sources": [
       {
         "label": "CDC isolation precautions: meningococcal disease",
@@ -218,22 +218,22 @@
       {
         "id": "a",
         "text": "Start droplet precautions, including a mask for close care, along with standard precautions.",
-        "rationale": "Suspected meningococcal disease uses droplet precautions until 24 hours of effective antibiotics."
+        "rationale": "Suspected meningococcal disease uses droplet precautions, including a mask for close care, along with standard precautions. This starts before the antibiotic delay."
       },
       {
         "id": "b",
         "text": "Tell the provider immediately and get the ordered antibiotics ready.",
-        "rationale": "Antibiotics are not delayed for a client who may have meningococcal disease."
+        "rationale": "The provider is told immediately and the ordered antibiotics are readied. Antibiotics are not delayed for a client who may have meningococcal disease. This follows the start of precautions."
       },
       {
         "id": "c",
         "text": "Draw the ordered cultures only if that does not hold up the first antibiotic dose.",
-        "rationale": "Cultures help, but they do not postpone treatment in a crashing or high-risk client."
+        "rationale": "Cultures help and are drawn only if they do not hold up the first antibiotic dose. They do not postpone treatment. This step follows getting the drug ready."
       },
       {
         "id": "d",
         "text": "Keep droplet precautions until 24 hours after effective antibiotics have started.",
-        "rationale": "CDC ends droplet precautions 24 hours after effective therapy begins, not at the first dose."
+        "rationale": "Droplet precautions continue until 24 hours after effective antibiotics have started. They do not end at the first dose. This is the last of these steps."
       }
     ],
     "correct": [
@@ -254,7 +254,7 @@
       "endometritis"
     ],
     "stem": "The nurse is caring for this client. A stable client has postpartum endometritis, is receiving antibiotics, and wants to hold her newborn. Which actions are appropriate? Select all that apply.",
-    "rationale": "Postpartum endometritis is a uterine infection treated with antibiotics, often in the hospital when it follows birth. Hands are washed before the newborn is held. A stable client is not automatically kept from her baby. Worsening fever or bleeding is reported.",
+    "rationale": "A stable client with postpartum endometritis who is receiving antibiotics may hold her newborn after washing her hands. The ordered antibiotics and the prescriber's follow-up continue. Worsening fever, heavier bleeding, or feeling much worse is reported. A gown and gloves for every hold, with the newborn kept in the nursery until antibiotics are finished, adds contact precautions that were not ordered and separates a stable parent from the baby for the whole course. Gloves do not replace handwashing. Takeaway: Wash hands, continue the antibiotics, and report worsening. Do not automatically separate a stable parent from the newborn.",
     "sources": [
       {
         "label": "MedlinePlus: endometritis",
@@ -269,27 +269,27 @@
       {
         "id": "a",
         "text": "Wash hands before touching the newborn.",
-        "rationale": "Hand hygiene is part of standard precautions before infant contact."
+        "rationale": "Hand hygiene is part of standard precautions before the newborn is touched. Hands are washed before the hold."
       },
       {
         "id": "b",
         "text": "Continue the ordered antibiotics and the follow-up the prescriber set.",
-        "rationale": "Endometritis is treated with antibiotics. Stopping early invites a deeper infection."
+        "rationale": "Endometritis is treated with the ordered antibiotics and the follow-up the prescriber set. Stopping early invites a deeper infection."
       },
       {
         "id": "c",
-        "text": "Separate the newborn permanently because any uterine infection means the baby cannot be held.",
-        "rationale": "A stable treated client is not automatically barred from her baby. Separation is a clinical decision, not a reflex."
+        "text": "Wear a gown and gloves for every hold, and keep the newborn in the nursery until the antibiotics are finished.",
+        "rationale": "Gown and gloves are added when contact precautions are actually ordered. A stable client being treated for endometritis is not automatically kept from her baby for the whole antibiotic course. Hand hygiene still comes first."
       },
       {
         "id": "d",
-        "text": "Skip handwashing because the baby already lived with the client.",
-        "rationale": "Familiarity does not replace hand hygiene."
+        "text": "Put on gloves and skip handwashing, because the gloves are the barrier before the baby is held.",
+        "rationale": "Gloves do not replace hand hygiene. Hands are washed before the newborn is held. Familiarity from the pregnancy does not change that step."
       },
       {
         "id": "e",
         "text": "Report a higher fever, heavier bleeding, or feeling much worse.",
-        "rationale": "Worsening fever or bleeding can mean the infection is spreading and needs a new look."
+        "rationale": "A higher fever, heavier bleeding, or feeling much worse can mean the infection is spreading and is reported. Those findings need a new look."
       }
     ],
     "correct": [
@@ -309,7 +309,7 @@
       "hydrocephalus"
     ],
     "stem": "The nurse is caring for this client. An infant with hydrocephalus has a large head and a ventriculoperitoneal shunt. Which action is the priority while lifting and watching the infant?",
-    "rationale": "A large head is supported during a lift. Vomiting, sleepiness, a bulging fontanelle, a quickly growing head, or a fever after a shunt is reported. MedlinePlus lists those pressure and shunt-warning signs. It does not publish one numbered lift protocol.",
+    "rationale": "An infant with hydrocephalus, a large head, and a ventriculoperitoneal shunt is lifted with the head and neck supported. Vomiting, new sleepiness, a bulging soft spot, or a fever is reported. Lifting under the arms the way a healthy infant with head control is lifted leaves a heavy head unsupported, and the shunt does not make the neck stable. Charting repeated vomiting as reflux and waiting for the next well-child visit misses a shunt problem. Compressing the valve once a shift is done only when the surgeon taught that exact step. Takeaway: Support the large head on every lift, and report vomiting, sleepiness, a bulging fontanelle, or fever now.",
     "sources": [
       {
         "label": "MedlinePlus: hydrocephalus",
@@ -324,22 +324,22 @@
       {
         "id": "a",
         "text": "Support the head and neck while lifting, and report vomiting, new sleepiness, a bulging soft spot, or a fever.",
-        "rationale": "The head is heavy, so it is supported. Those symptoms can mean rising pressure or a shunt problem."
+        "rationale": "The head is heavy, so the head and neck are supported while lifting. Vomiting, new sleepiness, a bulging soft spot, or a fever can mean rising pressure or a shunt problem and is reported."
       },
       {
         "id": "b",
-        "text": "Lift the infant by the arms so the head dangles and strengthens the neck.",
-        "rationale": "A heavy head is not left unsupported."
+        "text": "Lift under the arms the way a healthy infant is lifted, because the shunt keeps the neck stable.",
+        "rationale": "A healthy infant with head control can be lifted with support that matches that control. A large head is supported every time. The shunt does not make the neck stable."
       },
       {
         "id": "c",
-        "text": "Ignore repeated vomiting because every infant with a shunt spits up all day.",
-        "rationale": "Vomiting with sleepiness or a bulging fontanelle is a shunt warning, not routine spit-up."
+        "text": "Chart repeated vomiting as reflux, and reassess the soft spot at the next well-child visit.",
+        "rationale": "Reflux can cause spit-up in an infant who is otherwise well. Vomiting with sleepiness or a bulging soft spot after a shunt is reported now, along with fever. The next well-child visit is too late."
       },
       {
         "id": "d",
-        "text": "Pump the shunt valve on a home schedule the family invented.",
-        "rationale": "The valve is not pumped unless the surgeon taught that exact step."
+        "text": "Compress the valve once a shift to confirm it refills, even if the surgeon did not teach that step.",
+        "rationale": "A refill check is done only when the surgeon taught that exact step. Routine pumping once a shift is not part of every shunt assessment. The head is supported, and warning signs are reported."
       }
     ],
     "correct": "a"

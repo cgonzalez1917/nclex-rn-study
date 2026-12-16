@@ -49,31 +49,31 @@
       "difficulty": 2,
       "specialty": "med-surg",
       "stem": "The nurse is reviewing the client record. Select the home findings that show his heart failure is worse.",
-      "rationale": "A rapid weight gain, needing a chair to sleep, running out of the diuretic, crackles, and swelling are the cues. A plan to watch a film is not.",
+      "rationale": "A gain of 2.5 kg in three days with sleeping in a chair, running out of furosemide four days ago, and crackles with neck veins and pitting edema show the heart failure is worse. Wanting tea with breakfast, which is his usual habit, is not fluid overload. It would matter in a question about meal preferences, not about worsening failure. Takeaway: Rapid weight gain, orthopnea, a missed diuretic, and backup in the lungs and veins are worsening heart failure; a usual breakfast drink is not.",
       "segments": [
         {
           "id": "s1",
           "text": "He gained 2.5 kg in three days and now sleeps in a chair. ",
           "selectable": true,
-          "rationale": "Sudden weight is fluid. Needing the chair means he cannot lie flat."
+          "rationale": "A gain of 2.5 kg in three days is fluid, and sleeping in a chair means he cannot lie flat. Together those are worsening congestion, not a change in diet."
         },
         {
           "id": "s2",
           "text": "He ran out of furosemide four days ago. ",
           "selectable": true,
-          "rationale": "Stopping the diuretic explains the fluid gain and is fixable."
+          "rationale": "Running out of furosemide four days ago explains the fluid gain and is a fixable cause. The missed diuretic is part of the history that needs follow-up."
         },
         {
           "id": "s3",
           "text": "Crackles, visible neck veins while upright, and pitting edema. ",
           "selectable": true,
-          "rationale": "Lungs and the right side are both backing up."
+          "rationale": "Crackles, neck veins visible while upright, and pitting edema mean both the lungs and the right side are backing up."
         },
         {
           "id": "s4",
-          "text": "He wants to watch a film tonight.",
+          "text": "He wants tea with breakfast, which is his usual habit.",
           "selectable": true,
-          "rationale": "A film is not a sign of fluid overload."
+          "rationale": "A usual breakfast drink is not fluid overload. It would matter only in a question about meal preferences, not about worsening heart failure."
         }
       ],
       "correct": [
@@ -91,7 +91,7 @@
       "difficulty": 3,
       "specialty": "med-surg",
       "stem": "The nurse is reviewing the client record. For each finding, choose the backup it shows.",
-      "rationale": "Crackles and orthopnea are left-sided. Neck veins and leg edema are right-sided. He has both. A film preference is neither.",
+      "rationale": "Crackles and sleeping in a chair are left-sided backup into the lungs. Pitting leg edema is right-sided backup into the body, and neck veins visible while he is upright are right-sided backup as well. A blood pressure of 158/92 with no new headache is hypertension on its own plan. It is not left-sided backup into the lungs and it is not right-sided backup into the veins and legs. Takeaway: Crackles and orthopnea are left-sided backup; leg edema and upright neck veins are right-sided backup; blood pressure alone is neither.",
       "columns": [
         {
           "id": "left",
@@ -110,22 +110,22 @@
         {
           "id": "r1",
           "text": "Crackles and sleeping in a chair",
-          "rationale": "Fluid in the lungs and the need to sit up are left-sided backup."
+          "rationale": "Crackles and the need to sleep in a chair are fluid in the lungs, which is left-sided backup. Leg swelling and neck veins are the right-sided findings."
         },
         {
           "id": "r2",
           "text": "Pitting leg edema",
-          "rationale": "Leg edema is right-sided backup into the body."
+          "rationale": "Pitting leg edema is right-sided backup of fluid into the body. It is not the lung finding of left-sided backup, and it is still heart-failure fluid."
         },
         {
           "id": "r3",
           "text": "Neck veins visible while he is upright",
-          "rationale": "Jugular distension sitting up is right-sided backup."
+          "rationale": "Neck veins visible while he is upright are jugular distension from right-sided backup. They are not explained by left-sided lung fluid alone."
         },
         {
           "id": "r4",
-          "text": "Wanting to watch a film",
-          "rationale": "A movie is not a circulation finding."
+          "text": "Blood pressure 158/92, with no new headache",
+          "rationale": "A blood pressure of 158/92 with no new headache is treated as hypertension. It is not left-sided backup into the lungs or right-sided backup into the veins and legs."
         }
       ],
       "correct": {
@@ -144,7 +144,7 @@
       "difficulty": 3,
       "specialty": "med-surg",
       "stem": "The nurse is caring for this client. Robert is short of breath with crackles and new swelling. What is the priority problem on arrival?",
-      "rationale": "He is short of breath with crackles and a low saturation, so oxygenation and fluid in the lungs lead. The film and a long teaching session wait until he can breathe in longer sentences.",
+      "rationale": "The priority on arrival is fluid overload with impaired gas exchange: he is short of breath with crackles and new swelling. Hunger because he has not eaten since leaving home is met once he can breathe in longer sentences and the diet order is known. Food does not treat crackles. A dialysis evaluation tonight would fit edema with very high potassium, severe acidosis, or fluid that will not move after the kidneys have failed. Missed diuretic and heart failure explain this swelling. Dehydration because he looks tired and his heart rate is fast would fit a dry client who is losing weight. Weight gain, edema, and crackles are too much fluid. Takeaway: Wet lungs, low saturation, and new swelling are fluid overload; do not lead with a meal, dialysis, or a dehydration label.",
       "options": [
         {
           "id": "a",
@@ -153,18 +153,18 @@
         },
         {
           "id": "b",
-          "text": "A need for a movie and a late dinner.",
-          "rationale": "Comfort and food wait."
+          "text": "Hunger, because he has not eaten since leaving home.",
+          "rationale": "A meal is reasonable once he can breathe in longer sentences and the diet order is known. Food and a late tray do not treat crackles and a low saturation."
         },
         {
           "id": "c",
-          "text": "Permanent kidney failure, because all edema means dialysis tonight.",
-          "rationale": "Edema here is explained by missed diuretic and heart failure. Dialysis is not the first conclusion."
+          "text": "New kidney failure that needs dialysis evaluation tonight.",
+          "rationale": "Dialysis evaluation is reasonable when edema comes with very high potassium, severe acidosis, or fluid that will not move and the kidneys have failed. Missed diuretic and heart failure explain this swelling. Kidney labs are followed. They are not the first conclusion."
         },
         {
           "id": "d",
-          "text": "Dehydration, because he looks tired.",
-          "rationale": "Weight gain and edema are too much fluid, not too little."
+          "text": "Dehydration, because he looks tired and his heart rate is fast.",
+          "rationale": "Tiredness and a fast rate can be dehydration in a client who is dry and losing weight. Weight gain, edema, and crackles are too much fluid, not too little."
         }
       ],
       "correct": "a",
@@ -178,7 +178,7 @@
       "difficulty": 3,
       "specialty": "med-surg",
       "stem": "Which actions should the nurse take? Select all that apply.",
-      "rationale": "Sit him up, give oxygen toward a normal saturation, give the ordered diuretic, and watch potassium and urine. He is not laid flat and he is not given a salt-heavy meal.",
+      "rationale": "The nurse sits him upright and applies oxygen for the saturation of 91 percent, gives the ordered intravenous furosemide and measures urine, and asks about potassium because the diuretic wastes it. Laying the head of the bed flat and offering broth might be offered to a volume-depleted client, and flat positioning plus salt worsen both breathing and fluid overload. Finishing a full pitcher of water so the kidneys keep making urine is reasonable for a dry client whose creatinine is rising from poor intake. In fluid overload it replaces the fluid the diuretic is trying to remove. Takeaway: Sit him up, give oxygen and the ordered diuretic, and watch potassium; do not lay him flat with salt or push a pitcher of water.",
       "options": [
         {
           "id": "a",
@@ -192,18 +192,18 @@
         },
         {
           "id": "c",
-          "text": "Lay him flat and offer broth that is high in sodium.",
-          "rationale": "Flat positioning and salt worsen both breathing and fluid."
+          "text": "Lay the head of the bed flat and offer broth so he gets some sodium and fluid.",
+          "rationale": "A flat rest and a salty drink might be offered to a client who is volume depleted and hypotensive. Flat positioning and salt worsen both breathing and fluid overload."
         },
         {
           "id": "d",
           "text": "Ask about potassium and watch the level, because the diuretic wastes it.",
-          "rationale": "A loop diuretic can drop potassium. The level is part of the plan."
+          "rationale": "A loop diuretic can drop potassium as urine flows. The level is part of the plan, not an optional lab after he feels better."
         },
         {
           "id": "e",
-          "text": "Encourage a 2-liter water-drinking contest.",
-          "rationale": "Extra free water is not the treatment of fluid overload."
+          "text": "Encourage him to finish a full pitcher of water so the kidneys keep making urine.",
+          "rationale": "Extra water is reasonable when a client is dry and the creatinine is rising from poor intake. In fluid overload it adds to the problem the diuretic is trying to remove."
         }
       ],
       "correct": [
@@ -220,28 +220,28 @@
       "subcategory": "physiological-adaptation",
       "difficulty": 3,
       "specialty": "med-surg",
-      "stem": "An hour after furosemide he has made 600 mL of urine, his rate is 20, and the saturation is 95 percent on 2 liters. He is still talking in short sentences. What should the nurse do?",
-      "rationale": "The diuretic is working. The nurse keeps him upright, continues to watch output, potassium, and breathing, and does not stop oxygen abruptly or send him to walk the stairs.",
+      "stem": "An hour after furosemide he has made 600 mL of urine, his rate is 20, and the saturation is 95 percent on 2 liters. He is still talking in short sentences. What should the nurse do next?",
+      "rationale": "After 600 mL of urine, a respiratory rate of 20, and a saturation of 95 percent on 2 liters, he is still talking in short sentences, so the nurse keeps him upright, continues the ordered oxygen, and rechecks output, potassium, and lung sounds. Taking the oxygen off now and rechecking in four hours would be weaning after sentences are longer and the saturation holds on less support. He is still short of breath. Increasing oral fluids to keep the same urine rate replaces the fluid the diuretic just removed. Extra fluid is reasonable for a client who is becoming dry, not this hour. Walking in the hall to show restored activity is a later goal once he is breathing in longer sentences. The next hour is for output, potassium, and lung sounds. Takeaway: A working diuretic is watched with position, oxygen, output, and potassium; do not pull the oxygen, push water, or start hall walking while sentences are still short.",
       "options": [
         {
           "id": "a",
-          "text": "Stop all monitoring because 600 mL means he is cured.",
-          "rationale": "One urine output is a start, not a cure. Breathing is still short."
+          "text": "Take the oxygen off now that the saturation is 95 percent, and recheck him in four hours.",
+          "rationale": "Weaning oxygen is reasonable once sentences are longer and the saturation holds on less support. He is still short of breath, so the oxygen stays and the recheck is sooner than four hours."
         },
         {
           "id": "b",
           "text": "Keep him upright, continue the ordered oxygen, and recheck output, potassium, and lung sounds.",
-          "rationale": "Improvement is watched. Potassium can fall as urine flows."
+          "rationale": "He stays upright on the ordered oxygen while output, potassium, and lung sounds are rechecked. Potassium can fall as 600 mL of urine leaves, so the level is part of the next look."
         },
         {
           "id": "c",
-          "text": "Give a second unprescribed dose immediately so he loses 3 more liters tonight.",
-          "rationale": "The nurse does not invent a second dose. Too-fast fluid loss can drop the pressure."
+          "text": "Increase oral fluids so the kidneys keep making urine at this same rate.",
+          "rationale": "Fluids are increased when output is high and the client is becoming dry. Here the output is the point of the diuretic. Extra water replaces the fluid he just lost."
         },
         {
           "id": "d",
-          "text": "Have him walk two flights to prove the heart is fine.",
-          "rationale": "Stairs are a later rehab goal, not the next hour."
+          "text": "Walk him in the hall now to show that the diuretic restored his usual activity.",
+          "rationale": "Hall walking is a later goal once he is breathing in longer sentences and the oxygen need is stable. The next hour is for watching output, potassium, and lung sounds, not for stairs or a long walk."
         }
       ],
       "correct": "b",
@@ -291,13 +291,13 @@
       "difficulty": 2,
       "specialty": "med-surg",
       "stem": "The nurse is reviewing the client record. Select the findings that show he is ready for the discharge teaching to stick.",
-      "rationale": "Clear lungs, a weight that is down, a potassium inside the report range, and being able to name the call-back rule show the acute problem has eased and teaching can land. Wanting to stop the diuretic again is not readiness.",
+      "rationale": "Clear lungs with sleep on one pillow, weight down 1.4 kg with potassium inside the report range, and naming the weight gain that means he should call show he is ready for the discharge teaching to stick. Naming the diuretic but planning to skip it on mornings when he has an appointment is the behavior that brought the fluid back. Naming the pill is a start. Calling before a skipped dose would be the teaching that stuck. Takeaway: Discharge teaching has stuck when the lungs are clear, the weight and potassium are acceptable, and he can name the call-back weight, not when he plans to skip the diuretic.",
       "segments": [
         {
           "id": "s1",
           "text": "Crackles are gone and he slept with one pillow. ",
           "selectable": true,
-          "rationale": "He can lie back, and the lungs are clear. The backup has eased."
+          "rationale": "Clear lungs and sleep with one pillow mean he can lie back. The backup that forced the chair has eased."
         },
         {
           "id": "s2",
@@ -307,9 +307,9 @@
         },
         {
           "id": "s3",
-          "text": "He says he will skip the diuretic whenever he wants to go out. ",
+          "text": "He can name the diuretic but says he will skip it on mornings when he has an appointment.",
           "selectable": true,
-          "rationale": "Planning to stop the drug again is the behavior that caused this admission. It is not success."
+          "rationale": "Naming the pill is a start. Planning to skip doses is how the fluid returned. A client who will call before skipping a dose, rather than skipping it, would be showing that the teaching stuck."
         },
         {
           "id": "s4",

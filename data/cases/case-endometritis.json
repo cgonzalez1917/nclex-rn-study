@@ -46,33 +46,33 @@
         "postpartum"
       ],
       "stem": "The nurse is reviewing the client record. Which findings require follow-up? Select all that apply.",
-      "rationale": "Fever and uterine tenderness with foul lochia require follow-up. A wish to keep breastfeeding is a preference, not an abnormal finding. A firm fundus and a closed incision are not the infection cues.",
+      "rationale": "Fever and uterine tenderness with foul lochia require follow-up. A firm fundus means the bleeding problem is not atony, and it does not cancel the infection signs. A wish to keep breastfeeding is a preference, not an abnormal finding. A closed incision that is not red means the infection sign is uterine, not the skin. Takeaway: Follow fever and a tender uterus with foul lochia; a firm fundus, a wish to breastfeed, and a quiet incision are not the infection cues.",
       "type": "sata",
       "options": [
         {
           "id": "a",
           "text": "Fever.",
-          "rationale": "Fever on day 2 is not ordinary afterpains."
+          "rationale": "Fever on postpartum day 2 is not ordinary afterpains. It needs follow-up together with the uterine findings."
         },
         {
           "id": "b",
           "text": "Uterine tenderness with foul lochia.",
-          "rationale": "Those point at a uterine infection."
+          "rationale": "Uterine tenderness with foul lochia points at a uterine infection. Those findings are not dismissed as normal lochia."
         },
         {
           "id": "c",
           "text": "A firm fundus.",
-          "rationale": "Firm means the bleeding problem is not atony. It does not cancel the infection signs."
+          "rationale": "A firm fundus is reassuring for bleeding from atony. It does not cancel fever, tenderness, and foul lochia."
         },
         {
           "id": "d",
           "text": "A wish to keep breastfeeding.",
-          "rationale": "Wanting to keep breastfeeding is a preference. It is not an abnormal finding that requires follow-up."
+          "rationale": "Wanting to keep breastfeeding is a preference to support. It is not an abnormal finding that requires follow-up as an infection cue."
         },
         {
           "id": "e",
           "text": "The incision being closed and not red.",
-          "rationale": "A quiet incision means the infection sign is uterine, not the skin."
+          "rationale": "A closed incision that is not red means the skin is not the source. The infection signs are in the uterus, so the incision being quiet is not the cue to select."
         }
       ],
       "correct": [
@@ -91,28 +91,28 @@
         "endometritis"
       ],
       "stem": "The nurse is caring for this client. What is the most likely meaning of fever, a tender uterus, and foul lochia?",
-      "rationale": "This is endometritis until the provider says otherwise. It is not mastitis and it is not ordinary cramps.",
+      "rationale": "Fever, a tender uterus, and foul lochia most likely mean endometritis, a uterine infection. Ordinary afterpains do not cause fever and foul lochia. Mastitis, because she is breastfeeding, is a red painful breast. This story is the uterus. A normal day-2 increase in milk does not make lochia foul. Takeaway: Fever plus a tender uterus and foul lochia is endometritis, not afterpains, mastitis, or milk coming in.",
       "type": "multiple-choice",
       "options": [
         {
           "id": "a",
           "text": "Endometritis, a uterine infection.",
-          "rationale": "That trio is the classic picture."
+          "rationale": "Fever, uterine tenderness, and foul lochia together are the classic picture of endometritis. The uterus is the source, not the breast or ordinary cramps."
         },
         {
           "id": "b",
           "text": "Ordinary afterpains.",
-          "rationale": "Afterpains do not cause fever and foul lochia."
+          "rationale": "Ordinary afterpains cramp as the uterus contracts. They do not cause fever and foul lochia."
         },
         {
           "id": "c",
           "text": "Mastitis, because she is breastfeeding.",
-          "rationale": "Mastitis is a red painful breast. This story is the uterus."
+          "rationale": "Mastitis is a red, painful breast in a person who is breastfeeding. This story is uterine tenderness and foul lochia, not a breast finding."
         },
         {
           "id": "d",
           "text": "A normal day-2 increase in milk only.",
-          "rationale": "Milk coming in does not make lochia foul."
+          "rationale": "Milk coming in on day 2 can make the breasts full. It does not make the lochia foul or the uterus tender with fever."
         }
       ],
       "correct": "a",
@@ -128,28 +128,28 @@
         "infection"
       ],
       "stem": "Which action should the nurse take first?",
-      "rationale": "Treat the uterine infection. Support feeding. Do not ignore the fever because the skin incision is quiet.",
+      "rationale": "The first action is to treat the uterine infection and get treatment started, while she stays hydrated and supported to feed if she wishes. A walk in the hall to prevent clots is reasonable once she is stable and the first antibiotic dose has started. A fever with a tender uterus is not delayed for a walk. Separating her from the baby until the entire antibiotic course is finished is considered only for a specific illness the pediatric team says puts the baby at risk. Uterine infection is not automatic separation. Focusing the exam on a clean abdominal incision and rechecking the fever later misses the uterus. A clean incision does not explain uterine tenderness, foul lochia, and fever. Takeaway: Start treatment of the uterine infection and support feeding; do not lead with a walk, separate her from the baby for the whole course, or stop at a clean incision.",
       "type": "multiple-choice",
       "options": [
         {
           "id": "a",
           "text": "The uterine infection and getting treatment started, while she stays hydrated and supported to feed if she wishes.",
-          "rationale": "Infection is the priority. Feeding support continues."
+          "rationale": "The uterine infection is the priority, and feeding support continues while treatment starts. A walk, separation from the baby, and an incision-only exam do not come first."
         },
         {
           "id": "b",
-          "text": "A walk outside the hospital before any assessment.",
-          "rationale": "She is febrile. Treatment comes before an outing."
+          "text": "A walk in the hall to prevent clots, before cultures or the first antibiotic dose.",
+          "rationale": "Walking is reasonable clot prevention once she is stable and treatment has started. A fever with a tender uterus is not delayed for a walk. Ambulation can follow the first dose."
         },
         {
           "id": "c",
-          "text": "Stopping all contact with the baby permanently.",
-          "rationale": "Infection of the uterus does not mean permanent separation."
+          "text": "Separating her from the baby until the entire antibiotic course is finished.",
+          "rationale": "Separation is considered for a specific illness that the pediatric team says puts the baby at risk. Uterine infection is not automatic permanent or even temporary separation. Feeding support continues while the teams confirm the drug."
         },
         {
           "id": "d",
-          "text": "Ignoring the fever because the incision looks clean.",
-          "rationale": "A clean incision does not explain the uterus and the fever."
+          "text": "Focus the exam on the abdominal incision, because a clean incision means the fever can be rechecked later.",
+          "rationale": "Checking the incision is reasonable and helps locate the infection. A clean incision does not explain uterine tenderness, foul lochia, and fever. Those are reported and treated now, not at a later recheck."
         }
       ],
       "correct": "a",
@@ -165,28 +165,28 @@
         "antibiotic"
       ],
       "stem": "The nurse is caring for this client. Antibiotics are ordered. Which nursing action is correct? No dose is stated here.",
-      "rationale": "Give the ordered antibiotic and watch for a reaction. Do not delay, substitute, or double it.",
+      "rationale": "The correct action is to give the ordered antibiotic on time and watch for rash or trouble breathing. No dose is invented here. Giving the first dose with breakfast tomorrow so it is not taken on an empty stomach pairs a drug with food when the order says so and the infection is not urgent. A uterine infection is not held overnight for stomach comfort. Asking whether the antibiotic can wait until discharge so she can take pills at home is an oral step-down later, when she is improving and the prescriber changes the route. The first doses are not postponed until she leaves. Rechecking the temperature in four hours and giving the antibiotic then if she is still febrile delays the first dose to see if the fever leaves on its own. A later temperature check evaluates the drug after it has been given. Takeaway: Give the ordered antibiotic on time and watch for allergy; do not delay it for breakfast, discharge, or a later temperature check.",
       "type": "multiple-choice",
       "options": [
         {
           "id": "a",
           "text": "Give the antibiotic on time and watch for rash or trouble breathing.",
-          "rationale": "The drug is given as ordered and allergy signs are watched."
+          "rationale": "The antibiotic is given on time as ordered, and rash or trouble breathing is watched. The dose itself is not chosen from memory."
         },
         {
           "id": "b",
-          "text": "Delay the first dose until tomorrow so she can rest.",
-          "rationale": "A uterine infection is not delayed a day for convenience."
+          "text": "Give the first dose with breakfast tomorrow so it is not taken on an empty stomach tonight.",
+          "rationale": "Pairing a drug with food is reasonable when the order says to give it with meals and the infection is not urgent. A uterine infection is not held overnight for stomach comfort. The dose is given on time, with food if the drug requires it."
         },
         {
           "id": "c",
-          "text": "Ask her to take a leftover antibiotic from home instead.",
-          "rationale": "Home leftovers are not this order."
+          "text": "Ask whether the antibiotic can wait until discharge so she can take pills at home.",
+          "rationale": "An oral step-down is reasonable later, when she is improving and the prescriber changes the route. The first doses for a postpartum uterine infection are not postponed until she leaves."
         },
         {
           "id": "d",
-          "text": "Double the dose if she still feels warm after one hour.",
-          "rationale": "The nurse does not double the dose."
+          "text": "Recheck the temperature in four hours and give the antibiotic then if she is still febrile.",
+          "rationale": "A later temperature check is part of evaluating the drug after it has been given. Holding the first dose to see if the fever leaves on its own delays treatment of a uterine infection."
         }
       ],
       "correct": "a",
@@ -201,8 +201,8 @@
       "tags": [
         "feeding"
       ],
-      "stem": "She asks if she must stop breastfeeding because of the infection. What should the nurse say?",
-      "rationale": "Support feeding and let the teams confirm the specific drug. Do not stop breastfeeding as the automatic first instruction.",
+      "stem": "She asks if she must stop breastfeeding because of the infection. What is the best response the nurse should give?",
+      "rationale": "Most of the time she can keep feeding or pumping, and the pediatric and obstetric teams confirm any drug concern. Stopping is not the first instruction. Stopping breastfeeding for the whole antibiotic course, not pumping, and waiting to ask the pediatric team would fit a specific drug that is unsafe in milk after the teams have said so. It is not the first instruction. Pumping and discarding every feeding and giving the baby water until the fever is gone is reasonable only when a clinician has said the drug is incompatible and to discard. Water is not newborn nutrition. Telling her the antibiotic is a routine postpartum drug and that she does not need to know its name removes her chance to ask about feeding and allergy. A calm explanation includes the name. Takeaway: Support feeding or pumping while the teams confirm the drug; do not stop for the whole course, give the baby water, or hide the drug name.",
       "type": "multiple-choice",
       "options": [
         {
@@ -212,18 +212,18 @@
         },
         {
           "id": "b",
-          "text": "Stop forever.",
-          "rationale": "Forever is not the teaching."
+          "text": "Stop breastfeeding for the whole antibiotic course, do not pump, and wait to ask the pediatric team.",
+          "rationale": "A specific drug that is unsafe in milk would be a reason to pause, and the teams would say so. Stopping for the whole course, without pumping and without that check, is not the first instruction."
         },
         {
           "id": "c",
-          "text": "Feed only water to the baby for two days.",
-          "rationale": "Water is not newborn nutrition."
+          "text": "Pump and discard every feeding, and give the baby water until the fever is gone and the lochia looks normal.",
+          "rationale": "Pumping and discarding is reasonable only when a drug is truly incompatible and a clinician has said to discard. Water is not newborn nutrition. Feeding or a proper substitute continues unless the teams say otherwise."
         },
         {
           "id": "d",
-          "text": "Hide the antibiotic so she is not worried.",
-          "rationale": "She needs the drug and an honest explanation."
+          "text": "Tell her the antibiotic is a routine postpartum drug and that she does not need to know its name.",
+          "rationale": "A calm explanation is reasonable. Hiding the name removes her chance to ask about feeding and about allergy. She needs the drug and an honest reason it was chosen."
         }
       ],
       "correct": "a",
@@ -239,28 +239,28 @@
         "postpartum"
       ],
       "stem": "The nurse is caring for this client. The next morning her temperature is lower and the lochia is less foul. What is the best evaluation?",
-      "rationale": "She is improving. Finish the ordered course and keep watching.",
+      "rationale": "A lower temperature and lochia that is less foul mean the infection treatment is starting to help. The antibiotic course continues and she is still watched. Skipping the evening dose because the morning temperature was lower ends the course after one better morning. Doses are skipped only if the prescriber stops the drug or a serious reaction occurs. Reading the better morning as milk coming in, with no further checks, would match a short temperature change when the uterus and the lochia are normal. Foul lochia and uterine tenderness that then improve support the infection, and checks continue. Stopping lochia checks because this morning's pad looked better documents one improvement and then stops looking. A return of foul lochia or heavy bleeding would be missed. Takeaway: One better morning means continue the course and the checks; do not skip the evening dose, relabel the fever as milk, or stop looking at the lochia.",
       "type": "multiple-choice",
       "options": [
         {
           "id": "a",
           "text": "The infection treatment is starting to help. Continue the antibiotic course and keep watching.",
-          "rationale": "Improvement does not mean she stops the course early."
+          "rationale": "A lower temperature and less foul lochia mean treatment is starting to help. The antibiotic course still continues, and one better morning is not a reason to stop early."
         },
         {
           "id": "b",
-          "text": "She is cured and the antibiotic can stop today.",
-          "rationale": "One better morning is not the end of the course."
+          "text": "She can skip the evening dose because the morning temperature was lower.",
+          "rationale": "A lower temperature is the direction wanted. One better morning does not end the course. Doses are skipped only if the prescriber stops the drug or a serious reaction occurs."
         },
         {
           "id": "c",
-          "text": "The improvement means the diagnosis was wrong.",
-          "rationale": "A response to treatment supports the diagnosis."
+          "text": "The better morning means the fever was from milk coming in, so no further checks are needed.",
+          "rationale": "Milk coming in can cause a short temperature change, and that is considered when the uterus and the lochia are normal. Foul lochia and uterine tenderness that then improve support the infection diagnosis. Checks continue."
         },
         {
           "id": "d",
-          "text": "Foul lochia should be ignored from now on.",
-          "rationale": "A return of foul lochia would be reported again."
+          "text": "Lochia checks can stop because this morning's pad looked better.",
+          "rationale": "A better pad is improvement and is documented. Checks do not stop after one better morning. A return of foul lochia or heavy bleeding would be reported, which is why the checks continue."
         }
       ],
       "correct": "a",

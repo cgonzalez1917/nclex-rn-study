@@ -49,19 +49,19 @@
       "difficulty": 2,
       "specialty": "peds",
       "stem": "The nurse is reviewing the client record. Select the findings that show Noah is working too hard to breathe.",
-      "rationale": "A respiratory rate of 62, retractions, and a saturation of 91 percent are the work of breathing and the gas exchange. A sibling's cold explains exposure. Fussiness alone is not the danger.",
+      "rationale": "A respiratory rate of 62 with mild retractions, a saturation of 91 percent on room air, and copious nasal mucus with poor feeding show Noah is working too hard to breathe. A sibling with a cold explains the exposure. It is not itself a sign that he is tiring. Takeaway: The rate with retractions, the low saturation, and the mucus with poor feeding are the work of breathing; a sibling's cold is exposure, not the danger sign.",
       "segments": [
         {
           "id": "s1",
           "text": "Respiratory rate 62 with mild retractions. ",
           "selectable": true,
-          "rationale": "That rate, with retractions, is labored breathing for a 4-month-old."
+          "rationale": "A respiratory rate of 62 with retractions is labored breathing for a 4-month-old. The rate is not read as a mild cold by itself."
         },
         {
           "id": "s2",
           "text": "Saturation 91 percent on room air. ",
           "selectable": true,
-          "rationale": "He is hypoxic and needs oxygen support while the mucus is managed."
+          "rationale": "A saturation of 91 percent on room air means he is hypoxic and needs oxygen support while the mucus is managed."
         },
         {
           "id": "s3",
@@ -91,7 +91,7 @@
       "difficulty": 3,
       "specialty": "peds",
       "stem": "The nurse is reviewing the client record. For each action, choose whether it belongs in Noah's care.",
-      "rationale": "Suction before feeds, oxygen to the ordered saturation, and droplet plus contact precautions fit bronchiolitis. A tongue blade, aspirin, and a large bottle lying flat do not.",
+      "rationale": "Suctioning the nose before a small feed belongs in his care, and contact plus droplet precautions belong in his care. Looking in the throat with a tongue blade if the cough sounds tight is sometimes done for a stable child when epiglottitis is not suspected and the clinician is prepared. A tongue blade does not show a wheeze and can worsen distress in a struggling infant. Offering a full bottle while he lies flat so he catches up on calories before the next suction gives calories in the wrong way. A feed is reasonable when the nose is clear and he is held upright. A full bottle lying flat fills the stomach and raises the chance he will tire or aspirate. Takeaway: Suction before a small feed, and use contact and droplet precautions; do not use a tongue blade, and do not give a full bottle while he lies flat.",
       "columns": [
         {
           "id": "do",
@@ -110,8 +110,8 @@
         },
         {
           "id": "r2",
-          "text": "Look in the throat with a tongue blade to see the wheeze.",
-          "rationale": "A tongue blade does not show a wheeze and can upset a struggling infant."
+          "text": "Look in the throat with a tongue blade if the cough sounds tight.",
+          "rationale": "A look in the throat is sometimes done for a stable child when epiglottitis is not suspected and the clinician is prepared. A tongue blade does not show a wheeze and can worsen distress in a struggling infant. Listen and watch the work of breathing instead."
         },
         {
           "id": "r3",
@@ -120,8 +120,8 @@
         },
         {
           "id": "r4",
-          "text": "Give aspirin for the temperature of 37.9 C.",
-          "rationale": "Aspirin is avoided in infants and children with viral illness because of Reye syndrome. This temperature may not even need a drug."
+          "text": "Offer a full bottle while he lies flat so he catches up on calories before the next suction.",
+          "rationale": "Calories matter, and a feed is reasonable when the nose is clear and he is upright. A full bottle lying flat fills the stomach and raises the chance he will tire or aspirate. Suction first, then a small upright feed."
         }
       ],
       "correct": {
@@ -140,7 +140,7 @@
       "difficulty": 3,
       "specialty": "peds",
       "stem": "The nurse is caring for this client. Noah is retracting, saturating 91 percent, and feeding poorly. What is the priority problem?",
-      "rationale": "Gas exchange and the work of breathing come before a discussion of which formula brand the family prefers. He is not in epiglottitis. He has a prodrome and wheeze, and he is not drooling in a tripod.",
+      "rationale": "The priority is bronchiolitis with hypoxia and increased work of breathing: he is retracting, saturating 91 percent, and feeding poorly, with mucus and wheeze. Croup, with nebulized epinephrine as the first drug before oxygen or suction, is a real treatment for severe croup with a barky cough and stridor when it is ordered. He has a prodrome, mucus, and wheeze. Oxygen and suction are not delayed for a croup drug. Formula intolerance solved by changing brands before oxygen is sometimes tried for a well infant with isolated feeding trouble. It does not explain a rate of 62, retractions, and a saturation of 91 percent. Dehydration from poor feeding, with the fast rate explained by a low-grade fever, is part of care and does not explain retractions and hypoxia. Breathing is the priority. Hydration is supported in a way he can tolerate. Takeaway: This is bronchiolitis with hypoxia and hard work of breathing; do not lead with croup epinephrine, a formula change, or fever as the explanation for the rate.",
       "options": [
         {
           "id": "a",
@@ -149,18 +149,18 @@
         },
         {
           "id": "b",
-          "text": "Epiglottitis, so the nurse should force him flat and look in the throat.",
-          "rationale": "He is not the drooling, sitting-forward, muffled-voice picture. Forcing a look is the epiglottitis error."
+          "text": "Croup, so nebulized epinephrine is the first drug, before oxygen or suction.",
+          "rationale": "Nebulized epinephrine is a real treatment for severe croup with a barky cough and stridor, when it is ordered. He has a prodrome, mucus, and wheeze, which is bronchiolitis. Oxygen and suction are not delayed for a croup drug."
         },
         {
           "id": "c",
-          "text": "A need to choose a new formula brand before any oxygen.",
-          "rationale": "Brand talk waits. Oxygen and suction do not."
+          "text": "Formula intolerance, so the feeding problem is solved by changing brands before oxygen.",
+          "rationale": "A brand change is sometimes tried for a well infant with isolated feeding trouble. It does not explain a rate of 62, retractions, and a saturation of 91 percent. Oxygen and suction come before any formula discussion."
         },
         {
           "id": "d",
-          "text": "Dehydration only, with no breathing problem.",
-          "rationale": "The rate and the saturation are a breathing problem. Feeding trouble is part of it, not the whole story."
+          "text": "Dehydration from poor feeding, with the fast rate explained by a low-grade fever.",
+          "rationale": "Poor feeding can dehydrate an infant, and fluids are part of care. A low-grade fever does not explain retractions and a saturation of 91 percent. Breathing is the priority. Hydration is supported in a way he can tolerate."
         }
       ],
       "correct": "a",
@@ -174,7 +174,7 @@
       "difficulty": 2,
       "specialty": "peds",
       "stem": "The nurse is caring for this client. Noah is hypoxic, congested, and feeding poorly. Complete the feeding plan for him.",
-      "rationale": "The nose is suctioned first, the feed is small, and he is held upright. A full bottle lying flat tires him and raises aspiration risk. Antibiotics are not automatic for viral bronchiolitis.",
+      "rationale": "The feeding plan is that the nurse suctions the nose, then offers a small feed with him held upright. A full bottle while he lies flat is reasonable when he is well, upright, and not working hard. Lying flat with a full bottle fills the stomach and raises the chance he will tire or aspirate. Asking the provider to start antibiotics because the fast breathing suggests bacterial pneumonia is reasonable when a bacterial infection is actually suspected and ordered. Viral bronchiolitis is not treated with antibiotics by default. The feed plan is suction, then a small upright feed. Delaying the feed for an hour so a chest x-ray can be done first may happen if he is unstable and the team says to wait. An hour with no feed is not the routine plan for a congested infant. Takeaway: Suction the nose, then offer a small upright feed; do not give a full bottle flat, start antibiotics for the fast rate, or delay the feed an hour for a film.",
       "sentence": [
         {
           "kind": "text",
@@ -213,17 +213,17 @@
         {
           "id": "flat",
           "text": "gives a full bottle while he lies flat",
-          "rationale": "A flat, large feed fills the stomach and the airway risk at the same time."
+          "rationale": "A full feeding is reasonable when he is well, upright, and not working hard. Lying flat with a full bottle fills the stomach and the risk of tiring or aspirating at the same time."
         },
         {
           "id": "abx",
-          "text": "starts an antibiotic the family brought from home",
-          "rationale": "Viral bronchiolitis does not get a leftover antibiotic. The provider decides if a bacterial illness is actually present."
+          "text": "asks the provider to start antibiotics because the fast breathing suggests bacterial pneumonia",
+          "rationale": "Antibiotics are reasonable when a bacterial infection is actually suspected and the provider orders them. Viral bronchiolitis is not treated with antibiotics by default. The provider decides if a second illness is present. The feed plan is suction, then a small upright feed."
         },
         {
           "id": "walk",
-          "text": "sends him to the play area alone",
-          "rationale": "A hypoxic infant is not left alone, and he is too young for a play area."
+          "text": "delays the feed for an hour so a chest x-ray can be done first",
+          "rationale": "A film may be ordered and can come before a feed if he is unstable and the team says to wait. An hour with no feed, in a congested infant, is not the routine plan. Suction and a small upright feed are the supportive steps."
         }
       ],
       "correct": {
@@ -240,12 +240,12 @@
       "difficulty": 4,
       "specialty": "peds",
       "stem": "During a feed Noah has a long pause in breathing and his saturation falls to 80 percent. What should the nurse do first?",
-      "rationale": "A pause and a falling saturation are apnea until he breathes again. The nurse stops the feed, stimulates him, gives oxygen, and calls for help if he does not recover at once. The feed is not continued.",
+      "rationale": "A long pause in breathing with a saturation of 80 percent means the nurse stops the feed, stimulates him, applies oxygen, and calls for help if the pause continues. Keeping the bottle in place so he does not lose the calories in this feed puts intake ahead of a pause. The bottle comes out. Breathing comes first. Stopping to document the length of the pause, then finishing the bath before calling for help, records a useful detail and finishes a bath that can wait. Writing the note and bathing before calling delays help for a saturation of 80 percent. Keeping him upright, giving the rest of the bottle slowly, and calling only if another pause happens is a reasonable slower feed when he is pink and breathing. It is not the response to a pause and a saturation of 80 percent. Takeaway: Stop the feed, stimulate him, give oxygen, and call if the pause continues; do not keep the bottle, document and bathe first, or finish the feed and wait for a second pause.",
       "options": [
         {
           "id": "a",
-          "text": "Keep feeding so he does not lose calories.",
-          "rationale": "The bottle comes out. Breathing comes first."
+          "text": "Keep the bottle in place so he does not lose the calories in this feed.",
+          "rationale": "The bottle comes out when breathing pauses and the saturation falls to 80 percent. Calories in this feed do not come before a breath."
         },
         {
           "id": "b",
@@ -254,13 +254,13 @@
         },
         {
           "id": "c",
-          "text": "Document the pause and finish the bath.",
-          "rationale": "A pause to 80 percent is not a note to write first."
+          "text": "Stop to document the length of the pause, then finish the bath before calling for help.",
+          "rationale": "Documentation of a pause matters, and a bath can be finished when he is stable. Writing the note and bathing before calling delays help for a saturation of 80 percent. Chart after he is breathing and help is coming."
         },
         {
           "id": "d",
-          "text": "Give aspirin and lay him prone on a soft pillow.",
-          "rationale": "Aspirin is avoided, and prone sleep on a soft surface is unsafe."
+          "text": "Keep him upright, give the rest of the bottle slowly, and call only if another pause happens.",
+          "rationale": "An upright position and a slower feed are reasonable when he is pink and breathing. They are not the response to a pause and a saturation of 80 percent. The bottle comes out. Stimulation and oxygen come first."
         }
       ],
       "correct": "b",
@@ -306,32 +306,32 @@
       "difficulty": 2,
       "specialty": "peds",
       "stem": "The nurse is reviewing the client record. Which findings show he is safer than during the pause? Select all that apply.",
-      "rationale": "No further apnea, a saturation in a safer range on oxygen, and a tolerated small feed are improvement. Removing the oxygen to 'test him' in the hallway is not the success measure.",
+      "rationale": "No further breathing pauses, a saturation of 95 percent on oxygen with milder retractions, and a small upright feed that he finished while staying pink show he is safer than during the pause. Taking a full bottle lying flat, then needing suction and a higher oxygen flow, can look like better intake. Needing more support afterward means the feed was too large or the position was wrong. Parents saying he seems like himself and wanting the oxygen stopped for discharge today is a wish worth hearing. Oxygen is not stopped to test him, and one better period does not clear him today. The team weans oxygen by his saturation, not by a request. Takeaway: Safer means no further pauses, better oxygenation with less work, and a small upright feed without duskiness; a flat full bottle that raises the oxygen need, or stopping oxygen for discharge today, is not that.",
       "options": [
         {
           "id": "a",
           "text": "No further breathing pauses.",
-          "rationale": "The apnea has not recurred. That is the outcome that mattered most."
+          "rationale": "No further breathing pauses means the apnea has not recurred. That is the outcome that mattered most after the saturation fell to 80 percent."
         },
         {
           "id": "b",
           "text": "Saturation 95 percent on oxygen, with milder retractions.",
-          "rationale": "He is oxygenating with less work than the rate of 62 he arrived with."
+          "rationale": "A saturation of 95 percent on oxygen with milder retractions is less work than the rate of 62 and the saturation of 91 percent he arrived with."
         },
         {
           "id": "c",
           "text": "He finished a small upright feed and stayed pink.",
-          "rationale": "A short feed without a desaturation means the plan is tolerable."
+          "rationale": "A small upright feed that he finished while staying pink means the feeding plan is tolerable. A feed that drops the saturation is not."
         },
         {
           "id": "d",
-          "text": "The nurse removes the oxygen and sends him to the waiting room to see if he turns blue.",
-          "rationale": "A provocation test in a waiting room is not a safe evaluation."
+          "text": "He took a full bottle lying flat, then needed suction and a higher oxygen flow.",
+          "rationale": "Finishing a bottle can look like better intake. Needing suction and more oxygen afterward means the feed was too large or the position was wrong. A small upright feed with a stable saturation is the successful one."
         },
         {
           "id": "e",
-          "text": "Aspirin was given and he is prone on a pillow.",
-          "rationale": "Those are unsafe actions, not signs of recovery."
+          "text": "The parents say he seems like himself and want the oxygen stopped for discharge today.",
+          "rationale": "A parent's impression and a wish to go home are worth hearing, and discharge is the later goal. Oxygen is not stopped to test him, and one better period does not clear him today. The team weans oxygen by his saturation, not by a request."
         }
       ],
       "correct": [

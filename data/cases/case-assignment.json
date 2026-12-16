@@ -50,28 +50,28 @@
         "priority"
       ],
       "stem": "Which client does the RN see first? Base the answer on the client record.",
-      "rationale": "The RN sees the chest pain first. The other needs are real and not immediate.",
+      "rationale": "The RN sees the client with new chest pain and sweating first, because that client may be unstable. A bath for a stable client can be delegated and does not come before chest pain. A request for a blanket is a comfort need that can wait until the unstable client is being assessed. A reminder of yesterday's discharge teaching is real work and is not the first stop when someone is sweating with new chest pain. Takeaway: New chest pain and sweating outrank hygiene, comfort, and teaching that can be done by someone else or later.",
       "type": "multiple-choice",
       "options": [
         {
           "id": "a",
           "text": "Client A, with new chest pain and sweating.",
-          "rationale": "New chest pain is unstable."
+          "rationale": "New chest pain with sweating can be cardiac ischemia. That client is seen first because the problem may be unstable."
         },
         {
           "id": "b",
           "text": "Client B, who needs a bath.",
-          "rationale": "A bath can be delegated."
+          "rationale": "A bath for a stable client is real care and can be delegated to assistive personnel. It is not the first RN assessment when another client has new chest pain."
         },
         {
           "id": "c",
           "text": "Client E, who wants a blanket.",
-          "rationale": "A blanket waits."
+          "rationale": "A blanket is a reasonable comfort request once the unstable client is covered. It waits because it does not threaten circulation."
         },
         {
           "id": "d",
           "text": "Client C, who needs a reminder of yesterday's teaching.",
-          "rationale": "A reminder is not first."
+          "rationale": "A reminder of teaching already started yesterday can be finished before discharge. It is not first when another client has new chest pain and sweating."
         }
       ],
       "correct": "a",
@@ -86,29 +86,29 @@
       "tags": [
         "communication"
       ],
-      "stem": "Client E is angry about waiting for a blanket. What should the charge nurse do?",
-      "rationale": "Acknowledge the anger and still see the unstable client first. Do not promise a false priority.",
+      "stem": "Client E is angry about waiting for a blanket. What is the best response from the charge nurse?",
+      "rationale": "The best response acknowledges the wait and still sends help for the blanket only after the client with chest pain is covered. Explaining that sicker clients come first is honest, and asking the client to wait without saying when help will come leaves the request with no plan. Staying until the anger settles and asking another nurse to start the chest-pain assessment trades the unstable assessment for a comfort need. Apologizing and bringing the blanket personally before seeing the chest pain puts comfort ahead of a client who may be unstable. Takeaway: Name the feeling, keep the unstable client first, and give the waiting client a real plan for the blanket.",
       "type": "multiple-choice",
       "options": [
         {
           "id": "a",
           "text": "Acknowledge the wait and send help for the blanket after the chest-pain client is covered.",
-          "rationale": "The feeling is real. The order of work still stands."
+          "rationale": "The anger about waiting is real and is acknowledged. Help for the blanket is sent after the client with chest pain is being assessed, so the order of work stays intact."
         },
         {
           "id": "b",
-          "text": "Tell Client E they are selfish.",
-          "rationale": "Shame is not needed."
+          "text": "Explain that sicker clients come first, and ask Client E to wait without saying when help will come.",
+          "rationale": "Naming the real priority is honest. Leaving the wait with no person and no time fails the client. A clear plan for the blanket is reasonable once the chest-pain client is covered."
         },
         {
           "id": "c",
-          "text": "Leave Client A to sit with Client E until the anger fades.",
-          "rationale": "Chest pain is not abandoned."
+          "text": "Stay with Client E until the anger settles, and ask another nurse to start the chest-pain assessment.",
+          "rationale": "De-escalation matters, and another nurse can share work when one is free. The charge nurse does not trade the unstable assessment for a comfort need. Staying with a stable angry client is reasonable after chest pain is being handled."
         },
         {
           "id": "d",
-          "text": "Promise Client E they will always be seen first.",
-          "rationale": "That promise is false and unsafe."
+          "text": "Apologize and bring the blanket now, then go to the client who has chest pain.",
+          "rationale": "An apology and a blanket are reasonable for a long wait. Doing that personally before seeing new chest pain puts comfort ahead of an unstable client."
         }
       ],
       "correct": "a",
@@ -124,28 +124,28 @@
         "assignment"
       ],
       "stem": "The nurse is caring for this client. Who is the best assignment for the LPN, given the rules in the staff tab?",
-      "rationale": "The LPN takes the stable oral medicines. The RN keeps the chest pain and the care plan. The stricter rule in the tab wins.",
+      "rationale": "The best LPN assignment is the stable client whose oral medicines are due, which is what the staff tab allows. The first chest-pain assessment is a new unstable assessment and stays with the RN. A new vasoactive drip is not assigned here even if another state allows it, because this facility's rule in the tab is the one that applies. The care plan for a new diagnosis is RN work and is not handed to the LPN. Takeaway: Assign only what this facility's rule allows: stable oral medicines, not a new unstable assessment, a vasoactive drip, or the care plan.",
       "type": "multiple-choice",
       "options": [
         {
           "id": "a",
           "text": "Client D, stable, for the oral medicines.",
-          "rationale": "Stable oral medicines fit the rules stated in the tab."
+          "rationale": "Stable oral medicines for a stable client are what the staff tab allows the LPN to give. That assignment matches the rule on this unit."
         },
         {
           "id": "b",
           "text": "Client A, for the first chest-pain assessment.",
-          "rationale": "A new unstable assessment stays with the RN under these rules."
+          "rationale": "A first assessment of new chest pain is unstable work. Under the staff tab, that assessment stays with the RN even if the LPN is available."
         },
         {
           "id": "c",
           "text": "A new vasoactive drip, because another state allows it.",
-          "rationale": "This facility's stricter rule is the one in the tab. The drip is not assigned here."
+          "rationale": "Some places let an LPN handle more infusions, and the nurse still follows the stricter rule where the care is happening. This tab does not assign a new vasoactive drip to the LPN."
         },
         {
           "id": "d",
           "text": "The care plan for a new diagnosis.",
-          "rationale": "Care planning stays with the RN."
+          "rationale": "Writing the care plan for a new diagnosis stays with the RN. The LPN can give the stable oral medicines the tab already allows."
         }
       ],
       "correct": "a",
@@ -161,33 +161,33 @@
         "delegation"
       ],
       "stem": "The nurse is reviewing the client record. Which directions make a safe handoff of Client B's bath to the assistive person? Select all that apply.",
-      "rationale": "Name the task, the stop points, and the report back. Do not delegate dose changes or triage.",
+      "rationale": "A safe handoff of the bath names a stable client and the bath as the task, tells the assistive person to stop and get the nurse for chest pain or dizziness, and asks for a report of how the bath was tolerated. Asking the assistive person to apply a medicated patch if it comes due during the bath moves medication administration off a licensed nurse. Telling the assistive person to finish the bath even if dizziness starts, and to report only when the bath is over, ignores the stop point. Takeaway: Delegate the stable bath with the task, the stop points, and a report back; do not delegate a medicated patch or bathing through a new symptom.",
       "type": "sata",
       "options": [
         {
           "id": "a",
           "text": "The client is stable and a bath is the task.",
-          "rationale": "The task and the circumstance are named."
+          "rationale": "The handoff names both the circumstance and the task: the client is stable, and the work is a bath. An assistive person can do that when the direction is this clear."
         },
         {
           "id": "b",
           "text": "Stop and get the nurse if the client has chest pain or dizziness.",
-          "rationale": "The stop point is the direction."
+          "rationale": "Chest pain or dizziness is the stop point. The assistive person gets the nurse then, rather than deciding whether the symptom can wait."
         },
         {
           "id": "c",
-          "text": "Change any medicine doses you think are wrong.",
-          "rationale": "Dose changes are not delegated."
+          "text": "Ask the assistive person to apply the client's medicated patch if it comes due during the bath.",
+          "rationale": "Reporting that a patch is due is reasonable. Applying it is medication administration, and that task stays with a licensed nurse."
         },
         {
           "id": "d",
           "text": "Tell the nurse when the bath is done and how the client tolerated it.",
-          "rationale": "Supervision includes a report back."
+          "rationale": "Supervision includes a report of when the bath is done and how the client tolerated it. The RN does not assume a delegated bath went well."
         },
         {
           "id": "e",
-          "text": "Decide alone whether a new chest-pain client can wait.",
-          "rationale": "Triage is not delegated."
+          "text": "Tell the assistive person to finish the bath even if dizziness starts, then report when the bath is over.",
+          "rationale": "Finishing the bath before reporting is reasonable when the client stays at baseline. New dizziness is a stop point, not something to bathe through."
         }
       ],
       "correct": [
@@ -207,28 +207,28 @@
         "priority"
       ],
       "stem": "Place the charge nurse's actions in order.",
-      "rationale": "Unstable first, then the assignments that others can do, then the blanket.",
+      "rationale": "The charge nurse sees the client with new chest pain and starts that response first. The stable oral medicines are assigned to the LPN next, using the rules in the staff tab. The assistive person is then asked to bathe the stable client, with stop points. Someone brings the blanket after the unstable work and the assignments that others can do. Bringing the blanket first, or bathing before the chest-pain response, reverses the order of risk. Takeaway: Unstable chest pain is handled first, then stable work is assigned to the right person, and comfort follows.",
       "type": "ordered-response",
       "options": [
         {
           "id": "a",
           "text": "See Client A and start the chest-pain response.",
-          "rationale": "The unstable client is first."
+          "rationale": "New chest pain and sweating are seen first and the chest-pain response is started before any stable assignment."
         },
         {
           "id": "b",
           "text": "Assign Client D's oral medicines to the LPN with the rules in the tab.",
-          "rationale": "The stable medicines are assigned next."
+          "rationale": "Once the unstable client is being handled, the LPN can take the stable oral medicines under the rules in the staff tab."
         },
         {
           "id": "c",
           "text": "Ask the assistive person to bathe Client B with stop points.",
-          "rationale": "Hygiene is delegated with direction."
+          "rationale": "The bath is delegated to the assistive person with stop points after the chest-pain response and the medicine assignment are moving."
         },
         {
           "id": "d",
           "text": "Have someone bring Client E a blanket.",
-          "rationale": "Comfort follows the unstable work."
+          "rationale": "A blanket is a comfort need. It is arranged after the unstable client and the due stable tasks, not before them."
         }
       ],
       "correct": [
@@ -249,82 +249,82 @@
         "priority"
       ],
       "stem": "Client A is now pain-free and the ECG is unchanged from a prior tracing the provider has accepted. Which actions, condition, and parameters should the nurse choose for the next priority on the original board?",
-      "rationale": "Once Client A is comfortable, finish the stable work within the rules and keep watching Client A. Do not leave the unit empty and do not hand triage to another client.",
+      "rationale": "Once the client with chest pain is pain-free and the provider has accepted an unchanged tracing, the next actions are the stable work still due: the LPN gives the oral medicines if they are not yet given, and the assistive person finishes the bath if it is not done. Another full cardiac assessment would be first for new chest pain, and it delays the other due care after the pain has resolved and the tracing was accepted. Discharge teaching is RN work before that client leaves, and it does not come ahead of medicines that are already due. Auditing all five charts is charge work later in the shift, not before medicines and hygiene that are still undone. The condition is that the unstable client has improved and the remaining work is stable care. Uninterrupted RN presence would fit if the pain were still present. Anger about a blanket is addressed so it does not escalate, and it is not more urgent than unfinished medicines. Unfinished teaching is not ahead of due medicines and hygiene. The parameters are that pain and vital signs stay acceptable for the client who had chest pain, and that the oral medicines are actually given. Teach-back of yesterday's teaching is a fair discharge check, not proof those tasks were finished. Watching whether anyone was assigned outside the staff rules is ongoing supervision, and it is not the outcome of this hour. Comfort after a blanket is the outcome for that request, not for the remaining clinical tasks. Takeaway: After an unstable client stabilizes, finish the due stable work within the staff rules and keep watching the client who had pain.",
       "type": "bowtie",
       "actions": [
         {
           "id": "a1",
           "text": "Send the LPN to give Client D's oral medicines if not yet given.",
-          "rationale": "Stable medicines are the remaining licensed task."
+          "rationale": "The oral medicines for the stable client are the remaining licensed task, and the staff tab allows the LPN to give them."
         },
         {
           "id": "a2",
           "text": "Have the assistive person check Client B if the bath is not done.",
-          "rationale": "The bath can still be finished by the right person."
+          "rationale": "If the bath is not done, the assistive person can still finish it for a stable client. Hygiene does not disappear because the chest pain has eased."
         },
         {
           "id": "a3",
-          "text": "Leave the unit with no one watching Client A.",
-          "rationale": "A client who just had chest pain is not abandoned."
+          "text": "Do another full cardiac assessment on Client A before any other client is seen.",
+          "rationale": "A new chest-pain client needs that first assessment. Pain has resolved and the tracing was accepted, so repeating it before every other task delays stable care that is still due."
         },
         {
           "id": "a4",
-          "text": "Ask Client E to triage the board.",
-          "rationale": "The client does not assign the unit."
+          "text": "Complete Client C's discharge teaching before the oral medicines are given.",
+          "rationale": "Discharge teaching is RN work and matters before the client leaves. It does not come ahead of medicines that are already due for a stable client."
         },
         {
           "id": "adelay",
-          "text": "Finish the rest of the medication round before returning to this client.",
-          "rationale": "This situation cannot wait until the rest of the round is finished."
+          "text": "Audit all five charts for completeness before the remaining tasks are assigned.",
+          "rationale": "Chart review is part of charge work later in the shift. It does not come before medicines and hygiene that are still undone."
         }
       ],
       "conditions": [
         {
           "id": "c1",
           "text": "The unstable client has improved and the remaining work is stable care.",
-          "rationale": "Pain-free with an accepted tracing changes the priority."
+          "rationale": "Pain has resolved and the provider accepted the tracing, so the priority shifts to stable care that is still due, with the original client still watched."
         },
         {
           "id": "c2",
-          "text": "Client A is in cardiac arrest.",
-          "rationale": "The update says pain-free, not pulseless."
+          "text": "Client A still needs uninterrupted RN presence because the pain could return.",
+          "rationale": "Return of pain would pull the RN back, and that client is still watched. Continuous presence after the pain has resolved would leave the other due care undone."
         },
         {
           "id": "c3",
-          "text": "No clients remain.",
-          "rationale": "Four other needs were on the board."
+          "text": "Client E's anger is now the urgent safety problem on the board.",
+          "rationale": "Anger is addressed so it does not escalate. It is not more urgent than unfinished medicines once the chest pain has eased. A threat of harm would be a different priority."
         },
         {
           "id": "cnear",
-          "text": "A long-standing problem that does not explain today's sudden change",
-          "rationale": "A chronic diagnosis does not, by itself, account for the new emergency."
+          "text": "Client C's unfinished teaching is the priority problem left on the board.",
+          "rationale": "Teaching matters before discharge. It is not ahead of due medicines and hygiene. It would lead if those tasks were done and discharge were imminent."
         }
       ],
       "parameters": [
         {
           "id": "p1",
           "text": "Client A's pain and vital signs stay acceptable.",
-          "rationale": "You still watch the person who had pain."
+          "rationale": "Pain and vital signs are still followed for the client who had chest pain. Resolution on one check does not end that watch."
         },
         {
           "id": "p2",
           "text": "Client D receives the oral medicines.",
-          "rationale": "That task gets done."
+          "rationale": "The oral medicines being given is the outcome that shows the remaining licensed task was completed."
         },
         {
           "id": "p3",
-          "text": "Whether the waiting-room television is on.",
-          "rationale": "A television does not show which client the nurse should see first."
+          "text": "Whether Client C can repeat yesterday's teaching.",
+          "rationale": "Teach-back is a fair check before discharge. It does not show that the due medicines and the bath were finished."
         },
         {
           "id": "p4",
           "text": "Whether anyone was assigned a task outside the rules in the staff tab.",
-          "rationale": "Scope is still monitored."
+          "rationale": "Scope is still watched so no one is given work the staff tab forbids. That supervision does not replace checking that the medicines and the bath were done."
         },
         {
           "id": "plater",
-          "text": "The date of the next routine clinic visit",
-          "rationale": "A future routine visit does not show whether this acute problem is easing."
+          "text": "Whether Client E is comfortable after a blanket is brought.",
+          "rationale": "Comfort after a blanket is a real outcome for that request. It is not the parameter that shows the remaining clinical tasks were done safely."
         }
       ],
       "correct": {

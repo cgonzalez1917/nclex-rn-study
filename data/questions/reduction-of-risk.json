@@ -13,26 +13,26 @@
       {
         "id": "a",
         "text": "Stop the transfusion and keep the vein open with normal saline through new tubing.",
-        "rationale": "A possible hemolytic reaction means the blood stops immediately. New saline tubing keeps the vein open without pushing more blood."
+        "rationale": "Back pain, fever, and hypotension are treated as a possible hemolytic reaction. The blood stops immediately, and new saline tubing keeps the vein open without pushing more of that unit."
       },
       {
         "id": "b",
-        "text": "Slow the blood and give acetaminophen so the transfusion can finish.",
-        "rationale": "Back pain, fever, and shock are not treated by slowing the unit. The unit is stopped."
+        "text": "Slow the transfusion, give the ordered acetaminophen, and finish the unit if the back pain eases.",
+        "rationale": "Slowing the unit and giving acetaminophen treats this like a mild febrile reaction and lets incompatible blood continue. That approach is considered only after a hemolytic reaction has been ruled out and the provider and blood bank have directed it, which is not the first action here."
       },
       {
         "id": "c",
-        "text": "Speed the transfusion so the reaction passes faster.",
-        "rationale": "More incompatible blood worsens a hemolytic reaction."
+        "text": "Stop the blood, keep the vein open with the same tubing, and restart the unit when the blood pressure improves.",
+        "rationale": "Stopping the blood is right. The same tubing still holds blood, and that unit is not restarted when the pressure improves. New saline tubing keeps the vein open. A new unit is considered only after the blood bank clears it."
       },
       {
         "id": "d",
-        "text": "Remove the intravenous catheter and discard the blood bag in the trash.",
-        "rationale": "The bag and tubing are saved and returned per blood-bank policy. The vein is kept open."
+        "text": "Disconnect the unit, discard it with ordinary trash, and remove the intravenous catheter.",
+        "rationale": "The bag and tubing are saved and returned as the blood bank directs, not discarded as ordinary trash, and the vein is kept open. Removing a catheter is reasonable when the site has infiltrated and another site is available, not as the reaction response."
       }
     ],
     "correct": "a",
-    "rationale": "Stop the blood, run saline with new tubing, take vital signs, and notify the provider and the blood bank. Do not restart that unit. Fever and flank pain with hypotension suggest an acute hemolytic reaction. Two nurses check the blood and the client before a transfusion starts, and a unit is completed within 4 hours.",
+    "rationale": "Fifteen minutes into the transfusion, back pain, fever, and blood pressure of 82/48 mm Hg are treated as a possible acute hemolytic reaction. The nurse stops the blood and keeps the vein open with normal saline through new tubing. Slowing the unit to give acetaminophen, restarting that unit through the same tubing, and throwing the bag away are the wrong moves. Vital signs are taken and the provider and the blood bank are notified. That unit is not restarted. Takeaway: Stop the blood, run saline through new tubing, and do not restart that unit.",
     "specialty": "med-surg",
     "exhibit": {
       "title": "Current vital signs",
@@ -61,27 +61,27 @@
     "options": [
       {
         "id": "a",
-        "text": "Give the scheduled oral potassium supplement.",
-        "rationale": "More potassium will worsen a dangerous level."
+        "text": "Give intravenous calcium to protect the heart, then give the scheduled oral potassium while the monitor is attached.",
+        "rationale": "Calcium, if ordered, can protect the heart and does not remove potassium. Giving the scheduled oral potassium makes a level of 6.6 worse. Oral potassium is reasonable when the level is low, not with peaked T waves."
       },
       {
         "id": "b",
         "text": "Place the client on a cardiac monitor, notify the provider, and hold potassium.",
-        "rationale": "Severe hyperkalemia can progress to a wide QRS and cardiac arrest. Monitoring and stopping potassium come first."
+        "rationale": "Severe hyperkalemia with peaked T waves can progress to a wide QRS and arrest. A cardiac monitor, a call to the provider, and holding potassium come first."
       },
       {
         "id": "c",
-        "text": "Encourage a salt substitute that contains potassium.",
-        "rationale": "Potassium salt substitutes raise the level further."
+        "text": "Give the ordered binder and attach a cardiac monitor in the morning if the potassium is still high.",
+        "rationale": "A binder may be ordered later to remove potassium. Waiting until morning labs to attach a monitor leaves the heart unwatched. A morning recheck is reasonable after treatment has started, not before any monitoring."
       },
       {
         "id": "d",
-        "text": "Start the client on a brisk walk to use up the potassium.",
-        "rationale": "Exercise is not the treatment for a potassium of 6.6 with ECG changes."
+        "text": "Recheck the potassium before calling, in case the specimen hemolyzed, and hold the monitor unless the repeat is also high.",
+        "rationale": "A hemolyzed specimen can fake a high potassium when the client looks well and the tracing is normal. Peaked T waves mean the nurse monitors, holds potassium, and calls. A redraw can be sent at the same time. It does not come before the monitor."
       }
     ],
     "correct": "b",
-    "rationale": "Peaked T waves and a high potassium are an emergency. Monitor the heart, hold potassium, and give the ordered treatment, which may include calcium to protect the heart and insulin with glucose to shift potassium into cells. Calcium does not remove potassium by itself.",
+    "rationale": "Potassium of 6.6 mEq/L with peaked T waves is an emergency. The nurse places a cardiac monitor, notifies the provider, and holds potassium. Calcium followed by the scheduled oral potassium, a binder with the monitor delayed until morning, and a redraw before any monitoring leave more potassium coming or the heart unwatched. Calcium, if ordered, protects the heart and does not remove potassium by itself. Insulin with glucose may be ordered to shift potassium. Takeaway: Peaked T waves with a high potassium mean monitor, hold potassium, and call.",
     "specialty": "critical-care",
     "exhibit": {
       "title": "Laboratory results",
@@ -106,31 +106,31 @@
     "tags": [
       "evisceration"
     ],
-    "stem": "The nurse is caring for a client whose abdominal incision suddenly opens, and loops of bowel protrude. What should the nurse do first?",
+    "stem": "The nurse is caring for a client whose abdominal incision suddenly opens and loops of bowel protrude. What should the nurse do first?",
     "options": [
       {
         "id": "a",
         "text": "Have the client lie low with the knees bent, cover the bowel with sterile saline-moistened gauze, and call the provider. Do not push the bowel back in.",
-        "rationale": "This position reduces strain. Moist sterile gauze protects the bowel. The provider takes the client to surgery. The nurse does not replace organs."
+        "rationale": "Low position with the knees bent reduces strain. Sterile saline-moistened gauze keeps the bowel from drying. The nurse calls the provider and does not push the bowel back. Surgery is the repair."
       },
       {
         "id": "b",
-        "text": "Push the bowel back in and apply a dry dressing.",
-        "rationale": "Replacing the bowel at the bedside and using a dry dressing can injure tissue."
+        "text": "Cover the bowel with sterile saline gauze and gently replace any loops that are still pink, then call the provider.",
+        "rationale": "Saline-moistened gauze is the right cover. Guiding pink loops back at the bedside can injure the bowel. The provider returns the organs in surgery. Bedside replacement is not a nursing step, even when the color looks good."
       },
       {
         "id": "c",
-        "text": "Help the client walk so gravity pulls the bowel in.",
-        "rationale": "Walking increases the risk of more protrusion and is not the treatment."
+        "text": "Help the client into high Fowler position so gravity holds the bowel in, and call the surgeon after the next vital signs.",
+        "rationale": "High Fowler position increases abdominal pressure. The client lies low with the knees bent. Calling after the next scheduled vital signs delays an emergency. Routine vital signs are reasonable for a closed, dry dressing, not for bowel outside the body."
       },
       {
         "id": "d",
-        "text": "Give the client a full meal so healing starts.",
-        "rationale": "The client is kept from eating because emergency surgery is likely."
+        "text": "Keep the client from eating, apply a dry sterile dressing, and stay until the surgeon returns the call.",
+        "rationale": "Nothing by mouth is correct because emergency surgery is likely. A dry dressing dries the bowel. Staying with the client is right and does not fix the dry cover. Moist sterile gauze and an immediate call are the missing pieces."
       }
     ],
     "correct": "a",
-    "rationale": "Evisceration is an emergency. Low Fowler position with knees bent, sterile saline gauze, vital signs, nothing by mouth, and an immediate call to the provider. Do not push the organs back.",
+    "rationale": "Bowel protruding through the incision is an evisceration. The nurse has the client lie low with the knees bent, covers the bowel with sterile saline-moistened gauze, and calls the provider without pushing the bowel back. Replacing pink loops, high Fowler position, and a dry dressing add injury or delay. The client takes nothing by mouth because emergency surgery is likely. Takeaway: Use a low position and moist sterile gauze, call immediately, and do not push the organs back.",
     "specialty": "med-surg"
   },
   {
@@ -147,26 +147,26 @@
       {
         "id": "a",
         "text": "Cover the site promptly with a sterile occlusive dressing and call the provider.",
-        "rationale": "An occlusive dressing closes the opening so air is not pulled into the chest. Taping a dressing on three sides is for an open chest wound, not for a chest tube site."
+        "rationale": "A sterile occlusive dressing covers the open site so air is not pulled into the chest, and the provider is called. This is the first action when the tube has left the chest."
       },
       {
         "id": "b",
-        "text": "Clamp the remaining tubing and leave the site open to air.",
-        "rationale": "Routine clamping is avoided, and an open site can pull air into the chest."
+        "text": "Tape a sterile dressing on three sides and have the client cough and deep breathe to re-expand the lung.",
+        "rationale": "A dressing taped on three sides is for an open chest wound, so air can escape. A chest tube that has come out is covered with a sterile occlusive dressing. Coughing and deep breathing do not re-expand the lung through an open site and can wait until the site is covered and help is there."
       },
       {
         "id": "c",
-        "text": "Reinsert the tube using clean gloves and no sterile supplies.",
-        "rationale": "The nurse does not reinsert a chest tube at the bedside this way."
+        "text": "Place the free end of the tubing in sterile water and leave the insertion site open to air.",
+        "rationale": "Sterile water on the free end of the tubing is the step when the drainage system breaks and the tube is still in the client. It does not seal an insertion site that is open to air. Water seal is reasonable for a cracked chamber, not for a tube on the bed."
       },
       {
         "id": "d",
-        "text": "Place the client flat and start a large oral fluid bolus.",
-        "rationale": "Position and oral fluids do not seal an open chest-tube site."
+        "text": "Clamp the remaining tubing, cover the site with dry gauze, and get a chest x-ray before calling.",
+        "rationale": "Clamping can trap air, dry gauze is not the occlusive cover, and an x-ray does not come before the dressing and the call. An x-ray is reasonable after the site is covered and the provider is involved."
       }
     ],
     "correct": "a",
-    "rationale": "If a chest tube comes out, cover the site with a sterile occlusive dressing and get help. Taping a dressing on three sides is used for an open chest wound, not for a chest tube that has come out. If the drainage system cracks, place the end of the tube in sterile water. Keep the system below the chest. Gentle tidaling can be expected. Continuous bubbling in the water seal suggests a leak.",
+    "rationale": "When the chest tube is pulled out, the nurse covers the site promptly with a sterile occlusive dressing and calls the provider. A dressing taped on three sides, tubing in sterile water with the site left open, and clamping under dry gauze are the wrong tools for a tube that has left the chest. Three-sided taping is for an open chest wound. Sterile water is for a broken drainage system while the tube is still in place. Takeaway: A dislodged chest tube gets a sterile occlusive dressing and a call.",
     "specialty": "med-surg"
   },
   {
@@ -183,26 +183,26 @@
       {
         "id": "a",
         "text": "The pulse distal to the cast is no longer palpable.",
-        "rationale": "Pulselessness is late. Treatment should not wait for the pulse to disappear."
+        "rationale": "A distal pulse that is no longer palpable is a late sign. Treatment should not wait until the pulse disappears. Earlier pain and sensory change already require a call."
       },
       {
         "id": "b",
         "text": "Pain increases when the toes are passively stretched, and the pulse is still present.",
-        "rationale": "Pain with passive stretch is an earlier sign. A present pulse does not make it late."
+        "rationale": "Pain when the toes are passively stretched, with the pulse still present, is an earlier sign. A present pulse does not make it late and does not rule the problem out. This finding is reported immediately."
       },
       {
         "id": "c",
-        "text": "The client asks for a blanket.",
-        "rationale": "A request for a blanket is not a sign of compartment syndrome."
+        "text": "The toes are pale and cool and the client reports numbness, while a distal pulse is still easy to feel.",
+        "rationale": "Pale cool toes and numbness are serious and are reported while the pulse is still easy to feel, so they are earlier than the late sign. They would be part of the late picture only after the pulse is gone. A present pulse means the call should already have happened."
       },
       {
         "id": "d",
-        "text": "The client reports mild itching under the cast that is unchanged from yesterday.",
-        "rationale": "Stable mild itching is not the late vascular sign."
+        "text": "Pain is severe and unrelieved by the ordered opioid, the limb is swollen, and the pulse is weaker but still palpable.",
+        "rationale": "Severe unrelieved pain, swelling, and a weaker but palpable pulse are earlier than loss of the pulse. Unrelieved pain is a reason to call now. This set would be the late sign only if the pulse could no longer be felt."
       }
     ],
     "correct": "a",
-    "rationale": "Pain with passive stretch can appear while the pulse is still present, so a present pulse does not rule the problem out. Loss of the distal pulse is a late sign. Itching and a request for a blanket are not the syndrome.",
+    "rationale": "A pulse distal to the cast that is no longer palpable is a late sign of compartment syndrome. Pain when the toes are passively stretched, pale cool toes with numbness, and severe unrelieved pain with a pulse that is still palpable can all be present earlier, while circulation is still detectable. Takeaway: Do not wait for a missing pulse; pain on passive stretch with a present pulse is already an emergency.",
     "specialty": "med-surg"
   },
   {
@@ -214,31 +214,31 @@
     "tags": [
       "autonomic"
     ],
-    "stem": "The nurse is teaching a client with a spinal cord injury above the chest how to reduce the chance of autonomic dysreflexia at home. Which statement shows understanding?",
+    "stem": "The nurse is teaching a client with a spinal cord injury above the chest how to limit harm from autonomic dysreflexia at home. Which statement shows the best understanding?",
     "options": [
       {
         "id": "a",
         "text": "If I get a pounding headache, I will sit up, loosen tight clothes, check my bladder drainage, and get help.",
-        "rationale": "Those are the first home steps for possible dysreflexia."
+        "rationale": "Sitting up, loosening tight clothes, checking bladder drainage, and getting help are the first home steps for a pounding headache that may be dysreflexia."
       },
       {
         "id": "b",
-        "text": "I will lie flat and raise my legs until the headache passes.",
-        "rationale": "A flat position can worsen the high blood pressure."
+        "text": "If I get a pounding headache, I will lie down, loosen tight clothes, check my bladder, and call if it is still there in an hour.",
+        "rationale": "Loosening clothes and checking the bladder are right. Lying down and waiting an hour keeps the blood pressure high. Those checks are done after sitting up, and help is obtained rather than timed for an hour. Lying flat would be reasonable for a low blood pressure, not for this headache."
       },
       {
         "id": "c",
-        "text": "I will drink extra fluid and wait, because that is the only step.",
-        "rationale": "Fluid alone does not treat dysreflexia, and waiting without help is unsafe."
+        "text": "If I get a pounding headache, I will sit up and take my as-needed blood-pressure pill before I tell anyone.",
+        "rationale": "Sitting up is right. Taking a blood-pressure pill before telling anyone delays help and may not match the ordered plan. Any home medicine is used as the provider directed, after the client has sat up and called, not instead of the call."
       },
       {
         "id": "d",
-        "text": "I will stay flat and start a bowel program before I tell anyone about the headache.",
-        "rationale": "The client sits up and looks for a trigger. A bowel program is not started flat as the first step."
+        "text": "If I get a pounding headache, I will stay flat, finish my bowel program, and call when the program is done.",
+        "rationale": "A full bowel can be a trigger, and the program is not started while the client stays flat. The client sits up first and gets help. The bowel program is done as taught when there is no hypertensive emergency, or once the client is upright and help is coming."
       }
     ],
     "correct": "a",
-    "rationale": "A pounding headache can mean dysreflexia. The client sits up, loosens tight clothing, and checks the bladder, then gets help. Lying flat or waiting with fluids alone is not the plan.",
+    "rationale": "A pounding headache in this client can mean autonomic dysreflexia. The understanding to reinforce is to sit up, loosen tight clothes, check bladder drainage, and get help. Lying down for an hour, taking a blood-pressure pill before telling anyone, and staying flat to finish a bowel program keep the pressure up. Takeaway: Sit up first, loosen clothing, check the bladder, and get help; do not lie flat.",
     "specialty": "med-surg"
   },
   {
@@ -276,31 +276,31 @@
         ]
       ]
     },
-    "stem": "How should the nurse interpret this gas?",
+    "stem": "The nurse is reviewing this arterial blood gas. Which interpretation is best?",
     "options": [
       {
         "id": "a",
         "text": "Uncompensated metabolic acidosis.",
-        "rationale": "The pH is low, the bicarbonate is low, and the carbon dioxide is still normal, so the lungs have not compensated."
+        "rationale": "The pH is low, the bicarbonate is low, and the carbon dioxide is still inside the adult reference range, so the lungs have not compensated. That is uncompensated metabolic acidosis."
       },
       {
         "id": "b",
         "text": "Uncompensated respiratory alkalosis.",
-        "rationale": "Respiratory alkalosis would show a high pH and a low carbon dioxide."
+        "rationale": "Uncompensated respiratory alkalosis would show a high pH and a low carbon dioxide. That label belongs to a different gas, not to a low pH with a carbon dioxide of 40 mm Hg."
       },
       {
         "id": "c",
         "text": "Fully compensated respiratory acidosis.",
-        "rationale": "Fully compensated means the pH is back in the normal range. This pH is still low."
+        "rationale": "Fully compensated respiratory acidosis would bring the pH back into the reference range, with a high carbon dioxide and a high bicarbonate. This pH is still 7.30, and the carbon dioxide is not high. Compensation would be the label only after the pH returned to range."
       },
       {
         "id": "d",
         "text": "Uncompensated metabolic alkalosis.",
-        "rationale": "Metabolic alkalosis would show a high pH and a high bicarbonate."
+        "rationale": "Uncompensated metabolic alkalosis would show a high pH and a high bicarbonate. This pH and this bicarbonate are both low. Alkalosis is the label when the pH is high."
       }
     ],
     "correct": "a",
-    "rationale": "A low pH with a low bicarbonate and a normal carbon dioxide is uncompensated metabolic acidosis. Usual adult ranges are pH 7.35 to 7.45, PaCO2 35 to 45 mm Hg, and HCO3 21 to 28 mEq/L.",
+    "rationale": "The pH is 7.30, below the adult reference of 7.35 to 7.45, the bicarbonate is 18 mEq/L, below 21 to 28, and the PaCO2 is 40 mm Hg, inside 35 to 45. The low bicarbonate explains the low pH, and the carbon dioxide has not moved to compensate, so this is uncompensated metabolic acidosis. Respiratory alkalosis and metabolic alkalosis need a high pH, and fully compensated respiratory acidosis needs a pH back in range with a high carbon dioxide. Takeaway: A low pH, a low bicarbonate, and a normal carbon dioxide is uncompensated metabolic acidosis.",
     "specialty": "med-surg"
   },
   {
@@ -312,31 +312,31 @@
     "tags": [
       "thyroid"
     ],
-    "stem": "The nurse is caring for this client. Two hours after a thyroidectomy, which equipment is most important to have at the bedside?",
+    "stem": "The nurse is caring for a client two hours after a thyroidectomy. Which equipment is most important to have at the bedside?",
     "options": [
       {
         "id": "a",
         "text": "A tracheostomy tray and suction.",
-        "rationale": "Airway swelling or a hematoma can close the airway. A trach set and suction are kept ready."
+        "rationale": "Airway swelling or a hematoma can close the airway after thyroidectomy. A tracheostomy tray and suction are kept at the bedside before stridor starts."
       },
       {
         "id": "b",
-        "text": "A walker and a raised toilet seat.",
-        "rationale": "Mobility equipment is not the emergency priority right after thyroid surgery."
+        "text": "A calcium supply at the bedside, with the tracheostomy tray brought only if stridor begins.",
+        "rationale": "Calcium is kept available because tingling and spasm can mean low calcium, and it does not replace the tracheostomy tray. The tray is at the bedside before stridor, not after. Calcium is given when ordered for low calcium, with the airway supplies already there."
       },
       {
         "id": "c",
-        "text": "A heating pad for the neck.",
-        "rationale": "Heat on a fresh neck incision is not safe and can increase bleeding."
+        "text": "Suction and an oral airway only, because a tracheostomy tray is a provider procedure and can wait down the hall.",
+        "rationale": "Suction belongs at the bedside. An oral airway does not replace a tracheostomy tray when swelling can close the airway in the neck. An oral airway is reasonable for an upper-airway obstruction in a different emergency, and the tray still has to be in the room."
       },
       {
         "id": "d",
-        "text": "A large meal tray to test swallowing.",
-        "rationale": "A large meal is not the priority, and swallowing is assessed carefully."
+        "text": "A blood pressure cuff and a penlight, so neck swelling can be charted at the next assessment.",
+        "rationale": "A blood pressure cuff and a penlight do not open an airway. Swelling is checked now, including behind the neck, and the emergency supplies are already there. Routine vital-sign tools are reasonable on schedule, in addition to the airway equipment."
       }
     ],
     "correct": "a",
-    "rationale": "After thyroidectomy, watch the airway, check behind the neck for bleeding, and keep emergency airway supplies ready. Tingling and muscle spasm can mean low calcium if the parathyroids were disturbed.",
+    "rationale": "Two hours after a thyroidectomy, a tracheostomy tray and suction are the priority bedside equipment because swelling or a hematoma can close the airway. Calcium without the tray in the room, an oral airway alone, and a cuff and penlight for later charting leave the airway unprepared. Tingling and muscle spasm can mean low calcium if the parathyroids were disturbed, and that supply does not replace the airway setup. Takeaway: After thyroidectomy, keep a tracheostomy tray and suction at the bedside before trouble starts.",
     "specialty": "med-surg"
   },
   {
@@ -348,32 +348,32 @@
     "tags": [
       "transfusion"
     ],
-    "stem": "The nurse is reviewing the client record. Which steps are part of a safe red-cell transfusion? Select all that apply.",
+    "stem": "The nurse is reviewing the plan for a red-cell transfusion. Which steps are part of a safe transfusion? Select all that apply.",
     "options": [
       {
         "id": "a",
         "text": "Two qualified staff members check the blood and the client at the bedside.",
-        "rationale": "Independent double identification catches the wrong unit."
+        "rationale": "Two qualified staff members check the blood and the client at the bedside. That independent check is a safe step and catches the wrong unit."
       },
       {
         "id": "b",
         "text": "Take baseline vital signs and stay with the client for the first 15 minutes.",
-        "rationale": "Many severe reactions start early. The nurse is present."
+        "rationale": "Baseline vital signs and staying with the client for the first 15 minutes are safe steps. Many severe reactions start early."
       },
       {
         "id": "c",
         "text": "Finish the unit within 4 hours.",
-        "rationale": "A unit that runs longer than 4 hours raises the risk of bacterial growth and is not continued past the limit."
+        "rationale": "Finishing the unit within 4 hours is a safe step. A unit that runs longer raises the risk of bacterial growth and is not continued past that limit."
       },
       {
         "id": "d",
-        "text": "Warm the blood in a microwave.",
-        "rationale": "Microwaving hemolyzes blood. Only an approved warmer is used when warming is ordered."
+        "text": "Warm the unit in a basin of hot tap water if the client feels cold, then start it.",
+        "rationale": "Hot tap water can damage blood. Only an approved blood warmer is used when warming is ordered. A blanket for the client is the comfort measure. A hot basin is not a safe step."
       },
       {
         "id": "e",
-        "text": "Use the client's other medications in the same tubing as the blood.",
-        "rationale": "Only normal saline is infused with blood. Other drugs are not mixed in the blood tubing."
+        "text": "Connect the ordered intravenous antibiotic into the blood tubing so a second line is not needed.",
+        "rationale": "Only normal saline is infused with blood. An antibiotic needs its own access or a separate time. Adding it to the blood tubing is not a safe step. A second line is reasonable when an antibiotic is due during the transfusion."
       }
     ],
     "correct": [
@@ -381,7 +381,7 @@
       "b",
       "c"
     ],
-    "rationale": "Check the blood with a second person, get baseline vital signs, stay for the early minutes, use saline, and finish within 4 hours. Do not microwave blood or add medications to the blood line.",
+    "rationale": "Safe steps are a two-person bedside check of the blood and the client, baseline vital signs with the nurse present for the first 15 minutes, and finishing the unit within 4 hours. Warming the unit in hot tap water, and adding an antibiotic to the blood tubing, are not safe. Only normal saline runs with blood, and an approved warmer is used if warming is ordered. Takeaway: Check the blood with a second person, stay for the early minutes, use saline, and finish within 4 hours.",
     "specialty": "med-surg"
   },
   {
@@ -398,27 +398,27 @@
       {
         "id": "a",
         "text": "Have the client empty the bladder before the procedure.",
-        "rationale": "An empty bladder is less likely to be punctured."
+        "rationale": "The client empties the bladder before the needle so the bladder is less likely to be punctured. That action is taken."
       },
       {
         "id": "b",
         "text": "Check vital signs and weight before and after.",
-        "rationale": "Large fluid removal can drop blood pressure. Weight shows how much fluid left."
+        "rationale": "Vital signs and weight before and after show how the client tolerated fluid removal and how much fluid left. Both checks are taken. A large removal can drop blood pressure."
       },
       {
         "id": "c",
         "text": "Confirm consent and that the client can describe the procedure in simple terms.",
-        "rationale": "The nurse verifies that consent is in place and the client is not confused about what will happen."
+        "rationale": "The nurse confirms that consent is in place and that the client can describe the procedure in simple terms. That check is part of safe preparation."
       },
       {
         "id": "d",
-        "text": "Encourage a full bladder so the provider has a landmark.",
-        "rationale": "A full bladder is a risk, not a landmark, for paracentesis."
+        "text": "Leave the bladder full so it is easier to see on ultrasound, and empty it after the fluid is removed.",
+        "rationale": "A full bladder is more likely to be punctured. It is emptied before the needle, not kept full for ultrasound. A full bladder is the preparation for a different pelvic study, not for paracentesis."
       },
       {
         "id": "e",
-        "text": "Have the client eat a large meal immediately before the needle is inserted.",
-        "rationale": "A large meal is not required and may be uncomfortable. Follow the fasting instruction if one was given."
+        "text": "Check vital signs and weight once before the procedure, and again at the end of the shift if the client feels dizzy.",
+        "rationale": "Vital signs and weight are repeated soon after the fluid is removed, because blood pressure can drop as volume leaves. Waiting until the end of the shift if the client feels dizzy misses that window. A later set is reasonable in addition to the immediate check, not in place of it."
       }
     ],
     "correct": [
@@ -426,7 +426,7 @@
       "b",
       "c"
     ],
-    "rationale": "Before paracentesis, empty the bladder, confirm consent, and record vital signs and weight. Afterward, watch for low blood pressure and bleeding.",
+    "rationale": "Before a paracentesis the client empties the bladder, consent is confirmed, and vital signs and weight are recorded and then repeated after the procedure. Leaving the bladder full for ultrasound, and delaying the post-procedure check until the end of the shift, are the wrong plan. Takeaway: Empty the bladder before a paracentesis, and compare vital signs and weight before and after.",
     "specialty": "med-surg"
   },
   {
@@ -443,27 +443,27 @@
       {
         "id": "a",
         "text": "Do not massage the calf.",
-        "rationale": "Massage can move a clot toward the lungs."
+        "rationale": "The calf is not massaged. Massage can move a clot toward the lungs. Avoiding massage is an action to take."
       },
       {
         "id": "b",
         "text": "Raise the head of the bed, give oxygen if the saturation is low, and notify the provider.",
-        "rationale": "Sudden dyspnea with a swollen calf may be a pulmonary embolus. Oxygen and a rapid call are appropriate."
+        "rationale": "Sudden shortness of breath with a swollen calf may be a clot in the lung. Raising the head of the bed, giving oxygen if the saturation is low, and notifying the provider are actions to take."
       },
       {
         "id": "c",
         "text": "Start the ordered anticoagulant and follow the activity order.",
-        "rationale": "Anticoagulation is the usual treatment once ordered. Strict bed rest is no longer automatic once treatment has started. Follow the order."
+        "rationale": "The ordered anticoagulant is started, and activity follows the order. Strict bed rest is not automatic once treatment has started. Following that order is an action to take."
       },
       {
         "id": "d",
         "text": "Apply sequential compression devices to the swollen calf and turn them to high.",
-        "rationale": "A device is not placed on a leg that may already have a clot."
+        "rationale": "Sequential compression is used to prevent a clot in a leg that does not already have signs of one. It is not placed on this warm swollen calf. The device might be discussed for the other leg later, after the provider's plan, not on the symptomatic leg."
       },
       {
         "id": "e",
-        "text": "Ask the client to do vigorous calf pumps to break up the clot.",
-        "rationale": "Aggressive pumping of a suspected clot is unsafe."
+        "text": "Have the client walk the hall to reduce the calf swelling before the provider calls back.",
+        "rationale": "Walking a client who is newly short of breath, before the provider sets the plan, can worsen oxygenation and does not shrink a clot. Ambulation may be allowed later when treatment has started and the activity order says so."
       }
     ],
     "correct": [
@@ -471,7 +471,7 @@
       "b",
       "c"
     ],
-    "rationale": "Do not massage a suspected clot. Treat sudden breathing trouble as an emergency. Anticoagulate as ordered. Do not put a compression device on that leg or try to 'break up' the clot with exercise.",
+    "rationale": "The nurse does not massage the calf, raises the head of the bed, gives oxygen if the saturation is low, notifies the provider, and starts the ordered anticoagulant while following the activity order. A compression device on the swollen calf, and walking the hall while short of breath before the provider calls back, are unsafe. Takeaway: Treat a swollen calf plus new shortness of breath as a possible clot in the lung, and do not compress or massage that leg.",
     "specialty": "med-surg"
   },
   {
@@ -483,7 +483,7 @@
     "tags": [
       "ecg"
     ],
-    "stem": "For each potassium problem, choose the ECG change the nurse watches for.",
+    "stem": "For each potassium result, choose the ECG change the nurse is most likely to watch for.",
     "columns": [
       {
         "id": "peak",
@@ -498,19 +498,19 @@
       {
         "id": "high",
         "text": "Potassium 6.4 mEq/L (adult reference 3.5 to 5.0 mEq/L)",
-        "rationale": "High potassium narrows and peaks the T wave and can widen the QRS."
+        "rationale": "Potassium 6.4 mEq/L is above the adult reference of 3.5 to 5.0 and is watched for peaked T waves, which can progress to a wider QRS. Flattened T waves and U waves are the low-potassium picture. More potassium is not given."
       },
       {
         "id": "low",
         "text": "Potassium 2.8 mEq/L (adult reference 3.5 to 5.0 mEq/L)",
-        "rationale": "Low potassium flattens the T wave and may add a U wave. It also increases the risk of digoxin toxicity."
+        "rationale": "Potassium 2.8 mEq/L is below the adult reference and is watched for flattened T waves and U waves. It also raises the risk of digoxin toxicity. Peaked T waves belong to the high level. Replacement follows the order and is never given as an intravenous push."
       }
     ],
     "correct": {
       "high": "peak",
       "low": "u"
     },
-    "rationale": "Hyperkalemia peaks the T wave. Hypokalemia flattens it and can produce U waves. Both are reported. Do not give more potassium when the level is already high.",
+    "rationale": "A potassium of 6.4 mEq/L is watched for peaked T waves, and a potassium of 2.8 mEq/L is watched for flattened T waves and U waves. Swapping those patterns, and giving more potassium when the level is already high, delays the right response. Both results are reported. Takeaway: Peaked T waves point to high potassium; flattened T waves and U waves point to low potassium.",
     "specialty": "med-surg"
   },
   {
@@ -527,76 +527,76 @@
       {
         "id": "a1",
         "text": "Stop the triggering anesthetic and give 100 percent oxygen.",
-        "rationale": "The trigger is removed and the client is hyperventilated with oxygen."
+        "rationale": "The triggering anesthetic is stopped and the client is given 100 percent oxygen. Those actions are selected. Continuing any dose of the trigger feeds the crisis."
       },
       {
         "id": "a2",
         "text": "Give dantrolene as ordered and start cooling measures.",
-        "rationale": "Dantrolene is the specific treatment. Cooling and treatment of high potassium follow the protocol."
+        "rationale": "Dantrolene as ordered is the specific treatment, and cooling is started. Those actions are selected. High potassium is treated by the protocol as well."
       },
       {
         "id": "a3",
-        "text": "Continue the same anesthetic so the surgery can finish.",
-        "rationale": "Continuing the trigger worsens the crisis."
+        "text": "Continue the volatile anesthetic at a lower concentration so the surgery can finish.",
+        "rationale": "A lower concentration of the same triggering anesthetic still feeds the crisis. The trigger is stopped. Finishing an elective case is reasonable only under a non-triggering plan after the client is stable, which is not this moment."
       },
       {
         "id": "a4",
-        "text": "Give more succinylcholine to relax the jaw.",
-        "rationale": "Succinylcholine is a trigger and is not the treatment."
+        "text": "Give an additional dose of succinylcholine to release the jaw rigidity.",
+        "rationale": "Succinylcholine can trigger malignant hyperthermia and is not the drug that treats the jaw rigidity. Dantrolene is the specific treatment when ordered. Another relaxant is an anesthesia decision for a different airway problem, not for this crisis."
       },
       {
         "id": "a5",
-        "text": "Apply warm blankets to raise the temperature further.",
-        "rationale": "The client is cooled, not warmed."
+        "text": "Apply a warming blanket so the rising temperature is supported until lab results return.",
+        "rationale": "The client is cooled, not warmed. A warming blanket is reasonable for ordinary postoperative hypothermia without rigidity or a rising end-tidal carbon dioxide."
       }
     ],
     "conditions": [
       {
         "id": "c1",
         "text": "Malignant hyperthermia",
-        "rationale": "Rigidity, rising carbon dioxide, and a climbing temperature during anesthesia fit malignant hyperthermia."
+        "rationale": "Jaw rigidity, rising end-tidal carbon dioxide, and a climbing temperature during a triggering anesthetic are malignant hyperthermia. That is the condition."
       },
       {
         "id": "c2",
-        "text": "Ordinary shivering",
-        "rationale": "Shivering does not include jaw rigidity and a sharp rise in carbon dioxide from a triggering anesthetic."
+        "text": "Thyroid storm",
+        "rationale": "Thyroid storm is hot and fast and is not tied to a triggering anesthetic and jaw rigidity. It is treated with different drugs. The anesthetic picture here is malignant hyperthermia."
       },
       {
         "id": "c3",
-        "text": "Hypoglycemia",
-        "rationale": "Hypoglycemia does not produce this anesthesia picture."
+        "text": "Early sepsis from the surgical wound",
+        "rationale": "Sepsis can cause fever later, with a wound infection. It does not start as masseter rigidity and a sharp rise in end-tidal carbon dioxide in the operating room. Wound checks matter later and are not this crisis."
       },
       {
         "id": "c4",
-        "text": "Mild anxiety",
-        "rationale": "Anxiety does not cause masseter rigidity under anesthesia."
+        "text": "Awareness from anesthetic that is too light",
+        "rationale": "Awareness under light anesthesia is a different problem and does not produce this rigidity and carbon dioxide pattern. Deepening anesthesia would be the wrong direction here, because the triggering agent has to stop."
       }
     ],
     "parameters": [
       {
         "id": "p1",
         "text": "End-tidal carbon dioxide and temperature",
-        "rationale": "Carbon dioxide often rises before the temperature. Both are followed."
+        "rationale": "End-tidal carbon dioxide often rises before the temperature. Both are followed and are selected."
       },
       {
         "id": "p2",
         "text": "Heart rhythm and urine output",
-        "rationale": "The crisis can cause dangerous rhythms and muscle breakdown that darkens the urine."
+        "rationale": "Dangerous rhythms and muscle breakdown that darkens the urine are followed. Heart rhythm and urine output are selected."
       },
       {
         "id": "p3",
-        "text": "Favorite music",
-        "rationale": "Music preference is not a crisis parameter."
+        "text": "Fingerstick glucose every hour as the main crisis measure",
+        "rationale": "Hourly glucose matters in insulin treatment and does not show whether this crisis is easing. Carbon dioxide and temperature do. Glucose checks are reasonable for a different emergency."
       },
       {
         "id": "p4",
-        "text": "Hair color",
-        "rationale": "Hair color is irrelevant."
+        "text": "Pupil size and speech as the measure of whether the crisis is easing",
+        "rationale": "Pupils and speech are neurologic checks. They are reasonable after a head injury or a stroke. They are not the measures of this anesthetic crisis."
       },
       {
         "id": "p5",
-        "text": "Shoe size",
-        "rationale": "Shoe size is irrelevant."
+        "text": "Wound drainage and dressing integrity as the priority parameters",
+        "rationale": "Dressing drainage matters if the concern is surgical bleeding. It is not the priority parameter set for malignant hyperthermia. Rhythm, urine, carbon dioxide, and temperature are."
       }
     ],
     "correct": {
@@ -610,7 +610,7 @@
         "p2"
       ]
     },
-    "rationale": "Malignant hyperthermia is a rare reaction to certain anesthetics and succinylcholine. Stop the trigger, give oxygen and dantrolene, cool the client, and watch carbon dioxide, temperature, rhythm, and urine.",
+    "rationale": "Jaw rigidity, rising end-tidal carbon dioxide, and a climbing temperature during a triggering anesthetic are malignant hyperthermia. The nurse stops the triggering anesthetic, gives 100 percent oxygen, gives dantrolene as ordered, and starts cooling. A lower dose of the same anesthetic, more succinylcholine, and a warming blanket make the crisis worse. Thyroid storm, early wound sepsis, and awareness from light anesthesia do not match this operating-room picture. The parameters are end-tidal carbon dioxide, temperature, heart rhythm, and urine output, not hourly glucose, pupils and speech, or dressing drainage. Takeaway: Stop the trigger, give oxygen and dantrolene, and cool the client.",
     "specialty": "critical-care"
   },
   {
@@ -622,7 +622,7 @@
     "tags": [
       "hypoglycemia"
     ],
-    "stem": "The nurse is caring for a client whose fingerstick glucose is 48 mg/dL (adult fasting reference about 70 to 99 mg/dL). Which actions should the nurse take?",
+    "stem": "The nurse is caring for a client whose fingerstick glucose is 48 mg/dL (adult fasting reference about 70 to 99 mg/dL). Which actions are the best response?",
     "parts": [
       {
         "kind": "text",
@@ -636,17 +636,17 @@
           {
             "id": "carb",
             "text": "about 15 grams of fast carbohydrate and rechecks glucose in 15 minutes",
-            "rationale": "This is the standard first treatment for a client who can swallow."
+            "rationale": "A client who is conscious and can swallow gets about 15 grams of fast carbohydrate, and the glucose is rechecked in about 15 minutes. That is the first treatment."
           },
           {
             "id": "ins",
-            "text": "an extra dose of insulin",
-            "rationale": "Insulin would lower glucose further."
+            "text": "the scheduled dose of insulin and a small snack",
+            "rationale": "Insulin lowers glucose further. The scheduled dose is held while the glucose is 48 mg/dL and is given later only as the plan says once the glucose has recovered. Insulin is the right drug for a high glucose, not for this one."
           },
           {
             "id": "walk",
-            "text": "a plan to exercise until the shaking stops",
-            "rationale": "Exercise can worsen hypoglycemia."
+            "text": "no carbohydrate now, with a recheck at the next meal",
+            "rationale": "Waiting until the next meal leaves symptomatic hypoglycemia untreated. A recheck belongs about 15 minutes after fast carbohydrate, not instead of giving it. Waiting is reasonable only after a treated glucose is back in a safe range and the client is eating."
           }
         ]
       },
@@ -662,17 +662,17 @@
           {
             "id": "iv",
             "text": "does not pour liquid into the mouth and gives intravenous dextrose or glucagon as ordered",
-            "rationale": "Oral fluid in an unconscious client can be aspirated. Parenteral treatment is used."
+            "rationale": "An unconscious client does not get liquid in the mouth. Intravenous dextrose or glucagon is given as ordered, and the airway is protected. Glucagon can cause vomiting, so the client is turned on the side."
           },
           {
             "id": "juice",
-            "text": "pours juice into the mouth",
-            "rationale": "Pouring juice into an unconscious mouth risks aspiration."
+            "text": "places glucose gel inside the cheek and rechecks in 30 minutes",
+            "rationale": "Gel in the cheek of an unconscious client can be aspirated, and 30 minutes is too long to wait. Gel is used when the client is awake enough to take it safely. This client needs intravenous dextrose or glucagon as ordered."
           },
           {
             "id": "wait",
-            "text": "waits an hour to see if the client wakes",
-            "rationale": "Severe hypoglycemia is not watched for an hour without treatment."
+            "text": "starts dextrose 5 percent at a keep-open rate and rechecks in one hour",
+            "rationale": "Dextrose 5 percent at a keep-open rate does not reliably correct a glucose of 48 mg/dL, and an hour is too long. A keep-open infusion is reasonable to maintain a line, not as the hypoglycemia treatment."
           }
         ]
       },
@@ -685,7 +685,7 @@
       "b1": "carb",
       "b2": "iv"
     },
-    "rationale": "Use 15 grams of fast sugar and a 15-minute recheck when the client can swallow. If the client cannot swallow, use intravenous dextrose or glucagon and protect the airway.",
+    "rationale": "If the client is conscious and can swallow, the nurse gives about 15 grams of fast carbohydrate and rechecks the glucose in about 15 minutes. If the client is unconscious, the nurse does not put liquid or gel in the mouth and gives intravenous dextrose or glucagon as ordered. The scheduled insulin, a recheck delayed until the next meal, cheek gel, and dextrose 5 percent at a keep-open rate do not correct this safely. Takeaway: Fast sugar and a 15-minute recheck if the client can swallow; intravenous dextrose or glucagon, and nothing in the mouth, if they cannot.",
     "specialty": "med-surg"
   },
   {
@@ -697,7 +697,7 @@
     "tags": [
       "postop"
     ],
-    "stem": "The nurse is caring for a client who is 6 hours after abdominal surgery. Which finding requires immediate follow-up with the surgeon?",
+    "stem": "The nurse is caring for a client who is 6 hours after abdominal surgery. Complete the statement about the finding that needs immediate follow-up with the surgeon.",
     "sentence": [
       {
         "kind": "text",
@@ -726,34 +726,34 @@
       {
         "id": "o1",
         "text": "a dressing that was dry an hour ago and is now saturated with blood",
-        "rationale": "New saturation suggests active bleeding."
+        "rationale": "A dressing that was dry an hour ago and is now saturated with blood is active bleeding until proven otherwise. That is the finding to report."
       },
       {
         "id": "o2",
         "text": "hemorrhage",
-        "rationale": "Rapid bleeding into or through a dressing is hemorrhage until proven otherwise."
+        "rationale": "Rapid saturation of a dressing is hemorrhage until the surgeon says otherwise. That is the meaning of the finding."
       },
       {
         "id": "o3",
-        "text": "a request for a blanket",
-        "rationale": "A blanket request is comfort, not a surgical emergency by itself."
+        "text": "a dime-sized dried stain that has not spread since surgery",
+        "rationale": "A dime-sized dried stain that has not spread can be outlined and watched. It is not the finding that makes the nurse call for hemorrhage. New saturation of a dressing that was dry is the call."
       },
       {
         "id": "o4",
-        "text": "a normal appetite",
-        "rationale": "Appetite is not the emergency finding."
+        "text": "expected postoperative oozing",
+        "rationale": "Expected oozing is a small, stable amount. Calling a saturated dressing ordinary oozing undercalls bleeding. A stable small spot is the finding that can be watched as oozing."
       },
       {
         "id": "o5",
-        "text": "successful healing",
-        "rationale": "Healing does not saturate a dressing with blood in an hour."
+        "text": "a heart rate of 88 and blood pressure of 118/70 with a small stain",
+        "rationale": "A heart rate of 88 and blood pressure of 118/70 with a small stain can be stable. Those numbers do not replace a call when a dressing has newly saturated. Stable signs are reassuring when the dressing is also dry."
       }
     ],
     "correct": {
       "b1": "o1",
       "b2": "o2"
     },
-    "rationale": "A newly saturated dressing, especially with a rising heart rate or falling blood pressure, is treated as bleeding. Reinforce the dressing, take vital signs, and call the surgeon. Do not remove the original dressing to look unless that is the order.",
+    "rationale": "The nurse calls the surgeon for a dressing that was dry an hour ago and is now saturated with blood, because it may mean hemorrhage. A dime-sized dried stain, expected oozing, and stable vital signs with a small stain are not that emergency. The nurse reinforces the dressing, takes vital signs, and does not remove the original dressing to look unless that is the order. Takeaway: A newly saturated dressing is treated as bleeding until the surgeon says otherwise.",
     "specialty": "med-surg"
   },
   {
@@ -771,32 +771,32 @@
         "id": "s1",
         "text": "A swelling at the incision and trouble breathing",
         "selectable": true,
-        "rationale": "A hematoma can compress the airway. This is an emergency."
+        "rationale": "Swelling at the incision with trouble breathing can be a hematoma compressing the airway. It is reported immediately and is selected."
       },
       {
         "id": "s2",
         "text": ". The client feels tingling around the mouth. ",
         "selectable": true,
-        "rationale": "Perioral tingling can be low calcium after parathyroid disturbance."
+        "rationale": "Tingling around the mouth can be low calcium after the parathyroids were disturbed. It is reported immediately and is selected."
       },
       {
         "id": "s3",
         "text": "The voice is a little hoarse but the airway is clear and the dressing is dry.",
         "selectable": true,
-        "rationale": "Mild hoarseness can happen from the tube. It is reported if it worsens, but the emergency findings are swelling, breathing trouble, and tingling."
+        "rationale": "A little hoarseness with a clear airway and a dry dressing can follow the breathing tube. It is watched and reported if it worsens. It is not selected as the immediate finding. Swelling, trouble breathing, and tingling are the emergencies."
       },
       {
         "id": "s4",
-        "text": " The client asks for ice chips and is swallowing safely.",
+        "text": " The neck dressing has a dime-sized spot of dried blood, and the client is swallowing saliva comfortably.",
         "selectable": true,
-        "rationale": "A safe request for ice chips is not an emergency."
+        "rationale": "A dime-sized spot of dried blood and comfortable swallowing of saliva are watched, not reported as an emergency. Increasing swelling, trouble breathing, and perioral tingling are the immediate calls. A small dried spot is reasonable to outline and recheck. This finding is not selected."
       }
     ],
     "correct": [
       "s1",
       "s2"
     ],
-    "rationale": "After thyroidectomy, airway swelling and signs of low calcium are reported at once. Mild hoarseness with a clear airway is watched. Emergency airway equipment stays at the bedside.",
+    "rationale": "Swelling at the incision with trouble breathing, and tingling around the mouth, are reported immediately after thyroidectomy. A little hoarseness with a clear airway and a dry dressing, and a dime-sized dried spot with comfortable swallowing, are watched. Emergency airway equipment stays at the bedside. Takeaway: Report airway swelling and signs of low calcium immediately; watch mild hoarseness when the airway is clear.",
     "specialty": "med-surg"
   },
   {
@@ -808,7 +808,7 @@
     "tags": [
       "labs"
     ],
-    "stem": "The nurse is reviewing the client record. Select the laboratory values that are outside the usual adult range and need follow-up.",
+    "stem": "The nurse is reviewing the client record. Select the laboratory values that are outside the usual adult range and that the nurse should follow up on immediately.",
     "columns": [
       "Test",
       "Result"
@@ -824,7 +824,7 @@
             "id": "k",
             "text": "6.2 mEq/L (adult reference 3.5 to 5.0 mEq/L)",
             "selectable": true,
-            "rationale": "6.2 is above the usual 3.5 to 5.0 mEq/L range and can affect the heart."
+            "rationale": "6.2 mEq/L is above the adult reference of 3.5 to 5.0 mEq/L printed beside it and can affect the heart, so it is selected. A potassium inside that range would not be the follow-up value."
           }
         ]
       },
@@ -838,7 +838,7 @@
             "id": "na",
             "text": "140 mEq/L (adult reference 135 to 145 mEq/L)",
             "selectable": true,
-            "rationale": "140 is inside the usual 135 to 145 mEq/L range."
+            "rationale": "140 mEq/L is inside the adult reference of 135 to 145 mEq/L printed beside it and is not selected. A sodium outside that printed range would be the value to flag."
           }
         ]
       },
@@ -852,7 +852,7 @@
             "id": "g",
             "text": "48 mg/dL (fasting adult reference about 70 to 99 mg/dL)",
             "selectable": true,
-            "rationale": "48 is well below a usual fasting range near 70 to 99 mg/dL and is treated as hypoglycemia."
+            "rationale": "48 mg/dL is far below the fasting adult reference of about 70 to 99 mg/dL printed beside it and is treated as hypoglycemia, so it is selected. A fasting glucose inside that range would not be the urgent value."
           }
         ]
       },
@@ -866,7 +866,7 @@
             "id": "p",
             "text": "250,000/mm3",
             "selectable": true,
-            "rationale": "250,000 is inside the usual 150,000 to 400,000 range."
+            "rationale": "250,000/mm3 is inside the usual adult platelet range of about 150,000 to 400,000 and is not selected. A very low platelet count would be the value that changes bleeding precautions."
           }
         ]
       }
@@ -875,7 +875,7 @@
       "k",
       "g"
     ],
-    "rationale": "Potassium 6.2 and glucose 48 need action. Sodium 140 and platelets 250,000 are within common adult ranges. Always compare a result with the range printed by that laboratory.",
+    "rationale": "Potassium 6.2 mEq/L and fasting glucose 48 mg/dL are outside the reference ranges printed with them and need immediate follow-up. Sodium 140 mEq/L is inside 135 to 145 mEq/L, and platelets of 250,000/mm3 are inside the usual adult range of about 150,000 to 400,000, so those two are not selected. Takeaway: Follow up on the potassium and the glucose that sit outside the printed adult ranges.",
     "specialty": "fundamentals"
   },
   {
@@ -887,27 +887,27 @@
     "tags": [
       "transfusion"
     ],
-    "stem": "Five days after a transfusion, the client has a fever, a falling hemoglobin, and new jaundice. No blood is infusing now, and another unit is waiting. Place the nurse's actions in order.",
+    "stem": "Five days after a transfusion, the client has a fever, a falling hemoglobin, and new jaundice. No blood is infusing now, and another unit is waiting. Place the nurse's actions in order, starting with the first.",
     "options": [
       {
         "id": "a",
         "text": "Do not start the waiting unit.",
-        "rationale": "More blood is held until the blood bank and the provider clear it."
+        "rationale": "The waiting unit is not started. This comes first so another exposure does not happen while the nurse assesses and calls. More blood is reasonable only after the blood bank and the provider clear it."
       },
       {
         "id": "b",
         "text": "Collect the samples the blood bank requests.",
-        "rationale": "The bank directs which samples to draw. The nurse does not guess a panel."
+        "rationale": "Samples are collected last, and only the ones the blood bank requests. The nurse does not guess a panel. Drawing before the bank is told can produce the wrong tubes. The bank directs the draw after the call."
       },
       {
         "id": "c",
         "text": "Assess vital signs, urine color, and how the client feels.",
-        "rationale": "The current picture, including jaundice and urine, is part of the report."
+        "rationale": "Vital signs, urine color, and how the client feels are assessed after the unit is held and before the call, so the report is concrete. Assessment does not come before holding the unit. Hanging blood while assessing would be the error."
       },
       {
         "id": "d",
         "text": "Notify the provider and the blood bank.",
-        "rationale": "Both need to know before another unit is considered."
+        "rationale": "The provider and the blood bank are notified after the hold and the brief assessment. They need the current picture before another unit is considered. Calling before any assessment leaves out the vital signs and the urine color."
       }
     ],
     "correct": [
@@ -916,7 +916,7 @@
       "d",
       "b"
     ],
-    "rationale": "A fever, a falling hemoglobin, and jaundice days later can be a delayed hemolytic reaction. The waiting unit is not hung. The client is assessed, the provider and the blood bank are told, and the samples they request are collected.",
+    "rationale": "Fever, a falling hemoglobin, and new jaundice days after a transfusion can be a delayed hemolytic reaction. The nurse first does not start the waiting unit, then assesses vital signs, urine color, and how the client feels, then notifies the provider and the blood bank, then collects the samples the blood bank requests. Drawing a guessed panel first, or hanging the waiting unit, reverses that order. Takeaway: Hold the waiting unit, assess, notify, and draw only what the blood bank requests.",
     "specialty": "med-surg"
   }
 ]

@@ -46,18 +46,18 @@
         "dehydration"
       ],
       "stem": "The nurse is reviewing the client record. Which findings require follow-up? Select all that apply.",
-      "rationale": "No urine for hours, a dry mouth with no tears, and a change from irritable to quiet require follow-up. Taking small sips and recognizing a parent are strengths, not problems.",
+      "rationale": "No wet diaper for many hours, a dry mouth with no tears, and a quiet period after being irritable require follow-up. Taking small sips is a strength. It does not require follow-up the way absent urine and a dry mouth do. Recognizing his father and reaching for him is a strength, not a dehydration finding. Takeaway: Follow hours without urine, a dry mouth with no tears, and a child who becomes quiet; small sips and recognizing a parent are strengths.",
       "type": "sata",
       "options": [
         {
           "id": "a",
           "text": "No wet diaper for many hours.",
-          "rationale": "Oliguria is a dehydration cue in a toddler."
+          "rationale": "No wet diaper for many hours is oliguria, a dehydration cue in a toddler. It is followed now, not at the next clinic day."
         },
         {
           "id": "b",
           "text": "Dry mouth and no tears.",
-          "rationale": "Those signs support a fluid deficit."
+          "rationale": "A dry mouth and no tears support a fluid deficit. They are read with the absent urine, not as a mild dry lip."
         },
         {
           "id": "c",
@@ -72,7 +72,7 @@
         {
           "id": "e",
           "text": "A quiet period after being irritable.",
-          "rationale": "A child who becomes quiet can be getting worse, so it is noticed."
+          "rationale": "A quiet period after being irritable can mean a toddler is getting worse. That change is noticed rather than treated as finally settling."
         }
       ],
       "correct": [
@@ -92,28 +92,28 @@
         "dehydration"
       ],
       "stem": "The nurse is caring for this client. What do the dry mouth, absent tears, and hours without urine mean together?",
-      "rationale": "This is dehydration. Replace fluid. Do not use juice as the only drink and do not withhold fluid from a child who will sip.",
+      "rationale": "Dry mouth, absent tears, and hours without urine together mean dehydration that needs replacement now, not at the next clinic day. Mild dehydration that can be rechecked at the clinic tomorrow if he keeps taking small sips matches a child who is wet, tearful, and drinking well. This picture is not that. A stomach illness best treated with juice as the only drink, because he will take it, uses a familiar taste and can worsen diarrhea. Oral rehydration solution in small sips is the drink. Juice would be a limited extra only if the plan said so. Nothing by mouth for now, because a quiet toddler should rest the stomach, may include a short pause right after a vomit, then sips restart. Quiet after being irritable can mean he is tiring, not that fluid should be withheld for the day. Takeaway: No urine, no tears, and a dry mouth need fluid replacement now; do not wait until tomorrow, use juice as the only drink, or withhold fluid because he is quiet.",
       "type": "multiple-choice",
       "options": [
         {
           "id": "a",
           "text": "Dehydration that needs replacement now, not at the next clinic day.",
-          "rationale": "Those signs are not mild waiting."
+          "rationale": "Dry mouth, absent tears, and hours without urine are not mild findings to watch until the next clinic day. Replacement starts now."
         },
         {
           "id": "b",
-          "text": "A healthy toddler who is saving urine.",
-          "rationale": "Toddlers do not safely 'save' urine for hours."
+          "text": "Mild dehydration that can be rechecked at the clinic tomorrow if he keeps taking small sips.",
+          "rationale": "Clinic follow-up is reasonable for mild dehydration when the child is wet, tearful, and drinking well. Hours without urine, no tears, and a dry mouth are not that picture. Replacement starts now."
         },
         {
           "id": "c",
-          "text": "A reason to give only juice.",
-          "rationale": "Juice can worsen diarrhea."
+          "text": "A stomach illness best treated with juice as the only drink, because he will take it.",
+          "rationale": "A child who will drink is a strength, and juice is a familiar taste. Juice as the only fluid can worsen diarrhea. Oral rehydration solution in small sips is the drink. Juice would be a limited extra only if the plan said so."
         },
         {
           "id": "d",
-          "text": "A reason to give nothing by mouth because he is quiet.",
-          "rationale": "A child who will sip needs fluid. Quiet can mean he is tiring."
+          "text": "Nothing by mouth for now, because a quiet toddler should rest the stomach.",
+          "rationale": "A short pause is reasonable right after a vomit, then sips restart. A child who will sip needs fluid. Quiet after being irritable can mean he is tiring, not that fluid should be withheld for the day."
         }
       ],
       "correct": "a",
@@ -129,28 +129,28 @@
         "priority"
       ],
       "stem": "The father asks for a snack and the nurse has not started fluid. What is the priority?",
-      "rationale": "Rehydration is the priority. The snack and the bath wait.",
+      "rationale": "The priority is to start the ordered rehydration before the snack. Fluid replaces the deficit. A snack can follow. Giving the snack because the father asked first follows the order of the request, not the clinical order. A snack is reasonable after fluid is started. Discharge so he can snack at home sends home a child who has not had urine for hours. He is not ready to leave. A bath so he looks comfortable does not replace fluid. Comfort care can follow once he is drinking and making urine. Takeaway: Start the ordered rehydration before a snack, discharge, or a bath.",
       "type": "multiple-choice",
       "options": [
         {
           "id": "a",
           "text": "Start the ordered rehydration before the snack.",
-          "rationale": "Fluid replaces the deficit. A snack can follow."
+          "rationale": "The ordered rehydration replaces the fluid deficit. A snack can follow once the sips are underway."
         },
         {
           "id": "b",
           "text": "The snack, because the father asked first.",
-          "rationale": "The request order is not the clinical order."
+          "rationale": "The father asked for a snack first, and the clinical order is fluid. The request is honored after rehydration is started, not instead of it."
         },
         {
           "id": "c",
           "text": "Discharge so he can snack at home.",
-          "rationale": "He has not had urine for hours. He is not ready to leave."
+          "rationale": "He has not had urine for hours, so he is not ready to leave and snack at home. Discharge waits until he is drinking and making urine."
         },
         {
           "id": "d",
           "text": "A bath, so he looks comfortable.",
-          "rationale": "A bath does not replace fluid."
+          "rationale": "A bath can make him look comfortable and does not replace fluid. It can wait until he is rehydrated."
         }
       ],
       "correct": "a",
@@ -166,33 +166,33 @@
         "hydration"
       ],
       "stem": "The nurse is reviewing the client record. Which plans could help? Select all that apply.",
-      "rationale": "Sips of rehydration solution, warmth, and diaper checks. Not juice-only, not a bottle while flat, not a home anti-diarrheal.",
+      "rationale": "Plans that help are small frequent sips of oral rehydration solution, and keeping him warm while diapers are rechecked. Diluted apple juice in small sips as the main fluid if he refuses the rehydration solution uses a familiar taste, and as the only fluid juice can worsen the stool. The rehydration solution is offered again. A few sips of diluted juice are sometimes used in a specific plan, not as the first substitute. A bottle left in the crib so he can drink while he rests puts fluid in reach and creates an aspiration risk if he is flat or sleepy. Sips are given while he is upright and awake. Nothing by mouth for two hours after any vomit, including the rehydration solution, extends a brief pause into a longer deficit. A short pause after a vomit, then restarting sips, is reasonable. A longer hold would be a specific order for a different problem. Takeaway: Offer small frequent sips of rehydration solution, keep him warm, and check diapers; do not make juice the main fluid, leave a bottle in the crib, or withhold all fluid for two hours after a vomit.",
       "type": "sata",
       "options": [
         {
           "id": "a",
           "text": "Small frequent sips of oral rehydration solution.",
-          "rationale": "Small sips are tolerated better than a large cup."
+          "rationale": "Small frequent sips of oral rehydration solution are tolerated better than a large cup and replace the fluid he has lost."
         },
         {
           "id": "b",
-          "text": "Apple juice as the only fluid.",
-          "rationale": "Juice can worsen the stool."
+          "text": "Diluted apple juice in small sips as the main fluid if he refuses the rehydration solution.",
+          "rationale": "A familiar taste can help a refusal, and a few sips of diluted juice are sometimes used in a specific plan. As the only fluid, juice can worsen the stool. The rehydration solution is offered again. Juice is not the substitute of first choice."
         },
         {
           "id": "c",
-          "text": "A bottle given while he is flat and sleepy.",
-          "rationale": "Flat and sleepy is an aspiration risk."
+          "text": "A bottle left in the crib so he can drink while he rests.",
+          "rationale": "Rest and fluids both matter. A bottle in the crib, especially if he is flat or sleepy, is an aspiration risk. Sips are given while he is upright and awake. A crib bottle would be the wrong convenience."
         },
         {
           "id": "d",
           "text": "Keep him warm and recheck diapers.",
-          "rationale": "Warmth and urine output are part of the evaluation."
+          "rationale": "Warmth and diaper checks are part of the evaluation. A wet diaper is the sign the fluid is reaching him."
         },
         {
           "id": "e",
-          "text": "An anti-diarrheal from home without an order.",
-          "rationale": "A leftover drug is not the plan."
+          "text": "Nothing by mouth for two hours after any vomit, including the rehydration solution.",
+          "rationale": "A brief pause after a vomit, then restarting sips, is reasonable. Two hours with no fluid, including the solution, extends the deficit. The sips start again soon. A longer hold would be a specific order for a different surgical problem."
         }
       ],
       "correct": [
@@ -210,29 +210,29 @@
       "tags": [
         "hydration"
       ],
-      "stem": "Luis takes 30 mL and then pushes the cup away. What should the nurse do?",
-      "rationale": "Offer again in small sips. Do not force and do not switch to a large juice bottle.",
+      "stem": "Luis takes 30 mL and then pushes the cup away. What should the nurse do next?",
+      "rationale": "After 30 mL he pushes the cup away, so the nurse pauses and then offers another small sip soon, without forcing a large volume at once. Waiting until he asks for the cup again, even if that takes several hours, follows his cues when he is well hydrated and drinking through the day. Several hours without another offer extends the deficit. Offering a larger amount every hour so the total volume catches up tracks a useful total and gives a single amount he is more likely to push away or vomit. Frequent small sips can still be added up. Giving the next sip by syringe into the side of the mouth while he is crying is a real technique for a calm infant who needs a measured volume. Using it while a toddler is crying and pushing the cup away risks aspiration and distress. Takeaway: Pause, then offer another small sip soon; do not wait hours, switch to a large hourly cup, or syringe fluid in while he is crying.",
       "type": "multiple-choice",
       "options": [
         {
           "id": "a",
           "text": "Pause, then offer another small sip soon. Do not force a large volume at once.",
-          "rationale": "Frequent small offers beat one forced cup."
+          "rationale": "Frequent small offers work better than one forced cup. A short pause, then another small sip, continues the rehydration without a struggle."
         },
         {
           "id": "b",
-          "text": "Pin him down and pour the cup in.",
-          "rationale": "Force is unsafe and unkind."
+          "text": "Wait until he asks for the cup again, even if that takes several hours.",
+          "rationale": "Following his cues is reasonable when he is well hydrated and drinking through the day. Several hours without another offer extends the deficit. A short pause, then another small sip, is the method."
         },
         {
           "id": "c",
-          "text": "Stop all fluid for the rest of the day.",
-          "rationale": "One pause is not the end of rehydration."
+          "text": "Offer a larger amount every hour so the total volume catches up.",
+          "rationale": "Tracking the total volume is reasonable. A larger single amount is more likely to be pushed away or vomited. Frequent small sips beat one catch-up cup. The hourly total can still be added up from the small offers."
         },
         {
           "id": "d",
-          "text": "Give a bottle of juice instead, all at once.",
-          "rationale": "Juice in a large amount is the wrong swap."
+          "text": "Give the next sip by syringe into the side of the mouth while he is crying.",
+          "rationale": "A syringe at the side of the mouth is a real technique for a calm infant who needs a measured volume. Using it while a toddler is crying and pushing the cup away risks aspiration and distress. The cup is offered again after a short pause."
         }
       ],
       "correct": "a",
@@ -248,28 +248,28 @@
         "dehydration"
       ],
       "stem": "The nurse is caring for this client. Two hours later he has a wet diaper and a moist mouth. Which evaluation is correct?",
-      "rationale": "Moist mouth and urine mean the plan is working. Continue it.",
+      "rationale": "A wet diaper and a moist mouth mean fluid is reaching him. The sips and the diaper checks continue. One wet diaper does not mean the deficit is gone or that fluids can change to juice at home. Juice may appear later in limited amounts. Sips of rehydration solution continue. Nothing by mouth for the next few hours so the stomach can rest undoes the gain. A short rest after a vomit is reasonable, then sips restart. The stomach is not rested by withholding the fluid that is working. Slowing the sips to twice a shift because the wet diaper means he has had too much would match fluid overload, which is not this picture. Urine is the goal. Twice a shift would let the deficit return. Takeaway: A wet diaper and a moist mouth mean keep the sips and the diaper checks; do not switch to juice only, stop drinking, or slow the sips to twice a shift.",
       "type": "multiple-choice",
       "options": [
         {
           "id": "a",
           "text": "Fluid is reaching him. Keep the sips and keep checking diapers.",
-          "rationale": "A wet diaper and a moist mouth are the outcomes you wanted."
+          "rationale": "A wet diaper and a moist mouth are the outcomes wanted. Fluid is reaching him, and the sips and diaper checks continue."
         },
         {
           "id": "b",
-          "text": "He is cured and can drink only juice now.",
-          "rationale": "One wet diaper does not end the plan or make juice the only fluid."
+          "text": "One wet diaper means the deficit is gone, so fluids can change to juice at home.",
+          "rationale": "A wet diaper is the sign wanted, and juice may appear later in limited amounts. One diaper does not end the deficit or make juice the only fluid. Sips of rehydration solution and diaper checks continue."
         },
         {
           "id": "c",
-          "text": "Stop all drinking so he does not vomit later.",
-          "rationale": "Stopping fluid undoes the gain."
+          "text": "He should have nothing by mouth for the next few hours so the stomach can rest.",
+          "rationale": "A short rest after a vomit is reasonable, then sips restart. Stopping for a few hours after a wet diaper and a moist mouth undoes the gain. The stomach is not rested by withholding the fluid that is working."
         },
         {
           "id": "d",
-          "text": "The wet diaper is a problem to restrict.",
-          "rationale": "Urine is the goal, not a problem."
+          "text": "The wet diaper means he has had too much, so the sips should slow to twice a shift.",
+          "rationale": "Slowing fluids is reasonable if he were fluid overloaded, which is not this picture. Urine is the goal. Twice a shift would let the deficit return. The current sip schedule continues."
         }
       ],
       "correct": "a",

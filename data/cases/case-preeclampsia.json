@@ -80,25 +80,25 @@
           "id": "s2",
           "text": " with a headache and spots in the vision. ",
           "selectable": true,
-          "rationale": "Headache and visual changes are neurologic severe features."
+          "rationale": "Headache and spots in the vision are neurologic severe features. They are followed urgently with the blood pressure."
         },
         {
           "id": "s3",
           "text": "Pain under the right ribs",
           "selectable": true,
-          "rationale": "Epigastric or right-upper-quadrant pain can mean liver involvement."
+          "rationale": "Pain under the right ribs can mean liver involvement. It is a severe feature, not ordinary heartburn to recheck later."
         },
         {
           "id": "s4",
-          "text": ". She prefers a certain brand of prenatal vitamin.",
+          "text": ". The baby has been moving and the fetal heart rate is reactive.",
           "selectable": true,
-          "rationale": "A vitamin brand is not a severe feature."
+          "rationale": "Fetal movement and a reactive tracing are reassuring for the baby. They are not a maternal severe feature. They would be the finding to select if the question were about fetal status. They do not cancel the blood pressure, the headache, the rib pain, or the clonus."
         },
         {
           "id": "s5",
           "text": " Reflexes 3+ with clonus.",
           "selectable": true,
-          "rationale": "Hyperreflexia with clonus raises concern for seizure."
+          "rationale": "Reflexes of 3+ with clonus are hyperreflexia that raises concern for a seizure. That neurologic finding is a severe feature and needs urgent follow-up."
         }
       ],
       "correct": [
@@ -107,7 +107,7 @@
         "s3",
         "s5"
       ],
-      "rationale": "Severe features include severe-range blood pressure, headache, visual changes, epigastric pain, and hyperreflexia with clonus. Low platelets and higher liver enzymes in the chart support the same concern. A vitamin preference does not."
+      "rationale": "A blood pressure of 172/112, headache with spots in the vision, pain under the right ribs, and reflexes of 3+ with clonus are severe features and need urgent follow-up. A baby who has been moving with a reactive fetal heart rate is reassuring for the fetus. It is not a maternal severe feature, and it does not cancel the blood pressure, the headache, the rib pain, or the clonus. Takeaway: Severe features are the pressure, the headache and visual change, the right-upper pain, and clonus; a reactive tracing is reassuring for the baby and is not itself a severe feature."
     },
     {
       "id": "case-pre-2",
@@ -145,7 +145,7 @@
         {
           "id": "o1",
           "text": "a seizure",
-          "rationale": "Severe preeclampsia can progress to eclampsia, which is a seizure."
+          "rationale": "Severe preeclampsia can progress to eclampsia, which is a seizure. That is the risk the pressure, the headache, and the clonus are pointing to."
         },
         {
           "id": "o2",
@@ -154,25 +154,25 @@
         },
         {
           "id": "o3",
-          "text": "hypoglycemia",
-          "rationale": "Nothing in the record shows a low glucose."
+          "text": "placental abruption",
+          "rationale": "Abruption is a risk if pain and bleeding appear, and it would lead the plan then. There is no bleeding here. The immediate risk shown by the pressure, the headache, and the clonus is a seizure."
         },
         {
           "id": "o4",
-          "text": "a preference for tea",
-          "rationale": "A drink preference is not evidence of seizure risk."
+          "text": "a reactive fetal heart rate and continued fetal movement",
+          "rationale": "A reactive tracing is reassuring for the fetus and belongs in a question about the baby. It is not the evidence of seizure risk. The evidence is the severe-range pressure, the headache, and the clonus."
         },
         {
           "id": "o5",
-          "text": "a common cold",
-          "rationale": "There is no cold in the history."
+          "text": "ankle swelling that is common late in pregnancy",
+          "rationale": "Ankle swelling at the end of the day is common and is not, by itself, a severe feature. Swelling with severe hypertension and headache is read differently. Ordinary ankle swelling is not the evidence for seizure risk."
         }
       ],
       "correct": {
         "b1": "o1",
         "b2": "o2"
       },
-      "rationale": "The combination of severe hypertension, headache, visual change, and clonus means seizure is the risk to prevent. Low platelets and high liver enzymes also mean she needs close watching for worsening disease."
+      "rationale": "Amina is at greatest risk for a seizure, as shown by severe-range blood pressure, headache, and clonus. Placental abruption would lead the plan if pain and bleeding appeared. There is no bleeding here. The immediate risk shown by the pressure, the headache, and the clonus is a seizure. A reactive fetal heart rate and continued fetal movement are reassuring for the baby. They are not the evidence of seizure risk. Ankle swelling that is common late in pregnancy is not, by itself, a severe feature and is not the evidence for seizure risk. Swelling with severe hypertension and headache is read differently. Takeaway: The priority risk is a seizure, shown by severe-range pressure, headache, and clonus, not abruption, a reactive tracing, or ordinary ankle swelling."
     },
     {
       "id": "case-pre-3",
@@ -186,26 +186,26 @@
         {
           "id": "a",
           "text": "Preventing a seizure and lowering severe-range blood pressure with the ordered pregnancy-safe drugs.",
-          "rationale": "Seizure and stroke from severe hypertension are the immediate threats."
+          "rationale": "Seizure and stroke from severe hypertension are the immediate threats. Magnesium and the ordered pregnancy-safe blood-pressure drugs address them."
         },
         {
           "id": "b",
-          "text": "Teaching infant car-seat brands before any medication.",
-          "rationale": "Teaching can wait. The blood pressure and seizure risk cannot."
+          "text": "Reviewing the birth plan and the packing list before magnesium is started.",
+          "rationale": "The birth plan matters and can be reviewed once she is stable. Severe-range pressure and seizure risk do not wait for a packing list. The conversation is reasonable after the magnesium and the blood pressure plan are underway."
         },
         {
           "id": "c",
           "text": "Starting lisinopril because it is a common blood-pressure pill.",
-          "rationale": "ACE inhibitors harm the fetus and are not used."
+          "rationale": "Lisinopril is a common blood-pressure medicine for adults who are not pregnant. ACE inhibitors harm the fetus and are not used in pregnancy. A pregnancy-safe drug is ordered instead."
         },
         {
           "id": "d",
-          "text": "Sending her home to rest without treatment because the baby is moving.",
-          "rationale": "Severe features are not managed by sending her home untreated."
+          "text": "Sending her to the antepartum unit for routine observation without magnesium, because the baby is moving.",
+          "rationale": "Antepartum observation is reasonable for a stable problem, and fetal movement is reassuring for the baby. Severe features are not managed by a routine admission without seizure prevention and blood pressure treatment. A moving baby does not clear the maternal risk."
         }
       ],
       "correct": "a",
-      "rationale": "The priority is seizure prevention and controlled lowering of severe-range pressure, plus fetal monitoring. Teaching and discharge wait until she is stable."
+      "rationale": "The priority is preventing a seizure and lowering severe-range blood pressure with the ordered pregnancy-safe drugs. Reviewing the birth plan and the packing list before magnesium is started matters once she is stable. Severe-range pressure and seizure risk do not wait for a packing list. Starting lisinopril because it is a common blood-pressure pill uses a drug that is appropriate for many nonpregnant adults and harms the fetus. It is not the pregnancy-safe choice. Sending her to the antepartum unit for routine observation without magnesium, because the baby is moving, is reasonable for a stable problem. Severe features are not managed without seizure prevention and blood-pressure treatment. A moving baby does not clear the maternal risk. Takeaway: Prevent the seizure and treat the severe-range pressure with the ordered pregnancy-safe drugs; do not start with the packing list, lisinopril, or routine observation without magnesium."
     },
     {
       "id": "case-pre-4",
@@ -229,22 +229,22 @@
         {
           "id": "mag",
           "text": "Magnesium sulfate infusion to prevent seizures, with calcium gluconate nearby.",
-          "rationale": "Magnesium is the seizure-prevention drug. Calcium gluconate is kept ready for toxicity."
+          "rationale": "Magnesium sulfate prevents seizures in severe preeclampsia, and calcium gluconate is kept nearby for toxicity. Both belong in the plan."
         },
         {
           "id": "ace",
           "text": "Lisinopril to lower the blood pressure.",
-          "rationale": "ACE inhibitors are contraindicated in pregnancy."
+          "rationale": "Lisinopril lowers blood pressure in many nonpregnant adults. ACE inhibitors are contraindicated in pregnancy and are not indicated here."
         },
         {
           "id": "quiet",
           "text": "A quiet room, seizure precautions, and continuous fetal monitoring.",
-          "rationale": "Low stimulation and fetal monitoring are part of care while birth timing is decided."
+          "rationale": "A quiet room, seizure precautions, and continuous fetal monitoring are indicated while the magnesium runs and birth timing is decided."
         },
         {
           "id": "meth",
           "text": "Methylergonovine in case the uterus later feels boggy, given her blood pressure of 172/112.",
-          "rationale": "Methylergonovine raises blood pressure and is avoided when pressure is already severe."
+          "rationale": "Methylergonovine raises blood pressure. At 172/112 it is not indicated, even as a standby for a boggy uterus later."
         }
       ],
       "correct": {
@@ -253,7 +253,7 @@
         "quiet": "yes",
         "meth": "no"
       },
-      "rationale": "Use magnesium, a quiet environment, and fetal monitoring. Control pressure with a pregnancy-appropriate drug such as labetalol, hydralazine, or nifedipine as ordered. Do not use an ACE inhibitor or methylergonovine."
+      "rationale": "A magnesium sulfate infusion to prevent seizures, with calcium gluconate nearby, is indicated, and a quiet room with seizure precautions and continuous fetal monitoring is indicated. Lisinopril to lower the blood pressure is not indicated. ACE inhibitors are used in many nonpregnant adults and are contraindicated in pregnancy. Methylergonovine in case the uterus later feels boggy is not indicated at a blood pressure of 172/112. That drug raises blood pressure and is avoided when pressure is already severe. It would be a uterotonic consideration only in a different client whose pressure can tolerate it and for whom it is ordered. Takeaway: Magnesium, a quiet room, and fetal monitoring are indicated; lisinopril and methylergonovine are not."
     },
     {
       "id": "case-pre-5",
@@ -282,7 +282,7 @@
         {
           "id": "b",
           "text": "Increase the magnesium because the reflexes disappeared.",
-          "rationale": "Absent reflexes mean too much magnesium, not too little."
+          "rationale": "Absent reflexes mean too much magnesium, not too little. Increasing the infusion would deepen the toxicity."
         },
         {
           "id": "c",
@@ -292,11 +292,11 @@
         {
           "id": "d",
           "text": "Document the findings and recheck in 2 hours.",
-          "rationale": "A respiratory rate of 8 cannot wait 2 hours."
+          "rationale": "A respiratory rate of 8 per minute cannot wait 2 hours for a recheck. The infusion is stopped and the provider is called now. The note comes after that."
         }
       ],
       "correct": "a",
-      "rationale": "Toxicity is a clinical diagnosis: loss of reflexes, breathing under a safe rate, and low urine output. Stop the infusion, give oxygen, call for help, and give calcium gluconate if ordered. Flushing alone during the loading dose can be an expected effect. This picture is not just flushing."
+      "rationale": "Respirations are 8 per minute, reflexes are absent, urine output has been 15 mL for the past hour, and she is drowsy while magnesium is still infusing. The nurse stops the magnesium, supports breathing, and notifies the provider, with calcium gluconate ready. Increasing the magnesium because the reflexes disappeared treats absent reflexes as too little drug. Absent reflexes mean too much magnesium. Giving the next liter faster so the urine output rises adds more magnesium. The urine is low because the kidneys are not clearing the drug. More drug worsens toxicity. Documenting the findings and rechecking in 2 hours records a respiratory rate of 8 and then leaves it. That rate cannot wait 2 hours. The note follows the stop, the breathing support, and the call. Takeaway: Absent reflexes, respirations of 8, and low urine output are magnesium toxicity; stop the infusion, support breathing, and call; do not give more magnesium or wait 2 hours."
     },
     {
       "id": "case-pre-6",
@@ -350,17 +350,17 @@
         {
           "id": "c",
           "text": "A clear improvement in the headache and vision.",
-          "rationale": "Resolving neurologic symptoms is a good sign."
+          "rationale": "A clear improvement in the headache and vision means the neurologic severe features are easing. That is a maternal sign, separate from the fetal tracing."
         },
         {
           "id": "d",
           "text": "Respirations 16 and oxygen saturation 98 percent.",
-          "rationale": "Breathing has recovered from the magnesium toxicity."
+          "rationale": "Respirations of 16 and a saturation of 98 percent mean breathing has recovered from the magnesium toxicity that dropped the rate to 8."
         },
         {
           "id": "e",
-          "text": "A new plan to restart the magnesium at the same high rate without reassessment.",
-          "rationale": "Restarting the same rate that caused toxicity, without a new plan, is not an improvement."
+          "text": "Fetal heart rate 145 with accelerations.",
+          "rationale": "The fetal heart rate was already reactive on arrival, so this tracing is not the new change. It would be the finding if the question were about the baby. It does not show that her pressure, headache, reflexes, or breathing have improved."
         }
       ],
       "correct": [
@@ -369,7 +369,7 @@
         "c",
         "d"
       ],
-      "rationale": "Improvement is a lower blood pressure, clearer vision, less headache, safer reflexes, and recovered breathing. Magnesium is not restarted at the toxic rate. She still needs monitoring, and birth planning continues with the provider."
+      "rationale": "A blood pressure of 142/88, reflexes of 2+ with no clonus, a clear improvement in the headache and vision, and respirations of 16 with a saturation of 98 percent show she is improving. A fetal heart rate of 145 with accelerations was already the reassuring tracing on arrival. It is good for the baby and does not, by itself, show that her pressure, headache, reflexes, or breathing have recovered. Magnesium is not restarted at the rate that caused toxicity. Takeaway: Improvement is a lower pressure, safer reflexes, clearer headache and vision, and recovered breathing; a reactive fetal heart rate alone is not that maternal recovery."
     }
   ]
 }

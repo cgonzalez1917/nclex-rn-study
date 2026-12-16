@@ -11,7 +11,7 @@
       "mobility"
     ],
     "stem": "The nurse is caring for a client with a weak right leg who is learning a standard walker. Place the steps in order from first to last.",
-    "rationale": "The walker moves first and all four feet are down. The weaker leg steps next, then the stronger leg. The client looks ahead rather than at the feet.",
+    "rationale": "With a standard walker and a weak right leg, the walker moves a short step ahead and all four feet are set down first, so the client has a base. The weaker leg steps next, while the stronger leg still supports the body. The stronger leg then comes through. The client looks ahead rather than down at the feet during the walk. Moving either foot before the walker is planted, or stepping with the stronger leg first, leaves the weak side unsupported. Takeaway: Move the walker first, then the weaker leg, then the stronger leg, and look ahead.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -32,22 +32,22 @@
       {
         "id": "walker",
         "text": "Move the walker a short step ahead and set all four feet down.",
-        "rationale": "The walker is the stable base before either foot moves."
+        "rationale": "The walker is planted with all four feet down before either foot moves. Stepping first leaves the client without a base."
       },
       {
         "id": "weak",
         "text": "Step forward with the weaker leg.",
-        "rationale": "The weaker leg moves into the walker while the stronger leg still supports the body."
+        "rationale": "The weaker leg moves into the walker while the stronger leg still supports the body. Stepping with the stronger leg first is the reverse of this pattern."
       },
       {
         "id": "strong",
         "text": "Step forward with the stronger leg.",
-        "rationale": "The stronger leg comes through after the weaker leg is placed."
+        "rationale": "The stronger leg comes through after the weaker leg is placed. It is not the first step."
       },
       {
         "id": "look",
         "text": "Look ahead, not down at the feet.",
-        "rationale": "Looking ahead helps balance. It is the habit during the walk, taught with the pattern."
+        "rationale": "Looking ahead helps balance during the walk. Watching the feet is a common habit, and the teaching is to look forward once the pattern is underway."
       }
     ]
   },
@@ -63,7 +63,7 @@
       "nutrition"
     ],
     "stem": "The nurse is caring for a client with reflux who is going to sleep after a late snack. Which position teaching is best?",
-    "rationale": "The head of the bed stays up after eating when reflux is the problem. Lying flat right after a meal makes reflux more likely. This is positioning, not a medication change.",
+    "rationale": "For reflux after a late snack, the head of the bed stays raised and the client does not lie flat right after eating, because gravity helps keep stomach contents down. Lying flat on the back immediately makes reflux more likely. Lying on the stomach with a pillow under the waist presses the abdomen. A head-down tilt pushes stomach contents toward the throat. Takeaway: Keep the head of the bed up after eating when reflux is the problem.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -83,18 +83,18 @@
       },
       {
         "id": "flat",
-        "text": "Lie flat on the back immediately so the meal digests faster.",
-        "rationale": "Flat after a meal is the position that worsens reflux."
+        "text": "Lie flat on the back immediately after the snack.",
+        "rationale": "Lying flat after eating makes reflux more likely. A flat position is reasonable for a client without reflux who must lie flat for a procedure."
       },
       {
         "id": "prone",
         "text": "Lie on the stomach with a pillow under the waist.",
-        "rationale": "Prone with pressure on the abdomen is not the reflux teaching."
+        "rationale": "Prone with pressure on the abdomen is not the reflux teaching. A prone position is sometimes ordered for a respiratory problem, not for sleep after a late snack in reflux."
       },
       {
         "id": "trend",
         "text": "Put the bed in a head-down tilt for the night.",
-        "rationale": "A head-down tilt pushes stomach contents toward the throat."
+        "rationale": "A head-down tilt pushes stomach contents toward the throat. That tilt is used for some procedures when it is ordered, not as a night position for reflux."
       }
     ]
   },
@@ -110,7 +110,7 @@
       "elimination"
     ],
     "stem": "The nurse is caring for a client with a new ileostomy who asks which finding is expected and how to empty the pouch. Which answer is best?",
-    "rationale": "A new ileostomy stoma should be moist and beefy red, and the output is liquid. The pouch is emptied when it is about one-third full so the seal is not stressed. A black or dusky stoma is reported.",
+    "rationale": "A new ileostomy should have a moist beefy-red stoma and liquid output, and the pouch is emptied when it is about one-third full so the seal is not stressed. A stoma darker than beefy red is reported when it is seen, not watched until morning. Output is not formed solid stool on the first day the way a mature sigmoid colostomy may be. Waiting until the pouch is about two-thirds full lets it get heavy and pull the seal. Takeaway: Expect a moist beefy-red ileostomy stoma and liquid output, and empty the pouch at about one-third full.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -130,18 +130,18 @@
       },
       {
         "id": "black",
-        "text": "A black, dry stoma is a good sign, and the pouch should stay on until it leaks.",
-        "rationale": "Black or dry tissue is reported. Waiting for a leak damages the skin."
+        "text": "A stoma that is darker than beefy red can be watched until morning if the output stays liquid.",
+        "rationale": "A dark stoma is reported when it is seen, not the next morning. Watching the stoma is reasonable when it stays moist and beefy red and the output is liquid."
       },
       {
         "id": "formed",
         "text": "Output should be formed solid stool on the first day, like a sigmoid colostomy.",
-        "rationale": "Ileostomy output is liquid, not formed stool on day one."
+        "rationale": "Ileostomy output is liquid, not formed stool on the first day. Formed stool is the expected pattern for a mature sigmoid colostomy, which is a different ostomy."
       },
       {
         "id": "full",
-        "text": "Wait until the pouch is overfilled and pulling off before emptying it.",
-        "rationale": "An overfilled pouch breaks the seal and irritates the skin."
+        "text": "Empty the pouch when it is about two-thirds full so the client is not interrupted as often.",
+        "rationale": "A pouch that is two-thirds full is heavy and can pull the seal off an ileostomy. Emptying a slower colostomy a bit later can be reasonable when the seal is secure and that plan was taught."
       }
     ]
   },
@@ -156,7 +156,7 @@
       "sleep"
     ],
     "stem": "A hospitalized client says they cannot sleep because someone enters for a routine task every twenty minutes. Which change should the nurse try first?",
-    "rationale": "Tasks that can be grouped are grouped so the client gets a longer quiet stretch. A sleeping pill is not the first nursing step when the interruptions are the problem.",
+    "rationale": "When routine tasks wake the client every twenty minutes, the first change is to cluster those tasks so there is a longer quiet stretch. A sleeping pill before changing the wake-up pattern treats the schedule with a drug. Overhead lights all night make sleep harder. A warm caffeine-free drink at bedtime can be comforting, but leaving the every-twenty-minute routine unchanged does not fix the wake-ups. Takeaway: Cluster routine tasks that can wait together before asking for a sleeping pill.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -177,17 +177,17 @@
       {
         "id": "pill",
         "text": "Ask for a sleeping pill before changing the wake-up pattern.",
-        "rationale": "A drug is not the first step when the schedule itself is the cause."
+        "rationale": "A sleeping pill is not the first step when the wake-ups themselves are the cause. A prescribed sleep medicine is reasonable when the schedule has already been clustered and the client still cannot sleep."
       },
       {
         "id": "lights",
         "text": "Leave the overhead lights on all night so assessments are faster.",
-        "rationale": "Bright light all night works against sleep."
+        "rationale": "Bright light all night works against sleep. A brief light for a necessary assessment is reasonable when it is turned off again and the client can settle."
       },
       {
         "id": "coffee",
-        "text": "Offer coffee at midnight so the client stops complaining.",
-        "rationale": "Caffeine at midnight does not restore sleep."
+        "text": "Offer a warm caffeine-free drink at bedtime and leave the every-twenty-minute routine unchanged.",
+        "rationale": "A warm drink can be comforting, but it does not stop the wake-ups that are keeping the client awake. A warm caffeine-free drink is reasonable after the routine tasks have been clustered and the client still wants help settling."
       }
     ]
   },
@@ -203,7 +203,7 @@
       "nonpharm"
     ],
     "stem": "The nurse is caring for a client who rates pain at 6 out of 10. The next analgesic is not due for 90 minutes. Repositioning is allowed, and the skin is intact. Which actions are appropriate? Select all that apply.",
-    "rationale": "Repositioning, breathing the client agrees to try, and warmth only when an order and the skin allow it are reasonable while the dose is not due. The pain is not called imaginary, and the call light stays in reach.",
+    "rationale": "While the next analgesic is 90 minutes away, repositioning is allowed, and the skin is intact, the nurse repositions and supports the painful area, offers slow breathing if the client wants to try it, and uses a warm pack only if an order and the skin check allow it. Charting the rating and returning only when the dose is due skips measures that are allowed now. A cold pack for 30 minutes without an order is not applied just because the skin is intact. Takeaway: Use allowed repositioning, offered breathing, and ordered warmth while waiting for the next dose, and do not apply cold without an order.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -237,13 +237,13 @@
       },
       {
         "id": "fake",
-        "text": "Tell the client the pain is imaginary.",
-        "rationale": "Dismissing the pain is not care."
+        "text": "Chart the rating and return with the dose when it is due, with no other steps.",
+        "rationale": "Doing nothing until the dose is due skips measures that are allowed now. Waiting for the due time is reasonable after repositioning and other allowed steps have been offered."
       },
       {
         "id": "light",
-        "text": "Take the call light away so the client will stop asking.",
-        "rationale": "Removing the call light is unsafe."
+        "text": "Apply a cold pack for 30 minutes without an order, because the skin is intact.",
+        "rationale": "Cold still needs an order and a skin check, just as heat does. A cold pack is reasonable when the provider has ordered it and the skin can tolerate it."
       }
     ]
   },
@@ -259,7 +259,7 @@
       "comfort"
     ],
     "stem": "The nurse is caring for a client who near the end of life has noisy secretions, is not distressed by them, and the family is upset by the sound. Deep suctioning is not ordered. Which comfort measure should the nurse use first?",
-    "rationale": "Side-lying and mouth care come first. An anticholinergic is used only if it is ordered. Routine deep suctioning is not the comfort measure, and fluids are not forced.",
+    "rationale": "Noisy secretions at the end of life, when the client is not distressed and deep suctioning is not ordered, are first managed by turning the client to the side, giving mouth care, and explaining the sound to the family. An anticholinergic is given only if it is ordered. Deep suction every fifteen minutes distresses a client who is not bothered by the secretions. A large fluid bolus can increase secretions. Laying the client flat can make the noise louder, and the sound is not the same as pain when the client is not distressed. Takeaway: Turn the client to the side, give mouth care, and explain the sound, and use an anticholinergic only if it is ordered.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -279,18 +279,18 @@
       },
       {
         "id": "suction",
-        "text": "Deep-suction every fifteen minutes even though it makes the client grimace.",
-        "rationale": "Repeated deep suctioning can distress a dying client and is not the first comfort step."
+        "text": "Deep-suction the airway every fifteen minutes so the family no longer hears the sound.",
+        "rationale": "Repeated deep suctioning distresses a dying client who is not bothered by the secretions, and it is not ordered. Suctioning is reasonable when secretions are blocking the airway and the plan calls for it."
       },
       {
         "id": "fluids",
-        "text": "Start a large fluid bolus so the secretions get thinner.",
-        "rationale": "Extra fluid can increase secretions. It is not forced at the end of life for this sound."
+        "text": "Start a large fluid bolus so the secretions get thinner, and tell the family the sound will then stop.",
+        "rationale": "Extra fluid can increase secretions at the end of life. A fluid bolus is reasonable for dehydration when pooled secretions are not the problem and fluids are still part of the goals of care."
       },
       {
         "id": "flat",
-        "text": "Lay the client flat on the back and tell the family to ignore all care.",
-        "rationale": "Flat on the back can worsen the noise, and the family still gets an explanation."
+        "text": "Lay the client flat and explain to the family that the sound means the client is in pain.",
+        "rationale": "Lying flat can make the noise louder, and the sound is not the same as pain when the client is not distressed. A flat position is reasonable for a procedure that requires it. The family still gets a true explanation of the sound."
       }
     ]
   },
@@ -306,7 +306,7 @@
       "calculation"
     ],
     "stem": "The nurse is caring for this client. An adult weighs 60 kg. The urine collection for 6 hours is 180 mL. How many mL/kg/hr is the output? Round the final answer to 1 decimal place.",
-    "rationale": "One hundred eighty milliliters in 6 hours is 30 mL per hour. Thirty divided by 60 kg is 0.5 mL/kg/hr.",
+    "rationale": "One hundred eighty milliliters in 6 hours is 30 mL per hour. Thirty divided by 60 kg is 0.5 mL/kg/hr. Dividing the total volume by the weight without using the hours, or stopping at 30 mL/hr, does not answer the question that asks for mL/kg/hr. Takeaway: Divide the urine volume by the hours, then divide that hourly volume by the weight in kilograms.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -335,7 +335,7 @@
       "nutrition"
     ],
     "stem": "The nurse is caring for a client who is on a clear-liquid diet. Select the items on this tray that do not belong.",
-    "rationale": "Clear liquids include juice without pulp, broth, black coffee, and gelatin. Milk and cream soup are not clear liquids.",
+    "rationale": "On a clear-liquid diet, apple juice without pulp, chicken broth, black coffee, and orange gelatin may stay on the tray. Milk and cream of mushroom soup are not clear liquids and come off. Treating juice, broth, coffee, or gelatin as forbidden, or leaving milk and cream soup because they are liquids, misreads the diet. Takeaway: Clear liquids include juice without pulp, broth, black coffee, and gelatin, while milk and cream soup do not.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -355,37 +355,37 @@
         "id": "juice",
         "text": "Apple juice. ",
         "selectable": true,
-        "rationale": "Apple juice without pulp is a clear liquid. It may stay."
+        "rationale": "Apple juice without pulp is a clear liquid and may stay. Pulpy juice would come off."
       },
       {
         "id": "broth",
         "text": "Chicken broth. ",
         "selectable": true,
-        "rationale": "Broth is a clear liquid. It may stay."
+        "rationale": "Chicken broth is a clear liquid and may stay. A cream soup would not."
       },
       {
         "id": "coffee",
         "text": "Black coffee. ",
         "selectable": true,
-        "rationale": "Black coffee is a clear liquid. It may stay."
+        "rationale": "Black coffee is a clear liquid and may stay. Coffee with milk or cream would not."
       },
       {
         "id": "milk",
         "text": "A glass of milk. ",
         "selectable": true,
-        "rationale": "Milk is not a clear liquid. It comes off the tray."
+        "rationale": "Milk is not a clear liquid, so it comes off the tray. It is reasonable on a full-liquid diet, not on clear liquids."
       },
       {
         "id": "gel",
         "text": "Orange gelatin. ",
         "selectable": true,
-        "rationale": "Gelatin is a clear liquid. It may stay."
+        "rationale": "Orange gelatin is a clear liquid and may stay. A milk-based dessert would not."
       },
       {
         "id": "soup",
         "text": "Cream of mushroom soup.",
         "selectable": true,
-        "rationale": "Cream soup is not a clear liquid. It comes off the tray."
+        "rationale": "Cream of mushroom soup is not a clear liquid, so it comes off the tray. Broth without cream is the clear-liquid soup."
       }
     ]
   }
