@@ -6,7 +6,7 @@
     {
       "id": "history",
       "title": "History and Physical",
-      "body": "Baby Leo is 90 minutes old. His mother had gestational diabetes that ran high in the last weeks. He is jittery, not interested in feeding, and his temperature is 36.2 C. The nursery protocol says to check glucose in a symptomatic newborn and to follow the protocol number, not a single memorized cutoff."
+      "body": "0800. Baby Leo is 90 minutes old. His mother had gestational diabetes that ran high in the last weeks. He is jittery, not interested in feeding, and his temperature is 36.2 C. The nursery protocol says to check glucose in a symptomatic newborn and to follow the protocol number, not a single memorized cutoff."
     },
     {
       "id": "vitals",
@@ -17,7 +17,7 @@
       ],
       "rows": [
         [
-          "Heart rate",
+          "0800. Heart rate",
           "150"
         ],
         [
@@ -36,8 +36,8 @@
     },
     {
       "id": "exam",
-      "title": "Exam",
-      "body": "Jittery at rest. Weak cry. Poor suck. No seizure activity seen. He is large for his dates. The glucose meter is at the bedside and the protocol is posted."
+      "title": "Nurses' Notes",
+      "body": "0800. Jittery at rest. Weak cry. Poor suck. No seizure activity seen. He is large for his dates. The glucose meter is at the bedside and the protocol is posted."
     }
   ],
   "items": [
@@ -277,7 +277,7 @@
             ],
             "rows": [
               [
-                "Temperature",
+                "0900. Temperature",
                 "36.8 C"
               ],
               [
@@ -292,8 +292,8 @@
           },
           {
             "id": "exam",
-            "title": "Exam",
-            "body": "No jitteriness. He fed well twice. The latest glucose is above the protocol action line. The mother is learning the feeding cues."
+            "title": "Nurses' Notes",
+            "body": "0900. No jitteriness. He fed well twice. The latest glucose is above the protocol action line. The mother is learning the feeding cues."
           }
         ]
       },

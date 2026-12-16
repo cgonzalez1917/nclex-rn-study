@@ -5,38 +5,38 @@
   "tabs": [
     {
       "id": "board",
-      "title": "Assignment board",
+      "title": "Nurses' Notes",
       "columns": [
         "Client",
         "Situation"
       ],
       "rows": [
         [
-          "Client A",
-          "new chest pain, sweating"
+          "0700. Client A",
+          "new chest pain and sweating, reported to the aide while asking for the bathroom"
         ],
         [
-          "Client B",
+          "0700. Client B",
           "stable, needs a bath"
         ],
         [
-          "Client C",
+          "0700. Client C",
           "ready for discharge teaching already started yesterday, needs a reminder"
         ],
         [
-          "Client D",
+          "0700. Client D",
           "day 2 after hip repair, stable, oral medicines due"
         ],
         [
-          "Client E",
+          "0700. Client E",
           "asking for a blanket"
         ]
       ]
     },
     {
       "id": "staff",
-      "title": "Staff",
-      "body": "The charge nurse has one other RN, one LPN, and one assistive person. State and facility rules allow the LPN to give oral medicines to stable clients. They do not allow the LPN to take a new unstable assessment. Assistive personnel may bathe a stable client."
+      "title": "History and Physical",
+      "body": "0800. The charge nurse has one other RN, one LPN, and one assistive person. State and facility rules allow the LPN to give oral medicines to stable clients. They do not allow the LPN to take a new unstable assessment. Assistive personnel may bathe a stable client."
     }
   ],
   "items": [
@@ -46,36 +46,47 @@
       "subcategory": "management-of-care",
       "difficulty": 4,
       "specialty": "fundamentals",
-      "tags": [
-        "priority"
-      ],
-      "stem": "Which client does the RN see first? Base the answer on the client record.",
-      "rationale": "The RN sees the client with new chest pain and sweating first, because that client may be unstable. A bath for a stable client can be delegated and does not come before chest pain. A request for a blanket is a comfort need that can wait until the unstable client is being assessed. A reminder of yesterday's discharge teaching is real work and is not the first stop when someone is sweating with new chest pain. Takeaway: New chest pain and sweating outrank hygiene, comfort, and teaching that can be done by someone else or later.",
-      "type": "multiple-choice",
-      "options": [
+      "step": "recognize-cues",
+      "type": "highlight-text",
+      "stem": "The nurse is reviewing the assignment note. Select the finding that must be seen first.",
+      "rationale": "New chest pain and sweating are seen first. A bath, a teaching reminder, and a blanket are real requests that wait or can be done by someone else. Takeaway: Highlight the new chest pain and sweating; hygiene, teaching, and a blanket wait.",
+      "segments": [
         {
-          "id": "a",
-          "text": "Client A, with new chest pain and sweating.",
-          "rationale": "New chest pain with sweating can be cardiac ischemia. That client is seen first because the problem may be unstable."
+          "id": "lead",
+          "text": "0700 assignment. ",
+          "selectable": false
         },
         {
-          "id": "b",
-          "text": "Client B, who needs a bath.",
-          "rationale": "A bath for a stable client is real care and can be delegated to assistive personnel. It is not the first RN assessment when another client has new chest pain."
+          "id": "pain",
+          "text": "Client A has new chest pain and is sweating. ",
+          "selectable": true,
+          "rationale": "New chest pain with sweating can be unstable and is seen first."
         },
         {
-          "id": "c",
-          "text": "Client E, who wants a blanket.",
-          "rationale": "A blanket is a reasonable comfort request once the unstable client is covered. It waits because it does not threaten circulation."
+          "id": "bath",
+          "text": "Client B is stable and needs a bath. ",
+          "selectable": true,
+          "rationale": "A bath for a stable client can be delegated and does not come first."
         },
         {
-          "id": "d",
-          "text": "Client C, who needs a reminder of yesterday's teaching.",
-          "rationale": "A reminder of teaching already started yesterday can be finished before discharge. It is not first when another client has new chest pain and sweating."
+          "id": "teach",
+          "text": "Client C needs a reminder of yesterday's teaching. ",
+          "selectable": true,
+          "rationale": "Teaching already started can be finished later."
+        },
+        {
+          "id": "blanket",
+          "text": "Client E is asking for a blanket.",
+          "selectable": true,
+          "rationale": "A blanket is comfort once the unstable client is being seen."
         }
       ],
-      "correct": "a",
-      "step": "recognize-cues"
+      "correct": [
+        "pain"
+      ],
+      "tags": [
+        "priority"
+      ]
     },
     {
       "id": "case-assignment-2",
@@ -344,14 +355,14 @@
         "tabs": [
           {
             "id": "board",
-            "title": "Update",
+            "title": "Nurses' Notes",
             "columns": [
               "Client",
               "Situation"
             ],
             "rows": [
               [
-                "Client A",
+                "0900. Client A",
                 "pain-free, tracing accepted"
               ],
               [

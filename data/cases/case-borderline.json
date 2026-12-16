@@ -6,18 +6,18 @@
     {
       "id": "history",
       "title": "History and Physical",
-      "body": "Jordan Hale, 22, was admitted after swallowing a handful of household tablets during an argument. The toxicology plan is complete and Jordan is medically stable. Jordan has a diagnosis of borderline personality disorder, has superficial arm scratches, and tells the day nurse that the night nurse was cruel. Jordan told the night nurse the opposite."
+      "body": "0800. Jordan Hale, 22, was admitted after swallowing a handful of household tablets during an argument. The toxicology plan is complete and Jordan is medically stable. Superficial scratches are on the arm. Jordan tells the day nurse that the night nurse was cruel, and told the night nurse the opposite."
     },
     {
       "id": "now",
-      "title": "This hour",
+      "title": "Nurses' Notes",
       "columns": [
         "Finding",
         "Detail"
       ],
       "rows": [
         [
-          "Speech",
+          "0800. Speech",
           "calm, then suddenly angry"
         ],
         [
@@ -45,7 +45,7 @@
       "tags": [
         "personality"
       ],
-      "stem": "Which findings need the nurse's attention on this stable medical unit? Select all that apply.",
+      "stem": "The nurse is reviewing the client record. Select 3 findings that need attention on this stable medical unit.",
       "rationale": "The statement about cutting again if left alone, opposite stories told to staff, and fresh superficial scratches need attention now. Sleeping for several hours and eating most of breakfast are worth charting, and they are not the safety cue when the client is talking about cutting. Asking for the door to stay open while talking with the nurse can be honored when it is safe, and it is not a cue of self-harm or of staff being split. Takeaway: On a medically stable unit, follow the stated plan to cut, the splitting, and the fresh scratches, not sleep, a meal, or an open-door preference.",
       "type": "sata",
       "options": [
@@ -80,7 +80,8 @@
         "b",
         "d"
       ],
-      "step": "recognize-cues"
+      "step": "recognize-cues",
+      "selectCount": 3
     },
     {
       "id": "case-borderline-2",
@@ -125,36 +126,75 @@
       "subcategory": "psychosocial",
       "difficulty": 4,
       "specialty": "psych",
-      "tags": [
-        "suicide"
-      ],
-      "stem": "Which problem should the nurse treat first?",
-      "rationale": "The problem treated first is the risk of further self-harm, because the client has said cutting will happen if left alone. A different snack can be arranged once safety is settled, and it would lead only if the problem were a missed meal or a low glucose. A boring group activity can be problem-solved later in the day, and it does not outrank a stated plan to cut. Updating the admission form with a preferred name should happen, and it is paperwork rather than the first problem while someone is at immediate risk. Takeaway: A stated plan to cut comes before a snack, a complaint about group, and a form update.",
-      "type": "multiple-choice",
-      "options": [
+      "step": "prioritize-hypotheses",
+      "type": "dropdown-cloze",
+      "stem": "The nurse completes the priority statement from the record.",
+      "rationale": "The priority is further self-harm, shown by the statement that cutting will happen if the nurse leaves. Staff splitting and a missed meal or a snack are real, and they wait behind the weapon threat. Takeaway: The knife statement sets the priority; splitting and a snack do not.",
+      "parts": [
         {
-          "id": "a",
-          "text": "Risk of further self-harm.",
-          "rationale": "The spoken plan to cut if left alone outranks comfort and staff feelings."
+          "kind": "text",
+          "text": "The priority problem is "
         },
         {
-          "id": "b",
-          "text": "A request for a different snack from the kitchen.",
-          "rationale": "A snack can be arranged once safety is settled. It is not the danger in this record. Food would lead if the problem were a missed meal or a low glucose."
+          "kind": "blank",
+          "id": "b1",
+          "aria": "problem",
+          "options": [
+            {
+              "id": "harm",
+              "text": "further self-harm",
+              "rationale": "A statement about cutting if left alone is an immediate safety problem."
+            },
+            {
+              "id": "split",
+              "text": "staff splitting",
+              "rationale": "Opposite stories about the night nurse matter for the relationship. They are not the first danger."
+            },
+            {
+              "id": "meal",
+              "text": "a missed meal",
+              "rationale": "A missed meal can be offered later. It is not the priority while a weapon is mentioned."
+            }
+          ]
         },
         {
-          "id": "c",
-          "text": "A complaint that the afternoon group activity is boring.",
-          "rationale": "Boredom can be problem-solved later in the day. It does not outrank a stated plan to cut. The activity would matter more if no one were at risk of self-harm."
+          "kind": "text",
+          "text": " shown by "
         },
         {
-          "id": "d",
-          "text": "Updating the admission form with a preferred name.",
-          "rationale": "A preferred name should be used, and the form can be corrected. It is paperwork, not the first problem. It belongs in a routine admission when no one is at immediate risk."
+          "kind": "blank",
+          "id": "b2",
+          "aria": "evidence",
+          "options": [
+            {
+              "id": "knife",
+              "text": "the statement that cutting will happen if the nurse leaves",
+              "rationale": "That sentence is the evidence of immediate self-harm risk."
+            },
+            {
+              "id": "stories",
+              "text": "two different stories about the night nurse",
+              "rationale": "Those stories show splitting. They are not the evidence of an imminent cut."
+            },
+            {
+              "id": "snack",
+              "text": "asking for a snack",
+              "rationale": "Hunger is a basic-care need and is not the evidence of self-harm."
+            }
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "."
         }
       ],
-      "correct": "a",
-      "step": "prioritize-hypotheses"
+      "correct": {
+        "b1": "harm",
+        "b2": "knife"
+      },
+      "tags": [
+        "suicide"
+      ]
     },
     {
       "id": "case-borderline-4",
@@ -243,14 +283,14 @@
         "tabs": [
           {
             "id": "now",
-            "title": "This hour",
+            "title": "Nurses' Notes",
             "columns": [
               "Finding",
               "Detail"
             ],
             "rows": [
               [
-                "Speech",
+                "0900. Speech",
                 "quieter"
               ],
               [
@@ -276,36 +316,49 @@
       "subcategory": "psychosocial",
       "difficulty": 3,
       "specialty": "psych",
-      "tags": [
-        "personality"
-      ],
-      "stem": "The nurse is reviewing the client record. Which finding shows the immediate risk has eased?",
-      "rationale": "The immediate risk has eased when a staff member is present, the knife is gone, and the client is talking without reaching for an object. Saying the night nurse is wonderful and the day nurse is terrible is more splitting, not safety. Being alone in the room, writing, and saying the urge to cut has passed can be a later goal, and an active plan is not cleared by a self-report with no staff present. A dressing and a lower pain rating are good wound care, and they do not show that the means and the urge are gone. Takeaway: The risk has eased when means are gone and a staff member is present, not when the story splits, the client is alone, or the scratches are covered.",
-      "type": "multiple-choice",
-      "options": [
+      "step": "evaluate-outcomes",
+      "type": "highlight-text",
+      "stem": "The nurse reads the later note. Select the findings that show how Jordan responded.",
+      "rationale": "Staff in the room, a knife that is gone, and Jordan talking show the immediate risk eased. Calling one nurse the only kind person is the old split and is not the safety outcome. Takeaway: Response is staff present, the knife gone, and talking; the split can still be there.",
+      "segments": [
         {
-          "id": "a",
-          "text": "Jordan is with a staff member, the knife is gone, and Jordan is talking without reaching for an object.",
-          "rationale": "Presence, a removed knife, and talking without reaching for an object are the improvement. Those three are checked together, not one calm sentence alone."
+          "id": "lead",
+          "text": "One hour later. ",
+          "selectable": false
         },
         {
-          "id": "b",
-          "text": "Jordan says the night nurse is wonderful and the day nurse is terrible.",
-          "rationale": "Praising one nurse and criticizing another is more splitting. It does not show that the knife is gone or that someone is staying."
+          "id": "s1",
+          "text": "Staff stayed in the room. ",
+          "selectable": true,
+          "rationale": "A person stayed, which is the protection that was needed."
         },
         {
-          "id": "c",
-          "text": "Jordan is alone in the room, writing, and says the urge to cut has passed.",
-          "rationale": "Talking about an urge is progress, and time alone is a later goal. An active plan is not cleared by a self-report while no staff member is present."
+          "id": "s2",
+          "text": "The knife is gone. ",
+          "selectable": true,
+          "rationale": "Removing the knife is the safety outcome of the action."
         },
         {
-          "id": "d",
-          "text": "The scratches are covered with a dressing and Jordan rates the pain as lower.",
-          "rationale": "A dressing and less pain are good wound care. They do not show that the means and the urge are gone. Pain control would be the outcome if the question were about the wounds only."
+          "id": "s3",
+          "text": "Jordan is talking about the argument. ",
+          "selectable": true,
+          "rationale": "Talking, with staff present and the knife gone, shows the immediate risk has eased."
+        },
+        {
+          "id": "s4",
+          "text": "Jordan says the night nurse was the only kind person.",
+          "selectable": true,
+          "rationale": "That split can continue after the crisis. It is not proof the self-harm risk has eased."
         }
       ],
-      "correct": "a",
-      "step": "evaluate-outcomes"
+      "correct": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "tags": [
+        "personality"
+      ]
     }
   ]
 }

@@ -6,18 +6,18 @@
     {
       "id": "history",
       "title": "History and Physical",
-      "body": "Eliot Marsh, 84, has dementia and lives with his daughter. The home-health nurse visits after a fall. Throw rugs are on the path to the bathroom. The pill box has two blood pressure medicines and a bottle of extra 'water pills' he takes when he feels swollen."
+      "body": "0800. Eliot Marsh, 84, has dementia and lives with his daughter. The home-health nurse visits after a fall. Throw rugs are on the path to the bathroom. The pill box has two blood pressure medicines and a bottle of extra 'water pills' he takes when he feels swollen."
     },
     {
       "id": "meds",
-      "title": "Pill box",
+      "title": "Orders",
       "columns": [
         "What the daughter shows",
         "Concern"
       ],
       "rows": [
         [
-          "Two similar blood pressure bottles",
+          "0800. Two similar blood pressure bottles",
           "possible double therapy"
         ],
         [
@@ -41,7 +41,7 @@
       "tags": [
         "falls"
       ],
-      "stem": "The nurse is reviewing the client record. Which findings require follow-up on this visit? Select all that apply.",
+      "stem": "The nurse is reviewing the client record. Select 4 findings that require follow-up on this visit.",
       "rationale": "A recent fall, throw rugs on the path, medicines that may be duplicated or taken extra, and dementia with a daughter who is the caregiver require follow-up on this visit. Being able to describe the afternoon programs he has watched for years shows some memory, and losing that recall would be a cognition note. It is not the fall, the rugs, or the medicine problem that brought the nurse today. Takeaway: Follow the fall, the rugs, the crowded medicines, and the caregiver; a long-standing television habit is not the safety finding.",
       "type": "sata",
       "options": [
@@ -77,7 +77,8 @@
         "c",
         "e"
       ],
-      "step": "recognize-cues"
+      "step": "recognize-cues",
+      "selectCount": 4
     },
     {
       "id": "case-dementia-2",
@@ -122,36 +123,68 @@
       "subcategory": "management-of-care",
       "difficulty": 4,
       "specialty": "community",
-      "tags": [
-        "reconciliation"
-      ],
-      "stem": "Which problem should the nurse treat first?",
-      "rationale": "The problem treated first is the next fall: a medicine list that may be making him dizzy, plus throw rugs in the path. Which coat to wear for the ride to the clinic is a comfort choice and does not change the fall risk. The daughter's work schedule for next month matters when planning coverage, and it is not the hazard in front of him today. Rearranging photo frames can wait unless a frame is blocking the path he uses at night. It is not why he fell. Takeaway: Dizzying medicines and rugs come before a coat, next month's schedule, and the photo frames.",
-      "type": "multiple-choice",
-      "options": [
+      "step": "prioritize-hypotheses",
+      "type": "drag-cloze",
+      "stem": "The nurse is reviewing this client's record. Complete the priority risk.",
+      "sentence": [
         {
-          "id": "a",
-          "text": "A fall with a medicine list that may be making him dizzy, plus a physical hazard.",
-          "rationale": "The fall risk is the medicines that may be making him dizzy together with the rugs in the path. Those are treated before comfort and scheduling."
+          "kind": "text",
+          "text": "Eliot is at greatest risk for "
         },
         {
-          "id": "b",
-          "text": "Which coat he should wear for the ride to the clinic.",
-          "rationale": "A coat is a reasonable comfort choice before a ride. It does not change the fall risk. Clothing would matter if the question were about dressing for the weather."
+          "kind": "blank",
+          "id": "b1",
+          "aria": "risk"
         },
         {
-          "id": "c",
-          "text": "The daughter's request to review her work schedule for next month.",
-          "rationale": "The caregiver's schedule matters when planning coverage. It is not the hazard in front of him today. Next month's calendar can be discussed after the path and the medicines are addressed."
+          "kind": "text",
+          "text": " as shown by "
         },
         {
-          "id": "d",
-          "text": "A request to rearrange the photo frames on the shelf.",
-          "rationale": "Rearranging frames is a home task that can wait. It is not why he fell. It would be relevant if a frame were blocking the path he uses at night."
+          "kind": "blank",
+          "id": "b2",
+          "aria": "evidence"
+        },
+        {
+          "kind": "text",
+          "text": "."
         }
       ],
-      "correct": "a",
-      "step": "prioritize-hypotheses"
+      "options": [
+        {
+          "id": "o1",
+          "text": "another fall",
+          "rationale": "He already fell, and the extra diuretic plus the rugs can drop him again."
+        },
+        {
+          "id": "o2",
+          "text": "the extra water pill and the throw rugs",
+          "rationale": "Those are the clues that connect the fall to the medicines and the home."
+        },
+        {
+          "id": "o3",
+          "text": "a missed breakfast",
+          "rationale": "A meal can be offered. It is not the risk the fall and the dizzy medicine are showing."
+        },
+        {
+          "id": "o4",
+          "text": "a daughter who is home in the evening",
+          "rationale": "A person at home is a support. It is not the evidence of fall risk."
+        },
+        {
+          "id": "o5",
+          "text": "forgetting the name of the nurse",
+          "rationale": "Memory loss is part of dementia. The fall risk is the rugs and the extra diuretic, not the forgotten name."
+        }
+      ],
+      "correct": {
+        "b1": "o1",
+        "b2": "o2"
+      },
+      "rationale": "Eliot is at greatest risk for another fall, as shown by the extra water pill and the throw rugs. A missed breakfast, a daughter at home, and forgetting a name are real parts of the visit. They are not the fall evidence. Takeaway: The priority risk is another fall, shown by the extra diuretic and the rugs.",
+      "tags": [
+        "reconciliation"
+      ]
     },
     {
       "id": "case-dementia-4",
@@ -242,49 +275,55 @@
       "subcategory": "psychosocial",
       "difficulty": 3,
       "specialty": "community",
+      "step": "evaluate-outcomes",
+      "type": "highlight-text",
+      "stem": "The nurse reads the later note. Select the findings that show how the fall risk responded.",
+      "rationale": "Rugs that are up, a simpler list, and no extra water pill show the fall risk improved. Taking another water pill for puffy ankles is the old risk returning. Takeaway: The response is a clear path and a simpler list, not another self-dosed diuretic.",
+      "segments": [
+        {
+          "id": "lead",
+          "text": "At the next visit. ",
+          "selectable": false
+        },
+        {
+          "id": "s1",
+          "text": "The throw rugs are up. ",
+          "selectable": true,
+          "rationale": "Clearing the path removes the hazard that contributed to the fall."
+        },
+        {
+          "id": "s2",
+          "text": "The pill list is simpler and the extra water pill is not being taken. ",
+          "selectable": true,
+          "rationale": "Stopping the self-dosed diuretic and simplifying the list addresses the dizziness."
+        },
+        {
+          "id": "s3",
+          "text": "He took an extra water pill because his ankles looked puffy.",
+          "selectable": true,
+          "rationale": "Another extra diuretic is the behavior that led to the fall."
+        }
+      ],
+      "correct": [
+        "s1",
+        "s2"
+      ],
       "tags": [
         "caregiver"
       ],
-      "stem": "The nurse is caring for this client. The rugs are up and the prescriber has simplified the list. Eliot is steady when he stands with his daughter. What is the best evaluation?",
-      "rationale": "The immediate fall risks that could be changed have improved: the rugs are up, the list is simpler, and he is steady when he stands with his daughter. The simpler list and the clear path are kept. Calling the teaching finished because he stood up once with help overreads one stand. Teaching continues as his condition allows. Stopping home visits after this one because the rugs and the medicine list are fixed assumes the changes will stick without a later check. Returning the daughter to her usual work hours tomorrow without arranging backup assumes a safety that one steady stand does not prove. Work is reasonable when another person or a service covers the hours he is alone. Takeaway: Today's success is a clearer path, a simpler list, and a steadier stand; it does not end teaching, cancel visits, or leave him without backup.",
-      "type": "multiple-choice",
-      "options": [
-        {
-          "id": "a",
-          "text": "The immediate fall risks that you could change have improved. Keep the simpler list and the clear path.",
-          "rationale": "The rugs and the simplified list meet today's goals and need to stay in place. One good visit does not mean the plan can be dropped."
-        },
-        {
-          "id": "b",
-          "text": "The teaching is finished because he stood up once with help.",
-          "rationale": "Standing with help is the outcome wanted today. One stand does not finish dementia teaching or prove the next day will look the same. Teaching continues as his condition allows."
-        },
-        {
-          "id": "c",
-          "text": "Home visits can stop after this one because the rugs and the medicine list are fixed.",
-          "rationale": "Fixing the rugs and the list meets today's goals. Risk remains, and a later visit checks that the changes stuck. Visits stop when the team and the family have a plan that is holding, not after one success."
-        },
-        {
-          "id": "d",
-          "text": "The daughter can return to her usual work hours tomorrow without arranging backup.",
-          "rationale": "Returning to work is reasonable when another person or a service is covering the hours he is alone. Tomorrow with no backup assumes a safety that one steady stand does not prove."
-        }
-      ],
-      "correct": "a",
-      "step": "evaluate-outcomes",
       "update": {
         "note": "The rugs are removed and the prescriber stopped the extra diuretic.",
         "tabs": [
           {
             "id": "meds",
-            "title": "Updated list",
+            "title": "Orders",
             "columns": [
               "What changed",
               "Detail"
             ],
             "rows": [
               [
-                "Duplicate pressure medicine",
+                "0900. Duplicate pressure medicine",
                 "clarified to one"
               ],
               [

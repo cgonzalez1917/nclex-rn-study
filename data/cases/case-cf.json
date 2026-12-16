@@ -6,18 +6,18 @@
     {
       "id": "history",
       "title": "History and Physical",
-      "body": "Maya Ortiz, 9, has cystic fibrosis and was admitted with a worse cough and thicker sputum. She uses airway clearance at home and takes pancreatic enzymes with meals. A cousin with a cold visited yesterday."
+      "body": "0800. Maya Ortiz, 9, has cystic fibrosis and was admitted with a worse cough and thicker sputum. She uses airway clearance at home and takes pancreatic enzymes with meals. A cousin with a cold visited yesterday."
     },
     {
       "id": "now",
-      "title": "Morning",
+      "title": "Nurses' Notes",
       "columns": [
         "Finding",
         "Detail"
       ],
       "rows": [
         [
-          "Work of breathing",
+          "0800. Work of breathing",
           "mildly increased"
         ],
         [
@@ -45,7 +45,7 @@
       "tags": [
         "cf"
       ],
-      "stem": "The nurse is reviewing the client record. Which findings require follow-up for this admission? Select all that apply.",
+      "stem": "The nurse is reviewing the client record. Select 4 findings that require follow-up for this admission.",
       "rationale": "Thicker sputum with a harder time breathing, enzymes not yet given with a meal in front of her, a recent visitor with a cold, and oxygen of 94 percent with increased work of breathing require follow-up for this admission. Having had cystic fibrosis since infancy and being able to describe the usual home airway routine helps the plan, and it is not a new finding that requires follow-up. The change in sputum and work of breathing does. Takeaway: Follow the new sputum, the missed enzymes, the sick visitor, and the increased work of breathing; a long-standing home routine is background.",
       "type": "sata",
       "options": [
@@ -81,7 +81,8 @@
         "c",
         "e"
       ],
-      "step": "recognize-cues"
+      "step": "recognize-cues",
+      "selectCount": 4
     },
     {
       "id": "case-cf-2",
@@ -126,36 +127,75 @@
       "subcategory": "safety-infection",
       "difficulty": 3,
       "specialty": "peds",
-      "tags": [
-        "cf"
-      ],
-      "stem": "The nurse is caring for this client. What is the priority problem this morning?",
-      "rationale": "The priority this morning is airway clearance and infection control before the meal is finished without enzymes. A phone call to a classmate can happen after the airway treatment, and it is not the morning priority. Choosing the flavor of the high-calorie snack can be done with the meal, and the choice is not the priority while she is in an exacerbation. Packing clothes for a possible discharge tomorrow is reasonable when discharge is ordered and she is stable. She is not at that point this morning. Takeaway: Airway clearance, infection control, and enzymes with the meal come before a phone call, a snack flavor, and packing.",
-      "type": "multiple-choice",
-      "options": [
+      "step": "prioritize-hypotheses",
+      "type": "dropdown-cloze",
+      "stem": "The nurse completes the priority for this child.",
+      "rationale": "Airway clearance and the ordered infection treatment come before a meal without enzymes. Finishing breakfast, play, a bath, and a school call are real tasks that wait. Takeaway: Clear the airway and treat the infection before a meal that has no enzymes.",
+      "parts": [
         {
-          "id": "a",
-          "text": "Airway clearance and infection control before the meal is finished without enzymes.",
-          "rationale": "Breathing and not sharing germs come first, and the enzymes are part of the same hour."
+          "kind": "text",
+          "text": "The priority is "
         },
         {
-          "id": "b",
-          "text": "A phone call to a classmate after the airway treatment is finished.",
-          "rationale": "A call can happen once she is breathing more easily. It is not the morning priority. Contact with friends is reasonable after the exacerbation care is underway."
+          "kind": "blank",
+          "id": "b1",
+          "aria": "priority",
+          "options": [
+            {
+              "id": "air",
+              "text": "airway clearance and the ordered infection treatment",
+              "rationale": "Thick secretions and a pulmonary exacerbation are treated before the meal is finished."
+            },
+            {
+              "id": "breakfast",
+              "text": "finishing breakfast",
+              "rationale": "Eating matters, and it waits until the airway work and the enzymes are in place."
+            },
+            {
+              "id": "play",
+              "text": "a play session",
+              "rationale": "Play is reasonable later. It does not clear the airway."
+            }
+          ]
         },
         {
-          "id": "c",
-          "text": "Choosing the flavor of the high-calorie snack for this afternoon.",
-          "rationale": "A snack flavor can be chosen with the meal. Calories are not stopped, and the choice is not the priority. It would matter in a question about preferred foods after the airway plan is set."
+          "kind": "text",
+          "text": " before "
         },
         {
-          "id": "d",
-          "text": "Packing clothes for a possible discharge tomorrow.",
-          "rationale": "Packing is reasonable when discharge is ordered and she is stable. She is in an exacerbation this morning, so discharge tasks wait."
+          "kind": "blank",
+          "id": "b2",
+          "aria": "what waits",
+          "options": [
+            {
+              "id": "meal",
+              "text": "finishing the meal without enzymes",
+              "rationale": "Enzymes with the meal are part of care. The meal is held briefly so enzymes and airway clearance come first."
+            },
+            {
+              "id": "bath",
+              "text": "the morning bath",
+              "rationale": "A bath can wait, and it is not the competing priority named by the missed enzymes."
+            },
+            {
+              "id": "school",
+              "text": "calling the school",
+              "rationale": "The school can be called later. It does not come before airway clearance."
+            }
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "."
         }
       ],
-      "correct": "a",
-      "step": "prioritize-hypotheses"
+      "correct": {
+        "b1": "air",
+        "b2": "meal"
+      },
+      "tags": [
+        "cf"
+      ]
     },
     {
       "id": "case-cf-4",
@@ -246,49 +286,55 @@
       "subcategory": "physiological-adaptation",
       "difficulty": 3,
       "specialty": "peds",
+      "step": "evaluate-outcomes",
+      "type": "highlight-text",
+      "stem": "The nurse reads the later note. Select the findings that show how the child responded.",
+      "rationale": "Easier breathing with sputum moving, and enzymes given with the meal, show the treatment helped. Wanting to skip the evening clearance because the morning felt better is the plan that lets secretions return. Takeaway: Keep the clearance schedule when breathing is easier; a skipped evening treatment is not the outcome to accept.",
+      "segments": [
+        {
+          "id": "lead",
+          "text": "After the airway treatment. ",
+          "selectable": false
+        },
+        {
+          "id": "s1",
+          "text": "Breathing is easier and the cough is moving sputum. ",
+          "selectable": true,
+          "rationale": "Easier breathing with sputum moving means the clearance treatment helped."
+        },
+        {
+          "id": "s2",
+          "text": "The enzyme dose was given with the meal. ",
+          "selectable": true,
+          "rationale": "Enzymes with the meal are the response that was planned, and the meal could then go ahead."
+        },
+        {
+          "id": "s3",
+          "text": "The child wants to skip the evening clearance because the morning felt better.",
+          "selectable": true,
+          "rationale": "Feeling better is the response. Skipping the next clearance is how the airway fills again."
+        }
+      ],
+      "correct": [
+        "s1",
+        "s2"
+      ],
       "tags": [
         "cf"
       ],
-      "stem": "The nurse is caring for this client. Later, Maya's work of breathing is easier and she cleared sputum during chest physiotherapy. Which statement is the best evaluation?",
-      "rationale": "Easier work of breathing after she cleared sputum means the airway treatment helped, so the same clearance schedule continues. Dropping clearance to once a day because this session moved sputum may match a home plan at baseline, and one better session during an exacerbation is not a reason to thin the schedule. Holding the enzymes at the next meal because the cough is better treats a lung improvement as a reason to skip a drug that absorbs the next meal. Enzymes are held only if the prescriber stops them. Letting the visitor who had a cold sit in the room if both people wear a mask adds a barrier that is not enough. A recent cold is still a reason to keep that person out of a cystic fibrosis room. Takeaway: One better clearance session means continue the schedule and the enzymes, and keep a recent cold out of the room.",
-      "type": "multiple-choice",
-      "options": [
-        {
-          "id": "a",
-          "text": "The airway treatment helped. Keep the same clearance schedule.",
-          "rationale": "Easier breathing after clearance is the outcome this session was for. The schedule stays the same while she is still admitted for the flare."
-        },
-        {
-          "id": "b",
-          "text": "Clearance can drop to once a day because this session moved the sputum.",
-          "rationale": "Once a day may be the home plan when she is at baseline. One better session during an exacerbation is not a reason to thin the schedule. The same schedule continues while she is still admitted for the flare."
-        },
-        {
-          "id": "c",
-          "text": "Hold the enzymes at the next meal because the cough is better.",
-          "rationale": "Enzymes would be held only if the prescriber stopped them. The cough is a lung problem. Enzymes are for absorbing the next meal, and that dose is still given."
-        },
-        {
-          "id": "d",
-          "text": "The visitor who had a cold may sit in the room if both people wear a mask.",
-          "rationale": "A mask is reasonable extra protection for some brief contacts. A recent cold in a visitor is still a reason to keep that person out of a cystic fibrosis room. Equipment is also not shared."
-        }
-      ],
-      "correct": "a",
-      "step": "evaluate-outcomes",
       "update": {
         "note": "After chest physiotherapy Maya is less short of breath.",
         "tabs": [
           {
             "id": "now",
-            "title": "After treatment",
+            "title": "Nurses' Notes",
             "columns": [
               "Finding",
               "Detail"
             ],
             "rows": [
               [
-                "Work of breathing",
+                "0900. Work of breathing",
                 "easier"
               ],
               [

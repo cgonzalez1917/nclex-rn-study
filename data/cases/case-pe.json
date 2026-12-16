@@ -6,7 +6,7 @@
     {
       "id": "history",
       "title": "History and Physical",
-      "body": "Anita Shah, 46, had pelvic surgery 5 days ago. This morning she has sudden chest pain and shortness of breath. Her right calf has been swollen since yesterday. She is anxious and says she cannot get a full breath."
+      "body": "0800. Anita Shah, 46, had pelvic surgery 5 days ago. This morning she has sudden chest pain and shortness of breath. Her right calf has been swollen since yesterday. She is anxious and says she cannot get a full breath."
     },
     {
       "id": "vitals",
@@ -17,7 +17,7 @@
       ],
       "rows": [
         [
-          "Blood pressure",
+          "0800. Blood pressure",
           "100/64"
         ],
         [
@@ -36,8 +36,8 @@
     },
     {
       "id": "exam",
-      "title": "Exam",
-      "body": "Lungs are clear. Heart sounds are fast. The right calf is larger than the left and tender. She is not coughing blood."
+      "title": "Nurses' Notes",
+      "body": "0800. Lungs are clear. Heart sounds are fast. The right calf is larger than the left and tender. She is not coughing blood."
     }
   ],
   "items": [
@@ -119,37 +119,101 @@
     },
     {
       "id": "case-pe-3",
-      "type": "multiple-choice",
       "category": "physiological",
       "subcategory": "physiological-adaptation",
       "difficulty": 4,
       "specialty": "critical-care",
-      "stem": "The nurse is caring for this client. Anita is hypoxic with sudden chest pain after surgery. What is the priority problem?",
-      "rationale": "The priority is impaired gas exchange from a likely pulmonary embolus: she is hypoxic with sudden chest pain after surgery, a fast heart rate, and a swollen calf. Thirst because she has not had oral fluids since surgery is met when she is cleared to drink and is not in respiratory distress. A drink does not explain the hypoxia, the pain, or the calf. Breaking up a calf clot with massage before any other treatment treats the calf as the problem to rub. Massage can detach clot. The treatment is oxygen, bed rest, and the provider's anticoagulant plan. Chronic lung disease because a respiratory rate of 30 means a long-standing breathing problem would require that history and a gradual onset. She has no such history. The onset was sudden after surgery. Takeaway: Sudden hypoxia after surgery with a swollen calf is a likely pulmonary embolus; thirst, calf massage, and a chronic-lung label do not come first.",
-      "options": [
+      "step": "prioritize-hypotheses",
+      "type": "bowtie",
+      "stem": "The nurse is reviewing the client record. Which actions, condition, and parameters should the nurse choose?",
+      "actions": [
         {
-          "id": "a",
-          "text": "Thirst, because she has not had oral fluids since the surgery.",
-          "rationale": "Fluids are reasonable when she is cleared to drink and is not in respiratory distress. Thirst does not explain the hypoxia, the sudden pain, or the swollen calf. A drink waits."
+          "id": "a1",
+          "text": "Stay with her and apply oxygen.",
+          "rationale": "Sudden chest pain and shortness of breath after surgery need a nurse present and oxygen while help is coming."
         },
         {
-          "id": "b",
-          "text": "Impaired gas exchange from a likely pulmonary embolus.",
-          "rationale": "Sudden hypoxia, chest pain, tachycardia, and a clot source name the problem."
+          "id": "a2",
+          "text": "Notify the provider and prepare for the ordered scan and anticoagulation plan.",
+          "rationale": "The calf swelling plus sudden breathlessness is the embolism pattern. The provider is told and the ordered workup is prepared."
         },
         {
-          "id": "c",
-          "text": "A calf clot that should be broken up with massage before any other treatment.",
-          "rationale": "The calf is a likely source and is examined gently. Massage can detach clot. The treatment is oxygen, bed rest, and the provider's anticoagulant plan, not massage."
+          "id": "a3",
+          "text": "Walk her in the hall to make the breathing feel easier.",
+          "rationale": "Walking a client with sudden chest pain and low oxygen can worsen the embolism. She stays in bed with oxygen."
         },
         {
-          "id": "d",
-          "text": "Chronic lung disease, because a respiratory rate of 30 means a long-standing breathing problem.",
-          "rationale": "A high rate can be chronic lung disease when that history exists and the onset was gradual. She has no such history. The onset was sudden after surgery, with a swollen calf."
+          "id": "a4",
+          "text": "Give a sedative for anxiety and leave to finish other medications.",
+          "rationale": "Anxiety is real, and a sedative can hide falling breathing. The nurse stays and treats the oxygen problem first."
+        },
+        {
+          "id": "a5",
+          "text": "Recheck her in an hour if the chest still sounds clear.",
+          "rationale": "A clear chest does not rule out an embolism. Waiting an hour delays oxygen and the call."
         }
       ],
-      "correct": "b",
-      "step": "prioritize-hypotheses"
+      "conditions": [
+        {
+          "id": "c1",
+          "text": "Impaired gas exchange from a likely pulmonary embolism",
+          "rationale": "Sudden chest pain, shortness of breath, and a swollen calf after pelvic surgery point to embolism even when the lungs sound clear."
+        },
+        {
+          "id": "c2",
+          "text": "Pneumonia, because a clear chest means an embolism is impossible",
+          "rationale": "A clear chest is expected in many emboli. It does not prove pneumonia or clear an embolism."
+        },
+        {
+          "id": "c3",
+          "text": "A panic attack as the only problem",
+          "rationale": "Anxiety can ride along with chest pain. The calf, the surgery, and the sudden breathlessness are a circulation problem, not panic alone."
+        },
+        {
+          "id": "c4",
+          "text": "Ordinary postoperative pain that can wait until the next set of vital signs",
+          "rationale": "Pain that starts suddenly with shortness of breath and a swollen calf is not routine incision pain."
+        }
+      ],
+      "parameters": [
+        {
+          "id": "p1",
+          "text": "Respiratory rate, oxygen saturation, and chest pain",
+          "rationale": "These show whether gas exchange is holding while oxygen and the provider plan are underway."
+        },
+        {
+          "id": "p2",
+          "text": "The swollen calf and the sudden shortness of breath",
+          "rationale": "The calf clue and the sudden breathlessness are what tie the pain to an embolism."
+        },
+        {
+          "id": "p3",
+          "text": "Whether she finishes the lunch tray",
+          "rationale": "Appetite is useful later. It does not show whether the embolism is worsening."
+        },
+        {
+          "id": "p4",
+          "text": "How many visitors are at the bedside",
+          "rationale": "Visitors can step out. Their number is not the parameter for gas exchange."
+        },
+        {
+          "id": "p5",
+          "text": "Whether the surgical dressing is dry and she wants a nap",
+          "rationale": "A dry dressing is reassuring for the incision. It does not monitor an embolism."
+        }
+      ],
+      "correct": {
+        "actions": [
+          "a1",
+          "a2"
+        ],
+        "condition": "c1",
+        "parameters": [
+          "p1",
+          "p2"
+        ]
+      },
+      "rationale": "The nurse stays, gives oxygen, and calls for the ordered scan and anticoagulation plan because the priority is impaired gas exchange from a likely pulmonary embolism. Walking, a sedative with the nurse leaving, and waiting because the chest is clear delay that care. Pneumonia, panic alone, and ordinary postoperative pain do not explain the calf plus sudden breathlessness. Watch the breathing, the saturation, the chest pain, the calf, and the sudden shortness of breath. Lunch, visitors, and a dry dressing are not the embolism parameters. Takeaway: Clear lungs do not clear an embolism; stay, give oxygen, and call, and watch breathing plus the calf clue."
     },
     {
       "id": "case-pe-4",
@@ -196,36 +260,76 @@
     },
     {
       "id": "case-pe-5",
-      "type": "multiple-choice",
       "category": "physiological",
       "subcategory": "physiological-adaptation",
       "difficulty": 4,
       "specialty": "critical-care",
-      "stem": "Heparin is infusing. She becomes more short of breath and the blood pressure falls to 78/50. What should the nurse do first?",
-      "rationale": "When heparin is infusing and she becomes more short of breath with a blood pressure of 78/50, the nurse stays, gives oxygen, calls for help, and prepares for the ordered support of blood pressure. This can be obstructive shock from a larger clot. Stopping the heparin now because hypotension after surgery is bleeding until proven otherwise treats one real cause and removes the anticoagulant without a call. Heparin is stopped when bleeding is found or the provider orders it stopped. Assess, support, and call. A fluid bolus if one is ordered, then a walk to the bathroom so more clot does not form, may include ordered volume and then puts a client in shock on her feet. Walking can move more clot. She stays in bed. Lowering the head of the bed flat, giving lorazepam for the breathlessness, and rechecking in 15 minutes uses a position that can support pressure when breathing allows it, and a sedative that can remove the drive to breathe. The cause is the clot and the pressure, not a feeling to medicate and recheck later. Takeaway: Worsening breathlessness and a pressure of 78/50 on heparin is a call for oxygen and pressure support; do not stop the heparin on assumption, walk her, or sedate the breathlessness.",
-      "options": [
+      "step": "take-action",
+      "type": "dropdown-cloze",
+      "stem": "Heparin is infusing, she is more short of breath, and the blood pressure is 78/50. The nurse completes the next action.",
+      "rationale": "The nurse stays, gives oxygen, calls for help, and prepares the ordered blood-pressure support. Walking, leaving to finish a medication pass, raising the heparin rate, and giving an oral medicine first all delay care of a pressure of 78/50 with worsening breathlessness. Takeaway: Stay, oxygen, call, and prepare pressure support; do not walk her, leave, speed the heparin, or give an oral medicine first.",
+      "parts": [
         {
-          "id": "a",
-          "text": "Stop the heparin now, because hypotension after surgery is bleeding until proven otherwise.",
-          "rationale": "Bleeding is one cause of a low pressure, and heparin is stopped when bleeding is found or the provider orders it stopped. A larger clot is the other cause here. Stopping the only anticoagulant without looking, and without a call, removes treatment she may need. Assess, support, and call."
+          "kind": "text",
+          "text": "The nurse should "
         },
         {
-          "id": "b",
-          "text": "Give a fluid bolus if one is ordered, then walk her to the bathroom so more clot does not form.",
-          "rationale": "A fluid bolus may be part of pressure support when it is ordered. Walking in shock is unsafe and can move more clot. She stays in bed with oxygen while help arrives."
+          "kind": "blank",
+          "id": "b1",
+          "aria": "first action",
+          "options": [
+            {
+              "id": "stay",
+              "text": "stay with her and give oxygen",
+              "rationale": "A falling pressure with worse breathing needs a nurse at the bedside and oxygen now."
+            },
+            {
+              "id": "walk",
+              "text": "walk her to the bathroom to ease the chest pain",
+              "rationale": "Walking during a pressure of 78/50 can drop the pressure further."
+            },
+            {
+              "id": "leave",
+              "text": "leave to finish the medication pass and document the new pressure",
+              "rationale": "Leaving her hypotensive and more short of breath delays rescue."
+            }
+          ]
         },
         {
-          "id": "c",
-          "text": "Stay with her, give oxygen, call for help, and prepare for the ordered support of blood pressure.",
-          "rationale": "Obstructive shock from a large clot needs people, oxygen, and pressure support. Thrombolysis or a procedure is the provider's decision."
+          "kind": "text",
+          "text": " and "
         },
         {
-          "id": "d",
-          "text": "Lower the head of the bed flat, give lorazepam for the breathlessness, and recheck in 15 minutes.",
-          "rationale": "A flat position can support blood pressure when breathing allows it, and a sedative is sometimes ordered for a different procedure. Lorazepam can remove the drive to breathe. The cause is the clot and the pressure, not a feeling to medicate for 15 minutes."
+          "kind": "blank",
+          "id": "b2",
+          "aria": "second action",
+          "options": [
+            {
+              "id": "help",
+              "text": "call for help and prepare the ordered blood-pressure support",
+              "rationale": "The team is called and the ordered pressure support is made ready while heparin continues."
+            },
+            {
+              "id": "heparin",
+              "text": "increase the heparin rate to bring the blood pressure up",
+              "rationale": "Heparin does not raise blood pressure, and the nurse does not change the rate to treat hypotension."
+            },
+            {
+              "id": "oral",
+              "text": "give the next oral medicine before calling anyone",
+              "rationale": "An oral medicine is not the rescue for a pressure of 78/50."
+            }
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "."
         }
       ],
-      "correct": "c",
+      "correct": {
+        "b1": "stay",
+        "b2": "help"
+      },
       "update": {
         "note": "After the team responds, her pressure is supported and a scan confirms clot in the lung.",
         "tabs": [
@@ -238,7 +342,7 @@
             ],
             "rows": [
               [
-                "Blood pressure",
+                "0900. Blood pressure",
                 "104/68"
               ],
               [
@@ -253,12 +357,11 @@
           },
           {
             "id": "notes",
-            "title": "Now",
-            "body": "She is awake. Chest pain is less. There is no bleeding from the surgical site. The heparin infusion continues on the protocol."
+            "title": "Nurses' Notes",
+            "body": "0900. She is awake. Chest pain is less. There is no bleeding from the surgical site. The heparin infusion continues on the protocol."
           }
         ]
-      },
-      "step": "take-action"
+      }
     },
     {
       "id": "case-pe-6",

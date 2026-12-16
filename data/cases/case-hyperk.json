@@ -6,7 +6,7 @@
     {
       "id": "history",
       "title": "History and Physical",
-      "body": "Ruth Feldman, 71, has been vomiting for two days and has hardly urinated. She takes an ACE inhibitor at home. She feels weak. A basic metabolic panel is back."
+      "body": "0800. Ruth Feldman, 71, has been vomiting for two days and has hardly urinated. She takes an ACE inhibitor at home. She feels weak. A basic metabolic panel is back."
     },
     {
       "id": "labs",
@@ -17,7 +17,7 @@
       ],
       "rows": [
         [
-          "Potassium",
+          "0800. Potassium",
           "6.4 mEq/L (adult reference 3.5 to 5.0 mEq/L)"
         ],
         [
@@ -41,7 +41,7 @@
       "tags": [
         "potassium"
       ],
-      "stem": "The nurse is reviewing the client record. Which findings require immediate follow-up? Select all that apply.",
+      "stem": "The nurse is reviewing the client record. Select 4 findings that require immediate follow-up.",
       "rationale": "Potassium of 6.4 mEq/L, very little urine, muscle weakness, and an ACE inhibitor bottle at home require immediate follow-up. The blood pressure medicine having been last filled about three months ago can mean she ran out, and that belongs in a later reconciliation. It is not the immediate cue. The high potassium, the low urine, the weakness, and the ACE inhibitor are. Takeaway: Follow a potassium of 6.4 mEq/L, almost no urine, weakness, and the ACE inhibitor; an old fill date is not the emergency.",
       "type": "sata",
       "options": [
@@ -77,7 +77,8 @@
         "c",
         "d"
       ],
-      "step": "recognize-cues"
+      "step": "recognize-cues",
+      "selectCount": 4
     },
     {
       "id": "case-hyperk-2",
@@ -122,36 +123,51 @@
       "subcategory": "management-of-care",
       "difficulty": 5,
       "specialty": "med-surg",
-      "tags": [
-        "priority"
-      ],
-      "stem": "Which action should the nurse take first?",
-      "rationale": "The first action is to place her on a monitor if she is not already, hold the home ACE inhibitor, and notify the provider. Giving the morning ACE inhibitor with breakfast and rechecking potassium tomorrow would be the ordinary blood-pressure routine. Today that drug can raise the potassium further. A low-potassium menu and a dietitian consult are reasonable once the acute treatment is underway. Diet does not come before the cardiac monitor. Repeating the potassium this afternoon and starting treatment only if the second level is still high can confirm a suspected hemolyzed sample in a stable client. It does not replace the monitor, holding the ACE inhibitor, and calling now when she is weak with almost no urine. Takeaway: Monitor the heart, hold the ACE inhibitor, and call now; do not give the ACE inhibitor, start with the menu, or wait until this afternoon.",
-      "type": "multiple-choice",
-      "options": [
+      "step": "prioritize-hypotheses",
+      "type": "matrix-mc",
+      "stem": "The nurse is reviewing actions for this potassium result. Choose whether each action is indicated now.",
+      "columns": [
         {
-          "id": "a",
-          "text": "Place her on a monitor if she is not already, hold the home ACE inhibitor, and notify the provider.",
-          "rationale": "The heart is watched, the drug that raises potassium is held, and the provider is told."
+          "id": "yes",
+          "text": "Indicated now"
         },
         {
-          "id": "b",
-          "text": "Give the morning ACE inhibitor with breakfast and recheck the potassium with tomorrow's lab.",
-          "rationale": "The ACE inhibitor is her usual blood pressure medicine and would be given on an ordinary morning. Today it can raise the potassium further. It is held, and the recheck is not saved for tomorrow."
-        },
-        {
-          "id": "c",
-          "text": "Ask for a low-potassium menu and a dietitian consult before the cardiac monitor is applied.",
-          "rationale": "A low-potassium menu is reasonable once the acute treatment is underway. Diet does not come before the monitor. The heart is watched first because the level can change the rhythm."
-        },
-        {
-          "id": "d",
-          "text": "Repeat the potassium this afternoon and start treatment only if the second level is still high.",
-          "rationale": "A repeat is reasonable when hemolysis is suspected and the client is stable, and a protocol may say to confirm. It does not replace the monitor, holding the ACE inhibitor, and calling now. This afternoon is too long to wait with weakness and almost no urine."
+          "id": "no",
+          "text": "Not indicated"
         }
       ],
-      "correct": "a",
-      "step": "prioritize-hypotheses"
+      "rows": [
+        {
+          "id": "monitor",
+          "text": "Place her on a cardiac monitor.",
+          "rationale": "A high potassium can change the rhythm. The monitor comes first."
+        },
+        {
+          "id": "hold",
+          "text": "Hold the home ACE inhibitor and notify the provider.",
+          "rationale": "The ACE inhibitor can raise potassium further. It is held and the provider is told."
+        },
+        {
+          "id": "push",
+          "text": "Give potassium as an intravenous push to treat the weakness.",
+          "rationale": "Intravenous push potassium is dangerous. Weakness here is from a high level, not a low one."
+        },
+        {
+          "id": "ace",
+          "text": "Give the morning ACE inhibitor on the home schedule.",
+          "rationale": "Continuing the ACE inhibitor works against the treatment of a high potassium."
+        }
+      ],
+      "correct": {
+        "monitor": "yes",
+        "hold": "yes",
+        "push": "no",
+        "ace": "no"
+      },
+      "rationale": "A cardiac monitor, holding the home ACE inhibitor, and notifying the provider are indicated. An intravenous push of potassium, or giving the morning ACE inhibitor, is not. Takeaway: Monitor, hold the ACE inhibitor, and call; never push potassium.",
+      "tags": [
+        "priority"
+      ]
     },
     {
       "id": "case-hyperk-4",
@@ -242,49 +258,55 @@
       "subcategory": "reduction-of-risk",
       "difficulty": 3,
       "specialty": "med-surg",
+      "step": "evaluate-outcomes",
+      "type": "highlight-text",
+      "stem": "The nurse reads the later note. Select the findings that show how she responded.",
+      "rationale": "A stable rhythm, a lower potassium, rising urine, and a planned recheck show the risk is easing and still watched. Taking the monitor off because the weakness faded is not that outcome. Takeaway: Easing risk still includes urine output and the next potassium.",
+      "segments": [
+        {
+          "id": "lead",
+          "text": "After treatment. ",
+          "selectable": false
+        },
+        {
+          "id": "s1",
+          "text": "The rhythm is stable and the repeat potassium is lower. ",
+          "selectable": true,
+          "rationale": "A stable rhythm and a falling potassium mean the cardiac risk is easing."
+        },
+        {
+          "id": "s2",
+          "text": "Urine output is increasing and another level is planned. ",
+          "selectable": true,
+          "rationale": "More urine and a planned recheck are how the response is confirmed."
+        },
+        {
+          "id": "s3",
+          "text": "She says the weakness is gone, so the monitor can come off.",
+          "selectable": true,
+          "rationale": "Less weakness is welcome. Removing the monitor before the recheck drops the watch too soon."
+        }
+      ],
+      "correct": [
+        "s1",
+        "s2"
+      ],
       "tags": [
         "potassium"
       ],
-      "stem": "The nurse is caring for this client. After treatment her weakness is less and the monitor shows no peaked T waves. A repeat potassium is lower. What is the evaluation?",
-      "rationale": "Less weakness, no peaked T waves, and a lower repeat potassium mean the immediate cardiac risk is easing. Urine and the next level are still watched. Restarting the ACE inhibitor on her own tonight is the prescriber's decision, not hers, after a potassium of 6.4 mEq/L. Taking the cardiac monitor off because the T waves look better ends monitoring after one improved tracing. The monitor stays until the team says the risk has passed. Removal would be reasonable only after that plan. Requiring orange juice and dried fruit so the level does not fall too far adds potassium after treatment for a high level. Those foods are reasonable when a low potassium is being replaced by diet. The next level guides the diet. Takeaway: Easing of the immediate risk is watched, not used to restart the ACE inhibitor, remove the monitor, or add high-potassium foods.",
-      "type": "multiple-choice",
-      "options": [
-        {
-          "id": "a",
-          "text": "The immediate cardiac risk is easing. Keep watching urine and the next level.",
-          "rationale": "Less weakness, better T waves, and a lower potassium are real improvement. Urine output and the next level are still watched. Improvement is not a reason to stop."
-        },
-        {
-          "id": "b",
-          "text": "She can restart the ACE inhibitor on her own tonight.",
-          "rationale": "The prescriber restarts the ACE inhibitor, not the client tonight. A better tracing does not clear a drug that can raise potassium."
-        },
-        {
-          "id": "c",
-          "text": "The cardiac monitor can come off because the T waves look better.",
-          "rationale": "Better T waves are the direction wanted. One improved tracing does not end monitoring after a potassium of 6.4 mEq/L. The monitor stays until the team says the risk has passed. Removing it would be reasonable only after that plan."
-        },
-        {
-          "id": "d",
-          "text": "Orange juice and dried fruit are now required so the level does not fall too far.",
-          "rationale": "Those foods are reasonable when a low potassium is being replaced by diet. After treatment for a high level, extra potassium in the food can push it back up. The next level, not a high-potassium snack, guides the diet."
-        }
-      ],
-      "correct": "a",
-      "step": "evaluate-outcomes",
       "update": {
         "note": "After treatment the repeat potassium is lower and the weakness has eased.",
         "tabs": [
           {
             "id": "labs",
-            "title": "Repeat",
+            "title": "Laboratory Results",
             "columns": [
               "Test",
               "Result"
             ],
             "rows": [
               [
-                "Potassium",
+                "0900. Potassium",
                 "5.2 mEq/L (adult reference 3.5 to 5.0 mEq/L)"
               ],
               [
