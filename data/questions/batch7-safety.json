@@ -6,19 +6,45 @@
     "subcategory": "safety-infection",
     "difficulty": 4,
     "specialty": "med-surg",
-    "tags": ["droplet", "influenza", "transport"],
+    "tags": [
+      "droplet",
+      "influenza",
+      "transport"
+    ],
     "stem": "The nurse is caring for a client on droplet precautions for influenza who must go to radiology. Which action should the nurse take?",
     "rationale": "For transport, the client wears a surgical mask. Staff who are within close range also use a surgical mask. An N95 is not strapped onto the client as the transport mask, and a promise not to cough does not replace the mask.",
     "sources": [
-      {"label": "CDC isolation precautions", "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/precautions.html"},
-      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+      {
+        "label": "CDC isolation precautions",
+        "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/precautions.html"
+      },
+      {
+        "label": "NCSBN public examination outline (2026)",
+        "url": "https://www.nclex.com/test-plans"
+      }
     ],
     "correct": "mask",
     "options": [
-      {"id": "mask", "text": "Have the client wear a surgical mask, and have the transporter wear a surgical mask.", "rationale": "Droplet transport uses a surgical mask on the client and on staff who are close."},
-      {"id": "n95", "text": "Strap an N95 on the client and let the transporter wear no mask.", "rationale": "The client is not given a staff respirator as the plan, and the transporter still needs a mask."},
-      {"id": "none", "text": "Skip masks if the client promises not to cough in the elevator.", "rationale": "A promise does not replace the mask."},
-      {"id": "scarf", "text": "Cover the client with a scarf and leave the door of the elevator open for the ride.", "rationale": "A scarf is not the mask used for influenza transport."}
+      {
+        "id": "mask",
+        "text": "Have the client wear a surgical mask, and have the transporter wear a surgical mask.",
+        "rationale": "Droplet transport uses a surgical mask on the client and on staff who are close."
+      },
+      {
+        "id": "n95",
+        "text": "Strap an N95 on the client and let the transporter wear no mask.",
+        "rationale": "The client is not given a staff respirator as the plan, and the transporter still needs a mask."
+      },
+      {
+        "id": "none",
+        "text": "Skip masks if the client promises not to cough in the elevator.",
+        "rationale": "A promise does not replace the mask."
+      },
+      {
+        "id": "scarf",
+        "text": "Cover the client with a scarf and leave the door of the elevator open for the ride.",
+        "rationale": "A scarf is not the mask used for influenza transport."
+      }
     ]
   },
   {
@@ -29,20 +55,52 @@
     "subcategory": "safety-infection",
     "difficulty": 4,
     "specialty": "med-surg",
-    "tags": ["med-error"],
+    "tags": [
+      "med-error"
+    ],
     "stem": "The nurse gave another client's morning blood-pressure tablet to Mr. Chen, and Mr. Chen swallowed it. Which three actions should the nurse take?",
     "rationale": "The client who swallowed the dose is assessed, told what happened in plain language, and the provider is called. The error is not hidden and the record is not falsified. The occurrence report is also part of a full response, but this item asks for the three actions that come before paperwork: the client, the truth, and the provider.",
     "sources": [
-      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
-      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      },
+      {
+        "label": "NCSBN public examination outline (2026)",
+        "url": "https://www.nclex.com/test-plans"
+      }
     ],
-    "correct": ["assess", "tell", "call"],
+    "correct": [
+      "assess",
+      "tell",
+      "call"
+    ],
     "options": [
-      {"id": "assess", "text": "Assess Mr. Chen now.", "rationale": "The person who swallowed the wrong dose is examined for effects."},
-      {"id": "tell", "text": "Tell Mr. Chen, in plain language, what was given.", "rationale": "The client is told. The error is not kept secret from him."},
-      {"id": "call", "text": "Notify the provider.", "rationale": "The provider needs to know so any follow-up can be ordered."},
-      {"id": "secret", "text": "Ask both clients to keep the mix-up a secret.", "rationale": "Hiding the error from the people involved is not acceptable."},
-      {"id": "false", "text": "Write that all medications were given as ordered.", "rationale": "A false record hides what happened."}
+      {
+        "id": "assess",
+        "text": "Assess Mr. Chen now.",
+        "rationale": "The person who swallowed the wrong dose is examined for effects."
+      },
+      {
+        "id": "tell",
+        "text": "Tell Mr. Chen, in plain language, what was given.",
+        "rationale": "The client is told. The error is not kept secret from him."
+      },
+      {
+        "id": "call",
+        "text": "Notify the provider.",
+        "rationale": "The provider needs to know so any follow-up can be ordered."
+      },
+      {
+        "id": "secret",
+        "text": "Ask both clients to keep the mix-up a secret.",
+        "rationale": "Hiding the error from the people involved is not acceptable."
+      },
+      {
+        "id": "false",
+        "text": "Write that all medications were given as ordered.",
+        "rationale": "A false record hides what happened."
+      }
     ]
   },
   {
@@ -53,32 +111,109 @@
     "difficulty": 5,
     "specialty": "med-surg",
     "step": "take-action",
-    "tags": ["tuberculosis", "airborne"],
+    "tags": [
+      "tuberculosis",
+      "airborne"
+    ],
     "stem": "The nurse is caring for a client with suspected pulmonary tuberculosis who is coughing in a regular room with the door open. Which actions, condition, and parameters should the nurse choose?",
     "rationale": "Suspected pulmonary tuberculosis needs an airborne room and a respirator for staff. The client wears a surgical mask until that room is ready, and the door of the airborne room stays closed. A cloth scarf and an open door do not contain the illness.",
     "sources": [
-      {"label": "CDC isolation precautions: appendix A", "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/appendix-a-type-duration.html"},
-      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+      {
+        "label": "CDC isolation precautions: appendix A",
+        "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/appendix-a-type-duration.html"
+      },
+      {
+        "label": "NCSBN public examination outline (2026)",
+        "url": "https://www.nclex.com/test-plans"
+      }
     ],
     "actions": [
-      {"id": "move", "text": "Place a surgical mask on the client and move the client to an airborne room.", "rationale": "The surgical mask is source control until the airborne room is in use."},
-      {"id": "n95", "text": "Have staff who enter that room wear a respirator such as an N95.", "rationale": "Staff protection in the airborne room is a respirator, not a cloth scarf."},
-      {"id": "open", "text": "Prop the door open so the client does not feel shut in.", "rationale": "An open door defeats airborne precautions."},
-      {"id": "scarf", "text": "Use a cloth scarf for the client and for the staff.", "rationale": "A scarf is not the mask or the respirator for tuberculosis."},
-      {"id": "hall", "text": "Ask the client to cough in the hallway so the room stays fresh.", "rationale": "Coughing in the hallway spreads the illness."}
+      {
+        "id": "move",
+        "text": "Place a surgical mask on the client and move the client to an airborne room.",
+        "rationale": "The surgical mask is source control until the airborne room is in use."
+      },
+      {
+        "id": "n95",
+        "text": "Have staff who enter that room wear a respirator such as an N95.",
+        "rationale": "Staff protection in the airborne room is a respirator, not a cloth scarf."
+      },
+      {
+        "id": "open",
+        "text": "Prop the door open so the client does not feel shut in.",
+        "rationale": "An open door defeats airborne precautions."
+      },
+      {
+        "id": "scarf",
+        "text": "Use a cloth scarf for the client and for the staff.",
+        "rationale": "A scarf is not the mask or the respirator for tuberculosis."
+      },
+      {
+        "id": "hall",
+        "text": "Ask the client to cough in the hallway so the room stays fresh.",
+        "rationale": "Coughing in the hallway spreads the illness."
+      }
     ],
     "conditions": [
-      {"id": "air", "text": "Suspected airborne tuberculosis", "rationale": "Pulmonary tuberculosis is handled as airborne until it is ruled out."},
-      {"id": "drop", "text": "Droplet precautions only", "rationale": "A surgical mask on staff alone is not the room plan for pulmonary tuberculosis."},
-      {"id": "none", "text": "No extra precautions", "rationale": "Suspected pulmonary tuberculosis is not cared for with standard precautions only."}
+      {
+        "id": "air",
+        "text": "Suspected airborne tuberculosis",
+        "rationale": "Pulmonary tuberculosis is handled as airborne until it is ruled out."
+      },
+      {
+        "id": "drop",
+        "text": "Droplet precautions only",
+        "rationale": "A surgical mask on staff alone is not the room plan for pulmonary tuberculosis."
+      },
+      {
+        "id": "none",
+        "text": "No extra precautions",
+        "rationale": "Suspected pulmonary tuberculosis is not cared for with standard precautions only."
+      },
+      {
+        "id": "cnear",
+        "text": "Pneumonia that needs only standard precautions",
+        "rationale": "Ordinary pneumonia does not require a respirator and a negative-pressure room."
+      }
     ],
     "parameters": [
-      {"id": "door", "text": "The airborne-room door stays closed", "rationale": "A closed door is part of the room working."},
-      {"id": "staff", "text": "Staff wear a respirator in the room", "rationale": "The respirator is the staff parameter."},
-      {"id": "meal", "text": "The client's meal preference", "rationale": "A meal choice does not show that the room plan is in place."},
-      {"id": "paint", "text": "The color of the walls", "rationale": "Wall color is unrelated to airborne precautions."}
+      {
+        "id": "door",
+        "text": "The airborne-room door stays closed",
+        "rationale": "A closed door is part of the room working."
+      },
+      {
+        "id": "staff",
+        "text": "Staff wear a respirator in the room",
+        "rationale": "The respirator is the staff parameter."
+      },
+      {
+        "id": "meal",
+        "text": "The date of the next routine clinic visit",
+        "rationale": "That detail does not show whether this problem is resolving."
+      },
+      {
+        "id": "paint",
+        "text": "Whether the room television turns on",
+        "rationale": "That detail does not show whether this problem is resolving."
+      },
+      {
+        "id": "proutine",
+        "text": "The date of the next routine clinic visit",
+        "rationale": "A later routine visit does not show whether the problem in front of the nurse is resolving."
+      }
     ],
-    "correct": {"actions": ["move", "n95"], "condition": "air", "parameters": ["door", "staff"]}
+    "correct": {
+      "actions": [
+        "move",
+        "n95"
+      ],
+      "condition": "air",
+      "parameters": [
+        "door",
+        "staff"
+      ]
+    }
   },
   {
     "id": "b7-saf-04",
@@ -87,47 +222,113 @@
     "subcategory": "safety-infection",
     "difficulty": 5,
     "specialty": "med-surg",
-    "tags": ["precautions"],
+    "tags": [
+      "precautions"
+    ],
     "stem": "The nurse is choosing the precaution to add to standard precautions. For each illness, choose the category that applies.",
     "rationale": "Pertussis is droplet. Chickenpox, with new vesicles, is airborne and contact. A draining MRSA wound is contact. Standard precautions stay in place for all three and are not the only plan.",
     "sources": [
-      {"label": "CDC isolation precautions: appendix A", "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/appendix-a-type-duration.html"},
-      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+      {
+        "label": "CDC isolation precautions: appendix A",
+        "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/appendix-a-type-duration.html"
+      },
+      {
+        "label": "NCSBN public examination outline (2026)",
+        "url": "https://www.nclex.com/test-plans"
+      }
     ],
-    "columns": ["Illness", "Added precaution"],
+    "columns": [
+      "Illness",
+      "Added precaution"
+    ],
     "rows": [
       {
         "cells": [
-          {"text": "Pertussis, with coughing spells"},
-          {"id": "pertussis", "options": [
-            {"id": "drop", "text": "Droplet precautions", "rationale": "Pertussis spreads by droplets. A surgical mask is used for close care."},
-            {"id": "air", "text": "Airborne and contact precautions", "rationale": "Pertussis does not require a negative-pressure room."},
-            {"id": "std", "text": "Standard precautions only", "rationale": "Coughing pertussis needs more than standard precautions."}
-          ]}
+          {
+            "text": "Pertussis, with coughing spells"
+          },
+          {
+            "id": "pertussis",
+            "options": [
+              {
+                "id": "drop",
+                "text": "Droplet precautions",
+                "rationale": "Pertussis spreads by droplets. A surgical mask is used for close care."
+              },
+              {
+                "id": "air",
+                "text": "Airborne and contact precautions",
+                "rationale": "Pertussis does not require a negative-pressure room."
+              },
+              {
+                "id": "std",
+                "text": "Standard precautions only",
+                "rationale": "Coughing pertussis needs more than standard precautions."
+              }
+            ]
+          }
         ]
       },
       {
         "cells": [
-          {"text": "Chickenpox, with new vesicles still appearing"},
-          {"id": "pox", "options": [
-            {"id": "air", "text": "Airborne and contact precautions", "rationale": "Chickenpox needs both an airborne room and contact precautions while lesions are present."},
-            {"id": "drop", "text": "Droplet precautions only", "rationale": "A surgical mask alone misses the airborne room and the contact with lesions."},
-            {"id": "std", "text": "Standard precautions only", "rationale": "Chickenpox is not cared for with standard precautions only."}
-          ]}
+          {
+            "text": "Chickenpox, with new vesicles still appearing"
+          },
+          {
+            "id": "pox",
+            "options": [
+              {
+                "id": "air",
+                "text": "Airborne and contact precautions",
+                "rationale": "Chickenpox needs both an airborne room and contact precautions while lesions are present."
+              },
+              {
+                "id": "drop",
+                "text": "Droplet precautions only",
+                "rationale": "A surgical mask alone misses the airborne room and the contact with lesions."
+              },
+              {
+                "id": "std",
+                "text": "Standard precautions only",
+                "rationale": "Chickenpox is not cared for with standard precautions only."
+              }
+            ]
+          }
         ]
       },
       {
         "cells": [
-          {"text": "A draining wound that grew MRSA"},
-          {"id": "mrsa", "options": [
-            {"id": "contact", "text": "Contact precautions", "rationale": "A draining MRSA wound is managed with contact precautions."},
-            {"id": "air", "text": "Airborne and contact precautions", "rationale": "A wound MRSA is not an airborne illness."},
-            {"id": "std", "text": "Standard precautions only", "rationale": "Drainage that grew MRSA needs contact precautions, not standard precautions alone."}
-          ]}
+          {
+            "text": "A draining wound that grew MRSA"
+          },
+          {
+            "id": "mrsa",
+            "options": [
+              {
+                "id": "contact",
+                "text": "Contact precautions",
+                "rationale": "A draining MRSA wound is managed with contact precautions."
+              },
+              {
+                "id": "air",
+                "text": "Airborne and contact precautions",
+                "rationale": "A wound MRSA is not an airborne illness."
+              },
+              {
+                "id": "std",
+                "text": "Standard precautions only",
+                "rationale": "Drainage that grew MRSA needs contact precautions, not standard precautions alone."
+              }
+            ]
+          }
         ]
       }
     ],
-    "correct": {"pertussis": "drop", "pox": "air", "mrsa": "contact"}
+    "correct": {
+      "pertussis": "drop",
+      "pox": "air",
+      "mrsa": "contact"
+    }
   },
   {
     "id": "b7-saf-05",
@@ -137,27 +338,67 @@
     "difficulty": 5,
     "specialty": "med-surg",
     "step": "recognize-cues",
-    "tags": ["postoperative", "fever"],
+    "tags": [
+      "postoperative",
+      "fever"
+    ],
     "stem": "The nurse is caring for a client one day after bowel surgery. Which finding requires follow-up?",
     "rationale": "A new temperature of 38.9 C with new confusion is not the mild earlier reading. The nurse assesses the client and notifies the provider. A stable blood pressure and a client asking for a book are not the warning.",
     "sources": [
-      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
-      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      },
+      {
+        "label": "NCSBN public examination outline (2026)",
+        "url": "https://www.nclex.com/test-plans"
+      }
     ],
     "exhibit": {
       "title": "Vital signs trend",
-      "columns": ["Time", "Temperature", "Blood pressure", "Other"],
+      "columns": [
+        "Time",
+        "Temperature",
+        "Blood pressure",
+        "Other"
+      ],
       "rows": [
-        ["0600", "37.2 C", "128/74", "Awake and oriented"],
-        ["1400", "38.9 C", "122/70", "Newly confused"]
+        [
+          "0600",
+          "37.2 C",
+          "128/74",
+          "Awake and oriented"
+        ],
+        [
+          "1400",
+          "38.9 C",
+          "122/70",
+          "Newly confused"
+        ]
       ]
     },
     "correct": "now",
     "options": [
-      {"id": "now", "text": "The 1400 temperature and the new confusion.", "rationale": "Fever plus a new change in thinking after bowel surgery is reported now."},
-      {"id": "bp", "text": "The blood pressure of 122/70.", "rationale": "That pressure is close to the morning reading and is not the warning."},
-      {"id": "book", "text": "The client asked for a book at noon.", "rationale": "Asking for a book is not a complication."},
-      {"id": "morning", "text": "The 0600 temperature of 37.2 C while the client was oriented.", "rationale": "The morning reading was unremarkable. The change since then is the concern."}
+      {
+        "id": "now",
+        "text": "The 1400 temperature and the new confusion.",
+        "rationale": "Fever plus a new change in thinking after bowel surgery is reported now."
+      },
+      {
+        "id": "bp",
+        "text": "The blood pressure of 122/70.",
+        "rationale": "That pressure is close to the morning reading and is not the warning."
+      },
+      {
+        "id": "book",
+        "text": "The client asked for a book at noon.",
+        "rationale": "Asking for a book is not a complication."
+      },
+      {
+        "id": "morning",
+        "text": "The 0600 temperature of 37.2 C while the client was oriented.",
+        "rationale": "The morning reading was unremarkable. The change since then is the concern."
+      }
     ]
   },
   {
@@ -167,19 +408,43 @@
     "subcategory": "safety-infection",
     "difficulty": 2,
     "specialty": "fundamentals",
-    "tags": ["falls"],
+    "tags": [
+      "falls"
+    ],
     "stem": "The nurse sees a large puddle of water on the bathroom floor. A client is walking toward it. Which action should the nurse take first?",
     "rationale": "The nurse stops the client from walking through the water and gets the spill cleaned. Walking the client through it, or leaving it unmarked, is how a fall happens.",
     "sources": [
-      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
-      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      },
+      {
+        "label": "NCSBN public examination outline (2026)",
+        "url": "https://www.nclex.com/test-plans"
+      }
     ],
     "correct": "stop",
     "options": [
-      {"id": "stop", "text": "Stop the client, keep people off the wet floor, and get the spill cleaned.", "rationale": "Removing the hazard and the person from the hazard comes first."},
-      {"id": "walk", "text": "Walk the client through the puddle so the schedule stays on time.", "rationale": "Walking through water is how the client falls."},
-      {"id": "later", "text": "Leave the puddle until the next shift.", "rationale": "An unmarked puddle does not wait for the next shift."},
-      {"id": "rug", "text": "Throw a loose rug over the water and send the client across it.", "rationale": "A loose rug on water is another fall hazard."}
+      {
+        "id": "stop",
+        "text": "Stop the client, keep people off the wet floor, and get the spill cleaned.",
+        "rationale": "Removing the hazard and the person from the hazard comes first."
+      },
+      {
+        "id": "walk",
+        "text": "Walk the client through the puddle so the schedule stays on time.",
+        "rationale": "Walking through water is how the client falls."
+      },
+      {
+        "id": "later",
+        "text": "Leave the puddle until the next shift.",
+        "rationale": "An unmarked puddle does not wait for the next shift."
+      },
+      {
+        "id": "rug",
+        "text": "Throw a loose rug over the water and send the client across it.",
+        "rationale": "A loose rug on water is another fall hazard."
+      }
     ]
   },
   {
@@ -189,19 +454,43 @@
     "subcategory": "safety-infection",
     "difficulty": 2,
     "specialty": "fundamentals",
-    "tags": ["standard-precautions"],
+    "tags": [
+      "standard-precautions"
+    ],
     "stem": "A student says, 'I can skip hand hygiene if the chart does not list an infection.' Which statement should the nurse make?",
     "rationale": "Standard precautions, including hand hygiene, are used with every client because infection is not always known. They do not replace airborne precautions when those are needed, and they are not limited to clients who look ill.",
     "sources": [
-      {"label": "CDC isolation precautions", "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/precautions.html"},
-      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+      {
+        "label": "CDC isolation precautions",
+        "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/precautions.html"
+      },
+      {
+        "label": "NCSBN public examination outline (2026)",
+        "url": "https://www.nclex.com/test-plans"
+      }
     ],
     "correct": "every",
     "options": [
-      {"id": "every", "text": "Use hand hygiene with every client. An infection is not always written on the chart.", "rationale": "Standard precautions are for every encounter, not only labeled ones."},
-      {"id": "known", "text": "Skip hand hygiene unless the diagnosis says the client is infectious.", "rationale": "Waiting for a label misses unrecognized infection."},
-      {"id": "look", "text": "Gloves are needed only if the client looks ill, even for a blood draw.", "rationale": "A blood draw needs gloves regardless of how the client looks."},
-      {"id": "measles", "text": "Standard precautions replace airborne precautions for measles.", "rationale": "Airborne precautions are added for measles. They are not replaced."}
+      {
+        "id": "every",
+        "text": "Use hand hygiene with every client. An infection is not always written on the chart.",
+        "rationale": "Standard precautions are for every encounter, not only labeled ones."
+      },
+      {
+        "id": "known",
+        "text": "Skip hand hygiene unless the diagnosis says the client is infectious.",
+        "rationale": "Waiting for a label misses unrecognized infection."
+      },
+      {
+        "id": "look",
+        "text": "Gloves are needed only if the client looks ill, even for a blood draw.",
+        "rationale": "A blood draw needs gloves regardless of how the client looks."
+      },
+      {
+        "id": "measles",
+        "text": "Standard precautions replace airborne precautions for measles.",
+        "rationale": "Airborne precautions are added for measles. They are not replaced."
+      }
     ]
   },
   {
@@ -212,20 +501,52 @@
     "subcategory": "safety-infection",
     "difficulty": 3,
     "specialty": "community",
-    "tags": ["oxygen", "home-safety"],
+    "tags": [
+      "oxygen",
+      "home-safety"
+    ],
     "stem": "The nurse is visiting a client who uses oxygen by nasal cannula at home. Which two findings require follow-up?",
     "rationale": "A space heater against the curtains and a family member smoking in the room are fire hazards with oxygen. A no-smoking sign and a tank stored upright are the expected setup. Petroleum jelly on the nares is not used; this item asks about the two hazards that are present in the choices that are clearly unsafe.",
     "sources": [
-      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
-      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      },
+      {
+        "label": "NCSBN public examination outline (2026)",
+        "url": "https://www.nclex.com/test-plans"
+      }
     ],
-    "correct": ["heater", "smoke"],
+    "correct": [
+      "heater",
+      "smoke"
+    ],
     "options": [
-      {"id": "heater", "text": "A space heater is pushed against the curtains.", "rationale": "Heat next to fabric, with oxygen in the room, is a fire risk."},
-      {"id": "smoke", "text": "A family member is smoking in the same room as the oxygen.", "rationale": "Smoking around oxygen is a fire hazard and is stopped."},
-      {"id": "sign", "text": "A no-smoking sign is posted on the door.", "rationale": "The sign supports the safe plan. It is not a problem."},
-      {"id": "upright", "text": "The oxygen tank is stored upright and secured.", "rationale": "An upright, secured tank is the expected storage."},
-      {"id": "cannula", "text": "The cannula is in the client's nose and the tubing is free of kinks.", "rationale": "A patent cannula is the intended setup, not a hazard."}
+      {
+        "id": "heater",
+        "text": "A space heater is pushed against the curtains.",
+        "rationale": "Heat next to fabric, with oxygen in the room, is a fire risk."
+      },
+      {
+        "id": "smoke",
+        "text": "A family member is smoking in the same room as the oxygen.",
+        "rationale": "Smoking around oxygen is a fire hazard and is stopped."
+      },
+      {
+        "id": "sign",
+        "text": "A no-smoking sign is posted on the door.",
+        "rationale": "The sign supports the safe plan. It is not a problem."
+      },
+      {
+        "id": "upright",
+        "text": "The oxygen tank is stored upright and secured.",
+        "rationale": "An upright, secured tank is the expected storage."
+      },
+      {
+        "id": "cannula",
+        "text": "The cannula is in the client's nose and the tubing is free of kinks.",
+        "rationale": "A patent cannula is the intended setup, not a hazard."
+      }
     ]
   }
 ]

@@ -5,12 +5,12 @@
   "tabs": [
     {
       "id": "history",
-      "title": "History",
+      "title": "History and Physical",
       "body": "Helen Cho, 82, is a home-health visit. She has heart failure and lives alone. The nurse finds her on the couch, short of breath, with ankle edema. She says she took an extra 'water pill' yesterday and none today because she felt dizzy. There is a throw rug between the couch and the bathroom."
     },
     {
       "id": "vitals",
-      "title": "Vital signs",
+      "title": "Vital Signs",
       "columns": [
         "Measure",
         "Value"
@@ -94,7 +94,7 @@
       "subcategory": "physiological-adaptation",
       "difficulty": 4,
       "specialty": "community",
-      "stem": "Helen may have doubled a heart medicine and cannot say which one. Complete the medication concern.",
+      "stem": "The nurse is caring for this client. Helen may have doubled a heart medicine and cannot say which one. Complete the medication concern.",
       "rationale": "She may have doubled furosemide, which would worsen a potassium that was already below the last report's range, or she may have doubled lisinopril, which would drop the pressure. The nurse does not guess a double dose for tonight. The provider is called.",
       "parts": [
         {
@@ -167,7 +167,7 @@
       "subcategory": "physiological-adaptation",
       "difficulty": 3,
       "specialty": "community",
-      "stem": "Helen is hypoxic, heavier, hypotensive, and unsteady, and she lives alone. What is the priority?",
+      "stem": "The nurse is caring for this client. Helen is hypoxic, heavier, hypotensive, and unsteady, and she lives alone. What is the priority?",
       "rationale": "Breathing and circulation, plus not leaving her alone if she may fall or worsen, come before rearranging photos. The nurse does not leave a saturation of 90 percent and a pressure of 96/60 as a routine visit.",
       "options": [
         {

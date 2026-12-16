@@ -138,7 +138,7 @@
     "subcategory": "physiological-adaptation",
     "difficulty": 3,
     "specialty": "peds",
-    "stem": "A 5-week-old has forceful vomiting that flies across the crib, is hungry right afterward, and has a firm olive-shaped mass in the abdomen. Which problem is most likely?",
+    "stem": "The nurse is caring for this client. A 5-week-old has forceful vomiting that flies across the crib, is hungry right afterward, and has a firm olive-shaped mass in the abdomen. Which problem is most likely?",
     "rationale": "Projectile nonbilious vomiting, hunger afterward, and an olive-shaped mass in a young infant fit pyloric stenosis. The infant loses acid from the stomach, so metabolic alkalosis is expected. The treatment is surgical after fluids are replaced. This is not ordinary spit-up.",
     "options": [
       {
@@ -237,7 +237,7 @@
     "subcategory": "physiological-adaptation",
     "difficulty": 3,
     "specialty": "peds",
-    "stem": "A 3-year-old has a firm abdominal mass and blood in the urine. Wilms tumor is suspected. Which action is correct?",
+    "stem": "The nurse is caring for this client. A 3-year-old has a firm abdominal mass and blood in the urine. Wilms tumor is suspected. Which action is correct?",
     "rationale": "A Wilms tumor is soft and can seed if it is pressed. The abdomen is not palpated for curiosity. A sign at the bedside warns other staff. Blood pressure is checked because these tumors can raise it.",
     "options": [
       {
@@ -462,7 +462,7 @@
     "subcategory": "physiological-adaptation",
     "difficulty": 2,
     "specialty": "med-surg",
-    "stem": "For each set of findings, choose the heart-failure pattern that is most likely.",
+    "stem": "The nurse is reviewing the client record. For each set of findings, choose the heart-failure pattern that is most likely.",
     "rationale": "Left-sided failure backs up into the lungs. Right-sided failure backs up into the body. A client can have both. The question asks for the pattern that dominates the findings given.",
     "columns": [
       {
@@ -514,7 +514,7 @@
     "subcategory": "physiological-adaptation",
     "difficulty": 4,
     "specialty": "med-surg",
-    "stem": "For each client, choose the problem that is most likely.",
+    "stem": "The nurse is reviewing the client record. For each client, choose the problem that is most likely.",
     "rationale": "Diabetes insipidus loses water: huge dilute urine and a rising sodium. SIADH keeps water: small amounts of concentrated urine and a falling sodium. Dehydration from poor intake looks dry but does not produce liters of dilute urine by itself.",
     "columns": [
       {
@@ -538,12 +538,12 @@
       },
       {
         "id": "r2",
-        "text": "Urine output 400 mL a day, urine concentrated, sodium 122 mEq/L, and confusion, with no edema.",
+        "text": "Urine output 400 mL a day, urine concentrated, sodium 122 mEq/L, and confusion, with no edema. (adult reference 135 to 145 mEq/L)",
         "rationale": "Too much antidiuretic hormone holds water, dilutes the sodium, and concentrates the urine."
       },
       {
         "id": "r3",
-        "text": "A client who skipped fluids for an afternoon, has a dry mouth, sodium 142 mEq/L, and ordinary urine output.",
+        "text": "A client who skipped fluids for an afternoon, has a dry mouth, sodium 142 mEq/L, and ordinary urine output. (adult reference 135 to 145 mEq/L)",
         "rationale": "A missed afternoon of fluids with a normal sodium is not a hormone crisis."
       },
       {
@@ -566,7 +566,7 @@
     "subcategory": "physiological-adaptation",
     "difficulty": 2,
     "specialty": "med-surg",
-    "stem": "For each client, select every finding that applies. More than one may apply.",
+    "stem": "The nurse is reviewing the client record. For each client, select every finding that applies. More than one may apply.",
     "rationale": "Osteoarthritis is a wear problem: pain that worsens with use and bony nodes, without a whole-body illness. Rheumatoid arthritis is inflammatory: a long morning stiffness, symmetric warm joints, and fatigue. A client can be described by more than one finding.",
     "columns": [
       {
@@ -693,8 +693,8 @@
       },
       {
         "id": "p4",
-        "text": "How many visitors are in the hall",
-        "rationale": "Visitors are not the outcome measure."
+        "text": "Whether the bassinet card was filled out at admission",
+        "rationale": "That detail does not show whether this problem is resolving."
       },
       {
         "id": "p5",
@@ -721,7 +721,7 @@
     "subcategory": "physiological-adaptation",
     "difficulty": 5,
     "specialty": "med-surg",
-    "stem": "Complete the comparison of the two crises in myasthenia gravis.",
+    "stem": "The nurse is reviewing the client record. Complete the comparison of the two crises in myasthenia gravis.",
     "rationale": "A myasthenic crisis is not enough acetylcholine effect, often from too little drug or from illness, and the airway fails. A cholinergic crisis is too much drug: salivation, diarrhea, bradycardia, and weakness. The drug is given in the first and held in the second. The airway is protected in both.",
     "parts": [
       {
@@ -930,7 +930,7 @@
     "subcategory": "physiological-adaptation",
     "difficulty": 3,
     "specialty": "peds",
-    "stem": "A child has a higher blood pressure in the arms than in the legs and weaker femoral pulses. Complete the conclusion.",
+    "stem": "The nurse is caring for this client. A child has a higher blood pressure in the arms than in the legs and weaker femoral pulses. Complete the conclusion.",
     "rationale": "Higher pressure before the narrowing and lower pressure after it, with weak leg pulses, fits coarctation of the aorta. The opposite pattern is not coarctation. An innocent murmur does not create a pressure gap between arms and legs.",
     "sentence": [
       {
@@ -1055,7 +1055,7 @@
       },
       {
         "id": "s2",
-        "text": "a fingerstick glucose of 320 mg/dL, ",
+        "text": "a fingerstick glucose of 320 mg/dL, (adult reference about 70 to 99 mg/dL fasting; under about 70 mg/dL is treated as low)",
         "selectable": true,
         "rationale": "Steroids raise glucose. 320 mg/dL needs treatment, not a note for next week."
       },
@@ -1085,7 +1085,7 @@
     "subcategory": "physiological-adaptation",
     "difficulty": 5,
     "specialty": "critical-care",
-    "stem": "Select the findings and plans that require immediate action for a client with a known abdominal aortic aneurysm.",
+    "stem": "The nurse is reviewing the client record. Select the findings and plans that require immediate action for a client with a known abdominal aortic aneurysm.",
     "rationale": "Sudden severe back or abdominal pain, a falling blood pressure, and a new expanding flank bruise are rupture until proven otherwise. The abdomen is not deeply palpated. A stable measurement at a scheduled visit, with normal vital signs, is not the rupture picture.",
     "columns": [
       "Moment",
@@ -1277,7 +1277,7 @@
     "subcategory": "physiological-adaptation",
     "difficulty": 5,
     "specialty": "critical-care",
-    "stem": "A monitored client becomes unresponsive. There is no pulse and no normal breathing, and the monitor shows ventricular fibrillation. Place the actions in order, first to last.",
+    "stem": "The nurse is caring for this client. A monitored client becomes unresponsive. There is no pulse and no normal breathing, and the monitor shows ventricular fibrillation. Place the actions in order, first to last.",
     "rationale": "No pulse and ventricular fibrillation is a shockable arrest. Help is called and the defibrillator is sent for, the breathing and pulse check takes no more than 10 seconds, compressions start, and a shock is given as soon as the rhythm is confirmed and the device is ready. A pulse check of 30 seconds delays everything. The client is not given a drink.",
     "options": [
       {
@@ -1315,7 +1315,7 @@
     "subcategory": "physiological-adaptation",
     "difficulty": 3,
     "specialty": "med-surg",
-    "stem": "The chest tube is still in the client, but the collection chamber has cracked and is leaking. Place the actions in order, first to last.",
+    "stem": "The nurse is caring for this client. The chest tube is still in the client, but the collection chamber has cracked and is leaking. Place the actions in order, first to last.",
     "rationale": "A cracked chamber breaks the water seal while the tube is still in the chest. The free end is placed in sterile water below the chest to rebuild a seal. The client is watched, a new system is attached, and the provider is told. The tube is not clamped as the first and only action.",
     "options": [
       {

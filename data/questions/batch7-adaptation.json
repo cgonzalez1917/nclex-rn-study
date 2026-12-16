@@ -7,32 +7,109 @@
     "difficulty": 5,
     "specialty": "med-surg",
     "step": "take-action",
-    "tags": ["bleeding", "varices"],
+    "tags": [
+      "bleeding",
+      "varices"
+    ],
     "stem": "The nurse is caring for a client with cirrhosis who suddenly vomits a large amount of bright red blood and is frightened. The blood pressure is 88/50 and the heart rate is 124. Which actions, condition, and parameters should the nurse choose?",
     "rationale": "Bright red vomiting in a client with cirrhosis is treated as acute bleeding until proven otherwise. The airway is protected, the client takes nothing by mouth, large-bore access is obtained, and the provider is called. Water by mouth and leaving the client are unsafe.",
     "sources": [
-      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
-      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      },
+      {
+        "label": "NCSBN public examination outline (2026)",
+        "url": "https://www.nclex.com/test-plans"
+      }
     ],
     "actions": [
-      {"id": "air", "text": "Protect the airway and stay with the client.", "rationale": "Vomiting blood can obstruct the airway. The nurse stays."},
-      {"id": "iv", "text": "Keep the client from eating or drinking, start large-bore IV access, and notify the provider.", "rationale": "Nothing by mouth, access, and a call are the circulation steps."},
-      {"id": "water", "text": "Give a full glass of water to wash the blood down.", "rationale": "Oral fluid during active vomiting of blood risks aspiration and is not treatment."},
-      {"id": "leave", "text": "Lower the head of the bed flat and leave to finish the medication round.", "rationale": "Leaving, and a flat position during vomiting, are unsafe."},
-      {"id": "walk", "text": "Walk the client to the bathroom to rinse the mouth.", "rationale": "Walking with this blood pressure can cause a fall and delays care."}
+      {
+        "id": "air",
+        "text": "Protect the airway and stay with the client.",
+        "rationale": "Vomiting blood can obstruct the airway. The nurse stays."
+      },
+      {
+        "id": "iv",
+        "text": "Keep the client from eating or drinking, start large-bore IV access, and notify the provider.",
+        "rationale": "Nothing by mouth, access, and a call are the circulation steps."
+      },
+      {
+        "id": "water",
+        "text": "Give a full glass of water to wash the blood down.",
+        "rationale": "Oral fluid during active vomiting of blood risks aspiration and is not treatment."
+      },
+      {
+        "id": "leave",
+        "text": "Lower the head of the bed flat and leave to finish the medication round.",
+        "rationale": "Leaving, and a flat position during vomiting, are unsafe."
+      },
+      {
+        "id": "walk",
+        "text": "Walk the client to the bathroom to rinse the mouth.",
+        "rationale": "Walking with this blood pressure can cause a fall and delays care."
+      }
     ],
     "conditions": [
-      {"id": "bleed", "text": "Acute bleeding, possibly from esophageal varices", "rationale": "Cirrhosis plus sudden bright red vomiting is this emergency until another source is shown."},
-      {"id": "gastritis", "text": "Mild stomach upset that can wait until morning", "rationale": "A large amount of bright red blood with a low pressure cannot wait."},
-      {"id": "hunger", "text": "Hunger", "rationale": "Hunger does not cause vomiting of bright red blood."}
+      {
+        "id": "bleed",
+        "text": "Acute bleeding, possibly from esophageal varices",
+        "rationale": "Cirrhosis plus sudden bright red vomiting is this emergency until another source is shown."
+      },
+      {
+        "id": "gastritis",
+        "text": "Mild stomach upset that can wait until morning",
+        "rationale": "A large amount of bright red blood with a low pressure cannot wait."
+      },
+      {
+        "id": "hunger",
+        "text": "Hunger",
+        "rationale": "Hunger does not cause vomiting of bright red blood."
+      },
+      {
+        "id": "cnear",
+        "text": "A chronic ulcer that has not bled",
+        "rationale": "A long-standing ulcer without bleeding does not explain sudden bright-red vomiting."
+      }
     ],
     "parameters": [
-      {"id": "airway", "text": "Whether the airway stays clear", "rationale": "Airway patency is rechecked continuously."},
-      {"id": "bp", "text": "Blood pressure and heart rate", "rationale": "These show whether the circulation is worsening."},
-      {"id": "meal", "text": "The client's favorite meal", "rationale": "A meal preference is not the parameter during active bleeding."},
-      {"id": "shoes", "text": "The brand of the client's shoes", "rationale": "Shoes do not show whether bleeding is controlled."}
+      {
+        "id": "airway",
+        "text": "Whether the airway stays clear",
+        "rationale": "Airway patency is rechecked continuously."
+      },
+      {
+        "id": "bp",
+        "text": "Blood pressure and heart rate",
+        "rationale": "These show whether the circulation is worsening."
+      },
+      {
+        "id": "meal",
+        "text": "The date of the next routine clinic visit",
+        "rationale": "That detail does not show whether this problem is resolving."
+      },
+      {
+        "id": "shoes",
+        "text": "Whether the lunch tray was delivered on time",
+        "rationale": "That detail does not show whether this problem is resolving."
+      },
+      {
+        "id": "proutine",
+        "text": "The date of the next routine clinic visit",
+        "rationale": "A later routine visit does not show whether the problem in front of the nurse is resolving."
+      }
     ],
-    "correct": {"actions": ["air", "iv"], "condition": "bleed", "parameters": ["airway", "bp"]}
+    "correct": {
+      "actions": [
+        "air",
+        "iv"
+      ],
+      "condition": "bleed",
+      "parameters": [
+        "airway",
+        "bp"
+      ]
+    }
   },
   {
     "id": "b7-adapt-02",
@@ -42,28 +119,64 @@
     "difficulty": 5,
     "specialty": "med-surg",
     "step": "analyze-cues",
-    "tags": ["abg"],
+    "tags": [
+      "abg"
+    ],
     "stem": "The nurse is caring for a client with pneumonia and shallow breathing. How should the nurse interpret the gas?",
     "rationale": "The pH is below 7.35, the PaCO2 is above 45 mm Hg, and the bicarbonate is inside 21 to 28 mEq/L. That is respiratory acidosis that is not compensated. It is not metabolic alkalosis and it is not a normal gas.",
     "sources": [
-      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
-      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      },
+      {
+        "label": "NCSBN public examination outline (2026)",
+        "url": "https://www.nclex.com/test-plans"
+      }
     ],
     "exhibit": {
       "title": "Laboratory results",
-      "columns": ["Test", "Result"],
+      "columns": [
+        "Test",
+        "Result"
+      ],
       "rows": [
-        ["pH", "7.28 (adult reference 7.35 to 7.45)"],
-        ["PaCO2", "58 mm Hg (adult reference 35 to 45 mm Hg)"],
-        ["Bicarbonate", "25 mEq/L (adult reference 21 to 28 mEq/L)"]
+        [
+          "pH",
+          "7.28 (adult reference 7.35 to 7.45)"
+        ],
+        [
+          "PaCO2",
+          "58 mm Hg (adult reference 35 to 45 mm Hg)"
+        ],
+        [
+          "Bicarbonate",
+          "25 mEq/L (adult reference 21 to 28 mEq/L)"
+        ]
       ]
     },
     "correct": "resp",
     "options": [
-      {"id": "resp", "text": "Respiratory acidosis that is not compensated.", "rationale": "Low pH, high PaCO2, and a bicarbonate still in the reference range match uncompensated respiratory acidosis."},
-      {"id": "met", "text": "Metabolic alkalosis that is fully compensated.", "rationale": "Metabolic alkalosis would raise the pH and the bicarbonate. This pH is low."},
-      {"id": "normal", "text": "A normal arterial blood gas.", "rationale": "The pH and the PaCO2 are outside the reference ranges."},
-      {"id": "hyper", "text": "Respiratory alkalosis from breathing too fast.", "rationale": "Respiratory alkalosis would show a high pH and a low PaCO2. This client has the opposite PaCO2."}
+      {
+        "id": "resp",
+        "text": "Respiratory acidosis that is not compensated.",
+        "rationale": "Low pH, high PaCO2, and a bicarbonate still in the reference range match uncompensated respiratory acidosis."
+      },
+      {
+        "id": "met",
+        "text": "Metabolic alkalosis that is fully compensated.",
+        "rationale": "Metabolic alkalosis would raise the pH and the bicarbonate. This pH is low."
+      },
+      {
+        "id": "normal",
+        "text": "A normal arterial blood gas.",
+        "rationale": "The pH and the PaCO2 are outside the reference ranges."
+      },
+      {
+        "id": "hyper",
+        "text": "Respiratory alkalosis from breathing too fast.",
+        "rationale": "Respiratory alkalosis would show a high pH and a low PaCO2. This client has the opposite PaCO2."
+      }
     ]
   },
   {
@@ -74,12 +187,20 @@
     "difficulty": 4,
     "specialty": "med-surg",
     "step": "take-action",
-    "tags": ["chest-tube"],
+    "tags": [
+      "chest-tube"
+    ],
     "stem": "The nurse is caring for a client with a chest tube that was accidentally clamped. The client is now short of breath. Which action and reason should the nurse choose?",
     "rationale": "A clamp can let air build up in the chest. The nurse unclamps the tube, stays with the client, and notifies the provider. Walking the client or turning the suction to the maximum does not remove the clamp.",
     "sources": [
-      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
-      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      },
+      {
+        "label": "NCSBN public examination outline (2026)",
+        "url": "https://www.nclex.com/test-plans"
+      }
     ],
     "pairs": [
       {
@@ -89,18 +210,45 @@
         "reasonId": "why",
         "bridge": "because",
         "actions": [
-          {"id": "unclamp", "text": "unclamp the tube and stay with the client", "rationale": "Removing the accidental clamp restores drainage of air while the client is assessed."},
-          {"id": "walk", "text": "leave the clamp on and start the client walking", "rationale": "Walking does not fix a clamped tube, and shortness of breath makes walking unsafe."},
-          {"id": "max", "text": "turn the suction to the maximum and keep the clamp", "rationale": "Suction cannot work through a clamp. The clamp is the problem."}
+          {
+            "id": "unclamp",
+            "text": "unclamp the tube and stay with the client",
+            "rationale": "Removing the accidental clamp restores drainage of air while the client is assessed."
+          },
+          {
+            "id": "walk",
+            "text": "leave the clamp on and start the client walking",
+            "rationale": "Walking does not fix a clamped tube, and shortness of breath makes walking unsafe."
+          },
+          {
+            "id": "max",
+            "text": "turn the suction to the maximum and keep the clamp",
+            "rationale": "Suction cannot work through a clamp. The clamp is the problem."
+          }
         ],
         "reasons": [
-          {"id": "air", "text": "a clamp can let air build up when the client is short of breath", "rationale": "That is why the clamp comes off first."},
-          {"id": "walks", "text": "walking clears a clamp", "rationale": "Activity does not open a clamp."},
-          {"id": "maxok", "text": "maximum suction is the first treatment for a clamp", "rationale": "Suction does not bypass a closed clamp."}
+          {
+            "id": "air",
+            "text": "a clamp can let air build up when the client is short of breath",
+            "rationale": "That is why the clamp comes off first."
+          },
+          {
+            "id": "walks",
+            "text": "walking clears a clamp",
+            "rationale": "Activity does not open a clamp."
+          },
+          {
+            "id": "maxok",
+            "text": "maximum suction is the first treatment for a clamp",
+            "rationale": "Suction does not bypass a closed clamp."
+          }
         ]
       }
     ],
-    "correct": {"act": "unclamp", "why": "air"}
+    "correct": {
+      "act": "unclamp",
+      "why": "air"
+    }
   },
   {
     "id": "b7-adapt-04",
@@ -109,24 +257,64 @@
     "subcategory": "physiological-adaptation",
     "difficulty": 4,
     "specialty": "med-surg",
-    "tags": ["heart-failure"],
+    "tags": [
+      "heart-failure"
+    ],
     "stem": "The nurse is caring for clients with heart failure. A diuretic is already ordered for weight gain. For each change, select every response that applies.",
     "rationale": "Pink froth and a saturation of 86 percent are reported now. They are not handled by continuing the usual plan alone. A 2-pound gain with baseline breathing gets the ordered diuretic, and the plan continues. Stable lungs and a walk that therapy already cleared stay on the current plan.",
     "sources": [
-      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
-      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      },
+      {
+        "label": "NCSBN public examination outline (2026)",
+        "url": "https://www.nclex.com/test-plans"
+      }
     ],
     "columns": [
-      {"id": "now", "text": "Notify the provider now"},
-      {"id": "diuretic", "text": "Give the ordered diuretic"},
-      {"id": "cont", "text": "Continue the current plan"}
+      {
+        "id": "now",
+        "text": "Notify the provider now"
+      },
+      {
+        "id": "diuretic",
+        "text": "Give the ordered diuretic"
+      },
+      {
+        "id": "cont",
+        "text": "Continue the current plan"
+      }
     ],
     "rows": [
-      {"id": "froth", "text": "New pink froth, oxygen saturation 86 percent on room air, frightened", "rationale": "This is acute worsening. The provider is called now. Continuing the usual plan alone misses it."},
-      {"id": "weight", "text": "Weight up 2 pounds since yesterday, breathing at the client's baseline, diuretic due", "rationale": "The ordered diuretic is for this gain, and the client is at baseline, so the plan also continues."},
-      {"id": "walk", "text": "Weight stable, lungs clear, asking for the walk that physical therapy already cleared", "rationale": "There is no new worsening. The cleared walk stays in the plan."}
+      {
+        "id": "froth",
+        "text": "New pink froth, oxygen saturation 86 percent on room air, frightened",
+        "rationale": "This is acute worsening. The provider is called now. Continuing the usual plan alone misses it."
+      },
+      {
+        "id": "weight",
+        "text": "Weight up 2 pounds since yesterday, breathing at the client's baseline, diuretic due",
+        "rationale": "The ordered diuretic is for this gain, and the client is at baseline, so the plan also continues."
+      },
+      {
+        "id": "walk",
+        "text": "Weight stable, lungs clear, asking for the walk that physical therapy already cleared",
+        "rationale": "There is no new worsening. The cleared walk stays in the plan."
+      }
     ],
-    "correct": {"froth": ["now"], "weight": ["diuretic", "cont"], "walk": ["cont"]}
+    "correct": {
+      "froth": [
+        "now"
+      ],
+      "weight": [
+        "diuretic",
+        "cont"
+      ],
+      "walk": [
+        "cont"
+      ]
+    }
   },
   {
     "id": "b7-adapt-05",
@@ -136,24 +324,57 @@
     "difficulty": 5,
     "specialty": "med-surg",
     "step": "take-action",
-    "tags": ["thyroidectomy", "calcium"],
+    "tags": [
+      "thyroidectomy",
+      "calcium"
+    ],
     "stem": "The nurse is caring for a client 8 hours after a thyroidectomy who has new tingling around the mouth and a hand spasm. Which action should the nurse take first?",
     "rationale": "Tingling and a new spasm after thyroidectomy can be low calcium. The level in the record is below the adult reference. The nurse notifies the provider and keeps airway equipment close. Tingling is not dismissed as ordinary, and the client is not sent to walk it off.",
     "sources": [
-      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
-      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      },
+      {
+        "label": "NCSBN public examination outline (2026)",
+        "url": "https://www.nclex.com/test-plans"
+      }
     ],
     "exhibit": {
       "title": "Laboratory results",
-      "columns": ["Test", "Result"],
-      "rows": [["Calcium", "7.1 mg/dL (adult reference 9 to 10.5 mg/dL)"]]
+      "columns": [
+        "Test",
+        "Result"
+      ],
+      "rows": [
+        [
+          "Calcium",
+          "7.1 mg/dL (adult reference 9 to 10.5 mg/dL)"
+        ]
+      ]
     },
     "correct": "call",
     "options": [
-      {"id": "call", "text": "Notify the provider now and keep airway equipment at the bedside.", "rationale": "Low calcium after neck surgery can progress to airway spasm. The provider is called and the airway is prepared."},
-      {"id": "reassure", "text": "Reassure the client that tingling is expected after any neck incision.", "rationale": "Tingling with a spasm and a low calcium is not ordinary incisional pain."},
-      {"id": "walk", "text": "Walk the client in the hall to stretch the hand.", "rationale": "Walking does not treat low calcium and takes the client away from help."},
-      {"id": "home", "text": "Give the calcium tablets the client brought from home, without an order.", "rationale": "The nurse does not give an unordered medicine. The provider is notified."}
+      {
+        "id": "call",
+        "text": "Notify the provider now and keep airway equipment at the bedside.",
+        "rationale": "Low calcium after neck surgery can progress to airway spasm. The provider is called and the airway is prepared."
+      },
+      {
+        "id": "reassure",
+        "text": "Reassure the client that tingling is expected after any neck incision.",
+        "rationale": "Tingling with a spasm and a low calcium is not ordinary incisional pain."
+      },
+      {
+        "id": "walk",
+        "text": "Walk the client in the hall to stretch the hand.",
+        "rationale": "Walking does not treat low calcium and takes the client away from help."
+      },
+      {
+        "id": "home",
+        "text": "Give the calcium tablets the client brought from home, without an order.",
+        "rationale": "The nurse does not give an unordered medicine. The provider is notified."
+      }
     ]
   },
   {
@@ -164,27 +385,60 @@
     "difficulty": 5,
     "specialty": "med-surg",
     "step": "take-action",
-    "tags": ["dka"],
+    "tags": [
+      "dka"
+    ],
     "stem": "The nurse is caring for a client with type 1 diabetes who has deep, rapid breathing. IV fluid and insulin are both ordered. Which action should the nurse take first?",
     "rationale": "The glucose is high and the potassium is still above the bottom of the reference range. Intravenous fluid is started first. Routine bicarbonate is not the first act, and a walk after a large subcutaneous dose is not the initial treatment of this picture.",
     "sources": [
-      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
-      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      },
+      {
+        "label": "NCSBN public examination outline (2026)",
+        "url": "https://www.nclex.com/test-plans"
+      }
     ],
     "exhibit": {
       "title": "Laboratory results",
-      "columns": ["Test", "Result"],
+      "columns": [
+        "Test",
+        "Result"
+      ],
       "rows": [
-        ["Glucose", "450 mg/dL (adult fasting reference about 70 to 99 mg/dL)"],
-        ["Potassium", "5.4 mEq/L (adult reference 3.5 to 5.0 mEq/L)"]
+        [
+          "Glucose",
+          "450 mg/dL (adult fasting reference about 70 to 99 mg/dL)"
+        ],
+        [
+          "Potassium",
+          "5.4 mEq/L (adult reference 3.5 to 5.0 mEq/L)"
+        ]
       ]
     },
     "correct": "fluid",
     "options": [
-      {"id": "fluid", "text": "Begin the ordered IV fluid.", "rationale": "Fluid replacement is the first action in this dehydrated, acidotic picture."},
-      {"id": "bicarb", "text": "Give intravenous bicarbonate as the first action.", "rationale": "Bicarbonate is not the first treatment. Fluid comes first."},
-      {"id": "walk", "text": "Give a large subcutaneous insulin dose and send the client to walk.", "rationale": "A walk is unsafe, and the initial insulin in this setting is not a subcutaneous dose followed by exercise."},
-      {"id": "hold", "text": "Hold all fluids until the nurse calculates an anion gap.", "rationale": "The nurse does not delay ordered fluid for a calculation the provider can review."}
+      {
+        "id": "fluid",
+        "text": "Begin the ordered IV fluid.",
+        "rationale": "Fluid replacement is the first action in this dehydrated, acidotic picture."
+      },
+      {
+        "id": "bicarb",
+        "text": "Give intravenous bicarbonate as the first action.",
+        "rationale": "Bicarbonate is not the first treatment. Fluid comes first."
+      },
+      {
+        "id": "walk",
+        "text": "Give a large subcutaneous insulin dose and send the client to walk.",
+        "rationale": "A walk is unsafe, and the initial insulin in this setting is not a subcutaneous dose followed by exercise."
+      },
+      {
+        "id": "hold",
+        "text": "Hold all fluids until the nurse calculates an anion gap.",
+        "rationale": "The nurse does not delay ordered fluid for a calculation the provider can review."
+      }
     ]
   },
   {
@@ -194,19 +448,44 @@
     "subcategory": "physiological-adaptation",
     "difficulty": 3,
     "specialty": "med-surg",
-    "tags": ["copd", "oxygen"],
+    "tags": [
+      "copd",
+      "oxygen"
+    ],
     "stem": "The nurse is caring for a client with COPD. The order says to keep the oxygen saturation between 88 and 92 percent. The client is on 2 L/min and asks for the flow to be turned up because of a feeling of needing more air. The saturation is 91 percent. Which action should the nurse take?",
     "rationale": "The saturation is inside the range written on this order. The nurse does not increase the oxygen for comfort alone. The work of breathing is assessed, and the ordered rate stays unless the provider changes it. Removing the oxygen is also not the response.",
     "sources": [
-      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
-      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      },
+      {
+        "label": "NCSBN public examination outline (2026)",
+        "url": "https://www.nclex.com/test-plans"
+      }
     ],
     "correct": "stay",
     "options": [
-      {"id": "stay", "text": "Keep the oxygen at the ordered rate and assess the work of breathing.", "rationale": "91 percent is inside 88 to 92. More oxygen is not added for the feeling alone."},
-      {"id": "up", "text": "Turn the oxygen up to 10 L/min so the client feels safer.", "rationale": "Ten liters ignores the ordered range."},
-      {"id": "off", "text": "Remove the oxygen because the client is above 88 percent.", "rationale": "The order is a range to maintain, not a signal to stop the oxygen."},
-      {"id": "always", "text": "Tell the client that any feeling of needing air means more oxygen is always safer.", "rationale": "More oxygen is not always safer when an ordered range is already met."}
+      {
+        "id": "stay",
+        "text": "Keep the oxygen at the ordered rate and assess the work of breathing.",
+        "rationale": "91 percent is inside 88 to 92. More oxygen is not added for the feeling alone."
+      },
+      {
+        "id": "up",
+        "text": "Turn the oxygen up to 10 L/min so the client feels safer.",
+        "rationale": "Ten liters ignores the ordered range."
+      },
+      {
+        "id": "off",
+        "text": "Remove the oxygen because the client is above 88 percent.",
+        "rationale": "The order is a range to maintain, not a signal to stop the oxygen."
+      },
+      {
+        "id": "always",
+        "text": "Tell the client that any feeling of needing air means more oxygen is always safer.",
+        "rationale": "More oxygen is not always safer when an ordered range is already met."
+      }
     ]
   },
   {
@@ -216,47 +495,113 @@
     "subcategory": "physiological-adaptation",
     "difficulty": 4,
     "specialty": "critical-care",
-    "tags": ["shock"],
+    "tags": [
+      "shock"
+    ],
     "stem": "The nurse is reviewing three clients. For each set of findings, choose the shock pattern that is most likely.",
     "rationale": "Low pressure, a fast pulse, cool clammy skin, and a history of vomiting point to low volume. Warm flushed skin with a known infection points to distributive shock. A client with chest pain, a new murmur, and pulmonary edema points to cardiogenic shock. The patterns are not interchangeable.",
     "sources": [
-      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
-      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      },
+      {
+        "label": "NCSBN public examination outline (2026)",
+        "url": "https://www.nclex.com/test-plans"
+      }
     ],
-    "columns": ["Findings", "Most likely pattern"],
+    "columns": [
+      "Findings",
+      "Most likely pattern"
+    ],
     "rows": [
       {
         "cells": [
-          {"text": "Vomiting for two days, blood pressure 82/48, pulse 128, cool clammy skin"},
-          {"id": "vomit", "options": [
-            {"id": "hypo", "text": "Low volume", "rationale": "Fluid loss plus cool skin and a fast pulse is low volume until proven otherwise."},
-            {"id": "cardio", "text": "Cardiogenic", "rationale": "There is no chest pain, murmur, or pulmonary edema in this row."},
-            {"id": "dist", "text": "Distributive from infection", "rationale": "Cool clammy skin after vomiting is not the warm flushed picture of early septic shock."}
-          ]}
+          {
+            "text": "Vomiting for two days, blood pressure 82/48, pulse 128, cool clammy skin"
+          },
+          {
+            "id": "vomit",
+            "options": [
+              {
+                "id": "hypo",
+                "text": "Low volume",
+                "rationale": "Fluid loss plus cool skin and a fast pulse is low volume until proven otherwise."
+              },
+              {
+                "id": "cardio",
+                "text": "Cardiogenic",
+                "rationale": "There is no chest pain, murmur, or pulmonary edema in this row."
+              },
+              {
+                "id": "dist",
+                "text": "Distributive from infection",
+                "rationale": "Cool clammy skin after vomiting is not the warm flushed picture of early septic shock."
+              }
+            ]
+          }
         ]
       },
       {
         "cells": [
-          {"text": "Pneumonia, blood pressure 84/46, pulse 122, warm flushed skin"},
-          {"id": "lung", "options": [
-            {"id": "dist", "text": "Distributive from infection", "rationale": "Infection plus warm flushed skin and low pressure is the distributive pattern."},
-            {"id": "hypo", "text": "Low volume from bleeding", "rationale": "There is no bleeding history, and the skin is warm rather than cool."},
-            {"id": "cardio", "text": "Cardiogenic", "rationale": "The story is pneumonia, not a failing pump with edema."}
-          ]}
+          {
+            "text": "Pneumonia, blood pressure 84/46, pulse 122, warm flushed skin"
+          },
+          {
+            "id": "lung",
+            "options": [
+              {
+                "id": "dist",
+                "text": "Distributive from infection",
+                "rationale": "Infection plus warm flushed skin and low pressure is the distributive pattern."
+              },
+              {
+                "id": "hypo",
+                "text": "Low volume from bleeding",
+                "rationale": "There is no bleeding history, and the skin is warm rather than cool."
+              },
+              {
+                "id": "cardio",
+                "text": "Cardiogenic",
+                "rationale": "The story is pneumonia, not a failing pump with edema."
+              }
+            ]
+          }
         ]
       },
       {
         "cells": [
-          {"text": "Chest pain, a new murmur, and crackles halfway up both lungs, blood pressure 80/50"},
-          {"id": "heart", "options": [
-            {"id": "cardio", "text": "Cardiogenic", "rationale": "Pump failure with edema, pain, and a new murmur is cardiogenic shock."},
-            {"id": "hypo", "text": "Low volume", "rationale": "Low volume does not add a new murmur and pulmonary edema."},
-            {"id": "dist", "text": "Distributive from infection", "rationale": "The leading story is the heart, not an infection with warm skin."}
-          ]}
+          {
+            "text": "Chest pain, a new murmur, and crackles halfway up both lungs, blood pressure 80/50"
+          },
+          {
+            "id": "heart",
+            "options": [
+              {
+                "id": "cardio",
+                "text": "Cardiogenic",
+                "rationale": "Pump failure with edema, pain, and a new murmur is cardiogenic shock."
+              },
+              {
+                "id": "hypo",
+                "text": "Low volume",
+                "rationale": "Low volume does not add a new murmur and pulmonary edema."
+              },
+              {
+                "id": "dist",
+                "text": "Distributive from infection",
+                "rationale": "The leading story is the heart, not an infection with warm skin."
+              }
+            ]
+          }
         ]
       }
     ],
-    "correct": {"vomit": "hypo", "lung": "dist", "heart": "cardio"}
+    "correct": {
+      "vomit": "hypo",
+      "lung": "dist",
+      "heart": "cardio"
+    }
   },
   {
     "id": "b7-adapt-09",
@@ -266,27 +611,66 @@
     "difficulty": 5,
     "specialty": "med-surg",
     "step": "recognize-cues",
-    "tags": ["head-injury"],
+    "tags": [
+      "head-injury"
+    ],
     "stem": "The nurse is caring for a client 6 hours after a head injury. Which action should the nurse take first?",
     "rationale": "The client has gone from waking and oriented to opening the eyes only to pain, with confused words. That decline is reported now. A stable morning exam does not cancel the afternoon change.",
     "sources": [
-      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
-      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      },
+      {
+        "label": "NCSBN public examination outline (2026)",
+        "url": "https://www.nclex.com/test-plans"
+      }
     ],
     "exhibit": {
       "title": "Neurologic trend",
-      "columns": ["Time", "Eyes", "Speech", "Movement"],
+      "columns": [
+        "Time",
+        "Eyes",
+        "Speech",
+        "Movement"
+      ],
       "rows": [
-        ["0800", "Opens eyes spontaneously", "Oriented", "Obeys commands"],
-        ["1400", "Opens eyes only to pain", "Confused words", "Localizes pain"]
+        [
+          "0800",
+          "Opens eyes spontaneously",
+          "Oriented",
+          "Obeys commands"
+        ],
+        [
+          "1400",
+          "Opens eyes only to pain",
+          "Confused words",
+          "Localizes pain"
+        ]
       ]
     },
     "correct": "call",
     "options": [
-      {"id": "call", "text": "Notify the provider now about the decline.", "rationale": "A clear drop in responsiveness after a head injury is reported immediately."},
-      {"id": "wait", "text": "Recheck at the next shift because the morning exam was normal.", "rationale": "The morning exam does not erase the afternoon decline."},
-      {"id": "dark", "text": "Turn off the lights and let the client sleep it off.", "rationale": "Sleep is not the treatment of a worsening neurologic exam."},
-      {"id": "fluids", "text": "Encourage a large water intake and send the client to walk.", "rationale": "Walking and extra oral fluid do not address a declining exam."}
+      {
+        "id": "call",
+        "text": "Notify the provider now about the decline.",
+        "rationale": "A clear drop in responsiveness after a head injury is reported immediately."
+      },
+      {
+        "id": "wait",
+        "text": "Recheck at the next shift because the morning exam was normal.",
+        "rationale": "The morning exam does not erase the afternoon decline."
+      },
+      {
+        "id": "dark",
+        "text": "Turn off the lights and let the client sleep it off.",
+        "rationale": "Sleep is not the treatment of a worsening neurologic exam."
+      },
+      {
+        "id": "fluids",
+        "text": "Encourage a large water intake and send the client to walk.",
+        "rationale": "Walking and extra oral fluid do not address a declining exam."
+      }
     ]
   },
   {
@@ -297,20 +681,51 @@
     "subcategory": "physiological-adaptation",
     "difficulty": 4,
     "specialty": "med-surg",
-    "tags": ["electrical-burn"],
+    "tags": [
+      "electrical-burn"
+    ],
     "stem": "The nurse is caring for a client who was thrown by an electrical shock and has a small burn on the hand. Which two actions should the nurse take?",
     "rationale": "An electrical injury can affect the heart, and a throw can injure the spine. The nurse places the client on a cardiac monitor and keeps the spine protected until it is cleared. Ointment on the small burn, and a walk to the bathroom, are not the first actions.",
     "sources": [
-      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
-      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      },
+      {
+        "label": "NCSBN public examination outline (2026)",
+        "url": "https://www.nclex.com/test-plans"
+      }
     ],
-    "correct": ["monitor", "spine"],
+    "correct": [
+      "monitor",
+      "spine"
+    ],
     "options": [
-      {"id": "monitor", "text": "Place the client on a cardiac monitor.", "rationale": "Electricity can disturb the heart rhythm even when the skin burn is small."},
-      {"id": "spine", "text": "Protect the spine until it is cleared, because the client was thrown.", "rationale": "A fall or a throw can injure the spine. Movement is limited until that is addressed."},
-      {"id": "ointment", "text": "Cover the burn with ointment and send the client home.", "rationale": "The skin mark is not the whole injury. Home is not the next step."},
-      {"id": "walk", "text": "Walk the client to the bathroom to wash the hand.", "rationale": "Walking before the spine and the heart are addressed is unsafe."},
-      {"id": "ice", "text": "Pack the hand in ice for an hour as the only treatment.", "rationale": "Ice is not the priority, and it is not the only care."}
+      {
+        "id": "monitor",
+        "text": "Place the client on a cardiac monitor.",
+        "rationale": "Electricity can disturb the heart rhythm even when the skin burn is small."
+      },
+      {
+        "id": "spine",
+        "text": "Protect the spine until it is cleared, because the client was thrown.",
+        "rationale": "A fall or a throw can injure the spine. Movement is limited until that is addressed."
+      },
+      {
+        "id": "ointment",
+        "text": "Cover the burn with ointment and send the client home.",
+        "rationale": "The skin mark is not the whole injury. Home is not the next step."
+      },
+      {
+        "id": "walk",
+        "text": "Walk the client to the bathroom to wash the hand.",
+        "rationale": "Walking before the spine and the heart are addressed is unsafe."
+      },
+      {
+        "id": "ice",
+        "text": "Pack the hand in ice for an hour as the only treatment.",
+        "rationale": "Ice is not the priority, and it is not the only care."
+      }
     ]
   }
 ]

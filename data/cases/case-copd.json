@@ -5,12 +5,12 @@
   "tabs": [
     {
       "id": "history",
-      "title": "History",
+      "title": "History and Physical",
       "body": "June Patel, 70, has severe emphysema. She uses oxygen at home at 2 liters. Today she is more short of breath, has a cough with thicker sputum, and has used her rescue inhaler three times. The order is to keep her saturation between 88 and 92 percent."
     },
     {
       "id": "vitals",
-      "title": "Vital signs",
+      "title": "Vital Signs",
       "columns": [
         "Measure",
         "Value"
@@ -52,7 +52,7 @@
       "subcategory": "physiological-adaptation",
       "difficulty": 3,
       "specialty": "med-surg",
-      "stem": "Select the findings that show this is more than her usual emphysema.",
+      "stem": "The nurse is reviewing the client record. Select the findings that show this is more than her usual emphysema.",
       "rationale": "A saturation below her ordered range, a fast respiratory rate, thicker sputum, drowsiness, and a gas that is more acid than her usual baseline picture need action. The fact that she owns a cat is not the change.",
       "segments": [
         {
@@ -128,7 +128,7 @@
       "subcategory": "physiological-adaptation",
       "difficulty": 3,
       "specialty": "med-surg",
-      "stem": "June is drowsy, acidotic, and below her ordered saturation. What is the priority problem?",
+      "stem": "The nurse is caring for this client. June is drowsy, acidotic, and below her ordered saturation. What is the priority problem?",
       "rationale": "Ventilation and oxygenation are failing. The cat and the home oxygen paperwork can wait. Breathing comes first.",
       "options": [
         {
@@ -162,7 +162,7 @@
       "subcategory": "physiological-adaptation",
       "difficulty": 3,
       "specialty": "med-surg",
-      "stem": "Which actions belong in the next hour? Select all that apply.",
+      "stem": "The nurse is reviewing the client record. Which actions belong in the next hour? Select all that apply.",
       "rationale": "Sit her up, give the ordered bronchodilator, adjust oxygen toward 88 to 92 percent, and notify the provider of the gas and the drowsiness. High-flow oxygen to a normal saturation of 99 percent is not the goal in this order. A flat position is avoided.",
       "options": [
         {
@@ -205,7 +205,7 @@
       "subcategory": "physiological-adaptation",
       "difficulty": 4,
       "specialty": "med-surg",
-      "stem": "She becomes harder to wake and her saturation is 84 percent. Place the actions in order.",
+      "stem": "The nurse is caring for this client. She becomes harder to wake and her saturation is 84 percent. Place the actions in order.",
       "rationale": "The airway and breathing are supported first. Help is called. A meal tray is not the sequence.",
       "options": [
         {
@@ -240,7 +240,7 @@
         "tabs": [
           {
             "id": "vitals",
-            "title": "Vital signs",
+            "title": "Vital Signs",
             "columns": [
               "Measure",
               "Value"
@@ -276,7 +276,7 @@
       "subcategory": "physiological-adaptation",
       "difficulty": 3,
       "specialty": "med-surg",
-      "stem": "Which findings show the exacerbation is improving? Select all that apply.",
+      "stem": "The nurse is reviewing the client record. Which findings show the exacerbation is improving? Select all that apply.",
       "rationale": "A pH moving toward normal, a lower carbon dioxide, a saturation inside 88 to 92 percent, and being awake are improvement. Asking to lie flat is not required, and a saturation of 99 percent would actually leave her ordered range.",
       "options": [
         {

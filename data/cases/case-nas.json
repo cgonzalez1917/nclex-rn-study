@@ -5,12 +5,12 @@
   "tabs": [
     {
       "id": "history",
-      "title": "History",
+      "title": "History and Physical",
       "body": "Baby Sofia is 36 hours old. Her mother took a prescribed opioid through the pregnancy and is in a treatment program. Sofia is sneezing, irritable, has a high-pitched cry, and has loose stools. The nursery uses a withdrawal scoring tool and treats by the score and the symptoms, not by a single homemade cutoff."
     },
     {
       "id": "vitals",
-      "title": "Vital signs",
+      "title": "Vital Signs",
       "columns": [
         "Measure",
         "Value"
@@ -48,7 +48,7 @@
       "subcategory": "physiological-adaptation",
       "difficulty": 3,
       "specialty": "maternity",
-      "stem": "Select the findings that are consistent with neonatal opioid withdrawal.",
+      "stem": "The nurse is reviewing the client record. Select the findings that are consistent with neonatal opioid withdrawal.",
       "rationale": "A high-pitched cry, tremors at rest, sneezing, loose stools, and a poor suck in a baby exposed to opioids are withdrawal. A saturation of 96 percent is not the syndrome. The mother's treatment program is context, not a reason to skip scoring.",
       "segments": [
         {
@@ -124,7 +124,7 @@
       "subcategory": "physiological-adaptation",
       "difficulty": 3,
       "specialty": "maternity",
-      "stem": "Sofia is tremulous, tachypneic, and feeding poorly at 36 hours. What is the priority problem?",
+      "stem": "The nurse is caring for this client. Sofia is tremulous, tachypneic, and feeding poorly at 36 hours. What is the priority problem?",
       "rationale": "Withdrawal affecting breathing, feeding, and neurologic comfort is the priority. A lecture to the mother is not first. She is not simply hungry for water.",
       "options": [
         {
@@ -158,7 +158,7 @@
       "subcategory": "physiological-adaptation",
       "difficulty": 2,
       "specialty": "maternity",
-      "stem": "Which actions help Sofia? Select all that apply.",
+      "stem": "The nurse is reviewing the client record. Which actions help Sofia? Select all that apply.",
       "rationale": "Swaddle, dim the room, offer frequent small feeds, protect the skin, and give the protocol medicine if the score requires it. Do not overstimulate. Do not use an adult pill.",
       "options": [
         {
@@ -201,7 +201,7 @@
       "subcategory": "physiological-adaptation",
       "difficulty": 3,
       "specialty": "maternity",
-      "stem": "Her withdrawal score is above the protocol's treatment line and she is still inconsolable after swaddling. Place the actions in order.",
+      "stem": "The nurse is caring for this client. Her withdrawal score is above the protocol's treatment line and she is still inconsolable after swaddling. Place the actions in order.",
       "rationale": "Nonpharmacologic care is already in place. The nurse confirms the score, gives the ordered medicine, and rechecks. A lecture is not inserted before the dose.",
       "options": [
         {
@@ -241,7 +241,7 @@
           },
           {
             "id": "vitals",
-            "title": "Vital signs",
+            "title": "Vital Signs",
             "columns": [
               "Measure",
               "Value"
@@ -272,7 +272,7 @@
       "subcategory": "physiological-adaptation",
       "difficulty": 2,
       "specialty": "maternity",
-      "stem": "Select the findings that show Sofia is more comfortable than yesterday.",
+      "stem": "The nurse is reviewing the client record. Select the findings that show Sofia is more comfortable than yesterday.",
       "rationale": "Consolability, milder tremors, successful feeds, and a slower respiratory rate are improvement. Stopping the scoring because she looks better is not the success.",
       "segments": [
         {

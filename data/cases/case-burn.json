@@ -5,12 +5,12 @@
   "tabs": [
     {
       "id": "history",
-      "title": "History",
+      "title": "History and Physical",
       "body": "Marcus Bell, 33, was pulled from a kitchen fire. His eyebrows are singed, his voice is hoarse, and he has soot around the mouth. The team estimates a large partial-thickness burn across the chest and both arms. He is awake and coughing."
     },
     {
       "id": "vitals",
-      "title": "Vital signs",
+      "title": "Vital Signs",
       "columns": [
         "Measure",
         "Value"
@@ -48,7 +48,7 @@
       "subcategory": "physiological-adaptation",
       "difficulty": 4,
       "specialty": "critical-care",
-      "stem": "Select the findings that threaten the airway.",
+      "stem": "The nurse is reviewing the client record. Select the findings that threaten the airway.",
       "rationale": "Singed brows, soot, a hoarse voice, and a fast respiratory rate are inhalation injury. Pain and shivering matter but are not the airway cues. A present radial pulse is a circulation finding, not the airway.",
       "segments": [
         {
@@ -187,7 +187,7 @@
       "subcategory": "physiological-adaptation",
       "difficulty": 4,
       "specialty": "critical-care",
-      "stem": "Marcus is hoarse with soot in the nose and a large chest burn. What is the priority?",
+      "stem": "The nurse is caring for this client. Marcus is hoarse with soot in the nose and a large chest burn. What is the priority?",
       "rationale": "The airway can close from swelling. Pain medicine is given, but not before the airway is secured or being secured. Photos and butter are not care.",
       "options": [
         {
@@ -221,7 +221,7 @@
       "subcategory": "physiological-adaptation",
       "difficulty": 3,
       "specialty": "critical-care",
-      "stem": "Which actions belong in the first phase of burn care? Select all that apply.",
+      "stem": "The nurse is reviewing the client record. Which actions belong in the first phase of burn care? Select all that apply.",
       "rationale": "Oxygen, large-bore access, the ordered fluids, covering the burns with clean dry dressings, and pain medicine once the airway plan is underway. Ice, butter, and a delay are excluded.",
       "options": [
         {
@@ -294,7 +294,7 @@
         "tabs": [
           {
             "id": "vitals",
-            "title": "Vital signs",
+            "title": "Vital Signs",
             "columns": [
               "Measure",
               "Value"
@@ -330,7 +330,7 @@
       "subcategory": "physiological-adaptation",
       "difficulty": 3,
       "specialty": "critical-care",
-      "stem": "Which findings show the immediate threats are being managed? Select all that apply.",
+      "stem": "The nurse is reviewing the client record. Which findings show the immediate threats are being managed? Select all that apply.",
       "rationale": "A secure airway with a good saturation, a returned pulse, and urine that is flowing and not full of myoglobin are the right direction. Tea-colored urine or a lost pulse would be setbacks.",
       "options": [
         {

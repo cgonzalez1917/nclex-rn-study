@@ -5,12 +5,12 @@
   "tabs": [
     {
       "id": "history",
-      "title": "History",
+      "title": "History and Physical",
       "body": "Robert Nguyen, 74, has heart failure. At home he gained 2.5 kg in three days, sleeps in a chair, and ran out of furosemide four days ago. He is not coughing pink foam. His legs are swollen."
     },
     {
       "id": "vitals",
-      "title": "Vital signs",
+      "title": "Vital Signs",
       "columns": [
         "Measure",
         "Value"
@@ -48,7 +48,7 @@
       "subcategory": "physiological-adaptation",
       "difficulty": 2,
       "specialty": "med-surg",
-      "stem": "Select the home findings that show his heart failure is worse.",
+      "stem": "The nurse is reviewing the client record. Select the home findings that show his heart failure is worse.",
       "rationale": "A rapid weight gain, needing a chair to sleep, running out of the diuretic, crackles, and swelling are the cues. A plan to watch a film is not.",
       "segments": [
         {
@@ -90,7 +90,7 @@
       "subcategory": "physiological-adaptation",
       "difficulty": 3,
       "specialty": "med-surg",
-      "stem": "For each finding, choose the backup it shows.",
+      "stem": "The nurse is reviewing the client record. For each finding, choose the backup it shows.",
       "rationale": "Crackles and orthopnea are left-sided. Neck veins and leg edema are right-sided. He has both. A film preference is neither.",
       "columns": [
         {
@@ -143,7 +143,7 @@
       "subcategory": "physiological-adaptation",
       "difficulty": 3,
       "specialty": "med-surg",
-      "stem": "Robert is short of breath with crackles and new swelling. What is the priority problem on arrival?",
+      "stem": "The nurse is caring for this client. Robert is short of breath with crackles and new swelling. What is the priority problem on arrival?",
       "rationale": "He is short of breath with crackles and a low saturation, so oxygenation and fluid in the lungs lead. The film and a long teaching session wait until he can breathe in longer sentences.",
       "options": [
         {
@@ -250,7 +250,7 @@
         "tabs": [
           {
             "id": "vitals",
-            "title": "Vital signs",
+            "title": "Vital Signs",
             "columns": [
               "Measure",
               "Value"
@@ -290,7 +290,7 @@
       "subcategory": "physiological-adaptation",
       "difficulty": 2,
       "specialty": "med-surg",
-      "stem": "Select the findings that show he is ready for the discharge teaching to stick.",
+      "stem": "The nurse is reviewing the client record. Select the findings that show he is ready for the discharge teaching to stick.",
       "rationale": "Clear lungs, a weight that is down, a potassium inside the report range, and being able to name the call-back rule show the acute problem has eased and teaching can land. Wanting to stop the diuretic again is not readiness.",
       "segments": [
         {

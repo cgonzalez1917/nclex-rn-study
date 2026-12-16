@@ -7,32 +7,109 @@
     "difficulty": 4,
     "specialty": "maternity",
     "step": "take-action",
-    "tags": ["newborn", "glucose"],
+    "tags": [
+      "newborn",
+      "glucose"
+    ],
     "stem": "The nurse is caring for a large newborn whose mother has diabetes. At 2 hours of age the infant is jittery and is not interested in feeding. No glucose number is on the chart yet. Which actions, condition, and parameters should the nurse choose?",
     "rationale": "Jitteriness and a poor feed in this infant are treated as a glucose concern until the nursery protocol says otherwise. The nurse helps the infant feed and checks glucose by that protocol. Plain water, a long bath, and waiting for the next shift delay the feed.",
     "sources": [
-      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
-      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      },
+      {
+        "label": "NCSBN public examination outline (2026)",
+        "url": "https://www.nclex.com/test-plans"
+      }
     ],
     "actions": [
-      {"id": "feed", "text": "Help the infant feed now.", "rationale": "An early feed is the first support for an infant at risk for low glucose who is not feeding well."},
-      {"id": "check", "text": "Check glucose by the nursery protocol and notify if that protocol says to.", "rationale": "The protocol, not a guessed cutoff, decides the number that needs a call."},
-      {"id": "water", "text": "Give a bottle of plain water and skip the feed.", "rationale": "Plain water is not the feed and does not replace milk or formula."},
-      {"id": "wait", "text": "Wait until the next shift because jitteriness can be ignored.", "rationale": "Jitteriness with a poor feed in this infant is not left until the next shift."},
-      {"id": "bath", "text": "Give a long bath before any feed so the infant wakes up later.", "rationale": "A bath delays feeding and can cool the infant."}
+      {
+        "id": "feed",
+        "text": "Help the infant feed now.",
+        "rationale": "An early feed is the first support for an infant at risk for low glucose who is not feeding well."
+      },
+      {
+        "id": "check",
+        "text": "Check glucose by the nursery protocol and notify if that protocol says to.",
+        "rationale": "The protocol, not a guessed cutoff, decides the number that needs a call."
+      },
+      {
+        "id": "water",
+        "text": "Give a bottle of plain water and skip the feed.",
+        "rationale": "Plain water is not the feed and does not replace milk or formula."
+      },
+      {
+        "id": "wait",
+        "text": "Wait until the next shift because jitteriness can be ignored.",
+        "rationale": "Jitteriness with a poor feed in this infant is not left until the next shift."
+      },
+      {
+        "id": "bath",
+        "text": "Give a long bath before any feed so the infant wakes up later.",
+        "rationale": "A bath delays feeding and can cool the infant."
+      }
     ],
     "conditions": [
-      {"id": "low", "text": "Risk of low glucose", "rationale": "A large infant of a mother with diabetes, plus jitteriness and a poor feed, points to glucose."},
-      {"id": "home", "text": "Ready for immediate discharge", "rationale": "This infant still needs a feed and a protocol glucose check."},
-      {"id": "sneeze", "text": "Ordinary newborn sneezing", "rationale": "Sneezing is not the finding. Jitteriness and not feeding are."}
+      {
+        "id": "low",
+        "text": "Risk of low glucose",
+        "rationale": "A large infant of a mother with diabetes, plus jitteriness and a poor feed, points to glucose."
+      },
+      {
+        "id": "home",
+        "text": "Ready for immediate discharge",
+        "rationale": "This infant still needs a feed and a protocol glucose check."
+      },
+      {
+        "id": "sneeze",
+        "text": "Ordinary newborn sneezing",
+        "rationale": "Sneezing is not the finding. Jitteriness and not feeding are."
+      },
+      {
+        "id": "cnear",
+        "text": "A term infant who is feeding well and is not jittery",
+        "rationale": "A feeding infant who is not jittery is not the low-glucose picture."
+      }
     ],
     "parameters": [
-      {"id": "interest", "text": "Whether the infant feeds", "rationale": "Feeding interest is rechecked after help is given."},
-      {"id": "done", "text": "Whether the protocol glucose check was done", "rationale": "The check itself is the other parameter. A number is not invented here."},
-      {"id": "color", "text": "The color of the bassinet", "rationale": "Bassinet color does not show that glucose risk was addressed."},
-      {"id": "visitors", "text": "How many visitors are in the hall", "rationale": "The visitor count is not the outcome for this infant."}
+      {
+        "id": "interest",
+        "text": "Whether the infant feeds",
+        "rationale": "Feeding interest is rechecked after help is given."
+      },
+      {
+        "id": "done",
+        "text": "Whether the protocol glucose check was done",
+        "rationale": "The check itself is the other parameter. A number is not invented here."
+      },
+      {
+        "id": "color",
+        "text": "The time of a routine hearing screen next month",
+        "rationale": "That detail does not show whether this problem is resolving."
+      },
+      {
+        "id": "visitors",
+        "text": "Whether the bassinet card was filled out at admission",
+        "rationale": "That detail does not show whether this problem is resolving."
+      },
+      {
+        "id": "proutine",
+        "text": "The date of the next routine clinic visit",
+        "rationale": "A later routine visit does not show whether the problem in front of the nurse is resolving."
+      }
     ],
-    "correct": {"actions": ["feed", "check"], "condition": "low", "parameters": ["interest", "done"]}
+    "correct": {
+      "actions": [
+        "feed",
+        "check"
+      ],
+      "condition": "low",
+      "parameters": [
+        "interest",
+        "done"
+      ]
+    }
   },
   {
     "id": "b7-hpm-02",
@@ -41,19 +118,43 @@
     "subcategory": "health-promotion",
     "difficulty": 4,
     "specialty": "maternity",
-    "tags": ["prenatal"],
+    "tags": [
+      "prenatal"
+    ],
     "stem": "The nurse is caring for a client at 32 weeks of pregnancy who calls to report a severe headache and spots in the vision. Which instruction should the nurse give?",
     "rationale": "A severe headache with visual changes in the third trimester can be a hypertensive problem of pregnancy. The client is evaluated the same day. The next routine visit is too late, and a dark room at home is not the evaluation.",
     "sources": [
-      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
-      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      },
+      {
+        "label": "NCSBN public examination outline (2026)",
+        "url": "https://www.nclex.com/test-plans"
+      }
     ],
     "correct": "today",
     "options": [
-      {"id": "today", "text": "Come in today to be evaluated. Do not wait for the next routine visit.", "rationale": "Headache plus visual change at 32 weeks needs same-day assessment."},
-      {"id": "week", "text": "Mention it at the visit next week if the headache is still there.", "rationale": "A week is too long for this pair of symptoms."},
-      {"id": "dark", "text": "Stay in a dark room at home and skip fluids until the spots fade.", "rationale": "Home rest without an evaluation misses a possible hypertensive emergency."},
-      {"id": "exercise", "text": "Go for a long run so the headache will clear.", "rationale": "Strenuous exercise is not the response to this warning."}
+      {
+        "id": "today",
+        "text": "Come in today to be evaluated. Do not wait for the next routine visit.",
+        "rationale": "Headache plus visual change at 32 weeks needs same-day assessment."
+      },
+      {
+        "id": "week",
+        "text": "Mention it at the visit next week if the headache is still there.",
+        "rationale": "A week is too long for this pair of symptoms."
+      },
+      {
+        "id": "dark",
+        "text": "Stay in a dark room at home and skip fluids until the spots fade.",
+        "rationale": "Home rest without an evaluation misses a possible hypertensive emergency."
+      },
+      {
+        "id": "exercise",
+        "text": "Go for a long run so the headache will clear.",
+        "rationale": "Strenuous exercise is not the response to this warning."
+      }
     ]
   },
   {
@@ -63,19 +164,44 @@
     "subcategory": "health-promotion",
     "difficulty": 3,
     "specialty": "maternity",
-    "tags": ["newborn", "jaundice"],
+    "tags": [
+      "newborn",
+      "jaundice"
+    ],
     "stem": "The nurse is caring for a newborn who is 18 hours old and has yellow skin on the face and chest. Which finding requires follow-up?",
     "rationale": "Yellow skin in the first day of life is not the ordinary later jaundice. It is reported the same day. Yellowing that starts after the first several days, in a well infant, is a different picture and is not what this infant has.",
     "sources": [
-      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
-      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      },
+      {
+        "label": "NCSBN public examination outline (2026)",
+        "url": "https://www.nclex.com/test-plans"
+      }
     ],
     "correct": "early",
     "options": [
-      {"id": "early", "text": "Yellow skin at 18 hours of age.", "rationale": "Jaundice in the first 24 hours is reported. It is not watched until discharge without a call."},
-      {"id": "stool", "text": "A soft yellow stool in a formula-fed newborn.", "rationale": "A soft yellow stool can be an ordinary newborn stool. It is not the warning."},
-      {"id": "cry", "text": "A strong cry when the infant is hungry.", "rationale": "A strong hunger cry is expected."},
-      {"id": "peel", "text": "Mild peeling of the skin on the hands and feet.", "rationale": "Mild peeling of newborn skin can be ordinary and is not the finding that needs this follow-up."}
+      {
+        "id": "early",
+        "text": "Yellow skin at 18 hours of age.",
+        "rationale": "Jaundice in the first 24 hours is reported. It is not watched until discharge without a call."
+      },
+      {
+        "id": "stool",
+        "text": "A soft yellow stool in a formula-fed newborn.",
+        "rationale": "A soft yellow stool can be an ordinary newborn stool. It is not the warning."
+      },
+      {
+        "id": "cry",
+        "text": "A strong cry when the infant is hungry.",
+        "rationale": "A strong hunger cry is expected."
+      },
+      {
+        "id": "peel",
+        "text": "Mild peeling of the skin on the hands and feet.",
+        "rationale": "Mild peeling of newborn skin can be ordinary and is not the finding that needs this follow-up."
+      }
     ]
   },
   {
@@ -85,55 +211,112 @@
     "subcategory": "health-promotion",
     "difficulty": 3,
     "specialty": "community",
-    "tags": ["immunization"],
+    "tags": [
+      "immunization"
+    ],
     "stem": "The nurse is reviewing vaccine questions. For each client, choose the decision that applies. None of these clients has a severe illness today.",
     "rationale": "A mild runny nose without a serious illness is not a reason to cancel a routine inactivated vaccine. A severe allergic reaction after a previous dose of that vaccine means the dose is not given until the history is reviewed. The live nasal influenza vaccine is not the one used in pregnancy; an inactivated influenza vaccine can be discussed instead.",
     "sources": [
-      {"label": "CDC vaccines", "url": "https://www.cdc.gov/vaccines/index.html"},
-      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+      {
+        "label": "CDC vaccines",
+        "url": "https://www.cdc.gov/vaccines/index.html"
+      },
+      {
+        "label": "NCSBN public examination outline (2026)",
+        "url": "https://www.nclex.com/test-plans"
+      }
     ],
-    "columns": ["Client", "Decision"],
+    "columns": [
+      "Client",
+      "Decision"
+    ],
     "rows": [
       {
         "cells": [
-          {"text": "A child with a mild runny nose, no fever, and no history of a severe reaction to a vaccine"},
+          {
+            "text": "A child with a mild runny nose, no fever, and no history of a severe reaction to a vaccine"
+          },
           {
             "id": "cold",
             "options": [
-              {"id": "give", "text": "Give the routine inactivated vaccine", "rationale": "A mild illness without a serious problem is not a reason to delay the vaccine."},
-              {"id": "year", "text": "Wait one year because of the runny nose", "rationale": "A year-long delay for a mild cold is not the guidance."},
-              {"id": "skip", "text": "Stop all future vaccines", "rationale": "A mild cold does not end the vaccine schedule."}
+              {
+                "id": "give",
+                "text": "Give the routine inactivated vaccine",
+                "rationale": "A mild illness without a serious problem is not a reason to delay the vaccine."
+              },
+              {
+                "id": "year",
+                "text": "Wait one year because of the runny nose",
+                "rationale": "A year-long delay for a mild cold is not the guidance."
+              },
+              {
+                "id": "skip",
+                "text": "Stop all future vaccines",
+                "rationale": "A mild cold does not end the vaccine schedule."
+              }
             ]
           }
         ]
       },
       {
         "cells": [
-          {"text": "An adult who had anaphylaxis after the same vaccine in the past"},
+          {
+            "text": "An adult who had anaphylaxis after the same vaccine in the past"
+          },
           {
             "id": "allergy",
             "options": [
-              {"id": "hold", "text": "Do not give that vaccine. Review the reaction first", "rationale": "Anaphylaxis after a prior dose of that vaccine is a reason to stop and reassess."},
-              {"id": "now", "text": "Give a double dose in the clinic hallway", "rationale": "A prior anaphylaxis is not treated with a larger dose."},
-              {"id": "ignore", "text": "Give it because the reaction was a long time ago", "rationale": "Time passing does not erase anaphylaxis to that vaccine."}
+              {
+                "id": "hold",
+                "text": "Do not give that vaccine. Review the reaction first",
+                "rationale": "Anaphylaxis after a prior dose of that vaccine is a reason to stop and reassess."
+              },
+              {
+                "id": "now",
+                "text": "Give a double dose in the clinic hallway",
+                "rationale": "A prior anaphylaxis is not treated with a larger dose."
+              },
+              {
+                "id": "ignore",
+                "text": "Give it because the reaction was a long time ago",
+                "rationale": "Time passing does not erase anaphylaxis to that vaccine."
+              }
             ]
           }
         ]
       },
       {
         "cells": [
-          {"text": "A client at 20 weeks of pregnancy who wants influenza protection"},
+          {
+            "text": "A client at 20 weeks of pregnancy who wants influenza protection"
+          },
           {
             "id": "preg",
             "options": [
-              {"id": "shot", "text": "Discuss the inactivated influenza vaccine, not the live nasal vaccine", "rationale": "The live nasal influenza vaccine is not used in pregnancy. The inactivated vaccine is the one to discuss."},
-              {"id": "nasal", "text": "Give the live nasal vaccine today", "rationale": "The live nasal product is not the pregnancy choice."},
-              {"id": "never", "text": "Say that no influenza vaccine is ever used in pregnancy", "rationale": "Inactivated influenza vaccine is used in pregnancy. A blanket refusal is not the teaching."}
+              {
+                "id": "shot",
+                "text": "Discuss the inactivated influenza vaccine, not the live nasal vaccine",
+                "rationale": "The live nasal influenza vaccine is not used in pregnancy. The inactivated vaccine is the one to discuss."
+              },
+              {
+                "id": "nasal",
+                "text": "Give the live nasal vaccine today",
+                "rationale": "The live nasal product is not the pregnancy choice."
+              },
+              {
+                "id": "never",
+                "text": "Say that no influenza vaccine is ever used in pregnancy",
+                "rationale": "Inactivated influenza vaccine is used in pregnancy. A blanket refusal is not the teaching."
+              }
             ]
           }
         ]
       }
     ],
-    "correct": {"cold": "give", "allergy": "hold", "preg": "shot"}
+    "correct": {
+      "cold": "give",
+      "allergy": "hold",
+      "preg": "shot"
+    }
   }
 ]

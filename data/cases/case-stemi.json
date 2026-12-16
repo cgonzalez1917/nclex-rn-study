@@ -5,12 +5,12 @@
   "tabs": [
     {
       "id": "history",
-      "title": "History",
+      "title": "History and Physical",
       "body": "Grace Adeyemi, 61, has diabetes. She arrived with nausea, sudden shortness of breath, and sweating, but she denies sharp chest pain. She has not taken a drug like sildenafil. A 12-lead ECG shows ST-segment elevation. The catheterization lab has been called."
     },
     {
       "id": "vitals",
-      "title": "Vital signs",
+      "title": "Vital Signs",
       "columns": [
         "Measure",
         "Value"
@@ -36,7 +36,7 @@
     },
     {
       "id": "labs",
-      "title": "Labs",
+      "title": "Laboratory Results",
       "body": "Troponin is above the reference range printed on this report. Glucose is 210 mg/dL (adult fasting reference about 70 to 99 mg/dL). She is anxious and says she feels like she might vomit."
     }
   ],
@@ -48,7 +48,7 @@
       "subcategory": "physiological-adaptation",
       "difficulty": 3,
       "specialty": "critical-care",
-      "stem": "Select the findings that are consistent with an acute coronary syndrome even without sharp chest pain.",
+      "stem": "The nurse is reviewing the client record. Select the findings that are consistent with an acute coronary syndrome even without sharp chest pain.",
       "rationale": "Nausea, shortness of breath, sweating, ST elevation, and a troponin above the report range are the picture, especially in a person with diabetes. The saturation of 96 percent does not cancel the ECG.",
       "segments": [
         {
@@ -90,7 +90,7 @@
       "subcategory": "physiological-adaptation",
       "difficulty": 4,
       "specialty": "critical-care",
-      "stem": "Which interpretation of these symptoms is correct?",
+      "stem": "The nurse is reviewing the client record. Which interpretation of these symptoms is correct?",
       "rationale": "Absence of sharp pain does not exclude a coronary occlusion when the ECG and the troponin are abnormal. Women and people with diabetes often present with nausea and breathlessness.",
       "parts": [
         {
@@ -163,7 +163,7 @@
       "subcategory": "physiological-adaptation",
       "difficulty": 4,
       "specialty": "critical-care",
-      "stem": "Grace has ST elevation, a high troponin on this report, and the lab is ready. What is the priority?",
+      "stem": "The nurse is caring for this client. Grace has ST elevation, a high troponin on this report, and the lab is ready. What is the priority?",
       "rationale": "Opening the artery is the priority. Glucose of 210 matters and is not ignored, but it does not come before reperfusion. A long diabetes class waits.",
       "options": [
         {
@@ -197,7 +197,7 @@
       "subcategory": "physiological-adaptation",
       "difficulty": 3,
       "specialty": "critical-care",
-      "stem": "Which actions are appropriate while she waits for the lab? Select all that apply.",
+      "stem": "The nurse is reviewing the client record. Which actions are appropriate while she waits for the lab? Select all that apply.",
       "rationale": "Aspirin if ordered and not contraindicated, monitoring, and nitroglycerin only because her pressure is adequate and she has not used a nitrate-interacting drug. Oxygen is not added to a saturation of 96 percent just as a habit. She is not walked.",
       "options": [
         {
@@ -270,7 +270,7 @@
         "tabs": [
           {
             "id": "vitals",
-            "title": "Vital signs",
+            "title": "Vital Signs",
             "columns": [
               "Measure",
               "Value"
@@ -306,7 +306,7 @@
       "subcategory": "physiological-adaptation",
       "difficulty": 3,
       "specialty": "critical-care",
-      "stem": "Select the findings that show the immediate coronary emergency has eased.",
+      "stem": "The nurse is reviewing the client record. Select the findings that show the immediate coronary emergency has eased.",
       "rationale": "A restored pressure, an open artery, resolved symptoms, and a soft access site are the good direction. A plan to stop the antiplatelet tomorrow is not success.",
       "segments": [
         {

@@ -5,7 +5,7 @@
   "tabs": [
     {
       "id": "history",
-      "title": "History",
+      "title": "History and Physical",
       "body": "Amina Diallo, 29, is pregnant for the first time at 34 weeks. She arrived with a severe headache and spots in her vision. She has had no vaginal bleeding. The baby has been moving. She has no asthma."
     },
     {
@@ -43,7 +43,7 @@
       "rows": [
         [
           "Platelets",
-          "98,000/mm3"
+          "98,000/mm3 (adult reference about 150,000 to 400,000 per mm3)"
         ],
         [
           "AST",
@@ -55,7 +55,7 @@
         ],
         [
           "Creatinine",
-          "0.9 mg/dL"
+          "0.9 mg/dL (adult reference about 0.6 to 1.2 mg/dL)"
         ]
       ]
     }
@@ -68,7 +68,7 @@
       "subcategory": "reduction-of-risk",
       "difficulty": 3,
       "step": "recognize-cues",
-      "stem": "Select the findings that are severe features and need urgent follow-up.",
+      "stem": "The nurse is reviewing the client record. Select the findings that are severe features and need urgent follow-up.",
       "segments": [
         {
           "id": "s1",
@@ -214,7 +214,7 @@
       "subcategory": "pharmacology",
       "difficulty": 4,
       "step": "generate-solutions",
-      "stem": "For each action, choose whether it is indicated.",
+      "stem": "The nurse is reviewing the client record. For each action, choose whether it is indicated.",
       "columns": [
         {
           "id": "yes",
@@ -335,7 +335,7 @@
           }
         ]
       },
-      "stem": "Which findings show she is improving? Select all that apply.",
+      "stem": "The nurse is reviewing the client record. Which findings show she is improving? Select all that apply.",
       "options": [
         {
           "id": "a",

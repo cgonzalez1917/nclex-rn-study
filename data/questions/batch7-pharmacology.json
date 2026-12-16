@@ -7,12 +7,21 @@
     "difficulty": 5,
     "specialty": "peds",
     "step": "take-action",
-    "tags": ["calculation", "amoxicillin"],
+    "tags": [
+      "calculation",
+      "amoxicillin"
+    ],
     "stem": "The nurse is preparing amoxicillin for a child who weighs 18 kg. The order is 15 mg/kg for one dose. The bottle is 250 mg per 5 mL. How many mL should the nurse give for this dose? Round the final answer to 1 decimal place.",
     "rationale": "Eighteen kilograms times 15 mg is 270 mg. The bottle contains 50 mg per mL, and 270 divided by 50 is 5.4 mL. Weight is multiplied by the ordered amount per kilogram before the volume is calculated.",
     "sources": [
-      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
-      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      },
+      {
+        "label": "NCSBN public examination outline (2026)",
+        "url": "https://www.nclex.com/test-plans"
+      }
     ],
     "unit": "mL",
     "answer": 5.4,
@@ -27,12 +36,21 @@
     "subcategory": "pharmacology",
     "difficulty": 3,
     "specialty": "fundamentals",
-    "tags": ["calculation", "infusion"],
+    "tags": [
+      "calculation",
+      "infusion"
+    ],
     "stem": "The nurse is caring for a client who has an order for 1,000 mL of fluid by pump over 8 hours. How many mL/hr should the pump deliver? Round the final answer to a whole number.",
     "rationale": "Volume divided by hours is the pump rate. One thousand divided by 8 is 125 mL per hour. No drop factor is needed when a pump is used.",
     "sources": [
-      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
-      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      },
+      {
+        "label": "NCSBN public examination outline (2026)",
+        "url": "https://www.nclex.com/test-plans"
+      }
     ],
     "unit": "mL/hr",
     "answer": 125,
@@ -47,12 +65,21 @@
     "subcategory": "pharmacology",
     "difficulty": 4,
     "specialty": "fundamentals",
-    "tags": ["calculation", "gravity"],
+    "tags": [
+      "calculation",
+      "gravity"
+    ],
     "stem": "The nurse is caring for a client who has an order for 500 mL of fluid over 4 hours by gravity tubing. The drop factor is 15 gtt/mL. How many drops per minute should the nurse set? Round the final answer to a whole number.",
     "rationale": "Five hundred milliliters over 4 hours is 125 mL per hour. Times 15 drops per mL is 1,875 drops per hour. Divided by 60, that is 31.25, which rounds to 31 drops per minute.",
     "sources": [
-      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
-      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      },
+      {
+        "label": "NCSBN public examination outline (2026)",
+        "url": "https://www.nclex.com/test-plans"
+      }
     ],
     "unit": "gtt/min",
     "answer": 31,
@@ -67,12 +94,21 @@
     "subcategory": "pharmacology",
     "difficulty": 4,
     "specialty": "med-surg",
-    "tags": ["calculation", "levothyroxine"],
+    "tags": [
+      "calculation",
+      "levothyroxine"
+    ],
     "stem": "The nurse is preparing levothyroxine. The order is 0.15 mg by mouth. The tablets on hand are 75 mcg each. How many tablets should the nurse give? Round the final answer to a whole number.",
     "rationale": "0.15 mg is 150 mcg. Each tablet is 75 mcg, and 150 divided by 75 is 2 tablets. The nurse converts to the same unit before dividing.",
     "sources": [
-      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
-      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      },
+      {
+        "label": "NCSBN public examination outline (2026)",
+        "url": "https://www.nclex.com/test-plans"
+      }
     ],
     "unit": "tablets",
     "answer": 2,
@@ -88,24 +124,56 @@
     "difficulty": 5,
     "specialty": "med-surg",
     "step": "take-action",
-    "tags": ["phenytoin"],
+    "tags": [
+      "phenytoin"
+    ],
     "stem": "The nurse is caring for a client who takes phenytoin and is unsteady when walking. The dose is due now. Which action should the nurse take?",
     "rationale": "The level is above the therapeutic range used on this site, and the new unsteadiness can be toxicity. The dose is held and the provider is notified. The nurse does not give an extra dose to 'catch up.'",
     "sources": [
-      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
-      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      },
+      {
+        "label": "NCSBN public examination outline (2026)",
+        "url": "https://www.nclex.com/test-plans"
+      }
     ],
     "exhibit": {
       "title": "Laboratory results",
-      "columns": ["Test", "Result"],
-      "rows": [["Phenytoin", "28 mcg/mL (therapeutic level 10 to 20 mcg/mL)"]]
+      "columns": [
+        "Test",
+        "Result"
+      ],
+      "rows": [
+        [
+          "Phenytoin",
+          "28 mcg/mL (therapeutic level 10 to 20 mcg/mL)"
+        ]
+      ]
     },
     "correct": "hold",
     "options": [
-      {"id": "hold", "text": "Hold the dose and notify the provider about the level and the unsteadiness.", "rationale": "A level above 10 to 20 mcg/mL plus new unsteadiness is a reason to hold and call."},
-      {"id": "give", "text": "Give the dose so the level does not fall during the walk.", "rationale": "Giving more drug when the level is already high can worsen toxicity."},
-      {"id": "double", "text": "Give two doses because the client looks sleepy.", "rationale": "A double dose would push the level higher. Sleepiness is not a reason to increase phenytoin."},
-      {"id": "stop", "text": "Tell the client to stop phenytoin forever and throw the bottle away.", "rationale": "Stopping a seizure medicine forever is a provider decision. The nurse holds this dose and calls."}
+      {
+        "id": "hold",
+        "text": "Hold the dose and notify the provider about the level and the unsteadiness.",
+        "rationale": "A level above 10 to 20 mcg/mL plus new unsteadiness is a reason to hold and call."
+      },
+      {
+        "id": "give",
+        "text": "Give the dose so the level does not fall during the walk.",
+        "rationale": "Giving more drug when the level is already high can worsen toxicity."
+      },
+      {
+        "id": "double",
+        "text": "Give two doses because the client looks sleepy.",
+        "rationale": "A double dose would push the level higher. Sleepiness is not a reason to increase phenytoin."
+      },
+      {
+        "id": "stop",
+        "text": "Tell the client to stop phenytoin forever and throw the bottle away.",
+        "rationale": "Stopping a seizure medicine forever is a provider decision. The nurse holds this dose and calls."
+      }
     ]
   },
   {
@@ -116,32 +184,109 @@
     "difficulty": 5,
     "specialty": "med-surg",
     "step": "take-action",
-    "tags": ["opioid", "benzodiazepine"],
+    "tags": [
+      "opioid",
+      "benzodiazepine"
+    ],
     "stem": "The nurse is caring for a client who received an oral opioid and a benzodiazepine this hour. The client is hard to arouse and is breathing 8 times a minute. Which actions, condition, and parameters should the nurse choose?",
     "rationale": "Breathing at 8 times a minute and being hard to arouse after both an opioid and a benzodiazepine is an emergency. The nurse supports the airway, holds further doses, and notifies the provider. The next doses are not given early, and the client is not left alone.",
     "sources": [
-      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
-      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      },
+      {
+        "label": "NCSBN public examination outline (2026)",
+        "url": "https://www.nclex.com/test-plans"
+      }
     ],
     "actions": [
-      {"id": "air", "text": "Support the airway and stay with the client.", "rationale": "Slow breathing and poor arousal need an open airway and a nurse who stays."},
-      {"id": "hold", "text": "Hold the next doses and notify the provider.", "rationale": "More of either medicine can worsen the breathing. The provider decides on any reversal."},
-      {"id": "early", "text": "Give the next opioid and benzodiazepine now so the times stay even.", "rationale": "Giving more of both drugs is the opposite of what this breathing needs."},
-      {"id": "water", "text": "Leave a large cup of water and come back at the next round.", "rationale": "A client who is hard to arouse should not be left, and water is an aspiration risk."},
-      {"id": "walk", "text": "Walk the client in the hall to wake them up.", "rationale": "Walking is not the treatment of dangerous slowing of breathing."}
+      {
+        "id": "air",
+        "text": "Support the airway and stay with the client.",
+        "rationale": "Slow breathing and poor arousal need an open airway and a nurse who stays."
+      },
+      {
+        "id": "hold",
+        "text": "Hold the next doses and notify the provider.",
+        "rationale": "More of either medicine can worsen the breathing. The provider decides on any reversal."
+      },
+      {
+        "id": "early",
+        "text": "Give the next opioid and benzodiazepine now so the times stay even.",
+        "rationale": "Giving more of both drugs is the opposite of what this breathing needs."
+      },
+      {
+        "id": "water",
+        "text": "Leave a large cup of water and come back at the next round.",
+        "rationale": "A client who is hard to arouse should not be left, and water is an aspiration risk."
+      },
+      {
+        "id": "walk",
+        "text": "Walk the client in the hall to wake them up.",
+        "rationale": "Walking is not the treatment of dangerous slowing of breathing."
+      }
     ],
     "conditions": [
-      {"id": "slow", "text": "Dangerous slowing of breathing after an opioid and a benzodiazepine", "rationale": "Both drug classes can slow breathing, and together the effect is greater."},
-      {"id": "sleep", "text": "Ordinary sleep", "rationale": "Ordinary sleep does not drop the rate to 8 with a client who is hard to arouse."},
-      {"id": "hunger", "text": "Hunger", "rationale": "Hunger does not slow breathing this way."}
+      {
+        "id": "slow",
+        "text": "Dangerous slowing of breathing after an opioid and a benzodiazepine",
+        "rationale": "Both drug classes can slow breathing, and together the effect is greater."
+      },
+      {
+        "id": "sleep",
+        "text": "Ordinary sleep",
+        "rationale": "Ordinary sleep does not drop the rate to 8 with a client who is hard to arouse."
+      },
+      {
+        "id": "hunger",
+        "text": "Hunger",
+        "rationale": "Hunger does not slow breathing this way."
+      },
+      {
+        "id": "cnear",
+        "text": "Expected sleepiness after a non-opioid tablet, with a normal respiratory rate",
+        "rationale": "Mild sleepiness with a normal respiratory rate is not this emergency."
+      }
     ],
     "parameters": [
-      {"id": "rate", "text": "Respiratory rate and depth", "rationale": "The rate and the depth should be watched until breathing is safe."},
-      {"id": "awake", "text": "How easily the client arouses", "rationale": "Arousal is the other sign that the depression is easing."},
-      {"id": "meal", "text": "What the client wants for the next meal", "rationale": "A meal choice is not the parameter for this emergency."},
-      {"id": "hair", "text": "The client's hairstyle", "rationale": "Hairstyle does not show whether breathing has recovered."}
+      {
+        "id": "rate",
+        "text": "Respiratory rate and depth",
+        "rationale": "The rate and the depth should be watched until breathing is safe."
+      },
+      {
+        "id": "awake",
+        "text": "How easily the client arouses",
+        "rationale": "Arousal is the other sign that the depression is easing."
+      },
+      {
+        "id": "meal",
+        "text": "The date of the next routine clinic visit",
+        "rationale": "That detail does not show whether this problem is resolving."
+      },
+      {
+        "id": "hair",
+        "text": "Whether yesterday's mail was delivered",
+        "rationale": "That detail does not show whether this problem is resolving."
+      },
+      {
+        "id": "proutine",
+        "text": "The date of the next routine clinic visit",
+        "rationale": "A later routine visit does not show whether the problem in front of the nurse is resolving."
+      }
     ],
-    "correct": {"actions": ["air", "hold"], "condition": "slow", "parameters": ["rate", "awake"]}
+    "correct": {
+      "actions": [
+        "air",
+        "hold"
+      ],
+      "condition": "slow",
+      "parameters": [
+        "rate",
+        "awake"
+      ]
+    }
   },
   {
     "id": "b7-pharm-07",
@@ -151,12 +296,20 @@
     "difficulty": 4,
     "specialty": "med-surg",
     "step": "take-action",
-    "tags": ["insulin"],
+    "tags": [
+      "insulin"
+    ],
     "stem": "The nurse is caring for a client who just received insulin lispro and now says, 'I am not going to eat.' Which action and reason should the nurse choose?",
     "rationale": "Lispro starts to lower glucose soon. A skipped meal after that dose can lead to a low glucose. The nurse stays and offers a carbohydrate the plan allows. A second dose, or leaving the client, is not the response.",
     "sources": [
-      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
-      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      },
+      {
+        "label": "NCSBN public examination outline (2026)",
+        "url": "https://www.nclex.com/test-plans"
+      }
     ],
     "pairs": [
       {
@@ -166,18 +319,45 @@
         "reasonId": "why",
         "bridge": "because",
         "actions": [
-          {"id": "stay", "text": "stay with the client and offer a carbohydrate the plan allows", "rationale": "Food or a planned carbohydrate covers a rapid-acting dose when the meal is refused."},
-          {"id": "second", "text": "give a second lispro dose now", "rationale": "Another dose without food increases the chance of a low glucose."},
-          {"id": "week", "text": "tell the client to skip breakfast for the rest of the week", "rationale": "Canceling meals is not a safe plan after rapid-acting insulin."}
+          {
+            "id": "stay",
+            "text": "stay with the client and offer a carbohydrate the plan allows",
+            "rationale": "Food or a planned carbohydrate covers a rapid-acting dose when the meal is refused."
+          },
+          {
+            "id": "second",
+            "text": "give a second lispro dose now",
+            "rationale": "Another dose without food increases the chance of a low glucose."
+          },
+          {
+            "id": "week",
+            "text": "tell the client to skip breakfast for the rest of the week",
+            "rationale": "Canceling meals is not a safe plan after rapid-acting insulin."
+          }
         ],
         "reasons": [
-          {"id": "soon", "text": "this insulin begins to lower glucose soon, and a skipped meal can lead to a low reading", "rationale": "The timing of lispro is why a refused meal matters now."},
-          {"id": "tomorrow", "text": "this insulin has no effect until the next day", "rationale": "Lispro is not a next-day insulin. The effect is soon."},
-          {"id": "safer", "text": "skipping meals makes this insulin safer", "rationale": "Skipping the meal after the dose makes a low glucose more likely, not safer."}
+          {
+            "id": "soon",
+            "text": "this insulin begins to lower glucose soon, and a skipped meal can lead to a low reading",
+            "rationale": "The timing of lispro is why a refused meal matters now."
+          },
+          {
+            "id": "tomorrow",
+            "text": "this insulin has no effect until the next day",
+            "rationale": "Lispro is not a next-day insulin. The effect is soon."
+          },
+          {
+            "id": "safer",
+            "text": "skipping meals makes this insulin safer",
+            "rationale": "Skipping the meal after the dose makes a low glucose more likely, not safer."
+          }
         ]
       }
     ],
-    "correct": {"act": "stay", "why": "soon"}
+    "correct": {
+      "act": "stay",
+      "why": "soon"
+    }
   },
   {
     "id": "b7-pharm-08",
@@ -186,24 +366,65 @@
     "subcategory": "pharmacology",
     "difficulty": 4,
     "specialty": "med-surg",
-    "tags": ["digoxin", "potassium"],
+    "tags": [
+      "digoxin",
+      "potassium"
+    ],
     "stem": "The nurse is reviewing medications that are due. For each row, select every action that applies. The digoxin order says to count the apical pulse for one minute and hold the dose if it is under 60.",
     "rationale": "An apical pulse of 54 is under the hold instruction already written on this order, so the dose is held and the provider is told. A potassium of 3.1 is below the adult reference of 3.5 to 5.0, and the ordered replacement is given. Acetaminophen inside the plan, with no liver disease, is given.",
     "sources": [
-      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
-      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      },
+      {
+        "label": "NCSBN public examination outline (2026)",
+        "url": "https://www.nclex.com/test-plans"
+      }
     ],
     "columns": [
-      {"id": "give", "text": "Give the dose"},
-      {"id": "hold", "text": "Hold the dose"},
-      {"id": "call", "text": "Notify the provider"}
+      {
+        "id": "give",
+        "text": "Give the dose"
+      },
+      {
+        "id": "hold",
+        "text": "Hold the dose"
+      },
+      {
+        "id": "call",
+        "text": "Notify the provider"
+      }
     ],
     "rows": [
-      {"id": "dig", "text": "Digoxin is due. The apical pulse, counted for one minute, is 54.", "rationale": "The order says to hold digoxin if the apical pulse is under 60. The provider is notified. The dose is not given."},
-      {"id": "k", "text": "Potassium chloride is due. The latest potassium is 3.1 mEq/L (adult reference 3.5 to 5.0 mEq/L).", "rationale": "The replacement was ordered for a low potassium. It is given. Holding it would leave the level low."},
-      {"id": "acet", "text": "Acetaminophen is due for mild pain. There is no liver disease, and the dose is inside the daily plan.", "rationale": "A dose inside the plan, with no liver disease, is given. It does not need a hold."}
+      {
+        "id": "dig",
+        "text": "Digoxin is due. The apical pulse, counted for one minute, is 54.",
+        "rationale": "The order says to hold digoxin if the apical pulse is under 60. The provider is notified. The dose is not given."
+      },
+      {
+        "id": "k",
+        "text": "Potassium chloride is due. The latest potassium is 3.1 mEq/L (adult reference 3.5 to 5.0 mEq/L).",
+        "rationale": "The replacement was ordered for a low potassium. It is given. Holding it would leave the level low."
+      },
+      {
+        "id": "acet",
+        "text": "Acetaminophen is due for mild pain. There is no liver disease, and the dose is inside the daily plan.",
+        "rationale": "A dose inside the plan, with no liver disease, is given. It does not need a hold."
+      }
     ],
-    "correct": {"dig": ["hold", "call"], "k": ["give"], "acet": ["give"]}
+    "correct": {
+      "dig": [
+        "hold",
+        "call"
+      ],
+      "k": [
+        "give"
+      ],
+      "acet": [
+        "give"
+      ]
+    }
   },
   {
     "id": "b7-pharm-09",
@@ -212,19 +433,43 @@
     "subcategory": "pharmacology",
     "difficulty": 4,
     "specialty": "med-surg",
-    "tags": ["digoxin"],
+    "tags": [
+      "digoxin"
+    ],
     "stem": "The nurse is caring for an adult who is due for digoxin. The apical pulse, counted for one minute, is 54. The order says to hold the dose if the pulse is under 60. Which action should the nurse take?",
     "rationale": "The hold point is the one written on this order, and 54 is under 60. The nurse holds the dose and notifies the provider. The pulse is not rechecked at the wrist for a few seconds and then ignored.",
     "sources": [
-      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
-      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      },
+      {
+        "label": "NCSBN public examination outline (2026)",
+        "url": "https://www.nclex.com/test-plans"
+      }
     ],
     "correct": "hold",
     "options": [
-      {"id": "hold", "text": "Hold the dose and notify the provider.", "rationale": "The order's hold point was met. Giving the dose would ignore that instruction."},
-      {"id": "give", "text": "Give the dose because 54 is close enough to 60.", "rationale": "The order says under 60. Fifty-four is under that line."},
-      {"id": "radial", "text": "Count the radial pulse for 10 seconds, multiply by 6, and give the dose if that number is higher.", "rationale": "The apical pulse was already counted for a full minute. A short radial count does not replace it."},
-      {"id": "double", "text": "Give a double dose so the heart rate rises.", "rationale": "Digoxin is not given as a double dose to speed the heart. The dose is held."}
+      {
+        "id": "hold",
+        "text": "Hold the dose and notify the provider.",
+        "rationale": "The order's hold point was met. Giving the dose would ignore that instruction."
+      },
+      {
+        "id": "give",
+        "text": "Give the dose because 54 is close enough to 60.",
+        "rationale": "The order says under 60. Fifty-four is under that line."
+      },
+      {
+        "id": "radial",
+        "text": "Count the radial pulse for 10 seconds, multiply by 6, and give the dose if that number is higher.",
+        "rationale": "The apical pulse was already counted for a full minute. A short radial count does not replace it."
+      },
+      {
+        "id": "double",
+        "text": "Give a double dose so the heart rate rises.",
+        "rationale": "Digoxin is not given as a double dose to speed the heart. The dose is held."
+      }
     ]
   },
   {
@@ -235,20 +480,51 @@
     "subcategory": "pharmacology",
     "difficulty": 4,
     "specialty": "med-surg",
-    "tags": ["warfarin"],
+    "tags": [
+      "warfarin"
+    ],
     "stem": "The nurse is teaching a client who takes warfarin. The order's target INR is 2 to 3. Which two statements by the client indicate understanding of the teaching?",
     "rationale": "Vitamin K intake should stay steady rather than swinging from none to a large amount. Bleeding is reported. The client does not double a missed dose and does not stop the drug because a bruise appeared without calling.",
     "sources": [
-      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
-      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      },
+      {
+        "label": "NCSBN public examination outline (2026)",
+        "url": "https://www.nclex.com/test-plans"
+      }
     ],
-    "correct": ["steady", "bleed"],
+    "correct": [
+      "steady",
+      "bleed"
+    ],
     "options": [
-      {"id": "steady", "text": "I will keep the amount of vitamin K foods about the same from day to day.", "rationale": "A steady intake keeps the INR more stable. A ban on all vitamin K foods is not the teaching."},
-      {"id": "bleed", "text": "I will call if I see black stools, long nosebleeds, or bleeding that will not stop.", "rationale": "Those are bleeding signs the client should report while taking warfarin."},
-      {"id": "none", "text": "I will stop every green vegetable so my INR cannot change.", "rationale": "Cutting out vitamin K foods entirely is not required and can make the INR swing if the diet later changes."},
-      {"id": "double", "text": "If I miss a dose, I will take two the next day.", "rationale": "A missed warfarin dose is not doubled. The client calls for instructions."},
-      {"id": "ignore", "text": "A bruise the size of a hand can wait until the next routine visit.", "rationale": "A large new bruise can be bleeding and should be reported rather than saved for a later visit."}
+      {
+        "id": "steady",
+        "text": "I will keep the amount of vitamin K foods about the same from day to day.",
+        "rationale": "A steady intake keeps the INR more stable. A ban on all vitamin K foods is not the teaching."
+      },
+      {
+        "id": "bleed",
+        "text": "I will call if I see black stools, long nosebleeds, or bleeding that will not stop.",
+        "rationale": "Those are bleeding signs the client should report while taking warfarin."
+      },
+      {
+        "id": "none",
+        "text": "I will stop every green vegetable so my INR cannot change.",
+        "rationale": "Cutting out vitamin K foods entirely is not required and can make the INR swing if the diet later changes."
+      },
+      {
+        "id": "double",
+        "text": "If I miss a dose, I will take two the next day.",
+        "rationale": "A missed warfarin dose is not doubled. The client calls for instructions."
+      },
+      {
+        "id": "ignore",
+        "text": "A bruise the size of a hand can wait until the next routine visit.",
+        "rationale": "A large new bruise can be bleeding and should be reported rather than saved for a later visit."
+      }
     ]
   }
 ]

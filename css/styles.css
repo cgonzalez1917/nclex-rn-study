@@ -363,6 +363,7 @@ th { background: #f7f3eb; }
 .phrase.is-held, .blank.is-target { outline: 3px solid var(--accent); }
 
 .highlight-pass { font-size: 1.08rem; line-height: 1.85; max-width: 46rem; }
+.hl-plain { cursor: not-allowed; }
 .hl {
   font: inherit;
   color: inherit;

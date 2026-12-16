@@ -166,7 +166,7 @@
       },
       {
         "id": "c",
-        "text": "Do not mention the refusal if the client was not harmed.",
+        "text": "Leave the refusal out of the note when the client was not injured.",
         "rationale": "A refusal is documented even when no harm followed."
       },
       {
@@ -571,7 +571,7 @@
     "tags": [
       "delegation"
     ],
-    "stem": "For each task, choose the most appropriate person to perform it on a medical unit. Assume the LPN may give oral medications to stable clients under state and facility rules.",
+    "stem": "The nurse is reviewing the client record. For each task, choose the most appropriate person to perform it on a medical unit. Assume the LPN may give oral medications to stable clients under state and facility rules.",
     "columns": [
       {
         "id": "rn",
@@ -726,7 +726,7 @@
     "tags": [
       "handoff"
     ],
-    "stem": "Complete the handoff sentence about a client who is bleeding at a surgical incision.",
+    "stem": "The nurse is reviewing the client record. Complete the handoff sentence about a client who is bleeding at a surgical incision.",
     "parts": [
       {
         "kind": "text",
@@ -1029,7 +1029,7 @@
     "tags": [
       "delegation"
     ],
-    "stem": "Which client is appropriate for an LPN to monitor on a medical-surgical unit when the client is stable and the outcome is predictable?",
+    "stem": "The nurse is reviewing the client record. Which client is appropriate for an LPN to monitor on a medical-surgical unit when the client is stable and the outcome is predictable?",
     "options": [
       {
         "id": "a",
@@ -1142,7 +1142,7 @@
     "tags": [
       "delegation"
     ],
-    "stem": "For each task, select every role that may perform it on a typical medical unit. More than one role may apply. Follow the stricter limit if a state or facility rule is narrower than this general guide.",
+    "stem": "The nurse is reviewing the client record. For each task, select every role that may perform it on a typical medical unit. More than one role may apply. Follow the stricter limit if a state or facility rule is narrower than this general guide.",
     "columns": [
       {
         "id": "rn",
@@ -1237,7 +1237,7 @@
     "tags": [
       "hospice"
     ],
-    "stem": "A client enrolled in hospice is still living 8 months later and asks whether the benefit has to stop. Which statement is correct?",
+    "stem": "The nurse is caring for a client enrolled in hospice is still living 8 months later and asks whether the benefit has to stop. Which statement is correct?",
     "options": [
       {
         "id": "a",

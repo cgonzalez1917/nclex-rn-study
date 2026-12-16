@@ -260,19 +260,19 @@
       "rows": [
         [
           "pH",
-          "7.30"
+          "7.30 (adult reference 7.35 to 7.45)"
         ],
         [
           "PaCO2",
-          "40 mm Hg"
+          "40 mm Hg (adult reference 35 to 45 mm Hg)"
         ],
         [
           "HCO3",
-          "18 mEq/L"
+          "18 mEq/L (adult reference 21 to 28 mEq/L)"
         ],
         [
           "PaO2",
-          "90 mm Hg"
+          "90 mm Hg (adult reference 80 to 100 mm Hg)"
         ]
       ]
     },
@@ -312,7 +312,7 @@
     "tags": [
       "thyroid"
     ],
-    "stem": "Two hours after a thyroidectomy, which equipment is most important to have at the bedside?",
+    "stem": "The nurse is caring for this client. Two hours after a thyroidectomy, which equipment is most important to have at the bedside?",
     "options": [
       {
         "id": "a",
@@ -348,7 +348,7 @@
     "tags": [
       "transfusion"
     ],
-    "stem": "Which steps are part of a safe red-cell transfusion? Select all that apply.",
+    "stem": "The nurse is reviewing the client record. Which steps are part of a safe red-cell transfusion? Select all that apply.",
     "options": [
       {
         "id": "a",
@@ -497,12 +497,12 @@
     "rows": [
       {
         "id": "high",
-        "text": "Potassium 6.4 mEq/L",
+        "text": "Potassium 6.4 mEq/L (adult reference 3.5 to 5.0 mEq/L)",
         "rationale": "High potassium narrows and peaks the T wave and can widen the QRS."
       },
       {
         "id": "low",
-        "text": "Potassium 2.8 mEq/L",
+        "text": "Potassium 2.8 mEq/L (adult reference 3.5 to 5.0 mEq/L)",
         "rationale": "Low potassium flattens the T wave and may add a U wave. It also increases the risk of digoxin toxicity."
       }
     ],
@@ -808,7 +808,7 @@
     "tags": [
       "labs"
     ],
-    "stem": "Select the laboratory values that are outside the usual adult range and need follow-up.",
+    "stem": "The nurse is reviewing the client record. Select the laboratory values that are outside the usual adult range and need follow-up.",
     "columns": [
       "Test",
       "Result"
@@ -822,7 +822,7 @@
           },
           {
             "id": "k",
-            "text": "6.2 mEq/L",
+            "text": "6.2 mEq/L (adult reference 3.5 to 5.0 mEq/L)",
             "selectable": true,
             "rationale": "6.2 is above the usual 3.5 to 5.0 mEq/L range and can affect the heart."
           }
@@ -836,7 +836,7 @@
           },
           {
             "id": "na",
-            "text": "140 mEq/L",
+            "text": "140 mEq/L (adult reference 135 to 145 mEq/L)",
             "selectable": true,
             "rationale": "140 is inside the usual 135 to 145 mEq/L range."
           }
@@ -850,7 +850,7 @@
           },
           {
             "id": "g",
-            "text": "48 mg/dL",
+            "text": "48 mg/dL (fasting adult reference about 70 to 99 mg/dL)",
             "selectable": true,
             "rationale": "48 is well below a usual fasting range near 70 to 99 mg/dL and is treated as hypoglycemia."
           }
