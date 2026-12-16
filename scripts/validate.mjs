@@ -205,6 +205,15 @@ function validateItem(item, where) {
         }
       });
     }
+    if (item.exhibit.strip) {
+      const strip = item.exhibit.strip;
+      if (strip.kind !== "ecg" && strip.kind !== "fhr") fail(where + " exhibit strip kind is unknown");
+      const drawn = globalThis.Harbor.stripTrace(strip);
+      if (!drawn) fail(where + " exhibit strip could not be drawn");
+      else if (!drawn.alt || /fibrillation|flutter|deceler|tachycard|bradycard|asystole|block|category|sinus|premature|ventricular/i.test(drawn.alt)) {
+        fail(where + " exhibit alt text gives away the pattern");
+      }
+    }
   }
   if (item.type === "multiple-choice") {
     if (!Array.isArray(item.options) || item.options.length < 4) fail(where + " needs at least 4 options");

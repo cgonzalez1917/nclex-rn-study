@@ -47,6 +47,100 @@
     parent.appendChild(line);
   }
 
+  function drawStrip(figure, trace) {
+    const ns = "http://www.w3.org/2000/svg";
+    const svg = document.createElementNS(ns, "svg");
+    svg.setAttribute("viewBox", "0 0 " + trace.width + " " + trace.height);
+    svg.setAttribute("role", "img");
+    svg.setAttribute("aria-label", trace.alt || "Monitor drawing");
+    svg.setAttribute("focusable", "false");
+    if (trace.grid === "fhr") {
+      const x0 = trace.left || 46;
+      const x1 = (trace.left || 46) + (trace.plotW || (trace.width - 58));
+      for (let i = 0; i <= 16; i += 1) {
+        const y = trace.fhrTop + (trace.fhrH / 16) * i;
+        const line = document.createElementNS(ns, "line");
+        const major = i % 2 === 0;
+        line.setAttribute("x1", String(x0));
+        line.setAttribute("x2", String(x1));
+        line.setAttribute("y1", y.toFixed(1));
+        line.setAttribute("y2", y.toFixed(1));
+        line.setAttribute("stroke", major ? "#e7b2ac" : "#f6ddd9");
+        line.setAttribute("stroke-width", major ? "1" : "0.6");
+        svg.appendChild(line);
+      }
+      const seconds = (trace.minutes || 4) * 60;
+      for (let s = 0; s <= seconds; s += 10) {
+        const x = x0 + (s / seconds) * (trace.plotW || (x1 - x0));
+        const line = document.createElementNS(ns, "line");
+        const major = s % 60 === 0;
+        line.setAttribute("x1", x.toFixed(1));
+        line.setAttribute("x2", x.toFixed(1));
+        line.setAttribute("y1", String(trace.fhrTop));
+        line.setAttribute("y2", String(trace.fhrTop + trace.fhrH));
+        line.setAttribute("stroke", major ? "#e7b2ac" : "#f6ddd9");
+        line.setAttribute("stroke-width", major ? "1" : "0.6");
+        svg.appendChild(line);
+      }
+      (trace.guides || []).forEach(function (guide) {
+        const line = document.createElementNS(ns, "line");
+        line.setAttribute("x1", String(x0));
+        line.setAttribute("x2", String(x1));
+        line.setAttribute("y1", guide.y.toFixed(1));
+        line.setAttribute("y2", guide.y.toFixed(1));
+        line.setAttribute("stroke", "#c4a27a");
+        line.setAttribute("stroke-width", "1");
+        line.setAttribute("stroke-dasharray", "4 3");
+        svg.appendChild(line);
+      });
+    } else {
+      for (let x = 0; x <= trace.width; x += trace.small) {
+        const line = document.createElementNS(ns, "line");
+        const major = x % trace.large === 0;
+        line.setAttribute("x1", String(x));
+        line.setAttribute("x2", String(x));
+        line.setAttribute("y1", "0");
+        line.setAttribute("y2", String(trace.height));
+        line.setAttribute("stroke", major ? "#e7b2ac" : "#f6ddd9");
+        line.setAttribute("stroke-width", major ? "1" : "0.6");
+        svg.appendChild(line);
+      }
+      for (let y = 0; y <= trace.height; y += trace.small) {
+        const line = document.createElementNS(ns, "line");
+        const major = y % trace.large === 0;
+        line.setAttribute("y1", String(y));
+        line.setAttribute("y2", String(y));
+        line.setAttribute("x1", "0");
+        line.setAttribute("x2", String(trace.width));
+        line.setAttribute("stroke", major ? "#e7b2ac" : "#f6ddd9");
+        line.setAttribute("stroke-width", major ? "1" : "0.6");
+        svg.appendChild(line);
+      }
+    }
+    (trace.channels || [{ points: trace.points, stroke: "#0e5966", width: 1.8 }]).forEach(function (channel) {
+      const poly = document.createElementNS(ns, "polyline");
+      poly.setAttribute("points", channel.points);
+      poly.setAttribute("fill", "none");
+      poly.setAttribute("stroke", channel.stroke || "#0e5966");
+      poly.setAttribute("stroke-width", String(channel.width || 1.8));
+      poly.setAttribute("stroke-linejoin", "round");
+      poly.setAttribute("stroke-linecap", "round");
+      svg.appendChild(poly);
+    });
+    (trace.labels || []).forEach(function (label) {
+      const text = document.createElementNS(ns, "text");
+      text.setAttribute("x", String(label.x));
+      text.setAttribute("y", String(label.y));
+      text.setAttribute("fill", "#3d4f57");
+      text.setAttribute("font-size", "12");
+      text.setAttribute("font-family", "inherit");
+      text.textContent = label.text;
+      svg.appendChild(text);
+    });
+    figure.appendChild(svg);
+    figure.appendChild(h("figcaption", { class: "rhythm-caption", text: trace.caption }));
+  }
+
   function mountRhythm(parent, rhythm) {
     const trace = Harbor.rhythmTrace ? Harbor.rhythmTrace(rhythm) : null;
     const figure = h("figure", { class: "rhythm-figure" });
@@ -55,43 +149,7 @@
       parent.appendChild(figure);
       return;
     }
-    const ns = "http://www.w3.org/2000/svg";
-    const svg = document.createElementNS(ns, "svg");
-    svg.setAttribute("viewBox", "0 0 " + trace.width + " " + trace.height);
-    svg.setAttribute("role", "img");
-    svg.setAttribute("aria-label", "Illustrative electrocardiogram drawing");
-    for (let x = 0; x <= trace.width; x += trace.small) {
-      const line = document.createElementNS(ns, "line");
-      const major = x % trace.large === 0;
-      line.setAttribute("x1", String(x));
-      line.setAttribute("x2", String(x));
-      line.setAttribute("y1", "0");
-      line.setAttribute("y2", String(trace.height));
-      line.setAttribute("stroke", major ? "#e7b2ac" : "#f6ddd9");
-      line.setAttribute("stroke-width", major ? "1" : "0.6");
-      svg.appendChild(line);
-    }
-    for (let y = 0; y <= trace.height; y += trace.small) {
-      const line = document.createElementNS(ns, "line");
-      const major = y % trace.large === 0;
-      line.setAttribute("y1", String(y));
-      line.setAttribute("y2", String(y));
-      line.setAttribute("x1", "0");
-      line.setAttribute("x2", String(trace.width));
-      line.setAttribute("stroke", major ? "#e7b2ac" : "#f6ddd9");
-      line.setAttribute("stroke-width", major ? "1" : "0.6");
-      svg.appendChild(line);
-    }
-    const poly = document.createElementNS(ns, "polyline");
-    poly.setAttribute("points", trace.points);
-    poly.setAttribute("fill", "none");
-    poly.setAttribute("stroke", "#0e5966");
-    poly.setAttribute("stroke-width", "1.7");
-    poly.setAttribute("stroke-linejoin", "round");
-    poly.setAttribute("stroke-linecap", "round");
-    svg.appendChild(poly);
-    figure.appendChild(svg);
-    figure.appendChild(h("figcaption", { class: "rhythm-caption", text: trace.caption }));
+    drawStrip(figure, trace);
     parent.appendChild(figure);
   }
 
@@ -102,6 +160,13 @@
     ]);
     if (exhibit.body) box.appendChild(h("div", { class: "pre", text: exhibit.body }));
     if (exhibit.columns && exhibit.rows) box.appendChild(wrapTable(makeTable(exhibit.columns, exhibit.rows)));
+    if (exhibit.strip) {
+      const trace = Harbor.stripTrace ? Harbor.stripTrace(exhibit.strip) : null;
+      const figure = h("figure", { class: "rhythm-figure" });
+      if (!trace) figure.appendChild(h("p", { text: "This monitor drawing could not be shown." }));
+      else drawStrip(figure, trace);
+      box.appendChild(figure);
+    }
     parent.appendChild(box);
   }
 
