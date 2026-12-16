@@ -1,7 +1,7 @@
 [
   {"id": "pri-abc", "deck": "priority", "title": "Airway, breathing, circulation", "lines": [
     {"label": "Rule", "text": "In bedside triage, a threatened airway comes before breathing effort, which comes before circulation, which comes before less urgent problems."},
-    {"label": "Example", "text": "See the client with stridor before the client who wants a blanket. In cardiac arrest, start compressions. That emergency sequence is different from everyday triage."}
+    {"label": "Example", "text": "See the client with stridor before the client who wants a blanket. In cardiac arrest, check responsiveness, shout for help and get the AED, check breathing and the pulse for no more than 10 seconds, then start compressions. That emergency sequence is different from everyday triage."}
   ]},
   {"id": "pri-maslow", "deck": "priority", "title": "Maslow, used carefully", "lines": [
     {"label": "Rule", "text": "Physiologic needs usually come before safety, belonging, esteem, and growth. An immediate safety threat, such as a suicide plan, can outrank a stable comfort need."},
@@ -44,8 +44,8 @@
     {"label": "Example", "text": "An LPN can give a scheduled oral antibiotic to a stable client where the rules allow it. The LPN does not take the first assessment of a client in shock."}
   ]},
   {"id": "pri-uap", "deck": "priority", "title": "Assistive personnel", "lines": [
-    {"label": "Rule", "text": "Assistive personnel can do routine hygiene, walking, feeding of stable clients without swallow risk, and vital signs on stable clients. They do not assess, teach, or give medications."},
-    {"label": "Example", "text": "An assistive person can walk a stable client who walked safely yesterday. They cannot feed a new stroke client who has not passed a swallow screen."}
+    {"label": "Rule", "text": "Assistive personnel can do routine hygiene, walking, feeding of stable clients without swallow risk, unless the client has dysphagia and the assistive person has not been trained in dysphagia feeding techniques, and vital signs on stable clients. They do not assess, teach, or give medications."},
+    {"label": "Example", "text": "An assistive person can walk a stable client who walked safely yesterday. They cannot feed a new stroke client who has not passed a swallow screen, because no oral intake is given before the swallow screen."}
   ]},
   {"id": "pri-delegate", "deck": "priority", "title": "A complete delegation", "lines": [
     {"label": "Rule", "text": "Name the task, the client situation, what to report, and when you will follow up. You remain accountable for the outcome."},
@@ -68,7 +68,7 @@
     {"label": "Example", "text": "If the wrong dose was given, check pulse and blood pressure before you start the incident form."}
   ]},
   {"id": "pri-cpr", "deck": "priority", "title": "Cardiac arrest is different", "lines": [
-    {"label": "Rule", "text": "If the client is unresponsive and not breathing normally, start compressions and call for the defibrillator. Do not spend the first minutes on a long assessment."},
+    {"label": "Rule", "text": "Check responsiveness. Shout for help and have someone bring the AED or defibrillator. Check breathing and the pulse at the same time for no more than 10 seconds. If there is no pulse or no normal breathing, start chest compressions."},
     {"label": "Example", "text": "A client who is talking with chest pain needs assessment. A client with no pulse needs compressions."}
   ]},
   {"id": "pri-labs", "deck": "priority", "title": "Critical labs before routine care", "lines": [

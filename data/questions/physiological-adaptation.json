@@ -32,7 +32,7 @@
       }
     ],
     "correct": "a",
-    "rationale": "Left-sided failure backs fluid into the lungs. Sit the client up, apply oxygen, and get orders for a diuretic. Right-sided failure more often causes edema, jugular vein distention, and liver congestion. Daily weights and a call for a gain of about 2 to 3 pounds in a day are part of home teaching.",
+    "rationale": "Left-sided failure backs fluid into the lungs. Sit the client up, apply oxygen, and get orders for a diuretic. Right-sided failure more often causes edema, jugular vein distention, and liver congestion. Daily weights and a call for a rapid weight gain, as the heart-failure plan defines it, are part of home teaching.",
     "specialty": "critical-care"
   },
   {
@@ -157,12 +157,12 @@
       }
     ],
     "correct": "a",
-    "rationale": "Sudden focal deficits are treated as stroke until proven otherwise. Note the last known well time, check glucose, keep the client nothing by mouth, and get emergency imaging. Intravenous alteplase is considered for eligible clients within 3 hours of last known well, and up to 4.5 hours for selected clients. Stroke-system goals include brain imaging within 20 minutes of arrival and a door-to-needle time within 60 minutes.",
+    "rationale": "Sudden focal deficits are treated as stroke until proven otherwise. Note the last known well time, check glucose, keep the client nothing by mouth, and get emergency imaging. Intravenous alteplase or tenecteplase is considered for eligible clients within 4.5 hours of last known well. Before thrombolysis, blood pressure is brought to 185/110 mm Hg or lower, and after it, it is kept at 180/105 mm Hg or lower. Stroke-system goals include brain imaging within 20 minutes of arrival and a door-to-needle time within 60 minutes.",
     "specialty": "critical-care",
     "sources": [
       {
-        "label": "AHA/ASA 2019 acute ischemic stroke guideline slides",
-        "url": "https://www.heart.org/-/media/Files/Professional/Quality-Improvement/Get-With-the-Guidelines/Get-With-The-Guidelines-Stroke/2019UpdateAHAASAAISGuidelineSlideDeckrevisedADL12919.pdf"
+        "label": "AHA/ASA 2026 acute ischemic stroke guideline summary",
+        "url": "https://professional.heart.org/en/science-news/2026-guideline-for-the-early-management-of-patients-with-acute-ischemic-stroke/top-things-to-know"
       }
     ]
   },
@@ -252,7 +252,7 @@
       {
         "id": "a",
         "text": "Fluid restriction and seizure precautions, limiting a long-standing sodium rise to no more than 8 mEq/L in 24 hours.",
-        "rationale": "This picture fits SIADH. Free water is restricted. For long-standing hyponatremia, a cautious ceiling is 8 mEq/L in 24 hours because faster correction can cause osmotic demyelination."
+        "rationale": "This picture fits SIADH. Free water is restricted. Sodium is raised slowly, generally by no more than 8 to 10 mEq/L in 24 hours, because faster correction can cause osmotic demyelination."
       },
       {
         "id": "b",
@@ -271,7 +271,7 @@
       }
     ],
     "correct": "a",
-    "rationale": "SIADH causes low sodium, low serum osmolality, and concentrated urine. Restrict fluids and protect the client from seizures if the sodium is very low. For long-standing hyponatremia, keep the rise to no more than 8 mEq/L in 24 hours. Some guidance allows up to 10 mEq/L in the first day when the risk of osmotic demyelination is lower. Diabetes insipidus is the opposite: large amounts of dilute urine and rising sodium.",
+    "rationale": "SIADH causes low sodium, low serum osmolality, and concentrated urine. Restrict fluids and protect the client from seizures if the sodium is very low. Raise sodium slowly, generally by no more than 8 to 10 mEq/L in 24 hours, and by about 8 mEq/L or less when the risk of osmotic demyelination is high. Diabetes insipidus is the opposite: large amounts of dilute urine and rising sodium.",
     "specialty": "med-surg",
     "exhibit": {
       "title": "Laboratory results",
@@ -914,7 +914,7 @@
         "id": "s1",
         "text": "Weight up 3 pounds since yesterday morning",
         "selectable": true,
-        "rationale": "A gain of about 2 to 3 pounds in a day suggests fluid retention."
+        "rationale": "A rapid gain in a day suggests fluid retention."
       },
       {
         "id": "s2",
@@ -1076,7 +1076,7 @@
     "options": [
       {
         "id": "a",
-        "text": "4 mL times weight in kilograms times percent burned, with half of that volume in the first 8 hours counted from the time of the burn.",
+        "text": "4 mL of lactated Ringer's times weight in kilograms times percent burned, with half of that volume in the first 8 hours counted from the time of the burn.",
         "rationale": "That is the Parkland estimate taught for exams. The clock starts at the burn, not at arrival, and the second half is given over the next 16 hours."
       },
       {
@@ -1096,7 +1096,7 @@
       }
     ],
     "correct": "a",
-    "rationale": "The Parkland estimate used on exams is 4 mL times kilograms times percent of body surface burned, with half in the first 8 hours from the time of the burn and the rest over the next 16 hours. The American Burn Association now recommends starting adults nearer 2 mL per kilogram per percent, inside an older 2 to 4 mL range, and adjusting to urine output. The nurse infuses the ordered rate."
+    "rationale": "The Parkland estimate used on exams is 4 mL of lactated Ringer's times kilograms times percent of body surface burned, with half in the first 8 hours from the time of the burn and the rest over the next 16 hours. The American Burn Association now recommends starting adults nearer 2 mL per kilogram per percent, inside an older 2 to 4 mL range, and adjusting to urine output. The nurse infuses the ordered rate."
   },
   {
     "id": "phys-23",
@@ -1112,8 +1112,8 @@
     "options": [
       {
         "id": "a",
-        "text": "Eligible clients may receive intravenous alteplase within 3 hours of last known well, and selected clients up to 4.5 hours. Goals include brain imaging within 20 minutes of arrival and a door-to-needle time within 60 minutes.",
-        "rationale": "The clock is last known well. The 3-hour window is the core indication, with an extension to 4.5 hours only for selected clients. Imaging and treatment goals are 20 minutes and 60 minutes."
+        "text": "Eligible clients may receive intravenous alteplase or tenecteplase within 4.5 hours of last known well. Goals include brain imaging within 20 minutes of arrival and a door-to-needle time within 60 minutes.",
+        "rationale": "The clock is last known well. Eligible clients can be treated within 4.5 hours of last known well, with alteplase or tenecteplase. Imaging and treatment goals are 20 minutes and 60 minutes."
       },
       {
         "id": "b",
@@ -1132,11 +1132,11 @@
       }
     ],
     "correct": "a",
-    "rationale": "Intravenous alteplase is for eligible clients within 3 hours of last known well, and up to 4.5 hours for selected clients. Stroke-system goals include brain imaging within 20 minutes of arrival and a door-to-needle time within 60 minutes. Glucose is still checked, and swallowing is not tested with a drink before a screen.",
+    "rationale": "Intravenous alteplase or tenecteplase is for eligible clients within 4.5 hours of last known well. Before thrombolysis, blood pressure is brought to 185/110 mm Hg or lower, and after it, it is kept at 180/105 mm Hg or lower. Stroke-system goals include brain imaging within 20 minutes of arrival and a door-to-needle time within 60 minutes. Glucose is still checked, and swallowing is not tested with a drink before a screen.",
     "sources": [
       {
-        "label": "AHA/ASA 2019 acute ischemic stroke guideline slides",
-        "url": "https://www.heart.org/-/media/Files/Professional/Quality-Improvement/Get-With-the-Guidelines/Get-With-The-Guidelines-Stroke/2019UpdateAHAASAAISGuidelineSlideDeckrevisedADL12919.pdf"
+        "label": "AHA/ASA 2026 acute ischemic stroke guideline summary",
+        "url": "https://professional.heart.org/en/science-news/2026-guideline-for-the-early-management-of-patients-with-acute-ischemic-stroke/top-things-to-know"
       }
     ]
   }

@@ -44,7 +44,7 @@
     "step": "analyze-cues",
     "tags": ["abg"],
     "stem": "The nurse is caring for a client with pneumonia and shallow breathing. How should the nurse interpret the gas?",
-    "rationale": "The pH is below 7.35, the PaCO2 is above 45 mm Hg, and the bicarbonate is inside 22 to 26 mEq/L. That is respiratory acidosis that is not compensated. It is not metabolic alkalosis and it is not a normal gas.",
+    "rationale": "The pH is below 7.35, the PaCO2 is above 45 mm Hg, and the bicarbonate is inside 21 to 28 mEq/L. That is respiratory acidosis that is not compensated. It is not metabolic alkalosis and it is not a normal gas.",
     "sources": [
       {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
       {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
@@ -55,7 +55,7 @@
       "rows": [
         ["pH", "7.28 (adult reference 7.35 to 7.45)"],
         ["PaCO2", "58 mm Hg (adult reference 35 to 45 mm Hg)"],
-        ["Bicarbonate", "25 mEq/L (adult reference 22 to 26 mEq/L)"]
+        ["Bicarbonate", "25 mEq/L (adult reference 21 to 28 mEq/L)"]
       ]
     },
     "correct": "resp",
@@ -146,7 +146,7 @@
     "exhibit": {
       "title": "Laboratory results",
       "columns": ["Test", "Result"],
-      "rows": [["Calcium", "7.1 mg/dL (adult reference about 8.5 to 10.5 mg/dL)"]]
+      "rows": [["Calcium", "7.1 mg/dL (adult reference 9 to 10.5 mg/dL)"]]
     },
     "correct": "call",
     "options": [

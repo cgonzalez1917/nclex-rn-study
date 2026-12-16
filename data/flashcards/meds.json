@@ -22,7 +22,7 @@
   {"id": "med-furosemide", "deck": "meds", "title": "Furosemide", "lines": [
     {"label": "Class", "text": "Loop diuretic."},
     {"label": "Key use", "text": "Fluid overload from heart failure, liver disease, or kidney disease."},
-    {"label": "Nursing care", "text": "Watch potassium, blood pressure, weight, and hearing. Give doses early in the day. Do not push it rapidly through an intravenous line."}
+    {"label": "Nursing care", "text": "Watch potassium, blood pressure, weight, and hearing. Give doses early in the day. Give an intravenous dose slowly, over about 1 to 2 minutes."}
   ]},
   {"id": "med-hctz", "deck": "meds", "title": "Hydrochlorothiazide", "lines": [
     {"label": "Class", "text": "Thiazide diuretic."},
@@ -43,11 +43,8 @@
       {
         "label": "DailyMed digoxin tablet label",
         "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5b2d10d0-6e9d-4c39-a025-6b2f30ff6243"
-      },
-      {
-        "label": "Saunders Q&A Review for the NCLEX-RN Examination, 9th ed. (ISBN 978-0323932530)",
-        "isbn": "978-0323932530"
       }
+      
     ]},
   {"id": "med-warfarin", "deck": "meds", "title": "Warfarin", "lines": [
     {"label": "Class", "text": "Vitamin K antagonist anticoagulant."},
@@ -58,13 +55,7 @@
     {"label": "Class", "text": "Anticoagulant."},
     {"label": "Key use", "text": "Treatment and prevention of clots, including during acute coronary events."},
     {"label": "Nursing care", "text": "On unfractionated heparin, a therapeutic aPTT is about 1.5 to 2.5 times the control, often around 60 to 80 seconds depending on the lab. Watch for bleeding and falling platelets. Protamine reverses it. Do not give it intramuscularly."}
-  ],
-    "sources": [
-      {
-        "label": "Saunders Q&A Review for the NCLEX-RN Examination, 9th ed. (ISBN 978-0323932530)",
-        "isbn": "978-0323932530"
-      }
-    ]},
+  ]},
   {"id": "med-enoxaparin", "deck": "meds", "title": "Enoxaparin", "lines": [
     {"label": "Class", "text": "Low-molecular-weight heparin."},
     {"label": "Key use", "text": "Prevention and treatment of clots."},
@@ -88,17 +79,17 @@
   {"id": "med-atorvastatin", "deck": "meds", "title": "Atorvastatin", "lines": [
     {"label": "Class", "text": "HMG-CoA reductase inhibitor, a statin."},
     {"label": "Key use", "text": "Lowers LDL cholesterol and reduces cardiovascular risk."},
-    {"label": "Nursing care", "text": "Report unexplained muscle pain. It is avoided in pregnancy. Large amounts of grapefruit can raise levels of some statins, including atorvastatin."}
+    {"label": "Nursing care", "text": "Report unexplained muscle pain. It is generally stopped or avoided in pregnancy. Large amounts of grapefruit can raise levels of some statins, including atorvastatin."}
   ]},
   {"id": "med-nitroglycerin", "deck": "meds", "title": "Nitroglycerin", "lines": [
     {"label": "Class", "text": "Nitrate vasodilator."},
     {"label": "Key use", "text": "Chest pain from angina."},
-    {"label": "Nursing care", "text": "Sit down before a sublingual dose. Up to 3 doses about 5 minutes apart, and get emergency help if pain continues. Do not give it after recent sildenafil or similar drugs. Headache is common."}
+    {"label": "Nursing care", "text": "Sit down before a sublingual dose. Up to 3 doses about 5 minutes apart, and get emergency help if pain continues. Do not give it to anyone who has taken sildenafil or vardenafil in the last 24 hours, or tadalafil in the last 48 hours. Headache is common."}
   ]},
   {"id": "med-regular-insulin", "deck": "meds", "title": "Regular insulin", "lines": [
     {"label": "Class", "text": "Short-acting insulin."},
     {"label": "Key use", "text": "Meal coverage and, given intravenously, diabetic ketoacidosis."},
-    {"label": "Nursing care", "text": "It is clear. Subcutaneous onset is roughly 30 to 60 minutes. It can be mixed with NPH, drawn before the NPH. Only regular insulin is given intravenously."}
+    {"label": "Nursing care", "text": "It is clear. Subcutaneous onset is about 30 to 60 minutes, and the peak is about 1 to 5 hours. It can be mixed with NPH, drawn before the NPH. Only regular insulin is given intravenously."}
   ]},
   {"id": "med-lispro", "deck": "meds", "title": "Insulin lispro", "lines": [
     {"label": "Class", "text": "Rapid-acting insulin."},
@@ -112,7 +103,7 @@
   ]},
   {"id": "med-nph", "deck": "meds", "title": "NPH insulin", "lines": [
     {"label": "Class", "text": "Intermediate-acting insulin."},
-    {"label": "Key use", "text": "Background coverage with a peak several hours later."},
+    {"label": "Key use", "text": "Background coverage that starts in about 1 to 2 hours, peaks at about 6 to 14 hours, and lasts about 16 to 24 hours."},
     {"label": "Nursing care", "text": "It is cloudy. Roll it, do not shake it. Draw clear insulin before NPH when mixing. The peak can cause low glucose, including at night depending on timing."}
   ]},
   {"id": "med-metformin", "deck": "meds", "title": "Metformin", "lines": [
@@ -123,7 +114,7 @@
   {"id": "med-glipizide", "deck": "meds", "title": "Glipizide", "lines": [
     {"label": "Class", "text": "Sulfonylurea."},
     {"label": "Key use", "text": "Type 2 diabetes. It helps the pancreas release insulin."},
-    {"label": "Nursing care", "text": "It can cause hypoglycemia. Take immediate-release doses with breakfast. Skip the dose if the client is not eating, and tell the provider."}
+    {"label": "Nursing care", "text": "It can cause hypoglycemia. Take immediate-release doses about 30 minutes before breakfast. Skip the dose if the client is not eating, and tell the provider."}
   ]},
   {"id": "med-morphine", "deck": "meds", "title": "Morphine", "lines": [
     {"label": "Class", "text": "Opioid analgesic."},
@@ -179,24 +170,12 @@
     {"label": "Class", "text": "Antiseizure drug."},
     {"label": "Key use", "text": "Prevention and treatment of seizures."},
     {"label": "Nursing care", "text": "The therapeutic level is 10 to 20 mcg/mL. Do not stop it suddenly. Report rash, unsteady gait, or severe drowsiness. Gum overgrowth needs mouth care. Tube feeds are separated from the dose."}
-  ],
-    "sources": [
-      {
-        "label": "Saunders Q&A Review for the NCLEX-RN Examination, 9th ed. (ISBN 978-0323932530)",
-        "isbn": "978-0323932530"
-      }
-    ]},
+  ]},
   {"id": "med-lithium", "deck": "meds", "title": "Lithium", "lines": [
     {"label": "Class", "text": "Mood stabilizer."},
     {"label": "Key use", "text": "Bipolar disorder."},
     {"label": "Nursing care", "text": "The maintenance therapeutic level is 0.6 to 1.2 mEq/L. Keep salt and fluids steady. Vomiting, coarse tremor, and confusion suggest toxicity. NSAIDs and dehydration raise the level."}
-  ],
-    "sources": [
-      {
-        "label": "Saunders Q&A Review for the NCLEX-RN Examination, 9th ed. (ISBN 978-0323932530)",
-        "isbn": "978-0323932530"
-      }
-    ]},
+  ]},
   {"id": "med-sertraline", "deck": "meds", "title": "Sertraline", "lines": [
     {"label": "Class", "text": "SSRI antidepressant."},
     {"label": "Key use", "text": "Depression, anxiety, and some other mood disorders."},
@@ -241,7 +220,7 @@
   {"id": "med-potassium", "deck": "meds", "title": "Potassium chloride", "lines": [
     {"label": "Class", "text": "Electrolyte replacement."},
     {"label": "Key use", "text": "Prevents or treats low potassium."},
-    {"label": "Nursing care", "text": "Never give it by intravenous push. Oral doses go with food and fluid. Check the level and urine output. A common peripheral infusion limit is 10 mEq per hour unless a monitored order says otherwise."}
+    {"label": "Nursing care", "text": "Never give it by intravenous push. Oral doses go with food and fluid. Check the level and urine output. On a peripheral line, the rate is usually no more than 10 mEq per hour and never more than 20 mEq per hour. A rate above 10 mEq per hour needs a cardiac monitor."}
   ]},
   {"id": "med-calcium", "deck": "meds", "title": "Calcium gluconate", "lines": [
     {"label": "Class", "text": "Intravenous calcium salt."},

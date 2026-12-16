@@ -176,7 +176,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Start high-quality chest compressions and call for the defibrillator. This chaotic line with no pulse is treated as ventricular fibrillation.",
+        "text": "Shout for help and send someone for the defibrillator, then start high-quality chest compressions. This chaotic line with no pulse is treated as ventricular fibrillation.",
         "rationale": "No pulse plus a chaotic monitor is a shockable arrest rhythm until proven otherwise. Compressions start immediately while the defibrillator is brought."
       },
       {
@@ -196,7 +196,7 @@
       }
     ],
     "correct": "a",
-    "rationale": "Ventricular fibrillation is a chaotic quiver with no organized QRS and no pulse. The first actions are to shout for help, start compressions, and defibrillate as soon as a defibrillator is ready. The sketch is only an illustration of that chaotic look."
+    "rationale": "Ventricular fibrillation is a chaotic quiver with no organized QRS and no pulse. After checking responsiveness and confirming no pulse within 10 seconds, the first actions are to shout for help, start compressions, and defibrillate as soon as a defibrillator is ready. The sketch is only an illustration of that chaotic look."
   },
   {
     "id": "rhythm-04",

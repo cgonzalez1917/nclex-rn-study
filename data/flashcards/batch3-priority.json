@@ -77,11 +77,11 @@
   {
     "id": "b3-pri-vanco",
     "deck": "priority",
-    "title": "Vancomycin trough",
+    "title": "Vancomycin monitoring",
     "lines": [
       {
         "label": "Rule",
-        "text": "Do not memorize one trough. Draw the level at the time the protocol names and use the range the pharmacist set."
+        "text": "Current guidance monitors vancomycin with the AUC/MIC, with a target of 400 to 600 for serious MRSA infections, rather than a trough alone. Follow the protocol and the pharmacist."
       },
       {
         "label": "Example",
@@ -96,11 +96,11 @@
     "lines": [
       {
         "label": "Rule",
-        "text": "A routine clean-catch from a stable client can be done by assistive personnel who have been trained. A culture from a new catheter is a sterile nursing task."
+        "text": "A routine clean-catch from a stable client can be done by assistive personnel who have been trained. Inserting a catheter stays with the nurse. A trained assistive person may collect urine specimens, including from a catheter that is already in place, per facility policy."
       },
       {
         "label": "Example",
-        "text": "Handing an assistive person a sterile catheter insertion is outside that routine. The nurse keeps the sterile procedure."
+        "text": "Handing an assistive person a catheter insertion is not appropriate. The nurse inserts the catheter."
       }
     ]
   },
