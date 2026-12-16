@@ -42,6 +42,8 @@ const TYPES = [
   "matrix-mr",
   "bowtie",
   "dropdown-cloze",
+  "dropdown-table",
+  "dropdown-rationale",
   "drag-cloze",
   "highlight-text",
   "highlight-table",
@@ -221,6 +223,13 @@ function validateItem(item, where) {
     if (!Array.isArray(item.correct) || item.correct.length < 1) fail(where + " needs correct options");
     expectIds(item.correct, item.options, where);
     if (item.correct && item.options && item.correct.length >= item.options.length) fail(where + " SATA cannot mark every option correct");
+    if (item.selectCount != null) {
+      if (!Number.isInteger(item.selectCount) || item.selectCount < 1 || item.selectCount >= item.options.length) {
+        fail(where + " selectCount must be a whole number below the option count");
+      } else if (!item.correct || item.correct.length !== item.selectCount) {
+        fail(where + " selectCount must match the number of correct options");
+      }
+    }
   }
   if (item.type === "matrix-mc" || item.type === "matrix-mr") {
     if (!Array.isArray(item.columns) || item.columns.length < 2) fail(where + " needs at least 2 columns");
@@ -269,6 +278,50 @@ function validateItem(item, where) {
       if (typeof item.correct.condition !== "string") fail(where + " needs one correct condition");
       if (!item.correct.parameters || item.correct.parameters.length !== 2) fail(where + " needs exactly 2 correct parameters");
     }
+  }
+  if (item.type === "dropdown-table") {
+    if (!Array.isArray(item.columns) || item.columns.length < 2) fail(where + " needs at least 2 columns");
+    if (!Array.isArray(item.rows) || item.rows.length < 2) fail(where + " needs at least 2 rows");
+    const blanks = [];
+    (item.rows || []).forEach(function (row, index) {
+      if (!row.cells || row.cells.length !== item.columns.length) fail(where + " row " + index + " cell count mismatch");
+      (row.cells || []).forEach(function (cell) {
+        if (cell.id) {
+          if (!Array.isArray(cell.options) || cell.options.length < 3) fail(where + " drop-down " + cell.id + " needs at least 3 choices");
+          (cell.options || []).forEach(function (option, optionIndex) {
+            optionShape(option, where + " drop-down " + cell.id + " option " + optionIndex);
+          });
+          uniqueIds(idsOf(cell.options), where + " " + cell.id);
+          blanks.push(cell);
+        } else if (typeof cell.text !== "string") fail(where + " table cell needs text");
+      });
+    });
+    if (blanks.length < 2) fail(where + " needs at least 2 drop-downs");
+    uniqueIds(blanks.map(function (cell) { return cell.id; }), where + " drop-downs");
+    blanks.forEach(function (cell) {
+      if (!item.correct || !cell.options.some(function (option) { return option.id === item.correct[cell.id]; })) {
+        fail(where + " drop-down " + cell.id + " correct choice is missing");
+      }
+    });
+  }
+  if (item.type === "dropdown-rationale") {
+    if (!Array.isArray(item.pairs) || item.pairs.length < 1) fail(where + " needs at least one rationale pair");
+    const ids = [];
+    (item.pairs || []).forEach(function (pair, index) {
+      if (!pair.actionId || !pair.reasonId || pair.actionId === pair.reasonId) fail(where + " pair " + index + " needs two blank ids");
+      ["actions", "reasons"].forEach(function (key) {
+        if (!Array.isArray(pair[key]) || pair[key].length < 3) fail(where + " pair " + index + " " + key + " needs at least 3 choices");
+        (pair[key] || []).forEach(function (option, optionIndex) {
+          optionShape(option, where + " pair " + index + " " + key + " " + optionIndex);
+        });
+        uniqueIds(idsOf(pair[key]), where + " pair " + index + " " + key);
+      });
+      ids.push(pair.actionId, pair.reasonId);
+      const actionOk = pair.actions && pair.actions.some(function (option) { return option.id === (item.correct && item.correct[pair.actionId]); });
+      const reasonOk = pair.reasons && pair.reasons.some(function (option) { return option.id === (item.correct && item.correct[pair.reasonId]); });
+      if (!actionOk || !reasonOk) fail(where + " pair " + index + " correct choices are missing");
+    });
+    uniqueIds(ids, where + " rationale blanks");
   }
   if (item.type === "dropdown-cloze" || item.type === "drag-cloze") {
     const parts = item.parts || item.sentence;

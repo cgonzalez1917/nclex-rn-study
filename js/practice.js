@@ -243,6 +243,11 @@
     });
     run.appendChild(progress);
     if (session.note && session.index === 0) run.appendChild(h("p", { class: "hint", text: session.note }));
+    if (found.item.type === "numeric-entry") {
+      const calcSlot = h("div", { class: "calc-slot" });
+      run.appendChild(calcSlot);
+      Harbor.mountCalculator(calcSlot);
+    }
     const mount = h("div", { id: "item-mount" });
     run.appendChild(mount);
     const need = h("p", { class: "need", id: "need-answer" });
@@ -260,6 +265,7 @@
       item: found.item,
       caseObj: found.caseObj,
       caseIndex: found.caseIndex == null ? entry.caseIndex : found.caseIndex,
+      revealStep: true,
       draft: result ? result.response : session.drafts[found.item.id],
       onDraft: function (response) {
         session.drafts[found.item.id] = response;

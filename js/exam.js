@@ -141,6 +141,7 @@
     state.endReason = reason;
     state.finishedAt = Date.now();
     state.current = null;
+    document.body.classList.remove("exam-live");
     state.outcome = Harbor.outcomeFrom(state.ability, reason, state.answers.length);
     Harbor.saveExam(state);
     Harbor.clearActiveExam();
@@ -153,15 +154,23 @@
     setupEl.hidden = true;
     resultsEl.hidden = true;
     runEl.hidden = false;
+    document.body.classList.add("exam-live");
     Harbor.clear(runEl);
     if (!state.current) serveNext(state, bank);
     if (state.status === "complete") return;
     const found = bank.find(state.current.itemId);
     if (found && !found.caseObj) Harbor.markSeen(found.item.id);
+    const pause = h("button", { type: "button", class: "btn btn-ghost btn-small", id: "pause-exam", text: "Pause exam" });
+    pause.addEventListener("click", function () {
+      document.body.classList.remove("exam-live");
+      showSetup(bank, state);
+    });
     const bar = h("div", { class: "exam-bar" }, [
       h("span", { id: "exam-progress", text: "Item " + (state.answers.length + 1) + (state.mode === "full" ? " · full length" : " of " + state.limit) }),
       h("span", { id: "exam-timer", class: "timer", text: formatClock(state.deadline - Date.now()) })
     ]);
+    Harbor.mountCalculator(bar);
+    bar.appendChild(pause);
     runEl.appendChild(bar);
     runEl.appendChild(h("p", { class: "banner", text: "Practice approximation only. This is not real NCLEX scoring and it is not a pass prediction. You cannot go back after you submit an item." }));
     const mount = h("div", { id: "item-mount" });
@@ -316,6 +325,7 @@
   }
 
   function showSetup(bank, active) {
+    document.body.classList.remove("exam-live");
     setupEl.hidden = false;
     runEl.hidden = true;
     resultsEl.hidden = true;

@@ -33,7 +33,9 @@ function perfect(item) {
       parameters: item.correct.parameters.slice()
     };
   }
-  if (item.type === "dropdown-cloze" || item.type === "drag-cloze") return { blanks: Object.assign({}, item.correct) };
+  if (item.type === "dropdown-cloze" || item.type === "drag-cloze" || item.type === "dropdown-table" || item.type === "dropdown-rationale") {
+    return { blanks: Object.assign({}, item.correct) };
+  }
   if (item.type === "highlight-text" || item.type === "highlight-table") return { ids: item.correct.slice() };
   if (item.type === "ordered-response") return { order: item.correct.slice() };
   if (item.type === "numeric-entry") return { value: String(item.answer) };
@@ -49,7 +51,7 @@ function empty(item) {
   if (item.type === "sata") return { choices: [] };
   if (item.type === "matrix-mc" || item.type === "matrix-mr") return { rows: {} };
   if (item.type === "bowtie") return { actions: [], condition: null, parameters: [] };
-  if (item.type === "dropdown-cloze" || item.type === "drag-cloze") return { blanks: {} };
+  if (item.type === "dropdown-cloze" || item.type === "drag-cloze" || item.type === "dropdown-table" || item.type === "dropdown-rationale") return { blanks: {} };
   if (item.type === "highlight-text" || item.type === "highlight-table") return { ids: [] };
   if (item.type === "numeric-entry") return { value: "" };
   if (item.type === "rhythm-strip") {
@@ -92,7 +94,21 @@ const bowtie = {
   correct: { actions: ["a1", "a2"], condition: "c1", parameters: ["p1", "p2"] }
 };
 const bowtieScore = Harbor.scoreItem(bowtie, { actions: ["a1", "a9"], condition: "c1", parameters: ["p1", "p2"] });
-assert(bowtieScore.earned === 2 && bowtieScore.possible === 3, "bowtie dyad scoring failed " + JSON.stringify(bowtieScore));
+assert(bowtieScore.earned === 4 && bowtieScore.possible === 5, "bowtie token scoring failed " + JSON.stringify(bowtieScore));
+const selectN = Harbor.scoreItem({ type: "sata", selectCount: 2, correct: ["a", "b"] }, { choices: ["a", "c"] });
+assert(selectN.earned === 1 && selectN.possible === 2, "select N scoring " + JSON.stringify(selectN));
+const pair = Harbor.scoreItem({
+  type: "dropdown-rationale",
+  pairs: [{ actionId: "act", reasonId: "why" }],
+  correct: { act: "a1", why: "r1" }
+}, { blanks: { act: "a1", why: "no" } });
+assert(pair.earned === 0 && pair.possible === 1, "rationale pair is all or nothing");
+const pairOk = Harbor.scoreItem({
+  type: "dropdown-rationale",
+  pairs: [{ actionId: "act", reasonId: "why" }],
+  correct: { act: "a1", why: "r1" }
+}, { blanks: { act: "a1", why: "r1" } });
+assert(pairOk.earned === 1, "rationale pair credit");
 
 function simulate(alwaysCorrect) {
   let ability = 0;

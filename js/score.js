@@ -26,7 +26,18 @@
     return { earned: ok ? 1 : 0, possible: 1 };
   }
 
+  function scoreSelectN(item, response) {
+    const correct = new Set(item.correct || []);
+    const chosen = new Set((response && response.choices) || []);
+    let earned = 0;
+    chosen.forEach(function (id) {
+      if (correct.has(id)) earned += 1;
+    });
+    return { earned: earned, possible: (item.correct || []).length };
+  }
+
   function scoreSata(item, response) {
+    if (item.selectCount) return scoreSelectN(item, response);
     return scorePlusMinus(response && response.choices, item.correct);
   }
 
@@ -51,13 +62,35 @@
     return { earned: earned, possible: possible };
   }
 
+  function tokenHits(selected, correct) {
+    const want = new Set(correct || []);
+    const seen = new Set();
+    let earned = 0;
+    (selected || []).forEach(function (id) {
+      if (seen.has(id)) return;
+      seen.add(id);
+      if (want.has(id)) earned += 1;
+    });
+    return earned;
+  }
+
   function scoreBowtie(item, response) {
     const answer = response || {};
+    const earned = tokenHits(answer.actions, item.correct.actions) +
+      (answer.condition && answer.condition === item.correct.condition ? 1 : 0) +
+      tokenHits(answer.parameters, item.correct.parameters);
+    return { earned: earned, possible: 5 };
+  }
+
+  function scoreRationale(item, response) {
+    const blanks = (response && response.blanks) || {};
     let earned = 0;
-    if (sameSet(answer.actions || [], item.correct.actions)) earned += 1;
-    if (answer.condition && answer.condition === item.correct.condition) earned += 1;
-    if (sameSet(answer.parameters || [], item.correct.parameters)) earned += 1;
-    return { earned: earned, possible: 3 };
+    (item.pairs || []).forEach(function (pair) {
+      const actionOk = blanks[pair.actionId] === item.correct[pair.actionId];
+      const reasonOk = blanks[pair.reasonId] === item.correct[pair.reasonId];
+      if (actionOk && reasonOk) earned += 1;
+    });
+    return { earned: earned, possible: (item.pairs || []).length };
   }
 
   function scoreCloze(item, response) {
@@ -110,6 +143,8 @@
     "matrix-mr": scoreMatrixMr,
     bowtie: scoreBowtie,
     "dropdown-cloze": scoreCloze,
+    "dropdown-table": scoreCloze,
+    "dropdown-rationale": scoreRationale,
     "drag-cloze": scoreCloze,
     "highlight-text": scoreHighlight,
     "highlight-table": scoreHighlight,
@@ -137,7 +172,10 @@
   function responseReady(item, response) {
     const answer = response || {};
     if (item.type === "multiple-choice") return !!answer.choice;
-    if (item.type === "sata") return Array.isArray(answer.choices) && answer.choices.length > 0;
+    if (item.type === "sata") {
+      if (item.selectCount) return Array.isArray(answer.choices) && answer.choices.length === item.selectCount;
+      return Array.isArray(answer.choices) && answer.choices.length > 0;
+    }
     if (item.type === "matrix-mc") {
       return item.rows.every(function (row) { return answer.rows && answer.rows[row.id]; });
     }
@@ -151,9 +189,14 @@
         !!answer.condition &&
         Array.isArray(answer.parameters) && answer.parameters.length === 2;
     }
-    if (item.type === "dropdown-cloze" || item.type === "drag-cloze") {
+    if (item.type === "dropdown-cloze" || item.type === "drag-cloze" || item.type === "dropdown-table") {
       return Object.keys(item.correct).every(function (id) {
         return answer.blanks && answer.blanks[id];
+      });
+    }
+    if (item.type === "dropdown-rationale") {
+      return (item.pairs || []).every(function (pair) {
+        return answer.blanks && answer.blanks[pair.actionId] && answer.blanks[pair.reasonId];
       });
     }
     if (item.type === "highlight-text" || item.type === "highlight-table") {
@@ -173,7 +216,10 @@
     if (item.type === "matrix-mc" || item.type === "matrix-mr") return "Answer every row before checking.";
     if (item.type === "dropdown-cloze" || item.type === "drag-cloze") return "Fill every blank before checking.";
     if (item.type === "highlight-text" || item.type === "highlight-table") return "Select at least one finding before checking.";
+    if (item.type === "sata" && item.selectCount) return "Select exactly " + item.selectCount + " options before checking.";
     if (item.type === "sata") return "Select at least one option before checking.";
+    if (item.type === "dropdown-table") return "Choose an answer in every drop-down before checking.";
+    if (item.type === "dropdown-rationale") return "Choose both parts of every pair before checking.";
     if (item.type === "numeric-entry") return "Type a number before checking.";
     if (item.type === "rhythm-strip" && item.mode === "sata") return "Select at least one option before checking.";
     return "Choose an answer before checking.";
