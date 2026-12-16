@@ -1,0 +1,158 @@
+[
+  {
+    "id": "b7-risk-01",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "reduction-of-risk",
+    "difficulty": 4,
+    "specialty": "med-surg",
+    "step": "take-action",
+    "tags": ["paracentesis"],
+    "stem": "The nurse is caring for a client who becomes dizzy 20 minutes after a paracentesis. The dressing over the site is dry. Which action should the nurse take first?",
+    "rationale": "Dizziness with a falling blood pressure after fluid is removed can be low volume. The nurse has the client lie down, rechecks the pressure, and notifies the provider. A meal and a walk are not the first actions.",
+    "sources": [
+      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
+      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+    ],
+    "exhibit": {
+      "title": "Blood pressure trend",
+      "columns": ["Time", "Blood pressure"],
+      "rows": [
+        ["Before the procedure", "128/76 mm Hg"],
+        ["Now", "90/58 mm Hg"]
+      ]
+    },
+    "correct": "lie",
+    "options": [
+      {"id": "lie", "text": "Help the client lie down, recheck the blood pressure, and notify the provider.", "rationale": "The pressure drop and the dizziness are reported. Lying down supports the circulation while help comes."},
+      {"id": "walk", "text": "Walk the client to the bathroom to see if the dizziness passes.", "rationale": "Walking with a falling pressure can cause a fall."},
+      {"id": "meal", "text": "Give a full meal so the client can be discharged.", "rationale": "A meal does not treat the pressure drop."},
+      {"id": "ignore", "text": "Tell the client dizziness is expected and turn off the light.", "rationale": "A drop from 128/76 to 90/58 is not ignored."}
+    ]
+  },
+  {
+    "id": "b7-risk-02",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "reduction-of-risk",
+    "difficulty": 5,
+    "specialty": "med-surg",
+    "step": "recognize-cues",
+    "tags": ["drain"],
+    "stem": "The nurse is caring for a client one day after abdominal surgery. Which finding requires follow-up?",
+    "rationale": "A jump from 20 mL of serous fluid in a shift to 180 mL of bright red fluid in an hour can be bleeding. The provider is notified. The earlier small serous amount was the expected picture, and asking for a book is not the warning.",
+    "sources": [
+      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
+      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+    ],
+    "exhibit": {
+      "title": "Drain output",
+      "columns": ["Time", "Amount", "Color"],
+      "rows": [
+        ["Previous shift", "20 mL", "Serous"],
+        ["Last hour", "180 mL", "Bright red"]
+      ]
+    },
+    "correct": "now",
+    "options": [
+      {"id": "now", "text": "180 mL of bright red fluid in the last hour.", "rationale": "A sudden large bloody output is reported now."},
+      {"id": "old", "text": "20 mL of serous fluid over the previous shift.", "rationale": "A small serous amount over a shift can be expected. It is not the new warning."},
+      {"id": "book", "text": "The client asked for a book.", "rationale": "A request for a book is not a complication."},
+      {"id": "walk", "text": "The client walked in the hall yesterday with therapy.", "rationale": "A cleared walk yesterday does not explain today's bloody output."}
+    ]
+  },
+  {
+    "id": "b7-risk-03",
+    "type": "sata",
+    "selectCount": 2,
+    "category": "physiological",
+    "subcategory": "reduction-of-risk",
+    "difficulty": 4,
+    "specialty": "med-surg",
+    "tags": ["mri"],
+    "stem": "The nurse is preparing a client for MRI. The client has a wallet card for an implanted device and is wearing a medication patch and a removable hearing aid. Which two actions should the nurse take?",
+    "rationale": "The implant card is checked so the scan follows that device's instructions. A blanket cancellation because of any implant is not the plan. The medication patch and the removable hearing aid come off before the scan. A dental filling is not, by itself, a reason to cancel the MRI.",
+    "sources": [
+      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
+      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+    ],
+    "correct": ["card", "patch"],
+    "options": [
+      {"id": "card", "text": "Read the implant card and follow that device's MRI instructions.", "rationale": "Some implants are allowed under stated conditions. The card, not a blanket ban, decides."},
+      {"id": "patch", "text": "Remove the medication patch and the removable hearing aid before the scan.", "rationale": "A patch can heat, and a removable aid does not go into the scanner."},
+      {"id": "cancel", "text": "Cancel every MRI because the client has any implanted device.", "rationale": "A blanket cancellation ignores devices that are scanned under specific conditions."},
+      {"id": "filling", "text": "Cancel the MRI because the client has an ordinary dental filling.", "rationale": "A routine dental filling is not a reason to cancel the scan."},
+      {"id": "keep", "text": "Leave the medication patch on so the dose is not interrupted.", "rationale": "The patch is removed before MRI. The dose timing is discussed, but the patch does not stay on."}
+    ]
+  },
+  {
+    "id": "b7-risk-04",
+    "type": "dropdown-rationale",
+    "category": "physiological",
+    "subcategory": "reduction-of-risk",
+    "difficulty": 5,
+    "specialty": "med-surg",
+    "step": "evaluate-outcomes",
+    "tags": ["creatinine", "contrast"],
+    "stem": "The nurse is reviewing labs the morning after a contrast study. A dose of a medicine the provider had flagged as hard on the kidneys is due. Which action and reason should the nurse choose?",
+    "rationale": "Creatinine rose from 1.0 to 2.0 mg/dL. The adult reference on this site is about 0.6 to 1.2 mg/dL, so 2.0 is above it. The nurse holds the flagged dose and notifies the provider. The dose is not given early, and the rise is not called expected for every contrast study.",
+    "sources": [
+      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
+      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+    ],
+    "exhibit": {
+      "title": "Laboratory results",
+      "columns": ["Time", "Creatinine"],
+      "rows": [
+        ["Yesterday, before contrast", "1.0 mg/dL (adult reference about 0.6 to 1.2 mg/dL)"],
+        ["This morning", "2.0 mg/dL (adult reference about 0.6 to 1.2 mg/dL)"]
+      ]
+    },
+    "pairs": [
+      {
+        "id": "p1",
+        "prompt": "The nurse should",
+        "actionId": "act",
+        "reasonId": "why",
+        "bridge": "because",
+        "actions": [
+          {"id": "hold", "text": "hold the flagged dose and notify the provider", "rationale": "A rising creatinine is reviewed before another kidney-stressing dose is given."},
+          {"id": "give", "text": "give the dose early so the schedule stays even", "rationale": "The schedule does not outrank a creatinine that has doubled."},
+          {"id": "double", "text": "give a double dose to protect the kidneys", "rationale": "A larger dose of a kidney-stressing medicine does not protect the kidneys."}
+        ],
+        "reasons": [
+          {"id": "rose", "text": "the creatinine rose above the adult reference range after contrast", "rationale": "2.0 mg/dL is above about 0.6 to 1.2, and it rose from the client's own 1.0."},
+          {"id": "normal", "text": "2.0 mg/dL is inside the usual adult range", "rationale": "2.0 is above the range used on this site."},
+          {"id": "ignore", "text": "creatinine always doubles after contrast and never needs a call", "rationale": "A doubling is not ignored. The provider is told."}
+        ]
+      }
+    ],
+    "correct": {"act": "hold", "why": "rose"}
+  },
+  {
+    "id": "b7-risk-05",
+    "type": "matrix-mr",
+    "category": "physiological",
+    "subcategory": "reduction-of-risk",
+    "difficulty": 3,
+    "specialty": "med-surg",
+    "tags": ["procedure"],
+    "stem": "The nurse is preparing clients for procedures. For each situation, select every action that applies. The colonoscopy order says nothing by mouth.",
+    "rationale": "The colonoscopy client stays without oral intake, and the signed consent is confirmed. A client whose consent is missing does not go to the procedure. A client who is allowed a regular diet and has no new symptoms continues that plan.",
+    "sources": [
+      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
+      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+    ],
+    "columns": [
+      {"id": "npo", "text": "Keep the client from eating or drinking"},
+      {"id": "consent", "text": "Confirm a signed consent is present"},
+      {"id": "go", "text": "Continue the current plan"}
+    ],
+    "rows": [
+      {"id": "colon", "text": "Colonoscopy this morning. The consent is signed. The client is asking for breakfast.", "rationale": "The order says nothing by mouth, and the signed consent is confirmed before the procedure."},
+      {"id": "missing", "text": "A procedure is scheduled in one hour and the consent form is not in the chart. The client has questions about the risks.", "rationale": "Without a consent and with unanswered questions, the client does not continue to the procedure. Oral intake is not the issue named here."},
+      {"id": "diet", "text": "No procedure today. The diet is a regular tray, and the client feels as usual.", "rationale": "There is no procedure restriction. The regular diet continues."}
+    ],
+    "correct": {"colon": ["npo", "consent"], "missing": ["consent"], "diet": ["go"]}
+  }
+]
