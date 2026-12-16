@@ -1,0 +1,339 @@
+[
+  {
+    "id": "b7-moc-01",
+    "type": "multiple-choice",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 5,
+    "specialty": "med-surg",
+    "step": "prioritize-hypotheses",
+    "tags": ["priority"],
+    "stem": "The nurse has just received report. Which client should the nurse see first?",
+    "rationale": "New restlessness with an oxygen saturation of 86 percent after surgery is a breathing problem. A request for a magazine, a stable dressing due later, and a client waiting to sign routine papers can wait.",
+    "sources": [
+      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
+      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+    ],
+    "exhibit": {
+      "title": "Clients at the start of the shift",
+      "columns": ["Client", "Report"],
+      "rows": [
+        ["A", "Six hours after abdominal surgery, newly restless, oxygen saturation 86 percent on room air"],
+        ["B", "Walking and asking for a magazine"],
+        ["C", "Stable, dressing change due in two hours"],
+        ["D", "Waiting to sign routine discharge papers, no new symptoms"]
+      ]
+    },
+    "correct": "a",
+    "options": [
+      {"id": "a", "text": "Client A", "rationale": "Restlessness and a saturation of 86 percent after surgery come before comfort and paperwork."},
+      {"id": "b", "text": "Client B", "rationale": "A magazine is a comfort request, not the first assessment."},
+      {"id": "c", "text": "Client C", "rationale": "A later dressing on a stable client can wait."},
+      {"id": "d", "text": "Client D", "rationale": "Routine discharge papers wait behind a client who is not oxygenating well."}
+    ]
+  },
+  {
+    "id": "b7-moc-02",
+    "type": "sata",
+    "selectCount": 2,
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 4,
+    "specialty": "med-surg",
+    "tags": ["delegation"],
+    "stem": "The nurse is assigning work. On this unit an LPN may give oral medicines to stable clients, and an assistive person may help with hygiene. Which two tasks should the RN keep?",
+    "rationale": "The first assessment of a new admission and the first teaching of a new insulin skill stay with the RN. A bath for a stable client and an oral dose for a stable client whose plan is already set can be assigned as the stem allows.",
+    "sources": [
+      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
+      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+    ],
+    "correct": ["admit", "teach"],
+    "options": [
+      {"id": "admit", "text": "The first assessment of a client who just arrived from the emergency department.", "rationale": "The initial assessment of a new, unassessed client is RN work."},
+      {"id": "teach", "text": "The first teaching session on drawing up a new insulin dose.", "rationale": "New teaching is not delegated. The RN does the first teaching."},
+      {"id": "bath", "text": "A bath for a stable client who can follow directions.", "rationale": "Hygiene for a stable client may be assigned to an assistive person."},
+      {"id": "oral", "text": "An oral acetaminophen dose for a stable client, already in the plan.", "rationale": "The stem allows the LPN to give oral medicine to a stable client."},
+      {"id": "water", "text": "Recording the water a stable client drank with breakfast.", "rationale": "Recording intake for a stable client is assistive work, not a task the RN must keep."}
+    ]
+  },
+  {
+    "id": "b7-moc-03",
+    "type": "dropdown-table",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 4,
+    "specialty": "med-surg",
+    "tags": ["confidentiality"],
+    "stem": "The nurse is caring for a capacitated client who said, 'Share my results with me and with the chaplain I named. Do not share them with my coworker.' Which decision applies to each caller?",
+    "rationale": "The client may hear their own results. A chaplain the client named may be included because the client allowed it. A coworker gets no information. Curiosity is not permission.",
+    "sources": [
+      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
+      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+    ],
+    "columns": ["Caller", "Decision"],
+    "rows": [
+      {
+        "cells": [
+          {"text": "The client asks for today's result"},
+          {"id": "self", "options": [
+            {"id": "share", "text": "Share the result with this person", "rationale": "The client may receive their own information."},
+            {"id": "refuse", "text": "Refuse all details", "rationale": "Refusing the client their own result is not the limit the client set."},
+            {"id": "wait", "text": "Wait until a coworker asks first", "rationale": "The client's request does not depend on a coworker."}
+          ]}
+        ]
+      },
+      {
+        "cells": [
+          {"text": "The chaplain the client named asks for an update the client allowed"},
+          {"id": "chaplain", "options": [
+            {"id": "share", "text": "Share the update the client allowed", "rationale": "The client named this person and allowed the update."},
+            {"id": "refuse", "text": "Refuse because clergy can never be told anything", "rationale": "A person the client named and authorized is not barred as a group."},
+            {"id": "chart", "text": "Read the entire chart aloud in the hallway", "rationale": "A hallway reading is more disclosure than the client allowed."}
+          ]}
+        ]
+      },
+      {
+        "cells": [
+          {"text": "A coworker who is not on the team asks because they know the client"},
+          {"id": "work", "options": [
+            {"id": "refuse", "text": "Do not disclose", "rationale": "The client forbade sharing with the coworker. Knowing someone is not permission."},
+            {"id": "share", "text": "Share the result so the coworker can help", "rationale": "Helpfulness does not override the client's refusal."},
+            {"id": "hint", "text": "Hint at the diagnosis without using the name", "rationale": "A hint in this context still discloses. The nurse does not hint."}
+          ]}
+        ]
+      }
+    ],
+    "correct": {"self": "share", "chaplain": "share", "work": "refuse"}
+  },
+  {
+    "id": "b7-moc-04",
+    "type": "dropdown-rationale",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 5,
+    "specialty": "med-surg",
+    "step": "take-action",
+    "tags": ["consent"],
+    "stem": "The nurse is caring for a capacitated client who is about to sign a consent the provider explained yesterday. The client now asks, 'What happens if I refuse?' The nurse does not know the clinical answer. Which action and reason should the nurse choose?",
+    "rationale": "A new question about refusing has to be answered by the provider before the signature. The nurse does not guess and does not have a relative sign while the client is still asking.",
+    "sources": [
+      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
+      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+    ],
+    "pairs": [
+      {
+        "id": "p1",
+        "prompt": "The nurse should",
+        "actionId": "act",
+        "reasonId": "why",
+        "bridge": "because",
+        "actions": [
+          {"id": "call", "text": "stop the signing and ask the provider to answer the question", "rationale": "The provider owns the explanation of what refusal means."},
+          {"id": "guess", "text": "guess at the outcome so the schedule stays on time", "rationale": "A guessed risk is not informed consent."},
+          {"id": "family", "text": "have a relative sign while the client is still asking", "rationale": "A capacitated client's question is not solved by someone else's signature."}
+        ],
+        "reasons": [
+          {"id": "informed", "text": "the client asked a new question the nurse cannot answer", "rationale": "Signing waits until that question is answered by the provider."},
+          {"id": "clock", "text": "the operating room clock is more important than the question", "rationale": "The schedule does not outrank an unanswered consent question."},
+          {"id": "done", "text": "yesterday's talk covers every new question automatically", "rationale": "A new question is not automatically covered. It needs an answer."}
+        ]
+      }
+    ],
+    "correct": {"act": "call", "why": "informed"}
+  },
+  {
+    "id": "b7-moc-05",
+    "type": "bowtie",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 5,
+    "specialty": "med-surg",
+    "step": "take-action",
+    "tags": ["refusal"],
+    "stem": "The nurse is caring for a capacitated client whose migraine has resolved. The provider explained the risk of leaving before the observation period, and the client can restate that risk and still wants to leave. Which actions, condition, and parameters should the nurse choose?",
+    "rationale": "A capacitated client who understands the risk may refuse further observation. The nurse supports the informed refusal, has the form signed, notifies the provider, and documents what the client understood. The door is not locked and a sedative is not used to keep the client.",
+    "sources": [
+      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
+      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+    ],
+    "actions": [
+      {"id": "form", "text": "Accept the refusal and have the client sign the facility refusal form.", "rationale": "The client has capacity and can restate the risk. The form records the refusal."},
+      {"id": "tell", "text": "Notify the provider and document what the client said they understood.", "rationale": "The provider is told, and the record shows the understanding."},
+      {"id": "lock", "text": "Lock the door until the observation period ends.", "rationale": "Locking a capacitated client in is not informed care."},
+      {"id": "sedate", "text": "Give a sedative so the client sleeps through the observation period.", "rationale": "A sedative to override a refusal is not consent."},
+      {"id": "arrest", "text": "Tell the client they will be arrested if they leave.", "rationale": "A threat of arrest is not the process for an informed refusal."}
+    ],
+    "conditions": [
+      {"id": "informed", "text": "Informed refusal by a capacitated client", "rationale": "Capacity plus a restatement of the risk is the condition."},
+      {"id": "incapable", "text": "Lack of decision-making capacity", "rationale": "The client is capacitated and can restate the risk."},
+      {"id": "restraint", "text": "A need for restraints", "rationale": "Leaving after an explanation is not an indication for restraints."}
+    ],
+    "parameters": [
+      {"id": "restate", "text": "The client can restate the risk of leaving", "rationale": "Understanding is checked by what the client can say back."},
+      {"id": "signed", "text": "The refusal form is signed and the provider is notified", "rationale": "Those two steps show the refusal was completed."},
+      {"id": "shoes", "text": "The client's shoe size", "rationale": "Shoe size does not show that the refusal was informed."},
+      {"id": "meter", "text": "Whether the parking meter is paid", "rationale": "The parking meter is unrelated to the refusal."}
+    ],
+    "correct": {"actions": ["form", "tell"], "condition": "informed", "parameters": ["restate", "signed"]}
+  },
+  {
+    "id": "b7-moc-06",
+    "type": "matrix-mr",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 4,
+    "specialty": "med-surg",
+    "tags": ["delegation"],
+    "stem": "The nurse is assigning work on a medical unit. The LPN may give oral medicine to stable clients and may reinforce teaching already done. The assistive person may record intake. For each task, select every role that may do it.",
+    "rationale": "The first look at a client just back from surgery stays with the RN. Recording a cup of water is assistive work, and an oral dose for a stable client may be given by the LPN, so that combined row has two roles. The first insulin teaching stays with the RN.",
+    "sources": [
+      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
+      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+    ],
+    "columns": [
+      {"id": "rn", "text": "RN"},
+      {"id": "lpn", "text": "LPN"},
+      {"id": "uap", "text": "Assistive person"}
+    ],
+    "rows": [
+      {"id": "post", "text": "The first assessment of a client who just returned from surgery", "rationale": "An initial postoperative assessment is RN work. It is not assigned to the LPN or the assistive person."},
+      {"id": "both", "text": "Give the scheduled oral acetaminophen to a stable client, and record the cup of water the client drank", "rationale": "The LPN may give the oral dose. The assistive person may record the intake. Those are two different parts of the row."},
+      {"id": "insulin", "text": "Teach a client for the first time how to draw up insulin", "rationale": "New teaching stays with the RN."}
+    ],
+    "correct": {"post": ["rn"], "both": ["lpn", "uap"], "insulin": ["rn"]}
+  },
+  {
+    "id": "b7-moc-07",
+    "type": "multiple-choice",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 3,
+    "specialty": "med-surg",
+    "tags": ["advocacy"],
+    "stem": "The nurse is caring for a capacitated client who says, 'I want comfort care only.' Two adult children at the desk demand that every treatment continue. Which action should the nurse take?",
+    "rationale": "The client has capacity and has stated the wish. The children's demand does not override it. The nurse documents the client's words and notifies the provider. The nurse does not follow the louder relative.",
+    "sources": [
+      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
+      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+    ],
+    "correct": "client",
+    "options": [
+      {"id": "client", "text": "Document the client's words and notify the provider. The children's demand does not replace the client's decision.", "rationale": "Capacity means the client decides. The provider needs the current wish in the plan."},
+      {"id": "children", "text": "Follow the children because two people outvote one.", "rationale": "Family votes do not override a capacitated client."},
+      {"id": "secret", "text": "Keep the client's wish unspoken so the family stays calm.", "rationale": "Hiding the wish is not advocacy."},
+      {"id": "all", "text": "Start every treatment the children name and tell the client later.", "rationale": "Starting unwanted treatment against a capacitated refusal is not the plan."}
+    ]
+  },
+  {
+    "id": "b7-moc-08",
+    "type": "multiple-choice",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 4,
+    "specialty": "med-surg",
+    "tags": ["referral", "ostomy"],
+    "stem": "The nurse is caring for a client who is going home tomorrow with a new colostomy and says, 'I cannot look at it or empty it.' Which action should the nurse take?",
+    "rationale": "A client who cannot manage a new ostomy needs the ostomy nurse or the equivalent referral before discharge, plus teaching the client can take in. A pamphlet alone does not close that gap.",
+    "sources": [
+      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
+      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+    ],
+    "correct": "refer",
+    "options": [
+      {"id": "refer", "text": "Arrange ostomy-nurse teaching before discharge and practice emptying the pouch with the client.", "rationale": "The skill and the referral are both part of a safe discharge."},
+      {"id": "pamphlet", "text": "Hand over a pamphlet and discharge the client this afternoon.", "rationale": "A pamphlet does not replace hands-on teaching the client says they cannot do."},
+      {"id": "family", "text": "Tell a relative to figure it out after they get home.", "rationale": "Sending an unprepared family home without a plan is not the referral."},
+      {"id": "hide", "text": "Avoid mentioning the ostomy so the client does not feel sad.", "rationale": "Silence does not teach the skill or start the referral."}
+    ]
+  },
+  {
+    "id": "b7-moc-09",
+    "type": "multiple-choice",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 3,
+    "specialty": "med-surg",
+    "tags": ["consent", "interpreter"],
+    "stem": "The nurse is caring for a client who reads Spanish and does not read English. The consent form is only in English. An 8-year-old offers to explain it. Which action should the nurse take?",
+    "rationale": "Consent needs a qualified interpreter and a form or explanation the client can understand. A child does not interpret the consent. Pointing at a signature line in an unread language is not informed consent.",
+    "sources": [
+      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
+      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+    ],
+    "correct": "interpreter",
+    "options": [
+      {"id": "interpreter", "text": "Delay the signature and obtain a qualified interpreter and an explanation the client can understand.", "rationale": "Understanding comes before the signature. A child is not the interpreter."},
+      {"id": "child", "text": "Let the child interpret so the schedule stays on time.", "rationale": "Speed does not make a child an appropriate interpreter for consent."},
+      {"id": "point", "text": "Point to the signature line and ask the client to sign.", "rationale": "A signature without understanding is not informed consent."},
+      {"id": "skip", "text": "Skip consent because the procedure was already scheduled.", "rationale": "A scheduled time does not remove the need for understanding."}
+    ]
+  },
+  {
+    "id": "b7-moc-10",
+    "type": "sata",
+    "selectCount": 3,
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 3,
+    "specialty": "med-surg",
+    "tags": ["discharge"],
+    "stem": "The nurse is deciding whether a client is ready for discharge teaching about a new oral medicine. Which three findings support starting that teaching now?",
+    "rationale": "Teaching waits until the client can take it in. Pain at 2 out of 10, the ability to say the medicine's name and time, and a planned ride home support teaching. Vomiting and drowsiness after a sedative do not.",
+    "sources": [
+      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
+      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+    ],
+    "correct": ["pain", "name", "ride"],
+    "options": [
+      {"id": "pain", "text": "Pain is 2 out of 10 and the client is comfortable enough to talk.", "rationale": "Comfort enough to converse is a sign teaching can start."},
+      {"id": "name", "text": "The client can say the medicine's name and when to take it.", "rationale": "Being able to say the plan back shows readiness to learn the rest."},
+      {"id": "ride", "text": "A ride home is arranged.", "rationale": "A ride is part of a realistic discharge, and the client is not distracted by having no way home."},
+      {"id": "vomit", "text": "The client is vomiting and cannot keep water down.", "rationale": "Active vomiting is a poor time to start new teaching."},
+      {"id": "drowsy", "text": "The client received a sedative 20 minutes ago and is hard to keep awake.", "rationale": "A drowsy client cannot take in new teaching."}
+    ]
+  },
+  {
+    "id": "b7-moc-11",
+    "type": "multiple-choice",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 4,
+    "specialty": "med-surg",
+    "tags": ["assignment", "float"],
+    "stem": "The charge nurse is assigning a nurse who usually works in the newborn nursery and has been floated to the medical unit. Which client is the best assignment?",
+    "rationale": "The float nurse receives a stable client and a named medical nurse as a resource. A new chest tube and a titrated drip the float has never used stay with an experienced medical nurse.",
+    "sources": [
+      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
+      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+    ],
+    "correct": "stable",
+    "options": [
+      {"id": "stable", "text": "A stable client whose care is familiar to any RN, with a medical nurse named as a resource.", "rationale": "Stability plus a resource matches a float from another specialty."},
+      {"id": "chest", "text": "A client with a chest tube placed two hours ago, because the float nurse wants a challenge.", "rationale": "A fresh chest tube is not the float assignment."},
+      {"id": "drip", "text": "A client on a titrated vasoactive drip the float nurse has never used.", "rationale": "An unfamiliar high-risk drip is not assigned for exposure."},
+      {"id": "all", "text": "Every unstable admission, so the regular staff can rest.", "rationale": "The float is not given the whole unstable group."}
+    ]
+  },
+  {
+    "id": "b7-moc-12",
+    "type": "multiple-choice",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 2,
+    "specialty": "med-surg",
+    "tags": ["advance-directive"],
+    "stem": "The nurse finds a blank advance-directive form in the chart of a client who is asleep. No one has discussed it with the client. Which action should the nurse take?",
+    "rationale": "A blank form is not filled in by the nurse and is not signed by a relative while the client sleeps. The nurse waits until the client is awake and can discuss it, then notifies the provider if the client wants to complete one.",
+    "sources": [
+      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
+      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+    ],
+    "correct": "wait",
+    "options": [
+      {"id": "wait", "text": "Leave the form blank and discuss it when the client is awake.", "rationale": "An advance directive is the client's document. It is not completed while the client is asleep."},
+      {"id": "fill", "text": "Fill in comfort-care choices so the chart looks complete.", "rationale": "The nurse does not invent the client's wishes."},
+      {"id": "family", "text": "Ask a relative to sign the blank form now.", "rationale": "A relative does not sign a blank directive for a client who has not been asked."},
+      {"id": "shred", "text": "Throw the form away so the topic never comes up.", "rationale": "Discarding the form hides a conversation the client may want when awake."}
+    ]
+  }
+]
