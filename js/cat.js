@@ -130,6 +130,51 @@
     return choices[Math.floor(rng() * choices.length)];
   }
 
+  function selectBalanced(opts) {
+    const rng = opts.rng || Math.random;
+    const used = new Set(opts.usedIds || []);
+    const available = (opts.questions || []).filter(function (item) { return !used.has(item.id); });
+    if (!available.length) return null;
+    const remaining = {};
+    available.forEach(function (item) {
+      remaining[item.subcategory] = (remaining[item.subcategory] || 0) + 1;
+    });
+    const subs = Object.keys(WEIGHTS).filter(function (id) { return remaining[id]; });
+    if (!subs.length) return available[0];
+    const answered = opts.answered || 0;
+    let bestSub = subs[0];
+    let bestDeficit = -Infinity;
+    subs.forEach(function (id) {
+      const expected = (WEIGHTS[id] / 100) * (answered + 1);
+      const deficit = expected - ((opts.counts && opts.counts[id]) || 0);
+      if (deficit > bestDeficit) {
+        bestDeficit = deficit;
+        bestSub = id;
+      }
+    });
+    const pool = available.filter(function (item) { return item.subcategory === bestSub; });
+    const diffCounts = opts.diffCounts || {};
+    let bestDiff = pool[0].difficulty;
+    let bestN = Infinity;
+    pool.forEach(function (item) {
+      const n = diffCounts[item.difficulty] || 0;
+      if (n < bestN) {
+        bestN = n;
+        bestDiff = item.difficulty;
+      }
+    });
+    const band = pool.filter(function (item) { return item.difficulty === bestDiff; });
+    const seen = new Set(opts.seenIds || []);
+    const unseen = band.filter(function (item) { return !seen.has(item.id); });
+    let choices = unseen;
+    if (!choices.length) {
+      const missed = new Set(opts.missedIds || []);
+      const missedFirst = band.filter(function (item) { return missed.has(item.id); });
+      choices = missedFirst.length ? missedFirst : band;
+    }
+    return choices[Math.floor(rng() * choices.length)];
+  }
+
   Harbor.WEIGHTS = WEIGHTS;
   Harbor.expectedP = expectedP;
   Harbor.targetDifficulty = targetDifficulty;
@@ -137,6 +182,7 @@
   Harbor.stoppingRule = stoppingRule;
   Harbor.outcomeFrom = outcomeFrom;
   Harbor.selectStandalone = selectStandalone;
+  Harbor.selectBalanced = selectBalanced;
 
   const api = {
     WEIGHTS: WEIGHTS,
@@ -145,7 +191,8 @@
     applyResponse: applyResponse,
     stoppingRule: stoppingRule,
     outcomeFrom: outcomeFrom,
-    selectStandalone: selectStandalone
+    selectStandalone: selectStandalone,
+    selectBalanced: selectBalanced
   };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
 })(typeof window !== "undefined" ? window : globalThis);

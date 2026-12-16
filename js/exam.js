@@ -8,6 +8,7 @@
   let leaving = false;
 
   function slotsFor(mode) {
+    if (mode === "exit150") return [20, 70, 120];
     if (mode === "full") return [4, 22, 42];
     if (mode === "75") return [4, 28];
     if (mode === "50") return [6];
@@ -15,11 +16,12 @@
   }
 
   function limitFor(mode) {
-    return mode === "full" ? 150 : Number(mode);
+    if (mode === "full" || mode === "exit150") return 150;
+    return Number(mode);
   }
 
   function durationFor(mode) {
-    if (mode === "full") return 5 * 60 * 60 * 1000;
+    if (mode === "full" || mode === "exit150") return 5 * 60 * 60 * 1000;
     return limitFor(mode) * 2 * 60 * 1000;
   }
 
@@ -40,13 +42,15 @@
     return "The exam ended.";
   }
 
-  function newExam(mode) {
+  function newExam(mode, blend) {
     const now = Date.now();
     return {
       id: "exam-" + now,
       mode: mode,
       limit: limitFor(mode),
       allowEarly: mode === "full",
+      adaptive: mode !== "exit150" || !!blend,
+      diffCounts: {},
       minItems: 85,
       durationMs: durationFor(mode),
       startedAt: now,
@@ -118,14 +122,16 @@
       state.casesUsed.push("skipped-" + started);
       state.bankShort = true;
     }
-    const question = Harbor.selectStandalone({
+    const pick = state.mode === "exit150" && !state.adaptive ? Harbor.selectBalanced : Harbor.selectStandalone;
+    const question = pick({
       ability: state.ability,
       counts: state.counts,
       answered: state.answers.length,
       usedIds: state.usedIds,
       questions: bank.questions,
       seenIds: Harbor.loadSeen(),
-      missedIds: Harbor.missedItems(Harbor.loadAttempts()).map(function (item) { return item.itemId; })
+      missedIds: Harbor.missedItems(Harbor.loadAttempts()).map(function (item) { return item.itemId; }),
+      diffCounts: state.diffCounts || {}
     });
     if (!question) return finish(state, bank, "bank");
     state.current = { itemId: question.id, caseId: null, caseIndex: null, draft: null };
@@ -217,8 +223,11 @@
         category: found.item.category,
         type: found.item.type,
         difficulty: found.item.difficulty,
+        step: found.item.step || null,
         ts: Date.now()
       });
+      state.diffCounts = state.diffCounts || {};
+      state.diffCounts[found.item.difficulty] = (state.diffCounts[found.item.difficulty] || 0) + 1;
       state.usedIds.push(found.item.id);
       state.counts[found.item.subcategory] = (state.counts[found.item.subcategory] || 0) + 1;
       Harbor.addAttempt({
@@ -270,7 +279,87 @@
       resultsEl.appendChild(h("p", { text: "The bank did not have enough new case studies or category items to hold the usual mix, so the set adapted to what was left." }));
     }
     resultsEl.appendChild(h("p", { class: "scoreline", text: "Score: " + earned + " of " + possible + " points" }));
-    resultsEl.appendChild(h("p", { text: state.answers.length + " items answered · time used " + formatClock((state.finishedAt || Date.now()) - state.startedAt) + "." }));
+    const elapsed = (state.finishedAt || Date.now()) - state.startedAt;
+    resultsEl.appendChild(h("p", { text: state.answers.length + " items answered · time used " + formatClock(elapsed) + "." }));
+    if (state.mode === "exit150") {
+      const pct = possible ? Math.round((earned / possible) * 100) : 0;
+      const band = pct < 60 ? "Below" : pct < 75 ? "Near" : "Above";
+      const perItem = state.answers.length ? Math.round(elapsed / state.answers.length / 1000) : 0;
+      resultsEl.appendChild(h("p", { class: "badge", text: band + " a practice line · " + pct + "%" }));
+      resultsEl.appendChild(h("p", { text: "Practice estimate only. Not real NCLEX scoring and not a prediction of passing. This exit exam does not stop early." }));
+      resultsEl.appendChild(h("p", { text: "About " + perItem + " seconds per answered item." + (state.adaptive ? " Blended mode changed difficulty as you went." : " The mix followed the practice category weights and was not adaptive.") }));
+      resultsEl.appendChild(h("h2", { text: "By client-needs category" }));
+      const catTable = h("table", { class: "matrix" });
+      catTable.appendChild(h("thead", {}, [h("tr", {}, ["Category", "Items", "Points", "Percent"].map(function (label) { return h("th", { text: label }); }))]));
+      const catBody = h("tbody");
+      const cats = {};
+      Harbor.SUBCATEGORIES.forEach(function (sub) {
+        if (!cats[sub.category]) cats[sub.category] = { name: sub.categoryName, earned: 0, possible: 0, count: 0 };
+      });
+      state.answers.forEach(function (answer) {
+        const sub = Harbor.subcategory(answer.subcategory);
+        const key = sub ? sub.category : "other";
+        if (!cats[key]) cats[key] = { name: key, earned: 0, possible: 0, count: 0 };
+        cats[key].earned += answer.earned;
+        cats[key].possible += answer.possible;
+        cats[key].count += 1;
+      });
+      Object.keys(cats).forEach(function (key) {
+        const row = cats[key];
+        const rowPct = row.possible ? Math.round((row.earned / row.possible) * 100) + "%" : "—";
+        catBody.appendChild(h("tr", {}, [
+          h("td", { text: row.name }),
+          h("td", { text: String(row.count) }),
+          h("td", { text: row.earned + " of " + row.possible }),
+          h("td", { text: rowPct })
+        ]));
+      });
+      catTable.appendChild(catBody);
+      resultsEl.appendChild(catTable);
+      resultsEl.appendChild(h("h2", { text: "By item type" }));
+      const typeTable = h("table", { class: "matrix" });
+      typeTable.appendChild(h("tbody"));
+      const typeBody = typeTable.querySelector("tbody");
+      const types = {};
+      state.answers.forEach(function (answer) {
+        if (!types[answer.type]) types[answer.type] = { earned: 0, possible: 0, count: 0 };
+        types[answer.type].earned += answer.earned;
+        types[answer.type].possible += answer.possible;
+        types[answer.type].count += 1;
+      });
+      Object.keys(types).forEach(function (key) {
+        const info = Harbor.typeInfo(key);
+        const row = types[key];
+        typeBody.appendChild(h("tr", {}, [
+          h("td", { text: info ? info.name : key }),
+          h("td", { text: row.count + " items · " + row.earned + " of " + row.possible })
+        ]));
+      });
+      resultsEl.appendChild(typeTable);
+      const steps = state.answers.filter(function (answer) { return answer.step; });
+      if (steps.length) {
+        resultsEl.appendChild(h("h2", { text: "By clinical judgment step" }));
+        const stepTable = h("table", { class: "matrix" });
+        const stepBody = h("tbody");
+        const stepMap = {};
+        steps.forEach(function (answer) {
+          if (!stepMap[answer.step]) stepMap[answer.step] = { earned: 0, possible: 0, count: 0 };
+          stepMap[answer.step].earned += answer.earned;
+          stepMap[answer.step].possible += answer.possible;
+          stepMap[answer.step].count += 1;
+        });
+        Object.keys(stepMap).forEach(function (key) {
+          const info = Harbor.stepInfo(key);
+          const row = stepMap[key];
+          stepBody.appendChild(h("tr", {}, [
+            h("td", { text: info ? info.name : key }),
+            h("td", { text: row.count + " items · " + row.earned + " of " + row.possible })
+          ]));
+        });
+        stepTable.appendChild(stepBody);
+        resultsEl.appendChild(stepTable);
+      }
+    }
     if (state.mode !== "full") {
       resultsEl.appendChild(h("p", { class: "hint", text: "Shorter sets do not stop early. Treat the indicator as a rough read, not a stable estimate." }));
     }
@@ -332,7 +421,8 @@
     const resumeBox = document.getElementById("resume-box");
     if (active && active.status === "active") {
       resumeBox.hidden = false;
-      document.getElementById("resume-copy").textContent = "You have an unfinished " + (active.mode === "full" ? "full-length" : active.mode + "-item") + " exam with " + active.answers.length + " items submitted. It is saved in this browser.";
+      const modeName = active.mode === "exit150" ? "150-item exit" : (active.mode === "full" ? "full-length" : active.mode + "-item");
+      document.getElementById("resume-copy").textContent = "You have an unfinished " + modeName + " exam with " + active.answers.length + " items submitted. It is saved in this browser.";
       document.getElementById("resume-exam").onclick = function () {
         if (Date.now() >= active.deadline) finish(active, bank, "time");
         else {
@@ -361,11 +451,19 @@
     }
     const active = Harbor.loadActiveExam();
     showSetup(bank, active);
+    document.querySelectorAll('input[name="length"]').forEach(function (input) {
+      input.addEventListener("change", function () {
+        const exit = input.value === "exit150" && input.checked;
+        document.getElementById("exit-note").hidden = !exit;
+        document.getElementById("exit-blend-label").hidden = !exit;
+      });
+    });
     document.getElementById("exam-form").addEventListener("submit", function (event) {
       event.preventDefault();
       const mode = new FormData(event.target).get("length");
+      const blend = document.getElementById("exit-blend").checked;
       function begin() {
-        const exam = newExam(mode);
+        const exam = newExam(mode, blend);
         exam.caseOrder = Harbor.shuffle(bank.cases.map(function (item) { return item.id; }));
         Harbor.saveActiveExam(exam);
         serveNext(exam, bank);
