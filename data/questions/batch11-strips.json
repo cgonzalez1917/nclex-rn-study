@@ -7,7 +7,7 @@
     "difficulty": 2,
     "specialty": "med-surg",
     "tags": ["ecg", "sinus"],
-    "stem": "The nurse is caring for a client who is eating breakfast and chatting. The monitor drawing is attached. Complete the note about what the drawing shows and what the nurse should do next.",
+    "stem": "The nurse is caring for a client who is eating breakfast and chatting. Blood pressure is 124/76. The monitor drawing is attached. Complete the note about the drawing and what the nurse should do next.",
     "exhibit": {
       "title": "Cardiac monitor",
       "body": "Paper speed is 25 mm/s. One small square is 0.04 seconds. The block at the left is a size marker.",
@@ -20,9 +20,10 @@
         "id": "b1",
         "aria": "what the drawing shows",
         "options": [
-          { "id": "regular", "text": "a regular rhythm with one P wave before each narrow QRS and a rate in the usual adult range", "rationale": "That is the picture on the drawing, and the client is eating and talking." },
-          { "id": "saw", "text": "a sawtooth baseline with a fast regular ventricular rhythm", "rationale": "A sawtooth baseline is a different pattern. This drawing has one P wave before each QRS." },
-          { "id": "flat", "text": "a flat line with no QRS after the size marker", "rationale": "The line after the size marker has repeating beats. It is not flat." }
+          { "id": "regular", "text": "a regular rhythm, a P wave before each narrow QRS, usual adult rate", "rationale": "The beats are regular, each QRS is narrow and preceded by one P wave, and the rate sits in the usual adult range." },
+          { "id": "saw", "text": "a sawtooth baseline, regular QRS spacing, rate above the usual range", "rationale": "A sawtooth baseline is a different atrial pattern. This drawing has one P wave before each QRS." },
+          { "id": "irreg", "text": "an irregular rhythm, no clear P wave, rate at or above the usual range", "rationale": "The rhythm is regular, and a P wave is present before every QRS." },
+          { "id": "wide", "text": "a wide regular rhythm, no P wave before the QRS, rate above usual", "rationale": "The QRS is narrow, and a P wave comes before each one." }
         ]
       },
       { "kind": "text", "text": ", so the nurse should " },
@@ -31,15 +32,16 @@
         "id": "b2",
         "aria": "next action",
         "options": [
-          { "id": "keep", "text": "leave the ordered monitor on and let the client finish breakfast", "rationale": "A comfortable client with this pattern keeps the ordered monitoring and finishes the meal." },
-          { "id": "stairs", "text": "send the client to run the stairs to prove the rhythm is safe", "rationale": "Stair running is not a test of this rhythm, and it is not needed while the client is already comfortable." },
-          { "id": "hold", "text": "hold the breakfast until a cardiologist comes to the bedside", "rationale": "Holding a meal for a bedside cardiologist over-reads a comfortable client with this pattern." }
+          { "id": "keep", "text": "keep the ordered monitor on while breakfast continues", "rationale": "The client is comfortable and the pattern is a usual conducted rhythm, so ordered monitoring continues during the meal." },
+          { "id": "blocker", "text": "ask the provider for a beta blocker to slow this rate", "rationale": "A beta blocker is sometimes used for a fast rate. This rate is already in the usual adult range." },
+          { "id": "shock", "text": "prepare synchronized cardioversion for this monitor pattern", "rationale": "Cardioversion is for an unstable tachyarrhythmia. This client is eating, with a usual rate." },
+          { "id": "magazine", "text": "offer a magazine from the day room during the meal", "rationale": "A magazine does not answer the monitor question. The strip is still read, and the monitor stays on." }
         ]
       },
       { "kind": "text", "text": "." }
     ],
     "correct": { "b1": "regular", "b2": "keep" },
-    "rationale": "The drawing is a regular rhythm with one P wave before each narrow QRS and a rate in the usual adult range. The client is eating and chatting, so the nurse leaves the ordered monitor on and lets breakfast finish. A sawtooth baseline and a flat line describe other drawings. Stair running and holding breakfast for a bedside cardiologist are not the next step. Takeaway: When the client is comfortable and the drawing is a regular P-before-QRS rhythm in the usual range, keep the ordered monitor on and continue the meal."
+    "rationale": "The drawing is a regular rhythm with one P wave before each narrow QRS and a rate in the usual adult range. The client is eating and chatting with a blood pressure of 124/76, so the nurse leaves the ordered monitor on during breakfast. A sawtooth baseline, an irregular rhythm with no P wave, and a wide rhythm with no P wave are different patterns. A beta blocker, synchronized cardioversion, and a magazine from the day room are not the next step. Takeaway: A comfortable client with a regular P-before-QRS rhythm in the usual rate range keeps the ordered monitor on and finishes the meal."
   },
   {
     "id": "b11-ecg-02",
@@ -49,7 +51,7 @@
     "difficulty": 4,
     "specialty": "critical-care",
     "tags": ["ecg", "bradycardia"],
-    "stem": "The nurse finds the client dizzy, cool, and pale, with a blood pressure of 82/48. The monitor drawing is attached. Complete the note about the drawing and the nurse's first action.",
+    "stem": "The nurse is caring for a dizzy, cool, pale client who takes digoxin each morning. Blood pressure is 82/48. The monitor drawing is attached. Complete the note about the drawing and the nurse's first action.",
     "exhibit": {
       "title": "Cardiac monitor",
       "body": "Paper speed is 25 mm/s. One small square is 0.04 seconds.",
@@ -62,9 +64,10 @@
         "id": "b1",
         "aria": "what the drawing shows",
         "options": [
-          { "id": "slow", "text": "a slow regular rhythm with a P wave before each QRS", "rationale": "The beats are slow, regular, and each has a P wave." },
+          { "id": "slow", "text": "a slow regular rhythm with a P wave before each QRS", "rationale": "The beats are slow and regular, and each QRS is preceded by a P wave." },
           { "id": "fastirreg", "text": "a fast irregular rhythm with no P wave before the QRS", "rationale": "The drawing is slow and regular, and a P wave is present." },
-          { "id": "widefast", "text": "a wide fast regular rhythm with no P wave", "rationale": "The complexes are not wide and the rate is slow." }
+          { "id": "widefast", "text": "a wide fast regular rhythm with no P wave before the QRS", "rationale": "The complexes are narrow and the rate is slow." },
+          { "id": "saw", "text": "a sawtooth baseline with a fast regular ventricular rhythm", "rationale": "There is no sawtooth. One P wave comes before each QRS, and the rate is slow." }
         ]
       },
       { "kind": "text", "text": ", so the nurse's first action is to " },
@@ -73,15 +76,16 @@
         "id": "b2",
         "aria": "first action",
         "options": [
-          { "id": "stay", "text": "stay with the client, call for help, and prepare the ordered treatment for this unstable slow rhythm", "rationale": "Dizziness, cool skin, and a pressure of 82/48 make the slow rhythm unstable. The nurse stays and calls." },
-          { "id": "walk", "text": "have the client walk the hall to raise the rate", "rationale": "Walking a dizzy client with a pressure of 82/48 can drop the pressure further." },
-          { "id": "teach", "text": "start discharge teaching and recheck the pressure at the next shift", "rationale": "Teaching can wait. This pressure and these symptoms need a nurse at the bedside now." }
+          { "id": "atropine", "text": "prepare atropine and stay at the bedside", "rationale": "Sinus bradycardia with dizziness and a pressure of 82/48 is treated with atropine while the nurse stays. The dose is whatever the protocol orders." },
+          { "id": "twelve", "text": "obtain a 12-lead before treatment is started", "rationale": "A 12-lead is useful, and it waits behind treatment of dizziness and a pressure of 82/48." },
+          { "id": "dig", "text": "check the last digoxin dose before treatment", "rationale": "Digoxin can slow the rate, and the time of the last dose matters. It is looked up while treatment of the low pressure is started, not before any treatment." },
+          { "id": "pads", "text": "apply pacing pads and hold the drug for capture", "rationale": "Pacing is ready if atropine does not raise the rate. For sinus bradycardia the drug comes first, not a plan that withholds it until capture." }
         ]
       },
       { "kind": "text", "text": "." }
     ],
-    "correct": { "b1": "slow", "b2": "stay" },
-    "rationale": "The drawing is a slow regular rhythm with a P wave before each QRS. The client is dizzy, cool, and hypotensive, so the nurse stays, calls for help, and prepares the ordered treatment for an unstable slow rhythm. A fast irregular rhythm and a wide fast rhythm are different drawings. Walking the hall and discharge teaching leave an unstable client. Takeaway: A slow P-before-QRS rhythm with dizziness and a pressure of 82/48 is managed at the bedside, with help called."
+    "correct": { "b1": "slow", "b2": "atropine" },
+    "rationale": "The drawing is a slow regular rhythm with a P wave before each QRS. The client is dizzy with a blood pressure of 82/48, so the nurse prepares atropine and stays. A 12-lead, the time of the last digoxin dose, and pacing pads are all real next thoughts. The 12-lead and the dose check do not come before treatment of this pressure, and pads are for when atropine does not work, not a reason to withhold the drug until capture. A fast irregular rhythm, a wide fast rhythm, and a sawtooth baseline are different drawings. Takeaway: Unstable sinus bradycardia is atropine first, with the nurse at the bedside. The 12-lead, the digoxin time, and pacing come with that treatment, not instead of it."
   },
   {
     "id": "b11-ecg-03",
@@ -97,13 +101,13 @@
       "strip": { "kind": "ecg", "pattern": "sinus-tachycardia" }
     },
     "options": [
-      { "id": "a", "text": "Assess the fever and the pain, and tell the provider about the fast rate.", "rationale": "The drawing is a fast regular rhythm with a P wave before each QRS. Fever and pain are causes to assess and report." },
-      { "id": "b", "text": "Have the client walk the length of the hall to slow the heart.", "rationale": "Walking is not the way to treat a fast rate driven by fever and pain." },
-      { "id": "c", "text": "Record the rate as the client's usual resting rate and skip the pain assessment.", "rationale": "A rate this fast in a client with fever and pain is not filed as a usual resting rate." },
-      { "id": "d", "text": "Hold all oral fluids because a fast rate always means fluid overload.", "rationale": "A fast regular rhythm with fever and pain is not, by itself, fluid overload. Holding fluids misses the cause." }
+      { "id": "a", "text": "Request adenosine now, and plan cardioversion if the rate stays high.", "rationale": "Adenosine and cardioversion are used for re-entrant supraventricular tachycardia. This is a fast sinus rhythm with fever and pain." },
+      { "id": "b", "text": "Prepare synchronized cardioversion and have the client bear down.", "rationale": "Cardioversion and a vagal maneuver treat a re-entrant fast rhythm. This client is stable, and the rate has a sinus cause." },
+      { "id": "c", "text": "Treat the fever and the pain, and tell the provider the rate.", "rationale": "Fever and pain drive a fast sinus rate. Those causes are treated, and the provider hears the rate." },
+      { "id": "d", "text": "Hold the antipyretic and ask for a beta blocker instead.", "rationale": "A beta blocker is sometimes used for a fast sinus rate. Holding the antipyretic leaves the fever that is pushing the rate." }
     ],
-    "correct": "a",
-    "rationale": "The nurse first assesses the fever and the pain and tells the provider about the fast rate. The drawing is regular, with a P wave before each QRS, and the client is awake with a stable pressure. Walking the hall, filing the rate as usual, and holding fluids for assumed overload do not address the fever and the pain. Takeaway: Look for the cause of a fast regular P-before-QRS rhythm, including fever and pain, and tell the provider."
+    "correct": "c",
+    "rationale": "The nurse treats the fever and the pain and tells the provider the rate. The drawing is a fast regular rhythm with a P wave before each QRS, and the blood pressure is 128/76. Adenosine with a cardioversion plan, synchronized cardioversion with a vagal maneuver, and swapping the antipyretic for a beta blocker treat a rhythm problem this client does not have. Takeaway: A fast sinus rhythm with fever and pain is managed by treating those causes and reporting the rate."
   },
   {
     "id": "b11-ecg-04",
@@ -113,7 +117,7 @@
     "difficulty": 4,
     "specialty": "med-surg",
     "tags": ["ecg", "atrial-fibrillation"],
-    "stem": "The nurse is caring for a client who is awake, comfortable, and free of chest pain. Blood pressure is 118/70. The monitor drawing is attached. Complete the note.",
+    "stem": "The nurse is caring for a client who is awake, comfortable, and free of chest pain. Blood pressure is 118/70. The monitor drawing is attached. Complete the note about what the nurse should do next.",
     "exhibit": {
       "title": "Cardiac monitor",
       "strip": { "kind": "ecg", "pattern": "atrial-fibrillation" }
@@ -125,9 +129,10 @@
         "id": "b1",
         "aria": "what the drawing shows",
         "options": [
-          { "id": "irreg", "text": "an irregular rhythm with no clear P wave before each QRS", "rationale": "The QRS timing changes from beat to beat, and there is no clear P wave." },
-          { "id": "longpr", "text": "a regular rhythm with a long flat gap from each P wave to the QRS", "rationale": "A long regular PR gap is a different pattern. This drawing is irregular." },
-          { "id": "saw", "text": "a sawtooth baseline with a regular ventricular rhythm", "rationale": "A sawtooth baseline is regular and organized. This baseline is irregular and has no clear P wave." }
+          { "id": "irreg", "text": "an irregular rhythm with no clear P wave before each QRS", "rationale": "QRS timing changes from beat to beat, and no clear P wave is present." },
+          { "id": "saw", "text": "a regular rhythm with a sawtooth baseline between QRS complexes", "rationale": "A sawtooth baseline is organized and the ventricular rhythm is regular. This drawing is irregular." },
+          { "id": "longpr", "text": "a regular rhythm with a PR interval longer than 0.20 seconds", "rationale": "A long PR interval needs a P wave and a regular rhythm. This drawing has neither a clear P wave nor regular spacing." },
+          { "id": "wide", "text": "a wide regular rhythm with no P wave before each QRS", "rationale": "The QRS is narrow, and the spacing is irregular." }
         ]
       },
       { "kind": "text", "text": ", so the nurse should " },
@@ -136,15 +141,16 @@
         "id": "b2",
         "aria": "next action",
         "options": [
-          { "id": "tell", "text": "assess the client and notify the provider of the new irregular rhythm", "rationale": "A new irregular rhythm is assessed and reported even when the client is comfortable." },
-          { "id": "leads", "text": "turn the monitor off because an irregular line always means loose leads", "rationale": "Loose leads are checked by looking at the client and the leads. An irregular rhythm is not ignored." },
-          { "id": "run", "text": "have the client run in place until the rhythm looks regular", "rationale": "Exercise is not the treatment that organizes this rhythm." }
+          { "id": "ask", "text": "ask about duration and anticoagulation, then notify the provider", "rationale": "A stable irregular rhythm is reported with the duration and the anticoagulation history, because those facts decide whether cardioversion is safe." },
+          { "id": "now", "text": "prepare synchronized cardioversion before asking about duration", "rationale": "Immediate cardioversion is for an unstable client. This client is comfortable, and the duration is still unknown." },
+          { "id": "adenosine", "text": "request adenosine to regularize the rate, then reassess the client", "rationale": "Adenosine is not the drug that organizes atrial fibrillation. The provider needs the duration and the anticoagulation history." },
+          { "id": "morning", "text": "schedule a 12-lead for tomorrow and report the rhythm at that time", "rationale": "A 12-lead is reasonable now. Waiting until the next morning leaves a new irregular rhythm unreported." }
         ]
       },
       { "kind": "text", "text": "." }
     ],
-    "correct": { "b1": "irreg", "b2": "tell" },
-    "rationale": "The drawing is an irregular rhythm with no clear P wave before each QRS. The client is comfortable with a pressure of 118/70, so the nurse assesses and notifies the provider. A long regular PR gap and a sawtooth baseline are different drawings. Turning the monitor off or having the client run in place does not evaluate the rhythm. Takeaway: A new irregular rhythm without clear P waves is assessed and reported, even when the client feels well."
+    "correct": { "b1": "irreg", "b2": "ask" },
+    "rationale": "The drawing is an irregular rhythm with no clear P wave before each QRS. The client is comfortable with a blood pressure of 118/70, so the nurse asks how long the rhythm may have lasted and whether an anticoagulant is in use, then notifies the provider. Immediate cardioversion skips that history. Adenosine does not organize this rhythm. A 12-lead tomorrow leaves the finding overnight. A sawtooth baseline, a long PR interval, and a wide regular rhythm are different drawings. Takeaway: Stable atrial fibrillation is reported with the duration and the anticoagulation history before anyone plans cardioversion."
   },
   {
     "id": "b11-ecg-05",
@@ -160,13 +166,13 @@
       "strip": { "kind": "ecg", "pattern": "atrial-flutter" }
     },
     "options": [
-      { "id": "a", "text": "Assess the client and notify the provider of the new fast regular rhythm.", "rationale": "The drawing has a sawtooth baseline and a fast regular ventricular rhythm. A comfortable client is still reported." },
-      { "id": "b", "text": "Teach that a sawtooth line is the same as a usual resting rate and remove the monitor.", "rationale": "The ventricular rate is fast, and a sawtooth baseline is not a usual resting rhythm. The monitor stays on." },
-      { "id": "c", "text": "Change the diet order and leave the rhythm for the next shift.", "rationale": "A diet change does not address a new fast rhythm. The provider is told on this shift." },
-      { "id": "d", "text": "Send the client for a shower and look at the monitor again at the end of the shift.", "rationale": "A shower and a delayed look leave a new fast rhythm unreported." }
+      { "id": "a", "text": "Request adenosine as the first treatment for this fast rate.", "rationale": "Adenosine is sometimes used to show flutter waves. It is not the nurse's first treatment for a stable client." },
+      { "id": "b", "text": "Keep the monitor on and notify the provider of this fast rate.", "rationale": "The client is stable. The new fast regular rhythm, with a sawtooth baseline, is reported while monitoring continues." },
+      { "id": "c", "text": "Prepare synchronized cardioversion before any other assessment.", "rationale": "Cardioversion is for instability. This client is talking, with a blood pressure of 130/78 and no chest pain." },
+      { "id": "d", "text": "Draw a digoxin level and wait to call until that result is back.", "rationale": "A digoxin level can matter later. Waiting on it delays the report of a new fast rhythm." }
     ],
-    "correct": "a",
-    "rationale": "The nurse assesses the comfortable client and notifies the provider of the new fast regular rhythm. The drawing shows an organized sawtooth baseline. Removing the monitor, changing the diet, and delaying the look until the end of the shift leave the rhythm unreported. Takeaway: A new fast regular rhythm with a sawtooth baseline is assessed and reported on this shift."
+    "correct": "b",
+    "rationale": "The nurse keeps the monitor on and notifies the provider. The drawing shows a sawtooth baseline and a fast regular ventricular rhythm, and the client is comfortable. Adenosine, immediate cardioversion, and holding the call for a digoxin level are real responses to a fast rhythm that do not come first for this stable client. Takeaway: Stable atrial flutter is monitored and reported. Cardioversion waits for instability, and adenosine is not the opening nursing action."
   },
   {
     "id": "b11-ecg-06",
@@ -176,22 +182,23 @@
     "difficulty": 3,
     "specialty": "med-surg",
     "tags": ["ecg", "av-block"],
-    "stem": "The nurse is caring for a client who feels well. Blood pressure is 122/74. Count small squares from the start of one P wave to the start of the next QRS. The monitor drawing is attached. Complete the note.",
+    "stem": "The nurse is caring for a client who feels well. Blood pressure is 122/74. Count small squares from the start of one P wave to the start of the QRS. The monitor drawing is attached. Complete the note.",
     "exhibit": {
       "title": "Cardiac monitor",
       "body": "One small square is 0.04 seconds. Measure from the start of the P wave to the start of the QRS.",
       "strip": { "kind": "ecg", "pattern": "first-degree-av-block" }
     },
     "parts": [
-      { "kind": "text", "text": "The drawing shows a regular rhythm with a P wave before every QRS and a PR interval " },
+      { "kind": "text", "text": "The drawing shows a regular rhythm, a P wave before every QRS, and a PR interval " },
       {
         "kind": "blank",
         "id": "b1",
         "aria": "PR interval",
         "options": [
-          { "id": "long", "text": "longer than 0.20 seconds", "rationale": "The gap from the start of the P wave to the start of the QRS is seven small squares, which is 0.28 seconds." },
-          { "id": "short", "text": "shorter than 0.12 seconds", "rationale": "A short PR is under three small squares. This gap is longer than five small squares." },
-          { "id": "none", "text": "that cannot be measured because the P wave is missing", "rationale": "A P wave is present before every QRS, so the interval can be counted." }
+          { "id": "long", "text": "longer than 0.20 seconds, with every P wave conducting", "rationale": "The gap is seven small squares, 0.28 seconds, and each P wave is followed by a QRS." },
+          { "id": "short", "text": "shorter than 0.12 seconds, with every P wave conducting", "rationale": "A short PR is under three small squares. This gap is longer than five." },
+          { "id": "changing", "text": "that grows longer from beat to beat until a QRS is dropped", "rationale": "The PR interval stays long and the same, and no QRS is dropped." },
+          { "id": "none", "text": "that cannot be measured because the P wave is absent", "rationale": "A P wave is present before every QRS, so the interval can be counted." }
         ]
       },
       { "kind": "text", "text": ", so the nurse should " },
@@ -200,15 +207,16 @@
         "id": "b2",
         "aria": "next action",
         "options": [
-          { "id": "watch", "text": "keep the monitor on and tell the provider about the long PR interval", "rationale": "A well client with a long PR stays monitored, and the provider is told." },
-          { "id": "pace", "text": "hold breakfast until a pacemaker is placed today", "rationale": "A long PR in a well client is not treated by cancelling breakfast for a same-day pacemaker." },
-          { "id": "off", "text": "turn the monitor off because a long gap always means a loose lead", "rationale": "The P wave and the QRS are both present. A long gap is a finding, not a reason to stop monitoring." }
+          { "id": "watch", "text": "keep monitoring and tell the provider the measured PR interval", "rationale": "A well client with a long PR stays on the monitor, and the provider is told the measurement." },
+          { "id": "atropine", "text": "prepare atropine for this conduction delay before calling", "rationale": "Atropine is for symptomatic bradycardia. This client feels well, and the rate is not the problem." },
+          { "id": "pads", "text": "apply pacing pads and arrange a pacemaker for today", "rationale": "Pacing is for a symptomatic higher-grade block. A conducted long PR in a well client is reported, not paced today." },
+          { "id": "hold", "text": "hold every cardiac medication until cardiology rounds tomorrow", "rationale": "A medication review belongs with the provider. Holding every cardiac drug until tomorrow is not the response to a stable long PR." }
         ]
       },
       { "kind": "text", "text": "." }
     ],
     "correct": { "b1": "long", "b2": "watch" },
-    "rationale": "The PR interval is longer than 0.20 seconds: the gap measures seven small squares, or 0.28 seconds, and a P wave still conducts to every QRS. The client feels well with a pressure of 122/74, so the nurse keeps the monitor on and tells the provider. A PR shorter than 0.12 seconds and a missing P wave do not match the drawing. Holding breakfast for a pacemaker and turning the monitor off are not the next step. Takeaway: A PR longer than 0.20 seconds with a P wave before every QRS is reported, and a comfortable client stays monitored."
+    "rationale": "The PR interval is longer than 0.20 seconds, seven small squares or 0.28 seconds, and every P wave still conducts. The client feels well with a blood pressure of 122/74, so the nurse keeps the monitor on and tells the provider the measurement. A PR shorter than 0.12 seconds, a lengthening PR with a dropped QRS, and an absent P wave do not match the drawing. Atropine, pacing pads for a pacemaker today, and holding every cardiac medication until tomorrow over-treat a stable conducted delay. Takeaway: A PR longer than 0.20 seconds with every P wave conducting is measured, monitored, and reported."
   },
   {
     "id": "b11-ecg-07",
@@ -218,19 +226,19 @@
     "difficulty": 4,
     "specialty": "med-surg",
     "tags": ["ecg", "av-block"],
-    "stem": "The nurse is caring for an awake client who denies dizziness. Blood pressure is 124/76. The monitor drawing shows groups of beats, and the gap from the P wave to the QRS grows longer until one P wave stands alone. What should the nurse do first?",
+    "stem": "The nurse is caring for an awake client who denies dizziness. Blood pressure is 124/76. The gap from each P wave to the QRS grows longer, and then one P wave has no QRS. What should the nurse do first?",
     "exhibit": {
       "title": "Cardiac monitor",
       "strip": { "kind": "ecg", "pattern": "second-degree-type-i" }
     },
     "options": [
-      { "id": "a", "text": "Assess the client, keep the monitor on, and notify the provider of the lengthening gap and the dropped beat.", "rationale": "The client is stable, and the pattern still needs a provider. Monitoring continues." },
-      { "id": "b", "text": "Have the client walk the hall without the monitor.", "rationale": "A dropped beat is watched. Taking the monitor off for a walk hides the next group." },
-      { "id": "c", "text": "Mark the client ready for discharge before the provider sees the drawing.", "rationale": "Discharge paperwork does not replace telling the provider about a dropped beat." },
-      { "id": "d", "text": "Give a large glass of water as the treatment for the dropped beat.", "rationale": "Water does not restore the dropped conduction. The provider is notified." }
+      { "id": "a", "text": "Prepare transcutaneous pacing as the first action for this client.", "rationale": "Pacing is for a symptomatic higher-grade block. This client denies dizziness and the pressure is 124/76." },
+      { "id": "b", "text": "Give atropine now and reassess the rhythm after the drug.", "rationale": "Atropine is for symptomatic bradycardia. This client has no dizziness and a stable pressure." },
+      { "id": "c", "text": "Send a troponin and report the strip when that result returns.", "rationale": "A troponin can be part of the workup. The grouped beats are reported while the lab is pending." },
+      { "id": "d", "text": "Obtain a 12-lead and notify the provider; keep the monitor on.", "rationale": "Stable lengthening of the PR interval with one dropped QRS is recorded on a 12-lead, reported, and watched." }
     ],
-    "correct": "a",
-    "rationale": "The nurse assesses the awake client, keeps the monitor on, and notifies the provider. The gap from the P wave to the QRS lengthens and then a P wave has no QRS. Walking without a monitor, discharge before the provider sees the drawing, and a glass of water do not address the pattern. Takeaway: Grouped beats with a lengthening PR and a dropped QRS are reported, and a stable client stays on the monitor."
+    "correct": "d",
+    "rationale": "The nurse obtains a 12-lead, notifies the provider, and keeps the monitor on. The PR interval lengthens and then one P wave has no QRS, and the client is awake with a blood pressure of 124/76. Pacing, atropine, and waiting for a troponin before the report treat this like an unstable block. Takeaway: Stable second-degree type I block is monitored and reported with a 12-lead. Pacing and atropine wait for symptoms."
   },
   {
     "id": "b11-ecg-08",
@@ -240,19 +248,19 @@
     "difficulty": 5,
     "specialty": "critical-care",
     "tags": ["ecg", "av-block"],
-    "stem": "The nurse is caring for a client who becomes dizzy. Blood pressure is 88/54. On the drawing, the PR interval stays the same and then a P wave has no QRS. What should the nurse do first?",
+    "stem": "The nurse is caring for a client who takes digoxin and is now dizzy. Blood pressure is 88/54. The PR interval stays the same, and then a P wave has no QRS. What should the nurse do first?",
     "exhibit": {
       "title": "Cardiac monitor",
       "strip": { "kind": "ecg", "pattern": "second-degree-type-ii" }
     },
     "options": [
-      { "id": "a", "text": "Stay with the client, call for help, and prepare for pacing per the team's protocol.", "rationale": "A constant PR with sudden dropped QRS complexes, plus dizziness and a pressure of 88/54, needs help and pacing readiness." },
-      { "id": "b", "text": "Have the client walk to raise the blood pressure.", "rationale": "Walking a dizzy client at 88/54 can worsen the pressure." },
-      { "id": "c", "text": "Finish the medication pass and reassess the rhythm in an hour.", "rationale": "An hour is too long for dizziness and a dropped QRS with hypotension." },
-      { "id": "d", "text": "Teach coughing and deep breathing as the only response.", "rationale": "Coughing and deep breathing do not treat this conduction pattern or the low pressure." }
+      { "id": "a", "text": "Give atropine and wait 15 minutes before any pacing is set up.", "rationale": "Atropine is a weak choice for this infranodal pattern, and a 15-minute wait is too long at a pressure of 88/54." },
+      { "id": "b", "text": "Check the last digoxin dose and a 12-lead before treating.", "rationale": "The dose time and a 12-lead matter. They are gathered while pacing is prepared, not before treatment of this pressure." },
+      { "id": "c", "text": "Call for help and set up pacing for the dropped QRS beats.", "rationale": "A constant PR interval with sudden dropped QRS complexes, plus dizziness and hypotension, is prepared for pacing now." },
+      { "id": "d", "text": "Give a fluid bolus for the pressure before any pacing setup.", "rationale": "A fluid bolus treats low volume. The low pressure here tracks with dropped QRS complexes." }
     ],
-    "correct": "a",
-    "rationale": "The nurse stays, calls for help, and prepares for pacing. The PR interval does not lengthen before the drop, and the client is dizzy with a pressure of 88/54. Walking, finishing a medication pass, and teaching cough technique leave that client. Takeaway: A constant PR with sudden dropped beats and hypotension is a bedside emergency. Stay, call, and prepare for pacing."
+    "correct": "c",
+    "rationale": "The nurse calls for help and sets up transcutaneous pacing. The PR interval does not lengthen before the drop, and the client is dizzy with a blood pressure of 88/54. Atropine with a 15-minute delay, a digoxin-dose check before treatment, and a fluid bolus before pacing each postpone pacing. Takeaway: Second-degree type II block with hypotension is a pacing emergency. Atropine, a lab delay, and a fluid bolus do not replace the pads."
   },
   {
     "id": "b11-ecg-09",
@@ -262,19 +270,19 @@
     "difficulty": 5,
     "specialty": "critical-care",
     "tags": ["ecg", "av-block"],
-    "stem": "The nurse is caring for a dizzy client with a blood pressure of 80/46. P waves march through the drawing at their own rate, and the wide QRS rhythm is slower and unrelated. What should the nurse do first?",
+    "stem": "The nurse is caring for a dizzy client with a blood pressure of 80/46. P waves march through at their own rate. The wide QRS rhythm is slower and has no fixed relationship to those P waves. What should the nurse do first?",
     "exhibit": {
       "title": "Cardiac monitor",
       "strip": { "kind": "ecg", "pattern": "third-degree" }
     },
     "options": [
-      { "id": "a", "text": "Stay with the client, call for help, and prepare for pacing per the team's protocol.", "rationale": "P waves and QRS complexes are dissociated, and the client is hypotensive and dizzy." },
-      { "id": "b", "text": "Ask the client to bear down and reconnect the P waves.", "rationale": "Bearing down does not restore a relationship between these P waves and the QRS." },
-      { "id": "c", "text": "Send the client for a walk with a family member.", "rationale": "A walk is unsafe at a pressure of 80/46 with dizziness." },
-      { "id": "d", "text": "Document the drawing as a usual rate and continue the bath.", "rationale": "The ventricular rate is slow and the P waves are unrelated. A bath is not the next action." }
+      { "id": "a", "text": "Request adenosine to link each P wave with a QRS.", "rationale": "Adenosine blocks the AV node further. It does not restore a relationship in complete dissociation." },
+      { "id": "b", "text": "Apply pacing pads and call the team for this dissociation.", "rationale": "P waves and the wide QRS rhythm are unrelated, and the client is hypotensive. Pacing is prepared while the team is called." },
+      { "id": "c", "text": "Deliver synchronized cardioversion for the wide QRS complexes.", "rationale": "Synchronized cardioversion is for a tachyarrhythmia with a pulse. This ventricular rhythm is slow." },
+      { "id": "d", "text": "Draw a chemistry panel and wait for it before calling.", "rationale": "Electrolytes can contribute later. Waiting on the panel delays the call for a pressure of 80/46." }
     ],
-    "correct": "a",
-    "rationale": "The nurse stays, calls for help, and prepares for pacing. The P waves and the wide QRS rhythm do not match, and the pressure is 80/46. Bearing down, a walk, and continuing the bath leave an unstable client. Takeaway: Dissociated P waves and a slow wide QRS with hypotension need help and pacing readiness now."
+    "correct": "b",
+    "rationale": "The nurse applies pacing pads and calls the team. The P waves and the wide QRS rhythm are dissociated, and the blood pressure is 80/46. Adenosine, synchronized cardioversion, and a chemistry panel before the call do not treat complete dissociation with hypotension. Takeaway: Complete heart block with a slow wide escape and hypotension needs pacing pads and the team now."
   },
   {
     "id": "b11-ecg-10",
@@ -290,14 +298,15 @@
       "strip": { "kind": "ecg", "pattern": "pvcs" }
     },
     "options": [
-      { "id": "a", "text": "Check the pulse and the blood pressure.", "rationale": "Early wide beats are interpreted with the client's pulse and pressure, which are currently present and acceptable." },
-      { "id": "b", "text": "Notify the provider of the new early wide beats.", "rationale": "A new pattern of early wide beats is reported." },
-      { "id": "c", "text": "Leave the cardiac monitor on.", "rationale": "The monitor is how the next beats are seen." },
-      { "id": "d", "text": "Start discharge teaching as the only response.", "rationale": "Teaching can happen later. It does not replace assessment and a call about a new pattern." },
-      { "id": "e", "text": "Have the client climb stairs to suppress the early beats.", "rationale": "Stair climbing is not the treatment for new early wide beats." }
+      { "id": "a", "text": "Ask for lidocaine now for each early wide beat.", "rationale": "Lidocaine was once aimed at every early ventricular beat. A stable client with a pulse does not get it as the first drug." },
+      { "id": "b", "text": "Check the apical pulse while watching the monitor.", "rationale": "The early beats are compared with the pulse so the nurse knows which ones perfuse." },
+      { "id": "c", "text": "Prepare synchronized cardioversion for these early beats.", "rationale": "Cardioversion is for unstable tachycardia. These are single early beats in a stable client." },
+      { "id": "d", "text": "Tell the provider about the new early wide beats.", "rationale": "A new pattern of early wide beats is reported, even when the pressure is 136/82." },
+      { "id": "e", "text": "Ask whether a potassium level should be checked.", "rationale": "A low potassium is a common reason for new early ventricular beats, so the provider is asked about a level." },
+      { "id": "f", "text": "Ask for amiodarone as the first drug while the client is stable.", "rationale": "Amiodarone is for sustained ventricular tachycardia, not the first drug for single early beats in a stable client." }
     ],
-    "correct": ["a", "b", "c"],
-    "rationale": "The nurse checks the pulse and blood pressure, notifies the provider, and leaves the monitor on. The client is awake with a pressure of 136/82, and the drawing shows early wide beats. Discharge teaching as the only response, and stair climbing, do not evaluate the new beats. Takeaway: New early wide beats are assessed, reported, and watched on the monitor."
+    "correct": ["b", "d", "e"],
+    "rationale": "The nurse checks the apical pulse against the monitor, tells the provider, and asks whether a potassium level should be checked. The client is awake with a blood pressure of 136/82 and single early wide beats. Lidocaine for every early beat, synchronized cardioversion, and amiodarone as the first drug treat a more unstable ventricular rhythm than this one. Takeaway: Stable early wide beats are felt at the pulse, reported, and considered for a potassium check. They are not cardioverted or treated with an antiarrhythmic first."
   },
   {
     "id": "b11-ecg-11",
@@ -307,19 +316,19 @@
     "difficulty": 4,
     "specialty": "critical-care",
     "tags": ["ecg", "vt"],
-    "stem": "The nurse is caring for an awake client with chest pressure and a blood pressure of 78/46. The drawing is a wide, fast, regular rhythm with no P wave before the QRS. What should the nurse do first?",
+    "stem": "The nurse is caring for an awake client with chest pressure and a blood pressure of 78/46. The drawing is a wide, fast, regular rhythm with no P wave. What should the nurse do first?",
     "exhibit": {
       "title": "Cardiac monitor",
       "strip": { "kind": "ecg", "pattern": "ventricular-tachycardia" }
     },
     "options": [
-      { "id": "a", "text": "Stay, call the emergency team, and prepare for synchronized cardioversion.", "rationale": "The client has a pulse, chest pressure, and a pressure of 78/46. A wide fast regular rhythm in that setting is prepared for synchronized cardioversion." },
-      { "id": "b", "text": "Help the client to the chair to ease the chest pressure.", "rationale": "Sitting up in a chair does not treat an unstable wide fast rhythm, and the pressure is 78/46." },
-      { "id": "c", "text": "Offer a back rub and recheck the pressure in an hour.", "rationale": "Comfort care and a one-hour delay leave chest pressure and hypotension untreated." },
-      { "id": "d", "text": "Continue the bath and record the rhythm with the next vital signs.", "rationale": "A bath can wait. This rhythm with this pressure is handled now." }
+      { "id": "a", "text": "Start an amiodarone infusion as the first treatment.", "rationale": "Amiodarone is a drug for stable wide-complex tachycardia. Chest pressure and a pressure of 78/46 make this unstable, so electricity comes first." },
+      { "id": "b", "text": "Coach a vagal maneuver as the first way to slow it.", "rationale": "A vagal maneuver is for supraventricular tachycardia. This rhythm is wide, and the client is unstable." },
+      { "id": "c", "text": "Defibrillate without synchronization as the first treatment.", "rationale": "Unsynchronized defibrillation is for pulseless ventricular tachycardia. This client is awake and has a pulse." },
+      { "id": "d", "text": "Deliver synchronized cardioversion as the first treatment.", "rationale": "Wide, fast, regular tachycardia with a pulse, chest pressure, and hypotension is treated with synchronized cardioversion." }
     ],
-    "correct": "a",
-    "rationale": "The nurse stays, calls the team, and prepares for synchronized cardioversion. The client is awake with a pulse, chest pressure, and a pressure of 78/46, and the drawing is wide, fast, and regular. A chair, a back rub, and continuing the bath delay care. Takeaway: Unstable wide-complex tachycardia with a pulse is a team emergency prepared for synchronized cardioversion."
+    "correct": "d",
+    "rationale": "The nurse prepares synchronized cardioversion. The client is awake with chest pressure and a blood pressure of 78/46, and the rhythm is wide, fast, and regular. Amiodarone is the drug path for a stable client. A vagal maneuver is for a narrow supraventricular rhythm. Unsynchronized defibrillation is for a client with no pulse. Takeaway: Unstable ventricular tachycardia with a pulse is synchronized cardioversion, not a drug, a vagal maneuver, or an unsynchronized shock."
   },
   {
     "id": "b11-ecg-12",
@@ -329,19 +338,19 @@
     "difficulty": 4,
     "specialty": "critical-care",
     "tags": ["ecg", "vf"],
-    "stem": "The nurse finds the client unresponsive with no pulse. The monitor drawing is a chaotic wavy line and no QRS. What should the nurse do first?",
+    "stem": "The nurse finds the client unresponsive and pulseless. The monitor drawing is a chaotic wavy line with no QRS. What should the nurse do first?",
     "exhibit": {
       "title": "Cardiac monitor",
       "strip": { "kind": "ecg", "pattern": "ventricular-fibrillation" }
     },
     "options": [
-      { "id": "a", "text": "Start chest compressions and defibrillate when the defibrillator is ready.", "rationale": "No pulse plus a chaotic line is treated with compressions and defibrillation as soon as the device is ready." },
-      { "id": "b", "text": "Check a finger-stick glucose before any other action.", "rationale": "A glucose check can matter later. It does not come before compressions when there is no pulse." },
-      { "id": "c", "text": "Finish the last progress note before calling for help.", "rationale": "Charting waits. Help and compressions come first." },
-      { "id": "d", "text": "Apply a nasal cannula and watch the monitor for a minute.", "rationale": "Oxygen by cannula and watching do not replace compressions and defibrillation." }
+      { "id": "a", "text": "Use synchronized cardioversion once the pads are placed on the chest.", "rationale": "The sync mode waits for a QRS. This line has no QRS to sync with, and the client has no pulse." },
+      { "id": "b", "text": "Start compressions and defibrillate when the device is ready.", "rationale": "No pulse plus a chaotic line is compressions immediately and an unsynchronized shock as soon as the defibrillator is charged." },
+      { "id": "c", "text": "Give amiodarone and delay the first shock until the drug is in.", "rationale": "Amiodarone is considered after shocks have failed. It does not come before the first defibrillation." },
+      { "id": "d", "text": "Give epinephrine and delay compressions until the drug is in.", "rationale": "Epinephrine is given during the arrest. It does not come before compressions." }
     ],
-    "correct": "a",
-    "rationale": "The nurse starts compressions and defibrillates when the defibrillator is ready. The client has no pulse, and the drawing is chaotic with no QRS. A glucose check, finishing a note, and a minute of watching with a nasal cannula delay that care. Takeaway: No pulse and a chaotic monitor line mean compressions and defibrillation, not a watch-and-wait minute."
+    "correct": "b",
+    "rationale": "The nurse starts compressions and defibrillates when the device is ready. The client has no pulse, and the drawing is chaotic with no QRS. Synchronized cardioversion needs a QRS to sync on. Amiodarone before the first shock, and epinephrine before compressions, reverse the arrest order. Takeaway: Pulseless ventricular fibrillation is compressions and defibrillation. Drugs follow those two steps."
   },
   {
     "id": "b11-ecg-13",
@@ -351,7 +360,7 @@
     "difficulty": 4,
     "specialty": "critical-care",
     "tags": ["ecg", "asystole"],
-    "stem": "The nurse finds the client unresponsive with no pulse. A second lead shows the same flat line after the size marker. Complete the note about the drawing and the nurse's first action.",
+    "stem": "The nurse finds the client unresponsive and pulseless. A second lead matches the drawing. Complete the note about the line and the nurse's first action.",
     "exhibit": {
       "title": "Cardiac monitor",
       "strip": { "kind": "ecg", "pattern": "asystole" }
@@ -363,9 +372,10 @@
         "id": "b1",
         "aria": "what the drawing shows",
         "options": [
-          { "id": "flat", "text": "no QRS after the size marker", "rationale": "After the size marker the line stays flat, and a second lead matches it." },
-          { "id": "nsr", "text": "a regular narrow QRS at a usual adult rate", "rationale": "There is no repeating QRS after the size marker." },
-          { "id": "saw", "text": "a sawtooth baseline with regular QRS complexes", "rationale": "There is no sawtooth and no QRS." }
+          { "id": "flat", "text": "no QRS on either lead after the size marker", "rationale": "Both leads stay flat after the size marker, and the client has no pulse." },
+          { "id": "fine", "text": "fine fibrillation that still calls for an immediate shock", "rationale": "Fine fibrillation is irregular and wavy. This line is flat on two leads." },
+          { "id": "escape", "text": "a slow wide escape rhythm that needs pacing before compressions", "rationale": "A wide escape rhythm would show repeated QRS complexes. This line has none." },
+          { "id": "nsr", "text": "a regular narrow QRS at a usual adult rate", "rationale": "There is no repeating QRS after the size marker." }
         ]
       },
       { "kind": "text", "text": ", so the nurse should " },
@@ -374,15 +384,16 @@
         "id": "b2",
         "aria": "first action",
         "options": [
-          { "id": "cpr", "text": "start chest compressions and follow the arrest steps for a rhythm that is not treated with a shock", "rationale": "No pulse and a flat line on two leads are treated with compressions. A shock is not the treatment for this line." },
-          { "id": "shockonly", "text": "give a shock and wait to start compressions until after the next rhythm check", "rationale": "Waiting on compressions is the wrong order, and this flat line is not treated by a shock." },
-          { "id": "find", "text": "leave the room to find the attending before touching the client", "rationale": "Leaving delays compressions. Help is called from the bedside." }
+          { "id": "cpr", "text": "start compressions and follow the pulseless arrest steps", "rationale": "No pulse and a flat line on two leads are treated with compressions. A shock is not part of the treatment for this line." },
+          { "id": "shock", "text": "deliver an unsynchronized shock, then begin chest compressions", "rationale": "An unsynchronized shock is for ventricular fibrillation or pulseless ventricular tachycardia. This flat line is not those rhythms." },
+          { "id": "pace", "text": "apply pacing pads and watch for capture before compressions", "rationale": "Pacing does not replace compressions for a flat line with no pulse." },
+          { "id": "atropine", "text": "give atropine alone and pause compressions until it circulates", "rationale": "Atropine is not the drug for this arrest rhythm, and compressions are not paused for it." }
         ]
       },
       { "kind": "text", "text": "." }
     ],
     "correct": { "b1": "flat", "b2": "cpr" },
-    "rationale": "The drawing shows no QRS after the size marker, and a second lead is the same. The client has no pulse, so the nurse starts compressions and follows the arrest steps for a rhythm that is not treated with a shock. A usual narrow rhythm and a sawtooth baseline are not on the drawing. A shock-first plan and leaving the room delay compressions. Takeaway: A flat line on two leads with no pulse is compressions now. That line is not treated with a shock."
+    "rationale": "The drawing shows no QRS on either lead after the size marker. The client has no pulse, so the nurse starts compressions and follows the arrest steps for a line that is not shocked. Fine fibrillation, a slow wide escape, and a usual narrow rhythm are different tracings. An unsynchronized shock, pacing before compressions, and atropine with compressions paused each treat a different problem. Takeaway: Asystole on two leads with no pulse is compressions. That line is not shocked, paced, or treated with atropine first."
   },
   {
     "id": "b11-fhr-01",
@@ -405,9 +416,10 @@
         "id": "b1",
         "aria": "heart-rate pattern",
         "options": [
-          { "id": "ok", "text": "a baseline between 110 and 160 with moderate variability and an acceleration, and no late or variable decrease", "rationale": "The rate stays in that band, wiggles from beat to beat, rises for a short stretch, and does not fall after the contractions." },
-          { "id": "low", "text": "a baseline that stays under 110 for the whole drawing", "rationale": "The upper line sits well above 110 except for ordinary wiggle." },
-          { "id": "flatlate", "text": "a flat line with a decrease that bottoms out after every contraction", "rationale": "The line is not flat, and the rate does not fall after the contractions." }
+          { "id": "ok", "text": "a baseline of 110 to 160, moderate variability, and an acceleration", "rationale": "The rate stays in that band, varies from beat to beat, and rises for a short stretch. It does not fall after the contractions." },
+          { "id": "low", "text": "a baseline under 110 for all four minutes, with little beat-to-beat change", "rationale": "The upper line sits above 110 aside from ordinary beat-to-beat wiggle." },
+          { "id": "late", "text": "a gradual fall that bottoms after each contraction peak, then recovers", "rationale": "The rate does not fall after the contraction peaks on this drawing." },
+          { "id": "flat", "text": "a flat baseline with no rise and no beat-to-beat variation at all", "rationale": "The line wiggles in the moderate range and has a rise above the baseline." }
         ]
       },
       { "kind": "text", "text": ", so the nurse should " },
@@ -416,15 +428,16 @@
         "id": "b2",
         "aria": "next action",
         "options": [
-          { "id": "routine", "text": "continue the ordered monitoring and routine labor care", "rationale": "This pattern supports continuing the care already ordered." },
-          { "id": "push", "text": "tell the client to start pushing with every contraction", "rationale": "Pushing is guided by cervical findings and the provider's plan, not by this reassuring line alone." },
-          { "id": "or", "text": "prepare the operating room as the next nursing action", "rationale": "Nothing on this drawing calls for moving to an operative birth as the next step." }
+          { "id": "routine", "text": "continue ordered monitoring and routine labor care", "rationale": "This pattern supports the care that is already ordered." },
+          { "id": "amnio", "text": "ask the provider for an amnioinfusion on this tracing", "rationale": "Amnioinfusion is considered for recurrent variable decelerations with low fluid. This tracing has neither." },
+          { "id": "scalp", "text": "perform fetal scalp stimulation to seek an acceleration", "rationale": "Scalp stimulation is used when an acceleration is missing. One is already on this drawing." },
+          { "id": "cesarean", "text": "call the cesarean team in as the next bedside step", "rationale": "Nothing on this drawing is a reason to move toward operative birth." }
         ]
       },
       { "kind": "text", "text": "." }
     ],
     "correct": { "b1": "ok", "b2": "routine" },
-    "rationale": "The upper line has a baseline between 110 and 160, moderate variability, an acceleration, and no late or variable decrease. Oxytocin is not running. The nurse continues ordered monitoring and routine labor care. A baseline under 110 and a flat line with decreases after contractions are different drawings. Starting pushing or preparing an operating room is not the next step from this drawing. Takeaway: A baseline of 110 to 160 with moderate variability, an acceleration, and no late or variable decrease supports routine monitoring."
+    "rationale": "The upper line has a baseline of 110 to 160, moderate variability, an acceleration, and no late or variable decrease. Oxytocin is not running. The nurse continues ordered monitoring and routine labor care. A baseline under 110, decreases after the contraction peaks, and a flat line are different drawings. Amnioinfusion, scalp stimulation, and a cesarean team are interventions for other tracings. Takeaway: A baseline of 110 to 160 with moderate variability and an acceleration, and without late or variable decelerations, is routine monitoring."
   },
   {
     "id": "b11-fhr-02",
@@ -434,7 +447,7 @@
     "difficulty": 4,
     "specialty": "maternity",
     "tags": ["fetal", "oxytocin"],
-    "stem": "The nurse is caring for a client at 39 weeks. Oxytocin is infusing. On the drawing, the heart rate falls gradually and reaches its lowest point after the peak of the contraction, then recovers. Which actions are the priority?",
+    "stem": "The nurse is caring for a client at 39 weeks. Oxytocin is infusing. The heart rate falls gradually and reaches its lowest point after the contraction peak, then recovers. Which actions are the priority?",
     "exhibit": {
       "title": "Fetal monitor",
       "strip": { "kind": "fhr", "pattern": "late-decelerations" }
@@ -444,14 +457,15 @@
       { "id": "no", "text": "Not indicated" }
     ],
     "rows": [
-      { "id": "side", "text": "Help the client turn onto a side.", "rationale": "A side position is the immediate position change for decreases that bottom out after the contraction." },
-      { "id": "stop", "text": "Stop the oxytocin infusion.", "rationale": "Oxytocin is stopped while this pattern is present." },
-      { "id": "call", "text": "Notify the provider.", "rationale": "The provider is told when the decreases keep lining up after the contractions." },
-      { "id": "continue", "text": "Continue the oxytocin and reassess after lunch.", "rationale": "Leaving the infusion on until after lunch lets the pattern continue." },
-      { "id": "walk", "text": "Send the client to walk the hall.", "rationale": "A walk takes the client away from the monitor and the bedside response." }
+      { "id": "side", "text": "Help the client turn onto a side during the contraction.", "rationale": "A side position is the position change for decreases that bottom out after the contraction." },
+      { "id": "stop", "text": "Stop the oxytocin infusion that is running now.", "rationale": "Oxytocin is stopped while decreases keep lining up after the contractions." },
+      { "id": "call", "text": "Notify the provider of this contraction timing.", "rationale": "The provider is told when the nadir falls after the contraction peak." },
+      { "id": "amnio", "text": "Request amnioinfusion as the first intervention.", "rationale": "Amnioinfusion is a later provider option for recurrent variable decelerations, not the first move for this timing." },
+      { "id": "scalp", "text": "Stimulate the fetal scalp before turning the client.", "rationale": "Scalp stimulation is done at baseline to look for an acceleration. It does not come before the position change." },
+      { "id": "exam", "text": "Do a vaginal exam before the oxytocin is stopped.", "rationale": "A vaginal exam looks for a prolapsed cord when that is the concern. It does not come before stopping oxytocin for this pattern." }
     ],
-    "correct": { "side": "yes", "stop": "yes", "call": "yes", "continue": "no", "walk": "no" },
-    "rationale": "Turning to a side, stopping the oxytocin, and notifying the provider are indicated. The heart rate falls gradually and bottoms out after the contraction peak. Continuing the oxytocin until after lunch, and sending the client to walk, are not indicated. Takeaway: When the heart rate bottoms out after the contraction and oxytocin is running, turn the client, stop the infusion, and call the provider."
+    "correct": { "side": "yes", "stop": "yes", "call": "yes", "amnio": "no", "scalp": "no", "exam": "no" },
+    "rationale": "Turning to a side, stopping the oxytocin, and notifying the provider are indicated. The heart rate falls gradually and bottoms out after the contraction peak. Amnioinfusion as the first intervention, scalp stimulation before a position change, and a vaginal exam before stopping the oxytocin are not the priority for this timing. Takeaway: When the nadir comes after the contraction and oxytocin is running, turn the client, stop the infusion, and call. Amnioinfusion, scalp stimulation, and a vaginal exam do not lead."
   },
   {
     "id": "b11-fhr-03",
@@ -461,20 +475,21 @@
     "difficulty": 4,
     "specialty": "maternity",
     "tags": ["fetal", "monitor"],
-    "stem": "The nurse is caring for a client at 39 weeks. The upper line drops abruptly, by more than 15 beats, and recovers in well under two minutes. The drops do not line up with the contraction peaks. Which actions should the nurse take? Select all that apply.",
+    "stem": "The nurse is caring for a client at 39 weeks, and oxytocin is infusing. The upper line drops abruptly by more than 15 beats and recovers in well under two minutes. The drops do not line up with the contraction peaks, and they are present with most contractions. Which actions should the nurse take? Select all that apply.",
     "exhibit": {
       "title": "Fetal monitor",
       "strip": { "kind": "fhr", "pattern": "variable-decelerations" }
     },
     "options": [
-      { "id": "a", "text": "Reposition the client.", "rationale": "A position change is the first bedside response to abrupt decreases." },
-      { "id": "b", "text": "Keep the monitor on and watch the next contractions.", "rationale": "The next contractions show whether the abrupt decreases continue." },
-      { "id": "c", "text": "Notify the provider if the abrupt decreases continue.", "rationale": "Repeating abrupt decreases are reported." },
-      { "id": "d", "text": "Turn the monitor off because abrupt decreases always mean birth is minutes away.", "rationale": "Abrupt decreases are not a reason to stop monitoring, and they do not by themselves mean birth is minutes away." },
-      { "id": "e", "text": "Start discharge teaching and leave the bedside.", "rationale": "Teaching and leaving skip the position change and the continued watch." }
+      { "id": "a", "text": "Request an amnioinfusion before the position change.", "rationale": "Amnioinfusion is a provider treatment for recurrent variables when fluid is low. It does not come before repositioning." },
+      { "id": "b", "text": "Reposition the client onto a side for these drops.", "rationale": "A position change is the bedside response to abrupt decreases." },
+      { "id": "c", "text": "Stop the oxytocin infusion while the drops continue.", "rationale": "Oxytocin is stopped when abrupt decreases are occurring with most contractions." },
+      { "id": "d", "text": "Use fetal scalp stimulation as the main response.", "rationale": "Scalp stimulation checks for an acceleration at baseline. It is not the treatment for abrupt decreases." },
+      { "id": "e", "text": "Keep the fetal monitor on for the next contractions.", "rationale": "The next contractions show whether the abrupt decreases continue after the position change." },
+      { "id": "f", "text": "Notify the provider that these drops are repeating.", "rationale": "Repeating abrupt decreases, especially with oxytocin running, are reported." }
     ],
-    "correct": ["a", "b", "c"],
-    "rationale": "The nurse repositions the client, keeps the monitor on, and notifies the provider if the abrupt decreases continue. The drops are sudden, deeper than 15 beats, shorter than two minutes, and not aligned with the contraction peaks. Turning the monitor off and leaving for discharge teaching abandon that watch. Takeaway: Abrupt decreases that are not tied to the contraction peak are met with a position change, continued monitoring, and a call if they continue."
+    "correct": ["b", "c", "e", "f"],
+    "rationale": "The nurse repositions the client, stops the oxytocin, keeps the monitor on, and notifies the provider. The drops are abrupt, deeper than 15 beats, shorter than two minutes, off the contraction peaks, and present with most contractions. Amnioinfusion before a position change, and scalp stimulation as the main response, are later or different tools. Takeaway: Recurrent abrupt decelerations with oxytocin running are met with a position change, a stop of the infusion, continued monitoring, and a call. Amnioinfusion and scalp stimulation do not lead."
   },
   {
     "id": "b11-fhr-04",
@@ -490,13 +505,13 @@
       "strip": { "kind": "fhr", "pattern": "prolonged-deceleration" }
     },
     "options": [
-      { "id": "a", "text": "Turn the client, stop the oxytocin, and call the provider.", "rationale": "A decrease that lasts longer than two minutes and then recovers, with oxytocin running, is handled at the bedside and reported." },
-      { "id": "b", "text": "Continue the oxytocin because a two-minute decrease is expected in every labor.", "rationale": "A decrease lasting longer than two minutes is not filed as expected, and the infusion is stopped." },
-      { "id": "c", "text": "Remove the monitor so the client can nap.", "rationale": "The monitor is how recovery is confirmed. It stays on." },
-      { "id": "d", "text": "Ask the client to walk to the bathroom before anyone is called.", "rationale": "A walk delays the position change, the stop of oxytocin, and the call." }
+      { "id": "a", "text": "Notify the provider and request amnioinfusion before turning.", "rationale": "Amnioinfusion is for recurrent variable decelerations. It does not come before a position change in a decrease that has already lasted beyond two minutes." },
+      { "id": "b", "text": "Notify the provider and stimulate the scalp before stopping oxytocin.", "rationale": "Scalp stimulation is done at baseline, not during the drop, and it does not come before stopping oxytocin." },
+      { "id": "c", "text": "Notify the provider, turn the client, and stop the oxytocin.", "rationale": "A decrease longer than two minutes with oxytocin running is treated by a position change, stopping the infusion, and a call." },
+      { "id": "d", "text": "Notify the provider and examine the cervix while oxytocin runs.", "rationale": "A vaginal exam can look for a prolapsed cord. It does not replace stopping the oxytocin." }
     ],
-    "correct": "a",
-    "rationale": "The nurse turns the client, stops the oxytocin, and calls the provider. The heart rate stays down for a little longer than two minutes and then recovers. Continuing the infusion, removing the monitor, and a bathroom walk delay that response. Takeaway: A decrease longer than two minutes and shorter than ten, with oxytocin running, means turn, stop the infusion, and call."
+    "correct": "c",
+    "rationale": "The nurse calls the provider, turns the client, and stops the oxytocin. The heart rate stays down for a little longer than two minutes and then recovers, and the infusion is running. Amnioinfusion before turning, scalp stimulation before stopping the infusion, and a cervical exam while oxytocin continues each skip part of that first response. Takeaway: A deceleration longer than two minutes and shorter than ten, with oxytocin running, means turn, stop the infusion, and call."
   },
   {
     "id": "b11-fhr-05",
@@ -506,7 +521,7 @@
     "difficulty": 3,
     "specialty": "maternity",
     "tags": ["fetal", "monitor"],
-    "stem": "The nurse is caring for a client at 39 weeks. Oxytocin is not running. Variability is moderate, and the heart-rate decrease mirrors the contraction and bottoms out with the contraction peak. Complete the note.",
+    "stem": "The nurse is caring for a client at 39 weeks. Oxytocin is not running. Variability is moderate. The heart-rate decrease mirrors the contraction and bottoms out with the contraction peak. Complete the note about what the nurse should do next.",
     "exhibit": {
       "title": "Fetal monitor",
       "strip": { "kind": "fhr", "pattern": "early-decelerations" }
@@ -518,9 +533,10 @@
         "id": "b1",
         "aria": "pattern",
         "options": [
-          { "id": "mirror", "text": "a gradual decrease that bottoms out with the peak of the contraction", "rationale": "The lowest point of the heart rate lines up with the peak of the contraction, and the line has moderate variability." },
-          { "id": "after", "text": "a gradual decrease that bottoms out after the contraction has ended", "rationale": "A nadir after the contraction is a different timing. Here the nadir matches the peak." },
-          { "id": "abrupt", "text": "an abrupt decrease that is not related to the contraction peak", "rationale": "The decrease is gradual and lines up with the contraction." }
+          { "id": "mirror", "text": "a gradual decrease that bottoms out with the contraction peak", "rationale": "The lowest heart rate lines up with the peak of the contraction, and variability is moderate." },
+          { "id": "after", "text": "a gradual decrease that bottoms out after the contraction ends", "rationale": "A nadir after the contraction is later than this drawing. Here the nadir matches the peak." },
+          { "id": "abrupt", "text": "an abrupt decrease that is not tied to the contraction peak", "rationale": "The decrease is gradual and lines up with the contraction." },
+          { "id": "low", "text": "a baseline that stays under 110 for the whole drawing", "rationale": "The baseline is in the usual band. The change is a mirror-image dip with the contraction." }
         ]
       },
       { "kind": "text", "text": ", so the nurse should " },
@@ -529,14 +545,15 @@
         "id": "b2",
         "aria": "next action",
         "options": [
-          { "id": "watch", "text": "keep monitoring, because this timing with moderate variability is not the same as a decrease that bottoms out after the peak", "rationale": "The mirror timing plus moderate variability is watched. It is not managed like a late decrease." },
-          { "id": "or", "text": "stop the labor and prepare an operative birth as the nurse's own next step", "rationale": "The nurse does not independently stop labor or book an operative birth for this timing." },
-          { "id": "push", "text": "have the client push as hard as possible between contractions", "rationale": "Pushing between contractions is not the response to a decrease that mirrors the contraction." }
+          { "id": "watch", "text": "document the pattern and continue the ordered monitoring", "rationale": "A mirror-image decrease with moderate variability is recorded and watched. It does not call for the interventions used for a late decrease." },
+          { "id": "stop", "text": "stop the oxytocin infusion as the first response to the dip", "rationale": "Oxytocin is not running. Stopping an infusion is the response to late or recurrent variable decelerations, not this timing." },
+          { "id": "amnio", "text": "ask the provider for an amnioinfusion for this timing", "rationale": "Amnioinfusion is considered for recurrent variable decelerations. This decrease mirrors the contraction." },
+          { "id": "scalp", "text": "perform fetal scalp stimulation during the decrease", "rationale": "Scalp stimulation is used at baseline when an acceleration is missing. It is not the response to a mirror-image dip with moderate variability." }
         ]
       },
       { "kind": "text", "text": "." }
     ],
     "correct": { "b1": "mirror", "b2": "watch" },
-    "rationale": "The decrease is gradual and bottoms out with the contraction peak, and variability is moderate. Oxytocin is not running. The nurse keeps monitoring. A nadir after the contraction, and an abrupt decrease away from the peak, are different timings. Stopping labor for an operative birth, and pushing between contractions, are not the next step. Takeaway: A gradual decrease that mirrors the contraction, with moderate variability, is watched. It is not treated like a decrease that bottoms out after the peak."
+    "rationale": "The decrease is gradual and bottoms out with the contraction peak, and variability is moderate. Oxytocin is not running. The nurse documents the pattern and continues ordered monitoring. A nadir after the contraction, an abrupt decrease off the peak, and a baseline under 110 are different findings. Stopping oxytocin, requesting amnioinfusion, and stimulating the scalp during the dip are interventions for other patterns. Takeaway: A gradual deceleration that mirrors the contraction, with moderate variability, is documented and watched."
   }
 ]
