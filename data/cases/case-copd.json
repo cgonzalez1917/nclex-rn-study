@@ -6,7 +6,7 @@
     {
       "id": "history",
       "title": "History and Physical",
-      "body": "June Patel, 70, has severe emphysema. She uses oxygen at home at 2 liters. Today she is more short of breath, has a cough with thicker sputum, and has used her rescue inhaler three times. The order is to keep her saturation between 88 and 92 percent."
+      "body": "0800. June Patel, 70, has severe emphysema. She uses oxygen at home at 2 liters. Today she is more short of breath, has a cough with thicker sputum, and has used her rescue inhaler three times. The order is to keep her saturation between 88 and 92 percent."
     },
     {
       "id": "vitals",
@@ -17,7 +17,7 @@
       ],
       "rows": [
         [
-          "Blood pressure",
+          "0800. Blood pressure",
           "148/86"
         ],
         [
@@ -40,8 +40,8 @@
     },
     {
       "id": "gases",
-      "title": "Gas on this report",
-      "body": "pH 7.32 (adult reference 7.35 to 7.45). PaCO2 58 mm Hg (adult reference 35 to 45 mm Hg). PaO2 54 mm Hg. Bicarbonate 30 mEq/L (adult reference 21 to 28 mEq/L). She is drowsy but wakes to voice."
+      "title": "Laboratory Results",
+      "body": "0800. pH 7.32 (adult reference 7.35 to 7.45). PaCO2 58 mm Hg (adult reference 35 to 45 mm Hg). PaO2 54 mm Hg. Bicarbonate 30 mEq/L (adult reference 21 to 28 mEq/L). She is drowsy but wakes to voice."
     }
   ],
   "items": [
@@ -247,7 +247,7 @@
             ],
             "rows": [
               [
-                "Respiratory rate",
+                "0900. Respiratory rate",
                 "20"
               ],
               [
@@ -262,8 +262,8 @@
           },
           {
             "id": "gases",
-            "title": "Repeat gas",
-            "body": "pH 7.36 (adult reference 7.35 to 7.45). PaCO2 48 mm Hg (adult reference 35 to 45 mm Hg). She is awake and nodding to questions. The sputum culture is pending."
+            "title": "Laboratory Results",
+            "body": "0900. pH 7.36 (adult reference 7.35 to 7.45). PaCO2 48 mm Hg (adult reference 35 to 45 mm Hg). She is awake and nodding to questions. The sputum culture is pending."
           }
         ]
       },

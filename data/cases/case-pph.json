@@ -6,7 +6,7 @@
     {
       "id": "history",
       "title": "History and Physical",
-      "body": "Nora Bennett, 29, gave birth vaginally an hour ago. The placenta is out and appeared complete. She is soaking a pad every 10 minutes. The uterus feels boggy and is above the umbilicus, shifted to the right."
+      "body": "0800. Nora Bennett, 29, gave birth vaginally an hour ago. The placenta is out and appeared complete. She is soaking a pad every 10 minutes. The uterus feels boggy and is above the umbilicus, shifted to the right."
     },
     {
       "id": "vitals",
@@ -17,7 +17,7 @@
       ],
       "rows": [
         [
-          "Blood pressure",
+          "0800. Blood pressure",
           "88/52"
         ],
         [
@@ -36,8 +36,8 @@
     },
     {
       "id": "exam",
-      "title": "Exam",
-      "body": "Skin is cool. She feels dizzy. The bladder is palpable above the pubic bone. Lochia is bright red with clots. She has no chest pain."
+      "title": "Nurses' Notes",
+      "body": "0800. Skin is cool. She feels dizzy. The bladder is palpable above the pubic bone. Lochia is bright red with clots. She has no chest pain."
     }
   ],
   "items": [
@@ -192,36 +192,95 @@
     },
     {
       "id": "case-pph-5",
-      "type": "multiple-choice",
       "category": "physiological",
       "subcategory": "physiological-adaptation",
       "difficulty": 4,
       "specialty": "maternity",
-      "stem": "Methylergonovine is in the medication drawer. Her blood pressure is now 150/100 after fluids, and the fundus is still boggy. What should the nurse do first?",
-      "rationale": "Methylergonovine is held because her blood pressure is now 150/100. The nurse tells the provider the blood pressure and gives the uterotonic that was ordered for this situation. Giving the methylergonovine now because the fundus is still boggy, and rechecking the pressure in 15 minutes, treats the boggy fundus with a drug that raises blood pressure. A 15-minute check is reasonable after a drug that can raise pressure when the pressure was acceptable. At 150/100 the drug is held and another agent is requested. Giving the methylergonovine and starting an antihypertensive so the pressure stays controlled uses a real treatment for severe high pressure to justify a contraindicated uterotonic. The methylergonovine is held. The provider chooses a uterotonic that does not carry this warning. Massaging for several more minutes and repeating the fluid bolus before asking for a different uterotonic continues care that is already underway. The fundus is still boggy and the blood pressure now forbids methylergonovine. The provider is told and the ordered alternative is given. Takeaway: At a blood pressure of 150/100, hold methylergonovine, tell the provider, and give the uterotonic ordered for this pressure; do not give it and recheck, pair it with an antihypertensive, or delay the call for more massage.",
-      "options": [
+      "step": "take-action",
+      "type": "highlight-table",
+      "stem": "Methylergonovine is in the drawer and the blood pressure is 150/100 with a boggy fundus. The nurse highlights the orders to prioritize.",
+      "columns": [
+        "Line",
+        "Order"
+      ],
+      "rows": [
         {
-          "id": "a",
-          "text": "Give the methylergonovine now because the fundus is still boggy, and recheck the pressure in 15 minutes.",
-          "rationale": "A boggy fundus needs a uterotonic, and a 15-minute blood pressure check is reasonable after a drug that can raise pressure. This pressure is already 150/100, so the drug that raises it is held. Another agent is requested."
+          "cells": [
+            {
+              "text": "1",
+              "selectable": false
+            },
+            {
+              "id": "hold",
+              "text": "Hold the methylergonovine because the blood pressure is 150/100.",
+              "selectable": true,
+              "rationale": "Methylergonovine can raise blood pressure further. At 150/100 it is held."
+            }
+          ]
         },
         {
-          "id": "b",
-          "text": "Give the methylergonovine and start an antihypertensive so the pressure stays controlled.",
-          "rationale": "An antihypertensive is a real treatment for severe high pressure, when it is ordered. Adding one so a contraindicated uterotonic can still be given is not the plan. The methylergonovine is held. The provider chooses a uterotonic that does not carry this warning."
+          "cells": [
+            {
+              "text": "2",
+              "selectable": false
+            },
+            {
+              "id": "tell",
+              "text": "Tell the provider the blood pressure and the boggy fundus.",
+              "selectable": true,
+              "rationale": "The provider needs both facts so a safer uterotonic can be chosen."
+            }
+          ]
         },
         {
-          "id": "c",
-          "text": "Hold the methylergonovine, tell the provider the blood pressure, and give the uterotonic that was ordered for this situation.",
-          "rationale": "The blood-pressure warning is the point. Another agent, often more oxytocin, is the provider's choice."
+          "cells": [
+            {
+              "text": "3",
+              "selectable": false
+            },
+            {
+              "id": "give",
+              "text": "Give the uterotonic that was ordered for this blood pressure.",
+              "selectable": true,
+              "rationale": "The boggy fundus still needs a uterotonic. The one ordered for this pressure is the one given."
+            }
+          ]
         },
         {
-          "id": "d",
-          "text": "Massage for several more minutes and repeat the fluid bolus before asking for a different uterotonic.",
-          "rationale": "Massage and fluids are already part of care, and a short further massage is reasonable while help is in the room. The fundus is still boggy and the blood pressure now forbids methylergonovine. The provider is told and the ordered alternative is given. More delay for another bolus is not the first move."
+          "cells": [
+            {
+              "text": "4",
+              "selectable": false
+            },
+            {
+              "id": "now",
+              "text": "Give the methylergonovine now because the fundus is still boggy.",
+              "selectable": true,
+              "rationale": "A boggy fundus needs a uterotonic, and this one is the wrong choice at 150/100."
+            }
+          ]
+        },
+        {
+          "cells": [
+            {
+              "text": "5",
+              "selectable": false
+            },
+            {
+              "id": "wait",
+              "text": "Massage longer and repeat the fluid bolus before calling.",
+              "selectable": true,
+              "rationale": "Massage and fluids may already be underway. More delay before a different uterotonic is not the priority."
+            }
+          ]
         }
       ],
-      "correct": "c",
+      "correct": [
+        "hold",
+        "tell",
+        "give"
+      ],
+      "rationale": "The nurse holds methylergonovine at a blood pressure of 150/100, tells the provider, and gives the uterotonic ordered for this pressure. Giving methylergonovine because the fundus is boggy, or massaging longer before calling, keeps a drug that raises pressure or delays the safer agent. Takeaway: At 150/100, hold methylergonovine, tell the provider, and give the uterotonic ordered for this pressure.",
       "update": {
         "note": "After fundal massage, a catheter, and additional oxytocin.",
         "tabs": [
@@ -234,7 +293,7 @@
             ],
             "rows": [
               [
-                "Blood pressure",
+                "0900. Blood pressure",
                 "110/68"
               ],
               [
@@ -245,12 +304,11 @@
           },
           {
             "id": "exam",
-            "title": "Exam",
-            "body": "The fundus is firm and at the umbilicus. Bleeding has slowed to a moderate red flow. She is dizzy less often. Urine is draining from the catheter."
+            "title": "Nurses' Notes",
+            "body": "0900. The fundus is firm and at the umbilicus. Bleeding has slowed to a moderate red flow. She is dizzy less often. Urine is draining from the catheter."
           }
         ]
-      },
-      "step": "take-action"
+      }
     },
     {
       "id": "case-pph-6",

@@ -6,7 +6,7 @@
     {
       "id": "history",
       "title": "History and Physical",
-      "body": "Helen Cho, 82, is a home-health visit. She has heart failure and lives alone. The nurse finds her on the couch, short of breath, with ankle edema. She says she took an extra 'water pill' yesterday and none today because she felt dizzy. There is a throw rug between the couch and the bathroom."
+      "body": "0800. Helen Cho, 82, is a home-health visit. She has heart failure and lives alone. The nurse finds her on the couch, short of breath, with ankle edema. She says she took an extra 'water pill' yesterday and none today because she felt dizzy. There is a throw rug between the couch and the bathroom."
     },
     {
       "id": "vitals",
@@ -17,7 +17,7 @@
       ],
       "rows": [
         [
-          "Blood pressure",
+          "0800. Blood pressure",
           "96/60, sitting"
         ],
         [
@@ -40,8 +40,8 @@
     },
     {
       "id": "meds",
-      "title": "Medicines",
-      "body": "Furosemide and lisinopril are in the box. She cannot say which one she doubled. Potassium on a report from two days ago was 3.3 mEq/L, reference 3.5 to 5.0 on that report. She has not fallen today, but she is unsteady when she stands."
+      "title": "Medication Administration Record",
+      "body": "0800. Furosemide and lisinopril are in the box. She cannot say which one she doubled. Potassium on a report from two days ago was 3.3 mEq/L, reference 3.5 to 5.0 on that report. She has not fallen today, but she is unsteady when she stands."
     }
   ],
   "items": [
@@ -274,14 +274,14 @@
         "tabs": [
           {
             "id": "vitals",
-            "title": "As she leaves the home",
+            "title": "Nurses' Notes",
             "columns": [
               "Measure",
               "Value"
             ],
             "rows": [
               [
-                "Oxygen saturation",
+                "0900. Oxygen saturation",
                 "94 percent on their oxygen"
               ],
               [
@@ -296,8 +296,8 @@
           },
           {
             "id": "note",
-            "title": "Handoff",
-            "body": "The nurse reports the 2 kg gain, the unknown extra pill, the potassium of 3.3 on the last report, the rug that was moved, and that she lives alone."
+            "title": "Nurses' Notes",
+            "body": "0900. The nurse reports the 2 kg gain, the unknown extra pill, the potassium of 3.3 on the last report, the rug that was moved, and that she lives alone."
           }
         ]
       },
@@ -310,37 +310,41 @@
       "subcategory": "physiological-adaptation",
       "difficulty": 2,
       "specialty": "community",
-      "stem": "Select the parts of the handoff that the emergency nurse needs.",
-      "rationale": "The emergency nurse needs the weight gain, the edema, and the hypoxia at home, the possibility that she doubled furosemide or lisinopril with a last potassium below that report's range, and the fact that she lives alone. A daughter who usually calls on Sundays and can be reached then is a later discharge contact. A Sunday call does not help tonight, and it is not a substitute for living alone. A person who can come now would be the support fact to include. Takeaway: Hand off the fluid overload, the unknown extra medicine with the low potassium, and living alone; a Sunday family call is not the emergency fact.",
+      "stem": "The nurse reads the note one hour after oxygen and the ordered diuretic. Select the findings that show how she responded.",
+      "rationale": "Easier breathing on less oxygen, and longer sentences, show she responded. Being more short of breath than at arrival is the opposite response. A daughter who calls on Sundays is a later contact, not this hour's outcome. Takeaway: The response is easier breathing and longer sentences, not a worse breathlessness or a Sunday phone call.",
       "segments": [
         {
+          "id": "lead",
+          "text": "One hour later. ",
+          "selectable": false
+        },
+        {
           "id": "s1",
-          "text": "Weight up 2 kg, edema, and hypoxia at home. ",
+          "text": "Breathing is easier and she needs less oxygen than at the door. ",
           "selectable": true,
-          "rationale": "The emergency team needs the fluid-overload story, not only the saturation in the ambulance."
+          "rationale": "Easier breathing on less oxygen is the response to oxygen and the diuretic."
         },
         {
           "id": "s2",
-          "text": "She may have doubled furosemide or lisinopril, and the last potassium was below that report's range. ",
+          "text": "She is more short of breath than when the nurse arrived. ",
           "selectable": true,
-          "rationale": "The unknown dose and the low potassium change what is safe to give next."
+          "rationale": "Worse breathlessness means the fluid and the oxygen problem have not responded."
         },
         {
           "id": "s3",
-          "text": "She lives alone. ",
+          "text": "She speaks in longer sentences than she could at the door. ",
           "selectable": true,
-          "rationale": "Discharge later has to include a person or a plan. Living alone is part of the safety picture."
+          "rationale": "Longer sentences mean air is moving well enough for speech."
         },
         {
           "id": "s4",
-          "text": "Her daughter usually calls on Sundays and can be reached then.",
+          "text": "Her daughter usually calls on Sundays.",
           "selectable": true,
-          "rationale": "A family contact is useful for a later discharge plan. A Sunday call does not help the emergency nurse tonight, and it is not a substitute for the fact that she lives alone. The name of a person who can come now would be the support fact to include."
+          "rationale": "A Sunday call is a later contact. It does not show how she responded this hour."
         }
       ],
       "correct": [
         "s1",
-        "s2",
         "s3"
       ],
       "step": "evaluate-outcomes"

@@ -6,18 +6,18 @@
     {
       "id": "history",
       "title": "History and Physical",
-      "body": "Luis Garcia, 2, has had watery diarrhea for two days. He arrived with his father. He last had a wet diaper early this morning. He will take small sips."
+      "body": "0800. Luis Garcia, 2, has had watery diarrhea for two days. He arrived with his father. He last had a wet diaper early this morning. He will take small sips."
     },
     {
       "id": "now",
-      "title": "Exam",
+      "title": "Nurses' Notes",
       "columns": [
         "Finding",
         "Detail"
       ],
       "rows": [
         [
-          "Mouth",
+          "0800. Mouth",
           "dry"
         ],
         [
@@ -45,7 +45,7 @@
       "tags": [
         "dehydration"
       ],
-      "stem": "The nurse is reviewing the client record. Which findings require follow-up? Select all that apply.",
+      "stem": "The nurse is reviewing the client record. Select 3 findings that require follow-up.",
       "rationale": "No wet diaper for many hours, a dry mouth with no tears, and a quiet period after being irritable require follow-up. Taking small sips is a strength. It does not require follow-up the way absent urine and a dry mouth do. Recognizing his father and reaching for him is a strength, not a dehydration finding. Takeaway: Follow hours without urine, a dry mouth with no tears, and a child who becomes quiet; small sips and recognizing a parent are strengths.",
       "type": "sata",
       "options": [
@@ -80,7 +80,8 @@
         "b",
         "e"
       ],
-      "step": "recognize-cues"
+      "step": "recognize-cues",
+      "selectCount": 3
     },
     {
       "id": "case-toddler-2",
@@ -125,36 +126,75 @@
       "subcategory": "basic-care",
       "difficulty": 3,
       "specialty": "peds",
-      "tags": [
-        "priority"
-      ],
-      "stem": "The father asks for a snack and the nurse has not started fluid. What is the priority?",
-      "rationale": "The priority is to start the ordered rehydration before the snack. Fluid replaces the deficit. A snack can follow. Giving the snack because the father asked first follows the order of the request, not the clinical order. A snack is reasonable after fluid is started. Discharge so he can snack at home sends home a child who has not had urine for hours. He is not ready to leave. A bath so he looks comfortable does not replace fluid. Comfort care can follow once he is drinking and making urine. Takeaway: Start the ordered rehydration before a snack, discharge, or a bath.",
-      "type": "multiple-choice",
-      "options": [
+      "step": "prioritize-hypotheses",
+      "type": "dropdown-cloze",
+      "stem": "The nurse completes the priority for this toddler.",
+      "rationale": "The nurse starts the ordered rehydration before a snack. Calling tomorrow delays fluid. Checking the diaper and weighing him are assessment steps, not the thing that should come before fluid. Takeaway: Ordered rehydration comes before the snack.",
+      "parts": [
         {
-          "id": "a",
-          "text": "Start the ordered rehydration before the snack.",
-          "rationale": "The ordered rehydration replaces the fluid deficit. A snack can follow once the sips are underway."
+          "kind": "text",
+          "text": "The nurse should "
         },
         {
-          "id": "b",
-          "text": "The snack, because the father asked first.",
-          "rationale": "The father asked for a snack first, and the clinical order is fluid. The request is honored after rehydration is started, not instead of it."
+          "kind": "blank",
+          "id": "b1",
+          "aria": "first action",
+          "options": [
+            {
+              "id": "fluid",
+              "text": "start the ordered rehydration",
+              "rationale": "A dry toddler needs the ordered fluid before food."
+            },
+            {
+              "id": "snack",
+              "text": "give the snack",
+              "rationale": "A snack is fine once fluid is going in. It is not the first step while he is dry."
+            },
+            {
+              "id": "tomorrow",
+              "text": "call the clinic tomorrow",
+              "rationale": "Dehydration is handled now. Tomorrow is too late for the first fluid."
+            }
+          ]
         },
         {
-          "id": "c",
-          "text": "Discharge so he can snack at home.",
-          "rationale": "He has not had urine for hours, so he is not ready to leave and snack at home. Discharge waits until he is drinking and making urine."
+          "kind": "text",
+          "text": " before "
         },
         {
-          "id": "d",
-          "text": "A bath, so he looks comfortable.",
-          "rationale": "A bath can make him look comfortable and does not replace fluid. It can wait until he is rehydrated."
+          "kind": "blank",
+          "id": "b2",
+          "aria": "what waits",
+          "options": [
+            {
+              "id": "snack",
+              "text": "offering a snack",
+              "rationale": "Food can follow once rehydration has started."
+            },
+            {
+              "id": "diaper",
+              "text": "checking the diaper",
+              "rationale": "The diaper is already part of the assessment. It is not what should wait behind the snack."
+            },
+            {
+              "id": "weight",
+              "text": "weighing him",
+              "rationale": "A weight is useful and does not replace starting the ordered fluid."
+            }
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "."
         }
       ],
-      "correct": "a",
-      "step": "prioritize-hypotheses"
+      "correct": {
+        "b1": "fluid",
+        "b2": "snack"
+      },
+      "tags": [
+        "priority"
+      ]
     },
     {
       "id": "case-toddler-4",
@@ -244,49 +284,55 @@
       "subcategory": "basic-care",
       "difficulty": 3,
       "specialty": "peds",
+      "step": "evaluate-outcomes",
+      "type": "highlight-text",
+      "stem": "The nurse reads the later note. Select the findings that show how the toddler responded.",
+      "rationale": "A wet diaper, less sleepiness, and a moister mouth show fluid is reaching him. Refusing every sip and becoming sleepier is the opposite response. Takeaway: A wet diaper and a more awake child show the fluid worked.",
+      "segments": [
+        {
+          "id": "lead",
+          "text": "After the ordered sips. ",
+          "selectable": false
+        },
+        {
+          "id": "s1",
+          "text": "A wet diaper is present. ",
+          "selectable": true,
+          "rationale": "Urine means fluid is reaching him."
+        },
+        {
+          "id": "s2",
+          "text": "He is less sleepy and the mouth is moister. ",
+          "selectable": true,
+          "rationale": "Waking up and a moister mouth are the response to fluid."
+        },
+        {
+          "id": "s3",
+          "text": "He refused every sip and is sleepier than at arrival.",
+          "selectable": true,
+          "rationale": "Refusal plus more sleepiness means fluid is not reaching him."
+        }
+      ],
+      "correct": [
+        "s1",
+        "s2"
+      ],
       "tags": [
         "dehydration"
       ],
-      "stem": "The nurse is caring for this client. Two hours later he has a wet diaper and a moist mouth. Which evaluation is correct?",
-      "rationale": "A wet diaper and a moist mouth mean fluid is reaching him. The sips and the diaper checks continue. One wet diaper does not mean the deficit is gone or that fluids can change to juice at home. Juice may appear later in limited amounts. Sips of rehydration solution continue. Nothing by mouth for the next few hours so the stomach can rest undoes the gain. A short rest after a vomit is reasonable, then sips restart. The stomach is not rested by withholding the fluid that is working. Slowing the sips to twice a shift because the wet diaper means he has had too much would match fluid overload, which is not this picture. Urine is the goal. Twice a shift would let the deficit return. Takeaway: A wet diaper and a moist mouth mean keep the sips and the diaper checks; do not switch to juice only, stop drinking, or slow the sips to twice a shift.",
-      "type": "multiple-choice",
-      "options": [
-        {
-          "id": "a",
-          "text": "Fluid is reaching him. Keep the sips and keep checking diapers.",
-          "rationale": "A wet diaper and a moist mouth are the outcomes wanted. Fluid is reaching him, and the sips and diaper checks continue."
-        },
-        {
-          "id": "b",
-          "text": "One wet diaper means the deficit is gone, so fluids can change to juice at home.",
-          "rationale": "A wet diaper is the sign wanted, and juice may appear later in limited amounts. One diaper does not end the deficit or make juice the only fluid. Sips of rehydration solution and diaper checks continue."
-        },
-        {
-          "id": "c",
-          "text": "He should have nothing by mouth for the next few hours so the stomach can rest.",
-          "rationale": "A short rest after a vomit is reasonable, then sips restart. Stopping for a few hours after a wet diaper and a moist mouth undoes the gain. The stomach is not rested by withholding the fluid that is working."
-        },
-        {
-          "id": "d",
-          "text": "The wet diaper means he has had too much, so the sips should slow to twice a shift.",
-          "rationale": "Slowing fluids is reasonable if he were fluid overloaded, which is not this picture. Urine is the goal. Twice a shift would let the deficit return. The current sip schedule continues."
-        }
-      ],
-      "correct": "a",
-      "step": "evaluate-outcomes",
       "update": {
         "note": "Two hours later Luis has a wet diaper and saliva is present.",
         "tabs": [
           {
             "id": "now",
-            "title": "Recheck",
+            "title": "Nurses' Notes",
             "columns": [
               "Finding",
               "Detail"
             ],
             "rows": [
               [
-                "Mouth",
+                "0900. Mouth",
                 "moist"
               ],
               [

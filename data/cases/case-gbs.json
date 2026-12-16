@@ -6,18 +6,18 @@
     {
       "id": "history",
       "title": "History and Physical",
-      "body": "Andre Brooks, 34, had a stomach illness two weeks ago. Over three days his feet, then his legs, became weak. He came to the unit because he stumbled. His cough is weaker than this morning."
+      "body": "0800. Andre Brooks, 34, had a stomach illness two weeks ago. Over three days his feet, then his legs, became weak. He came to the unit because he stumbled. His cough is weaker than this morning."
     },
     {
       "id": "now",
-      "title": "Now",
+      "title": "Nurses' Notes",
       "columns": [
         "Finding",
         "Detail"
       ],
       "rows": [
         [
-          "Weakness",
+          "0800. Weakness",
           "feet to thighs"
         ],
         [
@@ -45,7 +45,7 @@
       "tags": [
         "gbs"
       ],
-      "stem": "The nurse is reviewing the client record. Which findings require immediate follow-up? Select all that apply.",
+      "stem": "The nurse is reviewing the client record. Select 3 findings that require immediate follow-up.",
       "rationale": "Weakness that has climbed from the feet, a cough that is getting weaker, and a stomach illness two weeks ago require immediate follow-up. Speaking in sentences right now does not cancel the weak cough. Numbness in the toes that has been the same since yesterday is part of the neuro exam, and it is not the finding that needs immediate follow-up. New ascending weakness and a weaker cough do. Takeaway: Follow ascending weakness, a weaker cough, and a recent illness; current speech and stable toe numbness do not clear the airway risk.",
       "type": "sata",
       "options": [
@@ -80,7 +80,8 @@
         "b",
         "d"
       ],
-      "step": "recognize-cues"
+      "step": "recognize-cues",
+      "selectCount": 3
     },
     {
       "id": "case-gbs-2",
@@ -125,36 +126,51 @@
       "subcategory": "physiological-adaptation",
       "difficulty": 4,
       "specialty": "med-surg",
-      "tags": [
-        "priority"
-      ],
-      "stem": "Which action should the nurse take first?",
-      "rationale": "The first action is the airway and calling for help before the oxygen number looks terrible, because the cough is getting weaker. A walk in the hall to document remaining leg strength can exhaust the breathing muscles. A brief strength exam at the bedside is reasonable. Therapy comes after the airway is stable. A full meal now, because he may not eat well later, raises aspiration risk when the cough is weak. Calories are reasonable when the cough is strong and he is sitting up. A detailed family and travel history before anyone listens to the cough or counts the rate helps the diagnosis and can be gathered in parallel. It does not come before a respiratory check. Takeaway: A weaker cough is assessed and help is called before a walk, a large meal, or a long history.",
-      "type": "multiple-choice",
-      "options": [
+      "step": "prioritize-hypotheses",
+      "type": "matrix-mc",
+      "stem": "The nurse is reviewing actions for worsening Guillain-Barré. Choose whether each action is indicated now.",
+      "columns": [
         {
-          "id": "a",
-          "text": "The airway and calling for help before the oxygen number looks terrible.",
-          "rationale": "The weak cough is the priority. Help is called before the oxygen number looks terrible, because the breathing muscles may be failing."
+          "id": "yes",
+          "text": "Indicated now"
         },
         {
-          "id": "b",
-          "text": "A walk in the hall to document how much strength is left in the legs.",
-          "rationale": "A brief strength exam at the bedside is reasonable. Walking a client whose weakness is climbing, with a weaker cough, can exhaust the breathing muscles. Therapy comes after the airway is stable."
-        },
-        {
-          "id": "c",
-          "text": "A full meal now, because he may not eat well if the weakness continues.",
-          "rationale": "Calories matter, and a meal is reasonable when the cough is strong and he is sitting up. A weaker cough raises aspiration risk. He is not given a large meal before the breathing plan is set."
-        },
-        {
-          "id": "d",
-          "text": "A detailed family and travel history before anyone listens to the cough or counts the rate.",
-          "rationale": "History helps the diagnosis and can be gathered in parallel. It does not come before a respiratory check when the cough is getting weaker. The history would lead if breathing were clearly adequate."
+          "id": "no",
+          "text": "Not indicated"
         }
       ],
-      "correct": "a",
-      "step": "prioritize-hypotheses"
+      "rows": [
+        {
+          "id": "stay",
+          "text": "Stay and prepare airway support.",
+          "rationale": "Breathing muscles can fail. The nurse stays and has airway help ready."
+        },
+        {
+          "id": "call",
+          "text": "Call the provider before the saturation is very low.",
+          "rationale": "The call happens while she can still be supported, not after a crash."
+        },
+        {
+          "id": "wait",
+          "text": "Wait until the saturation looks terrible before calling.",
+          "rationale": "Waiting for a terrible saturation is how the airway is lost."
+        },
+        {
+          "id": "meal",
+          "text": "Start a full meal and leave the room.",
+          "rationale": "A meal and an empty room ignore the breathing risk."
+        }
+      ],
+      "correct": {
+        "stay": "yes",
+        "call": "yes",
+        "wait": "no",
+        "meal": "no"
+      },
+      "rationale": "Staying with airway support ready, and calling before the saturation is very low, are indicated. Waiting for a terrible saturation, or starting a meal and leaving, is not. Takeaway: Airway support and an early call are indicated; waiting and leaving are not.",
+      "tags": [
+        "priority"
+      ]
     },
     {
       "id": "case-gbs-4",
@@ -245,49 +261,55 @@
       "subcategory": "reduction-of-risk",
       "difficulty": 3,
       "specialty": "med-surg",
+      "step": "evaluate-outcomes",
+      "type": "highlight-text",
+      "stem": "The nurse reads the later note. Select the findings that show how she responded.",
+      "rationale": "Easier breathing with the nurse still counting breaths shows she is safer and still watched. Walking the hall alone because one reading looked better drops that watch. Takeaway: Safer this moment still means someone is counting breaths.",
+      "segments": [
+        {
+          "id": "lead",
+          "text": "After the airway plan. ",
+          "selectable": false
+        },
+        {
+          "id": "s1",
+          "text": "Breathing is easier than at the last check. ",
+          "selectable": true,
+          "rationale": "Easier breathing is the response that shows she is safer this moment."
+        },
+        {
+          "id": "s2",
+          "text": "The nurse is still counting breaths and staying close. ",
+          "selectable": true,
+          "rationale": "Continued watching is part of a safe response, because Guillain-Barré can worsen again."
+        },
+        {
+          "id": "s3",
+          "text": "She is walking the hall alone because one reading looked better.",
+          "selectable": true,
+          "rationale": "One better reading is welcome. Walking alone ends the watch too soon."
+        }
+      ],
+      "correct": [
+        "s1",
+        "s2"
+      ],
       "tags": [
         "airway"
       ],
-      "stem": "The nurse is caring for this client. After the team arrives he is on oxygen and can clear a small cough with help. What is the best evaluation?",
-      "rationale": "Oxygen and one small cough with help mean he is safer for this moment and still needs close watching. One better cough does not end the admission. Going home this afternoon if the family is ready to drive would be reasonable for a client whose breathing, cough, and strength are stable and whom the provider has discharged. One assisted cough is not that point. Waiting until the next shift for airway checks because he coughed with help spaces checks only after a long stable period with a strong cough. Surveillance continues. Deciding the weakness was overstated because he produced one cough with help erases ascending weakness on a single assisted cough. A stronger cough over time would support improvement. Takeaway: One assisted cough on oxygen is partial improvement; do not send him home, skip airway checks, or drop the diagnosis.",
-      "type": "multiple-choice",
-      "options": [
-        {
-          "id": "a",
-          "text": "He is safer for this moment and still needs close watching. One better cough does not end the admission.",
-          "rationale": "He is a little safer with oxygen and one assisted cough, and the watch continues. Partial improvement is not discharge."
-        },
-        {
-          "id": "b",
-          "text": "He can go home this afternoon if the family is ready to drive.",
-          "rationale": "Discharge with a ride is reasonable when breathing, cough, and strength are stable and the provider has discharged him. One assisted cough is not that point."
-        },
-        {
-          "id": "c",
-          "text": "Airway checks can wait until the next shift because he coughed with help.",
-          "rationale": "Spacing checks is reasonable after a long stable period with a strong cough. One assisted cough does not end surveillance. The cough, voice, and breathing are rechecked often."
-        },
-        {
-          "id": "d",
-          "text": "The weakness was overstated, because he produced one cough with help.",
-          "rationale": "A stronger cough over time would support improvement. One cough with help does not erase ascending weakness. The diagnosis is not dropped because of a single assisted cough."
-        }
-      ],
-      "correct": "a",
-      "step": "evaluate-outcomes",
       "update": {
         "note": "The rapid response team is present. He is on oxygen and coughs weakly with coaching.",
         "tabs": [
           {
             "id": "now",
-            "title": "After help",
+            "title": "Nurses' Notes",
             "columns": [
               "Finding",
               "Detail"
             ],
             "rows": [
               [
-                "Cough",
+                "0900. Cough",
                 "weak but present with help"
               ],
               [

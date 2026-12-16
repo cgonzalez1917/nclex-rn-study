@@ -6,7 +6,7 @@
     {
       "id": "history",
       "title": "History and Physical",
-      "body": "Robert Nguyen, 74, has heart failure. At home he gained 2.5 kg in three days, sleeps in a chair, and ran out of furosemide four days ago. He is not coughing pink foam. His legs are swollen."
+      "body": "0800. Robert Nguyen, 74, has heart failure. At home he gained 2.5 kg in three days, sleeps in a chair, and ran out of furosemide four days ago. He is not coughing pink foam. His legs are swollen."
     },
     {
       "id": "vitals",
@@ -17,7 +17,7 @@
       ],
       "rows": [
         [
-          "Blood pressure",
+          "0800. Blood pressure",
           "158/92"
         ],
         [
@@ -36,8 +36,8 @@
     },
     {
       "id": "exam",
-      "title": "Exam",
-      "body": "Crackles in the lower third of both lungs. Jugular veins visible while he sits up. Pitting edema of both legs. He can speak in short sentences."
+      "title": "Nurses' Notes",
+      "body": "0800. Crackles in the lower third of both lungs. Jugular veins visible while he sits up. Pitting edema of both legs. He can speak in short sentences."
     }
   ],
   "items": [
@@ -257,7 +257,7 @@
             ],
             "rows": [
               [
-                "Blood pressure",
+                "0900. Blood pressure",
                 "132/78"
               ],
               [
@@ -276,8 +276,8 @@
           },
           {
             "id": "exam",
-            "title": "Exam",
-            "body": "Crackles are gone. He slept with one pillow. Weight is down 1.4 kg. Potassium on this report is 3.6 mEq/L, reference 3.5 to 5.0. He can name his diuretic and the number that means he should call."
+            "title": "Nurses' Notes",
+            "body": "0900. Crackles are gone. He slept with one pillow. Weight is down 1.4 kg. Potassium on this report is 3.6 mEq/L, reference 3.5 to 5.0. He can name his diuretic and the number that means he should call."
           }
         ]
       },
@@ -290,9 +290,14 @@
       "subcategory": "physiological-adaptation",
       "difficulty": 2,
       "specialty": "med-surg",
-      "stem": "The nurse is reviewing the client record. Select the findings that show he is ready for the discharge teaching to stick.",
-      "rationale": "Clear lungs with sleep on one pillow, weight down 1.4 kg with potassium inside the report range, and naming the weight gain that means he should call show he is ready for the discharge teaching to stick. Naming the diuretic but planning to skip it on mornings when he has an appointment is the behavior that brought the fluid back. Naming the pill is a start. Calling before a skipped dose would be the teaching that stuck. Takeaway: Discharge teaching has stuck when the lungs are clear, the weight and potassium are acceptable, and he can name the call-back weight, not when he plans to skip the diuretic.",
+      "stem": "The nurse is reviewing the client record one hour after the ordered diuretic. Select the findings that show how his breathing and fluid responded.",
+      "rationale": "Clear lungs with sleep on one pillow, weight down 1.4 kg with potassium inside the report range, and naming the weight gain that means he should call show the fluid and the breathing responded. Naming the diuretic but planning to skip it on mornings when he has an appointment is the behavior that brought the fluid back. Naming the pill is a start. Calling before a skipped dose would be the teaching that stuck. Takeaway: The response is clear lungs, weight down with potassium in range, and a call-back weight he can name, not a plan to skip the diuretic.",
       "segments": [
+        {
+          "id": "lead",
+          "text": "One hour after the diuretic. ",
+          "selectable": false
+        },
         {
           "id": "s1",
           "text": "Crackles are gone and he slept with one pillow. ",

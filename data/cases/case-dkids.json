@@ -5,19 +5,19 @@
   "tabs": [
     {
       "id": "history",
-      "title": "History",
-      "body": "Elena Vasquez, 9 years old, has new type 1 diabetes. She has been drinking constantly and lost weight. Today she is breathing deeply and vomited twice. Her parents thought it was a stomach bug."
+      "title": "History and Physical",
+      "body": "0800. Elena Vasquez, 9 years old, has new type 1 diabetes. She has been drinking constantly and lost weight. Today she is breathing deeply and vomited twice. Her parents thought it was a stomach bug."
     },
     {
       "id": "vitals",
-      "title": "Vital signs",
+      "title": "Vital Signs",
       "columns": [
         "Measure",
         "Value"
       ],
       "rows": [
         [
-          "Blood pressure",
+          "0800. Blood pressure",
           "98/60"
         ],
         [
@@ -36,14 +36,14 @@
     },
     {
       "id": "labs",
-      "title": "Labs on this report",
+      "title": "Laboratory Results",
       "columns": [
         "Test",
         "Result"
       ],
       "rows": [
         [
-          "Glucose",
+          "0800. Glucose",
           "430 mg/dL"
         ],
         [
@@ -61,6 +61,10 @@
         [
           "Urine ketones",
           "Large"
+        ],
+        [
+          "How to read these",
+          "Use the laboratory report reference for this child's age."
         ]
       ]
     }
@@ -115,13 +119,13 @@
       "subcategory": "physiological-adaptation",
       "difficulty": 4,
       "specialty": "peds",
-      "stem": "Her potassium is 5.2 mEq/L (adult reference 3.5 to 5.0 mEq/L) before insulin. What is most important for the nurse to remember?",
-      "rationale": "Insulin may start because the potassium of 5.2 mEq/L is not low, and the level is rechecked because it will fall after insulin and fluids. The stem compares that number with the adult reference of 3.5 to 5.0 mEq/L already printed there. Holding insulin until the level is back to normal is correct when potassium is low, because insulin will push it lower. A level of 5.2 mEq/L is high enough to start insulin. Adding potassium to the first fluids so the level does not fall is the replacement step when the level is low or the protocol has reached that point. Adding it at 5.2 mEq/L is the wrong direction. Giving bicarbonate as the main treatment and starting insulin after the pH corrects is not routine first treatment. Bicarbonate is sometimes considered, when ordered, for severe acidosis with instability. Insulin and fluids treat the ketoacidosis. Takeaway: Do not delay insulin for a potassium of 5.2 mEq/L; recheck it because it will fall; do not add potassium while it is high, and do not replace insulin with bicarbonate.",
+      "stem": "Her potassium is 5.2 mEq/L on the pediatric laboratory report, and that report's reference does not mark the value as low, before insulin. What is most important for the nurse to remember?",
+      "rationale": "Insulin may start because the potassium of 5.2 mEq/L is not marked low on the pediatric report, and the level is rechecked because it will fall after insulin and fluids. Holding insulin until a later value is lower is the move when potassium is low. Adding potassium to the first fluids while the level is 5.2 mEq/L is the wrong direction. Bicarbonate is not routine first treatment. Insulin and fluids treat the ketoacidosis. Takeaway: Do not delay insulin when the pediatric report does not mark potassium low; recheck it because it will fall; do not add potassium while it is high, and do not replace insulin with bicarbonate.",
       "options": [
         {
           "id": "a",
-          "text": "Potassium is already above the reference range, so insulin is held until the level is back to normal.",
-          "rationale": "Holding insulin is correct when potassium is low, because insulin will push it lower. A level of 5.2 mEq/L is high enough to start insulin. The recheck is what catches the fall."
+          "text": "Insulin should wait until a later potassium is lower than this one.",
+          "rationale": "Holding insulin is the move when potassium is low, because insulin will push it lower. This report does not mark 5.2 mEq/L as low. The recheck is what catches the fall."
         },
         {
           "id": "b",
@@ -226,7 +230,7 @@
       "subcategory": "physiological-adaptation",
       "difficulty": 4,
       "specialty": "peds",
-      "stem": "The nurse is caring for this client. An hour later the potassium is 3.0 mEq/L and the glucose is 250 mg/dL. The insulin infusion is still running. Place the actions in order.",
+      "stem": "The nurse is caring for this client. An hour later the potassium is 3.0 mEq/L and the glucose is 250 mg/dL on the pediatric report reference for age. The insulin infusion is still running. Place the actions in order.",
       "rationale": "Potassium of 3.0 mEq/L with the insulin infusion still running is reported to the provider first. Insulin is then held or slowed as the new order says, so potassium is not driven lower. The ordered potassium replacement is given with the cardiac monitor on. Potassium and glucose are rechecked on the protocol schedule. Speeding the insulin, or rechecking only once and stopping, leaves the low potassium untreated. Takeaway: A potassium of 3.0 mEq/L on a running insulin infusion is reported, the insulin is held or slowed as ordered, potassium is replaced, and both numbers are rechecked.",
       "options": [
         {
@@ -261,14 +265,14 @@
         "tabs": [
           {
             "id": "labs",
-            "title": "Labs",
+            "title": "Laboratory Results",
             "columns": [
               "Test",
               "Result"
             ],
             "rows": [
               [
-                "Glucose",
+                "0900. Glucose",
                 "190 mg/dL"
               ],
               [
@@ -287,8 +291,8 @@
           },
           {
             "id": "history",
-            "title": "Now",
-            "body": "She is more awake, the deep breathing has eased, and she has not vomited again. The parents are asking what to watch at home."
+            "title": "Nurses' Notes",
+            "body": "0900. She is more awake, the deep breathing has eased, and she has not vomited again. The parents are asking what to watch at home."
           }
         ]
       },

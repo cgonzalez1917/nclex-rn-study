@@ -6,18 +6,18 @@
     {
       "id": "history",
       "title": "History and Physical",
-      "body": "Elena Vasquez, 54, was admitted with severe pancreatitis. She is now intubated. The chest film shows new bilateral infiltrates. She has no history of heart failure, and the provider notes the heart size is normal. The ventilator is already on a high oxygen setting."
+      "body": "0800. Elena Vasquez, 54, was admitted with severe pancreatitis. She is now intubated. The chest film shows new bilateral infiltrates. She has no history of heart failure, and the provider notes the heart size is normal. The ventilator is already on a high oxygen setting."
     },
     {
       "id": "vitals",
-      "title": "Ventilator and vitals",
+      "title": "Vital Signs",
       "columns": [
         "Measure",
         "Value"
       ],
       "rows": [
         [
-          "Oxygen saturation",
+          "0800. Oxygen saturation",
           "86 percent"
         ],
         [
@@ -40,8 +40,8 @@
     },
     {
       "id": "gas",
-      "title": "Gas",
-      "body": "PaO2 is 55 mm Hg on the current high oxygen setting. pH is 7.33 (adult reference 7.35 to 7.45). PaCO2 is 42 mm Hg (adult reference 35 to 45 mm Hg). She is restless and triggering the ventilator out of sync."
+      "title": "Laboratory Results",
+      "body": "0800. PaO2 is 55 mm Hg on the current high oxygen setting. pH is 7.33 (adult reference 7.35 to 7.45). PaCO2 is 42 mm Hg (adult reference 35 to 45 mm Hg). She is restless and triggering the ventilator out of sync."
     }
   ],
   "items": [
@@ -240,14 +240,14 @@
         "tabs": [
           {
             "id": "vitals",
-            "title": "Ventilator and vitals",
+            "title": "Vital Signs",
             "columns": [
               "Measure",
               "Value"
             ],
             "rows": [
               [
-                "Oxygen saturation",
+                "0900. Oxygen saturation",
                 "93 percent"
               ],
               [
@@ -266,8 +266,8 @@
           },
           {
             "id": "gas",
-            "title": "Gas",
-            "body": "PaO2 is 78 mm Hg. She is synchronous with the ventilator. Urine output is present. The family has been updated."
+            "title": "Laboratory Results",
+            "body": "0900. PaO2 is 78 mm Hg. She is synchronous with the ventilator. Urine output is present. The family has been updated."
           }
         ]
       },
