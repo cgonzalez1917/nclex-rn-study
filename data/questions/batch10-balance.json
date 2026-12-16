@@ -1,39 +1,91 @@
 [
   {
     "id": "b10-moc-01",
-    "type": "multiple-choice",
+    "type": "matrix-mc",
     "category": "safe-effective-care",
     "subcategory": "management-of-care",
-    "difficulty": 3,
+    "difficulty": 4,
     "specialty": "med-surg",
     "tags": [
-      "priority"
+      "priority",
+      "admission"
     ],
-    "stem": "The nurse has just received report. Which client should the nurse see first?",
-    "rationale": "A respiratory rate of 32 with new restlessness is an early warning even when the blood pressure is still 122/78. That client is seen first. The stable client with pain rated 4 out of 10 still needs the oral analgesic that is due, after the unstable client is seen. Discharge teaching for a client who leaves tomorrow afternoon is real work and can follow. Changing a television channel is a comfort request and does not outrank a new change in breathing. Takeaway: See the client with a climbing respiratory rate and new restlessness before stable pain, discharge teaching, or a comfort request.",
-    "options": [
+    "stem": "The nurse is admitting a client whose respiratory rate is 32, who is newly restless, and whose blood pressure is 122/78. For each admission order, choose high priority or low priority.",
+    "rationale": "A respiratory rate of 32 with new restlessness is acted on now even though the blood pressure is still 122/78. Vital signs with a call to the provider, oxygen if the saturation is low, staying with the client, an allergy check before the first dose, and a rapid response if the client worsens are high priority. Tomorrow's discharge packet, a television channel, tomorrow's menu, a clinic visit four weeks away, and arranging photographs are real tasks that can wait. Takeaway: Treat the breathing change, oxygen, presence, allergies, and a worsening trend as high priority. Comfort and future paperwork are low priority.",
+    "columns": [
       {
-        "id": "a",
-        "text": "A client with a respiratory rate of 32, new restlessness, and a blood pressure of 122/78.",
-        "rationale": "The rate and the new restlessness are the unstable change. A still-acceptable pressure does not make this client wait."
+        "id": "high",
+        "text": "High priority"
       },
       {
-        "id": "b",
-        "text": "A stable client with pain rated 4 out of 10 whose oral analgesic is due now.",
-        "rationale": "The analgesic is due and should be given. The client is stable, so this is not the first visit."
-      },
-      {
-        "id": "c",
-        "text": "A client who leaves tomorrow afternoon and wants the discharge packet reviewed.",
-        "rationale": "Discharge teaching is real work and can follow the client whose breathing has changed."
-      },
-      {
-        "id": "d",
-        "text": "A client who is asking for the television channel to be changed.",
-        "rationale": "A comfort request can be met. It does not outrank a new change in breathing."
+        "id": "low",
+        "text": "Low priority"
       }
     ],
-    "correct": "a"
+    "rows": [
+      {
+        "id": "vitals",
+        "text": "Obtain vital signs now and tell the provider the respiratory rate is 32 with new restlessness.",
+        "rationale": "The rate and the new restlessness are the reason for admission concern. The provider needs those numbers now, even though the blood pressure is still acceptable."
+      },
+      {
+        "id": "oxygen",
+        "text": "Give oxygen if the saturation is low or oxygen is ordered, and raise the head of the bed.",
+        "rationale": "Supporting oxygenation and an upright position address the breathing change. They are not saved for later in the admission."
+      },
+      {
+        "id": "stay",
+        "text": "Stay with the client until breathing is easier or more help has arrived.",
+        "rationale": "A client with a fast rate and new restlessness is not left to finish the rest of the admission paperwork alone."
+      },
+      {
+        "id": "allergy",
+        "text": "Confirm allergies before the first medication is given.",
+        "rationale": "The first dose is unsafe without an allergy check. That check comes before routine comfort tasks."
+      },
+      {
+        "id": "rapid",
+        "text": "Call a rapid response if the respiratory rate stays high or the client becomes harder to wake.",
+        "rationale": "A pulse is still present, and a climbing rate or a falling level of consciousness is a rapid-response call rather than a later note."
+      },
+      {
+        "id": "packet",
+        "text": "Complete the discharge teaching packet that is planned for tomorrow afternoon.",
+        "rationale": "Discharge teaching tomorrow is real work. It does not come before the breathing change."
+      },
+      {
+        "id": "tv",
+        "text": "Change the television to the channel the client requested.",
+        "rationale": "A channel change is a comfort request. It can be done after the client is stable."
+      },
+      {
+        "id": "menu",
+        "text": "Collect the breakfast menu for tomorrow.",
+        "rationale": "Tomorrow's menu does not change what the nurse does about the respiratory rate tonight."
+      },
+      {
+        "id": "clinic",
+        "text": "Schedule a routine clinic visit for four weeks from now.",
+        "rationale": "A visit a month away is planning. It is not part of stabilizing this admission."
+      },
+      {
+        "id": "photos",
+        "text": "Arrange the family's photographs on the bedside table.",
+        "rationale": "Straightening photographs is a kindness. It is not a clinical priority during restless tachypnea."
+      }
+    ],
+    "correct": {
+      "vitals": "high",
+      "oxygen": "high",
+      "stay": "high",
+      "allergy": "high",
+      "rapid": "high",
+      "packet": "low",
+      "tv": "low",
+      "menu": "low",
+      "clinic": "low",
+      "photos": "low"
+    }
   },
   {
     "id": "b10-moc-02",
@@ -506,7 +558,7 @@
       "veracity"
     ],
     "stem": "The nurse knows a new test result is abnormal. A colleague says to tell the client the result was normal so the client stays calm. What should the nurse do?",
-    "rationale": "The nurse tells the client the abnormal result in plain words and stays for questions. Saying the result was normal to keep the client calm is a lie. Charting the true result and telling the client it was normal splits the record from the person. Waiting until a family member is free so the nurse does not have to give the news delays the truth. Takeaway: Tell the client an abnormal result in plain words and stay. Do not substitute a calming lie or hand the news off to avoid it.",
+    "rationale": "The nurse tells the client the abnormal result in plain words and stays for questions. Saying the result was normal to keep the client calm is a lie. Asking how the client feels and mentioning the result only if the client brings it up avoids the truth. Waiting until a family member is free so the nurse does not have to give the news delays it. Takeaway: Tell the client an abnormal result in plain words and stay. Do not hide it behind a calming lie or wait for the client to ask.",
     "options": [
       {
         "id": "a",
@@ -520,8 +572,8 @@
       },
       {
         "id": "c",
-        "text": "Chart the abnormal result and tell the client it was normal until the family arrives.",
-        "rationale": "The chart and the client then disagree. The family arrival does not justify the lie."
+        "text": "Ask how the client is feeling and bring up the result only if the client asks about it.",
+        "rationale": "Waiting for the client to raise the result avoids the conversation. The nurse still owes the client the truth."
       },
       {
         "id": "d",
@@ -759,7 +811,7 @@
       "easy"
     ],
     "stem": "The nurse sees a small flame in a trash can in a room where a client is using oxygen. The client can walk. What should the nurse do first?",
-    "rationale": "The client who can walk is moved away from the flame first, and the oxygen flow is kept from pointing at the fire. Shutting off oxygen for the entire hospital zone before the client is moved can cut oxygen to other people and is not the first move. Activating the alarm and leaving the client in the room until the fire team arrives sounds the alarm and skips the rescue. Finishing the end-of-shift summary before anyone leaves the room puts the note ahead of the person. Takeaway: Move the client away from the flame first, and do not leave oxygen flowing toward it.",
+    "rationale": "The client who can walk is moved away from the flame first, and the oxygen flow is kept from pointing at the fire. Shutting off oxygen for the entire hospital zone before the client is moved can cut oxygen to other people and is not the first move. Activating the alarm and leaving the client in the room until the fire team arrives sounds the alarm and skips the rescue. Offering a clean pair of socks does not address the flame. Takeaway: Move the client away from the flame first, and do not leave oxygen flowing toward it.",
     "options": [
       {
         "id": "a",
@@ -778,8 +830,8 @@
       },
       {
         "id": "d",
-        "text": "Finish the end-of-shift summary in the room before moving the client.",
-        "rationale": "The summary is written after the client is away from the flame. Charting first leaves the client beside the fire."
+        "text": "Offer the client a clean pair of socks from the linen cart.",
+        "rationale": "Clean socks are a comfort task for another time. They do not move the client away from the flame."
       }
     ],
     "correct": "a"
@@ -1055,7 +1107,7 @@
       "easy"
     ],
     "stem": "The nurse is teaching a new parent about a newborn's color in the first hour. Which statement should the nurse use?",
-    "rationale": "Blue hands and feet with a pink body can be normal early, and a blue trunk is reported. Teaching that a blue trunk with pink hands is the expected pattern swaps the finding. Saying any blue color can wait until the next day misses a blue trunk. Photographing the hands for a baby book and skipping every other check does not look at the trunk. Takeaway: Blue hands with a pink body can be ordinary. Report a blue trunk.",
+    "rationale": "Blue hands and feet with a pink body can be normal early, and a blue trunk is reported. Teaching that a blue trunk with pink hands is the expected pattern swaps the finding. Reporting blue hands with a pink body as urgently as a blue trunk overcalls a finding that can be ordinary. Rubbing lotion on the hands does not explain the color. Takeaway: Blue hands with a pink body can be ordinary. Report a blue trunk.",
     "options": [
       {
         "id": "a",
@@ -1069,13 +1121,13 @@
       },
       {
         "id": "c",
-        "text": "Any blue color can wait until the next day's visit.",
-        "rationale": "Waiting a day is not the plan for a blue trunk. Blue hands with a pink body are the finding that can be ordinary."
+        "text": "Blue hands with a pink body should be reported with the same urgency as a blue trunk.",
+        "rationale": "Blue hands with a pink body can be ordinary early color. They do not need the same urgent report as a blue trunk."
       },
       {
         "id": "d",
-        "text": "Photograph the blue hands for the baby book and skip any other check.",
-        "rationale": "A photo does not replace looking at the trunk or reporting a blue trunk. Blue hands with a pink body can be ordinary, and that is not a reason to skip the rest of the check."
+        "text": "Tell the parent to rub lotion on the blue hands.",
+        "rationale": "Lotion does not explain newborn color. Blue hands with a pink body can be ordinary, and a blue trunk is still reported."
       }
     ],
     "correct": "a"
@@ -1519,7 +1571,7 @@
       "easy"
     ],
     "stem": "The nurse is caring for a client who rates pain at 7 out of 10 and asks for the ordered analgesic, which is due. The incision looks neat. The bladder is not full and the sheet is smooth. Respirations are 16. What should the nurse do?",
-    "rationale": "The client rates the pain at 7 and the analgesic is due, with a respiratory rate of 16, an empty bladder, and a smooth sheet, so the rating is accepted and the dose is given. Reassessing in two hours because the incision looks neat uses the wound's appearance instead of the client's number. Offering only a position change and holding the dose until the next day delays a due dose. Charting the pain as mild because the incision looks neat replaces the report with the nurse's impression. Takeaway: Give the due analgesic for a reported 7 when breathing is acceptable. A neat incision does not lower the rating.",
+    "rationale": "The client rates the pain at 7 and the analgesic is due, with a respiratory rate of 16, an empty bladder, and a smooth sheet, so the rating is accepted and the dose is given. Reassessing in two hours because the incision looks neat uses the wound's appearance instead of the client's number. Offering only a position change and holding the dose until the next day delays a due dose. A compliment and a fresh pair of socks do not treat the pain. Takeaway: Give the due analgesic for a reported 7 when breathing is acceptable. A neat incision does not lower the rating.",
     "options": [
       {
         "id": "a",
@@ -1538,8 +1590,8 @@
       },
       {
         "id": "d",
-        "text": "Chart the pain as mild because the incision looks neat.",
-        "rationale": "A neat incision is not a reason to replace the client's rating with a milder number."
+        "text": "Compliment the neat incision and offer the client a fresh pair of socks.",
+        "rationale": "A compliment and clean socks do not treat pain the client rates at 7. The incision's appearance is not the pain rating."
       }
     ],
     "correct": "a"
@@ -1628,7 +1680,7 @@
       "transfusion"
     ],
     "stem": "The nurse is preparing a red-cell transfusion. Which actions should the nurse take? Select all that apply.",
-    "rationale": "Two qualified people match the blood to the band and the bag, the nurse stays for the first minutes, and back pain with fever and a falling pressure means the blood stops and the vein is kept open with normal saline through new tubing. Warming the unit in a microwave is not how blood is warmed. Adding the scheduled antibiotic into the blood tubing runs a drug through the blood line. Takeaway: Match the blood with a second person, stay for the first minutes, and stop the unit for back pain, fever, and a falling pressure. Do not microwave the blood or add a drug to the line.",
+    "rationale": "Two qualified people match the blood to the band and the bag, the nurse stays for the first minutes, and back pain with fever and a falling pressure means the blood stops and the vein is kept open with normal saline through new tubing. Leaving for another medication pass during those first minutes misses a reaction. Adding the scheduled antibiotic into the blood tubing runs a drug through the blood line. Takeaway: Match the blood with a second person, stay for the first minutes, and stop the unit for back pain, fever, and a falling pressure. Do not leave during that window or add a drug to the line.",
     "options": [
       {
         "id": "a",
@@ -1647,8 +1699,8 @@
       },
       {
         "id": "d",
-        "text": "Warm the unit in a microwave so it is comfortable.",
-        "rationale": "A microwave is not how blood is warmed."
+        "text": "Start the blood and leave for the first 15 minutes to finish another medication pass.",
+        "rationale": "Another medication pass can follow. The first minutes of a transfusion are when the nurse stays with the client."
       },
       {
         "id": "e",
@@ -1890,7 +1942,7 @@
       "easy"
     ],
     "stem": "The nurse is about to give a scheduled oral medication on hospital day 3. Which action should the nurse take?",
-    "rationale": "On day 3 the nurse still checks the client, the drug, the dose, the route, and the allergies before giving the dose. Skipping the allergy check because the client has been here for three days assumes allergies cannot be newly recognized. Giving a dose that was already pulled and confirming the name only if the client objects gives the drug before the check. Charting the dose as given and deciding later whether to open the package records a drug that may never be given. Takeaway: Check the person, the drug, the dose, the route, and allergies before the dose, including on day 3.",
+    "rationale": "On day 3 the nurse still checks the client, the drug, the dose, the route, and the allergies before giving the dose. Skipping the allergy check because the client has been here for three days assumes allergies cannot be newly recognized. Giving a dose that was already pulled and confirming the name only if the client objects gives the drug before the check. Asking about applesauce or pudding and leaving the package closed does not complete those checks. Takeaway: Check the person, the drug, the dose, the route, and allergies before the dose, including on day 3.",
     "options": [
       {
         "id": "a",
@@ -1909,8 +1961,8 @@
       },
       {
         "id": "d",
-        "text": "Chart the dose as given, then decide later whether to open the package.",
-        "rationale": "The record follows the dose. Charting first documents a drug that may never be given."
+        "text": "Ask whether the client wants the tablet with applesauce or with pudding, and leave the package closed.",
+        "rationale": "A food preference does not identify the client or check the drug. The package still has to be checked before it is given."
       }
     ],
     "correct": "a"
@@ -1962,7 +2014,7 @@
       "laboratory"
     ],
     "stem": "The nurse is caring for a client who needs a peak and a trough that the lab has timed. The phlebotomist arrives an hour early and offers to draw both now. What should the nurse do?",
-    "rationale": "The peak and the trough are drawn at the times the lab named. Drawing both now so the phlebotomist does not return makes one early visit and loses the timing. Skipping the levels because the client feels well cancels an ordered check. Drawing the trough at the peak time and labeling it as the trough records the wrong moment. Takeaway: Draw the peak and the trough at the times the lab named, not at a convenient early visit.",
+    "rationale": "The peak and the trough are drawn at the times the lab named. Drawing both now so the phlebotomist does not return makes one early visit and loses the timing. Skipping the levels because the client feels well cancels an ordered check. Drawing only the peak on this early visit and saving the trough for later still collects the peak at the wrong time. Takeaway: Draw the peak and the trough at the times the lab named, not at a convenient early visit.",
     "options": [
       {
         "id": "a",
@@ -1981,8 +2033,8 @@
       },
       {
         "id": "d",
-        "text": "Draw the trough at the peak time and label it as the trough.",
-        "rationale": "The label has to match the real time. Swapping the names makes the result unreadable."
+        "text": "Draw the peak on this early visit and schedule the trough for the time the lab named.",
+        "rationale": "The trough can wait for its named time. The peak is not due on this early visit either, so half of the pair is still drawn at the wrong moment."
       }
     ],
     "correct": "a"
@@ -2363,39 +2415,91 @@
   },
   {
     "id": "b10-adapt-02",
-    "type": "multiple-choice",
+    "type": "matrix-mc",
     "category": "physiological",
     "subcategory": "physiological-adaptation",
     "difficulty": 4,
     "specialty": "med-surg",
     "tags": [
-      "oncology"
+      "oncology",
+      "priority"
     ],
-    "stem": "The nurse is caring for a client with lung cancer. The face and arms are swollen, the neck veins stand out, and shortness of breath is worse when the client lies flat. What should the nurse do first?",
-    "rationale": "Face and arm swelling, standing neck veins, and shortness of breath that is worse when flat, in a client with lung cancer, can be superior vena cava syndrome. The nurse sits the client up, gives oxygen if it is needed or ordered, and calls. Laying the client flat to reduce facial swelling makes the breathing worse. Treating only the arm as an infiltrated IV misses the face, the neck veins, and the breathing. A clinic visit later misses an emergency that is happening now. Takeaway: Sit the client up, support oxygen, and call. Do not lay this client flat or file the swelling as a simple IV problem.",
-    "options": [
+    "stem": "The nurse is admitting a client with lung cancer. The face and arms are swollen, the neck veins stand out, and shortness of breath is worse when the client lies flat. For each admission order, choose high priority or low priority.",
+    "rationale": "Face and arm swelling, standing neck veins, and breathlessness that is worse when flat can be superior vena cava syndrome. Sitting up, oxygen when needed, a call that includes the cancer history, a repeat breathing check, and staying until the plan starts are high priority. A routine lab already set for next month, appearance teaching for next week, a newspaper, tomorrow's breakfast card, and an afternoon volunteer visit can wait. Takeaway: Sit the client up, support oxygen, and call now. Appearance, meals, and later appointments are low priority.",
+    "columns": [
       {
-        "id": "a",
-        "text": "Sit the client up, give oxygen if the saturation is low or oxygen is ordered, and notify the provider.",
-        "rationale": "Upright position and oxygen, plus a call that includes the cancer history, match this emergency."
+        "id": "high",
+        "text": "High priority"
       },
       {
-        "id": "b",
-        "text": "Lay the client flat to reduce swelling in the face.",
-        "rationale": "Flat makes this breathlessness worse. The client sits up."
-      },
-      {
-        "id": "c",
-        "text": "Treat the arm swelling as a peripheral IV infiltration and restart the IV in the other arm only.",
-        "rationale": "An infiltrated IV can swell one arm. Face swelling, neck veins, and worse breathing when flat are a different problem."
-      },
-      {
-        "id": "d",
-        "text": "Schedule the swelling to be rechecked at the next clinic visit.",
-        "rationale": "A later clinic visit misses an emergency that is happening now."
+        "id": "low",
+        "text": "Low priority"
       }
     ],
-    "correct": "a"
+    "rows": [
+      {
+        "id": "upright",
+        "text": "Keep the head of the bed up rather than leaving the client flat.",
+        "rationale": "Breathlessness is worse when this client is flat. An upright position is part of the immediate plan, not a later comfort choice."
+      },
+      {
+        "id": "oxygen",
+        "text": "Give oxygen if the saturation is low or oxygen is ordered.",
+        "rationale": "Oxygen, when the saturation is low or an order is already written, supports breathing while the cause is being addressed."
+      },
+      {
+        "id": "call",
+        "text": "Notify the provider now and include the lung cancer history, the new swelling, and the breathing.",
+        "rationale": "The provider needs the cancer history with the new swelling and the breathing change in the same call. A later message misses the emergency."
+      },
+      {
+        "id": "recheck",
+        "text": "Reassess work of breathing and the neck veins after the client is sitting up.",
+        "rationale": "The reassessment shows whether sitting up is enough or the client is still worsening. It is part of the same response, not a next-day task."
+      },
+      {
+        "id": "stay",
+        "text": "Stay with the client until the provider's plan is underway.",
+        "rationale": "This picture can worsen quickly. The nurse does not leave to finish low-priority admission tasks first."
+      },
+      {
+        "id": "labs",
+        "text": "Leave the routine lab draw that is already scheduled for next month on that date.",
+        "rationale": "Next month's routine draw does not evaluate today's swelling and breathing. It stays on its date."
+      },
+      {
+        "id": "hair",
+        "text": "Offer teaching about hair and appearance changes for a session next week.",
+        "rationale": "Appearance teaching matters to the client and can be scheduled. It does not come before oxygenation and the call."
+      },
+      {
+        "id": "paper",
+        "text": "Bring the newspaper the client asked for.",
+        "rationale": "A newspaper is a comfort request. It waits until breathing and the provider call are underway."
+      },
+      {
+        "id": "card",
+        "text": "Update the breakfast preference card for tomorrow.",
+        "rationale": "Tomorrow's meal card is admission paperwork. It does not change the breathing plan tonight."
+      },
+      {
+        "id": "visit",
+        "text": "Arrange an afternoon volunteer visit for company.",
+        "rationale": "Company later in the day can be kind. It is not the response to swelling and breathlessness now."
+      }
+    ],
+    "correct": {
+      "upright": "high",
+      "oxygen": "high",
+      "call": "high",
+      "recheck": "high",
+      "stay": "high",
+      "labs": "low",
+      "hair": "low",
+      "paper": "low",
+      "card": "low",
+      "visit": "low"
+    }
   },
   {
     "id": "b10-adapt-03",
@@ -2610,7 +2714,7 @@
       "easy"
     ],
     "stem": "The nurse is caring for a client the evening after a thyroidectomy. The voice is clear, there is no tingling, and the calcium is 9.4 mg/dL (reference 9 to 10.5 mg/dL). The family asks to send the emergency airway tray out of the room so it looks less cluttered. What should the nurse do?",
-    "rationale": "Swelling and low calcium are early risks after thyroid surgery, so the airway supplies stay in the room even when the voice is clear and the calcium is inside the reference range. Moving the tray to the nurses' station means a delay if the voice changes. Sending it to central supply and planning to recheck at the next routine assessment leaves the room without the equipment during the highest-risk hours. A parking brochure does not replace the tray. Takeaway: Keep airway supplies in the room after thyroidectomy, even when the first evening looks calm.",
+    "rationale": "Swelling and a later drop in calcium are early risks after thyroid surgery, so the airway supplies stay in the room even when the voice is clear and the calcium is 9.4 mg/dL, inside the reference range of 9 to 10.5. Telling the family the level cannot fall later overreads one result that is normal right now. Teaching how the incision will look next week, and saving the tray question for morning, delays the answer. An extra blanket for the chair does not decide where the supplies belong. Takeaway: Keep the airway supplies in the room the evening after thyroidectomy, even when the first check looks calm.",
     "options": [
       {
         "id": "a",
@@ -2619,18 +2723,18 @@
       },
       {
         "id": "b",
-        "text": "Move the tray to the nurses' station and bring it back if the voice changes.",
-        "rationale": "The station is nearby, and that still adds a delay. The supplies belong in the room while the early risk is present."
+        "text": "Tell the family a calcium inside the reference range means the level cannot fall later tonight.",
+        "rationale": "A value of 9.4 mg/dL is inside 9 to 10.5 now. It does not promise the level will stay there, and it does not answer the request to remove the tray."
       },
       {
         "id": "c",
-        "text": "Send the tray to central supply and recheck the voice at the next scheduled assessment.",
-        "rationale": "A later voice check is reasonable in addition to keeping the tray. Sending the tray away removes the setup the check might need."
+        "text": "Spend this visit on how the incision will look next week, and answer the tray question in the morning.",
+        "rationale": "Incision teaching can wait. The question about the airway supplies needs an answer this evening."
       },
       {
         "id": "d",
-        "text": "Give the family a parking brochure and take the tray to the lounge.",
-        "rationale": "A brochure answers a different question. It does not take the place of airway supplies after thyroid surgery."
+        "text": "Offer the family an extra blanket for the chair.",
+        "rationale": "An extra blanket is a comfort measure. It does not decide whether the airway supplies stay in the room."
       }
     ],
     "correct": "a"
