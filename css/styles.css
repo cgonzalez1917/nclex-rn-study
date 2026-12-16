@@ -482,6 +482,7 @@ th { background: #f7f3eb; }
   border: 1px solid var(--line);
   border-radius: 12px;
 }
+.exhibit .rhythm-figure { margin-bottom: 0.2rem; }
 .rhythm-caption, .source-line { color: var(--muted); font-size: 0.92rem; }
 .source-line a { color: var(--accent-dark); }
 .note-list { display: grid; gap: 0.7rem; }

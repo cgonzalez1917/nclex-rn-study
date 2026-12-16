@@ -19,7 +19,7 @@ Shared fields on every scored item:
 - `stem`: the question, in your own words.
 - `rationale`: the overall teaching point.
 - `lead` (optional): a sentence shown above an exhibit.
-- `exhibit` (optional): `{ "title", "body" }` or `{ "title", "columns", "rows" }`.
+- `exhibit` (optional): `{ "title", "body" }`, `{ "title", "columns", "rows" }`, or `{ "title", "strip" }`. A strip is `{ "kind": "ecg", "pattern" }` or `{ "kind": "fhr", "pattern" }`. The page draws an original SVG from that spec. ECG patterns include `normal-sinus`, `sinus-bradycardia`, `sinus-tachycardia`, `atrial-fibrillation`, `atrial-flutter`, `first-degree-av-block`, `second-degree-type-i`, `second-degree-type-ii`, `third-degree`, `pvcs`, `ventricular-tachycardia`, `ventricular-fibrillation`, and `asystole`. Fetal patterns include `category-i`, `early-decelerations`, `late-decelerations`, `variable-decelerations`, `prolonged-deceleration`, and `category-iii`. The visible label does not name the pattern.
 - `tags` (optional): lowercase words. Practice can filter with `practice.html?tag=` plus `sub`.
 - `specialty` (optional): one of `med-surg`, `critical-care`, `peds`, `maternity`, `psych`, `community`, `fundamentals`. Practice can filter on it. Leave it off when a question is not tied to one of these areas.
 - `sources` (optional): array of `{ "label", "url" }`. Shown under the rationale. Every URL must be `https` and must be a free official or open source: NCSBN, CDC, FDA or DailyMed, USPSTF, AHA or ASA, CMS, NIH or MedlinePlus, StatPearls or NCBI Bookshelf, OpenStax, WHO, or AHRQ. Do not cite a commercial textbook or a test-prep book. Cite a source only for a fact you checked in it.
