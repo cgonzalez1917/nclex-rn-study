@@ -1277,33 +1277,39 @@
     "subcategory": "physiological-adaptation",
     "difficulty": 5,
     "specialty": "critical-care",
-    "stem": "The nurse is caring for this client. A monitored client becomes unresponsive. There is no pulse and no normal breathing, and the monitor shows ventricular fibrillation. Place the actions in order, first to last.",
-    "rationale": "The client is unresponsive, with no pulse, no normal breathing, and ventricular fibrillation on the monitor. The keyed order is to check responsiveness, then breathing and the pulse for no more than 10 seconds, shout for help and have someone bring the defibrillator, start chest compressions, and clear the bed and defibrillate when the device is ready and the rhythm is still ventricular fibrillation. Calling for the device before that brief check treats the monitor alarm as the whole assessment. Starting compressions before anyone is sent for the defibrillator delays the shock. Shocking before compressions, while the defibrillator is not in the room, delays circulation. Takeaway: For pulseless ventricular fibrillation, confirm quickly, get the defibrillator, start compressions, and shock when the device is ready.",
+    "stem": "The nurse finds a monitored client unresponsive. The cardiac monitor shows what appears to be ventricular fibrillation. Place the actions in order, first to last.",
+    "rationale": "For an unresponsive adult, the healthcare provider checks responsiveness first, then shouts for help, activates the response team, and sends someone for the defibrillator before the pulse check so the device is already on the way. Breathing and the pulse are then checked together for no more than 10 seconds. Chest compressions start once that check shows no pulse or no normal breathing. The client is cleared and defibrillated when the device is ready and the rhythm is still ventricular fibrillation. Checking the pulse before anyone is sent for the defibrillator delays the shock. Starting compressions before that brief check treats the monitor picture as proof of arrest. Delivering the shock before compressions, while the defibrillator is still on the way, delays circulation. Takeaway: Responsiveness, then help and the defibrillator, then a breathing and pulse check of no more than 10 seconds, then compressions, then a shock when the device is ready and the rhythm is still ventricular fibrillation.",
     "options": [
       {
-        "id": "confirm",
-        "text": "Check responsiveness, then check breathing and the pulse for no more than 10 seconds.",
-        "rationale": "Responsiveness is checked, then breathing and the pulse together for no more than 10 seconds. The monitor alone is not enough."
+        "id": "resp",
+        "text": "Check responsiveness.",
+        "rationale": "Responsiveness is first. Treating the monitor picture as an arrest before this check can start the wrong sequence on a client who can still respond."
       },
       {
         "id": "call",
-        "text": "Shout for help and have someone bring the defibrillator.",
-        "rationale": "Help is shouted for and someone brings the defibrillator. A shockable rhythm needs the device and more hands."
+        "text": "Shout for help, activate the response team, and have someone bring the defibrillator.",
+        "rationale": "Help and the defibrillator are activated as soon as the client is unresponsive, before the pulse check. Waiting until after compressions start delays the shock."
+      },
+      {
+        "id": "pulse",
+        "text": "Check breathing and the pulse at the same time for no more than 10 seconds.",
+        "rationale": "Breathing and the pulse are one check, and it stops at 10 seconds. Doing it before help is called delays the defibrillator. A longer check delays compressions."
       },
       {
         "id": "cpr",
         "text": "Start chest compressions.",
-        "rationale": "Chest compressions start and circulate blood until the shock is ready. They are not delayed for a perfect setup."
+        "rationale": "Compressions start after the brief check. Starting them before help is sent delays the defibrillator. Starting them before the check treats the monitor alone as proof of arrest."
       },
       {
         "id": "shock",
-        "text": "Clear the bed and defibrillate when the device is ready and the rhythm is still ventricular fibrillation.",
-        "rationale": "The bed is cleared and the client is defibrillated when the device is ready and the rhythm is still ventricular fibrillation. The shock is the treatment for that rhythm."
+        "text": "Clear and defibrillate when the device is ready and the rhythm is still ventricular fibrillation.",
+        "rationale": "The shock comes when the defibrillator is ready and the rhythm is still ventricular fibrillation. Shocking before compressions, while the device is still on the way, delays circulation."
       }
     ],
     "correct": [
-      "confirm",
+      "resp",
       "call",
+      "pulse",
       "cpr",
       "shock"
     ]
