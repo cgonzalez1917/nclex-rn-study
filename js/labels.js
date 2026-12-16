@@ -81,8 +81,8 @@
     {
       id: "sata",
       name: "Select all that apply",
-      how: "Select every option that applies. Partial credit is used.",
-      rule: "You gain a point for each correct selection and lose a point for each incorrect selection. The score cannot go below zero."
+      how: "Select every option that applies, unless the question tells you to select a set number.",
+      rule: "When the question says select all that apply, you gain a point for each correct selection and lose a point for each incorrect selection. The score cannot go below zero. When the question tells you to select a set number, each correct pick earns one point and a wrong pick does not subtract."
     },
     {
       id: "matrix-mc",
@@ -99,8 +99,20 @@
     {
       id: "bowtie",
       name: "Bowtie",
-      how: "Choose 2 actions to take, 1 likely condition, and 2 parameters to monitor.",
-      rule: "The two actions earn a point only if both are correct. The condition earns one point. The two parameters earn a point only if both are correct."
+      how: "Place 2 actions, 1 condition, and 2 parameters on the diagram. Drag a token, or select a token and then a space.",
+      rule: "One point for each token in a correct space. The two action spaces are interchangeable, and so are the two parameter spaces. The most you can earn is 5."
+    },
+    {
+      id: "dropdown-table",
+      name: "Drop-down table",
+      how: "Open each drop-down in the table and choose the phrase that fits that row.",
+      rule: "One point for each drop-down you fill correctly."
+    },
+    {
+      id: "dropdown-rationale",
+      name: "Drop-down rationale",
+      how: "For each pair, choose an action and the reason that goes with it.",
+      rule: "A pair earns one point only when both the action and the reason are correct."
     },
     {
       id: "dropdown-cloze",

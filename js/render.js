@@ -120,14 +120,36 @@
     return order.map(function (id) { return map.get(id); });
   }
 
-  function mountCaseChrome(parent, caseObj, itemIndex) {
+  function chartTabTitle(title) {
+    const raw = String(title || "").trim();
+    const key = raw.toLowerCase().replace(/['’]/g, "");
+    const pairs = [
+      [/^vitals?$|^vital signs$/, "Vital Signs"],
+      [/^labs?$|^laboratory results?$/, "Laboratory Results"],
+      [/^nurses notes$|^nursing notes$|^nurse notes$/, "Nurses' Notes"],
+      [/^orders?$|^provider orders$/, "Orders"],
+      [/^history$|^history and physical$|^h and p$/, "History and Physical"],
+      [/^progress notes?$/, "Progress Notes"],
+      [/^flow ?sheets?$/, "Flow Sheet"],
+      [/^diagnostics?$|^diagnostic results$/, "Diagnostic Results"],
+      [/^exam$|^physical exam$|^assessment$/, "Physical Assessment"]
+    ];
+    for (let i = 0; i < pairs.length; i += 1) {
+      if (pairs[i][0].test(key)) return pairs[i][1];
+    }
+    return raw;
+  }
+
+  function mountCaseChrome(parent, caseObj, itemIndex, revealStep) {
     const item = caseObj.items[itemIndex];
     const step = Harbor.stepInfo(item.step);
     const chrome = h("section", { class: "case-shell" });
-    chrome.appendChild(h("p", { class: "kicker", text: "Unfolding case · item " + (itemIndex + 1) + " of " + caseObj.items.length }));
+    chrome.appendChild(h("p", { class: "kicker", text: "Screen " + (itemIndex + 1) + " of " + caseObj.items.length }));
     chrome.appendChild(h("p", { class: "case-title", text: caseObj.title }));
-    if (step) {
-      chrome.appendChild(h("p", { class: "step-line", text: step.name + " — " + step.help }));
+    let stepEl = null;
+    if (step && revealStep) {
+      stepEl = h("p", { class: "step-line", hidden: true, text: step.name + " — " + step.help });
+      chrome.appendChild(stepEl);
     }
     if (item.update && item.update.note) {
       chrome.appendChild(h("p", { class: "update-note", text: "Update · " + item.update.note }));
@@ -145,7 +167,7 @@
         "aria-selected": index === 0 ? "true" : "false",
         "aria-controls": caseObj.id + "-panel-" + tab.id,
         tabindex: index === 0 ? "0" : "-1",
-        text: tab.title
+        text: chartTabTitle(tab.title)
       });
       const panel = h("div", {
         class: "tab-panel",
@@ -182,6 +204,16 @@
     chrome.appendChild(tabList);
     panels.forEach(function (panel) { chrome.appendChild(panel); });
     parent.appendChild(chrome);
+    return stepEl;
+  }
+
+  function fillStem(el, text) {
+    const escaped = String(text || "").replace(/[&<>]/g, function (ch) {
+      if (ch === "&") return "&amp;";
+      if (ch === "<") return "&lt;";
+      return "&gt;";
+    });
+    el.innerHTML = escaped.replace(/\b(first|priority|initial|most|best|essential|immediately|highest|next)\b/gi, "<strong>$&</strong>");
   }
 
   function lockRoot(box) {
@@ -248,15 +280,32 @@
 
   function mountSata(box, item, draft, onDraft) {
     const chosen = new Set((draft && draft.choices) || []);
+    const limit = item.selectCount || 0;
+    if (limit) box.appendChild(h("p", { class: "hint", text: "Select " + limit + ". You cannot select more than that." }));
     Harbor.shuffle(item.options).forEach(function (opt) {
       const input = h("input", { type: "checkbox", value: opt.id });
       if (chosen.has(opt.id)) input.checked = true;
-      input.addEventListener("change", function () { if (onDraft) onDraft(); });
+      input.addEventListener("change", function () {
+        if (limit) {
+          const checked = box.querySelectorAll("input:checked");
+          if (checked.length > limit) input.checked = false;
+          box.querySelectorAll("input").forEach(function (el) {
+            if (box.classList.contains("is-locked")) return;
+            el.disabled = !el.checked && box.querySelectorAll("input:checked").length >= limit;
+          });
+        }
+        if (onDraft) onDraft();
+      });
       box.appendChild(h("label", { class: "opt" }, [
         input,
         h("span", { class: "opt-text", text: opt.text })
       ]));
     });
+    if (limit) {
+      box.querySelectorAll("input").forEach(function (el) {
+        el.disabled = !el.checked && box.querySelectorAll("input:checked").length >= limit;
+      });
+    }
     return {
       getResponse: function () {
         return {
@@ -350,61 +399,148 @@
 
   function mountBowtie(box, item, draft, onDraft) {
     const preset = draft || {};
-    const layout = h("div", { class: "bowtie" });
+    const slots = {
+      a1: (preset.actions && preset.actions[0]) || null,
+      a2: (preset.actions && preset.actions[1]) || null,
+      c: preset.condition || null,
+      p1: (preset.parameters && preset.parameters[0]) || null,
+      p2: (preset.parameters && preset.parameters[1]) || null
+    };
+    const kinds = {
+      actions: { title: "Actions to take", options: item.actions, slots: ["a1", "a2"] },
+      condition: { title: "Condition", options: item.conditions, slots: ["c"] },
+      parameters: { title: "Parameters to monitor", options: item.parameters, slots: ["p1", "p2"] }
+    };
+    let held = null;
+    const board = h("div", { class: "bowtie-board" });
+    const diagram = h("div", { class: "bowtie-diagram", role: "group", "aria-label": "Bowtie diagram" });
+    const left = h("div", { class: "bowtie-side" });
+    const right = h("div", { class: "bowtie-side" });
+    const banks = h("div", { class: "bowtie-banks" });
+    const tokenButtons = {};
+    const targetButtons = {};
 
-    function group(title, hint, options, kind, max, selected) {
-      const field = h("fieldset", { class: "bowtie-col" });
-      field.appendChild(h("legend", { text: title }));
-      field.appendChild(h("p", { class: "hint", text: hint }));
-      const look = new Set(selected || []);
-      Harbor.shuffle(options).forEach(function (opt) {
-        const input = h("input", {
-          type: max === 1 ? "radio" : "checkbox",
-          name: "bow-" + item.id + "-" + kind,
-          value: opt.id
-        });
-        if (look.has(opt.id)) input.checked = true;
-        input.addEventListener("change", function () {
-          enforce();
-          if (onDraft) onDraft();
-        });
-        field.appendChild(h("label", { class: "opt" }, [
-          input,
-          h("span", { class: "opt-text", text: opt.text })
-        ]));
-      });
-      return field;
+    function optionByKind(kind, id) {
+      return optionById(kinds[kind].options, id);
     }
 
-    layout.appendChild(group("Actions to take", "Choose 2.", item.actions, "actions", 2, preset.actions));
-    layout.appendChild(group("Potential condition", "Choose 1.", item.conditions, "condition", 1, preset.condition ? [preset.condition] : []));
-    layout.appendChild(group("Parameters to monitor", "Choose 2.", item.parameters, "parameters", 2, preset.parameters));
-    box.appendChild(layout);
+    function kindOfSlot(slot) {
+      if (slot === "c") return "condition";
+      if (slot === "a1" || slot === "a2") return "actions";
+      return "parameters";
+    }
 
-    function enforce() {
-      ["actions", "parameters"].forEach(function (kind) {
-        const inputs = Array.from(box.querySelectorAll('input[name="bow-' + item.id + "-" + kind + '"]'));
-        const full = inputs.filter(function (input) { return input.checked; }).length >= 2;
-        inputs.forEach(function (input) {
-          if (!box.classList.contains("is-locked")) input.disabled = full && !input.checked;
+    function placedIds(kind) {
+      const ids = {};
+      kinds[kind].slots.forEach(function (slot) {
+        if (slots[slot]) ids[slots[slot]] = true;
+      });
+      return ids;
+    }
+
+    function paint() {
+      Object.keys(targetButtons).forEach(function (slot) {
+        const button = targetButtons[slot];
+        const id = slots[slot];
+        const opt = id ? optionByKind(kindOfSlot(slot), id) : null;
+        button.textContent = opt ? opt.text : (slot === "c" ? "Condition" : slot.indexOf("a") === 0 ? "Action" : "Parameter");
+        button.classList.toggle("is-filled", !!opt);
+      });
+      Object.keys(tokenButtons).forEach(function (key) {
+        const parts = key.split("|");
+        const used = !!placedIds(parts[0])[parts[1]];
+        tokenButtons[key].hidden = used;
+        tokenButtons[key].classList.toggle("is-held", held && held.kind === parts[0] && held.id === parts[1]);
+      });
+    }
+
+    function place(kind, id, slot) {
+      if (kindOfSlot(slot) !== kind) return;
+      kinds[kind].slots.forEach(function (name) {
+        if (slots[name] === id) slots[name] = null;
+      });
+      slots[slot] = id;
+      held = null;
+      paint();
+      if (onDraft) onDraft();
+    }
+
+    function take(slot) {
+      if (!slots[slot]) return;
+      held = { kind: kindOfSlot(slot), id: slots[slot] };
+      slots[slot] = null;
+      paint();
+      if (onDraft) onDraft();
+    }
+
+    function makeTarget(slot, label) {
+      const button = h("button", {
+        type: "button",
+        class: "bowtie-target" + (slot === "c" ? " bowtie-center" : ""),
+        "data-slot": slot,
+        "aria-label": label
+      });
+      button.addEventListener("dragover", function (event) { event.preventDefault(); });
+      button.addEventListener("drop", function (event) {
+        event.preventDefault();
+        if (!held) return;
+        place(held.kind, held.id, slot);
+      });
+      button.addEventListener("click", function () {
+        if (slots[slot] && (!held || held.id === slots[slot])) {
+          take(slot);
+          return;
+        }
+        if (held) place(held.kind, held.id, slot);
+      });
+      targetButtons[slot] = button;
+      return button;
+    }
+
+    left.appendChild(makeTarget("a1", "Action space 1"));
+    left.appendChild(makeTarget("a2", "Action space 2"));
+    diagram.appendChild(left);
+    diagram.appendChild(makeTarget("c", "Condition space"));
+    right.appendChild(makeTarget("p1", "Parameter space 1"));
+    right.appendChild(makeTarget("p2", "Parameter space 2"));
+    diagram.appendChild(right);
+    board.appendChild(diagram);
+
+    Object.keys(kinds).forEach(function (kind) {
+      const group = h("div", { class: "bowtie-bank" });
+      group.appendChild(h("p", { class: "bowtie-bank-title", text: kinds[kind].title }));
+      Harbor.shuffle(kinds[kind].options).forEach(function (opt) {
+        const token = h("button", {
+          type: "button",
+          class: "bowtie-token",
+          draggable: "true",
+          text: opt.text
         });
+        token.addEventListener("dragstart", function (event) {
+          held = { kind: kind, id: opt.id };
+          if (event.dataTransfer) event.dataTransfer.setData("text/plain", opt.id);
+          paint();
+        });
+        token.addEventListener("click", function () {
+          held = held && held.kind === kind && held.id === opt.id ? null : { kind: kind, id: opt.id };
+          paint();
+        });
+        tokenButtons[kind + "|" + opt.id] = token;
+        group.appendChild(token);
       });
-    }
-    enforce();
-
-    function readGroup(kind) {
-      return Array.from(box.querySelectorAll('input[name="bow-' + item.id + "-" + kind + '"]:checked')).map(function (input) {
-        return input.value;
-      });
-    }
+      banks.appendChild(group);
+    });
+    board.appendChild(banks);
+    board.appendChild(h("p", { class: "hint", text: "Drag a token onto a matching space, or select a token and then select a space. Select a filled space to take the token back." }));
+    box.appendChild(board);
+    paint();
 
     return {
       getResponse: function () {
-        const condition = readGroup("condition");
         return {
-          actions: readGroup("actions"),
-          condition: condition[0] || null,
-          parameters: readGroup("parameters")
+          actions: [slots.a1, slots.a2].filter(Boolean),
+          condition: slots.c,
+          parameters: [slots.p1, slots.p2].filter(Boolean)
         };
       },
       explain: function (out, response) {
@@ -818,6 +954,92 @@
     return mountMultipleChoice(box, item, draft, onDraft);
   }
 
+  function blankSelect(id, options, preset, aria) {
+    const select = h("select", { "data-blank": id, "aria-label": aria || "Choose" });
+    select.appendChild(h("option", { value: "", text: "Choose" }));
+    Harbor.shuffle(options).forEach(function (opt) {
+      const option = h("option", { value: opt.id, text: opt.text });
+      if (preset === opt.id) option.selected = true;
+      select.appendChild(option);
+    });
+    return select;
+  }
+
+  function readBlanks(root) {
+    const blanks = {};
+    root.querySelectorAll("select[data-blank]").forEach(function (select) {
+      blanks[select.getAttribute("data-blank")] = select.value || null;
+    });
+    return blanks;
+  }
+
+  function mountDropdownTable(box, item, draft, onDraft) {
+    const preset = (draft && draft.blanks) || {};
+    const table = h("table", { class: "matrix" });
+    table.appendChild(h("thead", {}, [h("tr", {}, item.columns.map(function (column) {
+      return h("th", { scope: "col", text: typeof column === "string" ? column : column.text });
+    }))]));
+    const body = h("tbody");
+    item.rows.forEach(function (row) {
+      const cells = row.cells.map(function (cell) {
+        if (!cell.id) return h("td", { text: cell.text });
+        const select = blankSelect(cell.id, cell.options, preset[cell.id], cell.aria || "Choose");
+        select.addEventListener("change", function () { if (onDraft) onDraft(); });
+        return h("td", {}, [select]);
+      });
+      body.appendChild(h("tr", {}, cells));
+    });
+    table.appendChild(body);
+    box.appendChild(h("div", { class: "table-wrap" }, [table]));
+    return {
+      getResponse: function () { return { blanks: readBlanks(box) }; },
+      explain: function (out) {
+        const blanks = readBlanks(box);
+        item.rows.forEach(function (row) {
+          row.cells.forEach(function (cell) {
+            if (!cell.id) return;
+            const chosen = optionById(cell.options, blanks[cell.id]);
+            const right = optionById(cell.options, item.correct[cell.id]);
+            out.appendChild(h("p", { text: (chosen ? chosen.text : "No choice") + " — " + (right ? right.rationale : "") }));
+          });
+        });
+      }
+    };
+  }
+
+  function mountDropdownRationale(box, item, draft, onDraft) {
+    const preset = (draft && draft.blanks) || {};
+    (item.pairs || []).forEach(function (pair) {
+      const line = h("p", { class: "cloze" });
+      if (pair.prompt) line.appendChild(document.createTextNode(pair.prompt + " "));
+      const action = blankSelect(pair.actionId, pair.actions, preset[pair.actionId], "Action");
+      const reason = blankSelect(pair.reasonId, pair.reasons, preset[pair.reasonId], "Reason");
+      action.addEventListener("change", function () { if (onDraft) onDraft(); });
+      reason.addEventListener("change", function () { if (onDraft) onDraft(); });
+      line.appendChild(action);
+      line.appendChild(document.createTextNode(" " + (pair.bridge || "because") + " "));
+      line.appendChild(reason);
+      line.appendChild(document.createTextNode("."));
+      box.appendChild(line);
+    });
+    return {
+      getResponse: function () { return { blanks: readBlanks(box) }; },
+      explain: function (out) {
+        const blanks = readBlanks(box);
+        item.pairs.forEach(function (pair, index) {
+          const actionOk = blanks[pair.actionId] === item.correct[pair.actionId];
+          const reasonOk = blanks[pair.reasonId] === item.correct[pair.reasonId];
+          const action = optionById(pair.actions, item.correct[pair.actionId]);
+          const reason = optionById(pair.reasons, item.correct[pair.reasonId]);
+          out.appendChild(h("p", {
+            text: "Pair " + (index + 1) + ": " + (actionOk && reasonOk ? "both parts correct. " : "the pair scores only when both parts are correct. ") +
+              (action ? action.rationale + " " : "") + (reason ? reason.rationale : "")
+          }));
+        });
+      }
+    };
+  }
+
   const MOUNTERS = {
     "multiple-choice": mountMultipleChoice,
     sata: mountSata,
@@ -825,6 +1047,8 @@
     "matrix-mr": function (box, item, draft, onDraft) { return mountMatrix(box, item, draft, onDraft, true); },
     bowtie: mountBowtie,
     "dropdown-cloze": mountDropdown,
+    "dropdown-table": mountDropdownTable,
+    "dropdown-rationale": mountDropdownRationale,
     "drag-cloze": mountDrag,
     "highlight-text": mountHighlightText,
     "highlight-table": mountHighlightTable,
@@ -839,15 +1063,28 @@
     Harbor.clear(mount);
     mount.dataset.itemType = item.type;
     mount.dataset.itemId = item.id;
-    if (options.caseObj) mountCaseChrome(mount, options.caseObj, options.caseIndex);
-    if (item.lead) mount.appendChild(h("p", { class: "lead", text: item.lead }));
-    mountExhibit(mount, item.exhibit);
-    if (item.rhythm) mountRhythm(mount, item.rhythm);
-    mount.appendChild(h("h2", { class: "stem", text: item.stem }));
+    let questionRoot = mount;
+    let stepEl = null;
+    if (options.caseObj) {
+      const split = h("div", { class: "case-split" });
+      const left = h("div", { class: "case-record" });
+      const right = h("div", { class: "case-question" });
+      split.appendChild(left);
+      split.appendChild(right);
+      mount.appendChild(split);
+      stepEl = mountCaseChrome(left, options.caseObj, options.caseIndex, !!options.revealStep);
+      questionRoot = right;
+    }
+    if (item.lead) questionRoot.appendChild(h("p", { class: "lead", text: item.lead }));
+    mountExhibit(questionRoot, item.exhibit);
+    if (item.rhythm) mountRhythm(questionRoot, item.rhythm);
+    const stem = h("h2", { class: "stem" });
+    fillStem(stem, item.stem);
+    questionRoot.appendChild(stem);
     const info = Harbor.typeInfo(item.type);
-    if (info) mount.appendChild(h("p", { class: "how", text: info.how }));
+    if (info) questionRoot.appendChild(h("p", { class: "how", text: info.how }));
     const interaction = h("div", { class: "interaction type-" + item.type });
-    mount.appendChild(interaction);
+    questionRoot.appendChild(interaction);
     const mounter = MOUNTERS[item.type];
     if (!mounter) {
       interaction.appendChild(h("p", { text: "This item type cannot be shown." }));
@@ -869,6 +1106,7 @@
         if (shown) return;
         shown = true;
         lockRoot(interaction);
+        if (stepEl) stepEl.hidden = false;
         const response = behavior.getResponse();
         const box = h("section", { class: "feedback", tabindex: "-1" });
         box.appendChild(h("p", { class: "scoreline", text: "Score: " + scored.earned + " of " + scored.possible + " points" }));
@@ -877,7 +1115,7 @@
         box.appendChild(h("p", { class: "overall", text: item.rationale }));
         mountSourceLine(box, item.sources);
         behavior.explain(box, response);
-        mount.appendChild(box);
+        questionRoot.appendChild(box);
         if (options.focusFeedback !== false) box.focus();
       }
     };
