@@ -112,8 +112,8 @@
     {"label": "Nursing notes", "text": "It reflects about 3 months. Many nonpregnant adults with diabetes aim under 7 percent unless hypoglycemia or frailty changes the goal."}
   ]},
   {"id": "lab-bnp", "deck": "labs", "title": "BNP", "lines": [
-    {"label": "Adult reference range", "text": "In acute shortness of breath, BNP under 100 pg/mL makes heart failure unlikely and above 400 pg/mL supports it when the story fits. Between those values is a gray zone. NT-proBNP is different: under 300 pg/mL makes acute heart failure unlikely."},
-    {"label": "Nursing notes", "text": "Kidney failure can raise the value, and obesity can lower it. Use it with the exam, not alone. Ambulatory cutoffs are lower than these acute ones."}
+    {"label": "Adult reference range", "text": "A higher BNP supports heart failure when the clinical picture supports it. Cutoffs differ by assay, age, and kidney function, so use the range on the report. Do not memorize one fixed cutoff."},
+    {"label": "Nursing notes", "text": "Kidney failure can raise the value, and obesity can lower it. Use the result with the exam and the range printed on the report."}
   ]},
   {"id": "lab-troponin", "deck": "labs", "title": "Troponin", "lines": [
     {"label": "Adult reference range", "text": "The cutoff is assay-specific. Do not memorize one number for every hospital."},

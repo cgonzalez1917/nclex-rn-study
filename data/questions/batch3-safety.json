@@ -85,7 +85,7 @@
     "tags": [
       "code"
     ],
-    "stem": "The nurse is caring for a client who in the intensive care unit is unresponsive and has no pulse. What should the nurse do first?",
+    "stem": "The nurse is caring for a client in the intensive care unit who is unresponsive and has no pulse. What should the nurse do first?",
     "rationale": "No pulse is a code. Compressions start and help is called. A rapid response is the call you make before the pulse is lost.",
     "type": "multiple-choice",
     "options": [
@@ -157,29 +157,29 @@
     "tags": [
       "disaster"
     ],
-    "stem": "A drill card says: red immediate, yellow delayed, green minor, black expectant or dead. A person is not breathing. After the airway is opened, breathing does not start, and many injured people are still waiting. Which tag applies to this overwhelmed drill?",
-    "rationale": "Using the legend in the stem, no breathing after the airway is opened is black in an overwhelmed event. The legend is the rule for this drill, not a claim about every triage system.",
+    "stem": "A person in a mass-casualty drill was tagged minor because they could walk. They now cannot walk, are breathing 36 times a minute, and have bleeding that will not stop. The legend says red is immediate, yellow is delayed, green is minor, and black is expectant. Which tag should the nurse use now?",
+    "rationale": "The person has worsened. Fast breathing and uncontrolled bleeding in someone who can no longer walk are tagged immediate. The old minor tag is changed.",
     "type": "multiple-choice",
     "options": [
       {
         "id": "a",
-        "text": "Black, because breathing did not return after the airway was opened and resources are overwhelmed.",
-        "rationale": "In this legend, that person is expectant or dead when help cannot save everyone."
+        "text": "Red, the immediate group.",
+        "rationale": "A new life-threatening problem that treatment can help is retagged immediate."
       },
       {
         "id": "b",
-        "text": "Green, because the person is quiet.",
-        "rationale": "Quiet and not breathing is not minor."
+        "text": "Green, because the first tag was minor.",
+        "rationale": "The first tag is not kept after the person deteriorates."
       },
       {
         "id": "c",
-        "text": "Red, because every person who is down is immediate, with no sorting.",
-        "rationale": "The drill's legend sorts. Not every down person is the first use of the only team."
+        "text": "Black, because a tag cannot be changed.",
+        "rationale": "Tags are changed when the condition changes. This person is still treatable."
       },
       {
         "id": "d",
         "text": "No tag until a hospital bed is free.",
-        "rationale": "The tag is how the field sorts. It is not delayed for a bed."
+        "rationale": "Sorting does not wait for a bed."
       }
     ],
     "correct": "a"
@@ -234,7 +234,7 @@
     "tags": [
       "handling"
     ],
-    "stem": "The nurse is caring for a client who cannot stand needs to move from bed to chair. What is the safest plan?",
+    "stem": "The nurse is caring for a client who cannot stand and needs to move from the bed to a chair. Which method should the nurse use?",
     "rationale": "If the client cannot stand, use a lift and help. Do not drag, and do not skip mobility.",
     "type": "multiple-choice",
     "options": [
@@ -270,29 +270,29 @@
     "tags": [
       "fire"
     ],
-    "stem": "The nurse smells smoke and sees a small flame in a wastebasket in a room where a client is using oxygen. What is the first action?",
-    "rationale": "Move the client out of immediate danger first. Then alarm, contain if it is safe, and extinguish only a small fire. Do not feed the flame with oxygen or alcohol.",
+    "stem": "The nurse is checking how oxygen cylinders are stored on the unit. Which finding is acceptable?",
+    "rationale": "Cylinders stay upright, secured, and away from heat and open flame. They are not left loose, stored in a bed, or kicked down a hall.",
     "type": "multiple-choice",
     "options": [
       {
         "id": "a",
-        "text": "Get the client away from the fire.",
-        "rationale": "Rescue the person in danger before fighting the flame."
+        "text": "Cylinders are upright, secured, and kept away from heat and open flame.",
+        "rationale": "That storage keeps a cylinder from falling or feeding a fire."
       },
       {
         "id": "b",
-        "text": "Hunt for the fire extinguisher in another wing before moving the client.",
-        "rationale": "The client comes first. The extinguisher is not the first move."
+        "text": "Cylinders lie loose on the floor beside a heater.",
+        "rationale": "A loose cylinder by heat is unsafe."
       },
       {
         "id": "c",
-        "text": "Pour alcohol on the flame.",
-        "rationale": "Alcohol feeds a fire."
+        "text": "A cylinder is stored in a bed with the protective cap off.",
+        "rationale": "A bed is not a storage rack, and the cap stays on when the cylinder is stored."
       },
       {
         "id": "d",
-        "text": "Increase the oxygen flow to clear the smoke.",
-        "rationale": "More oxygen feeds a fire. The client is moved and oxygen is handled as the fire plan says."
+        "text": "The nurse rolls a cylinder down the hall by kicking it.",
+        "rationale": "Cylinders are moved with a cart or carrier, not kicked."
       }
     ],
     "correct": "a"
@@ -306,29 +306,29 @@
     "tags": [
       "hazard"
     ],
-    "stem": "A chemotherapy bag leaks on the floor. What should the nurse do?",
-    "rationale": "Hazardous-drug spills use the kit and keep others away. Bare hands and ordinary mops are the error.",
+    "stem": "The nurse is caring for a client who received intravenous chemotherapy this morning. Which handling of urine is appropriate while the facility's hazardous-drug precautions are in effect?",
+    "rationale": "Body waste can contain the drug for the period named in the facility policy. The nurse uses the gloves and waste steps that policy requires. Ordinary mop water and bare hands are not the method.",
     "type": "multiple-choice",
     "options": [
       {
         "id": "a",
-        "text": "Keep people out and use the hazardous-drug spill kit. Do not wipe it with a bare hand.",
-        "rationale": "Chemo spills are handled with the kit and the policy, not with a paper towel."
+        "text": "Wear the gloves specified for hazardous drugs and follow the facility waste steps.",
+        "rationale": "The policy, not a household mop, governs waste that may contain the drug."
       },
       {
         "id": "b",
-        "text": "Mop it with the floor bucket used for ordinary rooms.",
-        "rationale": "An ordinary mop spreads a hazardous drug."
+        "text": "Mop the toilet area with the bucket used for ordinary rooms and no extra gloves.",
+        "rationale": "Ordinary cleaning does not meet hazardous-drug precautions."
       },
       {
         "id": "c",
-        "text": "Ask a visitor to hold the bag while you find gloves.",
-        "rationale": "A visitor is not the cleanup team, and the spill is not left in their hands."
+        "text": "Ask a visitor to empty the urinal with bare hands.",
+        "rationale": "Visitors are not asked to handle this waste unprotected."
       },
       {
         "id": "d",
-        "text": "Ignore a small leak because the dose was almost finished.",
-        "rationale": "Size does not make a hazardous spill ordinary."
+        "text": "Ignore the precautions because the infusion already finished.",
+        "rationale": "Precautions continue for the period the facility policy names."
       }
     ],
     "correct": "a"
@@ -342,8 +342,8 @@
     "tags": [
       "ppe"
     ],
-    "stem": "A nurse is leaving a room and wore gloves, goggles, a gown, and a mask. Which statements about removal are correct? Select all that apply.",
-    "rationale": "The usual order is gloves, then eye protection, then gown, then mask, then hands. A respirator for airborne precautions comes off after the door is closed. Do not wear dirty gloves into the hall.",
+    "stem": "The nurse is about to enter the room of a client on airborne precautions. Which statements about the respirator are correct? Select all that apply.",
+    "rationale": "A respirator is used for airborne precautions, and a user seal check is done before entry. The straps sit the way the product says. A surgical mask does not replace it, and the respirator is not worn under the chin.",
     "sources": [
       {
         "label": "CDC example of safe PPE removal",
@@ -354,28 +354,28 @@
     "options": [
       {
         "id": "a",
-        "text": "Gloves come off first.",
-        "rationale": "The outsides of the gloves are the most contaminated."
+        "text": "The nurse performs a user seal check before entering.",
+        "rationale": "A seal check is part of putting the respirator on, before the nurse goes in."
       },
       {
         "id": "b",
-        "text": "Eye protection is removed by the clean band, not by grabbing the front.",
-        "rationale": "The front is dirty. The band is the handle."
+        "text": "The respirator covers the nose and mouth, and the straps sit as the product directs.",
+        "rationale": "A seal needs the mask on the face and the straps in the right place."
       },
       {
         "id": "c",
-        "text": "The mask is the first item off, before the gloves.",
-        "rationale": "The mask is later. Gloves are first."
+        "text": "The respirator may be pulled under the chin while the nurse talks in the room.",
+        "rationale": "A respirator under the chin does not filter the air the nurse breathes."
       },
       {
         "id": "d",
-        "text": "Hand hygiene is the last step.",
-        "rationale": "Hands are cleaned after the equipment is off."
+        "text": "Hand hygiene is done before and after the respirator is put on and taken off.",
+        "rationale": "Hands are cleaned around donning and doffing."
       },
       {
         "id": "e",
-        "text": "The gown is pulled off by grabbing the contaminated front and waving it in the hall.",
-        "rationale": "The gown is turned inward and removed before the hall. The front is not the handle."
+        "text": "A loose surgical mask is enough for a known airborne infection.",
+        "rationale": "Airborne precautions use a respirator, not a loose surgical mask."
       }
     ],
     "correct": [
@@ -393,29 +393,29 @@
     "tags": [
       "hand"
     ],
-    "stem": "After caring for a client with Clostridioides difficile, which hand step is required?",
-    "rationale": "C. difficile needs soap and water. Gel is the wrong sole step.",
+    "stem": "The nurse is cleaning the room of a client with Clostridioides difficile after discharge. Which product should the nurse use on the high-touch surfaces?",
+    "rationale": "C. difficile spores are not killed by alcohol alone. A sporicidal product the facility lists for that organism is used. The room is cleaned before the next client.",
     "type": "multiple-choice",
     "options": [
       {
         "id": "a",
-        "text": "Soap and water after the gloves come off.",
-        "rationale": "Alcohol does not kill C. difficile spores. Soap and water does the mechanical removal."
+        "text": "A sporicidal product the facility lists for C. difficile, such as a bleach solution made for that use.",
+        "rationale": "Spores need a sporicidal cleaner. Alcohol on a surface is not enough."
       },
       {
         "id": "b",
-        "text": "Alcohol gel only, because it is faster.",
-        "rationale": "Gel is not enough for these spores."
+        "text": "Alcohol gel wiped across the mattress only.",
+        "rationale": "Alcohol does not kill C. difficile spores."
       },
       {
         "id": "c",
-        "text": "No hand hygiene if the gloves looked clean.",
-        "rationale": "Gloves are not a substitute for hands."
+        "text": "Plain water and a dry paper towel.",
+        "rationale": "Water alone does not disinfect spores."
       },
       {
         "id": "d",
-        "text": "Rinse with water and skip soap so the skin stays soft.",
-        "rationale": "Water alone is not the step."
+        "text": "No cleaning, because the client has left.",
+        "rationale": "The room is cleaned before the next client."
       }
     ],
     "correct": "a"
@@ -429,8 +429,8 @@
     "tags": [
       "protective"
     ],
-    "stem": "The nurse is caring for a client who is admitted for an allogeneic stem-cell transplant. Which room plan matches a protective environment?",
-    "rationale": "Allogeneic transplant protection is positive pressure, filtered air, and no plants. Airborne isolation is negative pressure.",
+    "stem": "The nurse is caring for a client with disseminated shingles and new uncovered lesions. Which room plan should the nurse expect?",
+    "rationale": "Disseminated shingles is managed with airborne and contact precautions while lesions are present. A regular open room is not the plan, and a protective positive-pressure room is for a different client.",
     "sources": [
       {
         "label": "CDC isolation precautions: protective environment",
@@ -441,23 +441,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Positive pressure so filtered air moves from the room toward the corridor, and no fresh flowers or potted plants.",
-        "rationale": "A protective environment keeps corridor air out and keeps plants out."
+        "text": "Airborne and contact precautions until the lesions are dry and crusted.",
+        "rationale": "Both the air and contact with lesions matter while vesicles are present."
       },
       {
         "id": "b",
-        "text": "Negative pressure, the same room used for tuberculosis.",
-        "rationale": "Negative pressure protects others from the client. It is the opposite plan."
+        "text": "A regular two-bed room with the door propped open.",
+        "rationale": "An open shared room does not contain disseminated shingles."
       },
       {
         "id": "c",
-        "text": "A shared room with the door propped open.",
-        "rationale": "An open door and a roommate defeat the airflow."
+        "text": "Positive-pressure protective isolation only.",
+        "rationale": "Protective isolation is for a severely immunocompromised client, not for containing shingles."
       },
       {
         "id": "d",
-        "text": "Any private room, because airflow does not matter.",
-        "rationale": "The protective environment includes positive pressure and filtration."
+        "text": "No added precautions if the client feels well.",
+        "rationale": "How the client feels does not remove the need for precautions."
       }
     ],
     "correct": "a"
@@ -471,29 +471,29 @@
     "tags": [
       "falls"
     ],
-    "stem": "An older client has fallen twice and is trying to climb over the side rails. Which plan is safest?",
-    "rationale": "Find out why the client is climbing, toilet on a schedule, and use a low bed and a call light. Rails and restraints are not the first or only plan.",
+    "stem": "An older client has climbed out of bed twice tonight. Restraints are not indicated. Which plan is safest?",
+    "rationale": "A low bed, a bed alarm, scheduled toileting, and a staff member who can stay close reduce falls without restraints. Four rails used to trap the client, or wrist restraints, are not the plan.",
     "type": "multiple-choice",
     "options": [
       {
         "id": "a",
-        "text": "A low bed, a scheduled toilet trip, the call light in reach, and a look for pain, a full bladder, or hypoxia.",
-        "rationale": "The climb usually has a reason. Fix the reason and lower the chance of injury."
+        "text": "Use a low bed, a bed alarm, scheduled toileting, and close staff presence.",
+        "rationale": "These steps reduce unsupervised exits without restraining the client."
       },
       {
         "id": "b",
-        "text": "Four side rails up and no further checks.",
-        "rationale": "Rails that trap a climber add injury. They are not a plan by themselves."
+        "text": "Raise all four side rails so the client cannot get out.",
+        "rationale": "Four rails used to prevent getting up are a restraint, not a fall plan."
       },
       {
         "id": "c",
-        "text": "A restraint as the first step so the charting can be finished.",
-        "rationale": "A restraint is not how you buy time to chart."
+        "text": "Apply wrist restraints for the rest of the night.",
+        "rationale": "Restraints are not used because someone might get up."
       },
       {
         "id": "d",
-        "text": "Tell the client to stop being difficult.",
-        "rationale": "A lecture does not treat the cause of the climb."
+        "text": "Move the call light out of reach so the client stops calling.",
+        "rationale": "The call light stays within reach."
       }
     ],
     "correct": "a"
@@ -507,29 +507,29 @@
     "tags": [
       "oxygen"
     ],
-    "stem": "The nurse is caring for a client who uses oxygen by nasal cannula at home. Which teaching is best?",
-    "rationale": "Home oxygen teaching is about fire: no flames, no smoking, tubing clear of heat. The flow stays at the order.",
+    "stem": "The nurse is teaching a client who uses oxygen at home about fire safety. Which statement shows understanding?",
+    "rationale": "Oxygen feeds a fire. Flames, cigarettes, and candles stay out of the room where oxygen is used. Turning the flow off for a minute does not make smoking safe, and cooking over an open flame with oxygen on is not the teaching.",
     "type": "multiple-choice",
     "options": [
       {
         "id": "a",
-        "text": "Keep the tubing off the stove and do not smoke or use an open flame near the oxygen.",
-        "rationale": "Oxygen feeds a fire. Flames and oxygen are kept apart."
+        "text": "I will keep flames, cigarettes, and candles out of the room where oxygen is used.",
+        "rationale": "Open flame and oxygen are kept apart. That is the fire-safety teaching."
       },
       {
         "id": "b",
-        "text": "Turn the flow as high as it will go whenever the client feels warm.",
-        "rationale": "The flow is the ordered flow, not the maximum on the dial."
+        "text": "I can smoke if I turn the oxygen off for one minute first.",
+        "rationale": "A short pause does not make smoking around oxygen equipment safe."
       },
       {
         "id": "c",
-        "text": "Store the cylinders next to a space heater.",
-        "rationale": "Heat and oxygen equipment are a fire risk."
+        "text": "I will use the oxygen while cooking over an open gas flame.",
+        "rationale": "An open flame and flowing oxygen are not used together."
       },
       {
         "id": "d",
-        "text": "Petroleum jelly is the best product to put inside the nostrils on the tubing.",
-        "rationale": "Oil-based products and oxygen are a fire concern. Use the product the supplier recommends."
+        "text": "A family member can smoke at the bedside if the window is open.",
+        "rationale": "An open window does not make smoking beside oxygen safe."
       }
     ],
     "correct": "a"
@@ -543,7 +543,7 @@
     "tags": [
       "seizure"
     ],
-    "stem": "The nurse is caring for a client with a seizure history is admitted. Which preparations are appropriate? Select all that apply.",
+    "stem": "The nurse is caring for a client with a seizure history who is admitted. Which preparations are appropriate? Select all that apply.",
     "rationale": "Prepare the environment, oxygen, and suction. Do not put objects in the mouth and do not restrain someone to prevent a seizure.",
     "type": "sata",
     "options": [
@@ -624,29 +624,29 @@
     "tags": [
       "isolation"
     ],
-    "stem": "The nurse is caring for a client with suspected pulmonary tuberculosis is admitted from a clinic. Which room plan should the nurse expect?",
-    "rationale": "Suspected pulmonary tuberculosis needs airborne precautions: negative pressure and a respirator, plus standard precautions.",
+    "stem": "The fire alarm sounds on another floor. Which action is appropriate on this unit?",
+    "rationale": "On a unit that is not the fire floor, the nurse closes doors, accounts for assigned clients, and waits for direction. Elevators are not used, and stairwell doors are not propped open.",
     "type": "multiple-choice",
     "options": [
       {
         "id": "a",
-        "text": "A negative-pressure airborne room and a respirator for the staff.",
-        "rationale": "Tuberculosis is airborne. Negative pressure keeps the air in, and staff wear a respirator."
+        "text": "Close doors, account for assigned clients, and await direction. Do not use the elevator.",
+        "rationale": "That protects this unit while the fire response happens elsewhere."
       },
       {
         "id": "b",
-        "text": "A positive-pressure protective room like a transplant room.",
-        "rationale": "Positive pressure is the opposite airflow."
+        "text": "Prop the stairwell doors open so air can move between floors.",
+        "rationale": "Open stairwell doors can move smoke."
       },
       {
         "id": "c",
-        "text": "A shared room with the door open.",
-        "rationale": "An open shared room spreads airborne infection."
+        "text": "Send every stable client down the elevator immediately.",
+        "rationale": "Elevators are not used during a fire alarm."
       },
       {
         "id": "d",
-        "text": "Standard precautions only, with no change in airflow.",
-        "rationale": "Standard precautions are always on. Tuberculosis adds airborne precautions."
+        "text": "Ignore the alarm because it is not this floor.",
+        "rationale": "The unit still closes doors and accounts for clients."
       }
     ],
     "correct": "a"
@@ -660,29 +660,29 @@
     "tags": [
       "restraints"
     ],
-    "stem": "A provider writes an order for wrist restraints 'as needed for agitation.' What should the nurse do?",
-    "rationale": "Restraints need a real indication and a real order. As-needed agitation is not that order. Other measures come first.",
+    "stem": "A client is picking at a new dressing but stops when a staff member sits nearby and offers the call light. No one is being hurt. Which plan should the nurse use?",
+    "rationale": "Presence and a call light are working. Restraints are not applied for convenience or because an as-needed order might be written later.",
     "type": "multiple-choice",
     "options": [
       {
         "id": "a",
-        "text": "Do not apply restraints from that order. Ask for a specific reason, a time limit, and try other measures first.",
-        "rationale": "An as-needed agitation order is not a valid restraint order."
+        "text": "Continue the staff presence. Do not apply restraints.",
+        "rationale": "Less restrictive care is working, and there is no imminent harm."
       },
       {
         "id": "b",
-        "text": "Apply the restraints now and renew them whenever it is convenient.",
-        "rationale": "Convenience is not the renewal rule, and the order itself is not adequate."
+        "text": "Apply wrist restraints now in case an as-needed order is written later.",
+        "rationale": "Restraints are not started on the chance of a future order."
       },
       {
         "id": "c",
-        "text": "Tie the restraints to the side rail so they move with the bed.",
-        "rationale": "A rail moves. The restraint is secured to the frame if one is ever used, and this order is not the reason to use one."
+        "text": "Tie a sheet around the client's waist for the shift.",
+        "rationale": "A sheet used this way is a restraint without an indication."
       },
       {
         "id": "d",
-        "text": "Tell assistive personnel to decide each hour whether the client seems agitated enough.",
-        "rationale": "The decision is not delegated, and the order is not usable."
+        "text": "Leave the client alone with the dressing open.",
+        "rationale": "The dressing still needs protection, but that is done with presence, not by leaving."
       }
     ],
     "correct": "a"

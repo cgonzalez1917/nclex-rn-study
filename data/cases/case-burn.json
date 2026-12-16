@@ -133,6 +133,11 @@
           "id": "c3",
           "text": "Simple thirst",
           "rationale": "Thirst does not singe the eyebrows."
+        },
+        {
+          "id": "cnear",
+          "text": "A long-standing problem that does not explain today's sudden change",
+          "rationale": "A chronic diagnosis does not, by itself, account for the new emergency."
         }
       ],
       "parameters": [
@@ -148,8 +153,8 @@
         },
         {
           "id": "p3",
-          "text": "The color of the kitchen in the story",
-          "rationale": "The story is not a parameter."
+          "text": "The date the home smoke alarm was last tested",
+          "rationale": "A past alarm test does not show that today's airway threat is controlled."
         },
         {
           "id": "p4",
@@ -158,8 +163,8 @@
         },
         {
           "id": "p5",
-          "text": "The brand of butter in the house",
-          "rationale": "Butter is not a treatment and not a parameter."
+          "text": "Which lotion the family usually buys",
+          "rationale": "A household product brand is not a sign the airway is protected."
         }
       ],
       "correct": {

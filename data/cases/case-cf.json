@@ -38,14 +38,14 @@
   "items": [
     {
       "id": "case-cf-1",
-      "category": "health-promotion",
-      "subcategory": "health-promotion",
+      "category": "physiological",
+      "subcategory": "physiological-adaptation",
       "difficulty": 3,
       "specialty": "peds",
       "tags": [
         "cf"
       ],
-      "stem": "Which findings matter for this admission? Select all that apply.",
+      "stem": "Which findings require follow-up for this admission? Select all that apply.",
       "rationale": "Breathing effort, sputum, missed enzymes, and a sick visitor are the cues. Age is not.",
       "type": "sata",
       "options": [
@@ -242,8 +242,8 @@
     },
     {
       "id": "case-cf-6",
-      "category": "health-promotion",
-      "subcategory": "health-promotion",
+      "category": "physiological",
+      "subcategory": "physiological-adaptation",
       "difficulty": 3,
       "specialty": "peds",
       "tags": [

@@ -326,8 +326,8 @@
       "safe-sleep",
       "newborn"
     ],
-    "stem": "Complete the safe-sleep teaching for a healthy newborn at home.",
-    "rationale": "The infant sleeps on the back, in their own crib in the parents' room. Bumpers and weighted blankets are not added. Bed-sharing and a side position are not the teaching.",
+    "stem": "Complete the teaching about swaddling a healthy newborn who is starting to show signs of rolling.",
+    "rationale": "Swaddling for sleep stops once the baby can roll, because a swaddled baby who rolls onto the stomach cannot get free. The baby still sleeps on the back, on a firm surface, without a weighted product.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -341,53 +341,53 @@
     "parts": [
       {
         "kind": "text",
-        "text": "The baby is placed "
+        "text": "Once the baby shows signs of rolling, the parent "
       },
       {
         "kind": "blank",
         "id": "b1",
-        "aria": "position",
+        "aria": "swaddle",
         "options": [
           {
-            "id": "back",
-            "text": "on the back, in a crib in the parents' room",
-            "rationale": "Back sleeping and room-sharing without bed-sharing are the core teaching."
+            "id": "stop",
+            "text": "stops swaddling for sleep",
+            "rationale": "A baby who can roll is not swaddled for sleep."
           },
           {
-            "id": "side",
-            "text": "on the side, in the adult bed between the parents",
-            "rationale": "Side sleeping and bed-sharing are not the safe-sleep teaching."
+            "id": "tighter",
+            "text": "uses a tighter swaddle for every sleep",
+            "rationale": "A tighter swaddle is more dangerous once rolling starts."
           },
           {
             "id": "stomach",
-            "text": "on the stomach, on a soft couch",
-            "rationale": "Stomach sleeping on a soft surface is the pattern associated with higher sleep risk."
+            "text": "swaddles the baby and places the baby on the stomach",
+            "rationale": "Stomach sleeping is not the safe-sleep position."
           }
         ]
       },
       {
         "kind": "text",
-        "text": ", and the crib has "
+        "text": ", and the baby still "
       },
       {
         "kind": "blank",
         "id": "b2",
-        "aria": "bedding",
+        "aria": "surface",
         "options": [
           {
-            "id": "plain",
-            "text": "a firm mattress and no bumper pads or weighted blanket",
-            "rationale": "The sleep space stays bare. Bumpers and weighted products are left out."
+            "id": "back",
+            "text": "sleeps on the back on a firm mattress with no weighted product",
+            "rationale": "Back sleeping on a firm, bare surface continues after swaddling stops."
           },
           {
-            "id": "bumper",
-            "text": "padded bumpers and a heavy blanket tucked over the face",
-            "rationale": "Bumpers and a cover over the face are not safe."
+            "id": "side",
+            "text": "sleeps on the side in the adult bed",
+            "rationale": "Side sleeping in an adult bed is not the teaching."
           },
           {
-            "id": "pillow",
-            "text": "an adult pillow and a stuffed animal beside the face",
-            "rationale": "Soft objects by the face are not part of a safe crib."
+            "id": "weighted",
+            "text": "wears a weighted swaddle all night on a soft couch",
+            "rationale": "Weighted products and a soft couch are not a safe sleep space."
           }
         ]
       },
@@ -397,8 +397,8 @@
       }
     ],
     "correct": {
-      "b1": "back",
-      "b2": "plain"
+      "b1": "stop",
+      "b2": "back"
     }
   }
 ]

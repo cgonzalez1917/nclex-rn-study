@@ -152,7 +152,7 @@
     "tags": [
       "amniocentesis"
     ],
-    "stem": "The nurse is caring for a client who at 18 weeks asks what an amniocentesis does. Which explanation is best?",
+    "stem": "The nurse is caring for a client at 18 weeks who asks what an amniocentesis does. Which explanation is best?",
     "rationale": "Amniocentesis samples fluid for information. It is not a therapy. The client still needs the rest of prenatal care, and risks of the procedure are the provider's counseling.",
     "type": "multiple-choice",
     "options": [
@@ -188,7 +188,7 @@
     "tags": [
       "nutrition"
     ],
-    "stem": "The nurse is caring for a client who in early pregnancy asks about food. Which teaching is best?",
+    "stem": "The nurse is caring for a client in early pregnancy who asks about food. Which teaching is best?",
     "rationale": "Folic acid and avoiding unpasteurized soft cheese and unheated deli meat are practical teaching. Do not invent one weight target or use old letter categories.",
     "type": "multiple-choice",
     "options": [
@@ -224,34 +224,34 @@
     "tags": [
       "prenatal"
     ],
-    "stem": "The nurse is caring for a client who at 32 weeks asks what to report right away. Which warnings should the nurse include? Select all that apply.",
-    "rationale": "Bleeding, fluid, a severe headache with vision changes, preterm contractions, and fewer movements are reported now. A brief ligament pull that resolves is different.",
+    "stem": "The nurse is teaching a client at 32 weeks about fetal movement. Which statements should the nurse include? Select all that apply.",
+    "rationale": "A clear drop in the baby's usual movement is reported the same day. The nurse does not give a homemade kick-count cutoff. Bleeding or a gush of fluid is still a reason to call.",
     "type": "sata",
     "options": [
       {
         "id": "a",
-        "text": "Vaginal bleeding or a gush of fluid.",
-        "rationale": "Bleeding and ruptured membranes are reported now."
+        "text": "Call the same day if the baby is moving much less than usual.",
+        "rationale": "A change from the baby's own pattern is reported. The nurse does not invent a kick number."
       },
       {
         "id": "b",
-        "text": "A severe headache with visual changes.",
-        "rationale": "That combination can be preeclampsia."
+        "text": "Do not wait for the next routine visit if movement drops off.",
+        "rationale": "Less movement is not saved for a later appointment."
       },
       {
         "id": "c",
-        "text": "A mild stretch of the round ligament after a long walk, gone with rest.",
-        "rationale": "A brief stretch that leaves with rest is not the emergency list."
+        "text": "Wait until you reach a specific kick-count number before you call, even if movement has clearly dropped.",
+        "rationale": "The nurse does not teach a fixed kick-count cutoff."
       },
       {
         "id": "d",
-        "text": "Regular contractions before term.",
-        "rationale": "Preterm contractions are reported."
+        "text": "Less movement is still reported when there is no bleeding.",
+        "rationale": "Bleeding is not required before a movement change is reported."
       },
       {
         "id": "e",
-        "text": "A sudden decrease in the baby's usual movements.",
-        "rationale": "A real drop in movement is reported. Do not invent a kick-count number."
+        "text": "A gush of fluid or vaginal bleeding is also a reason to call the same day.",
+        "rationale": "Those findings are reported even when movement seems unchanged."
       }
     ],
     "correct": [
@@ -270,29 +270,29 @@
     "tags": [
       "vaccines"
     ],
-    "stem": "The nurse is caring for a client who at 14 weeks asks which vaccines are appropriate now. Which statement is best?",
-    "rationale": "Live vaccines wait. Inactivated influenza is generally given. The current schedule and the product in hand still get checked.",
+    "stem": "The nurse is caring for a client on the first day after birth who is not immune to rubella. Which statement about vaccines should the nurse make?",
+    "rationale": "A live vaccine such as MMR can be given after birth to a non-immune client. It is not given during a later pregnancy, and pregnancy is avoided for the interval on the vaccine information. The dose is not doubled.",
     "type": "multiple-choice",
     "options": [
       {
         "id": "a",
-        "text": "Inactivated influenza vaccine is generally given in pregnancy. Live vaccines such as measles-mumps-rubella and varicella wait until after birth.",
-        "rationale": "Live vaccines are deferred. Inactivated influenza is the usual yes."
+        "text": "MMR can be given after this birth. A later pregnancy should wait for the interval on the vaccine information.",
+        "rationale": "Postpartum is the time to protect a non-immune client. Pregnancy timing follows the product information."
       },
       {
         "id": "b",
-        "text": "All live vaccines should be given today, and influenza should wait until after delivery.",
-        "rationale": "That reverses the rule."
+        "text": "MMR is given in the next pregnancy, during the first trimester.",
+        "rationale": "Live MMR is not given during pregnancy."
       },
       {
         "id": "c",
-        "text": "No vaccine is ever given in pregnancy.",
-        "rationale": "Some inactivated vaccines are recommended."
+        "text": "No vaccine is ever given after birth.",
+        "rationale": "Indicated vaccines, including MMR for a non-immune client, can be given after birth."
       },
       {
         "id": "d",
-        "text": "Letter categories on the vial decide the vaccine.",
-        "rationale": "Letter categories are not how vaccines are chosen."
+        "text": "Take a double dose today and another double dose tomorrow.",
+        "rationale": "Doses are not doubled."
       }
     ],
     "correct": "a"
@@ -342,29 +342,29 @@
     "tags": [
       "development"
     ],
-    "stem": "A 4-year-old says a shot will make all their blood fall out. Which response by the nurse is appropriate for this age?",
-    "rationale": "Preschoolers think magically. Correct the one fear in a short true sentence. Do not promise a painless shot.",
+    "stem": "A 9-year-old asks how the intravenous line works before a medicine is given. Which response by the nurse is appropriate for this age?",
+    "rationale": "A school-age child understands concrete, step-by-step explanations and likes to see the equipment. A fantasy threat or a long abstract lecture does not match this age.",
     "type": "multiple-choice",
     "options": [
       {
         "id": "a",
-        "text": "The shot stays in a small place. Your blood will not fall out. You can hold my hand.",
-        "rationale": "A short true sentence answers magical thinking. It does not mock the child."
+        "text": "Show the tubing and explain, in simple steps, where the medicine goes.",
+        "rationale": "Concrete steps and real equipment match school-age thinking."
       },
       {
         "id": "b",
-        "text": "A long lecture on blood volume and needles.",
-        "rationale": "A preschooler cannot use a lecture."
+        "text": "Say the line will make all the blood fall out if the child looks at it.",
+        "rationale": "A fantasy threat is not honest and is not age-appropriate."
       },
       {
         "id": "c",
-        "text": "The shot will not hurt at all.",
-        "rationale": "A promise of zero pain is a lie and breaks trust."
+        "text": "Give a long lecture on fluid dynamics.",
+        "rationale": "An abstract lecture does not match a 9-year-old."
       },
       {
         "id": "d",
-        "text": "Ignore the sentence and hold the child down without words.",
-        "rationale": "The fear needs a true short answer, not silence and force."
+        "text": "Tell the child to be quiet and not ask questions.",
+        "rationale": "Shutting down questions does not teach."
       }
     ],
     "correct": "a"
@@ -486,7 +486,7 @@
     "tags": [
       "development"
     ],
-    "stem": "A 15-year-old is in clinic with a parent. Which actions fit this age? Select all that apply.",
+    "stem": "A 15-year-old is in clinic with a parent. Which actions should the nurse include for this age? Select all that apply.",
     "rationale": "Talk to the adolescent, allow private time, and ask about real risks. Do not use preschool language or promise secrecy you cannot keep.",
     "type": "sata",
     "options": [
@@ -603,29 +603,29 @@
     "tags": [
       "activity"
     ],
-    "stem": "An independent 78-year-old asks how to lower the chance of a broken hip. Which teaching is best?",
-    "rationale": "Hip-fracture prevention in an older adult is strength, vision, and a safer house. Immobility and unsupervised drug stops are not the plan.",
+    "stem": "The nurse is caring for an older client who takes a night sedative and has fallen once at home. Which teaching should the nurse include?",
+    "rationale": "A night sedative raises fall risk. The client calls for help before getting up, and the provider reviews the medicine. The client does not stop every drug alone or take a larger dose.",
     "type": "multiple-choice",
     "options": [
       {
         "id": "a",
-        "text": "Strength and balance work, a vision check, and removing throw rugs and poor lighting.",
-        "rationale": "Falls break hips. Strength, vision, and the house are the levers."
+        "text": "Call for help before getting up at night, and ask the provider to review the sedative.",
+        "rationale": "Night sedation plus a prior fall needs a medication review and help with transfers."
       },
       {
         "id": "b",
-        "text": "Stay in a chair all day so walking cannot cause a fall.",
-        "rationale": "Not walking makes weakness and falls more likely."
+        "text": "Stop every medicine at home without calling anyone.",
+        "rationale": "Stopping medicines alone can be harmful. The provider reviews them."
       },
       {
         "id": "c",
-        "text": "Stop all prescribed blood pressure medicine without calling.",
-        "rationale": "Stopping medicine unsupervised can cause a stroke or a spike. The prescriber adjusts it."
+        "text": "Double the sedative so sleep is deeper and falls stop.",
+        "rationale": "More sedation increases falls."
       },
       {
         "id": "d",
-        "text": "A crash diet so the bones weigh less.",
-        "rationale": "Starving an older adult harms bone and muscle."
+        "text": "Sleep on a bare floor so a fall is shorter.",
+        "rationale": "Sleeping on the floor is not the safety plan."
       }
     ],
     "correct": "a"

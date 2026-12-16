@@ -39,8 +39,8 @@
       "calculation",
       "gravity"
     ],
-    "stem": "An order is 1,000 mL of fluid over 8 hours by gravity tubing. The drop factor is 15 gtt/mL. How many drops per minute should the nurse set? Round the final answer to a whole number.",
-    "rationale": "One thousand milliliters over 8 hours is 125 mL per hour. Times 15 drops per mL is 1,875 drops per hour. Divided by 60 minutes, that is 31.25, which rounds to 31 drops per minute.",
+    "stem": "An order is 500 mL of fluid over 6 hours by gravity tubing. The drop factor is 20 gtt/mL. How many drops per minute should the nurse set? Round the final answer to a whole number.",
+    "rationale": "Five hundred milliliters over 6 hours is about 83.3 mL per hour. Times 20 drops per mL, divided by 60, is 27.8, which rounds to 28 drops per minute.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -52,10 +52,10 @@
       }
     ],
     "unit": "gtt/min",
-    "answer": 31,
+    "answer": 28,
     "tolerance": 0,
     "rounding": "nearest whole number",
-    "work": "1000 mL divided by 8 hours is 125 mL/hr. 125 times 15 gtt/mL is 1875 gtt/hr. 1875 divided by 60 is 31.25, which rounds to 31 gtt/min."
+    "work": "500 mL over 6 hours is 83.33 mL/hr. 83.33 times 20 divided by 60 is 27.78, which rounds to 28 gtt/min."
   },
   {
     "id": "b6-pharm-03",

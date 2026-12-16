@@ -8,7 +8,7 @@
     "tags": [
       "personality"
     ],
-    "stem": "The nurse is caring for a client with borderline personality tells one nurse that another nurse is cruel, then tells the second nurse the opposite. What is the best approach?",
+    "stem": "The nurse is caring for a client with borderline personality who tells one nurse that another nurse is cruel, then tells the second nurse the opposite. What is the best approach?",
     "rationale": "Borderline personality care is consistent limits, one message from the team, and serious attention to self-harm. Side deals and punishment fail.",
     "type": "multiple-choice",
     "options": [
@@ -44,7 +44,7 @@
     "tags": [
       "personality"
     ],
-    "stem": "The nurse is caring for a client with antisocial personality traits breaks a unit rule and laughs when another client is frightened. What should the nurse do?",
+    "stem": "The nurse is caring for a client with antisocial personality traits who breaks a unit rule and laughs when another client is frightened. What should the nurse do?",
     "rationale": "Protect others, state the limit, and do not debate. Restraints and personal secrets are not the tools.",
     "type": "multiple-choice",
     "options": [
@@ -80,7 +80,7 @@
     "tags": [
       "phobia"
     ],
-    "stem": "The nurse is caring for a client with a severe fear of needles must have a blood draw. What should the nurse do?",
+    "stem": "The nurse is caring for a client with a severe fear of needles who must have a blood draw. What should the nurse do?",
     "rationale": "Give information and some control. Do not mock, ambush, or invent a one-shift exposure program.",
     "type": "multiple-choice",
     "options": [
@@ -116,7 +116,7 @@
     "tags": [
       "dual"
     ],
-    "stem": "The nurse is caring for a client with schizophrenia and alcohol use disorder is tremulous, sweating, and hallucinating a day after the last drink. What is the priority?",
+    "stem": "The nurse is caring for a client with schizophrenia and alcohol use disorder who is tremulous, sweating, and hallucinating a day after the last drink. What is the priority?",
     "rationale": "Treat the withdrawal and the psychiatric illness. Do not use the substance history as a reason to withhold medical care.",
     "type": "multiple-choice",
     "options": [
@@ -404,7 +404,7 @@
     "tags": [
       "loss"
     ],
-    "stem": "The nurse is caring for a client who whose newborn died says, 'I still set a place for him.' What is the best response?",
+    "stem": "The nurse is caring for a client whose newborn died and who says, 'I still set a place for him.' What is the best response?",
     "rationale": "Sit with the grief, use the name, and do not rush her. Do not grade her against a stage list.",
     "type": "multiple-choice",
     "options": [
@@ -476,34 +476,34 @@
     "tags": [
       "withdrawal"
     ],
-    "stem": "The nurse is caring for a client who last drank alcohol yesterday morning and is now tremulous, sweating, and seeing things that are not there. The pulse is fast. Which actions fit? Select all that apply.",
-    "rationale": "This is alcohol withdrawal. Quiet, a provider, and the ordered benzodiazepine plan. Do not give alcohol and do not send the client home.",
+    "stem": "The nurse is caring for a client with long alcohol use who is about to receive intravenous glucose. Which actions are appropriate? Select all that apply.",
+    "rationale": "When the order includes thiamine, it is given before the glucose. The nurse also looks for confusion, unsteady gait, and eye-movement changes, and tells the provider about those findings. Glucose is not started by skipping thiamine, and it does not erase every alcohol-related problem.",
     "type": "sata",
     "options": [
       {
         "id": "a",
-        "text": "Treat this as alcohol withdrawal and notify the provider.",
-        "rationale": "Autonomic signs and hallucinations after the last drink are withdrawal."
+        "text": "Give the ordered thiamine before the glucose.",
+        "rationale": "Thiamine comes first when that is the written order, so glucose is not given ahead of it."
       },
       {
         "id": "b",
-        "text": "Keep the environment quiet and stay close.",
-        "rationale": "Stimulation makes the picture worse. Presence matters."
+        "text": "Assess orientation, gait, and eye movements before the infusion.",
+        "rationale": "Confusion, ataxia, and eye changes are reported. They can mean a thiamine-deficiency emergency."
       },
       {
         "id": "c",
-        "text": "Offer a beer so the symptoms stop.",
-        "rationale": "Alcohol is not the treatment."
+        "text": "Start the glucose now and skip thiamine to save time.",
+        "rationale": "Skipping the ordered thiamine is not a time-saver."
       },
       {
         "id": "d",
-        "text": "Expect a benzodiazepine plan if the provider orders one, and watch breathing.",
-        "rationale": "Benzodiazepines are the usual ordered treatment. Breathing is still watched."
+        "text": "Tell the provider if the client is confused or unsteady before the infusion.",
+        "rationale": "Those findings change the urgency of the plan."
       },
       {
         "id": "e",
-        "text": "Discharge the client because withdrawal is only uncomfortable.",
-        "rationale": "Alcohol withdrawal can seize and can kill. This is not a discharge."
+        "text": "Promise that the glucose will reverse every problem related to alcohol.",
+        "rationale": "Glucose does not treat withdrawal, liver disease, or a thiamine deficiency by itself."
       }
     ],
     "correct": [

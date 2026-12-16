@@ -128,7 +128,7 @@
     "subcategory": "psychosocial",
     "difficulty": 3,
     "specialty": "psych",
-    "stem": "The nurse is caring for a client with post-traumatic stress disorder startles when a door slams and says a nightmare felt real. Which actions should the nurse use? Select all that apply.",
+    "stem": "The nurse is caring for a client with post-traumatic stress disorder who startles when a door slams and says a nightmare felt real. Which actions should the nurse use? Select all that apply.",
     "rationale": "The nurse lowers sudden stimuli, asks before touching, and helps the client orient to the present. The nurse does not force a detailed retelling or dismiss the nightmare.",
     "options": [
       {
@@ -170,7 +170,7 @@
     "subcategory": "psychosocial",
     "difficulty": 3,
     "specialty": "psych",
-    "stem": "The nurse is caring for a client with obsessive-compulsive disorder washes until the hands bleed and becomes panicked if asked to stop immediately. What is the best nursing approach?",
+    "stem": "The nurse is caring for a client with obsessive-compulsive disorder who washes until the hands bleed and becomes panicked if asked to stop immediately. What is the best nursing approach?",
     "rationale": "Stopping a ritual all at once spikes anxiety and does not treat the disorder. The nurse protects the skin and works with the client and the treatment plan on a gradual limit. Unlimited washing that causes injury is not left alone either.",
     "options": [
       {
@@ -382,7 +382,7 @@
     "subcategory": "psychosocial",
     "difficulty": 3,
     "specialty": "psych",
-    "stem": "The nurse is caring for a client who whose partner died last month describes the week. Select the statements that show withdrawal as a coping response the nurse should ask more about.",
+    "stem": "The nurse is caring for a client whose partner died last month. The client describes the past week. Which statements show withdrawal that the nurse should explore further?",
     "rationale": "Pulling back from people can be a grief response. It still needs a gentle question, because isolation can deepen depression. Going to one support visit and cooking a meal are steps toward connection, not withdrawal.",
     "segments": [
       {
@@ -470,6 +470,11 @@
         "id": "c3",
         "text": "A personality conflict with the night nurse",
         "rationale": "A low saturation and loss of orientation are not a personality clash."
+      },
+      {
+        "id": "cnear",
+        "text": "A long-standing problem that does not explain today's sudden change",
+        "rationale": "A chronic diagnosis does not, by itself, account for the new emergency."
       }
     ],
     "parameters": [
@@ -790,7 +795,7 @@
     "subcategory": "psychosocial",
     "difficulty": 3,
     "specialty": "psych",
-    "stem": "The nurse is caring for a client who in treatment for bulimia nervosa finishes a large meal and heads toward the bathroom alone. The plan includes observation after meals. What should the nurse do?",
+    "stem": "The nurse is caring for a client in treatment for bulimia nervosa who finishes a large meal and heads toward the bathroom alone. The plan includes observation after meals. What should the nurse do?",
     "rationale": "The high-risk time for purging is after eating. Staying with the client is part of the plan and is done matter-of-factly, not as a punishment. The nurse does not bargain the observation away.",
     "options": [
       {

@@ -106,7 +106,7 @@
     "tags": [
       "evisceration"
     ],
-    "stem": "The nurse is reviewing a client's abdominal incision opens and loops of bowel protrude. What should the nurse do?",
+    "stem": "The nurse is caring for a client whose abdominal incision suddenly opens, and loops of bowel protrude. What should the nurse do first?",
     "options": [
       {
         "id": "a",
@@ -142,7 +142,7 @@
     "tags": [
       "chest-tube"
     ],
-    "stem": "The nurse is reviewing a client's chest tube is pulled out by accident. What should the nurse do first?",
+    "stem": "The nurse is caring for a client whose chest tube is accidentally pulled out of the chest. What should the nurse do first?",
     "options": [
       {
         "id": "a",
@@ -178,31 +178,31 @@
     "tags": [
       "compartment"
     ],
-    "stem": "The nurse is caring for a client who in a leg cast has pain that is worse with passive toe movement, a tight cast, and new numbness. The pulse is still present. What should the nurse do?",
+    "stem": "The nurse is teaching a new nurse about compartment syndrome in a client who has a leg cast. Which finding is a late sign?",
     "options": [
       {
         "id": "a",
-        "text": "Loosen or bivalve the cast as trained, keep the leg level with the heart, and notify the provider immediately.",
-        "rationale": "These are the first steps for suspected compartment syndrome. A present pulse does not rule it out. Pulselessness is late."
+        "text": "The pulse distal to the cast is no longer palpable.",
+        "rationale": "Pulselessness is late. Treatment should not wait for the pulse to disappear."
       },
       {
         "id": "b",
-        "text": "Elevate the leg high above the heart and apply ice for an hour.",
-        "rationale": "High elevation and ice can reduce blood flow further once compartment syndrome is suspected."
+        "text": "Pain increases when the toes are passively stretched, and the pulse is still present.",
+        "rationale": "Pain with passive stretch is an earlier sign. A present pulse does not make it late."
       },
       {
         "id": "c",
-        "text": "Give another opioid and recheck in 2 hours.",
-        "rationale": "Pain out of proportion is not watched for hours. Muscle and nerve injury can become permanent."
+        "text": "The client asks for a blanket.",
+        "rationale": "A request for a blanket is not a sign of compartment syndrome."
       },
       {
         "id": "d",
-        "text": "Have the client walk on the cast to improve circulation.",
-        "rationale": "Walking on a new painful cast is not the treatment."
+        "text": "The client reports mild itching under the cast that is unchanged from yesterday.",
+        "rationale": "Stable mild itching is not the late vascular sign."
       }
     ],
     "correct": "a",
-    "rationale": "Compartment syndrome causes severe pain, pain on passive stretch, and later paresthesia, pallor, and pulselessness. Act before the pulse disappears. Keep the limb at heart level and call the provider. Fasciotomy may be needed.",
+    "rationale": "Pain with passive stretch can appear while the pulse is still present, so a present pulse does not rule the problem out. Loss of the distal pulse is a late sign. Itching and a request for a blanket are not the syndrome.",
     "specialty": "med-surg"
   },
   {
@@ -214,31 +214,31 @@
     "tags": [
       "autonomic"
     ],
-    "stem": "The nurse is caring for a client with a spinal cord injury at T4 has a sudden pounding headache, blood pressure 198/110, and a slow pulse. The face is flushed. What should the nurse do first?",
+    "stem": "The nurse is teaching a client with a spinal cord injury above the chest how to reduce the chance of autonomic dysreflexia at home. Which statement shows understanding?",
     "options": [
       {
         "id": "a",
-        "text": "Sit the client upright, then look for a cause such as a kinked catheter or tight clothing.",
-        "rationale": "Sitting up lowers blood pressure while the nurse removes the trigger. A full bladder is a common cause."
+        "text": "If I get a pounding headache, I will sit up, loosen tight clothes, check my bladder drainage, and get help.",
+        "rationale": "Those are the first home steps for possible dysreflexia."
       },
       {
         "id": "b",
-        "text": "Lay the client flat and raise the legs.",
-        "rationale": "Lying flat can worsen the blood pressure in autonomic dysreflexia."
+        "text": "I will lie flat and raise my legs until the headache passes.",
+        "rationale": "A flat position can worsen the high blood pressure."
       },
       {
         "id": "c",
-        "text": "Give a large fluid bolus as the only action.",
-        "rationale": "Fluids do not treat the reflex hypertension and can worsen it."
+        "text": "I will drink extra fluid and wait, because that is the only step.",
+        "rationale": "Fluid alone does not treat dysreflexia, and waiting without help is unsafe."
       },
       {
         "id": "d",
-        "text": "Start a bowel program in the flat position before checking the blood pressure.",
-        "rationale": "The client is sat up first. The bladder is checked before a prolonged bowel procedure."
+        "text": "I will stay flat and start a bowel program before I tell anyone about the headache.",
+        "rationale": "The client sits up and looks for a trigger. A bowel program is not started flat as the first step."
       }
     ],
     "correct": "a",
-    "rationale": "Autonomic dysreflexia occurs with cord injuries at about T6 and above. Sit the client up, remove the stimulus, and notify the provider. Check the bladder first. An antihypertensive is given if ordered and the pressure stays high.",
+    "rationale": "A pounding headache can mean dysreflexia. The client sits up, loosens tight clothing, and checks the bladder, then gets help. Lying flat or waiting with fluids alone is not the plan.",
     "specialty": "med-surg"
   },
   {
@@ -887,36 +887,36 @@
     "tags": [
       "transfusion"
     ],
-    "stem": "The nurse is caring for a client who reports chills and back pain during a transfusion. Place the nurse's actions in order.",
+    "stem": "Five days after a transfusion, the client has a fever, a falling hemoglobin, and new jaundice. No blood is infusing now, and another unit is waiting. Place the nurse's actions in order.",
     "options": [
       {
         "id": "a",
-        "text": "Stop the transfusion.",
-        "rationale": "Stopping the blood is the first move so no more of the unit enters the vein."
+        "text": "Do not start the waiting unit.",
+        "rationale": "More blood is held until the blood bank and the provider clear it."
       },
       {
         "id": "b",
-        "text": "Connect new tubing and infuse normal saline to keep the vein open.",
-        "rationale": "New tubing avoids flushing the blood remaining in the old line into the client."
+        "text": "Collect the samples the blood bank requests.",
+        "rationale": "The bank directs which samples to draw. The nurse does not guess a panel."
       },
       {
         "id": "c",
-        "text": "Assess the client and take vital signs.",
-        "rationale": "The assessment guides how serious the reaction is and what the provider is told."
+        "text": "Assess vital signs, urine color, and how the client feels.",
+        "rationale": "The current picture, including jaundice and urine, is part of the report."
       },
       {
         "id": "d",
-        "text": "Notify the provider and the blood bank, and keep the unit for their review.",
-        "rationale": "The provider and blood bank need the facts, and the unit is not thrown away."
+        "text": "Notify the provider and the blood bank.",
+        "rationale": "Both need to know before another unit is considered."
       }
     ],
     "correct": [
       "a",
-      "b",
       "c",
-      "d"
+      "d",
+      "b"
     ],
-    "rationale": "Stop the blood, keep the vein open with new saline tubing, assess, then notify. Do not restart the same unit.",
+    "rationale": "A fever, a falling hemoglobin, and jaundice days later can be a delayed hemolytic reaction. The waiting unit is not hung. The client is assessed, the provider and the blood bank are told, and the samples they request are collected.",
     "specialty": "med-surg"
   }
 ]

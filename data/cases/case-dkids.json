@@ -1,12 +1,12 @@
 {
   "id": "case-dkids",
-  "title": "Maya Brooks, 9: deep breathing and high glucose",
+  "title": "Elena Vasquez, 9: deep breathing and high glucose",
   "specialty": "peds",
   "tabs": [
     {
       "id": "history",
       "title": "History",
-      "body": "Maya Brooks, 9 years old, has new type 1 diabetes. She has been drinking constantly and lost weight. Today she is breathing deeply and vomited twice. Her parents thought it was a stomach bug."
+      "body": "Elena Vasquez, 9 years old, has new type 1 diabetes. She has been drinking constantly and lost weight. Today she is breathing deeply and vomited twice. Her parents thought it was a stomach bug."
     },
     {
       "id": "vitals",
@@ -73,32 +73,32 @@
       "subcategory": "physiological-adaptation",
       "difficulty": 3,
       "specialty": "peds",
-      "stem": "Select the findings that suggest diabetic ketoacidosis rather than a simple stomach bug.",
-      "rationale": "Deep breathing, a glucose of 430, large ketones, and a low pH are ketoacidosis. A stomach bug does not produce large ketones and a pH of 7.22. The saturation of 98 percent does not make the acidosis safe.",
+      "stem": "During treatment Elena says her head hurts, she is harder to wake than an hour ago, and her heart rate has fallen. Select the findings that warn of cerebral edema.",
+      "rationale": "A new headache, a drop in responsiveness, and a falling heart rate during diabetic ketoacidosis treatment are warnings for cerebral edema. An oxygen saturation that is still normal does not cancel those warnings. No new fluid rate is calculated here.",
       "segments": [
         {
           "id": "s1",
-          "text": "Deep breathing at 32 breaths per minute. ",
+          "text": "A new headache. ",
           "selectable": true,
-          "rationale": "Deep, fast breathing is the body blowing off acid."
+          "rationale": "A new headache during treatment is a cerebral-edema warning."
         },
         {
           "id": "s2",
-          "text": "Glucose 430 mg/dL and large urine ketones. ",
+          "text": "Harder to wake than an hour ago. ",
           "selectable": true,
-          "rationale": "High glucose plus ketones is the metabolic picture, not a mild illness."
+          "rationale": "A behavior change or less responsiveness is reported at once."
         },
         {
           "id": "s3",
-          "text": "Oxygen saturation 98 percent. ",
+          "text": "Oxygen saturation still 98 percent. ",
           "selectable": true,
-          "rationale": "A normal saturation does not cancel the acidosis."
+          "rationale": "A normal saturation does not rule out rising pressure in the head."
         },
         {
           "id": "s4",
-          "text": "Venous pH 7.22 and bicarbonate 12 mEq/L. ",
+          "text": "The heart rate has fallen from the earlier fast rate. ",
           "selectable": true,
-          "rationale": "The pH and bicarbonate show a metabolic acidosis."
+          "rationale": "A falling heart rate with less responsiveness is a warning, not a sign that treatment is finished."
         }
       ],
       "correct": [
@@ -115,7 +115,7 @@
       "subcategory": "physiological-adaptation",
       "difficulty": 4,
       "specialty": "peds",
-      "stem": "Her potassium is 5.2 mEq/L (adult reference 3.5 to 5.0 mEq/L) before insulin. What should the nurse remember?",
+      "stem": "Her potassium is 5.2 mEq/L before insulin. What should the nurse remember?",
       "rationale": "The potassium is high enough to start insulin, and it will fall as insulin and fluids work. The nurse does not add potassium while it is already high, and does not skip the rechecks. The exact replacement point follows the protocol.",
       "options": [
         {
@@ -149,7 +149,7 @@
       "subcategory": "physiological-adaptation",
       "difficulty": 3,
       "specialty": "peds",
-      "stem": "Maya is acidotic, dry, and vomiting. What is the priority problem?",
+      "stem": "Elena is acidotic, dry, and vomiting. What is the priority problem?",
       "rationale": "Dehydration and ketoacidosis come before a teaching session about school snacks. She is not hypoglycemic. Glucose is 430.",
       "options": [
         {
@@ -226,7 +226,7 @@
       "subcategory": "physiological-adaptation",
       "difficulty": 4,
       "specialty": "peds",
-      "stem": "An hour later the potassium is 3.0 mEq/L (adult reference 3.5 to 5.0 mEq/L) and the glucose is 250 mg/dL (adult fasting reference about 70 to 99 mg/dL). The insulin infusion is still running. Place the actions in order.",
+      "stem": "An hour later the potassium is 3.0 mEq/L and the glucose is 250 mg/dL. The insulin infusion is still running. Place the actions in order.",
       "rationale": "A potassium of 3.0 with insulin still running is the danger. The nurse tells the provider, holds or adjusts insulin as ordered, and replaces potassium. She does not speed the insulin.",
       "options": [
         {

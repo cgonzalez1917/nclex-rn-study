@@ -39,7 +39,7 @@
     "subcategory": "reduction-of-risk",
     "difficulty": 2,
     "specialty": "med-surg",
-    "stem": "The nurse is caring for a client with kidney disease has been taking large amounts of a magnesium laxative. Which finding requires follow-up for hypermagnesemia?",
+    "stem": "The nurse is caring for a client with kidney disease who has been taking large amounts of a magnesium laxative. Which finding requires follow-up for hypermagnesemia?",
     "rationale": "High magnesium slows reflexes and muscles, lowers blood pressure, and can slow breathing. Hyperactive reflexes fit low magnesium or low calcium, not high magnesium.",
     "options": [
       {
@@ -206,7 +206,7 @@
     "subcategory": "reduction-of-risk",
     "difficulty": 4,
     "specialty": "med-surg",
-    "stem": "The nurse is caring for a client with Guillain-Barré syndrome and shallow breathing. How should the nurse interpret the gas?",
+    "stem": "The nurse is caring for a client with Guillain-Barr\u00e9 syndrome and shallow breathing. How should the nurse interpret the gas?",
     "rationale": "A low pH with a high carbon dioxide and a bicarbonate that has not yet risen is acute respiratory acidosis. Weak respiratory muscles are not moving carbon dioxide out. This is not metabolic alkalosis.",
     "options": [
       {
@@ -536,7 +536,7 @@
     "subcategory": "reduction-of-risk",
     "difficulty": 4,
     "specialty": "med-surg",
-    "stem": "The nurse is caring for a client with a femur fracture from this morning suddenly becomes confused and short of breath, and a fine rash is seen on the chest. Which actions should the nurse take? Select all that apply.",
+    "stem": "The nurse is caring for a client with a femur fracture from this morning who suddenly becomes confused and short of breath, and a fine rash is seen on the chest. Which actions should the nurse take? Select all that apply.",
     "rationale": "Confusion, hypoxia, and a petechial rash after a long-bone fracture fit fat embolism. The nurse gives oxygen, stays with the client, and notifies the provider. The leg is immobilized, not exercised. This is not treated as anxiety.",
     "options": [
       {
@@ -622,7 +622,7 @@
     "subcategory": "reduction-of-risk",
     "difficulty": 5,
     "specialty": "maternity",
-    "stem": "The nurse is caring for a client who in labor has a repetitive late deceleration pattern while oxytocin is running. Complete the immediate actions.",
+    "stem": "The nurse is caring for a client in labor who has a repetitive late deceleration pattern while oxytocin is running. Complete the immediate actions.",
     "rationale": "Late decelerations suggest the placenta is not delivering enough oxygen during contractions. Oxytocin is stopped, the client is turned to the side, oxygen is applied, and the provider is notified. More oxytocin would make the contractions, and the decelerations, worse.",
     "sentence": [
       {
@@ -731,6 +731,11 @@
         "id": "c3",
         "text": "Ordinary teething",
         "rationale": "Teething does not empty the diapers for 8 hours or sink the fontanelle."
+      },
+      {
+        "id": "cnear",
+        "text": "A long-standing problem that does not explain today's sudden change",
+        "rationale": "A chronic diagnosis does not, by itself, account for the new emergency."
       }
     ],
     "parameters": [
@@ -746,8 +751,8 @@
       },
       {
         "id": "p3",
-        "text": "The color of the onesie",
-        "rationale": "Clothing color is not a parameter."
+        "text": "The newborn's already-recorded birth weight",
+        "rationale": "Birth weight is already known and does not show whether this problem is changing."
       },
       {
         "id": "p4",
@@ -756,8 +761,8 @@
       },
       {
         "id": "p5",
-        "text": "The brand of wipes",
-        "rationale": "Wipes are unrelated."
+        "text": "The time of the next photo session",
+        "rationale": "A photo session is not the parameter for this newborn problem."
       }
     ],
     "correct": {
@@ -1109,7 +1114,7 @@
     "subcategory": "reduction-of-risk",
     "difficulty": 2,
     "specialty": "med-surg",
-    "stem": "The nurse is reviewing a client's Glasgow Coma Scale score was 14 an hour ago and is now 10. The eyes open to speech, the only sounds are moans, and the client localizes pain. What should the nurse do?",
+    "stem": "The nurse is reviewing the Glasgow Coma Scale score of a client with a head injury. It was 14 an hour ago and is now 10. The eyes open to speech, the only sounds are moans, and the client localizes pain. What should the nurse do?",
     "rationale": "A drop of this size means the brain is less responsive. The nurse assesses airway and breathing and notifies the provider. The score is not rounded back up to make the chart look stable. A coma scale runs from 3 to 15.",
     "options": [
       {

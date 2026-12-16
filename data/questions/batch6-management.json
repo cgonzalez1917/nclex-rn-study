@@ -331,7 +331,7 @@
       "insulin",
       "advocacy"
     ],
-    "stem": "The nurse is caring for a client who needs daily insulin is ready for discharge and says, 'I cannot pay for any insulin, so I will skip it.' Which actions, condition, and parameters should the nurse choose?",
+    "stem": "The nurse is caring for a client who needs daily insulin, is ready for discharge, and says, 'I cannot pay for any insulin, so I will skip it.' Which actions, condition, and parameters should the nurse choose?",
     "rationale": "Leaving with no way to get insulin is an unsafe discharge. The nurse involves the access or social-work team and teaches when to seek care. Samples with a plan to skip doses are not a discharge plan.",
     "sources": [
       {
@@ -383,8 +383,13 @@
       },
       {
         "id": "diet",
-        "text": "A wish for a larger lunch tray",
-        "rationale": "The tray is not the barrier described."
+        "text": "A request to review tomorrow's menu",
+        "rationale": "Menu planning waits. It is not the parameter for this emergency."
+      },
+      {
+        "id": "cnear",
+        "text": "A long-standing problem that does not explain today's sudden change",
+        "rationale": "A chronic diagnosis does not, by itself, account for the new emergency."
       }
     ],
     "parameters": [
@@ -400,13 +405,18 @@
       },
       {
         "id": "shoe",
-        "text": "The client's shoe size",
-        "rationale": "Shoe size does not show that insulin access is solved."
+        "text": "The time of tomorrow's routine laboratory draw",
+        "rationale": "A routine draw tomorrow does not show that today's problem is solved."
       },
       {
         "id": "tv",
-        "text": "Which television channel is on",
-        "rationale": "The television is unrelated to a safe discharge."
+        "text": "Whether the television in the room turns on",
+        "rationale": "The television does not show that the plan is safe."
+      },
+      {
+        "id": "plater",
+        "text": "The date of the next routine clinic visit",
+        "rationale": "A future routine visit does not show whether this acute problem is easing."
       }
     ],
     "correct": {
@@ -555,7 +565,7 @@
       "referral",
       "vision"
     ],
-    "stem": "The nurse is caring for a client who can no longer read print is going home after a new diagnosis of severe vision loss. What should the nurse do before discharge?",
+    "stem": "The nurse is caring for a client who has a new diagnosis of severe vision loss, can no longer read print, and is going home. Which action should the nurse take before discharge?",
     "rationale": "A pamphlet the client cannot read is not the plan. The nurse starts the low-vision or occupational-therapy referral the facility uses and teaches safety in a way the client can take in by listening.",
     "sources": [
       {

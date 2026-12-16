@@ -18,8 +18,8 @@
     "options": [
       {
         "id": "a",
-        "text": "This sketch is the picture used here for normal sinus rhythm. No shock is needed.",
-        "rationale": "Regular, a wave before each narrow complex, and a stable client."
+        "text": "Normal sinus rhythm; continue to monitor.",
+        "rationale": "A regular rhythm in the resting range, with a small wave before each narrow complex, is the sinus picture in this sketch. No shock is needed."
       },
       {
         "id": "b",
@@ -374,7 +374,7 @@
     "tags": [
       "ecg"
     ],
-    "stem": "The nurse is caring for a client who on a mental health unit has a monitor sketch that is mostly regular and narrow, with two early wide bizarre beats and a pause after each. The client feels well. What should the nurse do?",
+    "stem": "The nurse is caring for a client on a mental health unit who has a monitor sketch that is mostly regular and narrow, with two early wide bizarre beats and a pause after each. The client feels well. What should the nurse do?",
     "rationale": "Early wide beats in a sinus pattern are the PVC sketch. Assess and report. A psychiatric unit does not cancel cardiac findings. The drawing is illustrative.",
     "type": "rhythm-strip",
     "mode": "multiple-choice",
@@ -706,7 +706,7 @@
     "tags": [
       "neuro"
     ],
-    "stem": "The nurse is caring for a client who on a psychiatric unit suddenly cannot speak clearly and has a weak right arm. The blood pressure is stable and the lungs are clear. What should the nurse do?",
+    "stem": "The nurse is caring for a client on a psychiatric unit who suddenly cannot speak clearly and has a weak right arm. The blood pressure is stable and the lungs are clear. What should the nurse do?",
     "rationale": "Sudden speech trouble and arm weakness are a stroke pathway even on a psychiatric unit. Nothing by mouth, glucose, time last well, emergency help.",
     "type": "multiple-choice",
     "options": [

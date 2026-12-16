@@ -121,14 +121,14 @@
     },
     {
       "id": "case-borderline-3",
-      "category": "safe-effective-care",
-      "subcategory": "safety-infection",
+      "category": "psychosocial",
+      "subcategory": "psychosocial",
       "difficulty": 4,
       "specialty": "psych",
       "tags": [
         "suicide"
       ],
-      "stem": "What is the priority problem? Use the record in front of you.",
+      "stem": "Which problem should the nurse treat first?",
       "rationale": "The priority is self-harm risk. Staff disagreement is handled so that risk is not missed.",
       "type": "multiple-choice",
       "options": [
@@ -204,8 +204,8 @@
     },
     {
       "id": "case-borderline-5",
-      "category": "safe-effective-care",
-      "subcategory": "safety-infection",
+      "category": "psychosocial",
+      "subcategory": "psychosocial",
       "difficulty": 4,
       "specialty": "psych",
       "tags": [

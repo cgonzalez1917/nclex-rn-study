@@ -63,6 +63,11 @@
         "id": "c3",
         "text": "A stable wound that needs a dressing at noon",
         "rationale": "A noon dressing can wait while this client is seen."
+      },
+      {
+        "id": "cnear",
+        "text": "A long-standing problem that does not explain today's sudden change",
+        "rationale": "A chronic diagnosis does not, by itself, account for the new emergency."
       }
     ],
     "parameters": [
@@ -85,6 +90,11 @@
         "id": "p4",
         "text": "The time the cafeteria opens",
         "rationale": "Mealtime is not the measure."
+      },
+      {
+        "id": "plater",
+        "text": "The date of the next routine clinic visit",
+        "rationale": "A future routine visit does not show whether this acute problem is easing."
       }
     ],
     "correct": {
@@ -176,8 +186,8 @@
     "tags": [
       "triage"
     ],
-    "stem": "Four clients arrive at the same time. Who should the nurse see first?",
-    "rationale": "Chest pressure with sweating and a fast pulse is seen before a stable dressing, a medication refill question, or a client who is comfortable and asking for a sandwich.",
+    "stem": "Four clients need the nurse at the same time. Who should the nurse see first?",
+    "rationale": "Chest pressure with sweating is assessed before a client who is talking comfortably on oxygen, a mild low potassium with a replacement already due, or a client waiting for a due oral pain dose.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -192,22 +202,22 @@
       {
         "id": "a",
         "text": "An adult with chest pressure, sweating, and a pulse of 120.",
-        "rationale": "This client may be having an infarction and is the least stable."
+        "rationale": "Those signs can be cardiac ischemia. This client is seen first."
       },
       {
         "id": "b",
-        "text": "An adult who wants a dressing changed on a dry, intact surgical wound from last week.",
-        "rationale": "A dry intact wound can wait."
+        "text": "A postoperative adult with oxygen saturation 93 percent on 2 L who is calm and speaking in full sentences.",
+        "rationale": "This client needs attention, but is talking comfortably and is not first."
       },
       {
         "id": "c",
-        "text": "An adult asking whether a daily vitamin should be taken with breakfast.",
-        "rationale": "A vitamin question is not the emergency."
+        "text": "An adult with potassium 3.4 mEq/L (adult reference 3.5 to 5.0 mEq/L) who is due for an ordered oral potassium dose and has no new symptoms.",
+        "rationale": "The replacement is due and there are no new symptoms. This is not the first assessment."
       },
       {
         "id": "d",
-        "text": "An adult who is comfortable and asking for a second lunch tray.",
-        "rationale": "Hunger in a comfortable client is not first."
+        "text": "An adult rating surgical pain at 6 out of 10 whose oral analgesic is due.",
+        "rationale": "Pain is treated, but chest pressure comes first."
       }
     ],
     "correct": "a"
@@ -649,7 +659,7 @@
     "tags": [
       "communication"
     ],
-    "stem": "The nurse is reviewing a client's blood pressure is much lower than the ordered parameter and the client is dizzy. What is the best next communication?",
+    "stem": "The nurse is caring for a client whose blood pressure is well below the ordered hold parameter, and the client reports dizziness. Which communication is best?",
     "rationale": "The nurse tells the provider about the dizziness and the pressure, using a clear report, and stays with the client. Writing the number without a call leaves the client untreated.",
     "sources": [
       {

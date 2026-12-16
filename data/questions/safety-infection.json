@@ -8,7 +8,7 @@
     "tags": [
       "isolation"
     ],
-    "stem": "The nurse is caring for a client with suspected pulmonary tuberculosis is admitted. Which room and protection should the nurse plan?",
+    "stem": "The nurse is caring for a client with suspected pulmonary tuberculosis who is admitted. Which room and protection should the nurse plan?",
     "options": [
       {
         "id": "a",
@@ -500,31 +500,31 @@
     "tags": [
       "needlestick"
     ],
-    "stem": "A nurse is stuck by a used needle. What should the nurse do first?",
+    "stem": "A cleaning chemical splashes into the nurse's eye. What should the nurse do first?",
     "options": [
       {
         "id": "a",
-        "text": "Wash the site with soap and water, then report it immediately for evaluation.",
-        "rationale": "Washing and prompt reporting start both wound care and the exposure evaluation."
+        "text": "Flush the eye with water at the eyewash station, then report the exposure.",
+        "rationale": "Flushing starts immediately. Reporting follows."
       },
       {
         "id": "b",
-        "text": "Squeeze the puncture hard until it bleeds, then go back to the medication pass.",
-        "rationale": "Aggressive squeezing is not the treatment, and delaying the report delays source testing and prophylaxis decisions."
+        "text": "Rub the eye hard, then go back to the medication pass.",
+        "rationale": "Rubbing spreads the chemical. The medication pass waits."
       },
       {
         "id": "c",
-        "text": "Apply alcohol gel only and keep working so the shift stays on time.",
-        "rationale": "Gel on the puncture is not a complete wash, and the exposure must be reported."
+        "text": "Cover the eye with a dry patch and keep working.",
+        "rationale": "A dry cover does not remove the chemical."
       },
       {
         "id": "d",
-        "text": "Recap the needle carefully and place it back on the medication cart.",
-        "rationale": "Needles are not recapped by hand and are not returned to a cart. They go in a sharps container."
+        "text": "Wait until the end of the shift to see if the stinging stops.",
+        "rationale": "A chemical in the eye is not watched for hours."
       }
     ],
     "correct": "a",
-    "rationale": "After a needlestick, wash with soap and water and report at once so the source and the exposed person can be evaluated. Do not recap the needle. Mucous-membrane splashes are flushed with water.",
+    "rationale": "The eye is flushed at once at an eyewash station, then the exposure is reported. Rubbing the eye, covering it dry, or waiting until the end of the shift leaves the chemical in place.",
     "specialty": "fundamentals"
   },
   {
@@ -536,32 +536,32 @@
     "tags": [
       "seizure"
     ],
-    "stem": "The nurse is caring for a client with a seizure history is admitted. Which safety steps should the nurse have ready? Select all that apply.",
+    "stem": "The nurse finds a client just as a seizure ends. Which actions are appropriate now? Select all that apply.",
     "options": [
       {
         "id": "a",
-        "text": "Keep suction and oxygen available.",
-        "rationale": "After a seizure the client may need secretions cleared and oxygen."
+        "text": "Stay with the client and keep suction and oxygen ready.",
+        "rationale": "The airway can still need support after the movements stop."
       },
       {
         "id": "b",
-        "text": "If a seizure starts while the client is in bed, protect the head and do not force anything into the mouth.",
-        "rationale": "Objects in the mouth cause injury. The head is protected and the seizure is timed."
+        "text": "Place the client on the side if no injury prevents turning.",
+        "rationale": "A side-lying position lets secretions drain when turning is safe."
       },
       {
         "id": "c",
         "text": "Restrain all limbs tightly so the client cannot move.",
-        "rationale": "Tight restraint can injure joints and does not stop the seizure."
+        "rationale": "Restraints are not used after a seizure."
       },
       {
         "id": "d",
-        "text": "After the seizure, place the client on the side if there is no injury that prevents turning.",
-        "rationale": "Side-lying helps secretions drain once the convulsion stops."
+        "text": "Check the airway, breathing, and how responsive the client is.",
+        "rationale": "The first assessment after a seizure is airway and responsiveness."
       },
       {
         "id": "e",
-        "text": "Leave the client alone in a locked bathroom so they have privacy during a warning aura.",
-        "rationale": "A client with an aura or active seizure risk should not be left alone behind a locked door."
+        "text": "Leave the client alone in a locked bathroom to rest.",
+        "rationale": "The client is not left alone while recovering."
       }
     ],
     "correct": [
@@ -569,7 +569,7 @@
       "b",
       "d"
     ],
-    "rationale": "Seizure safety means protecting the head, not putting objects in the mouth, not restraining the body, timing the event, and turning the client to the side afterward when it is safe. Suction and oxygen are ready. Privacy does not mean leaving the client locked in alone.",
+    "rationale": "After a seizure the nurse stays, keeps suction and oxygen ready, turns the client to the side if no injury prevents it, and checks the airway and breathing. Limbs are not restrained, and the client is not left alone in a locked room.",
     "specialty": "fundamentals"
   },
   {

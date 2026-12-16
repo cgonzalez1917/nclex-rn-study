@@ -778,7 +778,7 @@
     "subcategory": "safety-infection",
     "difficulty": 5,
     "specialty": "med-surg",
-    "stem": "The nurse is caring for a client who on protective precautions after a stem-cell transplant has a new temperature of 38.6 C and is shivering. The neutrophil count was already below the facility threshold. Which actions, condition, and parameters should the nurse choose?",
+    "stem": "The nurse is caring for a client on protective precautions after a stem-cell transplant who has a new temperature of 38.6 C and is shivering. The neutrophil count was already below the facility threshold. Which actions, condition, and parameters should the nurse choose?",
     "rationale": "Fever with very few neutrophils can be a life-threatening infection with few local signs. The nurse assesses, gets help, and does not wait for the client to look septic. Cultures and antibiotics follow the fever protocol. Vital signs and the next temperature are the measures to watch.",
     "actions": [
       {
@@ -820,8 +820,13 @@
       },
       {
         "id": "c3",
-        "text": "A need for a larger lunch",
-        "rationale": "Appetite is not the condition the fever is showing."
+        "text": "A request to talk about tomorrow's menu after the emergency is controlled.",
+        "rationale": "Menu planning is not the condition causing this emergency."
+      },
+      {
+        "id": "cnear",
+        "text": "A long-standing problem that does not explain today's sudden change",
+        "rationale": "A chronic diagnosis does not, by itself, account for the new emergency."
       }
     ],
     "parameters": [
