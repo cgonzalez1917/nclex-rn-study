@@ -115,7 +115,7 @@
   function saveExam(exam) {
     const exams = loadExams().filter(function (item) { return item.id !== exam.id; });
     exams.unshift(exam);
-    if (exams.length > 20) exams.length = 20;
+    if (exams.length > 40) exams.length = 40;
     return writeJSON(localStorage, KEYS.exams, exams);
   }
 

@@ -21,6 +21,7 @@
         <a href="practice.html" data-nav="practice">Practice</a>
         <a href="exam.html" data-nav="exam">Mock exam</a>
         <a href="dashboard.html" data-nav="dashboard">Progress</a>
+        <a href="readiness.html" data-nav="readiness">Readiness</a>
         <a href="review.html" data-nav="review">Missed</a>
         <a href="flashcards.html" data-nav="flashcards">Flashcards</a>
         <a href="notes.html" data-nav="notes">Study notes</a>
@@ -51,7 +52,10 @@
             <label><input type="radio" name="length" value="50"> 50 items · about 1 hour 40 minutes</label>
             <label><input type="radio" name="length" value="75"> 75 items · about 2 hours 30 minutes</label>
             <label><input type="radio" name="length" value="full"> Full length · 85 to 150 items, 5 hours</label>
+            <label><input type="radio" name="length" value="exit150"> Exit exam · 150 items · 5 hours</label>
           </div>
+          <p id="exit-note" class="hint" hidden>Fixed length. No early stop and no going back. Unseen questions come first. The default mix follows the practice category weights. Blended mode changes difficulty as you go and still runs all 150 items. Practice approximation only.</p>
+          <label id="exit-blend-label" class="choice-row" hidden><input type="checkbox" name="blend" id="exit-blend"> Blended adaptive mode</label>
         </fieldset>
         <div class="actions"><button type="submit" class="btn btn-primary" id="start-exam">Start exam</button></div>
       </form>
