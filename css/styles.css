@@ -321,6 +321,7 @@ body.exam-live .nav-toggle { display: none !important; }
 .calc-keys { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.3rem; }
 .calc-key { min-height: 40px; border-radius: 8px; border: 1px solid var(--line); background: white; cursor: pointer; }
 .calc-key-wide { grid-column: span 2; }
+#trend-chart svg { width: 100%; height: auto; background: var(--paper); border: 1px solid var(--line); border-radius: 12px; }
 .bowtie { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.8rem; }
 .bowtie-col {
   border: 1px solid var(--line);
