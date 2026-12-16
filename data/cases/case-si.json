@@ -28,25 +28,25 @@
       "difficulty": 3,
       "specialty": "psych",
       "stem": "The nurse is reviewing the client record. Select the findings that make Jonah's suicide risk high right now.",
-      "rationale": "A current plan, collected pills, and saying he still wishes to die are high risk. Shame and a flat affect matter but the plan and the means are the safety cues. Normal vital signs do not lower the risk.",
+      "rationale": "A plan to die tonight with collected pills, a statement that he still wishes he were dead and still has a plan, and belongings that have not yet been searched make the suicide risk high right now. Saying he feels foolish and asking that his family not be told is shame. It is met with privacy and does not lower the risk or replace the search. A request about family contact can be discussed. It is not the finding that sets the observation level. Takeaway: A current plan, collected pills, and an unsearched bag make the risk high; shame about telling the family does not lower it.",
       "segments": [
         {
           "id": "s1",
           "text": "He planned to die tonight and collected pills. ",
           "selectable": true,
-          "rationale": "A plan plus means is high risk, even though he is physically unhurt."
+          "rationale": "A plan to die tonight plus collected pills is high risk even though he is physically unhurt. Means and a time are both present."
         },
         {
           "id": "s2",
           "text": "He says he still wishes he were dead and still has a plan. ",
           "selectable": true,
-          "rationale": "The wish did not end at the door. The plan is current."
+          "rationale": "He still wishes he were dead and still has a plan. The wish did not end when he reached the hospital."
         },
         {
           "id": "s3",
-          "text": "Vital signs are within usual adult limits. ",
+          "text": "He says he feels foolish and asks the nurse not to tell his family. ",
           "selectable": true,
-          "rationale": "A stable body does not mean a stable wish to die."
+          "rationale": "Shame is common and is met with privacy. It is not the plan, the pills, or the current wish to die. A request about family contact can be discussed. It is not the finding that sets the observation level."
         },
         {
           "id": "s4",
@@ -70,7 +70,7 @@
       "difficulty": 3,
       "specialty": "psych",
       "stem": "He does not want to describe the plan in a crowded day room. What should the nurse do?",
-      "rationale": "The nurse asks the details in private, directly, and does not drop the question because he is ashamed. A no-suicide contract is not protection. The crowd is moved, not the question.",
+      "rationale": "The nurse takes him to a private space and asks directly about the plan, the means, and the timing. Asking does not plant the idea. Agreeing not to ask, because talking about it will make him do it, hides the means. The question does not cause the wish. Having him sign a promise not to die and then leaving him alone is not observation. He is not left alone with an active plan. A written plan can be part of later care when the risk is lower. Discussing the plan at the nursing station where other clients can hear shames him and breaks privacy. The content is still assessed, in private. Takeaway: Ask about the plan, the means, and the timing in private; do not skip the question, rely on a promise and leave him, or discuss it where others can hear.",
       "options": [
         {
           "id": "a",
@@ -80,7 +80,7 @@
         {
           "id": "b",
           "text": "Agree not to ask, because talking about it will make him do it.",
-          "rationale": "Avoiding the question hides the means. It does not cause the wish."
+          "rationale": "Avoiding the question because talking might make him act hides the means and the timing. Asking directly does not cause the wish."
         },
         {
           "id": "c",
@@ -104,17 +104,17 @@
       "difficulty": 4,
       "specialty": "psych",
       "stem": "The nurse is caring for this client. Jonah has a current plan and the means may still be in his bag. What is the priority?",
-      "rationale": "Safety is the priority: a staff member with him, means removed, and a search. A long life-story interview can follow. He is not punished and he is not discharged.",
+      "rationale": "The priority is constant observation and removal of means, including a search of belongings, because he has a current plan and the means may still be in his bag. Discharge home with a next-day clinic visit because the vital signs are normal is follow-up after the acute risk has been treated and a safe plan exists. Normal vital signs do not treat a plan to die tonight. A two-hour interview about his childhood before anyone looks in the bag helps treatment later. The bag may hold the pills. The search and observation come first. A coping-skills group as the main safety step, while the bag stays with him, is useful later, when a plan is not active. It does not replace observation and a search. Takeaway: Someone stays, and the bag is searched so means are removed; do not discharge on normal vital signs, interview for two hours first, or leave the bag with him for a group.",
       "options": [
         {
           "id": "a",
-          "text": "Discharge, because his vital signs are normal.",
-          "rationale": "Normal vital signs do not treat a plan to die tonight."
+          "text": "Discharge home with a next-day clinic visit, because the vital signs are normal.",
+          "rationale": "A next-day visit is reasonable follow-up after the acute risk has been treated and a safe plan exists. Normal vital signs do not treat a plan to die tonight. He is not discharged on vital signs alone."
         },
         {
           "id": "b",
           "text": "A two-hour interview about his childhood before anyone looks in the bag.",
-          "rationale": "The bag may hold the pills. The search and observation come first."
+          "rationale": "A longer history helps treatment and can follow once he is safe. The bag may hold the pills. The search and observation come first. The interview is appropriate after means are removed."
         },
         {
           "id": "c",
@@ -123,8 +123,8 @@
         },
         {
           "id": "d",
-          "text": "A group lecture on positive thinking as the only intervention.",
-          "rationale": "A lecture does not replace observation when a plan is active."
+          "text": "A coping-skills group as the main safety step, while the bag stays with him.",
+          "rationale": "Skills groups are useful later, when a plan is not active. They do not replace observation and a search. The bag is checked and means are removed. Group can be offered after that."
         }
       ],
       "correct": "c",
@@ -138,7 +138,7 @@
       "difficulty": 3,
       "specialty": "psych",
       "stem": "The nurse is reviewing the client record. Which actions belong in the safety plan? Select all that apply.",
-      "rationale": "One-to-one observation, a search, removal of means, and telling the provider. A contract and a private room with the door shut and no checks are not the plan. He is offered food, but food is not instead of observation.",
+      "rationale": "The safety plan assigns a staff member to stay with him and keep him in sight, including in the bathroom, searches belongings and removes pills, belts, and other means, and tells the provider the plan, the means, and the timing. Checking him every 15 minutes and allowing bathroom privacy with the door closed is a real precaution level for a lower risk. An active plan with means possibly still present needs someone who can see him, including in the bathroom. Having him sign a safety plan and then returning the pills to his bag so he feels trusted can be part of later care when the risk is lower and means are not in his possession. Returning the pills undoes the search. Takeaway: Stay with him, including in the bathroom, remove means, and tell the provider; fifteen-minute checks with a closed bathroom door, or handing the pills back, are not this plan.",
       "options": [
         {
           "id": "a",
@@ -148,12 +148,12 @@
         {
           "id": "b",
           "text": "Search belongings and remove pills, belts, and other means.",
-          "rationale": "The method he named was pills. Other means are removed too."
+          "rationale": "The method he named was pills. Belts and other means are removed too. The search is safety, not a punishment."
         },
         {
           "id": "c",
-          "text": "Shut him in a room alone so he can think, and check in four hours.",
-          "rationale": "Four unsupervised hours are how a plan is carried out."
+          "text": "Check him every 15 minutes and allow bathroom privacy with the door closed.",
+          "rationale": "Every-15-minute checks are a real precaution level for a lower risk, and bathroom privacy matters when it can be done safely. An active plan with means possibly still present needs someone who can see him, including in the bathroom. The door is not closed with him alone."
         },
         {
           "id": "d",
@@ -162,8 +162,8 @@
         },
         {
           "id": "e",
-          "text": "Promise that if he signs a contract he can keep the pills.",
-          "rationale": "A contract does not make pills safe."
+          "text": "Have him sign a safety plan and then return the pills to his bag so he feels trusted.",
+          "rationale": "A written plan can be part of later care when the risk is lower and means are not in his possession. Returning the pills undoes the search. Trust is built without handing back the method he named."
         }
       ],
       "correct": [
@@ -181,27 +181,27 @@
       "difficulty": 3,
       "specialty": "psych",
       "stem": "The nurse is caring for this client. A plastic bag of pills is found in his backpack during the search. Place the actions in order.",
-      "rationale": "The pills are removed and he is not left. The provider is told. A lecture about willpower is not the sequence. He is told what is happening in a calm way.",
+      "rationale": "The pills are removed and the nurse stays with him. He is told calmly what was found and that he will be kept safe. He is not tricked, and the tone is matter-of-fact rather than shaming. The provider is notified of the pills and the current plan so the observation level is confirmed. The quote, the pills, and who is observing him are documented after the removal. A lecture about willpower is not the sequence, and the note does not come before the pills leave. Takeaway: Remove the pills and stay, tell him calmly, notify the provider, and document after he is safe.",
       "options": [
         {
           "id": "take",
           "text": "Remove the pills and stay with him.",
-          "rationale": "The means leave, and he is not alone while that happens."
+          "rationale": "The pills leave, and he is not left alone while that happens. Means are removed before the explanation, the call, and the note."
         },
         {
           "id": "tell",
           "text": "Tell him calmly what was found and that he will be kept safe.",
-          "rationale": "He is not tricked. The tone is matter-of-fact, not shaming."
+          "rationale": "He is told calmly what was found and that he will be kept safe. The tone is matter-of-fact, not a trick and not a lecture."
         },
         {
           "id": "prov",
           "text": "Notify the provider of the pills and the current plan.",
-          "rationale": "The observation level is confirmed with the provider."
+          "rationale": "The provider is told about the pills and the current plan so the observation level is confirmed. That call follows the removal."
         },
         {
           "id": "doc",
           "text": "Document the quote, the pills, and who is observing him.",
-          "rationale": "The record supports the next shift. It follows the removal."
+          "rationale": "The quote, the pills, and who is observing him are documented after the pills are gone. The record supports the next shift. It does not come first."
         }
       ],
       "correct": [
@@ -235,7 +235,7 @@
       "difficulty": 3,
       "specialty": "psych",
       "stem": "The nurse is reviewing the client record. Select the findings that show the immediate risk is lower, while care continues.",
-      "rationale": "Giving up the remaining pills, eating, and having no plan for today are movement. Hopelessness is still present, so observation is not cancelled by one better sentence.",
+      "rationale": "Giving up the remaining pills and saying he has no plan for today, plus eating lunch and asking to call a friend, show the immediate risk is lower while care continues. Agreeing to stay through the shift but refusing to discuss the plan is cooperation, and the nurse cannot tell whether a method and a time are still in place. It is not proof the risk is lower. Asking the observer to wait outside the bathroom while he showers is a reasonable privacy request when the observation level has been lowered and means are gone. After a plan and collected pills, one better afternoon does not move the observer outside a closed door. Takeaway: Surrendered pills, no plan for today, a meal, and reaching for a friend lower the immediate risk; refusing to discuss the plan, or sending the observer out of the bathroom, does not.",
       "segments": [
         {
           "id": "s1",
@@ -247,19 +247,19 @@
           "id": "s2",
           "text": "He ate lunch and asked to call a friend. ",
           "selectable": true,
-          "rationale": "Eating and reaching for a person are engagement, not isolation."
+          "rationale": "Eating lunch and asking to call a friend are engagement rather than isolation. They are read with the surrendered pills, not instead of them."
         },
         {
           "id": "s3",
-          "text": "He still feels hopeless. ",
+          "text": "He agrees to stay through the shift but will not discuss the plan. ",
           "selectable": true,
-          "rationale": "Hopelessness means the illness is not gone. It is not selected as proof that the risk is lower."
+          "rationale": "Agreeing to stay is cooperation and is encouraging. Refusing to discuss the plan means the nurse cannot tell whether a method and a time are still in place. It is not selected as proof the risk is lower. A client who can talk about the plan being gone is different."
         },
         {
           "id": "s4",
-          "text": "The observer can leave because he had one better afternoon.",
+          "text": "He asks the observer to wait outside the bathroom while he showers.",
           "selectable": true,
-          "rationale": "One afternoon does not end observation after a plan and collected pills."
+          "rationale": "A request for privacy is reasonable when the observation level has been lowered and means are gone. After a plan and collected pills, one better afternoon does not move the observer outside a closed door. The request can be heard. The observation level is not dropped because of it."
         }
       ],
       "correct": [

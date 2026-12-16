@@ -12,7 +12,7 @@
       "transport"
     ],
     "stem": "The nurse is caring for a client on droplet precautions for influenza who must go to radiology. Which action should the nurse take?",
-    "rationale": "For transport, the client wears a surgical mask. Staff who are within close range also use a surgical mask. An N95 is not strapped onto the client as the transport mask, and a promise not to cough does not replace the mask.",
+    "rationale": "Influenza is droplet precautions, so for transport the client wears a surgical mask and the transporter wears a surgical mask. Having the client wear an N95 respirator and the transporter a surgical mask puts a staff respirator on the client. A surgical mask on the transporter is right for close contact. An N95 is the staff mask for airborne precautions, not the client's mask for influenza. Transporting without masks unless coughing starts in the hallway puts the masks on too late. A tissue is used with the mask, not as the signal to put one on. Covering coughs with a tissue and keeping the transporter an arm's length away, with no masks, does not replace surgical masks. Tissue is added to the mask. It is not used instead of it. Takeaway: Droplet transport for influenza uses a surgical mask on the client and on staff who are close, before anyone leaves the room.",
     "sources": [
       {
         "label": "CDC isolation precautions",
@@ -32,18 +32,18 @@
       },
       {
         "id": "n95",
-        "text": "Strap an N95 on the client and let the transporter wear no mask.",
-        "rationale": "The client is not given a staff respirator as the plan, and the transporter still needs a mask."
+        "text": "Have the client wear an N95 respirator and the transporter wear a surgical mask.",
+        "rationale": "The client uses a surgical mask for droplet transport, not a staff respirator. A surgical mask on the transporter is right for close contact. An N95 is the staff mask for airborne precautions."
       },
       {
         "id": "none",
-        "text": "Skip masks if the client promises not to cough in the elevator.",
-        "rationale": "A promise does not replace the mask."
+        "text": "Transport without masks unless the client starts coughing in the hallway.",
+        "rationale": "Masks go on before the client leaves the room. Adding a mask after coughing starts is late. A tissue is used with the mask, not as the signal to put one on."
       },
       {
         "id": "scarf",
-        "text": "Cover the client with a scarf and leave the door of the elevator open for the ride.",
-        "rationale": "A scarf is not the mask used for influenza transport."
+        "text": "Have the client cover coughs with a tissue and keep the transporter an arm's length away, with no masks.",
+        "rationale": "A tissue and distance do not replace surgical masks for influenza transport. Tissue is added to the mask. It is not used instead of it."
       }
     ]
   },
@@ -59,7 +59,7 @@
       "med-error"
     ],
     "stem": "The nurse gave another client's morning blood-pressure tablet to Mr. Chen, and Mr. Chen swallowed it. Which three actions should the nurse take?",
-    "rationale": "The client who swallowed the dose is assessed, told what happened in plain language, and the provider is called. The error is not hidden and the record is not falsified. The occurrence report is also part of a full response, but this item asks for the three actions that come before paperwork: the client, the truth, and the provider.",
+    "rationale": "Mr. Chen swallowed another client's blood-pressure tablet, so he is assessed now, told in plain language what was given, and the provider is notified. Seeing the client who missed a tablet before assessing Mr. Chen puts the missed dose ahead of the person who swallowed the wrong tablet. The other client can be told about a missed dose after Mr. Chen is assessed. Charting the dose as held and giving his own tablet at the next time hides a tablet that was swallowed, and the next scheduled time may be too late. A true hold is documented when a dose is correctly not given. The record states what was actually swallowed, and the provider is called now. Takeaway: After a wrong tablet is swallowed, assess that client, tell the client, and call the provider before the missed dose or a chart that says the dose was held.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -79,27 +79,27 @@
       {
         "id": "assess",
         "text": "Assess Mr. Chen now.",
-        "rationale": "The person who swallowed the wrong dose is examined for effects."
+        "rationale": "Mr. Chen swallowed the wrong tablet, so he is assessed now for effects. The client who missed a dose is seen after that assessment."
       },
       {
         "id": "tell",
         "text": "Tell Mr. Chen, in plain language, what was given.",
-        "rationale": "The client is told. The error is not kept secret from him."
+        "rationale": "Mr. Chen is told in plain language what was given. The error is not kept secret, and the chart does not say the dose was held."
       },
       {
         "id": "call",
         "text": "Notify the provider.",
-        "rationale": "The provider needs to know so any follow-up can be ordered."
+        "rationale": "The provider is notified so any follow-up can be ordered. A later routine note does not replace that call after a wrong tablet is swallowed."
       },
       {
         "id": "secret",
-        "text": "Ask both clients to keep the mix-up a secret.",
-        "rationale": "Hiding the error from the people involved is not acceptable."
+        "text": "See the client who missed a tablet before assessing Mr. Chen.",
+        "rationale": "The other client can be told about a missed dose after Mr. Chen is assessed. The person who swallowed the wrong tablet is seen first."
       },
       {
         "id": "false",
-        "text": "Write that all medications were given as ordered.",
-        "rationale": "A false record hides what happened."
+        "text": "Chart the dose as held and give his own tablet at the next time.",
+        "rationale": "Charting a hold hides a tablet that was swallowed, and the next scheduled time may be too late. A true hold is documented when a dose is correctly not given. The provider is called now."
       }
     ]
   },
@@ -116,7 +116,7 @@
       "airborne"
     ],
     "stem": "The nurse is caring for a client with suspected pulmonary tuberculosis who is coughing in a regular room with the door open. Which actions, condition, and parameters should the nurse choose?",
-    "rationale": "Suspected pulmonary tuberculosis needs an airborne room and a respirator for staff. The client wears a surgical mask until that room is ready, and the door of the airborne room stays closed. A cloth scarf and an open door do not contain the illness.",
+    "rationale": "Suspected pulmonary tuberculosis is handled as airborne until it is ruled out. The nurse places a surgical mask on the client and moves the client to an airborne room, and staff who enter wear a respirator such as an N95. Moving the client to a private room with the door open and having staff wear surgical masks is a droplet setup, which is the setup for illnesses such as influenza, not pulmonary tuberculosis. Placing a surgical mask on the client and keeping the client in the current room with the door closed uses a regular room, not negative pressure. The surgical mask is source control while the airborne room is arranged, not the final room. Moving to a negative-pressure room and having staff wear surgical masks near the door gets the room type right and the staff mask wrong. A surgical mask is the close-contact mask for droplet precautions. Droplet precautions only, standard precautions while the sputum result is pending, and ordinary pneumonia that needs only standard precautions are not this illness. Confirmation may change how long precautions last. It does not delay the airborne room. Whether the client wears a surgical mask during transport matters when the client leaves the room, and it does not show that the airborne room is being used correctly now. The first sputum smear is followed when it returns. Visitors in gowns and gloves are contact precautions. The parameters are a closed airborne-room door and a respirator on staff. Takeaway: Suspected pulmonary tuberculosis needs a respirator and a negative-pressure room with the door closed, and a surgical mask on staff does not replace the respirator.",
     "sources": [
       {
         "label": "CDC isolation precautions: appendix A",
@@ -136,71 +136,71 @@
       {
         "id": "n95",
         "text": "Have staff who enter that room wear a respirator such as an N95.",
-        "rationale": "Staff protection in the airborne room is a respirator, not a cloth scarf."
+        "rationale": "Staff who enter an airborne room wear a respirator. A surgical mask is the close-contact mask for droplet precautions, not the staff protection for suspected tuberculosis."
       },
       {
         "id": "open",
-        "text": "Prop the door open so the client does not feel shut in.",
-        "rationale": "An open door defeats airborne precautions."
+        "text": "Move the client to a private room with the door open and have staff wear surgical masks.",
+        "rationale": "An open private room and surgical masks are a droplet setup. Pulmonary tuberculosis needs an airborne room and a respirator. Droplet precautions are the added plan for illnesses such as influenza."
       },
       {
         "id": "scarf",
-        "text": "Use a cloth scarf for the client and for the staff.",
-        "rationale": "A scarf is not the mask or the respirator for tuberculosis."
+        "text": "Place a surgical mask on the client and keep the client in the current room with the door closed.",
+        "rationale": "A closed door in a regular room is not a negative-pressure room. The surgical mask is source control while the airborne room is arranged, not the final room."
       },
       {
         "id": "hall",
-        "text": "Ask the client to cough in the hallway so the room stays fresh.",
-        "rationale": "Coughing in the hallway spreads the illness."
+        "text": "Move the client to a negative-pressure room and have staff wear surgical masks near the door.",
+        "rationale": "The room type is right, but staff need a respirator, not a surgical mask. A surgical mask is the close-contact mask for droplet precautions."
       }
     ],
     "conditions": [
       {
         "id": "air",
         "text": "Suspected airborne tuberculosis",
-        "rationale": "Pulmonary tuberculosis is handled as airborne until it is ruled out."
+        "rationale": "Suspected pulmonary tuberculosis is handled as airborne until it is ruled out. A pending sputum result may change how long precautions last. It does not delay the airborne room."
       },
       {
         "id": "drop",
         "text": "Droplet precautions only",
-        "rationale": "A surgical mask on staff alone is not the room plan for pulmonary tuberculosis."
+        "rationale": "A surgical mask on staff alone is the droplet plan, not the room plan for pulmonary tuberculosis. Droplet precautions fit illnesses such as influenza, where a surgical mask and no negative-pressure room are enough."
       },
       {
         "id": "none",
-        "text": "No extra precautions",
-        "rationale": "Suspected pulmonary tuberculosis is not cared for with standard precautions only."
+        "text": "Standard precautions while the sputum result is pending",
+        "rationale": "Suspected pulmonary tuberculosis is not cared for with standard precautions alone while results are pending. Confirmation may change how long precautions last. It does not delay the airborne room."
       },
       {
         "id": "cnear",
         "text": "Pneumonia that needs only standard precautions",
-        "rationale": "Ordinary pneumonia does not require a respirator and a negative-pressure room."
+        "rationale": "Ordinary pneumonia that needs only standard precautions does not require a respirator and a negative-pressure room. That label is for pneumonia without suspected tuberculosis."
       }
     ],
     "parameters": [
       {
         "id": "door",
         "text": "The airborne-room door stays closed",
-        "rationale": "A closed door is part of the room working."
+        "rationale": "The airborne-room door stays closed so the negative-pressure airflow can work. A surgical mask on the client during transport is a different step and does not show that the door is closed now."
       },
       {
         "id": "staff",
         "text": "Staff wear a respirator in the room",
-        "rationale": "The respirator is the staff parameter."
+        "rationale": "Staff wear a respirator in the airborne room, which is the staff parameter for suspected tuberculosis. Gowns and gloves at the doorway are contact precautions, not this parameter."
       },
       {
         "id": "meal",
-        "text": "The date of the next routine clinic visit",
-        "rationale": "That detail does not show whether this problem is resolving."
+        "text": "Whether the client wears a surgical mask during transport",
+        "rationale": "A mask for transport matters when the client leaves the room. It does not show that the airborne room is being used correctly now."
       },
       {
         "id": "paint",
-        "text": "Whether the room television turns on",
-        "rationale": "That detail does not show whether this problem is resolving."
+        "text": "The result of the first sputum smear",
+        "rationale": "The smear is followed when it returns. It does not show whether the door is closed and staff are wearing respirators today."
       },
       {
         "id": "proutine",
-        "text": "The date of the next routine clinic visit",
-        "rationale": "A later routine visit does not show whether the problem in front of the nurse is resolving."
+        "text": "Whether visitors wear gowns and gloves at the doorway",
+        "rationale": "Gowns and gloves are contact precautions. The parameters for this illness are the closed airborne-room door and a respirator on staff."
       }
     ],
     "correct": {
@@ -226,7 +226,7 @@
       "precautions"
     ],
     "stem": "The nurse is choosing the precaution to add to standard precautions. For each illness, choose the category that applies.",
-    "rationale": "Pertussis is droplet. Chickenpox, with new vesicles, is airborne and contact. A draining MRSA wound is contact. Standard precautions stay in place for all three and are not the only plan.",
+    "rationale": "Pertussis with coughing spells is droplet precautions, so a surgical mask is used for close care. Airborne and contact precautions are not required, and a negative-pressure room is not the pertussis plan. Standard precautions only miss the droplets. Chickenpox with new vesicles still appearing needs airborne and contact precautions. Droplet precautions only miss the airborne room and the contact with lesions. Standard precautions only are not enough for chickenpox. A draining wound that grew MRSA is contact precautions. Airborne and contact precautions add a respirator and a negative-pressure room that a wound MRSA does not need. Standard precautions only miss the drainage. Standard precautions stay in place for all three and are not the only plan. Takeaway: Add droplet precautions for pertussis, airborne and contact precautions for chickenpox with new vesicles, and contact precautions for a draining MRSA wound.",
     "sources": [
       {
         "label": "CDC isolation precautions: appendix A",
@@ -258,12 +258,12 @@
               {
                 "id": "air",
                 "text": "Airborne and contact precautions",
-                "rationale": "Pertussis does not require a negative-pressure room."
+                "rationale": "Pertussis spreads by droplets, so airborne and contact precautions are not the category. A negative-pressure room is not required. A surgical mask for close care is the droplet plan."
               },
               {
                 "id": "std",
                 "text": "Standard precautions only",
-                "rationale": "Coughing pertussis needs more than standard precautions."
+                "rationale": "Coughing spells of pertussis need droplet precautions in addition to standard precautions. Standard precautions alone miss the surgical mask for close care."
               }
             ]
           }
@@ -285,12 +285,12 @@
               {
                 "id": "drop",
                 "text": "Droplet precautions only",
-                "rationale": "A surgical mask alone misses the airborne room and the contact with lesions."
+                "rationale": "Droplet precautions, a surgical mask alone, miss the airborne room and the contact with chickenpox lesions. A surgical mask is the right added barrier for pertussis, not for new vesicles."
               },
               {
                 "id": "std",
                 "text": "Standard precautions only",
-                "rationale": "Chickenpox is not cared for with standard precautions only."
+                "rationale": "Chickenpox with new vesicles needs airborne and contact precautions. Standard precautions only, or a surgical mask alone, miss the airborne room and the contact with lesions."
               }
             ]
           }
@@ -307,12 +307,12 @@
               {
                 "id": "contact",
                 "text": "Contact precautions",
-                "rationale": "A draining MRSA wound is managed with contact precautions."
+                "rationale": "A draining wound that grew MRSA is managed with contact precautions in addition to standard precautions. A respirator and a negative-pressure room are not added for a wound."
               },
               {
                 "id": "air",
                 "text": "Airborne and contact precautions",
-                "rationale": "A wound MRSA is not an airborne illness."
+                "rationale": "A draining MRSA wound is contact precautions, not an airborne illness. Airborne and contact precautions add a negative-pressure room this wound does not need."
               },
               {
                 "id": "std",
@@ -343,7 +343,7 @@
       "fever"
     ],
     "stem": "The nurse is caring for a client one day after bowel surgery. Which finding requires follow-up?",
-    "rationale": "A new temperature of 38.9 C with new confusion is not the mild earlier reading. The nurse assesses the client and notifies the provider. A stable blood pressure and a client asking for a book are not the warning.",
+    "rationale": "At 1400 the temperature is 38.9 C and the client is newly confused one day after bowel surgery, so that change is assessed and the provider is notified. The blood pressure of 122/70 is close to the morning reading of 128/74 and is not the warning. Incisional pain rated 3 out of 10 an hour after the ordered analgesic can be expected on the first day. It is not the warning. New fever with new confusion is reported now. The 0600 temperature of 37.2 C while the client was oriented was unremarkable. The change since then is the concern. Takeaway: New fever plus new confusion after bowel surgery is reported now, and a stable pressure, controlled incisional pain, and the earlier normal temperature are not that warning.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -387,17 +387,17 @@
       {
         "id": "bp",
         "text": "The blood pressure of 122/70.",
-        "rationale": "That pressure is close to the morning reading and is not the warning."
+        "rationale": "A blood pressure of 122/70 is close to the morning reading of 128/74 and is not the warning. The warning is the 1400 temperature of 38.9 C with new confusion."
       },
       {
         "id": "book",
-        "text": "The client asked for a book at noon.",
-        "rationale": "Asking for a book is not a complication."
+        "text": "Incisional pain rated 3 out of 10 an hour after the ordered analgesic.",
+        "rationale": "Pain at 3 out of 10 after an analgesic can be expected on the first day. It is not the warning. New fever with new confusion is reported now."
       },
       {
         "id": "morning",
         "text": "The 0600 temperature of 37.2 C while the client was oriented.",
-        "rationale": "The morning reading was unremarkable. The change since then is the concern."
+        "rationale": "The 0600 temperature of 37.2 C, while the client was oriented, was unremarkable. That earlier reading is the baseline. The concern is the later fever with new confusion."
       }
     ]
   },
@@ -412,7 +412,7 @@
       "falls"
     ],
     "stem": "The nurse sees a large puddle of water on the bathroom floor. A client is walking toward it. Which action should the nurse take first?",
-    "rationale": "The nurse stops the client from walking through the water and gets the spill cleaned. Walking the client through it, or leaving it unmarked, is how a fall happens.",
+    "rationale": "A client walking toward a large puddle is stopped, people are kept off the wet floor, and the spill is cleaned. Walking beside the client and pointing out a dry edge still risks a fall. Guiding someone around a dry, blocked area is reasonable after the spill is being cleaned. Setting a wet-floor sign and finishing the current task before calling for cleanup leaves the hazard in use. The sign is added while people are kept off the floor and cleanup starts. Laying a bath towel over the puddle and walking the client across it can slip. A dry towel is useful after the floor is dry and the area is safe to cross. Takeaway: Stop the person, keep traffic off the water, and get the spill cleaned before anyone walks through it.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -428,22 +428,22 @@
       {
         "id": "stop",
         "text": "Stop the client, keep people off the wet floor, and get the spill cleaned.",
-        "rationale": "Removing the hazard and the person from the hazard comes first."
+        "rationale": "Stopping the client, keeping people off the wet floor, and getting the spill cleaned removes both the person and the hazard. A sign, a dry edge, or a towel on the water does not do that."
       },
       {
         "id": "walk",
-        "text": "Walk the client through the puddle so the schedule stays on time.",
-        "rationale": "Walking through water is how the client falls."
+        "text": "Walk beside the client and point out the dry edge of the floor to step on.",
+        "rationale": "Stepping beside the water still risks a fall. Guiding someone around a dry, blocked area is reasonable after the spill is being cleaned."
       },
       {
         "id": "later",
-        "text": "Leave the puddle until the next shift.",
-        "rationale": "An unmarked puddle does not wait for the next shift."
+        "text": "Set a wet-floor sign and finish the current task before calling for cleanup.",
+        "rationale": "A sign without stopping traffic leaves the hazard in use. The sign is added while people are kept off the floor and cleanup starts."
       },
       {
         "id": "rug",
-        "text": "Throw a loose rug over the water and send the client across it.",
-        "rationale": "A loose rug on water is another fall hazard."
+        "text": "Lay a bath towel over the puddle and walk the client across the towel.",
+        "rationale": "A towel on water can slip. It is not a cleanup. A dry towel is useful after the floor is dry and the area is safe to cross."
       }
     ]
   },
@@ -458,7 +458,7 @@
       "standard-precautions"
     ],
     "stem": "A student says, 'I can skip hand hygiene if the chart does not list an infection.' Which statement should the nurse make?",
-    "rationale": "Standard precautions, including hand hygiene, are used with every client because infection is not always known. They do not replace airborne precautions when those are needed, and they are not limited to clients who look ill.",
+    "rationale": "Hand hygiene is used with every client because an infection is not always written on the chart. Skipping hand hygiene unless the diagnosis says the client is infectious waits for a label and misses unrecognized infection. Gloves only if the client looks ill, even for a blood draw, skips gloves for blood. A blood draw needs gloves regardless of appearance. Saying standard precautions replace airborne precautions for measles drops the respirator and the negative-pressure room. Airborne precautions are added for measles. They are not replaced by standard precautions. Takeaway: Standard precautions, including hand hygiene, are used with every client, and they do not replace airborne precautions when those are needed.",
     "sources": [
       {
         "label": "CDC isolation precautions",
@@ -474,22 +474,22 @@
       {
         "id": "every",
         "text": "Use hand hygiene with every client. An infection is not always written on the chart.",
-        "rationale": "Standard precautions are for every encounter, not only labeled ones."
+        "rationale": "Hand hygiene is used with every client because an infection is not always written on the chart. Standard precautions are not limited to clients who look ill, and they do not replace airborne precautions."
       },
       {
         "id": "known",
         "text": "Skip hand hygiene unless the diagnosis says the client is infectious.",
-        "rationale": "Waiting for a label misses unrecognized infection."
+        "rationale": "Skipping hand hygiene unless the diagnosis says the client is infectious waits for a label and misses unrecognized infection. Hand hygiene is used at every encounter."
       },
       {
         "id": "look",
         "text": "Gloves are needed only if the client looks ill, even for a blood draw.",
-        "rationale": "A blood draw needs gloves regardless of how the client looks."
+        "rationale": "A blood draw needs gloves whether or not the client looks ill. Appearance is not the trigger for gloves when blood is expected."
       },
       {
         "id": "measles",
         "text": "Standard precautions replace airborne precautions for measles.",
-        "rationale": "Airborne precautions are added for measles. They are not replaced."
+        "rationale": "Airborne precautions, including a respirator and a negative-pressure room, are added for measles. Standard precautions do not replace them."
       }
     ]
   },
@@ -506,7 +506,7 @@
       "home-safety"
     ],
     "stem": "The nurse is visiting a client who uses oxygen by nasal cannula at home. Which two findings require follow-up?",
-    "rationale": "A space heater against the curtains and a family member smoking in the room are fire hazards with oxygen. A no-smoking sign and a tank stored upright are the expected setup. Petroleum jelly on the nares is not used; this item asks about the two hazards that are present in the choices that are clearly unsafe.",
+    "rationale": "A space heater pushed against the curtains, and a family member smoking in the same room as the oxygen, are fire hazards that require follow-up. A wool sweater while the oxygen is running is not the fire hazard. Open flame, heat against fabric, and smoking in the room with oxygen are the findings to act on. Smoking outdoors with the oxygen off and the door closed follows the home rule and does not need the same follow-up as smoking in the room while oxygen is on. A water-based gel on dry nares, with no petroleum product on the face, is the usual choice near oxygen. Petroleum on the face would be the problem. This finding is not the hazard. Takeaway: With home oxygen, follow up on heat against fabric and smoking in the room, not on wool clothing, outdoor smoking with the oxygen off, or a water-based gel.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -525,27 +525,27 @@
       {
         "id": "heater",
         "text": "A space heater is pushed against the curtains.",
-        "rationale": "Heat next to fabric, with oxygen in the room, is a fire risk."
+        "rationale": "A space heater pushed against the curtains, with oxygen in the room, is a fire risk and needs follow-up. Wool clothing by itself is not that hazard."
       },
       {
         "id": "smoke",
         "text": "A family member is smoking in the same room as the oxygen.",
-        "rationale": "Smoking around oxygen is a fire hazard and is stopped."
+        "rationale": "Smoking in the same room as the oxygen is a fire hazard and is stopped. Smoking outdoors with the oxygen off and the door closed is a different situation."
       },
       {
         "id": "sign",
-        "text": "A no-smoking sign is posted on the door.",
-        "rationale": "The sign supports the safe plan. It is not a problem."
+        "text": "The client wears a wool sweater while the oxygen is running.",
+        "rationale": "Wool clothing is not the fire hazard that needs this follow-up. Open flame, heat against fabric, and smoking in the room with oxygen are the findings to act on."
       },
       {
         "id": "upright",
-        "text": "The oxygen tank is stored upright and secured.",
-        "rationale": "An upright, secured tank is the expected storage."
+        "text": "A family member smokes outdoors, with the oxygen off and the door closed.",
+        "rationale": "Smoking away from oxygen that is turned off follows the home rule. It does not need the same follow-up as smoking in the room while oxygen is on."
       },
       {
         "id": "cannula",
-        "text": "The cannula is in the client's nose and the tubing is free of kinks.",
-        "rationale": "A patent cannula is the intended setup, not a hazard."
+        "text": "A water-based gel is used on dry nares, and no petroleum product is on the face.",
+        "rationale": "A water-based product on the nares is the usual choice near oxygen. Petroleum on the face would be the problem. This finding is not the hazard."
       }
     ]
   }

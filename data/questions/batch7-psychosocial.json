@@ -11,7 +11,7 @@
       "suicide"
     ],
     "stem": "The nurse is caring for a client on a medical unit who says, 'I have a plan to take these pills tonight. They are in my bag.' Which action should the nurse take first?",
-    "rationale": "A stated plan and the pills in the bag are an emergency. The nurse stays, moves the pills out of reach, and gets help. A promise not to act, without removing the means and without staying, is not enough. The conversation is not postponed until tomorrow.",
+    "rationale": "A stated plan to take the pills tonight, with the pills in the bag, is an emergency. The nurse stays with the client, secures the pills, and notifies the provider now. Asking for a promise not to take the pills and then leaving to finish the medication round does not replace staying and securing the means. A no-harm agreement can be part of the plan after the means are secured and the provider is involved. Asking the client to call if the urge gets stronger, and continuing the round, leaves a client who has a plan and the means. A later check-in is reasonable after the pills are secured, the nurse has stayed, and help is involved. Moving the pills to the medication room and checking again at the next hourly round secures the pills without staying and without calling now. Securing the pills is part of the plan when the nurse also stays and notifies the provider. Takeaway: A plan and the means require presence, removal of the pills, and a call now, not a promise or a later round.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -32,17 +32,17 @@
       {
         "id": "promise",
         "text": "Ask the client to promise not to take the pills, then leave to finish the medication round.",
-        "rationale": "A promise does not replace staying and securing the pills."
+        "rationale": "A promise does not replace staying and securing the pills. A no-harm agreement can be part of the plan after the means are secured and the provider is involved."
       },
       {
         "id": "later",
-        "text": "Write a note to ask about mood at tomorrow's routine visit.",
-        "rationale": "Tomorrow is too late when the plan is for tonight and the pills are here."
+        "text": "Ask the client to call if the urge gets stronger, and continue the medication round.",
+        "rationale": "A call-back plan leaves a client who has a plan and the means. A later check-in is reasonable after the pills are secured, the nurse has stayed, and help is involved."
       },
       {
         "id": "joke",
-        "text": "Tell the client the plan is only a joke and change the subject.",
-        "rationale": "Dismissing a plan leaves the means in the room."
+        "text": "Move the pills to the medication room and check the client again at the next hourly round.",
+        "rationale": "Moving the pills without staying, and without calling now, leaves a gap. Securing the pills is part of the plan when the nurse also stays and notifies the provider."
       }
     ]
   },
@@ -59,7 +59,7 @@
       "safety"
     ],
     "stem": "The nurse is caring for a client who says a voice is ordering them to hurt the roommate, and the roommate is in the room. Which actions, condition, and parameters should the nurse choose?",
-    "rationale": "A command to harm a named person who is present is a safety emergency. The nurse stays, separates the two clients, and notifies the provider. Exploring the voice's history and leaving the room come after both people are safe.",
+    "rationale": "A voice ordering the client to hurt the roommate, with the roommate in the room, is a risk of harm from a command hallucination. The nurse stays, moves the roommate to a safe distance, notifies the provider, and keeps both clients accounted for. Spending the next hour asking what the voice was like in childhood delays separation. That history can be explored after both clients are safe and the provider has been told. Telling the roommate the situation is under control and finishing the current task in the hall does not separate the roommate from the command. Reassurance is reasonable after the clients are apart and the provider knows. Giving the scheduled antipsychotic and then continuing the medication round does not replace separating the clients and notifying the provider. The dose can be given once both people are accounted for and the nurse is not leaving the situation. Hearing a voice that gives no command and names no person is assessed and reported, and it is not this immediate separation. Worry about sharing a room, without any threat, can be helped with a talk when both people are safe. A bad dream the client knows is not real is not a command to harm someone nearby. How the voice started can be gathered later and does not show whether the command is still present. How much of the lunch tray was eaten does not show that the risk of harm has eased. Whether the antipsychotic dose was documented does not show that the roommate is safe. The parameters are whether the command to harm someone is still reported and where the roommate is. Takeaway: A command to harm a person who is present means stay, separate the two clients, and notify the provider before history or the medication round.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -74,7 +74,7 @@
       {
         "id": "separate",
         "text": "Stay with the client and move the roommate to a safe distance.",
-        "rationale": "Both people are protected while the command is active."
+        "rationale": "Staying with the client and moving the roommate to a safe distance protects both people while the command to hurt the roommate is active. A history interview waits until they are apart."
       },
       {
         "id": "notify",
@@ -84,66 +84,66 @@
       {
         "id": "history",
         "text": "Spend the next hour asking what the voice was like in childhood.",
-        "rationale": "A history interview is not the first step while a roommate is in reach."
+        "rationale": "A history interview is not the first step while a roommate is within reach. The story of the voice can be explored after both clients are safe and the provider has been told."
       },
       {
         "id": "joke",
-        "text": "Tell the roommate the client is joking and leave the room.",
-        "rationale": "Calling it a joke and leaving both people together is unsafe."
+        "text": "Tell the roommate the situation is under control and finish the current task in the hall.",
+        "rationale": "Reassurance and leaving do not separate the roommate from a command to hurt that person. Reassurance is reasonable after the clients are apart and the provider knows."
       },
       {
         "id": "meds",
-        "text": "Leave to pass medications for the rest of the unit.",
-        "rationale": "The medication round can wait. This command cannot."
+        "text": "Give the scheduled antipsychotic now, then continue the medication round for the unit.",
+        "rationale": "A scheduled medicine does not replace separating the clients and notifying the provider. The dose can be given once both people are accounted for and the nurse is not leaving the situation."
       }
     ],
     "conditions": [
       {
         "id": "harm",
         "text": "Risk of harm from a command hallucination",
-        "rationale": "The voice is ordering harm to a person who is here."
+        "rationale": "The voice is ordering harm to the roommate who is in the room, which is the risk of harm from a command hallucination. A voice with no command and no named person is a different situation."
       },
       {
         "id": "snack",
-        "text": "A request for a snack",
-        "rationale": "A snack request does not include an order to hurt someone."
+        "text": "Hearing a voice that gives no command and names no person",
+        "rationale": "Voices without a command are assessed and reported. They are not this immediate separation. A command naming the roommate who is in the room is the emergency."
       },
       {
         "id": "lonely",
-        "text": "Ordinary loneliness",
-        "rationale": "Loneliness does not explain a command to harm the roommate."
+        "text": "Worry about sharing a room, without any threat toward the roommate",
+        "rationale": "Room worry can be helped with a talk when both people are safe. It does not include an order to hurt the roommate."
       },
       {
         "id": "cnear",
         "text": "A bad dream the client knows is not real",
-        "rationale": "A dream the client can dismiss is not a command to harm someone who is nearby."
+        "rationale": "A dream the client can dismiss is not a command to harm someone who is nearby. That description is for a client who knows the dream was not real and is not naming a person in the room."
       }
     ],
     "parameters": [
       {
         "id": "command",
         "text": "Whether the client still reports the command to harm someone",
-        "rationale": "The command itself is rechecked."
+        "rationale": "Whether the client still reports the command to harm someone is rechecked, because that command is the emergency. How the voice started can be gathered later."
       },
       {
         "id": "room",
         "text": "Where the roommate is and whether that person is safe",
-        "rationale": "The other client's safety is part of the same emergency."
+        "rationale": "Where the roommate is, and whether that person is safe, is part of the same emergency as the command. Lunch intake does not show that the roommate is safe."
       },
       {
         "id": "tv",
-        "text": "The time of tomorrow's routine laboratory draw",
-        "rationale": "That detail does not show whether this problem is resolving."
+        "text": "Whether the client can describe how the voice started",
+        "rationale": "That history can be gathered later. It does not show whether the command is still present or the roommate is safe."
       },
       {
         "id": "menu",
-        "text": "Whether yesterday's mail was delivered",
-        "rationale": "That detail does not show whether this problem is resolving."
+        "text": "How much of the lunch tray the client ate",
+        "rationale": "Intake is part of routine care. It does not show that the risk of harm has eased."
       },
       {
         "id": "proutine",
-        "text": "The date of the next routine clinic visit",
-        "rationale": "A later routine visit does not show whether the problem in front of the nurse is resolving."
+        "text": "Whether the scheduled antipsychotic dose was documented",
+        "rationale": "The dose is documented when it is given. The parameters for this emergency are the command and the roommate's safety."
       }
     ],
     "correct": {
@@ -170,7 +170,7 @@
       "therapeutic"
     ],
     "stem": "The nurse is caring for a client who says, 'I failed everyone in my family.' Which two responses should the nurse use?",
-    "rationale": "Naming the feeling and inviting the client to say more are therapeutic. Asking why, and telling the client to cheer up because others have it worse, shut the feeling down.",
+    "rationale": "You sound as if you are carrying a lot of guilt names the feeling without arguing, and Tell me what has been happening invites the client to continue. Why would you say something so negative puts the client on the defensive. A why question is sometimes used later to explore a fact, after the feeling has been heard, and it is not the opening response here. Other people have it worse, so cheer up compares suffering and dismisses the words. Comparing situations can be the client's own reflection later. It is not the nurse's reply to this statement. That is not true, so stop thinking it is a flat denial and does not explore the feeling. Correcting a factual error can follow once the client has been heard. It is not the response to I failed everyone in my family. Takeaway: Name the feeling and invite more talk, and do not answer guilt with why, comparison, or a flat denial.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -189,27 +189,27 @@
       {
         "id": "name",
         "text": "You sound as if you are carrying a lot of guilt.",
-        "rationale": "Naming the feeling shows the nurse heard it without arguing."
+        "rationale": "Naming the guilt shows the nurse heard it without arguing or correcting the client. A why question, a comparison, or a flat denial shuts that opening down."
       },
       {
         "id": "more",
         "text": "Tell me what has been happening.",
-        "rationale": "An open invitation lets the client continue."
+        "rationale": "Tell me what has been happening is an open invitation that lets the client continue. It is the useful partner to naming the feeling, and it is not a demand for a justification."
       },
       {
         "id": "why",
         "text": "Why would you say something so negative?",
-        "rationale": "A why question puts the client on the defensive."
+        "rationale": "Why would you say something so negative puts the client on the defensive. A why question about a fact can come later, after the feeling has been heard."
       },
       {
         "id": "worse",
         "text": "Other people have it worse, so cheer up.",
-        "rationale": "Comparing suffering dismisses the client's words."
+        "rationale": "Saying other people have it worse, so cheer up, compares suffering and dismisses the client's words. The client may later compare situations. That comparison is not the nurse's reply."
       },
       {
         "id": "false",
         "text": "That is not true, so stop thinking it.",
-        "rationale": "A flat denial does not explore the feeling."
+        "rationale": "Saying that is not true, so stop thinking it, is a flat denial and does not explore the feeling. A factual correction can follow once the client has been heard."
       }
     ]
   },
@@ -223,8 +223,8 @@
     "tags": [
       "grief"
     ],
-    "stem": "The nurse is caring for a client whose partner died eight months ago. The client still talks about the partner most days and is working and sleeping. A colleague says, 'Tell them grief should be finished by now.' Which response should the nurse make?",
-    "rationale": "Grief does not have a required end date. Talking about the person while still working and sleeping is not, by itself, a reason to order the client to stop. The nurse does not set a six-month or eight-month deadline.",
+    "stem": "The nurse is caring for a client whose partner died eight months ago. The client still talks about the partner most days and is working and sleeping. A colleague says, 'Tell them grief should be finished by now.' Which response is the best one for the nurse to make?",
+    "rationale": "Grief does not have a required end date. Talking about a partner most days at eight months, while still working and sleeping, is not a reason to say grief should be finished. Asking the client to mention the partner only once a week invents a deadline. A schedule is reasonable if the client asks for structured visits. Suggesting that photos be stored for a month so there are fewer reminders requires the client to put memories away. Storing photos is the client's choice if the client wants fewer reminders. Encouraging more social plans and asking the client to stop mentioning the partner at work bans the partner's name. Social plans can help if the client wants them. The ban is not supported when work and sleep are intact. Takeaway: Do not put a calendar deadline on grief when the client is still functioning, and do not limit talk about the person who died.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -240,22 +240,22 @@
       {
         "id": "noend",
         "text": "There is no required end date. Do not tell the client that eight months means grief should be over.",
-        "rationale": "A calendar rule is not how grief is judged. Function here is intact."
+        "rationale": "There is no required end date for grief, and this client is still working and sleeping at eight months. A weekly quota, stored photos, or a ban on the partner's name is not supported by that function."
       },
       {
         "id": "done",
-        "text": "Eight months is the official end of grief, so insist they stop mentioning the partner.",
-        "rationale": "There is no such official end date."
+        "text": "Ask the client to mention the partner only once a week so grief can move forward.",
+        "rationale": "A weekly limit is a deadline the nurse invented. Grief is not judged by the calendar when the client is working and sleeping. A schedule is reasonable if the client asks for structured visits."
       },
       {
         "id": "photos",
-        "text": "Remove every photo so the client will forget faster.",
-        "rationale": "Taking memories away is not a treatment for grief."
+        "text": "Suggest storing the photos for a month so there are fewer reminders.",
+        "rationale": "The nurse does not require the client to put memories away. Storing photos is the client's choice if the client wants fewer reminders."
       },
       {
         "id": "party",
-        "text": "Plan a party and ban any mention of the partner.",
-        "rationale": "Forced cheer and a ban on the person's name do not help."
+        "text": "Encourage more social plans and ask the client to stop mentioning the partner at work.",
+        "rationale": "Social plans can help if the client wants them. Banning the partner's name is not supported when work and sleep are intact."
       }
     ]
   },
@@ -271,7 +271,7 @@
       "restraint"
     ],
     "stem": "The nurse is caring for a client who was shouting and stopped when offered a walk and a snack. The client is not threatening anyone. A coworker wants wrist restraints so the unit is quieter. Which decision and reason should the nurse choose?",
-    "rationale": "Restraints are for imminent harm when less restrictive steps fail. Noise that stops with a walk and a snack is not that situation. Staff convenience is not an indication.",
+    "rationale": "Shouting that stopped when a walk and a snack were offered, with no threat to anyone, does not meet the indication for restraints, so restraints are not applied. Applying wrist restraints until the client has been calm for 15 minutes restrains a client who is already calm after redirection. A short period of watching, without restraints, is the reasonable check. Asking for an order that allows restraints if the client shouts again treats a possible future shout as imminent harm, and less restrictive steps already worked. An order is requested when those steps fail and harm is imminent. Other clients becoming upset if the shouting starts again is a milieu concern, not an indication for restraints. The milieu can be supported with redirection, which already worked. Restraints to keep the client safe if the unit becomes busy uses staffing as an indication. A busier unit is a reason to plan observation, not to restrain a client who can be redirected. Takeaway: Restraints are for imminent harm when less restrictive steps fail, not for shouting that already stopped with a walk and a snack.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -293,34 +293,34 @@
           {
             "id": "no",
             "text": "not apply restraints",
-            "rationale": "The client is redirectable and is not harming anyone."
+            "rationale": "The client stopped shouting with a walk and a snack and is not threatening anyone, so restraints are not applied. Restraints are for imminent harm when less restrictive steps have failed."
           },
           {
             "id": "yes",
-            "text": "apply wrist restraints for the rest of the shift",
-            "rationale": "Quiet for the unit is not a reason for restraints."
+            "text": "apply wrist restraints until the client has been calm for 15 minutes",
+            "rationale": "Calm after redirection is a reason not to restrain. A short period of watching, without restraints, is the reasonable check."
           },
           {
             "id": "prn",
-            "text": "ask for an order that allows restraints whenever anyone raises their voice",
-            "rationale": "A standing order for yelling is not an acceptable plan."
+            "text": "ask for an order that allows restraints if the client shouts again",
+            "rationale": "A possible future shout is not imminent harm, and less restrictive steps already worked. An order is requested when those steps fail and harm is imminent."
           }
         ],
         "reasons": [
           {
             "id": "safe",
             "text": "redirection worked and there is no imminent harm",
-            "rationale": "Less restrictive care succeeded. Restraints are not indicated."
+            "rationale": "Redirection worked and there is no imminent harm, so restraints are not indicated. Other clients' comfort and a busy unit are not indications for restraints."
           },
           {
             "id": "tv",
-            "text": "the other clients want to watch television",
-            "rationale": "Convenience is not an indication for restraints."
+            "text": "other clients may become upset if the shouting starts again",
+            "rationale": "Other clients' comfort is not an indication for restraints. The milieu can be supported with redirection, which already worked."
           },
           {
             "id": "short",
-            "text": "the unit is short-staffed",
-            "rationale": "Staffing does not create an indication for restraints."
+            "text": "restraints will keep the client safe if the unit becomes busy",
+            "rationale": "Staffing is not an indication for restraints. A busier unit is a reason to plan observation, not to restrain a client who can be redirected."
           }
         ]
       }
@@ -341,7 +341,7 @@
       "therapeutic"
     ],
     "stem": "The nurse is caring for a client who is crying quietly after bad news. A colleague says, 'Ignore it so the client will stop.' Which action should the nurse take?",
-    "rationale": "Sitting nearby and offering presence acknowledges the feeling. Ignoring the client, joking, or demanding that the tears stop does not.",
+    "rationale": "A client crying quietly after bad news is offered presence. Sitting nearby and saying the nurse will stay for a few minutes acknowledges the feeling without forcing a long talk. Walking past the room until the client is silent leaves the client alone with the news. Stepping out is reasonable after the nurse has offered to stay and the client asks for time alone. Telling the client the news could have been worse and offering a magazine compares the news and switches away from the feeling. A magazine is reasonable if the client asks for a quiet distraction after support is offered. Asking the client to calm down before the nurse comes back ties the nurse's return to stopping the tears. Leaving and returning is reasonable when the client has asked for time and is not alone. Takeaway: After bad news, sit with the client, and do not walk past, minimize the news, or require the tears to stop.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -357,22 +357,22 @@
       {
         "id": "sit",
         "text": "Sit nearby and say, 'I will stay with you for a few minutes.'",
-        "rationale": "Presence without forcing a long talk respects the crying."
+        "rationale": "Sitting nearby and offering a few minutes of presence acknowledges the crying without forcing a long talk. Walking past, minimizing the news, or requiring the tears to stop does not."
       },
       {
         "id": "ignore",
         "text": "Walk past the room until the client is silent.",
-        "rationale": "Ignoring distress is not therapeutic."
+        "rationale": "Walking past leaves the client alone with the news. Stepping out is reasonable after the nurse has offered to stay and the client asks for time alone."
       },
       {
         "id": "joke",
-        "text": "Tell a joke so the client will feel silly for crying.",
-        "rationale": "Humor that shames the feeling is not support."
+        "text": "Tell the client the news could have been worse and offer a magazine.",
+        "rationale": "Comparing the news and switching to a magazine dismiss the feeling. A magazine is reasonable if the client asks for a quiet distraction after support is offered."
       },
       {
         "id": "stop",
-        "text": "Say, 'Stop crying or I will not come back.'",
-        "rationale": "A threat ties care to hiding emotion."
+        "text": "Ask the client to calm down before the nurse comes back into the room.",
+        "rationale": "Tying the nurse's return to stopping the tears is not support. Leaving and returning is reasonable when the client has asked for time and is not alone."
       }
     ]
   }

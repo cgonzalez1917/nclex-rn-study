@@ -74,31 +74,31 @@
       "difficulty": 3,
       "specialty": "peds",
       "stem": "The nurse is caring for this client. During treatment Elena says her head hurts, she is harder to wake than an hour ago, and her heart rate has fallen. Select the findings that warn of cerebral edema.",
-      "rationale": "A new headache, a drop in responsiveness, and a falling heart rate during diabetic ketoacidosis treatment are warnings for cerebral edema. An oxygen saturation that is still normal does not cancel those warnings. No new fluid rate is calculated here.",
+      "rationale": "A new headache, being harder to wake than an hour ago, and a heart rate that has fallen from the earlier fast rate are warnings of cerebral edema during treatment. Thirst and a dry mouth support the dehydration of ketoacidosis and are treated with the ordered fluids. They are not the headache, the drop in responsiveness, or the falling heart rate. Takeaway: During treatment, a new headache, less responsiveness, and a falling heart rate are cerebral-edema warnings; thirst and a dry mouth are the dehydration picture.",
       "segments": [
         {
           "id": "s1",
           "text": "A new headache. ",
           "selectable": true,
-          "rationale": "A new headache during treatment is a cerebral-edema warning."
+          "rationale": "A new headache during treatment of ketoacidosis is a cerebral-edema warning. It is reported at once rather than treated as ordinary discomfort."
         },
         {
           "id": "s2",
           "text": "Harder to wake than an hour ago. ",
           "selectable": true,
-          "rationale": "A behavior change or less responsiveness is reported at once."
+          "rationale": "Being harder to wake than an hour ago is a change in responsiveness. That change is reported immediately during treatment."
         },
         {
           "id": "s3",
-          "text": "Oxygen saturation still 98 percent. ",
+          "text": "She is still thirsty and her mouth is dry. ",
           "selectable": true,
-          "rationale": "A normal saturation does not rule out rising pressure in the head."
+          "rationale": "Thirst and a dry mouth support the dehydration of ketoacidosis, and they are treated with the ordered fluids. They are not the headache, the drop in responsiveness, or the falling heart rate that warn of cerebral edema."
         },
         {
           "id": "s4",
           "text": "The heart rate has fallen from the earlier fast rate. ",
           "selectable": true,
-          "rationale": "A falling heart rate with less responsiveness is a warning, not a sign that treatment is finished."
+          "rationale": "A heart rate that falls from the earlier fast rate, together with less responsiveness, is a warning. It is not a sign that treatment is finished."
         }
       ],
       "correct": [
@@ -115,13 +115,13 @@
       "subcategory": "physiological-adaptation",
       "difficulty": 4,
       "specialty": "peds",
-      "stem": "Her potassium is 5.2 mEq/L before insulin. What should the nurse remember?",
-      "rationale": "The potassium is high enough to start insulin, and it will fall as insulin and fluids work. The nurse does not add potassium while it is already high, and does not skip the rechecks. The exact replacement point follows the protocol.",
+      "stem": "Her potassium is 5.2 mEq/L (adult reference 3.5 to 5.0 mEq/L) before insulin. What is most important for the nurse to remember?",
+      "rationale": "Insulin may start because the potassium of 5.2 mEq/L is not low, and the level is rechecked because it will fall after insulin and fluids. The stem compares that number with the adult reference of 3.5 to 5.0 mEq/L already printed there. Holding insulin until the level is back to normal is correct when potassium is low, because insulin will push it lower. A level of 5.2 mEq/L is high enough to start insulin. Adding potassium to the first fluids so the level does not fall is the replacement step when the level is low or the protocol has reached that point. Adding it at 5.2 mEq/L is the wrong direction. Giving bicarbonate as the main treatment and starting insulin after the pH corrects is not routine first treatment. Bicarbonate is sometimes considered, when ordered, for severe acidosis with instability. Insulin and fluids treat the ketoacidosis. Takeaway: Do not delay insulin for a potassium of 5.2 mEq/L; recheck it because it will fall; do not add potassium while it is high, and do not replace insulin with bicarbonate.",
       "options": [
         {
           "id": "a",
-          "text": "Potassium never changes with insulin, so no recheck is needed.",
-          "rationale": "Insulin drives potassium into cells. The level falls and must be rechecked."
+          "text": "Potassium is already above the reference range, so insulin is held until the level is back to normal.",
+          "rationale": "Holding insulin is correct when potassium is low, because insulin will push it lower. A level of 5.2 mEq/L is high enough to start insulin. The recheck is what catches the fall."
         },
         {
           "id": "b",
@@ -130,13 +130,13 @@
         },
         {
           "id": "c",
-          "text": "Give a potassium infusion immediately, before any fluid, because 5.2 is low.",
-          "rationale": "5.2 is not low. Extra potassium now is unsafe."
+          "text": "Add potassium to the first fluids now so the level does not fall once insulin starts.",
+          "rationale": "Potassium is added when the level is low or the protocol has reached the replacement point. Adding it while the level is 5.2 mEq/L is the wrong direction. Replacement is ready for when the level falls."
         },
         {
           "id": "d",
-          "text": "Give bicarbonate as the only drug and skip insulin.",
-          "rationale": "Bicarbonate is not routine first treatment. Insulin and fluids treat the cause."
+          "text": "Give bicarbonate as the main treatment because the pH is low, and start insulin after the pH corrects.",
+          "rationale": "Bicarbonate is not routine first treatment. It is sometimes considered, when ordered, for severe acidosis with instability. Insulin and fluids treat the ketoacidosis. Delaying insulin for a bicarbonate infusion does not."
         }
       ],
       "correct": "b",
@@ -150,7 +150,7 @@
       "difficulty": 3,
       "specialty": "peds",
       "stem": "The nurse is caring for this client. Elena is acidotic, dry, and vomiting. What is the priority problem?",
-      "rationale": "Dehydration and ketoacidosis come before a teaching session about school snacks. She is not hypoglycemic. Glucose is 430.",
+      "rationale": "The priority is diabetic ketoacidosis with dehydration: she is acidotic, has ketones and high glucose, is vomiting, and has a fast heart rate. A hyperosmolar state from high glucose and poor intake is very high glucose with dehydration and little acidosis, usually in a different client. Her low pH and ketones make this ketoacidosis. Fluids are still first in both. Fear of the hospital, with insulin teaching before fluids, is a teaching need once she is stable and a caregiver can take it in. It does not come before fluids and insulin while she is acidotic and vomiting. A lung infection because the respiratory rate is fast is considered if the exam supports it, and deep breathing with a low pH is compensation for acid, not the primary finding of pneumonia in this story. Takeaway: Acidosis, ketones, high glucose, and dehydration are the priority; do not relabel this as hyperosmolar, lead with teaching, or treat the deep breathing as pneumonia first.",
       "options": [
         {
           "id": "a",
@@ -159,18 +159,18 @@
         },
         {
           "id": "b",
-          "text": "Hypoglycemia, because she is a child with diabetes.",
-          "rationale": "The glucose is 430, not low."
+          "text": "A hyperosmolar state from high glucose and poor intake.",
+          "rationale": "Very high glucose with dehydration and little acidosis is the hyperosmolar picture, usually in a different client. Her low pH and ketones make this ketoacidosis. Fluids are still first in both."
         },
         {
           "id": "c",
-          "text": "A school-snack lesson as the first action.",
-          "rationale": "Teaching waits until she is stable."
+          "text": "Fear of the hospital, so insulin teaching comes before fluids.",
+          "rationale": "Teaching is reasonable once she is stable and a caregiver can take it in. It does not come before fluids and insulin while she is acidotic and vomiting."
         },
         {
           "id": "d",
-          "text": "Pneumonia, because the respiratory rate is 32.",
-          "rationale": "The breathing is deep and the pH is low. It is compensation, not the primary lung infection in this story."
+          "text": "A lung infection, because the respiratory rate is fast.",
+          "rationale": "A lung infection can raise the rate and can trigger ketoacidosis, and it is considered if the exam supports it. Deep breathing with a low pH is compensation for acid, not the primary finding of pneumonia in this story."
         }
       ],
       "correct": "a",
@@ -184,12 +184,12 @@
       "difficulty": 3,
       "specialty": "peds",
       "stem": "Which actions should the nurse expect? Select all that apply.",
-      "rationale": "Fluids first, insulin after the potassium is known not to be low, cardiac monitoring, and nothing by mouth while she is vomiting. She is not sent to run the halls.",
+      "rationale": "The nurse should expect isotonic intravenous fluids first, then an intravenous regular insulin infusion after fluids with frequent potassium checks, and nothing by mouth while she is vomiting, with cardiac monitoring. Walking the hall so the glucose falls without an insulin infusion can lower glucose in a stable client who is hydrated and eating. She is volume depleted and acidotic, and walking does not replace insulin and fluids. A dose of insulin glargine as the only insulin, with intravenous fluids continued, is basal insulin for later, when the infusion is being transitioned and she is eating. It does not replace intravenous regular insulin for ketoacidosis. Takeaway: Expect fluids, intravenous regular insulin with potassium checks, nothing by mouth, and a monitor; do not walk off the glucose or use glargine as the only insulin.",
       "options": [
         {
           "id": "a",
           "text": "Isotonic intravenous fluids first.",
-          "rationale": "She is dry. Fluids start the recovery and begin to lower the glucose."
+          "rationale": "She is dry. Isotonic fluids start the recovery and begin to lower the glucose. They come before the insulin infusion."
         },
         {
           "id": "b",
@@ -198,18 +198,18 @@
         },
         {
           "id": "c",
-          "text": "A hard run in the hallway so the glucose falls without insulin.",
-          "rationale": "She is volume depleted and acidotic. Exercise is unsafe."
+          "text": "Have her walk the hall with help so the glucose falls without an insulin infusion.",
+          "rationale": "Activity can lower glucose in a stable client who is hydrated and eating. She is volume depleted and acidotic. Walking is unsafe, and it does not replace insulin and fluids."
         },
         {
           "id": "d",
           "text": "Nothing by mouth while she is vomiting, and cardiac monitoring.",
-          "rationale": "The stomach is not ready, and potassium shifts can change the rhythm."
+          "rationale": "Nothing by mouth is expected while she is vomiting, and cardiac monitoring is expected because potassium shifts can change the rhythm."
         },
         {
           "id": "e",
-          "text": "A large dose of insulin glargine as the only insulin, with no fluids.",
-          "rationale": "Long-acting insulin alone does not treat this emergency."
+          "text": "A dose of insulin glargine as the only insulin, with intravenous fluids continued.",
+          "rationale": "Glargine is basal insulin for later, when the infusion is being transitioned and she is eating. It does not replace intravenous regular insulin for ketoacidosis. Fluids are still required."
         }
       ],
       "correct": [
@@ -227,27 +227,27 @@
       "difficulty": 4,
       "specialty": "peds",
       "stem": "The nurse is caring for this client. An hour later the potassium is 3.0 mEq/L and the glucose is 250 mg/dL. The insulin infusion is still running. Place the actions in order.",
-      "rationale": "A potassium of 3.0 with insulin still running is the danger. The nurse tells the provider, holds or adjusts insulin as ordered, and replaces potassium. She does not speed the insulin.",
+      "rationale": "Potassium of 3.0 mEq/L with the insulin infusion still running is reported to the provider first. Insulin is then held or slowed as the new order says, so potassium is not driven lower. The ordered potassium replacement is given with the cardiac monitor on. Potassium and glucose are rechecked on the protocol schedule. Speeding the insulin, or rechecking only once and stopping, leaves the low potassium untreated. Takeaway: A potassium of 3.0 mEq/L on a running insulin infusion is reported, the insulin is held or slowed as ordered, potassium is replaced, and both numbers are rechecked.",
       "options": [
         {
           "id": "tell",
           "text": "Notify the provider of the potassium of 3.0 while insulin is still infusing.",
-          "rationale": "The level has fallen into a dangerous range. The provider adjusts the plan."
+          "rationale": "The provider is told that potassium is 3.0 mEq/L while insulin is still infusing. The level has fallen into a range that needs a new order before more insulin is given."
         },
         {
           "id": "hold",
           "text": "Hold or slow the insulin as the order now says, so potassium is not driven lower.",
-          "rationale": "More insulin will push potassium further into cells."
+          "rationale": "Insulin is held or slowed as the order now says. More insulin will push potassium further into cells."
         },
         {
           "id": "replace",
           "text": "Give the ordered potassium replacement and keep the cardiac monitor on.",
-          "rationale": "Replacement follows the order. The heart is watched."
+          "rationale": "The ordered potassium replacement is given, and the cardiac monitor stays on. The nurse does not invent a push or a rate."
         },
         {
           "id": "recheck",
           "text": "Recheck potassium and glucose on the protocol schedule.",
-          "rationale": "Both numbers decide the next change. One check is not the end."
+          "rationale": "Potassium and glucose are both rechecked on the protocol schedule. One check does not end the watch."
         }
       ],
       "correct": [
@@ -302,32 +302,32 @@
       "difficulty": 2,
       "specialty": "peds",
       "stem": "The nurse is caring for this client. Which findings show the ketoacidosis is improving? Select all that apply.",
-      "rationale": "A rising pH, falling ketones, a glucose that is coming down, and easier breathing are improvement. A plan to skip insulin at home is not.",
+      "rationale": "A pH of 7.34, up from 7.22, with ketones now small, a potassium of 4.0 mEq/L after replacement, and deep breathing that has eased in a more awake child show the ketoacidosis is improving. Hunger with a request for a large juice can mean she feels better, and juice is reasonable later for a low glucose when she can drink safely. Deep breathing that is still present means the compensation has not eased. A glucose lower than at arrival while she is harder to arouse than an hour ago is a falling number with a cerebral-edema warning, not improvement. Takeaway: Improvement is a rising pH, smaller ketones, a safer potassium, and easier breathing in a more awake child; ongoing deep breathing, or a lower glucose with less responsiveness, is not.",
       "options": [
         {
           "id": "a",
           "text": "pH 7.34, up from 7.22, and ketones now small.",
-          "rationale": "The acid and the ketones are clearing."
+          "rationale": "A pH up from 7.22 to 7.34 and ketones that are now small mean the acid and the ketones are clearing."
         },
         {
           "id": "b",
           "text": "Potassium 4.0 mEq/L after replacement.",
-          "rationale": "The level that had fallen is back in a safer range."
+          "rationale": "Potassium of 4.0 mEq/L after replacement is back from the fall to 3.0. That is a safer range for continuing the plan."
         },
         {
           "id": "c",
-          "text": "The parents plan to skip insulin whenever she is nauseated.",
-          "rationale": "Illness days need a sick-day plan, not skipped insulin. That plan would send her back."
+          "text": "She is hungry, asking for a large juice, and the deep breathing is still present.",
+          "rationale": "Hunger can mean she is feeling better, and juice is reasonable later for a low glucose when she can drink safely. Deep breathing that is still present means the compensation has not eased. A large juice is not the sign the ketoacidosis has improved."
         },
         {
           "id": "d",
           "text": "The deep breathing has eased and she is more awake.",
-          "rationale": "The compensation is no longer needed at the same intensity, and her brain is clearer."
+          "rationale": "Deep breathing that has eased, with a more awake child, means the compensation is no longer needed at the same intensity and her thinking is clearer."
         },
         {
           "id": "e",
-          "text": "Glucose is still 430 and she is hard to wake.",
-          "rationale": "That would be the arrival picture, not recovery."
+          "text": "The glucose is lower than at arrival, but she is harder to arouse than an hour ago.",
+          "rationale": "A falling glucose is part of recovery when she is waking up and the pH is rising. Being harder to arouse during treatment is a cerebral-edema warning, not improvement, even if the glucose has come down."
         }
       ],
       "correct": [

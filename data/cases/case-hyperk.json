@@ -42,33 +42,33 @@
         "potassium"
       ],
       "stem": "The nurse is reviewing the client record. Which findings require immediate follow-up? Select all that apply.",
-      "rationale": "The potassium, the low urine, the weakness, and the ACE inhibitor are the cues.",
+      "rationale": "Potassium of 6.4 mEq/L, very little urine, muscle weakness, and an ACE inhibitor bottle at home require immediate follow-up. The blood pressure medicine having been last filled about three months ago can mean she ran out, and that belongs in a later reconciliation. It is not the immediate cue. The high potassium, the low urine, the weakness, and the ACE inhibitor are. Takeaway: Follow a potassium of 6.4 mEq/L, almost no urine, weakness, and the ACE inhibitor; an old fill date is not the emergency.",
       "type": "sata",
       "options": [
         {
           "id": "a",
           "text": "Potassium 6.4 mEq/L.",
-          "rationale": "That level can affect the heart."
+          "rationale": "Potassium of 6.4 mEq/L can change the heart rhythm. That level is followed immediately, not filed for a routine lab."
         },
         {
           "id": "b",
           "text": "Very little urine.",
-          "rationale": "The kidney is not clearing potassium."
+          "rationale": "Very little urine means the kidney is not clearing potassium. The low output is part of why the level is dangerous."
         },
         {
           "id": "c",
           "text": "Muscle weakness.",
-          "rationale": "Weakness fits a high potassium and a sick client."
+          "rationale": "Muscle weakness goes with a high potassium in a sick client. It is a cue, not a reason to give more potassium."
         },
         {
           "id": "d",
           "text": "She owns an ACE inhibitor bottle.",
-          "rationale": "That drug can raise potassium, so it is a cue, not a dose to repeat."
+          "rationale": "An ACE inhibitor at home can raise potassium. The bottle is a cue to hold that drug, not a dose to repeat."
         },
         {
           "id": "e",
-          "text": "The color of her socks.",
-          "rationale": "Socks are not a cue."
+          "text": "Her blood pressure medicine was last filled about three months ago.",
+          "rationale": "An old fill date can mean she ran out, and that belongs in a later reconciliation. It is not the immediate cue. The high potassium, the low urine, the weakness, and the ACE inhibitor bottle are. A new prescription question would follow after the heart is monitored."
         }
       ],
       "correct": [
@@ -89,28 +89,28 @@
         "potassium"
       ],
       "stem": "The nurse is caring for this client. What is the danger of this potassium? Base the answer on the client record.",
-      "rationale": "High potassium threatens the heart. Do not give potassium. Call and follow the ordered treatment.",
+      "rationale": "The danger of a potassium of 6.4 mEq/L is that it can change the heart rhythm. It is not a result to file for later, and it is never treated with an intravenous push of potassium. A potassium infusion for the muscle weakness is the opposite of treatment. An infusion is for a low level, on a pump, with a monitor. Waiting until she feels worse because she is awake and talking would be reasonable for a mildly abnormal value in a well client with a repeat already planned. Being awake does not make 6.4 mEq/L safe. Orange juice and dried fruit are reasonable when potassium is low and she can eat. They add potassium. Weakness from a high level is not treated with more potassium in the diet. Takeaway: A potassium of 6.4 mEq/L threatens the heart; do not infuse potassium, wait for her to feel worse, or feed high-potassium foods.",
       "type": "multiple-choice",
       "options": [
         {
           "id": "a",
           "text": "It can change the heart rhythm. It is not a result to file for later, and it is never treated with an intravenous push of potassium.",
-          "rationale": "High potassium is a cardiac risk. More potassium by push is the opposite of treatment."
+          "rationale": "A potassium of 6.4 mEq/L can change the heart rhythm and is acted on now. More potassium by intravenous push is never the treatment, for a high level or a low one."
         },
         {
           "id": "b",
-          "text": "It means she needs a potassium infusion.",
-          "rationale": "She needs the opposite of a potassium infusion."
+          "text": "It means she needs a potassium infusion to treat the muscle weakness.",
+          "rationale": "Muscle weakness from a high potassium is not treated with a potassium infusion. An infusion replaces a low level. She needs the opposite."
         },
         {
           "id": "c",
-          "text": "It is harmless because she is awake.",
-          "rationale": "Awake does not make 6.4 safe."
+          "text": "It can wait until she feels worse, because she is still awake, talking, and in no distress.",
+          "rationale": "Waiting a short time is reasonable for a mildly abnormal value in a client who is well, with a repeat already planned. Being awake does not make 6.4 mEq/L safe. The heart is monitored and the provider is told now."
         },
         {
           "id": "d",
-          "text": "It should be corrected by a banana.",
-          "rationale": "A banana adds potassium."
+          "text": "Offer orange juice and dried fruit so the weak muscles get more potassium.",
+          "rationale": "Those foods are reasonable when potassium is low and the client can eat. They add potassium. Weakness from a high level is not treated with more potassium in the diet."
         }
       ],
       "correct": "a",
@@ -126,7 +126,7 @@
         "priority"
       ],
       "stem": "Which action should the nurse take first?",
-      "rationale": "Monitor, hold the ACE inhibitor, and call. Do not give more of the drug and do not wait a day.",
+      "rationale": "The first action is to place her on a monitor if she is not already, hold the home ACE inhibitor, and notify the provider. Giving the morning ACE inhibitor with breakfast and rechecking potassium tomorrow would be the ordinary blood-pressure routine. Today that drug can raise the potassium further. A low-potassium menu and a dietitian consult are reasonable once the acute treatment is underway. Diet does not come before the cardiac monitor. Repeating the potassium this afternoon and starting treatment only if the second level is still high can confirm a suspected hemolyzed sample in a stable client. It does not replace the monitor, holding the ACE inhibitor, and calling now when she is weak with almost no urine. Takeaway: Monitor the heart, hold the ACE inhibitor, and call now; do not give the ACE inhibitor, start with the menu, or wait until this afternoon.",
       "type": "multiple-choice",
       "options": [
         {
@@ -136,18 +136,18 @@
         },
         {
           "id": "b",
-          "text": "Give the morning ACE inhibitor so her blood pressure stays perfect.",
-          "rationale": "The ACE inhibitor is part of the problem today."
+          "text": "Give the morning ACE inhibitor with breakfast and recheck the potassium with tomorrow's lab.",
+          "rationale": "The ACE inhibitor is her usual blood pressure medicine and would be given on an ordinary morning. Today it can raise the potassium further. It is held, and the recheck is not saved for tomorrow."
         },
         {
           "id": "c",
-          "text": "Send her to the cafeteria.",
-          "rationale": "She does not leave the unit with this potassium."
+          "text": "Ask for a low-potassium menu and a dietitian consult before the cardiac monitor is applied.",
+          "rationale": "A low-potassium menu is reasonable once the acute treatment is underway. Diet does not come before the monitor. The heart is watched first because the level can change the rhythm."
         },
         {
           "id": "d",
-          "text": "Wait for the next routine lab tomorrow.",
-          "rationale": "Tomorrow is too late."
+          "text": "Repeat the potassium this afternoon and start treatment only if the second level is still high.",
+          "rationale": "A repeat is reasonable when hemolysis is suspected and the client is stable, and a protocol may say to confirm. It does not replace the monitor, holding the ACE inhibitor, and calling now. This afternoon is too long to wait with weakness and almost no urine."
         }
       ],
       "correct": "a",
@@ -163,33 +163,33 @@
         "potassium"
       ],
       "stem": "The nurse is reviewing the client record. Which actions could help? Select all that apply. Do not invent a dose.",
-      "rationale": "Monitor, give the ordered treatment, and recheck. No potassium push and no high-potassium tray.",
+      "rationale": "Actions that help are cardiac monitoring, the ordered treatment that shifts or removes potassium without a dose invented from memory, and a repeat level drawn correctly. A potassium infusion at 10 mEq per hour on a pump because the weakness means the muscles need potassium is a real replacement rate when the level is low and a monitor is on. Her level is high. Weakness here is from too much potassium. A rate above 10 mEq per hour would also need a monitor, and no potassium infusion is indicated. A renal tray that adds orange juice for extra calories uses a high-potassium food. Extra calories are reasonable from foods that do not add potassium. The tray for a high level limits those foods. Takeaway: Watch the heart, give the ordered treatment that lowers potassium, and recheck a correct sample; do not infuse potassium or add orange juice.",
       "type": "sata",
       "options": [
         {
           "id": "a",
           "text": "Cardiac monitoring.",
-          "rationale": "The rhythm is the risk."
+          "rationale": "The rhythm is the risk at 6.4 mEq/L. Cardiac monitoring is started if it is not already on."
         },
         {
           "id": "b",
           "text": "The ordered treatment for high potassium, which may include shifting it or removing it. The nurse does not choose the dose from memory.",
-          "rationale": "Treatment is ordered. The nurse does not invent it."
+          "rationale": "The ordered treatment may shift potassium into cells or remove it. The nurse gives that order and does not invent the drug or the dose."
         },
         {
           "id": "c",
-          "text": "An intravenous push of potassium.",
-          "rationale": "That is forbidden and harmful."
+          "text": "A potassium infusion at 10 mEq per hour on a pump, because the weakness means the muscles need potassium.",
+          "rationale": "That rate on a pump is a real way to replace potassium when the level is low and a monitor is on. Her level is high. Weakness here is from too much potassium, not too little. An infusion would make it worse."
         },
         {
           "id": "d",
-          "text": "A diet tray high in bananas and oranges.",
-          "rationale": "Those foods add potassium."
+          "text": "A renal tray that adds orange juice so she gets extra calories while the level is treated.",
+          "rationale": "Extra calories are reasonable for a client who is not eating, using foods that do not add potassium. Orange juice adds potassium. The tray for a high level limits those foods. It does not feature them."
         },
         {
           "id": "e",
           "text": "A repeat level as ordered, drawn correctly.",
-          "rationale": "The trend confirms the first result."
+          "rationale": "A repeat level, drawn correctly, confirms the first result and shows the trend. A hemolyzed sample is not the reason to skip the monitor."
         }
       ],
       "correct": [
@@ -208,29 +208,29 @@
       "tags": [
         "potassium"
       ],
-      "stem": "A new nurse draws potassium chloride into a syringe to 'push it quickly to balance her.' What should the charge nurse do?",
-      "rationale": "Stop the push. Potassium is infused only when ordered, diluted, on a pump, and this client does not need potassium at all.",
+      "stem": "A new nurse draws potassium chloride into a syringe to 'push it quickly to balance her.' What should the charge nurse do first?",
+      "rationale": "The charge nurse stops the syringe before it is connected. Potassium is never given by intravenous push. Showing how to put that dose on a pump at 10 mEq per hour, because a pump is not a push, is the right technique when replacement is ordered for a low level and the client is monitored. This client is hyperkalemic. Changing the push into an infusion still gives a drug she should not receive. Wasting the syringe and giving the same amount as an oral tablet with breakfast changes the route of a drug she does not need. An oral tablet replaces a low potassium in a client who can swallow. The syringe is wasted, and no potassium is given. Stopping her, giving the scheduled ACE inhibitor, and redrawing in the morning stops the syringe and then leaves the high potassium untreated. The ACE inhibitor can raise it further. The provider is told now, and the heart is monitored. Takeaway: Stop a potassium push before it is connected; do not convert it to a pump or a tablet, and do not give the ACE inhibitor while waiting until morning.",
       "type": "multiple-choice",
       "options": [
         {
           "id": "a",
           "text": "Stop the syringe before it is connected. Potassium is never given by intravenous push.",
-          "rationale": "The push is the emergency to prevent."
+          "rationale": "The syringe is stopped before it is connected. Potassium is never given by intravenous push, and this client does not need potassium by any route right now."
         },
         {
           "id": "b",
-          "text": "Help by pushing faster.",
-          "rationale": "Faster is worse."
+          "text": "Show her how to put that dose on a pump at 10 mEq per hour, since a pump is not a push.",
+          "rationale": "A pump at that rate is the right technique when potassium replacement is ordered for a low level and the client is monitored. This client is hyperkalemic. Changing the push into an infusion still gives a drug she should not receive."
         },
         {
           "id": "c",
-          "text": "Dilute it in the syringe and still push it.",
-          "rationale": "A push is still a push."
+          "text": "Have her waste the syringe and give the same amount as an oral tablet with breakfast.",
+          "rationale": "An oral tablet is a real route for replacing a low potassium in a client who can swallow. The level here is high. Changing the route does not fix the indication. The syringe is wasted, and no potassium is given."
         },
         {
           "id": "d",
-          "text": "Let her push a smaller amount.",
-          "rationale": "Any push is wrong."
+          "text": "Stop her, give the scheduled ACE inhibitor, and redraw the potassium in the morning.",
+          "rationale": "Stopping the syringe is the right first move. Giving the ACE inhibitor and waiting until morning leaves the high potassium untreated and can raise it further. The provider is told now, and the heart is monitored."
         }
       ],
       "correct": "a",
@@ -246,28 +246,28 @@
         "potassium"
       ],
       "stem": "The nurse is caring for this client. After treatment her weakness is less and the monitor shows no peaked T waves. A repeat potassium is lower. What is the evaluation?",
-      "rationale": "She is safer, but she still needs cardiac monitoring and a repeat potassium. Keep watching her urine output.",
+      "rationale": "Less weakness, no peaked T waves, and a lower repeat potassium mean the immediate cardiac risk is easing. Urine and the next level are still watched. Restarting the ACE inhibitor on her own tonight is the prescriber's decision, not hers, after a potassium of 6.4 mEq/L. Taking the cardiac monitor off because the T waves look better ends monitoring after one improved tracing. The monitor stays until the team says the risk has passed. Removal would be reasonable only after that plan. Requiring orange juice and dried fruit so the level does not fall too far adds potassium after treatment for a high level. Those foods are reasonable when a low potassium is being replaced by diet. The next level guides the diet. Takeaway: Easing of the immediate risk is watched, not used to restart the ACE inhibitor, remove the monitor, or add high-potassium foods.",
       "type": "multiple-choice",
       "options": [
         {
           "id": "a",
           "text": "The immediate cardiac risk is easing. Keep watching urine and the next level.",
-          "rationale": "Improvement is real and not a reason to stop watching."
+          "rationale": "Less weakness, better T waves, and a lower potassium are real improvement. Urine output and the next level are still watched. Improvement is not a reason to stop."
         },
         {
           "id": "b",
           "text": "She can restart the ACE inhibitor on her own tonight.",
-          "rationale": "The prescriber restarts it, not the client tonight."
+          "rationale": "The prescriber restarts the ACE inhibitor, not the client tonight. A better tracing does not clear a drug that can raise potassium."
         },
         {
           "id": "c",
-          "text": "Peaked waves are no longer a concept she needs.",
-          "rationale": "The team still knows what to watch."
+          "text": "The cardiac monitor can come off because the T waves look better.",
+          "rationale": "Better T waves are the direction wanted. One improved tracing does not end monitoring after a potassium of 6.4 mEq/L. The monitor stays until the team says the risk has passed. Removing it would be reasonable only after that plan."
         },
         {
           "id": "d",
-          "text": "A banana is now required.",
-          "rationale": "Extra potassium food is still a poor idea today."
+          "text": "Orange juice and dried fruit are now required so the level does not fall too far.",
+          "rationale": "Those foods are reasonable when a low potassium is being replaced by diet. After treatment for a high level, extra potassium in the food can push it back up. The next level, not a high-potassium snack, guides the diet."
         }
       ],
       "correct": "a",

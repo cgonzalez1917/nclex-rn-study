@@ -10,7 +10,7 @@
       "spinal"
     ],
     "stem": "The nurse is caring for a client with a spinal cord injury above the chest who suddenly has a pounding headache, a flushed face, and a blood pressure much higher than their usual reading. Which actions, condition, and parameters should the nurse choose?",
-    "rationale": "This is autonomic dysreflexia until proven otherwise. The nurse sits the client up, looks for a trigger such as a full bladder or a tight band, and calls for help. Lying the client flat and ignoring the bladder make the pressure worse.",
+    "rationale": "A cord injury above the chest, a pounding headache, a flushed face, and a blood pressure far above this client's usual reading are autonomic dysreflexia until another cause is proven. The nurse sits the client up and loosens tight clothing, checks the bladder and bowel for a blocked drainage, and notifies the provider. Laying the client flat and raising the legs is the position for low blood pressure, and it can push this pressure higher. A large fluid bolus does not remove the trigger. Giving the next blood pressure medicine and waiting an hour leaves the trigger in place. A migraine can cause a pounding headache, but it does not raise the pressure far above baseline after a high cord injury. Neurogenic shock lowers the blood pressure. The long-standing injury explains the baseline, not today's jump. Blood pressure, the headache, bladder drainage, and heart rate show whether the episode is easing. Pupil size and speech, grip strength, and a later clinic visit do not show that today's trigger is gone. Takeaway: Sit the client up, find the bladder or bowel trigger, and get help now when the pressure suddenly climbs after a high cord injury.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -35,17 +35,17 @@
       {
         "id": "a3",
         "text": "Lay the client flat and raise the legs.",
-        "rationale": "Flat posture can raise the pressure further in this emergency."
+        "rationale": "Laying the client flat and raising the legs is used for low blood pressure, and it can drive the pressure higher here. That position is reasonable for hypotension from bleeding or spinal shock."
       },
       {
         "id": "a4",
         "text": "Give a large fluid bolus as the first act.",
-        "rationale": "Fluid is not the first treatment of a sudden hypertensive crisis from dysreflexia."
+        "rationale": "A fluid bolus does not remove the trigger and is not the first act in a hypertensive dysreflexia episode. A bolus is reasonable when the client is hypotensive and the provider has ordered fluid."
       },
       {
         "id": "a5",
-        "text": "Tell the client a headache is expected and leave.",
-        "rationale": "This headache with a high pressure is an emergency."
+        "text": "Give the next scheduled blood pressure medicine and reassess the headache in one hour.",
+        "rationale": "An hour is too long while the pressure is far above the client's usual reading and a trigger may still be present. Giving the scheduled dose on time is reasonable when the pressure is near baseline and there is no sudden headache."
       }
     ],
     "conditions": [
@@ -56,18 +56,18 @@
       },
       {
         "id": "c2",
-        "text": "Ordinary hunger",
-        "rationale": "Hunger does not spike the blood pressure this way."
+        "text": "Migraine with the blood pressure at baseline.",
+        "rationale": "A migraine can cause a pounding headache, but it does not raise the blood pressure far above baseline or flush the face after a high cord injury. Migraine care is reasonable when the pressure is unchanged."
       },
       {
         "id": "c3",
-        "text": "A need to lower the head of the bed",
-        "rationale": "The head is raised, not lowered."
+        "text": "Neurogenic shock with a low blood pressure.",
+        "rationale": "Neurogenic shock lowers the blood pressure after a high cord injury. That is the concern when the pressure is low, not when it has suddenly climbed."
       },
       {
         "id": "cnear",
-        "text": "A long-standing problem that does not explain today's sudden change",
-        "rationale": "A chronic diagnosis does not, by itself, account for the new emergency."
+        "text": "Chronic cord injury with blood pressure at baseline.",
+        "rationale": "The long-standing injury explains the client's baseline, not a new pounding headache with a pressure jump. Routine cord-injury care is reasonable when today's readings match the usual pattern."
       }
     ],
     "parameters": [
@@ -83,18 +83,18 @@
       },
       {
         "id": "p3",
-        "text": "The time of tomorrow's scheduled therapy session",
-        "rationale": "Tomorrow's therapy time does not show whether this emergency is resolving."
+        "text": "Pupil size and clarity of speech.",
+        "rationale": "Pupils and speech do not show whether a dysreflexia trigger has been removed. Those checks are reasonable when the concern is rising intracranial pressure."
       },
       {
         "id": "p4",
-        "text": "How many channels the television has",
-        "rationale": "Channels are unrelated."
+        "text": "Grip strength compared with the last therapy note.",
+        "rationale": "Grip strength does not show whether this pressure crisis is easing. Grip checks are reasonable on a routine cord-injury exam when the blood pressure is at baseline."
       },
       {
         "id": "plater",
-        "text": "The date of the next routine clinic visit",
-        "rationale": "A future routine visit does not show whether this acute problem is easing."
+        "text": "Whether the headache remains at the next clinic visit.",
+        "rationale": "A later clinic visit does not show whether today's pressure is coming down. The visit matters for routine follow-up after the acute episode has resolved."
       }
     ],
     "correct": {
@@ -120,7 +120,7 @@
       "icp"
     ],
     "stem": "The nurse is caring for a client who has a recent head injury. For each finding, select every judgment that applies.",
-    "rationale": "New unequal pupils, repeated vomiting, and a rising pressure with a slowing pulse are reported at once. A client who is speaking as usual and eating is not treated as a crisis. The nurse does not give a sedative to hide a neuro change.",
+    "rationale": "One pupil that is newly large, in a client who is harder to wake after a head injury, is reported now, and a sedative is not given to cover that change. A client who is chatting and eating the same as an hour ago matches the usual exam and is not treated as a new crisis. Reporting the unchanged exam as an emergency, or giving a sedative while a new pupil change is unfolding, hides or mislabels the neurologic picture. Takeaway: A new pupil change with a lower level of consciousness is reported immediately, and a sedative is not used to hide the exam.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -149,12 +149,12 @@
       {
         "id": "pupil",
         "text": "One pupil is newly large and the client is harder to wake",
-        "rationale": "A new pupil change plus a lower level of consciousness is reported immediately. A sedative would hide the exam."
+        "rationale": "A newly large pupil plus a lower level of consciousness is reported now, and a sedative would hide the exam. That pair is not the client's usual finding. Sedation is reasonable only after a provider orders it for a different, already-explained problem."
       },
       {
         "id": "usual",
         "text": "The client is chatting and eating, the same as an hour ago",
-        "rationale": "An unchanged, awake exam is not a new crisis."
+        "rationale": "Chatting and eating, the same as an hour ago, matches the usual exam. It is not reported as a crisis, and there is no new change for a sedative to hide. A routine check is the right pace when the exam is unchanged."
       }
     ],
     "correct": {
@@ -177,8 +177,8 @@
     "tags": [
       "compartment"
     ],
-    "stem": "The nurse is caring for a client in a cast who has pain that is worse with stretching the muscle, a pale cool hand, and numbness. What should the nurse do?",
-    "rationale": "Pain out of proportion, pain on stretch, pallor, and numbness suggest compartment syndrome. The nurse calls immediately and does not wait for the next dose of pain medicine to 'cover' it. The limb is kept level, and the cast is not ignored.",
+    "stem": "The nurse is caring for a client in a cast who has pain that is worse with stretching the muscle, a pale cool hand, and numbness. What should the nurse do first?",
+    "rationale": "Pain that worsens when the muscle is stretched, with a pale cool hand and numbness, is compartment syndrome until the provider says otherwise. The nurse notifies the provider now and does not treat it as ordinary cast pain. Raising the limb above the heart and waiting for the next analgesic can further reduce flow and delays the call. Ice and a tighter wrap add pressure to a compartment that is already tight. Waiting for morning rounds treats the numbness as expected, but numbness with stretch pain and a pale hand is threatened tissue. Takeaway: Stretch pain, pallor, and numbness in a cast are a limb-threatening emergency, so the provider is called now.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -197,18 +197,18 @@
       },
       {
         "id": "b",
-        "text": "Raise the limb high above the heart and recheck tomorrow.",
-        "rationale": "Waiting until tomorrow can cost the limb. High elevation is not the fix."
+        "text": "Raise the limb above the heart and reassess the pain after the next scheduled analgesic.",
+        "rationale": "High elevation can further reduce flow into a tight compartment, and waiting for the next dose delays the call. Elevation to heart level and a scheduled analgesic are reasonable for ordinary swelling when color, warmth, and sensation are intact."
       },
       {
         "id": "c",
-        "text": "Apply ice and a tighter wrap.",
-        "rationale": "More compression is the wrong direction."
+        "text": "Apply ice and wrap the limb more snugly to limit the swelling.",
+        "rationale": "Ice and a tighter wrap add pressure to a compartment that is already too tight. That approach is reasonable for a minor sprain with a warm, pink limb and normal sensation."
       },
       {
         "id": "d",
-        "text": "Tell the client that numbness is required for healing.",
-        "rationale": "Numbness is a warning, not a goal."
+        "text": "Wait for morning rounds, because some numbness is expected inside a new cast.",
+        "rationale": "Numbness with stretch pain and a pale cool hand is threatened tissue, not ordinary cast ache. Waiting for rounds is reasonable for aching that eases when the limb is repositioned and the hand stays warm and pink."
       }
     ],
     "correct": "a"
@@ -224,7 +224,7 @@
       "sickle"
     ],
     "stem": "The nurse is caring for a client with sickle cell disease who is in a painful crisis. Which care should the nurse include? Select all that apply.",
-    "rationale": "Crisis care is fluids, pain relief, oxygen if the saturation is low, and warmth rather than ice. Infection is considered. High-flow oxygen is not automatic when the saturation is normal, and ice on the painful site is avoided.",
+    "rationale": "Painful sickle crisis care includes fluids and the ordered pain relief, oxygen when the saturation is low or the client is in distress, warmth, and a look for infection as a trigger. Cold packs on the painful joints can trigger more sickling, so they are not comfort care during a crisis. Oxygen is not started as a reflex when the saturation is normal and the client is not in distress. Takeaway: Treat sickle crisis with fluids, ordered pain relief, oxygen only when saturation or breathing requires it, and warmth rather than ice.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -258,8 +258,8 @@
       },
       {
         "id": "e",
-        "text": "Withhold fluids so the blood stays thick.",
-        "rationale": "Thick blood is the problem. Fluids are given unless another order limits them."
+        "text": "Apply cold packs to the painful joints for 20 minutes each hour.",
+        "rationale": "Cold can trigger more sickling and is not comfort care during a crisis. Cold packs are reasonable for an ordinary sprain in a client who does not have sickle cell disease."
       }
     ],
     "correct": [
@@ -280,7 +280,7 @@
       "thyroid"
     ],
     "stem": "The nurse is caring for a client with hyperthyroidism who has a sudden high fever, a very fast heart rate, and agitation after surgery. What should the nurse suspect?",
-    "rationale": "Fever, a very fast rate, and agitation in this client can be thyroid storm. The nurse calls for help, supports cooling and the airway, and does not give a stimulant. It is not treated as simple anxiety.",
+    "rationale": "A sudden high fever, a very fast heart rate, and agitation after surgery in a client with hyperthyroidism are thyroid storm until proven otherwise. The nurse stays, supports the airway and cooling as ordered, and notifies the provider now. A quiet room and a reassessment next shift treat this as anxiety and wait too long. Warming with blankets treats myxedema coma, the cold slow picture of too little thyroid hormone, which is the opposite of this client. Routine postoperative checks at the next rounds are too slow for fever, a very fast rate, and agitation. Takeaway: Fever, a very fast rate, and agitation in hyperthyroidism are treated as thyroid storm, with cooling, airway support, and an immediate call.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -299,18 +299,18 @@
       },
       {
         "id": "b",
-        "text": "Ordinary nervousness. Offer a cup of coffee and recheck next shift.",
-        "rationale": "Coffee is a stimulant, and next shift is too late."
+        "text": "Treat this as anxiety, offer a quiet room, and reassess the heart rate next shift.",
+        "rationale": "A quiet room does not treat storm, and next shift is too late for a high fever and a very fast rate. A calm room is reasonable for ordinary anxiety when the temperature and heart rate are near the client's baseline."
       },
       {
         "id": "c",
-        "text": "Myxedema coma, so wrap the client in many blankets and give no further attention.",
-        "rationale": "Myxedema is the cold, slow emergency of too little thyroid hormone. This client is hot and fast."
+        "text": "Treat this as myxedema coma and warm the client with blankets instead of cooling.",
+        "rationale": "Myxedema coma is the cold, slow emergency of too little thyroid hormone. Warming is reasonable for that picture, not for a client who is hot, agitated, and tachycardic."
       },
       {
         "id": "d",
-        "text": "A reason to stop all monitoring because surgery is over.",
-        "rationale": "The risk is highest around physiologic stress, including surgery."
+        "text": "Continue routine postoperative checks and report the fever at the next scheduled rounds.",
+        "rationale": "Routine rounds are too slow for fever, a very fast rate, and agitation in hyperthyroidism. Those checks are reasonable when the vital signs match the expected course after surgery."
       }
     ],
     "correct": "a"
@@ -326,7 +326,7 @@
       "adrenal"
     ],
     "stem": "The nurse is caring for a client with adrenal insufficiency who has been vomiting and now has a low blood pressure and looks weak. What is the priority?",
-    "rationale": "Vomiting plus a low pressure in adrenal insufficiency can be a crisis. The nurse stays, supports the pressure as ordered, and calls. The steroid is not skipped because the client is 'too sick to take medicines.'",
+    "rationale": "Vomiting, weakness, and a low blood pressure in adrenal insufficiency are an adrenal crisis. The nurse calls the provider, gives ordered steroids and fluids, and watches the pressure. Holding the steroid until the client can eat a full meal leaves the crisis untreated. Sitting in a chair and waiting for the next routine vital signs delays steroids and fluids. Replacing potassium first assumes the potassium is low, but adrenal crisis is treated with steroids and fluids, and the potassium is often high. Takeaway: In adrenal insufficiency, vomiting plus low blood pressure is a crisis treated with ordered steroids and fluids, not a skipped dose.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -345,18 +345,18 @@
       },
       {
         "id": "b",
-        "text": "Hold the steroid until the client can eat a full meal.",
-        "rationale": "Holding the steroid during illness can precipitate the crisis."
+        "text": "Hold the steroid until the client can eat a full meal, then give the usual oral dose with that meal.",
+        "rationale": "Holding the steroid during vomiting and low blood pressure can worsen the crisis. Holding an oral dose is reasonable only after a prescriber-ordered parenteral dose has already been given."
       },
       {
         "id": "c",
-        "text": "Encourage a long walk to raise the pressure.",
-        "rationale": "A hypotensive client does not walk it off."
+        "text": "Have the client sit in a chair and recheck the blood pressure at the next routine vital signs.",
+        "rationale": "A weak, hypotensive client who has been vomiting needs steroids and fluids now, not a later routine check. A chair and a routine recheck are reasonable when the pressure is at baseline and the client is not vomiting."
       },
       {
         "id": "d",
-        "text": "Give extra potassium supplements without an order.",
-        "rationale": "The electrolyte plan comes from the provider. An unsolicited potassium dose is not the priority."
+        "text": "Replace potassium first, because vomiting and weakness mean the potassium is low.",
+        "rationale": "Adrenal crisis is treated with steroids and fluids first, and the potassium is often high rather than low. Replacing potassium is reasonable when a current result is low and the prescriber has ordered it."
       }
     ],
     "correct": "a"
@@ -372,7 +372,7 @@
       "adrenal"
     ],
     "stem": "The nurse is reviewing the client record. Which finding indicates long-term high cortisol more than adrenal failure?",
-    "rationale": "High cortisol tends toward a round face, trunk weight, thin skin, and high glucose. Adrenal failure tends toward low pressure, salt craving, and tanned skin. The nurse does not mix the two when teaching.",
+    "rationale": "Weight around the trunk, thin skin that bruises, and a high glucose are the usual picture of long-term high cortisol. Low blood pressure, salt craving, and deep tan skin without sun are too little cortisol. Thin arms and new stretch marks can occur with high cortisol, but a low blood pressure and repeated low glucose point away from that picture. Cold intolerance, a puffy face, and a heart rate in the 50s with a normal glucose suggest hypothyroidism. Takeaway: Long-term high cortisol shows up as central weight, thin bruising skin, and high glucose, not as low pressure or low glucose.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -392,17 +392,17 @@
       {
         "id": "b",
         "text": "Low blood pressure, craving salt, and deep tan skin without sun.",
-        "rationale": "That pattern fits too little cortisol, not too much."
+        "rationale": "Low blood pressure, salt craving, and tan skin without sun are too little cortisol. That pattern is the one to recognize when adrenal failure is the concern."
       },
       {
         "id": "c",
-        "text": "A sudden need for a large dose of insulin because the client has no glucose.",
-        "rationale": "High cortisol raises glucose. It does not empty it."
+        "text": "Thin arms, new abdominal stretch marks, a low blood pressure, and repeated low glucose.",
+        "rationale": "Thin limbs and stretch marks can occur with high cortisol, but a low blood pressure and low glucose point away from that picture. Those limb and skin changes support high cortisol when the glucose and blood pressure are high."
       },
       {
         "id": "d",
-        "text": "A slow heart rate from hypothermia as the only finding.",
-        "rationale": "Hypothermia and a slow rate are not the cortisol picture being asked."
+        "text": "Cold intolerance, a puffy face, and a heart rate in the 50s with a normal glucose.",
+        "rationale": "Cold intolerance, a puffy face, and a slow heart rate with a normal glucose suggest hypothyroidism. Those findings are the picture to assess when thyroid function is the question and the glucose is not high."
       }
     ],
     "correct": "a"
@@ -418,7 +418,7 @@
       "liver"
     ],
     "stem": "The nurse is caring for a client with cirrhosis who has a new confusion and a flapping tremor of the hands. Which actions should the nurse include? Select all that apply.",
-    "rationale": "New confusion and asterixis suggest rising ammonia. The nurse checks the ordered lactulose plan, protects the client from falls, and looks for a gastrointestinal bleed. A large protein binge is not encouraged during this acute change, and the client is not left alone near the stairs.",
+    "rationale": "New confusion and a flapping tremor in cirrhosis suggest rising ammonia. The nurse tells the provider, gives lactulose if it is ordered, protects the client from falling, and checks for black stools or vomiting blood. A large high-protein meal can add to the ammonia burden while the client is confused. A benzodiazepine can worsen hepatic encephalopathy and hide the neurologic exam. Takeaway: Treat new confusion and a flapping tremor in cirrhosis as rising ammonia: ordered lactulose, fall safety, and a check for gastrointestinal bleeding.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -447,13 +447,13 @@
       },
       {
         "id": "d",
-        "text": "Offer a large steak meal to 'build strength' during the confusion.",
-        "rationale": "A heavy protein load is not the acute treatment of this confusion."
+        "text": "Offer a large high-protein meal now to rebuild strength.",
+        "rationale": "A heavy protein load can add to the ammonia burden while the client is confused. Extra protein is reasonable later, when the confusion has cleared and the diet plan calls for it."
       },
       {
         "id": "e",
-        "text": "Send the client alone down the stairs to walk it off.",
-        "rationale": "A confused client is not sent to the stairs alone."
+        "text": "Give a benzodiazepine so the client can sleep off the confusion.",
+        "rationale": "A sedative can worsen hepatic encephalopathy and hide the neurologic exam. A benzodiazepine is reasonable for alcohol-withdrawal seizures, not for new confusion with a flapping tremor."
       }
     ],
     "correct": [
@@ -473,7 +473,7 @@
       "seizure"
     ],
     "stem": "The nurse is caring for a client in a chair who begins a generalized seizure. Place the actions in order.",
-    "rationale": "The nurse protects the client from injury, turns the client to the side when it is possible, does not force anything into the mouth, times the seizure, and calls for help if it continues or breathing does not return.",
+    "rationale": "When a client in a chair begins a generalized seizure, the nurse first eases the client to the floor and moves hard objects away so the client is not injured. The client is turned to the side once the jerking allows it, so saliva can drain. The start time is noted, and nothing is put in the mouth. The nurse stays until breathing is steady and calls for help if the seizure is prolonged or a second one starts. Turning the client during the strongest jerks, putting an object in the mouth, or leaving before breathing is steady comes after protection and can cause harm. Takeaway: Protect the client from injury first, then support drainage and breathing, time the seizure, and call if it continues or repeats.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -488,22 +488,22 @@
       {
         "id": "a",
         "text": "Ease the client to the floor and move hard objects away.",
-        "rationale": "The first move is to prevent injury. The client is not held down."
+        "rationale": "Easing the client to the floor and clearing hard objects is first, because injury prevention cannot wait. Holding the client down is not part of this step."
       },
       {
         "id": "b",
         "text": "Turn the client to the side once the jerking allows it.",
-        "rationale": "A side position lets saliva drain. It is not forced during the strongest jerks."
+        "rationale": "A side position lets saliva drain, and it is done once the strongest jerks ease. Forcing the turn during the peak of the seizure can injure the client."
       },
       {
         "id": "c",
         "text": "Note the time the seizure started. Do not put a spoon in the mouth.",
-        "rationale": "Timing matters. Objects in the mouth injure teeth and the airway."
+        "rationale": "The start time guides the call for help. A spoon or other object in the mouth is not timed care. It breaks teeth and blocks the airway."
       },
       {
         "id": "d",
         "text": "Stay until breathing is steady, and call for help if the seizure is prolonged or a second one starts.",
-        "rationale": "Airway recovery is watched. Prolonged or repeated seizures need more help."
+        "rationale": "Staying until breathing is steady, and calling if the seizure is prolonged or repeats, comes after the client is protected. Leaving to get supplies before the airway is safe skips that watch."
       }
     ],
     "correct": [
@@ -524,7 +524,7 @@
       "glaucoma"
     ],
     "stem": "The nurse is caring for a client with primary open-angle glaucoma who asks why the eye drops must continue even though the eyes do not hurt. What should the nurse say?",
-    "rationale": "Open-angle glaucoma is often painless while pressure still damages the nerve. Drops continue on schedule. Stopping because there is no pain is how vision is lost quietly.",
+    "rationale": "Primary open-angle glaucoma often damages the nerve with no pain, so the drops continue even when the eyes feel fine. Skipping them on comfortable days, stopping when the bottle is empty, or using them only on days the client will read or drive leaves the nerve unprotected. Comfort, an empty bottle, and the day's plans are not endpoints for this scheduled drop. Takeaway: Open-angle glaucoma drops continue on schedule, because lack of pain does not mean the nerve is safe.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -539,22 +539,22 @@
       {
         "id": "a",
         "text": "The disease often has no pain. The drops protect the nerve and are not stopped because the eyes feel fine.",
-        "rationale": "Absence of pain is not absence of damage."
+        "rationale": "Absence of pain is not absence of damage. The drops protect the nerve and stay on the schedule the prescriber set."
       },
       {
         "id": "b",
-        "text": "Pain is required for the drops to work, so skip them until the eye aches.",
-        "rationale": "Waiting for pain misses the point of prevention."
+        "text": "Skip the drops on any day the eyes feel comfortable, and restart them only if an ache begins.",
+        "rationale": "Open-angle glaucoma often damages the nerve with no pain, so comfort is not a reason to skip a day. Restarting for pain is reasonable in a different painful eye problem after the provider has seen the client."
       },
       {
         "id": "c",
-        "text": "Stop the drops once the bottle is half empty.",
-        "rationale": "A half bottle is not a clinical endpoint."
+        "text": "Stop the drops when the first bottle is empty, because no pain means a refill is unnecessary.",
+        "rationale": "An empty bottle is not the end of treatment when the nerve still needs protection. Stopping a medicine is reasonable when the prescriber discontinues it."
       },
       {
         "id": "d",
-        "text": "Use the drops only on days when reading is planned.",
-        "rationale": "Pressure control is daily, not tied to one activity."
+        "text": "Use the drops only on days the client plans to read or to drive somewhere.",
+        "rationale": "Pressure control is a daily plan, not an activity plan. Using a drop only for a symptom day is reasonable for some as-needed eye medicines, not for this scheduled glaucoma drop."
       }
     ],
     "correct": "a"

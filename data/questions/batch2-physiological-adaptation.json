@@ -6,18 +6,18 @@
     "subcategory": "physiological-adaptation",
     "difficulty": 5,
     "specialty": "critical-care",
-    "stem": "The nurse is caring for a client with a chest wound who is suddenly short of breath. The trachea is shifted to the left, the right side of the chest has no breath sounds, and the blood pressure is 74/48. What should the nurse do?",
-    "rationale": "Tracheal shift, absent sounds on one side, and shock after a chest wound fit tension pneumothorax. The nurse gives oxygen, stays with the client, and gets the provider for needle decompression or a chest tube. The nurse does not leave to find a paper chart and does not add a tight dressing that seals the only exit of air if a sucking wound is fluttering, without a plan.",
+    "stem": "The nurse is caring for a client with a chest wound who is suddenly short of breath. The trachea is shifted to the left, the right side of the chest has no breath sounds, and the blood pressure is 74/48. What should the nurse do first?",
+    "rationale": "Tracheal shift to the left, no breath sounds on the right, and blood pressure of 74/48 after a chest wound are tension pneumothorax. The nurse gives oxygen, stays with the client, and notifies the provider immediately for decompression of the chest. Sealing a dressing on all four sides of the wound, then rechecking the trachea in 30 minutes, can trap air and worsen tension; a dressing open on one side is reasonable for a sucking wound, and 30 minutes is too long with shock. Sending the client for a CT scan before notifying the provider delays decompression; a CT scan is reasonable for a stable client with an unclear chest finding. A fluid bolus as the fix for the blood pressure treats the low pressure as simple volume loss; fluids are reasonable only as support while the chest is decompressed. Takeaway: Tension pneumothorax is a clinical emergency: oxygen, stay, and immediate decompression, not a sealed dressing or a scan first.",
     "options": [
       {
         "id": "a",
-        "text": "Lay the client flat and give a large oral fluid bolus.",
-        "rationale": "A client in respiratory failure should not be laid flat for oral fluids. The blood pressure problem is in the chest."
+        "text": "Give oxygen and seal a dressing on all four sides of the wound, then recheck the trachea in 30 minutes.",
+        "rationale": "Oxygen is right. A dressing sealed on all sides can trap air and worsen tension. A vented dressing, open on one side, is reasonable for a sucking wound. Thirty minutes is too long to wait with shock."
       },
       {
         "id": "b",
-        "text": "Ask the client to walk to radiology for a routine film before any treatment.",
-        "rationale": "Shock and a shifted trachea cannot wait for a routine walk to radiology."
+        "text": "Give oxygen and send the client for a CT scan before notifying the provider, so the diagnosis is confirmed.",
+        "rationale": "Oxygen is right. This picture is a clinical diagnosis, and imaging should not delay decompression. A CT scan is reasonable for a stable client with an unclear chest finding."
       },
       {
         "id": "c",
@@ -26,8 +26,8 @@
       },
       {
         "id": "d",
-        "text": "Give a diuretic so the trachea moves back to the middle.",
-        "rationale": "A diuretic does not release air trapped under pressure in the pleural space."
+        "text": "Start a fluid bolus for the blood pressure and reassess the tracheal position after the pressure rises.",
+        "rationale": "A fluid bolus treats some kinds of low blood pressure. Here the low pressure is from air under pressure in the chest. Fluids are reasonable only as support while the chest is decompressed, not as the fix."
       }
     ],
     "correct": "c"
@@ -39,28 +39,28 @@
     "subcategory": "physiological-adaptation",
     "difficulty": 5,
     "specialty": "critical-care",
-    "stem": "After heart surgery a client has muffled heart sounds, jugular veins that are distended, and blood pressure of 80/60 that falls further with a deep breath. What should the nurse expect?",
-    "rationale": "Muffled sounds, distended neck veins, and low blood pressure are the picture of cardiac tamponade. A further drop with inspiration fits pulsus paradoxus. The nurse prepares for pericardiocentesis and does not give a fluid-removing diuretic as the fix.",
+    "stem": "After heart surgery a client has muffled heart sounds, jugular veins that are distended, and blood pressure of 80/60 that falls further with a deep breath. What should the nurse expect, and what is the priority?",
+    "rationale": "Muffled heart sounds, distended jugular veins, and blood pressure of 80/60 that falls further with a deep breath are cardiac tamponade, with pulsus paradoxus. The nurse gives oxygen, supports the blood pressure as ordered, and prepares for pericardiocentesis. Calling this fluid overload and giving a diuretic, then rechecking in one hour, can drop the pressure further; a diuretic is reasonable for fluid overload with crackles and extra volume. A normal-saline bolus as the only action, with a recheck in 30 minutes and no call to the provider, uses a support step as the treatment; a small fluid bolus is sometimes used to support filling while tamponade is treated. Having the client sit up and lean forward and giving an anti-inflammatory treats stable pericarditis pain, not shock from fluid around the heart. Takeaway: Muffled sounds, distended neck veins, and shock after heart surgery are tamponade: prepare for pericardiocentesis, and do not diurese it away.",
     "options": [
       {
         "id": "a",
-        "text": "This is ordinary pain. Give a diuretic and recheck in 4 hours.",
-        "rationale": "A diuretic reduces filling in a heart that is already being squeezed. Four hours is too long."
+        "text": "This is fluid overload. Give a diuretic and recheck the blood pressure in one hour.",
+        "rationale": "A diuretic is reasonable for fluid overload with crackles and extra volume. Fluid trapped around the heart is tamponade, and removing more volume can drop the pressure further. One hour is too long at 80/60."
       },
       {
         "id": "b",
-        "text": "This fits cardiac tamponade. Give oxygen, support the blood pressure as ordered, and prepare for pericardiocentesis.",
+        "text": "This is cardiac tamponade. Give oxygen, support the blood pressure as ordered, and prepare for pericardiocentesis.",
         "rationale": "The pericardium is full of blood or fluid. The provider removes it. The nurse does not wait."
       },
       {
         "id": "c",
-        "text": "This is an allergic rash. Give a topical cream and discharge the client.",
-        "rationale": "There is no rash in the story. The findings are hemodynamic."
+        "text": "Give a normal-saline bolus as the only action, and recheck in 30 minutes without notifying the provider.",
+        "rationale": "A small fluid bolus is sometimes used to support filling while tamponade is treated. It is not the treatment, and the provider is not optional. Fluids alone would be closer for simple volume loss."
       },
       {
         "id": "d",
-        "text": "Have the client bear down and strain to empty the pericardium.",
-        "rationale": "Straining reduces venous return and can worsen the pressure. It does not drain the pericardium."
+        "text": "Have the client sit up and lean forward, and give an anti-inflammatory for pericardial pain.",
+        "rationale": "Sitting forward and an anti-inflammatory can ease pericarditis pain in a stable client. Muffled sounds, distended neck veins, and shock are tamponade. The position does not drain the pericardium."
       }
     ],
     "correct": "b"
@@ -73,27 +73,27 @@
     "difficulty": 1,
     "specialty": "med-surg",
     "stem": "The nurse is caring for a client with emphysema who is short of breath and asks which positions to avoid. Which teaching is best?",
-    "rationale": "Sitting up, leaning forward on the forearms, lets the diaphragm move. A flat supine position and a tight band around the chest make breathing harder. Pursed-lip breathing can help. Oxygen still follows the ordered saturation goal.",
+    "rationale": "The client with emphysema should avoid lying flat and avoid a tight belt or binder around the chest, and should sit up and lean forward if that eases the breath. Lying flat without a pillow for an hour after every meal is the position that worsens dyspnea. A tight abdominal binder during activity restricts the diaphragm. Breathing as fast and shallowly as possible while walking does not empty trapped air; pursed-lip breathing slows the exhale. Takeaway: Sit up and lean forward, and avoid lying flat or a tight band around the chest.",
     "options": [
       {
         "id": "a",
         "text": "Avoid lying flat and avoid a tight belt or binder around the chest. Sit up and lean forward if that eases the breath.",
-        "rationale": "Upright and slightly forward is the position that helps. Flat and constricted is what to avoid."
+        "rationale": "Avoiding a flat position and a tight belt, and sitting up to lean forward, lets the diaphragm move. That is the position teaching for emphysema."
       },
       {
         "id": "b",
         "text": "Lie flat without a pillow for an hour after every meal.",
-        "rationale": "Flat is the position that worsens dyspnea in emphysema."
+        "rationale": "Lying flat without a pillow after meals is the position that worsens dyspnea in emphysema. It is not a position to recommend."
       },
       {
         "id": "c",
         "text": "Wear a tight abdominal binder during activity so the stomach cannot move.",
-        "rationale": "A tight binder restricts the diaphragm."
+        "rationale": "A tight abdominal binder during activity restricts the diaphragm. It is not a way to control the stomach during shortness of breath."
       },
       {
         "id": "d",
         "text": "Breathe as fast and shallowly as possible while walking.",
-        "rationale": "Fast shallow breathing does not empty trapped air. Pursed-lip breathing slows the exhale."
+        "rationale": "Fast, shallow breathing while walking does not empty trapped air. Pursed-lip breathing slows the exhale and is the breathing cue."
       }
     ],
     "correct": "a"
@@ -105,8 +105,8 @@
     "subcategory": "physiological-adaptation",
     "difficulty": 4,
     "specialty": "peds",
-    "stem": "A 4-year-old is sitting forward, drooling, with a fever and a muffled voice, and looks frightened. What should the nurse do?",
-    "rationale": "This is epiglottitis until proven otherwise. The airway can close. The nurse lets the child stay in the position that protects the airway, does not look in the throat with a tongue blade, keeps the child nothing by mouth, and gets emergency airway help.",
+    "stem": "A 4-year-old is sitting forward, drooling, with a fever and a muffled voice, and looks frightened. What should the nurse do first?",
+    "rationale": "A 4-year-old sitting forward, drooling, with a fever, a muffled voice, and a frightened look has epiglottitis until proven otherwise. The nurse lets the child stay sitting forward, keeps the parent close, and calls for emergency airway management. Laying the child down and pressing the tongue down with a blade can cause complete obstruction. Looking in the mouth with a light and offering a sip can provoke spasm and is oral intake; a light exam is reasonable for ordinary pharyngitis in a child who is not drooling or leaning forward. Having the parent carry the child to radiology still sitting forward, before the difficult-airway team is called, separates the child from the people who can secure the airway; a film can be reasonable after that team agrees. Takeaway: Keep the child in the position that protects the airway, and call for emergency airway help; do not look in the throat.",
     "options": [
       {
         "id": "a",
@@ -115,13 +115,13 @@
       },
       {
         "id": "b",
-        "text": "Offer a drink and a popsicle so the drooling stops.",
-        "rationale": "Anything by mouth can precipitate obstruction. The child stays nothing by mouth."
+        "text": "Look in the mouth with a light only, without a tongue blade, and offer a sip if the throat looks red.",
+        "rationale": "Even a look in the mouth can provoke spasm, and a sip is oral intake. A light exam is reasonable for ordinary pharyngitis in a child who is not drooling or leaning forward. This child keeps the protective position."
       },
       {
         "id": "c",
-        "text": "Send the child to the x-ray department alone, by wheelchair, with no one who can manage an airway.",
-        "rationale": "The child is not separated from someone who can get help for the airway."
+        "text": "Have the parent carry the child to radiology still sitting forward, before the difficult-airway team is called.",
+        "rationale": "Keeping the child's chosen position is right. Leaving for imaging before the airway team is ready separates the child from the people who can secure the airway. A film can be reasonable after that team agrees."
       },
       {
         "id": "d",
@@ -139,12 +139,12 @@
     "difficulty": 3,
     "specialty": "peds",
     "stem": "The nurse is caring for this client. A 5-week-old has forceful vomiting that flies across the crib, is hungry right afterward, and has a firm olive-shaped mass in the abdomen. Which problem is most likely?",
-    "rationale": "Projectile nonbilious vomiting, hunger afterward, and an olive-shaped mass in a young infant fit pyloric stenosis. The infant loses acid from the stomach, so metabolic alkalosis is expected. The treatment is surgical after fluids are replaced. This is not ordinary spit-up.",
+    "rationale": "Forceful vomiting that flies across the crib, hunger right afterward, and a firm olive-shaped mass in a 5-week-old are pyloric stenosis. The infant is kept nothing by mouth, fluids are replaced, and the nurse prepares for surgical repair. The infant loses stomach acid, so metabolic alkalosis is expected. Thickening the feedings and keeping the infant upright is reflux care, and it is reasonable when there is no mass and the vomiting is not projectile. Keeping the infant nothing by mouth and preparing for an air enema treats intussusception, which usually shows waves of pain and currant-jelly stool in an older infant. Offering oral rehydration and rechecking the mass after the next feeding is for ordinary gastroenteritis in a stable child who can drink; another feeding will be vomited. Takeaway: Projectile vomiting, hunger afterward, and an olive-shaped mass are pyloric stenosis: nothing by mouth, fluids, and surgery after hydration.",
     "options": [
       {
         "id": "a",
-        "text": "Ordinary spit-up. Add rice cereal to a bottle propped in the crib.",
-        "rationale": "Forceful vomiting to a distance, plus a mass, is not spit-up. A propped bottle is unsafe."
+        "text": "Gastroesophageal reflux. Thicken the feedings and keep the infant upright after each one.",
+        "rationale": "Upright time, and for some older infants thickened feeds, are reflux measures. Projectile vomiting plus an olive-shaped mass is pyloric stenosis. Reflux care is reasonable when there is no mass and the vomiting is not projectile."
       },
       {
         "id": "b",
@@ -153,13 +153,13 @@
       },
       {
         "id": "c",
-        "text": "Appendicitis. Give a laxative and a heating pad.",
-        "rationale": "Appendicitis is not the picture in a 5-week-old with an olive mass and projectile vomiting. A laxative is harmful."
+        "text": "Intussusception. Keep the infant nothing by mouth and prepare for an air enema.",
+        "rationale": "An air enema treats intussusception, which usually shows waves of pain and currant-jelly stool in an older infant. Nothing by mouth is reasonable before that procedure. It is the wrong procedure for an olive mass at 5 weeks."
       },
       {
         "id": "d",
-        "text": "A milk allergy that is treated by doubling the feeding volume.",
-        "rationale": "A larger volume will be vomited. Allergy does not produce an olive-shaped mass."
+        "text": "Gastroenteritis. Offer oral rehydration and recheck the abdominal mass after the next feeding.",
+        "rationale": "Oral rehydration is reasonable for a stable child with ordinary gastroenteritis who can drink. A firm olive-shaped mass and vomiting that flies across the crib are a surgical problem. Another feeding will be vomited."
       }
     ],
     "correct": "b"
@@ -171,8 +171,8 @@
     "subcategory": "physiological-adaptation",
     "difficulty": 5,
     "specialty": "maternity",
-    "stem": "The nurse is caring for a client at 34 weeks who has sudden painless bright-red vaginal bleeding. The placenta location is not yet known. What should the nurse do?",
-    "rationale": "Painless bright bleeding late in pregnancy is placenta previa until proven otherwise. The nurse does not do a digital vaginal exam, which can tear a placenta that covers the cervix. Pad counts, intravenous access, and the provider come first.",
+    "stem": "The nurse is caring for a client at 34 weeks who has sudden painless bright-red vaginal bleeding. The placenta location is not yet known. What should the nurse do first?",
+    "rationale": "Sudden painless bright-red vaginal bleeding at 34 weeks, with the placenta location unknown, is placenta previa until proven otherwise. The nurse does not perform a digital cervical exam, counts the pads, starts intravenous access, and notifies the provider. A vigorous cervical check to see how far labor has progressed is the action most likely to worsen bleeding if the placenta covers the cervix. Starting an intravenous line and then sending the client by wheelchair for a routine ultrasound once the bleeding slows delays care; ultrasound is reasonable when the client is stable and the team has planned the move. Counting the pads for an hour and, if the bleeding stays painless, reassuring the client until the next prenatal visit treats the warning sign as reassurance. Takeaway: Do not do a digital cervical exam for painless bright bleeding late in pregnancy; count pads, start access, and call the provider.",
     "options": [
       {
         "id": "a",
@@ -182,17 +182,17 @@
       {
         "id": "b",
         "text": "Perform a vigorous cervical check to see how far labor has progressed.",
-        "rationale": "That exam is the action most likely to worsen previa."
+        "rationale": "That exam is the action most likely to worsen previa. A vigorous cervical check is how a placenta covering the cervix can be torn. Pad counts and a provider call come instead."
       },
       {
         "id": "c",
-        "text": "Send the client to walk until the bleeding is 'enough' to measure.",
-        "rationale": "Walking with unexplained bleeding is how a client delivers in the hall. The client stays in bed."
+        "text": "Start an intravenous line, then send the client by wheelchair for a routine ultrasound once the bleeding slows.",
+        "rationale": "Intravenous access is right. A wheelchair trip and a routine slot delay care of painless bright bleeding. Ultrasound is reasonable when the client is stable and the team has planned the move."
       },
       {
         "id": "d",
-        "text": "Apply a heating pad to the abdomen and reassure the client that painless bleeding is always normal.",
-        "rationale": "Painless bleeding is the warning, not a normal finding."
+        "text": "Count the pads for an hour, and if the bleeding stays painless, reassure the client and recheck at the next prenatal visit.",
+        "rationale": "A pad count is part of the assessment. Painless bright bleeding is the warning, not a reassuring pattern. A later visit is reasonable after a cause has been excluded and the provider has a plan."
       }
     ],
     "correct": "a"
@@ -205,17 +205,17 @@
     "difficulty": 3,
     "specialty": "peds",
     "stem": "A toddler with tetralogy of Fallot becomes blue and limp during a crying spell. What should the nurse do first?",
-    "rationale": "A hypercyanotic spell is treated by decreasing the right-to-left shunt. The child's knees are brought to the chest, the child is calmed, and oxygen is given. The provider is called. The child is not laid flat and left to cry it out.",
+    "rationale": "A toddler with tetralogy of Fallot who becomes blue and limp during a crying spell is in a hypercyanotic spell. The nurse places the child in a knee-chest position, gives oxygen, and calls for help. Holding the child upright against the shoulder and calling only if the color is not better in 30 minutes is not knees-to-chest, and 30 minutes is too long. Giving oxygen and leaving the child in a flat crib gives oxygen without the position, and leaving the child worsens the spell. Giving oxygen and keeping the child in the parent's lap in whatever position the child chooses keeps comfort and skips the knee-chest position; comfort in a lap is reasonable once the knees are up and someone stays. Takeaway: For a blue, limp tet spell, use knee-chest position, oxygen, and a call for help.",
     "options": [
       {
         "id": "a",
-        "text": "Lay the child flat and encourage more crying to expand the lungs.",
-        "rationale": "Flat position and more crying worsen the spell."
+        "text": "Hold the child upright against the shoulder and call the provider if the color is not better in 30 minutes.",
+        "rationale": "Comfort is right. Upright on the shoulder is not knees-to-chest, and 30 minutes is too long to watch a limp blue spell. Calling is reasonable immediately, together with the position and oxygen."
       },
       {
         "id": "b",
-        "text": "Offer a bottle and leave the room so the child can self-soothe.",
-        "rationale": "A limp, blue child is not left alone. Feeding during the spell can wait."
+        "text": "Give oxygen and leave the child with the parent in a flat crib.",
+        "rationale": "Oxygen is part of the response. A flat position and leaving the child worsen the spell. Oxygen in a parent's arms is reasonable when the child is also placed knees-to-chest and someone stays."
       },
       {
         "id": "c",
@@ -224,8 +224,8 @@
       },
       {
         "id": "d",
-        "text": "Start chest compressions immediately while the child is still breathing and has a pulse.",
-        "rationale": "Compressions are for no pulse. This child needs a spell maneuver, not CPR, unless the pulse is lost."
+        "text": "Give oxygen and keep the child in the parent's lap in whatever position the child chooses.",
+        "rationale": "Oxygen and a parent's arms are part of a calm response. The position still has to be knees-to-chest, not whichever posture is easiest. Comfort in a lap is reasonable once the knees are up and someone stays."
       }
     ],
     "correct": "c"
@@ -237,13 +237,13 @@
     "subcategory": "physiological-adaptation",
     "difficulty": 3,
     "specialty": "peds",
-    "stem": "The nurse is caring for this client. A 3-year-old has a firm abdominal mass and blood in the urine. Wilms tumor is suspected. Which action is correct?",
-    "rationale": "A Wilms tumor is soft and can seed if it is pressed. The abdomen is not palpated for curiosity. A sign at the bedside warns other staff. Blood pressure is checked because these tumors can raise it.",
+    "stem": "The nurse is caring for this client. A 3-year-old has a firm abdominal mass and blood in the urine. Wilms tumor is suspected. Which action is best?",
+    "rationale": "A firm abdominal mass and blood in the urine in a 3-year-old, with Wilms tumor suspected, is handled by posting a sign not to palpate the abdomen, checking blood pressure, and handling the child gently. The tumor is soft and can seed if it is pressed, and these tumors can raise blood pressure. Palpating the mass deeply every hour and posting the measurements can rupture the capsule. Palpating once, gently, to confirm the size, and then posting a sign that no one else should palpate still includes a palpation that can spread tumor; one gentle exam is reasonable for many other abdominal findings. Measuring abdominal girth every shift and pressing on the mass only if the girth increases still presses the mass; measuring around the abdomen without pressure on the lump is the safer version if the plan asks for girth. Takeaway: Do not palpate a suspected Wilms tumor; post the sign, check blood pressure, and handle the child gently.",
     "options": [
       {
         "id": "a",
         "text": "Palpate the mass deeply every hour and post the measurements.",
-        "rationale": "Repeated palpation can rupture the capsule and spread tumor cells."
+        "rationale": "Repeated palpation can rupture the capsule and spread tumor cells. Deep palpation every hour can spread a Wilms tumor. A posted sign not to palpate is the safer plan."
       },
       {
         "id": "b",
@@ -252,13 +252,13 @@
       },
       {
         "id": "c",
-        "text": "Have the child jump on a trampoline to see if the mass moves.",
-        "rationale": "Impact is the opposite of gentle handling."
+        "text": "Palpate once, gently, to confirm the size, then post a sign that no one else should palpate.",
+        "rationale": "A sign not to palpate is right. Even one palpation can spread a Wilms tumor. The sign is posted without a confirmatory exam. One gentle exam is reasonable for many other abdominal findings."
       },
       {
         "id": "d",
-        "text": "Encourage the family to massage the lump with warm oil.",
-        "rationale": "Massage is palpation. It is avoided."
+        "text": "Measure abdominal girth every shift and press on the mass only if the girth increases.",
+        "rationale": "Girth can be followed if the plan asks for it, without pressing the mass. Pressing when the number changes is still palpation. Measuring around the abdomen without pressure on the lump is the safer version."
       }
     ],
     "correct": "b"
@@ -270,8 +270,8 @@
     "subcategory": "physiological-adaptation",
     "difficulty": 3,
     "specialty": "med-surg",
-    "stem": "The nurse is caring for a client who has sudden severe eye pain, halos around lights, nausea, and a pupil that is mid-dilated and does not react. What should the nurse do?",
-    "rationale": "This is acute angle-closure glaucoma, an eye emergency. The nurse notifies the provider immediately and does not give a dilating drop, which can close the angle further. Waiting for a routine clinic day can cost the vision.",
+    "stem": "The nurse is caring for a client who has sudden severe eye pain, halos around lights, nausea, and a pupil that is mid-dilated and does not react. What should the nurse do first?",
+    "rationale": "Sudden severe eye pain, halos around lights, nausea, and a mid-dilated pupil that does not react are acute angle-closure glaucoma. The nurse notifies the provider now and does not instill a dilating drop. Giving the ordered analgesic and arranging ophthalmology for the next open clinic day treats pain and loses time; a routine eye visit is reasonable for a mild pressure change without severe pain or a fixed pupil. Instilling atropine drops so the pupil can rest dilates the pupil and can worsen angle closure. Instilling an antibiotic drop and sending the client home for conjunctivitis treats a different eye problem; antibiotic drops and home rest can be enough for uncomplicated conjunctivitis. Takeaway: Acute angle closure is an eye emergency: call now, and do not dilate the pupil.",
     "options": [
       {
         "id": "a",
@@ -280,18 +280,18 @@
       },
       {
         "id": "b",
-        "text": "Patch the eye and book a routine visit in 2 weeks.",
-        "rationale": "Two weeks is how vision is lost. The visit is now."
+        "text": "Give the ordered analgesic and arrange ophthalmology for the next open clinic day.",
+        "rationale": "Ordered pain relief is reasonable. The next clinic day is how vision is lost in acute angle closure. A routine eye visit is reasonable for a mild pressure change without severe pain or a fixed pupil."
       },
       {
         "id": "c",
-        "text": "Give atropine drops so the pupil can rest.",
-        "rationale": "Atropine dilates the pupil and can worsen acute angle closure."
+        "text": "Instill atropine drops so the pupil can rest and the severe pain can settle.",
+        "rationale": "Atropine dilates the pupil and can worsen acute angle closure. Atropine is sometimes used to dilate a pupil for an exam in a different eye problem. In angle closure it can worsen the block."
       },
       {
         "id": "d",
-        "text": "Tell the client that halos are a normal part of aging and to drive home.",
-        "rationale": "Halos with severe pain and a fixed pupil are not normal aging, and driving is unsafe."
+        "text": "Instill an antibiotic drop and send the client home to rest for conjunctivitis.",
+        "rationale": "Antibiotic drops and home rest can be enough for uncomplicated conjunctivitis. Halos, severe pain, nausea, and a mid-dilated pupil that does not react are angle closure. The client needs care now, not a home antibiotic."
       }
     ],
     "correct": "a"
@@ -303,28 +303,28 @@
     "subcategory": "physiological-adaptation",
     "difficulty": 5,
     "specialty": "med-surg",
-    "stem": "The nurse is caring for a client with Graves disease who has a fever of 40 C, a heart rate of 156, and is agitated and vomiting after an infection. What should the nurse recognize?",
-    "rationale": "High fever, marked tachycardia, agitation, and vomiting in Graves disease fit thyroid storm. The nurse gives oxygen, cools the client, and gets the provider. Aspirin is avoided for the fever because it can raise free thyroid hormone. Acetaminophen is the antipyretic if one is ordered.",
+    "stem": "The nurse is caring for a client with Graves disease who has a fever of 40 C, a heart rate of 156, and is agitated and vomiting after an infection. What should the nurse recognize and do first?",
+    "rationale": "Fever of 40 C, a heart rate of 156, agitation, and vomiting after an infection in Graves disease are thyroid storm. The nurse gives oxygen, starts cooling with acetaminophen if ordered, and notifies the provider. Aspirin is avoided because it can raise free thyroid hormone. Giving aspirin for the fever and reassessing the heart rate at the next shift uses the drug to avoid and waits too long; a later recheck is reasonable for a mild fever. Treating the agitation as a panic attack, giving a benzodiazepine if ordered, and rechecking after the client sleeps misses the storm; a panic plan is reasonable when the vital signs are not this extreme. Starting cooling and holding antithyroid medicines until the infection has been treated leaves the storm untreated; the infection also matters, and the thyroid medicines are not delayed until the infection is finished. Takeaway: Thyroid storm needs oxygen, cooling with acetaminophen if ordered, and a provider now; do not use aspirin for this fever.",
     "options": [
       {
         "id": "a",
-        "text": "This is a mild virus. Give aspirin and discharge the client.",
-        "rationale": "Aspirin can increase free thyroid hormone. This picture is not a mild virus, and the client is not discharged."
+        "text": "Give aspirin for the fever and reassess the heart rate at the next shift.",
+        "rationale": "Aspirin can raise free thyroid hormone and is avoided for this fever. The next shift is too late for a heart rate of 156 and a fever of 40 C. Acetaminophen, if ordered, is the antipyretic. A later recheck is reasonable for a mild fever."
       },
       {
         "id": "b",
-        "text": "This is myxedema. Warm the client with blankets and give a sedative.",
-        "rationale": "Myxedema is the opposite: cold, slow, and low thyroid. Sedation and warming are the wrong direction."
+        "text": "Treat the agitation as a panic attack. Give a benzodiazepine if one is ordered, and recheck the heart rate after the client sleeps.",
+        "rationale": "Agitation can look like panic, and a benzodiazepine is sometimes ordered as support during storm. Sleep is not the treatment. A panic plan is reasonable when the vital signs are not this extreme."
       },
       {
         "id": "c",
-        "text": "This fits thyroid storm. Give oxygen, start cooling with acetaminophen if ordered, and notify the provider.",
+        "text": "This is thyroid storm. Give oxygen, start cooling with acetaminophen if ordered, and notify the provider.",
         "rationale": "Storm is a hypermetabolic emergency. Cooling, oxygen, and antithyroid and beta-blocker therapy are the provider's plan. The nurse does not wait."
       },
       {
         "id": "d",
-        "text": "Have the client exercise so the heart rate becomes regular.",
-        "rationale": "Exercise in a storm will worsen oxygen demand."
+        "text": "Start cooling measures and hold antithyroid medicines until the infection has been treated.",
+        "rationale": "Cooling is right. Holding the antithyroid medicine leaves the storm untreated. Treating the infection also matters. The thyroid medicines are not delayed until the infection is finished."
       }
     ],
     "correct": "c"
@@ -337,32 +337,32 @@
     "difficulty": 3,
     "specialty": "med-surg",
     "stem": "The nurse is caring for a client who is in a sickle cell vaso-occlusive crisis. Which actions should the nurse include? Select all that apply.",
-    "rationale": "The crisis is treated with fluids, pain control, and oxygen if the saturation is low. Cold packs and tight clothing can worsen sickling. The client is not told the pain is imaginary.",
+    "rationale": "A sickle cell vaso-occlusive crisis is treated with intravenous fluids as ordered, the ordered pain medicine on the schedule the pain requires, and oxygen if the saturation is below the ordered goal. Applying ice packs to the painful joints for the whole shift uses cold, which can worsen sickling; warmth is preferred. Limiting intravenous fluids to a keep-open rate to prevent fluid overload under-treats a crisis in which low volume promotes sickling; a keep-open rate is reasonable when the client is overloaded or the order is a fluid limit. Takeaway: In sickle cell crisis, give ordered fluids and pain medicine, and oxygen if the saturation is low; do not ice the joints.",
     "options": [
       {
         "id": "a",
         "text": "Give intravenous fluids as ordered.",
-        "rationale": "Dehydration raises the chance that cells will sickle. Fluids are a core part of care."
+        "rationale": "Intravenous fluids as ordered replace volume. Dehydration raises the chance that cells will sickle."
       },
       {
         "id": "b",
         "text": "Give the ordered pain medicine on the schedule the pain requires.",
-        "rationale": "This pain is severe. Waiting until the client 'looks' in pain undertreats it."
+        "rationale": "The ordered pain medicine is given on the schedule the pain requires. Waiting until the client looks like they are in pain undertreats this crisis."
       },
       {
         "id": "c",
         "text": "Apply ice packs to the painful joints for the whole shift.",
-        "rationale": "Cold constricts flow and can worsen sickling. Warmth is preferred."
+        "rationale": "Cold constricts flow and can worsen sickling. Warmth is preferred. Ice for a whole shift constricts flow and can worsen sickling. Warmth is the comfort measure for these joints."
       },
       {
         "id": "d",
-        "text": "Restrict all fluids so the blood stays concentrated.",
-        "rationale": "Concentrated blood sickles more easily."
+        "text": "Limit intravenous fluids to a keep-open rate to prevent fluid overload.",
+        "rationale": "A keep-open rate is reasonable when the client is overloaded or the order is a fluid limit. In a vaso-occlusive crisis, low volume promotes sickling, and fluids are given as ordered."
       },
       {
         "id": "e",
         "text": "Apply oxygen if the saturation is below the ordered goal.",
-        "rationale": "Oxygen is for hypoxia. It is not withheld when the saturation is low, and it is not a substitute for fluids and pain control."
+        "rationale": "Oxygen is applied if the saturation is below the ordered goal. It is not withheld when the saturation is low, and it does not replace fluids and pain control."
       }
     ],
     "correct": [
@@ -379,17 +379,17 @@
     "difficulty": 5,
     "specialty": "maternity",
     "stem": "A loop of umbilical cord is felt in the vagina during a labor check, and the fetal heart rate is falling. Which actions should the nurse take? Select all that apply.",
-    "rationale": "The presenting part is lifted off the cord with a gloved hand and kept there. The client is placed knee-chest or in Trendelenburg, oxygen is given, oxytocin is stopped, and the provider is called for emergency birth. The cord is not pushed back in and the hand is not removed to go get supplies.",
+    "rationale": "A loop of umbilical cord in the vagina with a falling fetal heart rate is cord prolapse. The nurse calls for help and keeps a gloved hand lifting the presenting part off the cord, places the client knee-chest or in Trendelenburg and gives oxygen, and stops oxytocin if it is running and prepares for emergency birth. Pushing the cord back into the uterus and then removing the hand is not a labor-room maneuver, and the hand stays on the presenting part. Keeping the gloved hand lifting the presenting part and sitting the client up so breathing feels easier puts the presenting part back down on the cord; an upright position is reasonable in labor when the cord is not prolapsed. Takeaway: Lift the presenting part off the cord and keep it there, use knee-chest or Trendelenburg, stop oxytocin, and prepare for emergency birth.",
     "options": [
       {
         "id": "a",
         "text": "Call for help and keep a gloved hand lifting the presenting part off the cord.",
-        "rationale": "The hand stays. Removing it puts pressure back on the cord."
+        "rationale": "The hand stays. Removing it puts pressure back on the cord. The gloved hand keeps lifting the presenting part off the cord until birth. Removing it to get supplies puts pressure back on the cord."
       },
       {
         "id": "b",
         "text": "Push the cord back into the uterus and then remove the hand.",
-        "rationale": "The cord is not reinserted. The hand stays on the presenting part."
+        "rationale": "The cord is not reinserted, and the hand stays on the presenting part. Lifting the part off the cord is the bedside action. Putting tissue back is a procedure for the provider in an operating room, not a labor-room maneuver."
       },
       {
         "id": "c",
@@ -403,8 +403,8 @@
       },
       {
         "id": "e",
-        "text": "Tell the client to walk to the bathroom so gravity helps.",
-        "rationale": "Walking increases pressure on the cord. The client stays in the position that relieves it."
+        "text": "Keep the gloved hand lifting the presenting part, and sit the client up so breathing feels easier.",
+        "rationale": "The hand stays, and that part is right. Sitting up puts the presenting part back down on the cord. An upright position is reasonable in labor when the cord is not prolapsed."
       }
     ],
     "correct": [
@@ -421,7 +421,7 @@
     "difficulty": 5,
     "specialty": "med-surg",
     "stem": "The nurse is caring for a client with cirrhosis who is vomiting bright red blood. Which actions should the nurse take? Select all that apply.",
-    "rationale": "Airway and two large-bore intravenous lines come first. Blood is prepared. Octreotide may be ordered to lower portal pressure. A nasogastric tube is not placed blindly into a client who may have varices. The client is not left to drink water.",
+    "rationale": "A client with cirrhosis who is vomiting bright red blood needs the airway protected and should not lie flat while vomiting, two large-bore intravenous lines with blood prepared as ordered, and octreotide if it is ordered, with the nurse staying. Inserting a provider-ordered nasogastric tube before the large-bore intravenous lines puts a later step ahead of volume access. Protecting the airway, offering ice chips, and calling if the pressure stays low after 15 minutes gives oral intake during vomiting and waits too long; a repeat pressure is reasonable after treatment has started and the provider already knows. Takeaway: For variceal bleeding, protect the airway, start two large-bore lines, and give ordered octreotide; do not offer ice chips.",
     "options": [
       {
         "id": "a",
@@ -431,12 +431,12 @@
       {
         "id": "b",
         "text": "Start two large-bore intravenous lines and prepare for blood as ordered.",
-        "rationale": "Variceal bleeding is volume loss. Access has to be large."
+        "rationale": "Variceal bleeding is volume loss. Access has to be large. Two large-bore intravenous lines are started because variceal bleeding is volume loss. A smaller line is not enough access."
       },
       {
         "id": "c",
-        "text": "Pass a nasogastric tube quickly, without an order, to see the stomach.",
-        "rationale": "Blind placement can tear a varix. If a tube is used, it is a provider decision."
+        "text": "Insert a provider-ordered nasogastric tube before the large-bore intravenous lines.",
+        "rationale": "A tube, if the provider orders one, is not the first access. Two large-bore lines come first because this is volume loss. A provider-ordered tube can be reasonable later. It does not come before the lines."
       },
       {
         "id": "d",
@@ -445,8 +445,8 @@
       },
       {
         "id": "e",
-        "text": "Offer a full glass of water so the throat is cleared.",
-        "rationale": "Water adds volume the client may vomit and does not stop the bleeding."
+        "text": "Protect the airway, offer ice chips, and call if the pressure stays low after 15 minutes.",
+        "rationale": "Airway protection is right. Ice chips are oral intake while the client is vomiting blood, and 15 minutes is too long to wait before calling. A repeat pressure is reasonable after treatment has started and the provider already knows."
       }
     ],
     "correct": [
@@ -463,7 +463,7 @@
     "difficulty": 2,
     "specialty": "med-surg",
     "stem": "The nurse is reviewing the client record. For each set of findings, choose the heart-failure pattern that is most likely.",
-    "rationale": "Left-sided failure backs up into the lungs. Right-sided failure backs up into the body. A client can have both. The question asks for the pattern that dominates the findings given.",
+    "rationale": "Crackles, orthopnea, and pink frothy sputum are left-sided failure backing into the lungs. Jugular venous distension, ankle edema, and an enlarged liver are right-sided failure backing into the body. Needing three pillows to breathe and waking gasping at night is orthopnea and paroxysmal nocturnal dyspnea, which are left-sided findings. A new itchy rash on the forearm after a new soap, with clear lungs and no edema, is neither heart-failure pattern; it is a skin rash. Takeaway: Lungs and nighttime gasping point to the left side; neck veins, ankle edema, and an enlarged liver point to the right side.",
     "columns": [
       {
         "id": "left",
@@ -482,22 +482,22 @@
       {
         "id": "r1",
         "text": "Crackles, orthopnea, and pink frothy sputum.",
-        "rationale": "Fluid in the lungs is left-sided failure backing into the pulmonary veins."
+        "rationale": "Crackles, orthopnea, and pink frothy sputum are fluid in the lungs, which is left-sided failure. This is not a skin rash."
       },
       {
         "id": "r2",
         "text": "Jugular venous distension, ankle edema, and an enlarged liver.",
-        "rationale": "Body-side backup is right-sided failure."
+        "rationale": "Jugular venous distension, ankle edema, and an enlarged liver are body-side backup, which is right-sided failure."
       },
       {
         "id": "r3",
         "text": "Needs three pillows to breathe and wakes gasping at night.",
-        "rationale": "Orthopnea and paroxysmal nocturnal dyspnea are left-sided findings."
+        "rationale": "Needing three pillows and waking gasping at night are orthopnea and paroxysmal nocturnal dyspnea, which are left-sided findings."
       },
       {
         "id": "r4",
         "text": "A new itchy rash on the forearm after a new soap, with clear lungs and no edema.",
-        "rationale": "A contact rash is not heart failure."
+        "rationale": "A new itchy rash after a new soap, with clear lungs and no edema, is a contact rash. It is neither left-sided nor right-sided failure."
       }
     ],
     "correct": {
@@ -515,7 +515,7 @@
     "difficulty": 4,
     "specialty": "med-surg",
     "stem": "The nurse is reviewing the client record. For each client, choose the problem that is most likely.",
-    "rationale": "Diabetes insipidus loses water: huge dilute urine and a rising sodium. SIADH keeps water: small amounts of concentrated urine and a falling sodium. Dehydration from poor intake looks dry but does not produce liters of dilute urine by itself.",
+    "rationale": "Urine output of 8 liters a day, very low specific gravity, sodium 152 mEq/L, and intense thirst are diabetes insipidus: huge dilute urine and a rising sodium. Urine output of 400 mL a day, concentrated urine, sodium 122 mEq/L, and confusion with no edema are SIADH: water is held and the sodium falls. The adult reference for sodium is 135 to 145 mEq/L. Skipping fluids for an afternoon, with a dry mouth, sodium 142 mEq/L, and ordinary urine output, is simply not drinking enough. After head trauma, huge amounts of pale urine and a climbing sodium are diabetes insipidus from loss of antidiuretic hormone. Calling the large dilute output SIADH, or the small concentrated output simple poor intake, reverses the hormone problem. Takeaway: Huge dilute urine with a high sodium is diabetes insipidus; small concentrated urine with a low sodium is SIADH.",
     "columns": [
       {
         "id": "di",
@@ -534,22 +534,22 @@
       {
         "id": "r1",
         "text": "Urine output 8 liters a day, urine specific gravity very low, sodium 152 mEq/L, and intense thirst.",
-        "rationale": "Losing free water in huge dilute amounts raises the sodium. That is diabetes insipidus."
+        "rationale": "Eight liters of very dilute urine and sodium of 152 mEq/L, with intense thirst, is loss of free water. That is diabetes insipidus."
       },
       {
         "id": "r2",
         "text": "Urine output 400 mL a day, urine concentrated, sodium 122 mEq/L, and confusion, with no edema. (adult reference 135 to 145 mEq/L)",
-        "rationale": "Too much antidiuretic hormone holds water, dilutes the sodium, and concentrates the urine."
+        "rationale": "Urine of 400 mL that is concentrated, with sodium of 122 mEq/L and confusion, is too much antidiuretic hormone. That is SIADH. The adult reference for sodium is 135 to 145 mEq/L."
       },
       {
         "id": "r3",
         "text": "A client who skipped fluids for an afternoon, has a dry mouth, sodium 142 mEq/L, and ordinary urine output. (adult reference 135 to 145 mEq/L)",
-        "rationale": "A missed afternoon of fluids with a normal sodium is not a hormone crisis."
+        "rationale": "A missed afternoon of fluids, a dry mouth, sodium of 142 mEq/L, and ordinary urine output are simply not drinking enough. This is not a hormone crisis."
       },
       {
         "id": "r4",
         "text": "After head trauma, huge amounts of pale urine and a climbing sodium.",
-        "rationale": "Head trauma can remove antidiuretic hormone. The picture is diabetes insipidus."
+        "rationale": "Huge amounts of pale urine and a climbing sodium after head trauma are diabetes insipidus. Head trauma can remove antidiuretic hormone."
       }
     ],
     "correct": {
@@ -567,7 +567,7 @@
     "difficulty": 2,
     "specialty": "med-surg",
     "stem": "The nurse is reviewing the client record. For each client, select every finding that applies. More than one may apply.",
-    "rationale": "Osteoarthritis is a wear problem: pain that worsens with use and bony nodes, without a whole-body illness. Rheumatoid arthritis is inflammatory: a long morning stiffness, symmetric warm joints, and fatigue. A client can be described by more than one finding.",
+    "rationale": "The 70-year-old with hip pain worst after a long walk and hard nodes on the fingers has pain worse later in the day after use and hard bony nodes, which is osteoarthritis, not prolonged morning stiffness or systemic swelling. The 34-year-old with an hour and a half of morning stiffness, warm symmetric hand joints, and exhaustion has morning stiffness lasting more than an hour plus fatigue, warmth, and symmetric small-joint swelling, which is rheumatoid arthritis. The 68-year-old whose knee hurts after gardening and is fine at rest, with no warmth and no morning stiffness, has pain worse after use only. Takeaway: Use-related pain and bony nodes point to osteoarthritis; long morning stiffness with warm symmetric joints and fatigue points to rheumatoid arthritis.",
     "columns": [
       {
         "id": "use",
@@ -590,17 +590,17 @@
       {
         "id": "oa",
         "text": "A 70-year-old with hip pain that is worst after a long walk and hard nodes on the fingers.",
-        "rationale": "Use-related pain and bony nodes fit osteoarthritis. The systemic inflammatory features do not."
+        "rationale": "Hip pain worst after a long walk and hard nodes on the fingers are use-related pain and bony nodes. Those match osteoarthritis, not the systemic inflammatory features."
       },
       {
         "id": "ra",
         "text": "A 34-year-old with an hour and a half of morning stiffness, warm symmetric hand joints, and exhaustion.",
-        "rationale": "Long morning stiffness plus symmetric warm joints and fatigue fit rheumatoid arthritis."
+        "rationale": "An hour and a half of morning stiffness, warm symmetric hand joints, and exhaustion match rheumatoid arthritis. This is not only pain after use."
       },
       {
         "id": "bothnote",
         "text": "A 68-year-old whose knee hurts after gardening and is fine at rest, with no warmth and no morning stiffness.",
-        "rationale": "Pain after use, without prolonged morning stiffness or warm symmetric joints, fits osteoarthritis."
+        "rationale": "Knee pain after gardening that is fine at rest, with no warmth and no morning stiffness, is pain worse after use. It does not add bony nodes, long morning stiffness, or systemic swelling."
       }
     ],
     "correct": {
@@ -625,7 +625,7 @@
     "difficulty": 5,
     "specialty": "maternity",
     "stem": "The nurse is caring for a client at 36 weeks who has sudden severe abdominal pain, a firm tender uterus, dark vaginal bleeding, and a falling fetal heart rate. Which actions, condition, and parameters should the nurse choose?",
-    "rationale": "Pain, a board-like uterus, and bleeding with fetal distress fit placental abruption. The nurse gives oxygen, places the client on the side, opens intravenous access, and calls the provider for emergency birth. A digital exam waits until previa is excluded. This is not painless previa and it is not labor that can walk.",
+    "rationale": "Sudden severe abdominal pain, a firm tender uterus, dark vaginal bleeding, and a falling fetal heart rate at 36 weeks are placental abruption. The nurse gives oxygen, positions the client on the side, and opens a large-bore intravenous line, then notifies the provider now and prepares for emergency birth, without a digital cervical exam until the placenta's location is known. The parameters are maternal bleeding, heart rate, and blood pressure, and the fetal heart rate and uterine tone. Placing the client supine for a clearer tracing and calling at the next planned rounds delays emergency birth; rounds are reasonable for a stable tracing. A vigorous digital cervical exam now can cause hemorrhage if the placenta covers the cervix. A tocolytic to relax the uterus, with a recheck of the fetal heart rate in one hour, is sometimes the plan for preterm labor when the fetus is stable, not for abruption with distress. Placenta previa as the only explanation is typically painless; the exam is still withheld until location is known. Ordinary labor with a show is a small amount of blood-tinged mucus, not a hard uterus and a falling fetal heart rate. Uterine rupture can cause pain and a falling fetal heart rate, often with loss of uterine tone and more often with a scar; a firm tender uterus and dark bleeding point to abruption. Cervical dilation every hour, urine protein and reflexes, and contraction frequency after a tocolytic do not show whether bleeding and the fetal heart are worsening right now. Takeaway: Pain, a board-like uterus, dark bleeding, and fetal distress are abruption: oxygen, side-lying, large-bore access, and emergency birth without a digital exam.",
     "actions": [
       {
         "id": "a1",
@@ -639,18 +639,18 @@
       },
       {
         "id": "a3",
-        "text": "Send the client to walk until contractions are regular.",
-        "rationale": "Walking delays birth and can worsen bleeding."
+        "text": "Place the client supine for a clearer monitor tracing and call the provider at the next planned rounds.",
+        "rationale": "A clear tracing matters, and a side-lying position supports perfusion better than supine. Waiting for planned rounds delays emergency birth. Rounds are reasonable for a stable tracing."
       },
       {
         "id": "a4",
-        "text": "Perform a vigorous cervical exam to speed the diagnosis.",
-        "rationale": "If the placenta covers the cervix, that exam can cause a hemorrhage."
+        "text": "Perform a vigorous digital cervical exam now to see how far labor has progressed.",
+        "rationale": "If the placenta covers the cervix, that exam can cause a hemorrhage. A vigorous digital exam can cause hemorrhage if the placenta covers the cervix. It waits until placenta location is known."
       },
       {
         "id": "a5",
-        "text": "Give a tocolytic to stop the uterus for the rest of the week.",
-        "rationale": "Stopping labor is not the plan when the placenta is separating and the fetus is failing."
+        "text": "Give a tocolytic to relax the uterus and recheck the fetal heart rate in one hour.",
+        "rationale": "Stopping contractions is sometimes the plan for preterm labor when the fetus is stable. A firm tender uterus, dark bleeding, and a falling fetal heart rate are abruption with distress. An hour is too long."
       }
     ],
     "conditions": [
@@ -671,15 +671,15 @@
       },
       {
         "id": "cnear",
-        "text": "A long-standing problem that does not explain today's sudden change",
-        "rationale": "A chronic diagnosis does not, by itself, account for the new emergency."
+        "text": "Uterine rupture",
+        "rationale": "Rupture can cause pain and a falling fetal heart rate, often with loss of uterine tone, and it is more likely with a uterine scar. A firm tender uterus and dark bleeding point to abruption. Emergency birth is reasonable for both. The firm uterus matches abruption."
       }
     ],
     "parameters": [
       {
         "id": "p1",
         "text": "Maternal bleeding, heart rate, and blood pressure",
-        "rationale": "More bleeding or a falling pressure means shock is developing."
+        "rationale": "More bleeding or a falling pressure means shock is developing. Maternal bleeding, heart rate, and blood pressure show whether shock is developing while birth is arranged."
       },
       {
         "id": "p2",
@@ -688,18 +688,18 @@
       },
       {
         "id": "p3",
-        "text": "The client's preference for a playlist",
-        "rationale": "Music choice is not the safety parameter."
+        "text": "Cervical dilation on a digital exam every hour",
+        "rationale": "Dilation is useful in ordinary labor. A digital exam waits until placenta previa is excluded, because both problems can bleed. Hourly exams are reasonable when the placenta is known to be away from the cervix."
       },
       {
         "id": "p4",
-        "text": "Whether the bassinet card was filled out at admission",
-        "rationale": "That detail does not show whether this problem is resolving."
+        "text": "Urine protein and deep-tendon reflexes",
+        "rationale": "Protein and reflexes are part of a blood-pressure disease assessment, and that disease raises abruption risk. They do not show whether bleeding and the fetal heart are worsening right now."
       },
       {
         "id": "p5",
-        "text": "The time of tomorrow's routine chest film",
-        "rationale": "Tomorrow's film does not show whether this emergency is resolving."
+        "text": "How often contractions come after a tocolytic",
+        "rationale": "Contractions are watched. The goal is not to stop labor for the day when the fetus is failing. A contraction count is reasonable in preterm labor when the fetus is stable and tocolysis was the plan."
       }
     ],
     "correct": {
@@ -722,11 +722,11 @@
     "difficulty": 5,
     "specialty": "med-surg",
     "stem": "The nurse is reviewing the client record. Complete the comparison of the two crises in myasthenia gravis.",
-    "rationale": "A myasthenic crisis is not enough acetylcholine effect, often from too little drug or from illness, and the airway fails. A cholinergic crisis is too much drug: salivation, diarrhea, bradycardia, and weakness. The drug is given in the first and held in the second. The airway is protected in both.",
+    "rationale": "Severe weakness and respiratory failure when a dose is overdue point to myasthenic crisis, so the ordered cholinesterase inhibitor is given and the airway is supported. Drooling, diarrhea, bradycardia, and weakness soon after a dose are cholinergic crisis, so the drug is held and the airway is supported. Calling the overdue-dose failure cholinergic crisis and giving an extra dose, or holding the drug, reverses the plan; holding is reasonable when the signs are salivation, diarrhea, and a slow pulse soon after a dose. Calling the drooling and diarrhea myasthenic crisis and giving another dose deepens cholinergic excess. Continuing the drug and giving a laxative for the diarrhea adds to a cholinergic sign; a laxative is reasonable for constipation from another cause. Takeaway: Too little drug with an overdue dose is myasthenic crisis and the drug is given; too much drug right after a dose is cholinergic crisis and the drug is held; protect the airway in both.",
     "parts": [
       {
         "kind": "text",
-        "text": "Severe weakness and respiratory failure when a dose is overdue fits "
+        "text": "Severe weakness and respiratory failure when a dose is overdue points to "
       },
       {
         "kind": "blank",
@@ -745,8 +745,8 @@
           },
           {
             "id": "flu",
-            "text": "a common cold that needs no airway check",
-            "rationale": "Respiratory failure is not treated as a cold."
+            "text": "cholinergic crisis, so the cholinesterase inhibitor is held while the airway is supported",
+            "rationale": "Holding the drug is the cholinergic plan. An overdue dose with weakness and respiratory failure is myasthenic crisis, and the ordered drug is given. Holding it is reasonable when the signs are salivation, diarrhea, and a slow pulse soon after a dose."
           }
         ]
       },
@@ -766,13 +766,13 @@
           },
           {
             "id": "more",
-            "text": "a reason to double the next two doses",
-            "rationale": "Doubling deepens cholinergic toxicity."
+            "text": "myasthenic crisis, so another dose is given now and the airway is supported",
+            "rationale": "Another dose is the myasthenic direction. Drooling, diarrhea, a slow pulse, and weakness soon after a dose are cholinergic excess. More drug would deepen it. Another dose is reasonable only for a myasthenic crisis."
           },
           {
             "id": "walk",
-            "text": "a reason to send the client on a long walk",
-            "rationale": "A client who may stop breathing is not sent to walk."
+            "text": "cholinergic crisis, so the drug is continued and a laxative is given for the diarrhea",
+            "rationale": "Diarrhea is a cholinergic sign, and a laxative would add to it. The drug is held and the airway is supported. A laxative is reasonable for constipation from another cause."
           }
         ]
       },
@@ -794,7 +794,7 @@
     "difficulty": 3,
     "specialty": "peds",
     "stem": "A toddler has sudden waves of severe abdominal pain, draws the knees up, and passes stool that looks like red currant jelly. Which actions should the nurse take?",
-    "rationale": "Waves of pain, knees drawn up, and currant-jelly stool fit intussusception, in which one part of the bowel telescopes into the next. The child is kept nothing by mouth. An air enema is often used to unfold the bowel. A laxative is not given.",
+    "rationale": "Waves of severe abdominal pain, knees drawn up, and stool that looks like red currant jelly are intussusception. The nurse keeps the child nothing by mouth and notifies the provider. If the child is stable, the treatment to expect first is an air enema to unfold the bowel. A strong laxative and a regular diet can perforate a telescoped bowel. Small sips of oral rehydration while the provider is called are reasonable for simple gastroenteritis in a stable child; this child stays nothing by mouth. An ultrasound the next morning with a regular diet while the pain is quiet delays care and feeds a bowel that may be obstructed; same-day imaging is reasonable while the child is kept nothing by mouth. Surgery before an air enema is considered, even though the child is stable, skips the step often tried first; surgery is reasonable if the bowel has perforated or an enema does not unfold it. Takeaway: Keep the child nothing by mouth, and expect an air enema first if the child is stable.",
     "parts": [
       {
         "kind": "text",
@@ -808,17 +808,17 @@
           {
             "id": "npo",
             "text": "nothing by mouth and notifies the provider",
-            "rationale": "The bowel may need an air enema or surgery. Food and laxatives wait."
+            "rationale": "The bowel may need an air enema or surgery. Food and laxatives wait. Nothing by mouth, and a call to the provider, come before food or a laxative. The bowel may need an air enema or surgery."
           },
           {
             "id": "lax",
             "text": "on a strong laxative and a regular diet",
-            "rationale": "A laxative can perforate a telescoped bowel."
+            "rationale": "A laxative can perforate a telescoped bowel. A strong laxative can perforate a telescoped bowel. It is not a treatment for currant-jelly stool and waves of pain."
           },
           {
             "id": "jump",
-            "text": "jumping to shake the bowel loose",
-            "rationale": "Jumping is not treatment and can worsen pain."
+            "text": "taking small sips of oral rehydration solution while the provider is called",
+            "rationale": "Sips are reasonable for a child with simple gastroenteritis who is stable. This picture may need an air enema or surgery, so the child stays nothing by mouth. Calling the provider is right. Feeding while waiting is not."
           }
         ]
       },
@@ -838,13 +838,13 @@
           },
           {
             "id": "cast",
-            "text": "a leg cast",
-            "rationale": "A cast does not treat the bowel."
+            "text": "an ultrasound the next morning, with a regular diet while the pain is quiet",
+            "rationale": "Ultrasound can support the diagnosis. A next-morning plan and a regular diet delay care and feed a bowel that may be obstructed. Same-day imaging is reasonable while the child is kept nothing by mouth."
           },
           {
             "id": "honey",
-            "text": "honey in warm milk",
-            "rationale": "Honey is unsafe under 12 months and does not unfold the bowel at any age."
+            "text": "surgery before an air enema is considered, even though the child is stable",
+            "rationale": "Surgery is reasonable if the bowel has perforated or an enema does not unfold it. In a stable child, an air enema is often tried first. Going straight to surgery skips that step."
           }
         ]
       },
@@ -866,7 +866,7 @@
     "difficulty": 4,
     "specialty": "peds",
     "stem": "A child has had a high fever for 6 days, red eyes, a rash, swollen hands, and a strawberry tongue. Which teaching should the nurse include?",
-    "rationale": "This pattern fits Kawasaki disease. Aspirin is used even though aspirin is otherwise avoided in children with viral illness, because this illness threatens the coronary arteries. The nurse watches for signs of poor cardiac output. Intravenous immune globulin is a provider treatment.",
+    "rationale": "A high fever for 6 days, red eyes, a rash, swollen hands, and a strawberry tongue are the pattern of Kawasaki disease. The provider may order aspirin, which is an exception to the usual warning against aspirin in children, because the nurse must watch for coronary artery complications. Acetaminophen only, with no aspirin, and a routine heart visit in a month, is the plan for many childhood fevers; this pattern is the exception, and a month is reasonable for a resolved minor illness. Heart-valve damage from untreated strep throat is a later risk of strep, not of this fever, rash, and strawberry tongue. Kidney inflammation as the main risk is the watch when the story includes dark urine or swelling, not the main watch here. Takeaway: This pattern is Kawasaki disease: aspirin may be ordered, and the coronary arteries are the complication to watch.",
     "sentence": [
       {
         "kind": "text",
@@ -895,27 +895,27 @@
       {
         "id": "asa",
         "text": "aspirin, which is an exception to the usual warning against aspirin in children",
-        "rationale": "Kawasaki disease is the situation in which aspirin is deliberately used in a child, to reduce coronary inflammation and clotting."
+        "rationale": "Aspirin is an exception to the usual warning against aspirin in children when Kawasaki disease threatens the coronary arteries. The provider orders it."
       },
       {
         "id": "heart",
         "text": "coronary artery complications",
-        "rationale": "The fever and the rash matter because the coronary arteries can inflame and clot."
+        "rationale": "The nurse watches for coronary artery complications. The fever and the rash matter because those arteries can inflame and clot."
       },
       {
         "id": "never",
-        "text": "no aspirin under any circumstance, and no cardiac follow-up",
-        "rationale": "Skipping both the drug and the heart watch misses the point of this illness."
+        "text": "acetaminophen only, with no aspirin, and a routine heart visit in a month",
+        "rationale": "Acetaminophen only, with no aspirin and a heart visit in a month, is the plan for many childhood fevers. This pattern is the exception in which aspirin is used and the coronaries are watched now."
       },
       {
         "id": "app",
-        "text": "appendicitis as the main risk",
-        "rationale": "The story is not abdominal pain at McBurney's point."
+        "text": "heart-valve damage from untreated strep throat",
+        "rationale": "Heart-valve damage from untreated strep is a different illness. The risk to watch here is the coronary arteries."
       },
       {
         "id": "cast",
-        "text": "a broken femur as the main risk",
-        "rationale": "Nothing in the story suggests a fracture."
+        "text": "kidney inflammation as the main risk",
+        "rationale": "Kidney inflammation is not the main risk of this fever, rash, red eyes, swollen hands, and strawberry tongue. The coronary arteries are."
       }
     ],
     "correct": {
@@ -931,11 +931,11 @@
     "difficulty": 3,
     "specialty": "peds",
     "stem": "The nurse is caring for this client. A child has a higher blood pressure in the arms than in the legs and weaker femoral pulses. Complete the conclusion.",
-    "rationale": "Higher pressure before the narrowing and lower pressure after it, with weak leg pulses, fits coarctation of the aorta. The opposite pattern is not coarctation. An innocent murmur does not create a pressure gap between arms and legs.",
+    "rationale": "Higher blood pressure in the arms than in the legs, with weaker femoral pulses, is coarctation of the aorta, because the narrowing causes higher pressure in the arms than in the legs. Higher pressure in the legs than in the arms is the opposite of coarctation. An innocent murmur with equal pulses does not create this pressure gap. A ventricular septal defect with the same blood pressure in the arms and the legs can cause a murmur and heart-failure signs, and it does not weaken the femoral pulses. Takeaway: Higher arm pressure than leg pressure, with weak femoral pulses, is coarctation of the aorta.",
     "sentence": [
       {
         "kind": "text",
-        "text": "This pattern fits "
+        "text": "This pattern is "
       },
       {
         "kind": "blank",
@@ -960,27 +960,27 @@
       {
         "id": "coarc",
         "text": "coarctation of the aorta",
-        "rationale": "The aorta is narrowed, usually after the branches to the arms, so the legs see less pressure."
+        "rationale": "Higher blood pressure in the arms than in the legs, with weaker femoral pulses, is coarctation of the aorta. The narrowing is usually after the branches to the arms."
       },
       {
         "id": "higher",
         "text": "higher pressure in the arms than in the legs",
-        "rationale": "That gap, plus weak femoral pulses, is the bedside clue."
+        "rationale": "The narrowing causes higher pressure in the arms than in the legs. That gap, plus weak femoral pulses, is the bedside clue."
       },
       {
         "id": "legs",
         "text": "higher pressure in the legs than in the arms",
-        "rationale": "That is the opposite of coarctation."
+        "rationale": "Higher pressure in the legs than in the arms is the opposite of coarctation."
       },
       {
         "id": "innocent",
         "text": "an innocent murmur with equal pulses",
-        "rationale": "Equal pulses and no pressure gap are not this finding."
+        "rationale": "An innocent murmur with equal pulses does not raise arm pressure above leg pressure."
       },
       {
         "id": "lung",
-        "text": "a problem that only affects the color of the sputum",
-        "rationale": "Sputum color does not explain the pulse and pressure gap."
+        "text": "a ventricular septal defect with the same blood pressure in the arms and the legs",
+        "rationale": "A ventricular septal defect can cause a murmur, and it shows the same blood pressure in the arms and the legs. It does not weaken the femoral pulses."
       }
     ],
     "correct": {
@@ -996,7 +996,7 @@
     "difficulty": 2,
     "specialty": "med-surg",
     "stem": "The nurse is caring for a client who had a right-hemisphere stroke. Select the findings that are consistent with that side.",
-    "rationale": "The right hemisphere often causes left-sided weakness and neglect, impulsiveness, and poor judgment about safety. Trouble finding words is more often a left-hemisphere finding. The nurse approaches from the unaffected side and cues the client to look toward the left.",
+    "rationale": "After a right-hemisphere stroke, left-sided weakness and ignoring the left side of the tray, impulsively trying to stand without locking the brakes, and a short attention span are consistent with that side. Trouble naming a pen, with the ability to follow safety cues once they are understood, is more typical of the left hemisphere and is not selected for this right-sided injury. Takeaway: Right-hemisphere stroke often brings left-sided weakness and neglect, impulsiveness, and a short attention span, not word-finding trouble.",
     "segments": [
       {
         "text": "The nurse notes ",
@@ -1012,19 +1012,19 @@
         "id": "s2",
         "text": "impulsively trying to stand without locking the brakes, ",
         "selectable": true,
-        "rationale": "Poor safety judgment and impulsiveness fit a right-hemisphere injury."
+        "rationale": "Poor safety judgment and impulsiveness fit a right-hemisphere injury. Trying to stand without locking the brakes shows impulsiveness and poor safety judgment, which match a right-hemisphere stroke."
       },
       {
         "id": "s3",
         "text": "and a short attention span. ",
         "selectable": true,
-        "rationale": "Attention is often impaired with a right-hemisphere stroke."
+        "rationale": "Attention is often impaired with a right-hemisphere stroke. A short attention span is common after a right-hemisphere stroke, so this finding is selected."
       },
       {
         "id": "s4",
         "text": "The client has trouble naming a pen but follows safety cues once they are understood.",
         "selectable": true,
-        "rationale": "Word-finding trouble is more typical of the left hemisphere. It is not the finding to select for this right-sided injury."
+        "rationale": "Trouble naming a pen, while safety cues are followed once they are understood, is more typical of the left hemisphere. It is not selected for a right-hemisphere stroke."
       }
     ],
     "correct": [
@@ -1041,7 +1041,7 @@
     "difficulty": 3,
     "specialty": "med-surg",
     "stem": "The nurse is caring for a client who has been on prednisone for months. Select the findings that need action.",
-    "rationale": "Long-term steroids raise glucose, hide infection, and increase bleeding from the stomach. A rounder face can be a known body change and is not, by itself, an emergency. Black stools, a high glucose, and a wound that is red and draining are action items.",
+    "rationale": "Black tarry stools, a fingerstick glucose of 320 mg/dL, and a leg wound that is newly red, warm, and draining need action in a client on prednisone for months. The adult fasting reference is about 70 to 99 mg/dL, and under about 70 mg/dL is treated as low. A rounder face that has developed over the last month is a known steroid change and is not the emergency finding in this list. Takeaway: On long-term steroids, act on black stools, a glucose of 320 mg/dL, and a newly red draining wound; a rounder face alone is not that emergency.",
     "segments": [
       {
         "text": "Today the nurse finds ",
@@ -1069,7 +1069,7 @@
         "id": "s4",
         "text": "The client mentions a rounder face that has developed over the last month.",
         "selectable": true,
-        "rationale": "Facial rounding is a known steroid change. It is not the emergency finding in this list."
+        "rationale": "A rounder face over the last month is a known steroid body change. It is not the emergency finding to select beside bleeding, a glucose of 320 mg/dL, or a draining wound."
       }
     ],
     "correct": [
@@ -1086,7 +1086,7 @@
     "difficulty": 5,
     "specialty": "critical-care",
     "stem": "The nurse is reviewing the client record. Select the findings and plans that require immediate action for a client with a known abdominal aortic aneurysm.",
-    "rationale": "Sudden severe back or abdominal pain, a falling blood pressure, and a new expanding flank bruise are rupture until proven otherwise. The abdomen is not deeply palpated. A stable measurement at a scheduled visit, with normal vital signs, is not the rupture picture.",
+    "rationale": "Sudden severe back pain and blood pressure of 78/50 in a client with a known abdominal aortic aneurysm is rupture until proven otherwise. A new expanding bruise on the flank can be retroperitoneal bleeding and needs action. A plan for deep repeated palpation of the mass to outline it can harm the aneurysm and should be stopped, so that plan is selected. A stable measurement last week, blood pressure 128/76, no pain, and follow-up already scheduled is surveillance, not rupture. Takeaway: Sudden pain with shock, a new expanding flank bruise, and a plan to palpate the aneurysm deeply all need action now.",
     "columns": [
       "Moment",
       "Finding"
@@ -1130,7 +1130,7 @@
             "id": "c3",
             "text": "A stable measurement, blood pressure 128/76, no pain, follow-up already scheduled",
             "selectable": true,
-            "rationale": "A stable, painless visit is surveillance, not rupture."
+            "rationale": "A stable measurement, blood pressure 128/76, no pain, and follow-up already scheduled are surveillance. This row is not selected as rupture."
           }
         ]
       },
@@ -1163,7 +1163,7 @@
     "difficulty": 4,
     "specialty": "critical-care",
     "stem": "The nurse is caring for a client who has a circumferential burn of the left forearm. Select the findings that mean circulation to the hand is failing.",
-    "rationale": "A burn that wraps the limb can swell and act like a tourniquet. Increasing pain, a fading pulse, pallor, and slow refill need an immediate provider call for possible escharotomy. A warm pink hand with a fast refill is the finding the nurse wants.",
+    "rationale": "A circumferential burn of the forearm is failing circulation to the hand when the radial pulse was strong an hour ago and is now absent, the hand is pale and capillary refill takes 5 seconds, and pain is increasing with the client unable to feel the fingers anymore. A hand that is warm and pink, with refill under 2 seconds and a strong pulse, is adequate circulation and is not selected. Takeaway: A lost pulse, a pale hand with slow refill, and rising pain with new numbness after a circumferential burn need the provider now for possible escharotomy.",
     "columns": [
       "Check",
       "Finding"
@@ -1179,7 +1179,7 @@
             "id": "c1",
             "text": "Radial pulse was strong an hour ago and is now absent",
             "selectable": true,
-            "rationale": "A lost pulse distal to a circumferential burn is a surgical emergency."
+            "rationale": "A lost pulse distal to a circumferential burn is a surgical emergency. A radial pulse that was strong and is now absent, distal to a circumferential burn, needs the provider immediately."
           }
         ]
       },
@@ -1193,7 +1193,7 @@
             "id": "c2",
             "text": "The hand is pale and capillary refill takes 5 seconds",
             "selectable": true,
-            "rationale": "Pallor and slow refill mean the hand is not being perfused."
+            "rationale": "Pallor and slow refill mean the hand is not being perfused. A pale hand with capillary refill of 5 seconds is not being perfused. A warm pink hand with fast refill is the finding to want."
           }
         ]
       },
@@ -1207,7 +1207,7 @@
             "id": "c3",
             "text": "The hand is warm and pink, with refill under 2 seconds and a strong pulse",
             "selectable": true,
-            "rationale": "Warm, pink, and well filled is adequate circulation."
+            "rationale": "A warm, pink hand with refill under 2 seconds and a strong pulse is adequate circulation. It is not selected as failing circulation."
           }
         ]
       },
@@ -1240,27 +1240,27 @@
     "difficulty": 5,
     "specialty": "med-surg",
     "stem": "The nurse is caring for a client who has crushing chest pain. The saturation is 98 percent on room air. There is no allergy to aspirin. Blood pressure is 138/80, and the client has not used a phosphodiesterase inhibitor. Place the actions in order, first to last. Aspirin and nitroglycerin are ordered.",
-    "rationale": "The nurse stays, assesses, and activates help. Aspirin is given early if it is ordered and safe. Nitroglycerin follows when the blood pressure is adequate and no recent erectile-dysfunction nitrate interaction exists. Routine oxygen is not added when the saturation is already 98 percent. The client is not sent to walk.",
+    "rationale": "The nurse stays with the client, obtains vital signs, and activates the chest-pain response first. The ordered aspirin is given next if there is no contraindication, and the stem says there is no allergy to aspirin. The ordered nitroglycerin is given with the client sitting, because the blood pressure is 138/80 and the client has not used a phosphodiesterase inhibitor. No nitrate is given after sildenafil or vardenafil within 24 hours, or tadalafil within 48 hours; this stem says that interaction is not present. Pain and blood pressure are rechecked, and the provider is told if the pain remains. Routine oxygen is not added when the saturation is already 98 percent on room air. Sending the client to walk, or giving nitroglycerin before aspirin and before the response is activated, scrambles the order. Takeaway: Stay and activate the chest-pain response, give ordered aspirin, then ordered nitroglycerin if the pressure is adequate and no interacting drug was used, and recheck.",
     "options": [
       {
         "id": "stay",
         "text": "Stay with the client, obtain vital signs, and activate the chest-pain response.",
-        "rationale": "Someone stays. The response team is activated while the assessment happens."
+        "rationale": "Someone stays with the client, vital signs are obtained, and the chest-pain response is activated first."
       },
       {
         "id": "asa",
         "text": "Give the ordered aspirin if there is no contraindication.",
-        "rationale": "Aspirin limits the clot. It is given early when it is safe and ordered."
+        "rationale": "Ordered aspirin is given early when there is no contraindication. This client has no aspirin allergy. It comes after the response is activated and before nitroglycerin in this order."
       },
       {
         "id": "ntg",
         "text": "Give the ordered nitroglycerin, with the client sitting, because the pressure is adequate and no nitrate-interacting drug was used.",
-        "rationale": "Nitroglycerin is appropriate in this stem. The client sits because the pressure can drop."
+        "rationale": "Ordered nitroglycerin is given with the client sitting because the blood pressure is adequate and no nitrate-interacting drug was used. It follows aspirin in this sequence."
       },
       {
         "id": "recheck",
         "text": "Recheck the pain and the blood pressure, and tell the provider if the pain remains.",
-        "rationale": "The response to nitroglycerin decides the next dose. Ongoing pain is an emergency, not a note for later."
+        "rationale": "Pain and blood pressure are rechecked after nitroglycerin, and the provider is told if the pain remains. Ongoing pain is not a note for later."
       }
     ],
     "correct": [
@@ -1277,33 +1277,39 @@
     "subcategory": "physiological-adaptation",
     "difficulty": 5,
     "specialty": "critical-care",
-    "stem": "The nurse is caring for this client. A monitored client becomes unresponsive. There is no pulse and no normal breathing, and the monitor shows ventricular fibrillation. Place the actions in order, first to last.",
-    "rationale": "No pulse and ventricular fibrillation is a shockable arrest. Help is called and the defibrillator is sent for, the breathing and pulse check takes no more than 10 seconds, compressions start, and a shock is given as soon as the rhythm is confirmed and the device is ready. A pulse check of 30 seconds delays everything. The client is not given a drink.",
+    "stem": "The nurse finds a monitored client unresponsive. The cardiac monitor shows what appears to be ventricular fibrillation. Place the actions in order, first to last.",
+    "rationale": "For an unresponsive adult, the healthcare provider checks responsiveness first, then shouts for help, activates the response team, and sends someone for the defibrillator before the pulse check so the device is already on the way. Breathing and the pulse are then checked together for no more than 10 seconds. Chest compressions start once that check shows no pulse or no normal breathing. The client is cleared and defibrillated when the device is ready and the rhythm is still ventricular fibrillation. Checking the pulse before anyone is sent for the defibrillator delays the shock. Starting compressions before that brief check treats the monitor picture as proof of arrest. Delivering the shock before compressions, while the defibrillator is still on the way, delays circulation. Takeaway: Responsiveness, then help and the defibrillator, then a breathing and pulse check of no more than 10 seconds, then compressions, then a shock when the device is ready and the rhythm is still ventricular fibrillation.",
     "options": [
       {
-        "id": "confirm",
-        "text": "Check responsiveness, then check breathing and the pulse for no more than 10 seconds.",
-        "rationale": "The monitor is not enough. The breathing and pulse check takes no more than 10 seconds."
+        "id": "resp",
+        "text": "Check responsiveness.",
+        "rationale": "Responsiveness is first. Treating the monitor picture as an arrest before this check can start the wrong sequence on a client who can still respond."
       },
       {
         "id": "call",
-        "text": "Shout for help and have someone bring the defibrillator.",
-        "rationale": "A shockable rhythm needs a defibrillator and more hands."
+        "text": "Shout for help, activate the response team, and have someone bring the defibrillator.",
+        "rationale": "Help and the defibrillator are activated as soon as the client is unresponsive, before the pulse check. Waiting until after compressions start delays the shock."
+      },
+      {
+        "id": "pulse",
+        "text": "Check breathing and the pulse at the same time for no more than 10 seconds.",
+        "rationale": "Breathing and the pulse are one check, and it stops at 10 seconds. Doing it before help is called delays the defibrillator. A longer check delays compressions."
       },
       {
         "id": "cpr",
         "text": "Start chest compressions.",
-        "rationale": "Compressions circulate blood until the shock is ready. They are not delayed for a perfect setup."
+        "rationale": "Compressions start after the brief check. Starting them before help is sent delays the defibrillator. Starting them before the check treats the monitor alone as proof of arrest."
       },
       {
         "id": "shock",
-        "text": "Clear the bed and defibrillate when the device is ready and the rhythm is still ventricular fibrillation.",
-        "rationale": "The shock is the treatment for ventricular fibrillation. Everyone is clear of the bed."
+        "text": "Clear and defibrillate when the device is ready and the rhythm is still ventricular fibrillation.",
+        "rationale": "The shock comes when the defibrillator is ready and the rhythm is still ventricular fibrillation. Shocking before compressions, while the device is still on the way, delays circulation."
       }
     ],
     "correct": [
-      "confirm",
+      "resp",
       "call",
+      "pulse",
       "cpr",
       "shock"
     ]
@@ -1316,27 +1322,27 @@
     "difficulty": 3,
     "specialty": "med-surg",
     "stem": "The nurse is caring for this client. The chest tube is still in the client, but the collection chamber has cracked and is leaking. Place the actions in order, first to last.",
-    "rationale": "A cracked chamber breaks the water seal while the tube is still in the chest. The free end is placed in sterile water below the chest to rebuild a seal. The client is watched, a new system is attached, and the provider is told. The tube is not clamped as the first and only action.",
+    "rationale": "The chest tube is still in the client and the collection chamber has cracked, so the nurse places the free end of the client's chest tube into sterile water held below the chest, stays and watches breathing and oxygen saturation, attaches a new drainage system, and notifies the provider of the equipment failure and the client's status. Clamping the tube as the first and only action, or attaching the new system before a temporary water seal, leaves the chest without a seal while air can reenter. Telling the provider before the free end is in sterile water delays the seal the client needs now. Takeaway: Put the free end in sterile water below the chest, watch breathing, attach a new system, and then tell the provider.",
     "options": [
       {
         "id": "water",
         "text": "Place the free end of the client's chest tube into sterile water held below the chest.",
-        "rationale": "Sterile water recreates a water seal so air can leave the chest and not return."
+        "rationale": "The free end of the chest tube goes into sterile water held below the chest first, so air can leave the chest and not return."
       },
       {
         "id": "watch",
         "text": "Stay with the client and watch breathing and oxygen saturation.",
-        "rationale": "The seal was lost. Breathing is reassessed while the system is replaced."
+        "rationale": "The nurse stays and watches breathing and oxygen saturation while the seal is being restored. The cracked chamber already broke the water seal."
       },
       {
         "id": "new",
         "text": "Attach a new drainage system.",
-        "rationale": "The cracked chamber is replaced once a temporary seal is in place."
+        "rationale": "A new drainage system is attached after the temporary water seal is in place."
       },
       {
         "id": "tell",
         "text": "Notify the provider of the equipment failure and the client's status.",
-        "rationale": "The provider needs to know even if the new system is working."
+        "rationale": "The provider is notified of the equipment failure and the client's status after the temporary seal and the new system are addressed."
       }
     ],
     "correct": [

@@ -10,8 +10,8 @@
       "refusal",
       "consent"
     ],
-    "stem": "The nurse is caring for a capacitated adult who understands a planned procedure and says, 'I do not want it.' The surgeon already explained the risks. What should the nurse do?",
-    "rationale": "A capacitated client may refuse a procedure. The nurse documents the refusal, tells the surgeon, and does not force the client or substitute a family signature.",
+    "stem": "The nurse is caring for a capacitated adult who understands a planned procedure and says, 'I do not want it.' The surgeon already explained the risks. What is the best action for the nurse to take?",
+    "rationale": "A capacitated adult who understands a planned procedure and says they do not want it may refuse. The nurse documents the refusal, tells the surgeon, and does not force the procedure. Noting the refusal and then sending the client because the surgeon already explained the risks treats the explanation as consent. That explanation is what makes the refusal informed. The procedure proceeds only if the client later agrees. Having the adult child sign because the child wants the procedure replaces the client's refusal with a family wish. A surrogate signs only when the client lacks capacity and that person is authorized to decide. Asking the client to sign the refusal form and then saying the procedure will still happen if the surgeon insists uses the signature to force the procedure. The surgeon is told so the plan can change. A signed refusal stands unless the client later agrees. Takeaway: A capacitated client's informed refusal is documented and reported, and it is not overridden by an earlier explanation, a family signature, or the surgeon's insistence.",
     "options": [
       {
         "id": "a",
@@ -20,18 +20,18 @@
       },
       {
         "id": "b",
-        "text": "Ask security to hold the client until the procedure starts.",
-        "rationale": "Force is not used on a capacitated client who refuses."
+        "text": "Note the refusal, then send the client because the surgeon already explained the risks.",
+        "rationale": "An explanation does not cancel a refusal. It is what makes the refusal informed. The procedure proceeds only if the client later agrees."
       },
       {
         "id": "c",
         "text": "Have the adult child sign the consent because the child wants the procedure.",
-        "rationale": "A family wish does not replace the client's own refusal."
+        "rationale": "A family wish does not replace the client's own refusal. A surrogate signs only when the client lacks capacity and that person is authorized to decide."
       },
       {
         "id": "d",
-        "text": "Tell the client the procedure is required by law for every hospital admission.",
-        "rationale": "A procedure is not required of every admitted client."
+        "text": "Ask the client to sign the refusal form, then say the procedure will still happen if the surgeon insists.",
+        "rationale": "The surgeon is told so the plan can change, not so the procedure can be forced. A signed refusal stands unless the client later agrees."
       }
     ],
     "correct": "a"
@@ -47,27 +47,27 @@
       "confidentiality"
     ],
     "stem": "A coworker asks for the diagnosis of a neighbor who is a client on the unit. The neighbor has not given permission. What should the nurse say?",
-    "rationale": "A coworker who is not caring for the client does not receive the diagnosis. The nurse refuses the request and does not suggest another way to look it up.",
+    "rationale": "A coworker who is not caring for the client, and who has no permission, does not receive the neighbor's diagnosis. The nurse says the information cannot be shared. Offering the general reason for the admission but not the test results still discloses private information. Details are shared with staff who are assigned to the client's care. Telling the coworker to look it up so the nurse is not the one who said it points someone into the record. A coworker opens the chart only when assigned to the client's care. Asking the charge nurse to allow it because both people work on the unit treats employment on the unit as permission. The charge nurse does not open a chart for curiosity. The charge nurse is involved when there is a real care need. Takeaway: Without permission, a coworker who is not part of the care gets no diagnosis, no partial update, and no workaround into the chart.",
     "options": [
       {
         "id": "a",
-        "text": "The neighbor has pneumonia, but do not tell anyone else.",
-        "rationale": "Naming the diagnosis is still a disclosure."
+        "text": "I can share the general reason for the admission, but not the test results.",
+        "rationale": "A general reason for admission is still private. The nurse may say that the information cannot be shared. Details are shared with staff who are assigned to the client's care."
       },
       {
         "id": "b",
         "text": "I cannot share that information.",
-        "rationale": "No permission was given, and the coworker is not part of the care."
+        "rationale": "No permission was given, and the coworker is not caring for the client, so the diagnosis is not shared. Staff who are assigned to the client's care may receive what they need for that care."
       },
       {
         "id": "c",
         "text": "Look it up yourself so I am not the one who said it.",
-        "rationale": "Pointing someone to the record is still a disclosure."
+        "rationale": "Pointing someone to the record is still a disclosure. A coworker opens the chart only when assigned to the client's care."
       },
       {
         "id": "d",
-        "text": "Call the neighbor's spouse and read the result, because spouses always hear every result.",
-        "rationale": "A spouse does not automatically receive results."
+        "text": "Ask the charge nurse to allow it, because you both work on this unit.",
+        "rationale": "Working on the unit is not permission. The charge nurse does not open a chart for curiosity. The charge nurse is involved when there is a real care need."
       }
     ],
     "correct": "b"
@@ -83,7 +83,7 @@
       "handoff"
     ],
     "stem": "The nurse is giving a bedside handoff for a client who is going to surgery this afternoon. Which information should the nurse include? Select the statements that belong in the report. Select all that apply.",
-    "rationale": "The handoff covers the procedure, allergies, what changed, medicines that are due or held, and what the next nurse should watch. Personal opinions and private finances do not belong.",
+    "rationale": "A bedside handoff for a client going to surgery includes the planned procedure, the latest vital signs, and the allergies, what changed overnight and what the receiving nurse should watch, and which medicines are due before the procedure and which are held. The nurse's opinion that the client is anxious out of proportion to the procedure is a judgment about character, not a handoff fact. A factual note that the client asked for medicine for nausea can be included. The amount the client still owes for this hospital stay is not a surgical handoff fact. Financial help is a separate referral. The receiving nurse needs the procedure, allergies, changes, and medicines. Takeaway: A surgical handoff carries the procedure, allergies, changes, watch points, and medicines, not a character judgment or the hospital balance.",
     "options": [
       {
         "id": "a",
@@ -93,22 +93,22 @@
       {
         "id": "b",
         "text": "What changed overnight and what the receiving nurse should watch.",
-        "rationale": "A handoff names the change and the watch points."
+        "rationale": "What changed overnight and what the receiving nurse should watch belong in the surgical handoff. A judgment that the client is anxious out of proportion does not."
       },
       {
         "id": "c",
-        "text": "The client's favorite television program.",
-        "rationale": "A program preference does not change the surgical plan."
+        "text": "The nurse's opinion that the client is anxious out of proportion to the procedure.",
+        "rationale": "A judgment about the client's character is not a handoff fact. A factual note that the client asked for medicine for nausea can be included."
       },
       {
         "id": "d",
         "text": "Which medicines are due before the procedure and which are held.",
-        "rationale": "Held and due medicines are part of a safe handoff."
+        "rationale": "Medicines that are due before the procedure and medicines that are held are part of a safe handoff. The hospital balance is not."
       },
       {
         "id": "e",
-        "text": "A guess about how much money the client has in the bank.",
-        "rationale": "Finances the nurse has guessed are not a clinical handoff."
+        "text": "The amount the client still owes for this hospital stay.",
+        "rationale": "A balance is not a surgical handoff fact. Financial help is a separate referral. The receiving nurse needs the procedure, allergies, changes, and medicines."
       }
     ],
     "correct": [
@@ -129,7 +129,7 @@
       "consent"
     ],
     "stem": "The nurse is caring for a client who speaks a language the nurse does not speak. The client is asked to sign a consent. An adult child offers to interpret. What should the nurse do?",
-    "rationale": "Consent needs a qualified interpreter. A child is not asked to interpret the risks, and the form is not signed with the explanation still missing.",
+    "rationale": "Consent for a client who speaks a language the nurse does not speak uses a qualified interpreter. Letting the adult child interpret so the family feels included substitutes a family member for that interpreter. Having the client sign now and explaining the procedure after surgery produces a signature without the explanation. Using a phone translation app to read the consent and accepting a nod as understanding is not a qualified interpretation of surgical risk. An app may help with simple directions after the consent conversation is done. Takeaway: Consent waits for a qualified interpreter, and a family member, a signature before the explanation, or an app and a nod does not replace that conversation.",
     "options": [
       {
         "id": "a",
@@ -139,17 +139,17 @@
       {
         "id": "b",
         "text": "Let the child interpret so the family feels included.",
-        "rationale": "Feeling included is not a substitute for a qualified interpreter on a consent."
+        "rationale": "Letting the child interpret so the family feels included is not a substitute for a qualified interpreter on a consent. A family member may stay for support after a qualified interpreter has explained the procedure."
       },
       {
         "id": "c",
         "text": "Have the client sign now and explain the procedure after surgery.",
-        "rationale": "A signature without the explanation is not an informed consent."
+        "rationale": "Having the client sign now and explaining the procedure after surgery produces a signature without the explanation, which is not informed consent. The explanation comes before the signature."
       },
       {
         "id": "d",
-        "text": "Skip the consent because the surgeon is behind schedule.",
-        "rationale": "The schedule does not remove the need for consent."
+        "text": "Use a phone translation app to read the consent and accept a nod as understanding.",
+        "rationale": "An app and a nod are not a qualified interpretation of surgical risk. An app may help with simple directions after the consent conversation is done."
       }
     ],
     "correct": "a"
@@ -166,12 +166,12 @@
       "transfusion"
     ],
     "stem": "The nurse is caring for a capacitated client. A unit of blood is at the bedside, and the client says, 'Do not give me blood. I understand I could die without it.' Place the nurse's actions in order.",
-    "rationale": "The blood is not hung. The nurse confirms the client understands, tells the provider, and documents the refusal in the client's words. A family member is not asked to override a capacitated refusal.",
+    "rationale": "A capacitated client who refuses blood and understands that death is possible does not have the unit hung. The nurse then confirms that the client understands the possible result of refusing, notifies the provider, and documents the refusal, what was explained, and the client's words. Hanging the blood first ignores the refusal. Notifying the provider or documenting before the unit is kept unhung can leave the blood running while the paperwork catches up. Asking a family member to override a capacitated refusal is not a step in this sequence. A family decision is used when the client lacks capacity and that person is authorized to decide. Takeaway: Do not hang refused blood, confirm the client understands the risk, tell the provider, and document the client's words.",
     "options": [
       {
         "id": "a",
         "text": "Do not hang the blood.",
-        "rationale": "The refused unit stays unhung."
+        "rationale": "The refused unit of blood stays unhung. Hanging it and then documenting the refusal leaves the blood running while the record catches up."
       },
       {
         "id": "b",
@@ -181,12 +181,12 @@
       {
         "id": "c",
         "text": "Notify the provider of the refusal.",
-        "rationale": "The provider needs to know the blood was not given."
+        "rationale": "The provider is notified that the blood was not given so the plan can change. That call comes after the unit is kept unhung and the client has restated the risk."
       },
       {
         "id": "d",
         "text": "Document the refusal, what was explained, and the client's words.",
-        "rationale": "The clinical note holds the facts of the refusal."
+        "rationale": "The clinical note records the refusal, what was explained, and the client's words. A family member is not asked to override a capacitated refusal."
       }
     ],
     "correct": [
@@ -207,8 +207,8 @@
       "assignment",
       "float"
     ],
-    "stem": "A medical-surgical nurse is floated to intensive care for the shift. Which assignment is appropriate?",
-    "rationale": "The float nurse receives a client whose care matches prior training, with an intensive-care nurse available. An unfamiliar device and a vasoactive titration are not assigned.",
+    "stem": "A medical-surgical nurse is floated to intensive care for the shift. Which assignment is the best one?",
+    "rationale": "A medical-surgical nurse floated to intensive care receives a stable client awaiting transfer, whose care matches the nurse's training, with an intensive-care nurse nearby. A client who needs hourly neurologic checks that the float has done on a step-down unit can change quickly, and step-down experience is not the same as this unit's devices. Checks the nurse was trained for can be assigned with an intensive-care partner. A low-dose vasoactive infusion that has not been changed today, with the charge nurse available only by phone, is a high-alert drug this float has not been trained to manage. A quiet rate and a phone do not replace that training. Phone backup is for a familiar stable assignment. The next intensive-care admission, with the charge nurse assisting for the first 15 minutes, is not learned in 15 minutes. Help from the charge nurse is appropriate for a stable client whose care already matches the nurse's training. Takeaway: Float a nurse into a stable assignment that matches prior training and keep an experienced nurse nearby, not into an unfamiliar infusion or a new intensive-care admission.",
     "options": [
       {
         "id": "a",
@@ -217,18 +217,18 @@
       },
       {
         "id": "b",
-        "text": "A client on a device the float nurse has never been trained to manage, with no partner.",
-        "rationale": "An untrained device is not a solo assignment."
+        "text": "A client who needs hourly neurologic checks that the float nurse has done on a step-down unit.",
+        "rationale": "Hourly neurologic checks in intensive care can change quickly, and step-down experience is not the same as this unit's devices. Checks the nurse was trained for can be assigned with an intensive-care partner."
       },
       {
         "id": "c",
-        "text": "Ask an assistive person to titrate the vasoactive infusion.",
-        "rationale": "An assistive person does not titrate vasoactive drugs."
+        "text": "A client on a low-dose vasoactive infusion that has not been changed today, with the charge nurse available by phone.",
+        "rationale": "A vasoactive infusion is a high-alert drug this float nurse has not been trained to manage. A quiet rate and a phone do not replace that training. Phone backup is for a familiar stable assignment."
       },
       {
         "id": "d",
-        "text": "Send the float nurse home without telling the charge nurse.",
-        "rationale": "The nurse states the limit. The clients still need coverage."
+        "text": "The next intensive-care admission, with the charge nurse assisting for the first 15 minutes.",
+        "rationale": "A new intensive-care admission is not learned in 15 minutes. Help from the charge nurse is appropriate for a stable client whose care already matches the nurse's training."
       }
     ],
     "correct": "a"
@@ -244,22 +244,22 @@
       "safety-report"
     ],
     "stem": "The nurse finds two look-alike drug bins stored side by side in the medication room. No client has received the wrong drug. What should the nurse do?",
-    "rationale": "A storage hazard is reported through the facility safety process even though no dose was given. A group chat and a note that only says a report was filed are not the report.",
+    "rationale": "Look-alike drug bins stored side by side are a storage hazard even though no client has received the wrong drug. The nurse separates the bins if unit policy allows it and reports the hazard through the facility safety process. Leaving the bins because nobody has been hurt yet waits for harm. Posting a photo of the bins in a unit group chat is not the safety process and spreads drug information. Writing only that a report was filed in one client's clinical note, with no facts, puts a storage hazard in the wrong record and omits the facts. A client's note is for that client's care. The safety process is where the hazard is reported. Takeaway: Report a look-alike storage hazard through the facility safety process even when no dose has been given.",
     "options": [
       {
         "id": "a",
         "text": "Separate the bins if unit policy allows it, and report the storage hazard through the facility safety process.",
-        "rationale": "The hazard is reduced and reported so the system can be fixed."
+        "rationale": "Separating the look-alike bins if policy allows it, and reporting the storage hazard through the facility safety process, reduces the hazard and lets the system be fixed. A group chat is not that process."
       },
       {
         "id": "b",
         "text": "Leave the bins, because nobody has been hurt yet.",
-        "rationale": "Waiting for harm misses the point of reporting a hazard."
+        "rationale": "Leaving the bins because nobody has been hurt yet waits for harm and misses the point of reporting a hazard. The report is made even though no wrong dose was given."
       },
       {
         "id": "c",
         "text": "Post a photo of the bins in a unit group chat.",
-        "rationale": "A group chat is not the safety process and spreads drug information."
+        "rationale": "A photo of the bins in a unit group chat is not the facility safety process and spreads drug information. The report goes through the process the facility uses for hazards."
       },
       {
         "id": "d",
@@ -280,7 +280,7 @@
       "documentation"
     ],
     "stem": "The nurse is reviewing a note written after a client was found on the bathroom floor. Select the parts that should be rewritten.",
-    "rationale": "The note needs the facts of the fall and the assessment. Naming a report in place of those facts, and blaming a coworker, are the parts to rewrite.",
+    "rationale": "A note after a fall should keep the time, the place, the assessment, and the vital signs, and it should keep the client's words and the notice to the provider. The sentence that an incident report was filed so no other details are needed replaces the clinical facts with the name of a report, and the report is not cited as the chart. Those facts stay in the note. The sentence that the assistive person was careless and caused this blames a coworker. Blame does not belong in the clinical note. The note records what was seen and done. Naming a report in place of the facts, and blaming a coworker, are the parts to rewrite. Takeaway: A fall note records what was found, what the client said, and who was notified, and it does not blame a coworker or replace the facts with the name of a report.",
     "correct": [
       "blame",
       "report"
@@ -290,13 +290,13 @@
         "id": "facts",
         "text": "Found on the bathroom floor at 0210. Alert, no injuries seen, vital signs unchanged from the prior set. ",
         "selectable": true,
-        "rationale": "Time, place, assessment, and vital signs belong in the note."
+        "rationale": "The time, the bathroom floor, the assessment, and vital signs unchanged from the prior set belong in the note. Those facts are not replaced by the name of an incident report."
       },
       {
         "id": "words",
         "text": "The client said, 'I was trying to reach the bathroom.' The provider was notified. ",
         "selectable": true,
-        "rationale": "The client's words and the provider notice are appropriate facts."
+        "rationale": "The client's words about trying to reach the bathroom, and the notice to the provider, are appropriate facts. Blame of a coworker is not a fact to keep."
       },
       {
         "id": "report",
@@ -323,7 +323,7 @@
       "decision-maker"
     ],
     "stem": "The nurse is caring for a capacitated client who says a named friend, not the adult child, should receive information. The client can decide today. The adult child demands today's test results. What should the nurse do?",
-    "rationale": "The capacitated client's current instructions are followed. The child does not receive results the client has closed off, and the nurse does not wait until the client is sedated to disclose them.",
+    "rationale": "A capacitated client who can decide today, and who named a friend rather than the adult child to receive information, is followed. The child does not receive today's test results. Giving the child a general update without numbers because the child is next of kin still shares information the client closed off. A general update can be shared with the friend the client named. Asking the friend to guess the results and then confirming the guess discloses the result. Sharing the results with the child if the named friend cannot be reached today transfers permission the client did not give. The nurse tells the client and follows the instructions the client gave while able to decide. Takeaway: Follow the capacitated client's current instructions about who may hear information, and do not give the excluded child a partial update, a confirmed guess, or a backup disclosure.",
     "options": [
       {
         "id": "a",
@@ -332,18 +332,18 @@
       },
       {
         "id": "b",
-        "text": "Give the results to the child, because children outrank friends.",
-        "rationale": "A family relationship does not override the client's instructions."
+        "text": "Give the child a general update without numbers, because the child is the next of kin.",
+        "rationale": "Next of kin does not override a capacitated client who named someone else. A general update is still information. It can be shared with the friend the client named."
       },
       {
         "id": "c",
         "text": "Ask the friend to guess the results and then confirm the guess.",
-        "rationale": "Confirming a guess discloses the result."
+        "rationale": "Asking the friend to guess the results and then confirming the guess discloses the result. The friend the client named may receive the information directly, not through a confirmed guess."
       },
       {
         "id": "d",
-        "text": "Wait until the client is sedated, then tell the child.",
-        "rationale": "Sedation is not a reason to ignore the instructions the client gave while awake."
+        "text": "Share the results with the child if the named friend cannot be reached today.",
+        "rationale": "A delay in reaching the friend does not transfer permission to the child. The nurse tells the client and follows the instructions the client gave while able to decide."
       }
     ],
     "correct": "a"
@@ -359,12 +359,12 @@
       "consent"
     ],
     "stem": "The nurse is asked to witness a client's signature on a consent form. Which actions are part of that role? Select all that apply.",
-    "rationale": "The nurse checks that the form is complete, that the client is signing voluntarily, and that the client says the surgeon explained the procedure. New questions about risk go back to the surgeon. The nurse does not supply the risk explanation or tell the client which choice to make.",
+    "rationale": "Witnessing a consent signature includes confirming that the client is signing voluntarily and the form is complete, checking that the client says the surgeon explained the procedure, and calling the surgeon back if the client has new questions about the risks. Explaining the surgical risks so the surgeon can stay in another room moves the risk explanation onto the witnessing nurse. The explanation of risks belongs to the surgeon. Telling the client which choice is the better one chooses the procedure for the client. The nurse confirms that the explanation happened and stops the signature for unanswered risk questions. The nurse does not supply the risks or pick the choice. Takeaway: The witnessing nurse confirms a voluntary, informed signature and sends new risk questions back to the surgeon.",
     "options": [
       {
         "id": "a",
         "text": "Confirm the client is signing voluntarily and the form is complete.",
-        "rationale": "Witnessing includes a voluntary signature and a complete form."
+        "rationale": "Witnessing includes confirming that the client is signing voluntarily and that the form is complete. It does not include explaining the surgical risks or choosing the procedure."
       },
       {
         "id": "b",
@@ -374,7 +374,7 @@
       {
         "id": "c",
         "text": "Explain the surgical risks yourself so the surgeon can stay in another room.",
-        "rationale": "The explanation of risks belongs to the surgeon, not the witnessing nurse."
+        "rationale": "The explanation of surgical risks belongs to the surgeon, not the witnessing nurse. The nurse confirms that the explanation happened and sends new questions back."
       },
       {
         "id": "d",
@@ -384,7 +384,7 @@
       {
         "id": "e",
         "text": "Tell the client which choice is the better one.",
-        "rationale": "The nurse does not choose the procedure for the client."
+        "rationale": "Telling the client which choice is the better one chooses the procedure for the client. The witnessing nurse confirms the signature and sends new risk questions back to the surgeon."
       }
     ],
     "correct": [
@@ -404,27 +404,27 @@
       "consent"
     ],
     "stem": "The nurse is caring for a client who is about to sign for surgery and says, 'Nobody told me what could go wrong.' What should the nurse do first?",
-    "rationale": "Unanswered questions about risk mean the explanation is not finished. The nurse holds the signature and asks the surgeon to return. The nurse does not supply the risk talk or have an assistive person do it.",
+    "rationale": "A client about to sign for surgery who says nobody explained what could go wrong does not have a finished explanation. The nurse holds the signature and asks the surgeon to return. Explaining the risks so the operating schedule stays on time moves the explanation onto the nurse. Having the client sign now and ask questions after surgery answers risk questions too late. Asking an assistive person to review the complications assigns surgical risk to a role that does not explain it. The surgeon completes the explanation before the client signs. Takeaway: Unanswered questions about surgical risk stop the signature until the surgeon returns, and the nurse does not supply that explanation.",
     "options": [
       {
         "id": "a",
         "text": "Hold the signature and ask the surgeon to return and finish the explanation.",
-        "rationale": "The surgeon completes the explanation before the client signs."
+        "rationale": "The signature is held until the surgeon returns and finishes the explanation of what could go wrong. The nurse does not supply that risk talk to keep the schedule."
       },
       {
         "id": "b",
         "text": "Explain the risks so the operating schedule stays on time.",
-        "rationale": "The schedule does not move the explanation onto the nurse."
+        "rationale": "Explaining the risks so the operating schedule stays on time moves the explanation onto the nurse. The schedule waits while the surgeon completes it."
       },
       {
         "id": "c",
         "text": "Have the client sign now and ask questions after surgery.",
-        "rationale": "Questions about risk are answered before the signature."
+        "rationale": "Questions about what could go wrong are answered before the signature. Signing now and asking after surgery is not informed consent."
       },
       {
         "id": "d",
         "text": "Ask an assistive person to review the complications.",
-        "rationale": "An assistive person does not explain surgical risk."
+        "rationale": "An assistive person does not review surgical complications. That explanation belongs to the surgeon, and the nurse holds the signature until the surgeon returns."
       }
     ],
     "correct": "a"
@@ -440,27 +440,27 @@
       "priority"
     ],
     "stem": "The nurse has four clients to see. Who should the nurse see first?",
-    "rationale": "A client with oxygen saturation 86 percent who is newly confused is seen before a finished discharge, a request for water, or a routine dressing on a dry wound.",
+    "rationale": "A client with an oxygen saturation of 86 percent who is newly confused is seen before the others. A stable client whose discharge papers are already printed can wait. A comfortable client who wants a fresh water pitcher is a comfort request, not the first visit. A routine dressing change on a dry, intact wound can wait. The discharge, the water, and the stable dressing are reasonable once the client with low saturation and new confusion has been seen. Takeaway: Low oxygen saturation with new confusion is seen before a finished discharge, a water request, or a routine dressing.",
     "options": [
       {
         "id": "a",
         "text": "A client with oxygen saturation 86 percent who is newly confused.",
-        "rationale": "Low saturation with a new change in thinking is seen first."
+        "rationale": "An oxygen saturation of 86 percent with new confusion is seen first. A finished discharge, a water pitcher, and a routine dressing wait behind that client."
       },
       {
         "id": "b",
         "text": "A stable client whose discharge papers are already printed.",
-        "rationale": "A finished discharge waits."
+        "rationale": "A stable client whose discharge papers are already printed can wait. That visit is reasonable after the client with a saturation of 86 percent and new confusion has been seen."
       },
       {
         "id": "c",
         "text": "A comfortable client who wants a fresh water pitcher.",
-        "rationale": "Water for a comfortable client is not the first visit."
+        "rationale": "A fresh water pitcher for a comfortable client is not the first visit. Comfort requests are met after the client with low saturation and new confusion is seen."
       },
       {
         "id": "d",
         "text": "A client due for a routine dressing change on a dry, intact wound.",
-        "rationale": "A stable dressing waits."
+        "rationale": "A routine dressing change on a dry, intact wound can wait. That dressing is the right visit when no client has a new breathing or thinking change."
       }
     ],
     "correct": "a"
@@ -476,32 +476,32 @@
       "handoff"
     ],
     "stem": "The nurse is preparing a change-of-shift report. Which statements belong in the report? Select all that apply.",
-    "rationale": "The report carries the fall, the potassium and its order, and the dressing change. Opinions about a family member and a claim that the client is faking do not belong.",
+    "rationale": "Change-of-shift report includes the fall at 0210, the assessment, and the call to the provider, the potassium of 3.2 mEq/L with the adult reference and the ordered replacement, and the incision dressing reinforced at 0500 for new drainage. Directions to give the sister short answers and limit updates are not a clinical fact. The report can say who the client wants called and what that person already knows. Spacing pain doses because the pain does not seem severe changes the schedule from a belief. The pain rating, the doses given, and the response are the facts to pass on. Takeaway: Report the fall, the potassium and its order, and the dressing change, and do not pass on a limit for the family or a plan to withhold pain medicine because the pain seems overstated.",
     "options": [
       {
         "id": "a",
         "text": "The client was found on the floor at 0210, was assessed, and the provider was called.",
-        "rationale": "The fall, the assessment, and the call are clinical facts."
+        "rationale": "The fall at 0210, the assessment, and the call to the provider are clinical facts for the report. Directions to limit the sister are not."
       },
       {
         "id": "b",
-        "text": "The client's sister is difficult, so the next nurse should ignore her.",
-        "rationale": "A judgment about a family member is not a clinical report."
+        "text": "The sister asks frequent questions, so give short answers and limit updates.",
+        "rationale": "Limiting a family member is not a clinical fact. The report can say who the client wants called and what that person already knows."
       },
       {
         "id": "c",
         "text": "The potassium is 3.2 mEq/L (adult reference 3.5 to 5.0 mEq/L), and a replacement is ordered.",
-        "rationale": "The result, the range, and the order belong in the report."
+        "rationale": "The potassium of 3.2 mEq/L, the adult reference of 3.5 to 5.0 mEq/L, and the ordered replacement belong in the report. A belief that pain is overstated does not."
       },
       {
         "id": "d",
-        "text": "The night nurse thinks the client is faking the pain.",
-        "rationale": "A suspicion of faking is not a handoff fact."
+        "text": "The client asks for pain medicine often. Space the doses because the pain does not seem severe.",
+        "rationale": "A belief that the pain is overstated is not a reason to change the schedule in report. The pain rating, the doses given, and the response are the facts to pass on."
       },
       {
         "id": "e",
         "text": "The incision dressing was reinforced at 0500 for new drainage.",
-        "rationale": "A change in the dressing is reported."
+        "rationale": "An incision dressing reinforced at 0500 for new drainage is a change and is reported. A plan to space pain medicine because the pain does not seem severe is not a clinical fact."
       }
     ],
     "correct": [
@@ -521,7 +521,7 @@
       "assignment"
     ],
     "stem": "The nurse is reviewing the client record. For each task, choose the person who should perform it.",
-    "rationale": "New teaching and an intravenous push antiarrhythmic stay with the registered nurse. Reinforcing teaching already done can fit a licensed practical nurse for a stable client. Recording intake for a stable client can be done by an assistive person.",
+    "rationale": "First teaching about a new insulin plan stays with the registered nurse. A licensed practical nurse or an assistive person does not do that first teaching. Reinforcing that same teaching the next day for a stable client can fit a licensed practical nurse. It is not a new teaching task for the registered nurse alone, and it is not assistive work. Recording the oral fluid intake of a stable client is assistive work. It does not require the registered nurse or the licensed practical nurse. A newly ordered intravenous antiarrhythmic stays with the registered nurse. It is not given by the licensed practical nurse or an assistive person. Takeaway: The registered nurse keeps new teaching and a new intravenous antiarrhythmic, a licensed practical nurse may reinforce teaching already done for a stable client, and an assistive person may record stable intake.",
     "columns": [
       {
         "id": "rn",
@@ -540,7 +540,7 @@
       {
         "id": "teach",
         "text": "First teaching about a new insulin plan",
-        "rationale": "The first teaching of a new plan is registered-nurse work."
+        "rationale": "The first teaching about a new insulin plan is registered-nurse work. A licensed practical nurse may reinforce that teaching the next day for a stable client, which is a different task."
       },
       {
         "id": "reinforce",
@@ -550,12 +550,12 @@
       {
         "id": "intake",
         "text": "Record the oral fluid intake of a stable client",
-        "rationale": "Recording intake for a stable client is assistive work."
+        "rationale": "Recording the oral fluid intake of a stable client is assistive work. It does not require the registered nurse or the licensed practical nurse."
       },
       {
         "id": "push",
         "text": "Give a newly ordered intravenous antiarrhythmic",
-        "rationale": "A new intravenous antiarrhythmic stays with the registered nurse."
+        "rationale": "A newly ordered intravenous antiarrhythmic stays with the registered nurse. It is not given by a licensed practical nurse or an assistive person."
       }
     ],
     "correct": {
@@ -576,81 +576,81 @@
       "discharge"
     ],
     "stem": "The nurse is caring for a client who cannot move from the bed to a chair without help. The client lives alone, and the family says nobody can help at home. Discharge is planned for this afternoon. Which actions, condition, and parameters should the nurse choose?",
-    "rationale": "A client who cannot transfer and has no help at home does not leave on the planned ride. The nurse tells the provider and involves case management. The parameters are the transfer and the help at home, not a later clinic date or a drink preference.",
+    "rationale": "A client who cannot move from bed to chair without help, lives alone, and has no one to help at home does not leave on this afternoon's ride. The nurse tells the provider that the client cannot transfer safely and has no help at home, and asks case management to arrange support before discharge. Arranging a same-day ride and asking the client to transfer with the driver's help treats a driver as a transfer plan. A ride is reasonable after help at home is actually arranged. Telling the family the client should manage transfers with furniture by tonight promises a skill the client does not have. Practice with therapy is reasonable when discharge is not happening today. Finishing the medication teaching and telling the provider about the transfer problem at the end of the shift delays an unsafe discharge. Teaching can continue. An end-of-shift update is for problems that are already stable. Pain that is controlled on the current oral plan is not the barrier. Long-standing arthritis with no new limits on moving is not this picture. A wish to leave today because a helper will arrive this evening can change the plan, and this family says nobody can help. Whether the client can name each medicine is part of discharge readiness and does not show a safe transfer or a helper. A pain score when the client tries to move is assessed and does not show that a helper is in place. A ride that is already scheduled is useful after the transfer and the helper are safe. The parameters are whether the client can move from bed to chair safely and whether a person at home can help. Takeaway: Do not discharge a client who cannot transfer and has no help at home, and tell the provider and case management before the ride.",
     "actions": [
       {
         "id": "a1",
         "text": "Tell the provider the client cannot transfer safely and has no help at home.",
-        "rationale": "The provider needs the safety facts before the client leaves."
+        "rationale": "The provider is told that the client cannot transfer safely and has no help at home before the client leaves. An end-of-shift update is too late for an unsafe discharge planned this afternoon."
       },
       {
         "id": "a2",
         "text": "Ask case management to arrange support before discharge.",
-        "rationale": "Support at home is arranged before an unsafe discharge."
+        "rationale": "Case management is asked to arrange support before discharge because the client cannot transfer and lives alone. A same-day ride with the driver's help is not that support."
       },
       {
         "id": "a3",
-        "text": "Send the client home in a cab now so the bed can be used.",
-        "rationale": "A cab does not supply the help the client lacks."
+        "text": "Arrange a same-day ride and ask the client to transfer with the driver's help.",
+        "rationale": "A driver is not a safe transfer plan for a client who cannot move from bed to chair. A ride is reasonable after help at home is actually arranged."
       },
       {
         "id": "a4",
-        "text": "Promise the family the client will transfer alone by tonight.",
-        "rationale": "The nurse does not promise a skill the client does not have."
+        "text": "Tell the family the client should manage transfers with furniture for support by tonight.",
+        "rationale": "The nurse does not promise a skill the client does not have. Practice with therapy is reasonable when discharge is not happening today."
       },
       {
         "id": "a5",
-        "text": "Finish the medication round before telling anyone about the plan.",
-        "rationale": "An unsafe discharge plan is not saved for the end of the round."
+        "text": "Finish the medication teaching, then tell the provider about the transfer problem at the end of the shift.",
+        "rationale": "Teaching can continue, but an unsafe discharge is reported before the client leaves. An end-of-shift update is for problems that are already stable."
       }
     ],
     "conditions": [
       {
         "id": "c1",
         "text": "An unsafe plan for going home",
-        "rationale": "No safe transfer and no helper means the discharge plan is not safe."
+        "rationale": "No safe transfer and no helper at home means the discharge plan is not safe. Controlled pain and long-standing arthritis are not this barrier."
       },
       {
         "id": "c2",
-        "text": "A request for a later breakfast",
-        "rationale": "Breakfast timing is not the discharge problem."
+        "text": "Pain that is controlled on the current oral plan",
+        "rationale": "Controlled pain is not the discharge barrier. The barrier is the unsafe transfer and the lack of help at home."
       },
       {
         "id": "c3",
         "text": "Long-standing arthritis with no new limits on moving",
-        "rationale": "A chronic finding without a new limit is not this picture."
+        "rationale": "Long-standing arthritis with no new limits on moving is not this picture. This client cannot move from the bed to a chair without help, which is a new functional limit for going home."
       },
       {
         "id": "c4",
-        "text": "A wish to choose a television program",
-        "rationale": "A program choice is not a discharge barrier."
+        "text": "A wish to leave today because a helper will arrive this evening",
+        "rationale": "A helper who will be there before discharge can change the plan. This family says nobody can help, and the client cannot transfer."
       }
     ],
     "parameters": [
       {
         "id": "p1",
         "text": "Whether the client can move from bed to chair safely",
-        "rationale": "The transfer is the skill that is missing."
+        "rationale": "Whether the client can move from bed to chair safely is the skill that is missing. Naming each medicine does not show that the transfer is safe."
       },
       {
         "id": "p2",
         "text": "Whether a person at home can help with transfers",
-        "rationale": "Help at home is the other missing piece."
+        "rationale": "Whether a person at home can help with transfers is the other missing piece. A scheduled ride does not put a helper in the home."
       },
       {
         "id": "p3",
-        "text": "The date of a routine clinic visit next month",
-        "rationale": "A later visit does not make today's discharge safe."
+        "text": "Whether the client can name each medicine and its purpose",
+        "rationale": "Medicine teaching is part of discharge readiness. It does not show that the client can transfer or that a helper is available."
       },
       {
         "id": "p4",
-        "text": "Whether the water pitcher was refilled",
-        "rationale": "A pitcher does not show that the client can transfer."
+        "text": "The pain score when the client tries to move",
+        "rationale": "Pain with movement is assessed. It does not show that a safe transfer and a helper are in place."
       },
       {
         "id": "p5",
-        "text": "Which drink the client prefers with meals",
-        "rationale": "A drink preference is not a discharge parameter."
+        "text": "Whether a ride home has already been scheduled",
+        "rationale": "A ride is useful after the transfer and the helper are safe. Scheduling transportation does not close either gap."
       }
     ],
     "correct": {
@@ -676,32 +676,32 @@
       "advocacy"
     ],
     "stem": "The nurse is caring for a client who uses a wheelchair and says the call light has been left out of reach all morning. Which actions should the nurse take? Select all that apply.",
-    "rationale": "The call light is placed in reach now, the pattern is reported through the unit's safety process, and the client's own words are documented. The nurse does not tell the client to stop asking or wait until the next shift.",
+    "rationale": "A client who uses a wheelchair and says the call light has been left out of reach all morning needs the light placed within reach now, a report of the repeated problem through the unit safety process, and a note of the client's words and what was done. Showing the client how to call out toward the hallway and checking the room every hour substitutes shouting for a call light. Hourly checks are an addition after the light is placed where the client can use it. Asking the assistive person to leave the light where it is and to check the client every two hours continues the problem. Timed checks do not replace a light the client can activate. Checks are useful in addition to a working light. Takeaway: Put the call light within reach now, report a repeated barrier to calling for help, and do not replace the light with shouting or timed checks.",
     "options": [
       {
         "id": "a",
         "text": "Put the call light within reach now.",
-        "rationale": "Access to the call light is restored immediately."
+        "rationale": "The call light is placed within reach now so the client can call for help. Shouting toward the hallway is not a substitute."
       },
       {
         "id": "b",
         "text": "Report the repeated problem through the unit safety process.",
-        "rationale": "A repeated barrier to calling for help is a safety report."
+        "rationale": "A call light left out of reach all morning is a repeated barrier to calling for help and is reported through the unit safety process. Hourly checks do not replace that report or the light."
       },
       {
         "id": "c",
-        "text": "Tell the client to call out instead and stop using the light.",
-        "rationale": "Shouting is not a replacement for a call light in reach."
+        "text": "Show the client how to call out toward the hallway and check the room every hour.",
+        "rationale": "Shouting is not a substitute for a call light in reach. Hourly checks are an addition after the light is placed where the client can use it."
       },
       {
         "id": "d",
         "text": "Document the client's words and what was done.",
-        "rationale": "The note records the problem and the correction."
+        "rationale": "The note records the client's words and what was done, including that the light was placed within reach. The note does not replace the safety report."
       },
       {
         "id": "e",
-        "text": "Leave the light where it is until the next shift's nurse arrives.",
-        "rationale": "Waiting a shift leaves the client unable to call."
+        "text": "Ask the assistive person to leave the light where it is and to check the client every two hours.",
+        "rationale": "Leaving the light out of reach continues the problem. Timed checks do not replace a light the client can activate. Checks are useful in addition to a working light."
       }
     ],
     "correct": [
@@ -721,27 +721,27 @@
       "referral"
     ],
     "stem": "The nurse is caring for a client who is ready for discharge and cannot afford the prescribed antibiotic. The client says, 'I will not fill it.' What should the nurse do?",
-    "rationale": "The nurse tells the provider and involves the person who helps with medication access. The nurse does not tell the client to skip doses or to share someone else's bottle.",
+    "rationale": "A client who is ready for discharge and cannot afford the prescribed antibiotic needs the provider told and the person who helps clients obtain medicines involved. Telling the client to fill the prescription later in the week if money is available then leaves the infection untreated. A short delay is reasonable only after a safe plan is already in place. Suggesting that the antibiotic be stopped when symptoms improve so the remaining tablets can be saved can leave the infection undertreated. The full course is a provider decision, and that same call can address the cost. Documenting that the client refused and ending the conversation records the refusal without a plan. A refusal related to cost still gets a plan, not only a note. Takeaway: A cost barrier to an antibiotic is taken to the prescriber and the access team today, not deferred, shortened, or closed with a note.",
     "options": [
       {
         "id": "a",
         "text": "Tell the provider and involve the person who helps clients obtain medicines.",
-        "rationale": "Cost is a barrier the prescriber and the access team can address."
+        "rationale": "The client will not fill the antibiotic because of cost, so the provider is told and the person who helps clients obtain medicines is involved. A later fill, a shortened course, or a note alone does not get the client a drug they can take."
       },
       {
         "id": "b",
-        "text": "Tell the client to take half a dose so the bottle lasts longer.",
-        "rationale": "Halving a dose on the client's own is not the plan."
+        "text": "Tell the client to fill the prescription later in the week if money is available then.",
+        "rationale": "A delay leaves the infection untreated. The provider and the access team can look for help today. A short delay is reasonable only after a safe plan is already in place."
       },
       {
         "id": "c",
-        "text": "Suggest using a neighbor's leftover antibiotic.",
-        "rationale": "Another person's medicine is not a safe substitute."
+        "text": "Suggest stopping the antibiotic when symptoms improve so the remaining tablets can be saved.",
+        "rationale": "Stopping early can leave the infection undertreated. The full course is a provider decision, and that same call can address the cost."
       },
       {
         "id": "d",
         "text": "Document that the client refused and end the conversation.",
-        "rationale": "A refusal related to cost still gets a plan, not only a note."
+        "rationale": "Documenting the refusal and ending the conversation records the problem without a plan. A cost barrier still goes to the prescriber and the access team."
       }
     ],
     "correct": "a"
@@ -758,7 +758,7 @@
       "transport"
     ],
     "stem": "The nurse is caring for a client on droplet precautions who is leaving the room for a radiograph. What should the nurse do?",
-    "rationale": "The client wears a surgical mask outside a droplet room. The room does not need negative pressure, and the door may stay open. A respirator is not required for the client.",
+    "rationale": "A client on droplet precautions wears a surgical mask for a trip to radiology. Staff use a surgical mask for close contact. Canceling the trip unless the room can be made negative pressure first applies an airborne requirement to droplet precautions. Droplet precautions do not require negative pressure. Propping the door as the safety step and sending the client with no mask allows an open door, which droplet precautions permit, and omits the mask, which is the missing step. Having the client wear a respirator and telling transport that no one else needs a mask puts the wrong mask on the client and drops the surgical mask for close contact. The client uses a surgical mask. Close contact still needs a surgical mask. Takeaway: For a droplet-precaution trip, the client wears a surgical mask, and negative pressure is not required.",
     "options": [
       {
         "id": "a",
@@ -768,17 +768,17 @@
       {
         "id": "b",
         "text": "Cancel the trip unless the room can be made negative pressure first.",
-        "rationale": "Droplet precautions do not require negative pressure."
+        "rationale": "Canceling the trip until the room is negative pressure applies an airborne requirement. Droplet precautions do not require negative pressure. The client wears a surgical mask for the trip."
       },
       {
         "id": "c",
         "text": "Prop the client's door as the safety step and send the client with no mask.",
-        "rationale": "An open door is allowed. The missing mask is the problem."
+        "rationale": "An open door is allowed for droplet precautions. Sending the client with no mask omits the surgical mask, which is the missing step for the trip."
       },
       {
         "id": "d",
         "text": "Have the client wear a respirator and tell transport that no one else needs a mask.",
-        "rationale": "The client uses a surgical mask. Close contact still needs a surgical mask."
+        "rationale": "The client uses a surgical mask for a droplet trip, and close contact still needs a surgical mask. A respirator is the staff mask for airborne precautions, not for this client."
       }
     ],
     "correct": "a"
@@ -794,32 +794,32 @@
       "falls"
     ],
     "stem": "The nurse is planning care for an older client who has fallen once and takes a night sedative. Which steps should the nurse include? Select all that apply.",
-    "rationale": "A low bed, a call light in reach, nonslip footwear, a toileting schedule, and glasses on reduce falls. Four side rails used to trap the client are not the plan, and a sedative is not increased to prevent falls.",
+    "rationale": "An older client who has fallen once and takes a night sedative needs a low bed with the call light within reach, scheduled toileting with nonslip footwear and glasses, and a provider review of the night sedative. Raising all four side rails so the client cannot leave the bed is a restraint. A rail used as a turning aid, with the call light in reach, is a different setup. Giving the night sedative at bedtime and skipping toileting so the client is not awakened increases falls. If the provider still wants the sedative, it is given with a toileting plan. The medicine itself should be reviewed. Takeaway: Reduce falls with a low bed, a reachable call light, toileting, footwear, glasses, and a review of the night sedative, and do not use four side rails as a restraint.",
     "options": [
       {
         "id": "a",
         "text": "Use a low bed and keep the call light within reach.",
-        "rationale": "The client can call, and a low bed shortens a fall."
+        "rationale": "A low bed and a call light within reach let the client call and shorten a fall. Four side rails raised to keep the client in bed are a restraint, not this step."
       },
       {
         "id": "b",
         "text": "Schedule toileting and keep nonslip footwear and glasses on.",
-        "rationale": "A full bladder and poor vision are common reasons for a fall."
+        "rationale": "Scheduled toileting, nonslip footwear, and glasses address a full bladder and poor vision, which are common reasons for a fall. Skipping toileting so a sedative can work increases that risk."
       },
       {
         "id": "c",
         "text": "Raise all four side rails so the client cannot leave the bed.",
-        "rationale": "Four rails used to prevent getting up are a restraint."
+        "rationale": "Four side rails raised to keep a client from getting up are a restraint. A rail used as a turning aid, with the call light in reach, is a different setup."
       },
       {
         "id": "d",
-        "text": "Double the night sedative so the client sleeps through the need to get up.",
-        "rationale": "More sedation increases falls."
+        "text": "Give the night sedative at bedtime and skip toileting so the client is not awakened.",
+        "rationale": "Skipping toileting so a sedative can work increases falls. If the provider still wants the sedative, it is given with a toileting plan. The medicine itself should be reviewed."
       },
       {
         "id": "e",
         "text": "Ask the provider to review the night sedative.",
-        "rationale": "A night sedative plus a prior fall needs a medication review."
+        "rationale": "A night sedative plus a prior fall needs a provider review of that medicine. Giving the sedative and skipping toileting is not the review."
       }
     ],
     "correct": [
@@ -840,7 +840,7 @@
       "equipment"
     ],
     "stem": "The nurse sees a colleague carry a blood-pressure cuff from a contact-precaution room toward the next client's room. What should the nurse do?",
-    "rationale": "Equipment used in a contact-precaution room stays in that room or is cleaned by the facility method before it is used for someone else. The cuff is not shared on the way to the next room.",
+    "rationale": "A blood-pressure cuff from a contact-precaution room stays in that room or is cleaned by the facility method before another client uses it. The nurse stops the transfer. Wiping the cuff with a disinfectant cloth and using it on the next client right away skips the facility's full method. Reuse is reasonable only after that method is completed. Until then the cuff stays in the contact room. Taking the next client's vital signs with this cuff and then sending it for cleaning uses the cuff before it is clean. Cleaning comes before that use. The vital signs can be taken with equipment that is already clean. Placing the cuff in a labeled bag on the nurses' station counter until housekeeping arrives stores it on a shared counter. Bagging can be a step on the way to the designated cleaning area, not storage at the station. Takeaway: Equipment from a contact-precaution room stays in the room or is cleaned by the facility method before the next client.",
     "options": [
       {
         "id": "a",
@@ -849,18 +849,18 @@
       },
       {
         "id": "b",
-        "text": "Wipe the cuff with a dry paper towel and use it on the next client.",
-        "rationale": "A dry towel does not disinfect the cuff."
+        "text": "Wipe the cuff with a disinfectant cloth and use it on the next client right away.",
+        "rationale": "A quick wipe that skips the facility's full method does not make the cuff safe for the next client. Reuse is reasonable only after that method is completed. Until then the cuff stays in the contact room."
       },
       {
         "id": "c",
-        "text": "Let the colleague finish, because vital signs matter more than the room sign.",
-        "rationale": "The next client's vital signs can be taken with clean equipment."
+        "text": "Take the next client's vital signs with this cuff, then send it for cleaning.",
+        "rationale": "Using the cuff first can carry the organism to the next client. Cleaning comes before that use. The vital signs can be taken with equipment that is already clean."
       },
       {
         "id": "d",
-        "text": "Take the cuff to the nurses' station and leave it on the counter.",
-        "rationale": "A contaminated cuff does not sit on a shared counter."
+        "text": "Place the cuff in a labeled bag on the nurses' station counter until housekeeping arrives.",
+        "rationale": "A shared counter is not the cleaning process, even if the cuff is bagged. Bagging can be a step on the way to the designated cleaning area, not storage at the station."
       }
     ],
     "correct": "a"
@@ -876,27 +876,27 @@
       "ppe"
     ],
     "stem": "The nurse is about to enter a room that requires a gown, a mask, eye protection, and gloves. Place the steps for putting the equipment on in order.",
-    "rationale": "The usual sequence is gown, then mask, then eye protection, then gloves over the gown cuffs. Gloves do not go on first.",
+    "rationale": "The equipment goes on in this order: gown, then mask, then eye protection, then gloves so they cover the gown cuffs. Putting the mask on before the gown, or the eye protection before the mask, leaves a later piece harder to place without contaminating the earlier ones. Gloves before the gown, or gloves that do not cover the cuffs, leave the wrists exposed when the gown is adjusted. Gloves are last so the cuffs are covered. Takeaway: Don a gown, then a mask, then eye protection, then gloves over the gown cuffs.",
     "options": [
       {
         "id": "a",
         "text": "Put on the gown.",
-        "rationale": "The gown is the first piece in this sequence."
+        "rationale": "The gown is the first piece so the mask, eye protection, and gloves can be placed without uncovering the wrists. Gloves go on last and cover the gown cuffs."
       },
       {
         "id": "b",
         "text": "Put on the mask.",
-        "rationale": "The mask follows the gown."
+        "rationale": "The mask follows the gown so it can be placed after the gown is on. Eye protection comes next, and gloves are last."
       },
       {
         "id": "c",
         "text": "Put on the eye protection.",
-        "rationale": "Eye protection follows the mask."
+        "rationale": "Eye protection follows the mask and comes before the gloves. Putting gloves on before the eye protection makes the later pieces harder to place."
       },
       {
         "id": "d",
         "text": "Put on gloves so they cover the gown cuffs.",
-        "rationale": "Gloves go on last and cover the cuffs."
+        "rationale": "Gloves go on last so they cover the gown cuffs. Gloves first leave the wrists exposed when the gown is adjusted."
       }
     ],
     "correct": [
@@ -917,7 +917,7 @@
       "airborne"
     ],
     "stem": "The nurse is checking the setup for a client on airborne precautions. Select the parts that are unsafe.",
-    "rationale": "Airborne precautions use a respirator and a closed door. A surgical mask alone, a respirator under the chin, and a propped door are unsafe. A seal check before entry is appropriate.",
+    "rationale": "A door propped open with a linen cart defeats airborne airflow, so that part is unsafe. Entering in only a surgical mask is unsafe because airborne precautions use a respirator. A staff member talking in the room with the respirator pulled under the chin is not filtering the air being breathed, so that part is unsafe. Another nurse performing a user seal check on a respirator before going in is the correct check and is not an error to select. The unsafe parts are the open door, the surgical mask alone, and the respirator under the chin. Takeaway: Airborne precautions need a closed door and a respirator that seals, and a surgical mask or a respirator under the chin does not meet that standard.",
     "correct": [
       "door",
       "mask",
@@ -928,25 +928,25 @@
         "id": "door",
         "text": "The door is propped open with a linen cart. ",
         "selectable": true,
-        "rationale": "An airborne room door stays closed. Propping it open defeats the airflow."
+        "rationale": "An airborne room door stays closed. Propping it open with a linen cart defeats the airflow. A door may stay open for droplet precautions, which is a different room."
       },
       {
         "id": "mask",
         "text": "The nurse enters wearing only a surgical mask. ",
         "selectable": true,
-        "rationale": "Airborne precautions use a respirator, not a surgical mask alone."
+        "rationale": "Entering in only a surgical mask is unsafe because airborne precautions use a respirator. A surgical mask is the close-contact mask for droplet precautions."
       },
       {
         "id": "seal",
         "text": "Another nurse performs a user seal check on a respirator before going in. ",
         "selectable": true,
-        "rationale": "A seal check before entry is correct. It is not an error."
+        "rationale": "A user seal check on a respirator before entry is the correct step and is not an error to select. The errors are the propped door, the surgical mask alone, and the respirator under the chin."
       },
       {
         "id": "chin",
         "text": "A staff member talks in the room with the respirator pulled under the chin.",
         "selectable": true,
-        "rationale": "A respirator under the chin does not filter the air the person breathes."
+        "rationale": "A respirator pulled under the chin does not filter the air the person breathes. The respirator is worn over the nose and mouth, with a seal check, before anyone talks in the room."
       }
     ]
   },
@@ -961,27 +961,27 @@
       "visitors"
     ],
     "stem": "A visitor with a new cough and fever asks to sit with a client who is recovering from surgery. What should the nurse do?",
-    "rationale": "A visitor with a new respiratory illness is asked to postpone the visit. A surgical mask on the visitor is not a substitute for staying away when the illness is active, and the client is not moved into the hall to make room.",
+    "rationale": "A visitor with a new cough and fever is asked to postpone the visit with a client recovering from surgery. Allowing a short visit if the visitor wears a surgical mask and stays at the doorway does not make an active cough and fever safe. A mask is used when infection prevention agrees a visit cannot be postponed. Here the visit waits. Letting the visitor in after a desk temperature check if the visitor says the cough is allergies does not clear a new cough and fever. A temperature check can be part of visitor screening. It does not replace postponing this visit. Allowing the visit because the client is already receiving antibiotics after surgery treats surgical antibiotics as protection from a visitor's respiratory illness. The visit can happen after the cough and fever have resolved. Takeaway: A visitor with a new cough and fever postpones the visit, and a mask, a temperature check, or the client's antibiotics do not replace staying away.",
     "options": [
       {
         "id": "a",
         "text": "Ask the visitor to postpone the visit while the cough and fever are present.",
-        "rationale": "A sick visitor stays out so the surgical client is not exposed."
+        "rationale": "A visitor with a new cough and fever is asked to postpone the visit so the client recovering from surgery is not exposed. A mask at the doorway, a temperature check, or the client's antibiotics do not replace staying away."
       },
       {
         "id": "b",
-        "text": "Let the visitor sit on the bed if they promise to cough into a hand.",
-        "rationale": "Coughing into a hand on the bed does not protect the client."
+        "text": "Allow a short visit if the visitor wears a surgical mask and stays at the doorway.",
+        "rationale": "A mask and a doorway do not make an active cough and fever safe for a client recovering from surgery. A mask is used when infection prevention agrees a visit cannot be postponed. Here the visit waits."
       },
       {
         "id": "c",
-        "text": "Move the client into the hallway so the visitor can use the room.",
-        "rationale": "The client is not displaced for a sick visitor."
+        "text": "Let the visitor in after a desk temperature check if the visitor says the cough is allergies.",
+        "rationale": "Calling the cough allergies does not clear a new cough and fever. A temperature check can be part of visitor screening. It does not replace postponing this visit."
       },
       {
         "id": "d",
-        "text": "Tell the visitor that a fever does not matter after surgery.",
-        "rationale": "A fever and a new cough are a reason to delay the visit."
+        "text": "Allow the visit because the client is already receiving antibiotics after surgery.",
+        "rationale": "Antibiotics ordered for surgery do not protect the client from a visitor's new respiratory illness. The visit can happen after the cough and fever have resolved."
       }
     ],
     "correct": "a"
@@ -997,27 +997,27 @@
       "falls"
     ],
     "stem": "An alarm sounds because a client is climbing out of bed. The client says the bladder is full. What should the nurse do first?",
-    "rationale": "The nurse finds out why the client is getting up and helps with the toilet. An alarm is not a person, and raising all four rails to trap the client is not the plan.",
+    "rationale": "A client climbing out of bed because the bladder is full is helped to the toilet or with a bedpan, and the nurse stays close. Helping the client onto a bedpan, resetting the alarm, and leaving to finish the current medicines uses the right tool and then drops the supervision. The nurse can finish the medicines after the client is settled and the alarm is on. Raising all four side rails and offering a bedpan through the rails uses the rails as a restraint, not as a toileting plan. The nurse helps the client to the toilet or with a bedpan and stays close. Bringing a urinal, reminding the client to stay in bed, and returning in 20 minutes leaves a full bladder, which is why the client is getting up. A urinal is reasonable when the nurse stays and helps the client use it now. Takeaway: Meet the full bladder that is pulling the client out of bed, and stay close rather than restraining the client or leaving.",
     "options": [
       {
         "id": "a",
         "text": "Help the client to the toilet or with a bedpan, and stay close.",
-        "rationale": "A full bladder is a reason to get up. The nurse meets that need."
+        "rationale": "The client is climbing out of bed because the bladder is full, so the nurse helps with the toilet or a bedpan and stays close. Four rails or a 20-minute wait do not meet that need."
       },
       {
         "id": "b",
-        "text": "Turn off the alarm and leave, because the client is awake.",
-        "rationale": "Silencing the alarm does not solve the reason for getting up."
+        "text": "Help the client onto a bedpan, reset the alarm, and leave to finish the current medicines.",
+        "rationale": "A bedpan can be the right tool, but leaving before the client is safe drops the supervision. The nurse can finish the medicines after the client is settled and the alarm is on."
       },
       {
         "id": "c",
-        "text": "Raise all four side rails so the client cannot leave the bed.",
-        "rationale": "Four rails used to keep a client in bed are a restraint, not a toileting plan."
+        "text": "Raise all four side rails and offer a bedpan through the rails.",
+        "rationale": "Four rails used to keep a client from getting up are a restraint, not a toileting plan. The nurse helps the client to the toilet or with a bedpan and stays close."
       },
       {
         "id": "d",
-        "text": "Apply wrist restraints for the rest of the night.",
-        "rationale": "Restraints are not used because someone needs the toilet."
+        "text": "Bring a urinal, remind the client to stay in bed, and return in 20 minutes.",
+        "rationale": "Twenty minutes is a long wait with a full bladder, which is why the client is getting up. A urinal is reasonable when the nurse stays and helps the client use it now."
       }
     ],
     "correct": "a"
@@ -1033,81 +1033,81 @@
       "seizure"
     ],
     "stem": "The nurse walks in as a client's seizure movements stop. The client is still not fully awake. Which actions, condition, and parameters should the nurse choose?",
-    "rationale": "After a seizure the nurse stays, keeps suction ready, and turns the client to the side if no injury prevents it. Limbs are not restrained and nothing is forced into the mouth. Breathing and responsiveness are the parameters.",
+    "rationale": "The seizure movements have stopped and the client is not fully awake, so the nurse stays, keeps suction ready, and turns the client to the side if no injury prevents turning. Holding the arms so the client cannot strike the side rail is not needed once the movements have stopped, and holding the limbs is not seizure care. Padding the rails ahead of time, without holding the client, is the protective step. Placing a pillow under the head and stepping out to bring the vital-sign machine leaves a client who is not fully awake. A pillow is fine. Vital signs are taken while someone stays. Another person can bring the machine. Inserting an oral airway now that the jaw is relaxed forces an airway into the mouth after a seizure. Suction and a side-lying position protect the airway now. Airway equipment stays at the bedside for the provider's plan. A postictal period that has cleared, with the client speaking in full sentences, is a different level of watching. A fainting spell with a quick return to the usual alertness is observed and reported, and it is not prolonged unresponsiveness after shaking movements. A muscle spasm from a medicine that eases when that dose is held is a different problem, and holding a dose is a provider decision for that problem. Whether the client can recall the event once awake is assessed later and does not show that breathing is safe now. The blood glucose on the next routine morning draw can be part of a later workup. The name of the home antiseizure medicine is history for the provider. The parameters are breathing and responsiveness, and whether secretions are draining with a clear airway. Takeaway: After a seizure, stay, keep suction ready, and turn the client to the side when turning is safe, and do not hold the limbs or force an oral airway.",
     "actions": [
       {
         "id": "a1",
         "text": "Stay with the client and keep suction ready.",
-        "rationale": "The airway can still need support after the movements stop."
+        "rationale": "The nurse stays and keeps suction ready because the airway can still need support after the movements stop and the client is not fully awake. Stepping out for the vital-sign machine leaves that client alone."
       },
       {
         "id": "a2",
         "text": "Turn the client to the side if no injury prevents turning.",
-        "rationale": "A side-lying position lets secretions drain when turning is safe."
+        "rationale": "Turning the client to the side, if no injury prevents it, lets secretions drain. An oral airway is not forced into the mouth to do that job."
       },
       {
         "id": "a3",
-        "text": "Restrain all four limbs tightly.",
-        "rationale": "Restraints are not used after a seizure."
+        "text": "Hold the arms so the client cannot strike the side rail.",
+        "rationale": "Holding the limbs is not needed once the movements have stopped, and it is not seizure care. Padding the rails ahead of time, without holding the client, is the protective step."
       },
       {
         "id": "a4",
-        "text": "Leave the client alone in the bathroom to rest.",
-        "rationale": "The client is not left alone while still not fully awake."
+        "text": "Place a pillow under the head and step out to bring the vital-sign machine.",
+        "rationale": "A pillow is fine, but a client who is not fully awake is not left alone. Vital signs are taken while someone stays. Another person can bring the machine."
       },
       {
         "id": "a5",
-        "text": "Force a spoon into the mouth to protect the tongue.",
-        "rationale": "Nothing is forced into the mouth."
+        "text": "Insert an oral airway now that the jaw is relaxed, so the tongue stays forward.",
+        "rationale": "An oral airway is not forced into the mouth after a seizure. Suction and a side-lying position protect the airway now. Airway equipment stays at the bedside for the provider's plan."
       }
     ],
     "conditions": [
       {
         "id": "c1",
         "text": "A seizure that has just ended",
-        "rationale": "The movements have stopped and the client is not yet fully awake."
+        "rationale": "The movements have stopped and the client is not yet fully awake, so this is the period just after a seizure. A client who is speaking in full sentences has already cleared that period."
       },
       {
         "id": "c2",
-        "text": "A client with a migraine who is talking in full sentences",
-        "rationale": "A talking client with a migraine is a different picture."
+        "text": "A postictal period that has cleared, with the client speaking in full sentences",
+        "rationale": "A client who is speaking clearly has recovered enough for a different level of watching. This client is not fully awake, so recovery is still underway."
       },
       {
         "id": "c3",
-        "text": "Hunger after a missed meal",
-        "rationale": "Hunger does not explain unresponsiveness after shaking movements."
+        "text": "A fainting spell with a quick return to the usual alertness",
+        "rationale": "Fainting with a quick recovery is observed and reported. It is not prolonged unresponsiveness after shaking movements."
       },
       {
         "id": "c4",
-        "text": "A request for a magazine",
-        "rationale": "A reading request is not this emergency."
+        "text": "A muscle spasm from a medicine, which eases when that dose is held",
+        "rationale": "A sustained posture from a medicine is a different problem from a seizure that just ended. Holding a dose is a provider decision for that problem."
       }
     ],
     "parameters": [
       {
         "id": "p1",
         "text": "Breathing and how responsive the client is",
-        "rationale": "Airway and wakefulness are watched as the client recovers."
+        "rationale": "Breathing and responsiveness are watched as the client recovers. Memory of the event and the name of the home medicine do not show that the airway is safe now."
       },
       {
         "id": "p2",
         "text": "Whether secretions are draining and the airway stays clear",
-        "rationale": "The side-lying position is judged by whether the airway stays clear."
+        "rationale": "Whether secretions are draining and the airway stays clear is how the side-lying position is judged. A morning glucose does not show that the airway is clear now."
       },
       {
         "id": "p3",
-        "text": "The date of the next routine clinic visit",
-        "rationale": "A later visit is not the parameter for this recovery."
+        "text": "Whether the client can recall the event once awake",
+        "rationale": "Memory of the event is assessed later. It does not show that breathing and the airway are safe now."
       },
       {
         "id": "p4",
-        "text": "The time of tomorrow's laboratory draw",
-        "rationale": "Tomorrow's draw does not show that the airway is clear now."
+        "text": "The blood glucose on the next routine morning laboratory draw",
+        "rationale": "A glucose can be part of the later workup the provider orders. The immediate parameters are breathing, responsiveness, and secretions."
       },
       {
         "id": "p5",
-        "text": "Whether the television in the room turns on",
-        "rationale": "The television is not an airway parameter."
+        "text": "The name of the antiseizure medicine on the home list",
+        "rationale": "The home medicine is history for the provider. It does not show whether this recovery is progressing."
       }
     ],
     "correct": {
@@ -1133,7 +1133,7 @@
       "restraints"
     ],
     "stem": "A client who was agitated earlier is now sitting and talking calmly. An order says wrist restraints may be used as needed for agitation. What should the nurse do?",
-    "rationale": "A calm client is not placed in restraints because an as-needed order exists. Restraints are not applied in advance.",
+    "rationale": "A client who was agitated earlier and is now sitting and talking calmly is not placed in restraints because an as-needed order exists. The nurse keeps watching and uses the less restrictive steps that are working. Applying one wrist restraint for 15 minutes to see whether the calm period will last restrains a calm client in order to test the calm. Watching without restraints is the check. Restraints are for current imminent harm when less restrictive steps fail. Asking the provider to change the as-needed order into a continuous restraint for the rest of the stay orders a restraint because agitation might return. The current order is used only if harm is imminent and less restrictive steps fail. Reassessing on the restraint-check schedule because an as-needed order is already on the chart applies restraint timing when restraints are not on. The client is calm, so the nurse keeps using less restrictive steps and does not switch to that schedule. Takeaway: Do not apply restraints to a calm client, even when an as-needed order is on the chart.",
     "options": [
       {
         "id": "a",
@@ -1142,18 +1142,18 @@
       },
       {
         "id": "b",
-        "text": "Apply the restraints now so they are ready if agitation returns.",
-        "rationale": "Restraints are not placed in advance."
+        "text": "Apply one wrist restraint for 15 minutes to see whether the calm period will last.",
+        "rationale": "A calm client is not restrained in order to test the calm. Watching without restraints is the check. Restraints are for current imminent harm when less restrictive steps fail."
       },
       {
         "id": "c",
-        "text": "Tie a sheet around the client's waist for the rest of the shift.",
-        "rationale": "A sheet used this way is a restraint without a current indication."
+        "text": "Ask the provider to change the as-needed order into a continuous restraint for the rest of the stay.",
+        "rationale": "A continuous restraint is not ordered because a client might become agitated later. The current order is used only if harm is imminent and less restrictive steps fail."
       },
       {
         "id": "d",
-        "text": "Leave the client alone in a locked room with no observation.",
-        "rationale": "Calm does not mean abandoned, and a locked room without observation is not the plan."
+        "text": "Reassess on the restraint-check schedule, because an as-needed restraint order is already on the chart.",
+        "rationale": "Restraint-check timing applies when restraints are on. The client is calm, so the nurse keeps using less restrictive steps and does not switch to that schedule."
       }
     ],
     "correct": "a"
@@ -1169,12 +1169,12 @@
       "exposure"
     ],
     "stem": "Blood splashes into the nurse's mouth during a dressing change. Which actions should the nurse take? Select all that apply.",
-    "rationale": "The mouth is rinsed at once and the exposure is reported so the post-exposure plan can start. The nurse does not wait for the source client's test before reporting, and does not keep the event private.",
+    "rationale": "Blood in the mouth is rinsed with water right away, the exposure is reported so the post-exposure plan can start, and the facts go in the employee exposure record the facility uses, not only in the client's note. Waiting to report until the source client's HIV result is back delays care. The source test is obtained while the plan starts, not before the nurse reports. Finishing the dressing change and then rinsing the mouth delays the rinse. A colleague can cover the dressing. The mouth is rinsed and the exposure is reported before other tasks continue. Takeaway: After blood splashes into the mouth, rinse immediately and start the exposure report, and do not wait for the source test or the end of the dressing change.",
     "options": [
       {
         "id": "a",
         "text": "Rinse the mouth with water right away.",
-        "rationale": "Rinsing starts immediately."
+        "rationale": "The mouth is rinsed with water right away after blood splashes into it. Finishing the dressing change before the rinse delays that step."
       },
       {
         "id": "b",
@@ -1184,12 +1184,12 @@
       {
         "id": "c",
         "text": "Wait to report until the source client's HIV result is back.",
-        "rationale": "Waiting for the source result delays care. A routine exposure is not started later than 72 hours."
+        "rationale": "Waiting for the source result delays care. A routine exposure is not started later than 72 hours. The source test is obtained while the plan starts, not before the nurse reports."
       },
       {
         "id": "d",
-        "text": "Ask a coworker to keep the splash a secret.",
-        "rationale": "A secret is not an exposure report."
+        "text": "Finish the dressing change, then rinse the mouth before reporting the splash.",
+        "rationale": "The mouth is rinsed and the exposure is reported before other tasks continue. A colleague can cover the dressing. Finishing the dressing first delays the rinse."
       },
       {
         "id": "e",
@@ -1214,7 +1214,7 @@
       "precautions"
     ],
     "stem": "The nurse is reviewing the client record. For each client, select every precaution that applies.",
-    "rationale": "Measles uses a respirator and a closed negative-pressure room. Disseminated shingles uses a respirator plus gown and gloves while lesions are present. Meningococcus close care uses a surgical mask. A client with no infection and a dry closed incision needs routine standard care, not these added barriers.",
+    "rationale": "Measles is cared for with a respirator and a closed negative-pressure room. A surgical mask for close contact does not replace the respirator, and gown and gloves are not the measles selections in this grid. For disseminated shingles with uncovered lesions, the keyed selections are a respirator plus gown and gloves. A surgical mask does not cover that row. Meningococcal infection during close care uses a surgical mask. A respirator, gown and gloves, and a negative-pressure room are not the droplet plan for meningococcus. Influenza during close care with no expected splash also uses a surgical mask. A respirator, gown and gloves, and a negative-pressure room are not required for that influenza row. Takeaway: Use the columns this item keys: a respirator and negative pressure for measles, a respirator with gown and gloves for disseminated shingles, and a surgical mask for meningococcus and influenza close care.",
     "columns": [
       {
         "id": "surg",
@@ -1242,7 +1242,7 @@
       {
         "id": "shingles",
         "text": "Client with disseminated shingles and uncovered lesions",
-        "rationale": "Disseminated shingles needs airborne and contact precautions while lesions are present."
+        "rationale": "For uncovered disseminated shingles, the keyed selections are a respirator plus gown and gloves while lesions are present. A surgical mask does not cover that row."
       },
       {
         "id": "mening",
@@ -1283,7 +1283,7 @@
       "sulfonylurea"
     ],
     "stem": "The nurse is teaching a client who is starting immediate-release glipizide. Which statement should the nurse include?",
-    "rationale": "Immediate-release glipizide is taken about 30 minutes before breakfast. A dose is skipped if the client is not eating. The client does not double the next dose or take it at bedtime on an empty stomach as a routine.",
+    "rationale": "Immediate-release glipizide is taken about 30 minutes before breakfast, and the dose is skipped if the client is not eating. Taking it at bedtime on an empty stomach every night is not the plan for this tablet. A bedtime schedule belongs to a different medicine. Taking the tablet anyway when breakfast is skipped so the morning glucose stays down raises the chance of a low glucose. The provider is told when meals are being missed. Taking it with a large bedtime snack so the glucose stays high overnight times the tablet to a snack and aims at a high overnight glucose. A snack is reasonable when the glucose is low. The tablet is taken about 30 minutes before breakfast. Takeaway: Give immediate-release glipizide about 30 minutes before breakfast, and skip it when the client is not eating.",
     "options": [
       {
         "id": "a",
@@ -1293,17 +1293,17 @@
       {
         "id": "b",
         "text": "Take it at bedtime on an empty stomach every night.",
-        "rationale": "Bedtime on an empty stomach is not the immediate-release plan."
+        "rationale": "Bedtime on an empty stomach is not the plan for this immediate-release tablet. This dose is tied to breakfast and is skipped when the client is not eating. A bedtime schedule belongs to a different medicine."
       },
       {
         "id": "c",
-        "text": "Double the next dose if you forget a tablet.",
-        "rationale": "Missed sulfonylurea doses are not doubled."
+        "text": "If breakfast is skipped, take the tablet anyway so the morning glucose stays down.",
+        "rationale": "The dose is skipped when the client is not eating. Taking it with no meal raises the chance of a low glucose. The provider is told when meals are being missed."
       },
       {
         "id": "d",
         "text": "Take it with a large bedtime snack so the glucose stays high overnight.",
-        "rationale": "A bedtime snack is not the reason to time this tablet, and the goal is not a high glucose."
+        "rationale": "A bedtime snack is not the reason to time this tablet, and the goal is not a high overnight glucose. A snack is reasonable when the glucose is low. The tablet is taken about 30 minutes before breakfast."
       }
     ],
     "correct": "a"
@@ -1318,8 +1318,8 @@
     "tags": [
       "nitrate"
     ],
-    "stem": "The nurse is caring for a client with chest pain. The client took tadalafil yesterday afternoon. An order for sublingual nitroglycerin is due now. What should the nurse do?",
-    "rationale": "A nitrate is not given within 48 hours of tadalafil. The nurse holds the nitroglycerin and tells the provider. Sildenafil and vardenafil use a 24-hour gap, which is not this drug.",
+    "stem": "The nurse is caring for a client with chest pain. The client took tadalafil yesterday afternoon. An order for sublingual nitroglycerin is due now. What should the nurse do first?",
+    "rationale": "Tadalafil yesterday afternoon is inside the 48-hour window, so the nitroglycerin is held and the provider is told. Giving the nitroglycerin because only sildenafil interacts with nitrates misses tadalafil. The 24-hour gap is the one used for sildenafil and vardenafil, which are not the drug named here. Giving one tablet and rechecking the pain in 5 minutes treats yesterday as outside the window. A 5-minute recheck is the usual nitrate step only when a nitrate is allowed. Having the client sit and then giving the nitroglycerin if the blood pressure is acceptable uses the usual precautions and still gives a nitrate inside the tadalafil window. Sitting and a pressure check do not override the interaction. The nurse holds the dose and calls. Takeaway: Do not give a nitrate within 48 hours of tadalafil, and hold the dose and tell the provider.",
     "options": [
       {
         "id": "a",
@@ -1329,17 +1329,17 @@
       {
         "id": "b",
         "text": "Give the nitroglycerin, because only sildenafil interacts with nitrates.",
-        "rationale": "Tadalafil also interacts, and its interval is longer."
+        "rationale": "Tadalafil also interacts with nitrates, and the separation is 48 hours, not 24. The 24-hour gap is the one used for sildenafil and vardenafil, which are not the drug named here."
       },
       {
         "id": "c",
-        "text": "Give a double dose of nitroglycerin so the pain stops faster.",
-        "rationale": "A larger dose is more dangerous, not safer, after tadalafil."
+        "text": "Give one nitroglycerin tablet and recheck the pain in 5 minutes, because the tadalafil was yesterday.",
+        "rationale": "Yesterday is still inside the 48-hour window. A 5-minute recheck is the usual nitrate step only when a nitrate is allowed. This dose is held and the provider is told."
       },
       {
         "id": "d",
-        "text": "Have the client stand and walk before the dose.",
-        "rationale": "Standing before a nitrate worsens dizziness, and the dose is held."
+        "text": "Have the client sit, then give the nitroglycerin if the blood pressure is acceptable for a nitrate.",
+        "rationale": "Sitting and a pressure check are the usual precautions before a nitrate. They do not override tadalafil taken yesterday. The nurse holds the dose and calls."
       }
     ],
     "correct": "a"
@@ -1355,7 +1355,7 @@
       "heparin"
     ],
     "stem": "The nurse is caring for a client on an unfractionated heparin infusion. Which statements are correct? Select all that apply.",
-    "rationale": "A therapeutic aPTT is about 1.5 to 2.5 times the control, and the seconds depend on the lab. Protamine is the reversal if it is ordered. The nurse does not treat 60 to 80 seconds as a number that every lab shares, and does not give the drug by the intramuscular route.",
+    "rationale": "A therapeutic aPTT on unfractionated heparin is about 1.5 to 2.5 times the control, and the seconds depend on the lab. Protamine is the reversal if a reversal is ordered, and it is not given casually. A sharp drop in the platelet count can be heparin-induced thrombocytopenia and is reported. The statement that every laboratory uses 60 to 80 seconds as the therapeutic range treats one lab's seconds as universal. The nurse uses this lab's protocol and the report. A printed second range is used only when that protocol gives it. Drawing an aPTT right after a bolus and using that result to change the infusion rate uses a level that is not steady. The protocol names when to draw. A result at that time is what guides a rate change. Takeaway: Read heparin against 1.5 to 2.5 times the control for this lab, report a sharp platelet drop, and use protamine only when it is ordered.",
     "options": [
       {
         "id": "a",
@@ -1365,17 +1365,17 @@
       {
         "id": "b",
         "text": "Protamine is the reversal used if a reversal is ordered.",
-        "rationale": "Protamine is the heparin reversal. It is not given casually."
+        "rationale": "Protamine is the reversal for unfractionated heparin when a reversal is ordered. It is not given casually, and a sharp platelet drop is reported rather than treated with protamine on the nurse's own."
       },
       {
         "id": "c",
         "text": "Every laboratory uses 60 to 80 seconds as the therapeutic range.",
-        "rationale": "The seconds are not the same at every lab. The nurse uses the protocol and the report."
+        "rationale": "The seconds are not the same at every laboratory. The nurse uses this lab's protocol and the report. A printed second range is used only when that protocol gives it."
       },
       {
         "id": "d",
-        "text": "Give the heparin in a muscle if the intravenous line is lost.",
-        "rationale": "Heparin is not given intramuscularly."
+        "text": "Draw an aPTT right after a bolus and use that result to change the infusion rate.",
+        "rationale": "A level drawn right after a bolus is not a steady result. The protocol names when to draw. A result at that time is what guides a rate change."
       },
       {
         "id": "e",
@@ -1400,7 +1400,7 @@
       "potassium"
     ],
     "stem": "The nurse is caring for a client whose potassium is 2.9 mEq/L (adult reference 3.5 to 5.0 mEq/L). An order says to give 10 mEq intravenous potassium now. Which action is correct?",
-    "rationale": "Potassium is never given by intravenous push. A peripheral dose is given on a pump, usually no faster than 10 mEq per hour. The nurse does not add the dose to a running bag without a label check or skip the cardiac tracing when the level is this low.",
+    "rationale": "Potassium of 2.9 mEq/L is below 3.5 to 5.0 mEq/L, and the ordered 10 mEq is given on a pump over at least one hour. It is never given by intravenous push. Ten milliequivalents over an hour stays within the usual peripheral limit. Adding the 10 mEq to the liter that is already infusing and estimating the new rate puts potassium into a running bag by guess. A new bag is labeled and run on a pump. Infusing the 10 mEq over 15 minutes because the level is 2.9 mEq/L is faster than 10 mEq per hour. A low level is not a reason to rush. On a peripheral line the rate stays at or below 10 mEq per hour unless a monitored higher rate is specifically ordered, and it never exceeds 20. Rechecking the potassium in the morning and giving the dose only if it is still under 3.5 mEq/L delays a replacement that is ordered now. A morning recheck is reasonable after the replacement, not instead of it. Takeaway: Give ordered intravenous potassium on a pump, never by push, and do not rush 10 mEq into 15 minutes.",
     "options": [
       {
         "id": "a",
@@ -1409,18 +1409,18 @@
       },
       {
         "id": "b",
-        "text": "Push the 10 mEq in a syringe over one minute.",
-        "rationale": "Intravenous push potassium can stop the heart."
+        "text": "Add the 10 mEq to the liter that is already infusing and estimate the new rate.",
+        "rationale": "Potassium is not added to a running bag by estimate. The 10 mEq is given on a pump over at least one hour. A new bag is labeled and run on a pump."
       },
       {
         "id": "c",
-        "text": "Give 40 mEq in one hour through a peripheral line with no monitor.",
-        "rationale": "A peripheral rate above 10 mEq per hour is not used, and a rate that high needs a cardiac monitor."
+        "text": "Infuse the 10 mEq over 15 minutes on a pump because the level is 2.9 mEq/L.",
+        "rationale": "Fifteen minutes is faster than 10 mEq per hour. A low level is not a reason to rush. On a peripheral line the rate stays at or below 10 mEq per hour unless a monitored higher rate is specifically ordered, and it never exceeds 20."
       },
       {
         "id": "d",
-        "text": "Withhold all potassium until the level is above 5.0 mEq/L.",
-        "rationale": "The level is already low. Waiting for a high result is the wrong direction."
+        "text": "Recheck the potassium in the morning and give the dose only if it is still under 3.5 mEq/L.",
+        "rationale": "The level is already 2.9 mEq/L, and the dose is ordered now. A morning recheck is reasonable after the replacement, not instead of it."
       }
     ],
     "correct": "a"
@@ -1436,7 +1436,7 @@
       "doxycycline"
     ],
     "stem": "The nurse is teaching a client who is starting doxycycline. Which statement should the nurse include?",
-    "rationale": "Doxycycline is separated from antacids and from iron, calcium, and magnesium supplements. Food and milk affect it much less than they affect tetracycline. The client does not take a double dose after a missed tablet or stop it when the first dose causes mild nausea without calling.",
+    "rationale": "Doxycycline is separated from antacids and from iron, calcium, and magnesium supplements. Food and milk affect this drug much less than they affect tetracycline. Taking it with a large glass of milk and a calcium tablet at the same moment pairs it with a calcium supplement. Food and milk are not the same restriction as for tetracycline, but the calcium supplement is still separated. Stopping the drug after one dose if the stomach feels slightly unsettled, and not calling anyone, can leave the infection untreated. Mild stomach upset can be reported if it continues. The drug is stopped when the provider says so. Taking a missed tablet at bedtime with an antacid pairs the drug with a product it must be separated from. The client takes the next dose as directed and reports nausea that continues. Takeaway: Separate doxycycline from antacids and from iron, calcium, and magnesium, and do not treat milk the way tetracycline is treated.",
     "options": [
       {
         "id": "a",
@@ -1446,17 +1446,17 @@
       {
         "id": "b",
         "text": "Take it with a large glass of milk, and also take the calcium tablet at the same moment.",
-        "rationale": "Calcium and milk together at the same moment are not the teaching. The supplement is separated."
+        "rationale": "Calcium and milk at the same moment are not the teaching. Food and milk affect doxycycline much less than they affect tetracycline, but the calcium supplement is still separated. Taking them together is the error."
       },
       {
         "id": "c",
         "text": "Stop the drug after one dose if the stomach feels slightly unsettled, and do not call anyone.",
-        "rationale": "Mild stomach upset is reported if it continues. Stopping alone can leave the infection untreated."
+        "rationale": "Mild stomach upset can be reported if it continues. Stopping after one dose, with no call, can leave the infection untreated. The drug is stopped when the provider says so."
       },
       {
         "id": "d",
-        "text": "Double the next dose if one tablet is missed.",
-        "rationale": "Missed antibiotic doses are not doubled."
+        "text": "If you miss a tablet, take it at bedtime with an antacid so the stomach settles.",
+        "rationale": "An antacid is separated from doxycycline, and a missed dose is not paired with one. The client takes the next dose as directed and reports nausea that continues."
       }
     ],
     "correct": "a"
@@ -1473,7 +1473,7 @@
       "iv-rate"
     ],
     "stem": "An adult has an order for 420 mL of intravenous fluid to infuse over 3 hours on a pump. How many mL/hr should the nurse program? Round the final answer to a whole number.",
-    "rationale": "Pump rate is volume divided by hours. Four hundred twenty milliliters over three hours is 140 mL/hr. A drop factor is not used on a pump.",
+    "rationale": "A pump is set in milliliters per hour. Four hundred twenty milliliters divided by 3 hours is 140 mL/hr. Multiplying by a drop factor answers a gravity question, and this order uses a pump. Dividing by 60 as well as by the hours produces a per-minute figure the pump does not use. A drop factor is not used on a pump. Takeaway: Program the pump with the volume divided by the hours, which is 140 mL/hr.",
     "unit": "mL/hr",
     "answer": 140,
     "tolerance": 0,
@@ -1492,7 +1492,7 @@
       "tablets"
     ],
     "stem": "The order is 750 mg. Tablets on hand are 250 mg each. How many tablets should the nurse give? Round the final answer to a whole number.",
-    "rationale": "The ordered dose divided by the tablet strength is the number of tablets. Seven hundred fifty divided by 250 is 3.",
+    "rationale": "The ordered dose divided by the tablet strength is the number of tablets. Seven hundred fifty milligrams divided by 250 mg per tablet is 3 tablets. Giving one tablet gives 250 mg, a third of the order. Multiplying 750 by 250 does not convert a dose into a count of tablets. Takeaway: Tablets equal the ordered dose divided by the strength of one tablet, using the same unit on both sides.",
     "unit": "tablets",
     "answer": 3,
     "tolerance": 0,
@@ -1510,12 +1510,12 @@
       "vancomycin"
     ],
     "stem": "The nurse is caring for a client on vancomycin for a serious MRSA infection. A colleague says to aim for a trough of 15 to 20 mg/L for every client. Which response is correct?",
-    "rationale": "Current guidance monitors vancomycin with the AUC/MIC, target 400 to 600 for serious MRSA infections, rather than a trough alone. The nurse follows the protocol instead of teaching 15 to 20 as the rule.",
+    "rationale": "Vancomycin for a serious MRSA infection is monitored with the AUC/MIC, with a target of 400 to 600, rather than a trough of 15 to 20 mg/L for every client. The nurse follows the protocol. Drawing the trough whenever the laboratory is nearby and treating 15 to 20 as the only goal misses both the timing and the target. Levels are drawn at the time the protocol names. Stopping the drug for mild itching when the blood pressure is normal and recording an allergy labels a rate-related reaction as an allergy. The nurse slows the infusion and tells the provider. An allergy label is for a true allergic reaction, not for flushing that eases when the rate is slowed. Giving the next dose earlier because the last level was drawn late uses a bad draw as a reason to move the dose. A late draw is repeated or read with the protocol. It is not a reason to give the next dose early. Takeaway: For serious MRSA infections, follow the AUC/MIC target of 400 to 600, and do not treat a 15 to 20 trough as the goal for every client.",
     "options": [
       {
         "id": "a",
         "text": "Follow the protocol. Monitoring uses the AUC/MIC, with a target of 400 to 600 for serious MRSA infections, not a trough of 15 to 20 for every client.",
-        "rationale": "The 15 to 20 trough is not the target this site teaches."
+        "rationale": "A trough of 15 to 20 mg/L for every client is not the target this site teaches. Serious MRSA infections are monitored with the AUC/MIC, with a target of 400 to 600."
       },
       {
         "id": "b",
@@ -1524,13 +1524,13 @@
       },
       {
         "id": "c",
-        "text": "Stop the drug if the client itches and the blood pressure is normal, and give naloxone.",
-        "rationale": "Itching with a normal pressure during a vancomycin infusion is not treated as an opioid overdose."
+        "text": "Stop the drug for mild itching when the blood pressure is normal, and record an allergy.",
+        "rationale": "Itching with a stable pressure during the infusion is often related to the rate. The nurse slows the infusion and tells the provider. An allergy label is for a true allergic reaction, not for flushing that eases when the rate is slowed."
       },
       {
         "id": "d",
-        "text": "Double the dose if the last level was reported late.",
-        "rationale": "A late report is not a reason to double the dose."
+        "text": "Give the next dose earlier because the last level was drawn late.",
+        "rationale": "A late draw is repeated or read with the protocol. It is not a reason to give the next dose early. The target for serious MRSA infections is an AUC/MIC of 400 to 600."
       }
     ],
     "correct": "a"
@@ -1546,54 +1546,54 @@
       "hypoglycemia"
     ],
     "stem": "The nurse is caring for a client with diabetes who is unconscious. The fingerstick glucose is 38 mg/dL (adult reference about 70 to 99 mg/dL fasting; under about 70 mg/dL is treated as low). Which actions, condition, and parameters should the nurse choose?",
-    "rationale": "An unconscious client with glucose 38 mg/dL cannot take juice safely. The nurse gives intravenous dextrose or glucagon as ordered, turns the client to the side because glucagon can cause vomiting, and rechecks the glucose. Pouring liquid into the mouth and leaving to finish the round are unsafe.",
+    "rationale": "An unconscious client with a glucose of 38 mg/dL cannot safely swallow, so this is severe hypoglycemia. The nurse gives intravenous dextrose or glucagon as ordered and turns the client onto the side because glucagon can cause vomiting. Pouring orange juice into the mouth can send liquid into the airway. Juice is the right step when the client is awake and can swallow. Rubbing glucose gel on the gums and rechecking in 30 minutes is still an oral route in a client who cannot swallow, and 30 minutes is too long to wait. Gel is used when the client is awake enough to take it safely. Rechecking the glucose in 15 minutes before giving any treatment delays care when the glucose is 38 mg/dL and the client is unconscious. The 15-minute recheck comes after treatment. A high glucose after a large meal, with the client awake, is not this picture. Shakiness in an awake client who can swallow is treated with about 15 grams of fast carbohydrate. A fainting spell, now talking, with glucose in range is not severe hypoglycemia. Whether the client can safely swallow juice once awake is checked before any later oral intake, and it does not replace the repeat glucose and the airway check right after treatment. The time of the next scheduled mealtime insulin is reviewed so it is not given during a low glucose. What the client usually eats for breakfast is background for later teaching. The parameters are the repeat glucose and whether the client wakes, and the airway and breathing after the dose. Takeaway: If the client cannot swallow, treat a glucose of 38 mg/dL with intravenous dextrose or glucagon as ordered, and turn the client to the side.",
     "actions": [
       {
         "id": "a1",
         "text": "Give intravenous dextrose or glucagon, as ordered.",
-        "rationale": "The client cannot swallow. Parenteral treatment is used."
+        "rationale": "The client is unconscious with a glucose of 38 mg/dL and cannot swallow, so intravenous dextrose or glucagon is given as ordered. Juice and gel are for a client who can swallow."
       },
       {
         "id": "a2",
         "text": "Turn the client onto the side.",
-        "rationale": "Glucagon can cause vomiting. The side position protects the airway."
+        "rationale": "Glucagon can cause vomiting, so the client is turned onto the side to protect the airway. The side position is used with the parenteral treatment, not instead of it."
       },
       {
         "id": "a3",
         "text": "Pour orange juice into the mouth.",
-        "rationale": "Liquid in the mouth of an unconscious client can enter the airway."
+        "rationale": "Liquid in the mouth of an unconscious client can enter the airway. Juice is the right step when the client is awake and can swallow. This client needs intravenous dextrose or glucagon as ordered."
       },
       {
         "id": "a4",
-        "text": "Give the scheduled mealtime insulin so the number looks treated.",
-        "rationale": "Insulin would drive the glucose lower."
+        "text": "Rub glucose gel on the gums and recheck the glucose in 30 minutes.",
+        "rationale": "Gel on the gums is still an oral route in a client who cannot swallow, and 30 minutes is too long to wait. Gel is used when the client is awake enough to take it safely."
       },
       {
         "id": "a5",
-        "text": "Leave to finish the medication round and return in an hour.",
-        "rationale": "Glucose 38 with unconsciousness cannot wait an hour."
+        "text": "Recheck the glucose in 15 minutes before giving any treatment.",
+        "rationale": "Rechecking the glucose in 15 minutes before any treatment delays care when the glucose is 38 mg/dL and the client is unconscious. The 15-minute recheck comes after intravenous dextrose or glucagon, not before it."
       }
     ],
     "conditions": [
       {
         "id": "c1",
         "text": "Severe hypoglycemia in a client who cannot swallow",
-        "rationale": "A glucose of 38 mg/dL and unconsciousness are this emergency."
+        "rationale": "A glucose of 38 mg/dL and unconsciousness are severe hypoglycemia in a client who cannot swallow. An awake client after a meal, or a client who is talking with glucose in range, is not this picture."
       },
       {
         "id": "c2",
         "text": "A high glucose after a large meal, with the client awake",
-        "rationale": "An awake client after a meal is not this picture."
+        "rationale": "A high glucose after a large meal, with the client awake, is not severe hypoglycemia. This client is unconscious with a glucose of 38 mg/dL."
       },
       {
         "id": "c3",
-        "text": "Hunger in a client who is talking and whose glucose is 110 mg/dL",
-        "rationale": "A glucose of 110 is not hypoglycemia."
+        "text": "Shakiness in an awake client who can swallow",
+        "rationale": "An awake client who can swallow is treated with about 15 grams of fast carbohydrate. This client is unconscious and cannot swallow."
       },
       {
         "id": "c4",
-        "text": "A request for a warmer blanket",
-        "rationale": "A blanket request does not explain unconsciousness and a glucose of 38."
+        "text": "A fainting spell, now talking, with glucose in range",
+        "rationale": "A client who is talking, with glucose in the reference range, is not having severe hypoglycemia. This client is unconscious with a glucose of 38 mg/dL."
       }
     ],
     "parameters": [
@@ -1605,22 +1605,22 @@
       {
         "id": "p2",
         "text": "Airway and breathing after the dose",
-        "rationale": "Vomiting and a slow return of wakefulness are watched."
+        "rationale": "Airway and breathing are watched after the dose because glucagon can cause vomiting and wakefulness can return slowly. The usual breakfast menu does not show that recovery."
       },
       {
         "id": "p3",
-        "text": "The date of the next routine clinic visit",
-        "rationale": "A later visit does not show that this glucose has recovered."
+        "text": "Whether the client can safely swallow juice once awake",
+        "rationale": "Swallowing is checked before any later oral intake. It does not replace the repeat glucose and the airway check right after treatment."
       },
       {
         "id": "p4",
-        "text": "Whether the water pitcher was refilled",
-        "rationale": "A pitcher is not the parameter for unconsciousness."
+        "text": "The time of the next scheduled mealtime insulin",
+        "rationale": "Mealtime insulin is reviewed so it is not given during a low glucose. Recovery is judged by the repeat glucose, wakefulness, and the airway."
       },
       {
         "id": "p5",
-        "text": "Which blanket the client prefers",
-        "rationale": "A blanket preference is not a glucose parameter."
+        "text": "What the client usually eats for breakfast",
+        "rationale": "The usual meal is background for later teaching. It does not show whether this glucose of 38 mg/dL has been treated."
       }
     ],
     "correct": {
@@ -1646,7 +1646,7 @@
       "warfarin"
     ],
     "stem": "The nurse is reviewing a client's statements about warfarin. Select the statements that need correction.",
-    "rationale": "Vitamin K foods stay steady rather than being banned. Aspirin is not added for every headache without asking. Black stool is reported now. A soft toothbrush and a steady green-vegetable intake are appropriate.",
+    "rationale": "Keeping vitamin K foods about the same from week to week does not need correction. Stopping every green vegetable forever makes the INR swing and needs correction. The intake stays steady. Taking aspirin for every headache without asking adds bleeding risk and needs correction. Using a soft toothbrush is a bleeding precaution and does not need correction. Waiting until the next routine visit if the stool turns black delays a report of possible bleeding and needs correction. Black stool is reported now. The statements to correct are the ban on green vegetables, the aspirin without asking, and the plan to wait on black stool. Takeaway: On warfarin, keep vitamin K intake steady, ask before adding aspirin, and report black stool now.",
     "correct": [
       "ban",
       "aspirin",
@@ -1657,31 +1657,31 @@
         "id": "steady",
         "text": "I will keep my vitamin K foods about the same from week to week. ",
         "selectable": true,
-        "rationale": "A steady intake is the teaching. This statement does not need correction."
+        "rationale": "Keeping vitamin K foods about the same from week to week is the teaching, so this statement does not need correction. A ban on every green vegetable is the statement that does."
       },
       {
         "id": "ban",
         "text": "I will stop every green vegetable forever. ",
         "selectable": true,
-        "rationale": "Stopping all vitamin K foods makes the INR swing. The intake stays steady."
+        "rationale": "Stopping every green vegetable forever makes the INR swing, so that statement needs correction. The intake stays about the same from week to week."
       },
       {
         "id": "aspirin",
         "text": "I will take aspirin for every headache without asking anyone. ",
         "selectable": true,
-        "rationale": "Aspirin adds bleeding risk. It is not added without asking."
+        "rationale": "Aspirin for every headache without asking adds bleeding risk on warfarin and needs correction. A soft toothbrush is a bleeding precaution and does not need correction."
       },
       {
         "id": "brush",
         "text": "I will use a soft toothbrush. ",
         "selectable": true,
-        "rationale": "A soft toothbrush is a bleeding precaution. It does not need correction."
+        "rationale": "A soft toothbrush is a bleeding precaution on warfarin, so this statement does not need correction. Adding aspirin without asking is the statement that does."
       },
       {
         "id": "stool",
         "text": "If my stool turns black, I will wait for the next routine visit.",
         "selectable": true,
-        "rationale": "Black stool can be bleeding and is reported now, not saved for a later visit."
+        "rationale": "Black stool can be bleeding and is reported now, not saved for a later visit, so this statement needs correction. A tiny bruise that is not spreading can wait for a routine visit."
       }
     ]
   },
@@ -1697,7 +1697,7 @@
       "troponin"
     ],
     "stem": "The nurse is reviewing the client record. Complete the statements about two cardiac laboratory tests.",
-    "rationale": "A BNP under 100 pg/mL makes heart failure unlikely. The troponin cutoff is the one on the report, not one number used at every hospital. A trough of 15 to 20 is not the teaching for either test.",
+    "rationale": "A BNP under 100 pg/mL makes heart failure unlikely when the story supports that reading, so the first blank is 100 pg/mL. Cutoffs can still differ by assay, age, and kidney function. Four hundred pg/mL as a number to memorize for every assay is one high cutoff, not the teaching for this blank. The troponin cutoff to use is the cutoff printed on that report, because troponin cutoffs are assay-specific. A trough of 15 to 20 is a vancomycin figure, not the target for BNP or troponin. Takeaway: Use a BNP under 100 pg/mL as the figure that makes heart failure unlikely, and use the troponin cutoff printed on that report.",
     "parts": [
       {
         "kind": "text",
@@ -1729,17 +1729,17 @@
       {
         "id": "four",
         "text": "400 pg/mL as a number to memorize for every assay",
-        "rationale": "One high cutoff is not memorized for every assay."
+        "rationale": "Four hundred pg/mL as a number to memorize for every assay is not the BNP teaching. A BNP under 100 pg/mL is the figure that makes heart failure unlikely, and the report still matters."
       },
       {
         "id": "report",
         "text": "the cutoff printed on that report",
-        "rationale": "Troponin cutoffs are assay-specific. The report is the source."
+        "rationale": "The troponin cutoff to use is the one printed on that report, because cutoffs are assay-specific. One number is not memorized for every hospital."
       },
       {
         "id": "trough",
         "text": "a trough of 15 to 20",
-        "rationale": "A 15 to 20 trough is not the target for BNP or troponin."
+        "rationale": "A trough of 15 to 20 is not the target for BNP or troponin. That range is a vancomycin figure, not a cardiac-lab cutoff."
       }
     ],
     "correct": {
@@ -1758,7 +1758,7 @@
       "stroke"
     ],
     "stem": "The nurse is caring for an adult who was last known well 2 hours ago and now has a new facial droop and arm weakness. The blood pressure is 196/110. Which statement should guide the nurse?",
-    "rationale": "Eligible clients may receive alteplase or tenecteplase within 4.5 hours of last known well. Blood pressure is brought to 185/110 or lower before thrombolysis and kept at 180/105 or lower afterward. Two hours is inside the window. The nurse does not give the client water before a swallow screen.",
+    "rationale": "The client was last known well 2 hours ago, which is inside the 4.5-hour window for eligible clients to receive alteplase or tenecteplase. Blood pressure is brought to 185/110 mm Hg or lower before thrombolysis if that treatment is planned, and the client stays nothing by mouth until swallowing is cleared. Saying thrombolysis is impossible because 2 hours is past a 60-minute limit confuses a treatment goal with the eligibility window taught here, which is 4.5 hours. Lowering the blood pressure to 100/60 at once before any assessment drops the pressure below the stated targets and skips the assessment. Offering a sip of water to test the swallow before anyone else sees the client tests swallowing with a drink before a screen. Nothing by mouth stands until the screen is passed. Takeaway: Two hours from last known well is inside the 4.5-hour window, blood pressure is lowered only to the protocol target before thrombolysis, and nothing is given by mouth until swallowing is cleared.",
     "options": [
       {
         "id": "a",
@@ -1768,7 +1768,7 @@
       {
         "id": "b",
         "text": "Thrombolysis is impossible because 2 hours is past a 60-minute limit.",
-        "rationale": "The window taught here is 4.5 hours for eligible clients, not 60 minutes."
+        "rationale": "The window taught here is 4.5 hours from last known well for eligible clients, not a 60-minute limit. Sixty minutes is a treatment-speed goal after the decision, and 2 hours is still inside the eligibility window."
       },
       {
         "id": "c",
@@ -1778,7 +1778,7 @@
       {
         "id": "d",
         "text": "Offer a sip of water to test the swallow before anyone else sees the client.",
-        "rationale": "Swallowing is not tested with a drink before a screen."
+        "rationale": "Offering a sip of water to test the swallow before anyone else sees the client tests swallowing with a drink before a screen. Nothing by mouth stands until the screen is passed."
       }
     ],
     "correct": "a"
@@ -1794,7 +1794,7 @@
       "abg"
     ],
     "stem": "The nurse is reviewing an arterial blood gas: pH 7.30 (adult reference 7.35 to 7.45), PaCO2 55 mm Hg (adult reference 35 to 45 mm Hg), bicarbonate 24 mEq/L (adult reference 21 to 28 mEq/L). Which interpretation is correct?",
-    "rationale": "The pH is low and the carbon dioxide is high. The bicarbonate is inside 21 to 28. That is respiratory acidosis. The nurse looks for a cause such as shallow breathing and does not call it metabolic acidosis.",
+    "rationale": "The pH of 7.30 is low, the PaCO2 of 55 mm Hg is high, and the bicarbonate of 24 mEq/L is inside 21 to 28 mEq/L, so this is respiratory acidosis. The nurse looks for a reason the client is not blowing off carbon dioxide. Metabolic acidosis, because every low pH is metabolic, ignores the bicarbonate. Metabolic acidosis has a low bicarbonate, and this bicarbonate is inside the range. Respiratory alkalosis, because the carbon dioxide is the abnormal value, would require a high pH. This pH is low, and a high carbon dioxide with a low pH is acidosis. Calling it a normal gas because the bicarbonate is inside the range lets one normal value cancel a low pH and a high carbon dioxide. Takeaway: A low pH with a high carbon dioxide and a bicarbonate in range is respiratory acidosis, not a normal gas.",
     "options": [
       {
         "id": "a",
@@ -1804,17 +1804,17 @@
       {
         "id": "b",
         "text": "Metabolic acidosis, because every low pH is metabolic.",
-        "rationale": "Metabolic acidosis has a low bicarbonate. This bicarbonate is inside the range."
+        "rationale": "Metabolic acidosis has a low bicarbonate. This bicarbonate is inside 21 to 28 mEq/L, so a low pH here is not metabolic. Metabolic acidosis is the label when the bicarbonate is the value that is low."
       },
       {
         "id": "c",
         "text": "Respiratory alkalosis, because the carbon dioxide is the abnormal value.",
-        "rationale": "Alkalosis would be a high pH. This pH is low."
+        "rationale": "Respiratory alkalosis would be a high pH with a low carbon dioxide. This pH is 7.30, which is low, and the carbon dioxide is high, so this is acidosis."
       },
       {
         "id": "d",
         "text": "A normal gas, because the bicarbonate is inside the range.",
-        "rationale": "A normal bicarbonate does not cancel a low pH and a high carbon dioxide."
+        "rationale": "A normal bicarbonate does not cancel a low pH and a high carbon dioxide, so this is not a normal gas. A normal gas is the reading when the pH, the carbon dioxide, and the bicarbonate are all inside their ranges."
       }
     ],
     "correct": "a"
@@ -1830,32 +1830,32 @@
       "siadh"
     ],
     "stem": "The nurse is caring for a client with lung cancer who is confused. Sodium is 128 mEq/L (adult reference 135 to 145 mEq/L), and the urine is concentrated and small in amount. Which actions should the nurse include? Select all that apply.",
-    "rationale": "This picture supports too much antidiuretic hormone. Free water is restricted as ordered, seizure precautions are used, and the nurse does not encourage extra plain water or a rapid sodium rise beyond the ordered rate.",
+    "rationale": "Lung cancer with confusion, sodium 128 mEq/L, and concentrated urine in a small amount supports too much antidiuretic hormone. Free water is restricted as ordered, seizure precautions are used while the sodium is this low and the client is confused, and the confusion and the sodium are reported together. Allowing water with meals and restricting only sweetened drinks still gives free water. Limiting sweetened drinks is a different teaching. Fluid limits follow the order. Giving hypertonic saline until the next sodium is back inside 135 to 145 mEq/L can raise the sodium too fast. The rise is generally no more than 8 to 10 mEq/L in 24 hours, and slower when demyelination risk is high. The nurse follows the ordered rate. Takeaway: In this picture, restrict free water as ordered, use seizure precautions, and report the confusion with the sodium, and do not chase the sodium back into range on the next check.",
     "options": [
       {
         "id": "a",
         "text": "Restrict free water as ordered.",
-        "rationale": "Extra water worsens the low sodium when antidiuretic hormone is high."
+        "rationale": "Extra free water worsens the sodium of 128 mEq/L when antidiuretic hormone is high, so free water is restricted as ordered. Water with meals is still free water."
       },
       {
         "id": "b",
         "text": "Use seizure precautions while the sodium is this low and the client is confused.",
-        "rationale": "A sodium of 128 with confusion can lead to a seizure."
+        "rationale": "A sodium of 128 mEq/L with confusion can lead to a seizure, so seizure precautions are used. A present pulse or a stable comfort finding would not cancel that risk, and this client is already confused."
       },
       {
         "id": "c",
-        "text": "Encourage a large pitcher of plain water each hour.",
-        "rationale": "Free water is the opposite of the restriction."
+        "text": "Allow water with meals and restrict only sweetened drinks.",
+        "rationale": "Free water includes water with meals, and that is what is restricted when antidiuretic hormone is high. Limiting sweetened drinks is a different teaching. Fluid limits follow the order."
       },
       {
         "id": "d",
-        "text": "Raise the sodium as fast as the intravenous line will allow.",
-        "rationale": "Sodium is raised slowly, generally no more than 8 to 10 mEq/L in 24 hours, and more slowly when demyelination risk is high. Follow the ordered rate."
+        "text": "Give hypertonic saline until the next sodium is back inside 135 to 145 mEq/L.",
+        "rationale": "Chasing the reference range on the next check can raise the sodium too fast. The rise is generally no more than 8 to 10 mEq/L in 24 hours, and slower when demyelination risk is high. The nurse follows the ordered rate."
       },
       {
         "id": "e",
         "text": "Report the confusion and the sodium together.",
-        "rationale": "The provider needs both the number and the mental status."
+        "rationale": "The provider is told about the confusion and the sodium of 128 mEq/L together. Either finding alone is an incomplete report of this picture."
       }
     ],
     "correct": [
@@ -1875,7 +1875,7 @@
       "abg"
     ],
     "stem": "The nurse is reviewing the client record. For each arterial blood gas, choose the interpretation. Adult references: pH 7.35 to 7.45, PaCO2 35 to 45 mm Hg, bicarbonate 21 to 28 mEq/L.",
-    "rationale": "Match the pH to the value that explains it. A low pH with a high carbon dioxide is respiratory acidosis. A high pH with a low carbon dioxide is respiratory alkalosis. A low pH with a low bicarbonate is metabolic acidosis. A high pH with a high bicarbonate is metabolic alkalosis.",
+    "rationale": "A pH of 7.30 with PaCO2 55 and bicarbonate 24 is respiratory acidosis, because the pH is low and the carbon dioxide is high while the bicarbonate is inside the range. Calling that gas respiratory alkalosis, metabolic acidosis, or metabolic alkalosis assigns the wrong direction or the wrong driver. A pH of 7.48 with PaCO2 30 and bicarbonate 23 is respiratory alkalosis, because the pH is high and the carbon dioxide is low. A pH of 7.28 with PaCO2 38 and bicarbonate 14 is metabolic acidosis, because the pH is low and the bicarbonate is low while the carbon dioxide is inside the range. A pH of 7.49 with PaCO2 40 and bicarbonate 32 is metabolic alkalosis, because the pH is high and the bicarbonate is high. The carbon dioxide does not explain that last gas. Takeaway: The value that explains the pH names the problem: carbon dioxide for respiratory, bicarbonate for metabolic.",
     "columns": [
       {
         "id": "ra",
@@ -1934,7 +1934,7 @@
       "adrenal"
     ],
     "stem": "The nurse is caring for a client with adrenal insufficiency who has been vomiting and now has blood pressure 78/50. What should the nurse expect?",
-    "rationale": "An adrenal crisis needs fluids and steroid replacement as ordered. Insulin and a fluid restriction treat different problems. The nurse does not have the client walk to lower the pressure.",
+    "rationale": "Vomiting and a blood pressure of 78/50 in adrenal insufficiency are a crisis. The nurse expects fluids and steroid replacement as ordered, and calls for help now. A fluid restriction because the sodium might be low is the wrong direction in shock from vomiting. Restriction is used for fluid overload when the circulation is stable, which is not this picture. Checking a glucose and giving insulin coverage because vomiting often raises the glucose treats a different problem. A glucose check can be part of the workup. Insulin is for a high glucose, not for adrenal crisis. Giving the ordered fluid bolus and holding steroids until a stimulation test is finished delays steroid replacement during crisis. The test can be arranged when the client is stable. Steroid replacement is given as ordered now. Takeaway: Adrenal crisis with vomiting and shock needs fluids and steroid replacement as ordered, and a call now.",
     "options": [
       {
         "id": "a",
@@ -1944,17 +1944,17 @@
       {
         "id": "b",
         "text": "A fluid restriction, because the sodium might be low.",
-        "rationale": "This client is in shock from vomiting. Restriction is the wrong direction."
+        "rationale": "This client is in shock from vomiting, so a fluid restriction is the wrong direction. Restriction is used for fluid overload when the circulation is stable, which is not this picture."
       },
       {
         "id": "c",
-        "text": "A dose of insulin, because every low pressure is treated as diabetic ketoacidosis.",
-        "rationale": "Insulin is not the treatment for adrenal crisis."
+        "text": "Check a glucose and give insulin coverage, because vomiting often raises the glucose.",
+        "rationale": "A glucose check can be part of the workup. Insulin is not the treatment for adrenal crisis. Insulin is for a high glucose, which is a different problem."
       },
       {
         "id": "d",
-        "text": "Ambulation so the blood pressure rises with exercise.",
-        "rationale": "Walking a client with blood pressure 78/50 is unsafe."
+        "text": "Give the ordered fluid bolus and hold steroids until a stimulation test is finished.",
+        "rationale": "Fluids are needed, but steroids are not held for a stimulation test during crisis. The test can be arranged when the client is stable. Steroid replacement is given as ordered now."
       }
     ],
     "correct": "a"
@@ -1970,7 +1970,7 @@
       "dka"
     ],
     "stem": "The nurse is reviewing a record. Select the findings that support diabetic ketoacidosis rather than a routine high glucose after a meal.",
-    "rationale": "A glucose of 510 with large ketones, deep breathing, and a bicarbonate of 12 support ketoacidosis. An oxygen saturation of 97 percent does not cancel that picture, and it is not itself the finding to select as proof of ketoacidosis.",
+    "rationale": "Glucose of 510 mg/dL with large urine ketones, deep breathing at 30 breaths per minute, and bicarbonate of 12 mEq/L below the adult reference of 21 to 28 mEq/L support diabetic ketoacidosis rather than a routine high glucose after a meal. An oxygen saturation of 97 percent on room air does not prove or exclude ketoacidosis, so it is not a finding to select. The selected findings are the glucose with large ketones, the deep fast breathing, and the low bicarbonate. Takeaway: Very high glucose with large ketones, deep breathing, and a low bicarbonate support ketoacidosis, and a normal saturation does not cancel that picture.",
     "correct": [
       "glu",
       "breath",
@@ -1987,7 +1987,7 @@
         "id": "breath",
         "text": "Breathing is deep at 30 breaths per minute. ",
         "selectable": true,
-        "rationale": "Deep, fast breathing is the body blowing off acid."
+        "rationale": "Breathing that is deep at 30 breaths per minute is the body blowing off acid and supports ketoacidosis. An oxygen saturation of 97 percent does not cancel that finding."
       },
       {
         "id": "sat",
@@ -2014,27 +2014,27 @@
       "hypoglycemia"
     ],
     "stem": "The nurse is caring for a client who can swallow. The glucose is 48 mg/dL (adult reference about 70 to 99 mg/dL fasting; under about 70 mg/dL is treated as low) and the client is shaky. Place the actions in order.",
-    "rationale": "The client who can swallow gets about 15 grams of fast carbohydrate, a recheck in about 15 minutes, a repeat of the fast carbohydrate if the glucose is still low, and then a longer carbohydrate so it does not fall again.",
+    "rationale": "A client who can swallow, with glucose 48 mg/dL and shakiness, gets about 15 grams of fast carbohydrate first, then a recheck in about 15 minutes. If the glucose is still low and the client can still swallow, the fast carbohydrate is repeated. Once the glucose comes up, a longer-acting carbohydrate is given so it does not fall again. Giving the longer carbohydrate first, or rechecking before any fast carbohydrate, delays the treatment that raises the glucose. Repeating the fast dose before the recheck stacks sugar without knowing whether the first dose worked. The recheck decides whether a second fast dose is needed. Takeaway: For a client who can swallow, give about 15 grams of fast carbohydrate, recheck in about 15 minutes, repeat if still low, then give a longer carbohydrate.",
     "options": [
       {
         "id": "a",
         "text": "Give about 15 grams of fast carbohydrate.",
-        "rationale": "Fast sugar is the first step when the client can swallow."
+        "rationale": "About 15 grams of fast carbohydrate is the first step when the client can swallow and the glucose is 48 mg/dL. A longer carbohydrate comes after the glucose rises, not before the fast dose."
       },
       {
         "id": "b",
         "text": "Recheck the glucose in about 15 minutes.",
-        "rationale": "The recheck shows whether the first dose was enough."
+        "rationale": "The glucose is rechecked in about 15 minutes to show whether the first fast carbohydrate was enough. A second fast dose waits for that recheck."
       },
       {
         "id": "c",
         "text": "If the glucose is still low and the client can swallow, repeat the fast carbohydrate.",
-        "rationale": "A second fast dose is used when the recheck is still low."
+        "rationale": "If the recheck is still low and the client can swallow, the fast carbohydrate is repeated. That second dose is not given before the recheck."
       },
       {
         "id": "d",
         "text": "Once the glucose comes up, give a longer-acting carbohydrate.",
-        "rationale": "A longer carbohydrate helps keep the glucose from falling again."
+        "rationale": "Once the glucose comes up, a longer-acting carbohydrate helps keep it from falling again. That step follows the fast carbohydrate and the recheck."
       }
     ],
     "correct": [
@@ -2054,8 +2054,8 @@
     "tags": [
       "heart-failure"
     ],
-    "stem": "The nurse is caring for a client with heart failure who calls and says, 'My weight is up more than my plan says to report, and I am newly short of breath when I lie down.' What should the nurse say?",
-    "rationale": "A gain past the plan's amount plus new shortness of breath lying down is reported. The client does not stop the diuretic or add salt while waiting.",
+    "stem": "The nurse is caring for a client with heart failure who calls and says, 'My weight is up more than my plan says to report, and I am newly short of breath when I lie down.' What is the best response for the nurse to give?",
+    "rationale": "A weight gain past the client's own reporting threshold, plus new shortness of breath when lying down, is reported to the provider today. The diuretic is not stopped unless the provider says so. Stopping the diuretic tonight so the client does not lose too much fluid is the wrong direction for fluid gain and orthopnea. Holding it is reasonable only when the provider says so, such as for dehydration or a low potassium. Taking one extra diuretic tablet tonight and calling in the morning if the breathing is not better adds a dose that was not ordered and delays the call. An extra dose is given only if the provider orders it. Sleeping propped up tonight and calling tomorrow if the weight is still above the plan uses position as a reason to wait. Propping up may ease breathing for the moment. The plan already says to report this gain today. Takeaway: Report a weight gain past the client's threshold plus new orthopnea today, and do not stop or extra-dose the diuretic unless the provider says so.",
     "options": [
       {
         "id": "a",
@@ -2065,17 +2065,17 @@
       {
         "id": "b",
         "text": "Stop the diuretic tonight so you do not lose too much fluid.",
-        "rationale": "Stopping the diuretic is the wrong direction for fluid gain and orthopnea."
+        "rationale": "Stopping the diuretic is the wrong direction for fluid gain and shortness of breath when lying down. Holding it is reasonable only when the provider says so, such as for dehydration or a low potassium."
       },
       {
         "id": "c",
-        "text": "Add salt at dinner so your energy improves.",
-        "rationale": "Extra salt worsens the fluid gain."
+        "text": "Take one extra diuretic tablet tonight and call in the morning if the breathing is not better.",
+        "rationale": "An extra tablet is not part of the instruction to report this gain. The call happens today. An extra dose is given only if the provider orders it."
       },
       {
         "id": "d",
-        "text": "Wait for the next routine visit next month, because weight goals differ for every person.",
-        "rationale": "The client's own plan already named an amount to report. Waiting a month is not that plan."
+        "text": "Sleep propped up tonight and call tomorrow if the weight is still above your plan.",
+        "rationale": "Propping up may ease breathing for the moment, but the plan already says to report this gain. Tomorrow is later than that plan. Position is comfort, not a reason to delay the call."
       }
     ],
     "correct": "a"
@@ -2091,7 +2091,7 @@
       "shock"
     ],
     "stem": "The nurse is reviewing the client record. Complete the statement about early shock.",
-    "rationale": "Blood pressure can still look acceptable while a client in early shock has a fast heart rate, a fast respiratory rate, and falling urine. Waiting for a crash number wastes time. Cool clammy skin is common in most types. A normal blood pressure alone does not mean the client is safe.",
+    "rationale": "In early shock the blood pressure can still look acceptable while the heart rate and respiratory rate rise and the urine output falls, so the nurse calls for help now rather than waiting for a crash number. The statement that the blood pressure is the first number to fall, before the heart rate changes, reverses the usual order. The heart rate usually rises while the pressure still looks acceptable. A pressure that can no longer be measured is a late finding. The statement that the blood pressure must be lowered before the fast heart rate is addressed treats early shock as high blood pressure. Early shock is not treated by lowering the pressure. Repeating the vital signs in one hour and calling if the urine output is still falling waits past the early window. Repeating vital signs is part of care while help is already on the way, not a reason to delay the call. Having the client sit on the side of the bed to see if the pressure changes is an orthostatic check for a stable client. It is unsafe when early shock is the concern. The nurse calls for help and stays with the client. Takeaway: In early shock, call now while the pressure can still look acceptable, and do not wait for the pressure to crash.",
     "parts": [
       {
         "kind": "text",
@@ -2108,13 +2108,13 @@
           },
           {
             "id": "zero",
-            "text": "is always too low to measure",
-            "rationale": "A unmeasurable pressure is late, not the early picture."
+            "text": "is the first number to fall, before the heart rate changes",
+            "rationale": "The heart rate usually rises while the pressure still looks acceptable. A pressure that can no longer be measured is a late finding, not the early picture."
           },
           {
             "id": "high",
-            "text": "is the only sign that matters",
-            "rationale": "Pressure is not the only sign, and it may still look acceptable."
+            "text": "must be lowered before the fast heart rate is addressed",
+            "rationale": "Early shock is not treated by lowering the pressure. The pressure may still look acceptable. The nurse acts on the fast rate, the fast breathing, and the falling urine."
           }
         ]
       },
@@ -2129,17 +2129,17 @@
           {
             "id": "now",
             "text": "call for help now rather than wait for a crash number",
-            "rationale": "Early signs are the time to act."
+            "rationale": "The nurse calls for help now, while the heart rate and respiratory rate are rising and the urine output is falling, rather than waiting for a crash number. An hour of watching misses that early window."
           },
           {
             "id": "wait",
-            "text": "wait until the systolic pressure is under 70",
-            "rationale": "Waiting for a crash number misses the hour when treatment helps."
+            "text": "repeat the vital signs in one hour and call if the urine output is still falling",
+            "rationale": "An hour of waiting misses early treatment. Repeating vital signs is part of care while help is already on the way, not a reason to delay the call."
           },
           {
             "id": "walk",
-            "text": "have the client walk to raise the pressure",
-            "rationale": "Walking a client in shock is unsafe."
+            "text": "have the client sit on the side of the bed to see if the pressure changes",
+            "rationale": "Sitting on the edge of the bed is an orthostatic check for a stable client. It is unsafe when early shock is the concern. The nurse calls for help and stays with the client."
           }
         ]
       },
@@ -2164,7 +2164,7 @@
       "folic-acid"
     ],
     "stem": "The nurse is caring for a client who may become pregnant and asks which supplement to start now. Which response is best?",
-    "rationale": "People who could become pregnant are usually taught 400 micrograms of folic acid daily before conception. A higher dose is a provider decision after a prior neural tube defect. Large doses of vitamin A are not the substitute.",
+    "rationale": "A client who may become pregnant is usually taught 400 micrograms of folic acid daily, unless a prescriber has ordered a higher dose. Skipping supplements until the second trimester misses the reason to start folic acid before conception and in early pregnancy. Taking a large dose of vitamin A each day instead avoids the teaching and uses a vitamin that is not the substitute. Large doses of vitamin A are avoided. Saying folic acid replaces vitamin B12, so no other vitamin is ever needed, confuses folic acid with treatment of vitamin B12 deficiency. Folic acid is not a reason to ignore other prescribed vitamins. Takeaway: Start 400 micrograms of folic acid daily before conception unless a prescriber has ordered a different dose, and do not substitute a large dose of vitamin A.",
     "options": [
       {
         "id": "a",
@@ -2174,12 +2174,12 @@
       {
         "id": "b",
         "text": "Skip supplements until the second trimester.",
-        "rationale": "The point of folic acid is to start before conception and in early pregnancy."
+        "rationale": "Skipping supplements until the second trimester misses the point of folic acid, which is to start before conception and in early pregnancy. A later start is not the preconception teaching."
       },
       {
         "id": "c",
         "text": "Take a large dose of vitamin A each day instead.",
-        "rationale": "Large doses of vitamin A are avoided. They do not replace folic acid."
+        "rationale": "Large doses of vitamin A are avoided and do not replace folic acid. The usual teaching before conception is 400 micrograms of folic acid daily unless a prescriber has ordered a higher dose."
       },
       {
         "id": "d",
@@ -2200,32 +2200,32 @@
       "safe-sleep"
     ],
     "stem": "The nurse is teaching a parent about sleep for a healthy newborn. Which statements should the nurse include? Select all that apply.",
-    "rationale": "The baby sleeps on the back, on a firm mattress, in the parents' room and not in the adult bed. Bumpers and weighted products stay out. Swaddling for sleep stops once the baby shows signs of rolling.",
+    "rationale": "A healthy newborn sleeps on the back on a firm mattress, shares the parents' room and not the adult bed, and is not swaddled for sleep once signs of rolling appear. Padded bumpers so the baby cannot touch the slats are not part of a safe crib. A weighted blanket over the baby all night is not used for infant sleep. Back sleeping, room-sharing without bed-sharing, and stopping the swaddle at the first signs of rolling are the statements to include. Takeaway: Safe newborn sleep is on the back, on a firm surface, in the parents' room and not in the adult bed, without bumpers, weighted products, or a swaddle once rolling starts.",
     "options": [
       {
         "id": "a",
         "text": "Place the baby on the back on a firm mattress.",
-        "rationale": "Back sleeping on a firm surface is the core teaching."
+        "rationale": "The baby is placed on the back on a firm mattress, which is the core sleep teaching. Bumpers and a weighted blanket are not part of that surface."
       },
       {
         "id": "b",
         "text": "Share the room, and do not share the adult bed.",
-        "rationale": "Room-sharing without bed-sharing is the teaching."
+        "rationale": "The baby shares the parents' room and does not share the adult bed. Room-sharing is the teaching. Bed-sharing is not."
       },
       {
         "id": "c",
         "text": "Use padded bumpers so the baby cannot touch the slats.",
-        "rationale": "Bumpers are not part of a safe crib."
+        "rationale": "Padded bumpers so the baby cannot touch the slats are not part of a safe crib. A firm mattress without bumpers is the surface."
       },
       {
         "id": "d",
         "text": "Keep a weighted blanket over the baby all night.",
-        "rationale": "Weighted products are not used for infant sleep."
+        "rationale": "A weighted blanket over the baby all night is not used for infant sleep. A firm, uncluttered surface is the sleep setup."
       },
       {
         "id": "e",
         "text": "Stop swaddling for sleep once the baby shows signs of rolling.",
-        "rationale": "A baby who can roll is not swaddled for sleep."
+        "rationale": "Swaddling for sleep stops once the baby shows signs of rolling. A swaddle may be used earlier, when the baby cannot roll, and it is not the sleep plan after rolling starts."
       }
     ],
     "correct": [
@@ -2244,8 +2244,8 @@
     "tags": [
       "development"
     ],
-    "stem": "The nurse is checking a 6-month-old who cannot hold the head steady when pulled to sit. The parent asks if that can wait until the child is 3 years old. What should the nurse say?",
-    "rationale": "Steady head control is expected by about 4 months. Poor head control at 6 months needs evaluation. Walking is not expected at 6 months, and that is a different question.",
+    "stem": "The nurse is checking a 6-month-old who cannot hold the head steady when pulled to sit. The parent asks if that can wait until the child is 3 years old. What is the best response for the nurse to give?",
+    "rationale": "Steady head control is expected by about 4 months, so a 6-month-old who cannot hold the head steady when pulled to sit is evaluated now and does not wait until age 3. Rechecking head control at the 9-month visit if the infant is sitting with support is late for a skill expected by about 4 months. A later recheck is reasonable for a skill that is on time. Saying head lag at 6 months is expected if the infant was born a few weeks early uses a history the question does not give. A preterm history is for the provider to weigh. It is not a reason for the nurse to delay. Comparing the infant with an older sibling's timeline before making a referral uses the sibling as the expected age. Head control at 6 months is compared with about 4 months. Family history can be shared with the provider along with the referral. Walking is not expected at 6 months, and that is a different milestone from head control. Takeaway: Poor head control at 6 months is evaluated now, because head control is expected by about 4 months.",
     "options": [
       {
         "id": "a",
@@ -2254,18 +2254,18 @@
       },
       {
         "id": "b",
-        "text": "Walking is also required at 6 months, so both delays are the same emergency.",
-        "rationale": "Walking is not expected at 6 months. Head control is the finding that is late."
+        "text": "Recheck head control at the 9-month visit if the infant is sitting with support.",
+        "rationale": "Nine months is late for a skill expected by about 4 months. A later recheck is reasonable for a skill that is on time. This infant needs evaluation now."
       },
       {
         "id": "c",
-        "text": "Head control is not expected until the child starts school.",
-        "rationale": "School age is far past the expected time for head control."
+        "text": "Head lag at 6 months is expected if the infant was born a few weeks early.",
+        "rationale": "The question does not say this infant was born early. Head control is expected by about 4 months. A preterm history is for the provider to weigh. It is not a reason for the nurse to delay."
       },
       {
         "id": "d",
-        "text": "A sunken fontanelle is the only developmental finding that matters.",
-        "rationale": "Head control is its own finding. A fontanelle is a different assessment."
+        "text": "Compare the infant with an older sibling's timeline before making a referral.",
+        "rationale": "A sibling's timeline is not the expected age. Head control at 6 months is compared with about 4 months. Family history can be shared with the provider along with the referral."
       }
     ],
     "correct": "a"
@@ -2281,7 +2281,7 @@
       "grief"
     ],
     "stem": "The nurse is caring for a client whose parent died 10 days ago. The client says, 'I should have been there. I cannot forgive myself.' What is the best response?",
-    "rationale": "Guilt is common in early grief. The nurse does not assign a deadline or tell the client the feeling is wrong. An invitation to talk is the response.",
+    "rationale": "Guilt ten days after a parent's death is a common part of early grief. The response that names the guilt and asks whether the client would like to tell more about the parent invites talk without rushing it. Saying ten days is still early, so try not to keep describing that guilt, uses the early timing as a reason to limit the story. Ten days is a reason to listen. Saying the client could not have changed it and switching to the arrangements tells the client the guilt is unnecessary and leaves the feeling. Practical plans can be discussed when the client asks. The offer now is to say more about the parent. Saying many people feel this at first, so the client does not need to go over it again, names that guilt is common and then removes the invitation to talk. Takeaway: Name early grief and invite the client to say more, and do not limit the story, switch to arrangements, or close the subject.",
     "options": [
       {
         "id": "a",
@@ -2290,18 +2290,18 @@
       },
       {
         "id": "b",
-        "text": "'You should be finished with that feeling by now.'",
-        "rationale": "Grief has no required timetable."
+        "text": "'Ten days is still early, so try not to keep describing that guilt.'",
+        "rationale": "Ten days is early, which is a reason to listen, not a reason to limit the story. Asking the client to stop describing the feeling shuts the talk down."
       },
       {
         "id": "c",
-        "text": "'You are right to blame yourself. You should have visited.'",
-        "rationale": "Adding blame is not support."
+        "text": "'You could not have changed it. Let's talk about the arrangements instead.'",
+        "rationale": "Telling the client the guilt is unnecessary, then switching to arrangements, leaves the feeling. Practical plans can be discussed when the client asks. The offer now is to say more about the parent."
       },
       {
         "id": "d",
-        "text": "'Let's list the lunch menu instead of talking about this.'",
-        "rationale": "Changing the subject shuts the client down."
+        "text": "'Many people feel this at first, so you do not need to go over it again.'",
+        "rationale": "Saying that guilt is common is only half of a useful response. Telling the client not to go over it removes the invitation to talk."
       }
     ],
     "correct": "a"
@@ -2317,32 +2317,32 @@
       "delirium"
     ],
     "stem": "The nurse is caring for an older client who was alert yesterday and is now inattentive, picking at the air, with a fever and a new cough. Which actions should the nurse include? Select all that apply.",
-    "rationale": "A sudden change with fever and a cough is delirium until the cause is treated. The nurse looks for the cause, keeps the client safe, and does not call it a new lifelong dementia or give a sedative as the only step.",
+    "rationale": "An older client who was alert yesterday and is now inattentive, picking at the air, with a fever and a new cough is treated as an acute change. The nurse looks for the cause, including the fever and cough, keeps the client safe from falls while attention is poor, and tells the provider about the new confusion and the fever together. Telling the family this is a new lifelong dementia that cannot improve labels a one-day change with a fever as permanent. Asking for a sedative so the client will rest, and reassessing the confusion in the morning, can worsen delirium and waits too long for a new fever with a new cough. Rest medicine is a later provider decision after the cause is being treated and the client is safe. Takeaway: A sudden change with fever and a cough is delirium until the cause is addressed, and it is not labeled lifelong dementia or treated with a sedative instead of that search.",
     "options": [
       {
         "id": "a",
         "text": "Treat this as an acute change and look for the cause, including the fever and cough.",
-        "rationale": "Delirium is sudden and has a cause. Infection is one cause."
+        "rationale": "A one-day change from alert to inattentive, with fever and a new cough, is treated as delirium with a cause. Infection is one cause to look for. It is not labeled lifelong dementia."
       },
       {
         "id": "b",
         "text": "Keep the client safe from falls while attention is poor.",
-        "rationale": "Inattention and picking at the air raise the chance of a fall."
+        "rationale": "Inattention and picking at the air raise the chance of a fall, so the client is kept safe while the cause is sought. A sedative is not the safety plan."
       },
       {
         "id": "c",
         "text": "Tell the family this is a new lifelong dementia and cannot improve.",
-        "rationale": "A one-day change with a fever is not labeled lifelong dementia."
+        "rationale": "Telling the family this is a new lifelong dementia that cannot improve mislabels a one-day change with a fever. Delirium is treated by looking for the cause, including the cough."
       },
       {
         "id": "d",
-        "text": "Give a sedative and leave the client alone as the only plan.",
-        "rationale": "A sedative without a search for the cause can worsen the picture."
+        "text": "Ask for a sedative so the client will rest, and reassess the confusion in the morning.",
+        "rationale": "A sedative without a search for the cause can worsen delirium, and morning is too late for a new fever with a new cough. Rest medicine is a later provider decision after the cause is being treated and the client is safe."
       },
       {
         "id": "e",
         "text": "Tell the provider about the new confusion and the fever together.",
-        "rationale": "Both findings are reported together."
+        "rationale": "The provider is told about the new confusion and the fever together. Reporting only one of them misses the acute picture."
       }
     ],
     "correct": [
@@ -2362,7 +2362,7 @@
       "suicide"
     ],
     "stem": "The nurse is caring for a client who has been hopeless for weeks and now says, 'I will not be a problem after tonight.' What should the nurse do first?",
-    "rationale": "A sudden statement that the client will not be a problem is a suicide warning. The nurse stays, asks directly about a plan, and does not leave the client alone or praise the calm as recovery.",
+    "rationale": "A client who has been hopeless for weeks and now says they will not be a problem after tonight needs the nurse to stay and ask directly whether they have a plan to die. Praising the calm mood and reducing observation because the hopelessness has lifted treats a sudden calm as recovery. A sudden calm after hopelessness can mean a decision to die. Asking the client to sign a no-harm form and checking again at the end of the shift does not replace staying and asking about a plan. A form can be one part of a safety plan after the nurse has stayed, asked directly, and told the team. Telling the provider at the end of the shift if the client still says tonight will end the problem waits too long. A later update is reasonable after the provider has already been told and the client is not left alone. Takeaway: Stay and ask directly about a plan to die, and do not treat a sudden calm, a signed form, or an end-of-shift report as the first response.",
     "options": [
       {
         "id": "a",
@@ -2372,17 +2372,17 @@
       {
         "id": "b",
         "text": "Praise the calm mood and reduce observation, because the hopelessness has lifted.",
-        "rationale": "A sudden calm after hopelessness can mean a decision to die, not recovery."
+        "rationale": "Praising the calm mood and reducing observation treats a sudden calm as recovery. After weeks of hopelessness, a calm statement that tonight will end the problem can mean a decision to die. Observation is reduced only after a direct assessment and a safety plan."
       },
       {
         "id": "c",
-        "text": "Promise to keep the statement a secret from the rest of the team.",
-        "rationale": "A suicide warning is not kept secret."
+        "text": "Ask the client to sign a no-harm form, then check again at the end of the shift.",
+        "rationale": "A signed form does not replace staying and asking about a plan. It can be one part of a safety plan after the nurse has stayed, asked directly, and told the team."
       },
       {
         "id": "d",
-        "text": "Tell the client to think more positively and change the subject.",
-        "rationale": "A positive-thinking lecture misses the warning."
+        "text": "Tell the provider at the end of the shift if the client still says tonight will end the problem.",
+        "rationale": "The end of the shift is too late for this statement. A later update is reasonable after the provider has already been told and the client is not left alone."
       }
     ],
     "correct": "a"
@@ -2399,7 +2399,7 @@
       "hemiparesis"
     ],
     "stem": "The nurse is helping a client who has a weak right arm and a strong left arm put on a button-front shirt. Which method should the nurse use?",
-    "rationale": "The shirt goes onto the weak arm first, so the strong arm can help with the rest. Taking the shirt off starts with the strong arm. The nurse does not pull the weak shoulder past comfort or leave the client flat while dressing.",
+    "rationale": "A button-front shirt goes onto the weak right arm first, then the strong left arm, so the strong arm can finish the task. Putting the shirt on the strong left arm first, then the weak right arm, is the order for taking a shirt off, not for putting one on. Having the client lie flat and pull both sleeves on at the same time strains the weak shoulder. The client sits up as able, and the weak arm goes into the sleeve first. Waiting to dress the client until the weak arm is strong enough to manage the buttons delays dressing that can be done with help today. Therapy may coach the method. The nurse still dresses the weak arm first. Takeaway: Dress the weak arm first and the strong arm second, and undress in the reverse order.",
     "options": [
       {
         "id": "a",
@@ -2408,18 +2408,18 @@
       },
       {
         "id": "b",
-        "text": "Put the shirt on the strong left arm first and leave the weak arm out.",
-        "rationale": "Skipping the weak arm is not how the shirt is put on."
+        "text": "Put the shirt on the strong left arm first, then the weak right arm.",
+        "rationale": "That order is how a shirt is taken off, not how it is put on. Dressing starts on the weak side so the strong arm can finish the task."
       },
       {
         "id": "c",
-        "text": "Pull both arms through at once while the client lies flat.",
-        "rationale": "A flat position and a hard pull on the weak shoulder are not the method."
+        "text": "Have the client lie flat and pull both sleeves on at the same time.",
+        "rationale": "A flat position and a pull on both arms strain the weak shoulder. The client sits up as able, and the weak arm goes into the sleeve first."
       },
       {
         "id": "d",
-        "text": "Tell the client that dressing is not allowed until the weak arm is fully strong.",
-        "rationale": "The client dresses with help. Waiting for full strength is not required."
+        "text": "Wait to dress the client until the weak arm is strong enough to manage the buttons.",
+        "rationale": "Dressing with help does not wait for full strength. Therapy may coach the method. The nurse still dresses the weak arm first today."
       }
     ],
     "correct": "a"
@@ -2435,27 +2435,27 @@
       "feeding-tube"
     ],
     "stem": "The nurse is giving one medication through a feeding tube that was already confirmed by the policy. The drug instructions say to pause the feeding. Place the actions in order.",
-    "rationale": "The feeding is paused as the instructions say, the tube is flushed, the one drug is given, and the tube is flushed again. Extended-release tablets are not crushed, and drugs are not mixed into the formula bag.",
+    "rationale": "The feeding is paused for the time the drug instructions require, the tube is flushed with water as the policy says, the one medication is given, and the tube is flushed again. Giving the drug before the pause lets it sit in formula when the instructions say to pause. Skipping the first flush lets the drug stick before the dose. Giving more than one drug at once, or crushing an extended-release tablet into the formula bag, is not this sequence. One drug is given at a time after the pause and the flush. The second flush clears the dose. Restarting the feeding before that flush leaves drug in the tube. Takeaway: Pause the feeding as the instructions say, flush, give one drug, and flush again.",
     "options": [
       {
         "id": "a",
         "text": "Pause the feeding for the time the drug instructions require.",
-        "rationale": "Some drugs cannot sit in formula. The instructions set the pause."
+        "rationale": "The feeding is paused for the time the drug instructions require because some drugs cannot sit in formula. The pause comes before the flush and the dose."
       },
       {
         "id": "b",
         "text": "Flush the tube with water as the policy says.",
-        "rationale": "A flush keeps the drug from sticking before the dose."
+        "rationale": "The tube is flushed with water as the policy says so the drug does not stick to formula left in the tube. That flush comes after the pause and before the dose."
       },
       {
         "id": "c",
         "text": "Give the one medication.",
-        "rationale": "One drug is given at a time."
+        "rationale": "One medication is given after the pause and the flush. A second drug, or a drug mixed into the formula bag, is not this step."
       },
       {
         "id": "d",
         "text": "Flush the tube again.",
-        "rationale": "The second flush clears the dose."
+        "rationale": "The tube is flushed again after the dose so the drug is cleared from the tube. Restarting the feeding before that flush leaves drug in the tube."
       }
     ],
     "correct": [
@@ -2475,8 +2475,8 @@
     "tags": [
       "swallow"
     ],
-    "stem": "The nurse is caring for a client who coughed and had a wet voice during a swallow screen. Breakfast has arrived. What should the nurse do?",
-    "rationale": "A failed swallow screen means nothing by mouth until the plan is updated. The nurse does not thicken liquids on their own or send the tray in because the client is hungry.",
+    "stem": "The nurse is caring for a client who coughed and had a wet voice during a swallow screen. Breakfast has arrived. What should the nurse do first?",
+    "rationale": "Coughing and a wet voice during a swallow screen mean the screen was not passed, so the client takes nothing by mouth until the swallow plan is updated, even though breakfast has arrived. Starting thickened liquids without an order so the tray is not wasted uses a texture that was not ordered. Thickened liquids are used when the swallow plan sets that texture. Offering a few sips of water while watching closely because the cough was brief is still oral intake after a failed screen. Watching does not make those sips safe. Water is used only after the updated plan allows it. Serving the breakfast tray and requesting a speech evaluation for later today feeds the client before the plan changes. The evaluation is useful, and it is requested while the client takes nothing by mouth. Takeaway: A failed swallow screen means nothing by mouth until the plan is updated, and the tray waits.",
     "options": [
       {
         "id": "a",
@@ -2486,17 +2486,17 @@
       {
         "id": "b",
         "text": "Start thickened liquids without an order so the tray is not wasted.",
-        "rationale": "The nurse does not invent a texture."
+        "rationale": "The nurse does not start a texture that was not ordered. Thickened liquids are used when the swallow plan sets that texture."
       },
       {
         "id": "c",
-        "text": "Have the client drink water quickly to wash the food down.",
-        "rationale": "Water after a failed screen can go into the airway."
+        "text": "Offer a few sips of water while watching closely, because the cough was brief.",
+        "rationale": "Watched sips are still oral intake after a failed screen. Watching does not make them safe. Water is used only after the updated plan allows it."
       },
       {
         "id": "d",
-        "text": "Document the cough at the end of the shift and serve the tray now.",
-        "rationale": "The cough is acted on now, and the tray waits."
+        "text": "Serve the breakfast tray and request a speech evaluation for later today.",
+        "rationale": "The tray waits. The evaluation is useful, and it is requested while the client takes nothing by mouth. Serving food now is how the client aspirates."
       }
     ],
     "correct": "a"
@@ -2512,27 +2512,27 @@
       "chest-tube"
     ],
     "stem": "The nurse is caring for a client with a chest tube. The drainage suddenly stops, and the client becomes short of breath. What should the nurse do first?",
-    "rationale": "A sudden stop in drainage with shortness of breath can mean a kink or a clot in the tubing. The nurse checks the tubing and the client, and does not clamp the tube or milk it as the first action.",
+    "rationale": "A chest tube that suddenly stops draining, in a client who becomes short of breath, can mean a kink or a clot in the tubing. The nurse checks the tubing for a kink or a dependent loop and stays with the client. Clamping the tube so the drainage system can rest can turn an air leak into tension and is not the first step. Clamping is a brief, ordered step for changing the system, not the response to sudden stoppage and shortness of breath. Stripping and milking the tubing vigorously to force the fluid out is not the first action and can raise pressure in the chest. Gentle troubleshooting of a visible clot is a later, ordered technique, not vigorous stripping. Raising the drainage system to the level of the mattress so the fluid does not have to travel downward puts the system too high. The system stays below the chest so gravity can drain it. Raising it does not restore drainage. Takeaway: When chest-tube drainage stops and the client is short of breath, look for a kink or a dependent loop and stay, and do not clamp, strip, or raise the system.",
     "options": [
       {
         "id": "a",
         "text": "Check the tubing for a kink or a dependent loop, and stay with the client who is short of breath.",
-        "rationale": "A mechanical block is looked for while the client in distress is not left."
+        "rationale": "A kink or a dependent loop is looked for while the nurse stays with the client who is short of breath. That check comes before clamping, stripping, or raising the system."
       },
       {
         "id": "b",
         "text": "Clamp the tube so the drainage system can rest.",
-        "rationale": "Clamping can turn an air leak into tension. It is not the first step."
+        "rationale": "Clamping the tube so the system can rest can turn an air leak into tension and is not the first step. A brief clamp is used only when a system change is ordered, not when drainage has suddenly stopped."
       },
       {
         "id": "c",
         "text": "Strip and milk the tubing vigorously to force the fluid out.",
-        "rationale": "Aggressive stripping is not the first action and can raise pressure in the chest."
+        "rationale": "Stripping and milking the tubing vigorously is not the first action and can raise pressure in the chest. A visible kink or a dependent loop is checked first. Ordered troubleshooting of a clot comes later, and it is not vigorous stripping."
       },
       {
         "id": "d",
-        "text": "Lower the drainage system above the chest so it drains uphill.",
-        "rationale": "The system stays below the chest. Raising it does not restore drainage."
+        "text": "Raise the drainage system to the level of the mattress so the fluid does not have to travel downward.",
+        "rationale": "The drainage system stays below the chest so gravity can empty the tube. Raising it to mattress level can return fluid toward the client and does not restore a stopped tube."
       }
     ],
     "correct": "a"
@@ -2548,7 +2548,7 @@
       "compartment"
     ],
     "stem": "The nurse is caring for a client in a new leg cast. Which findings require follow-up for compartment syndrome? Select all that apply.",
-    "rationale": "Pain that increases when the toes are moved, and numbness, are followed up even when the pulse is still present. Loss of the pulse is late. Stable mild itching and a request for a blanket are not the syndrome.",
+    "rationale": "Pain that is worse when the toes are passively stretched, new numbness in the toes even when the pulse is still present, and a pulse that was present an hour ago and can no longer be felt require follow-up for compartment syndrome. Mild itching under the cast that is unchanged from yesterday is not the syndrome. Toes that are warm and pink, with brisk capillary refill, are the expected finding and do not require follow-up for compartment syndrome. A present pulse does not rule the problem out when stretch pain or new numbness is there. Pulselessness is late and still requires immediate follow-up. Takeaway: Follow up on pain with passive stretch, new numbness, and a lost pulse, and do not wait for the pulse to disappear before acting on the earlier signs.",
     "options": [
       {
         "id": "a",
@@ -2563,17 +2563,17 @@
       {
         "id": "c",
         "text": "Mild itching under the cast that is unchanged from yesterday.",
-        "rationale": "Stable mild itching is not compartment syndrome."
+        "rationale": "Mild itching under the cast that is unchanged from yesterday is not compartment syndrome. Pain with passive stretch, new numbness, and a lost pulse are the findings that need follow-up."
       },
       {
         "id": "d",
-        "text": "The client asks for a second blanket.",
-        "rationale": "A request for a blanket is not a sign of compartment syndrome."
+        "text": "Toes that are warm and pink, with brisk capillary refill.",
+        "rationale": "Warm pink toes with brisk refill are the expected finding. They do not require follow-up for compartment syndrome. Pain with stretch, new numbness, and a lost pulse do."
       },
       {
         "id": "e",
         "text": "The pulse that was present an hour ago can no longer be felt.",
-        "rationale": "Pulselessness is late and still requires immediate follow-up."
+        "rationale": "A pulse that can no longer be felt is a late sign of compartment syndrome and still requires immediate follow-up. The nurse does not wait for that loss before acting on stretch pain or new numbness."
       }
     ],
     "correct": [
@@ -2592,28 +2592,28 @@
     "tags": [
       "contrast"
     ],
-    "stem": "The nurse is caring for a client who is scheduled for a scan with intravenous contrast and says, 'The last contrast made my throat tight and I wheezed.' What should the nurse do?",
-    "rationale": "A prior reaction with throat tightness and wheezing is reported before the contrast is given. The nurse does not promise the scan is always safe or give the contrast to stay on schedule.",
+    "stem": "The nurse is caring for a client who is scheduled for a scan with intravenous contrast and says, 'The last contrast made my throat tight and I wheezed.' What should the nurse do first?",
+    "rationale": "A prior contrast reaction with throat tightness and wheezing is reported before another dose, so the nurse holds the contrast and tells the provider. Telling the client a repeat reaction is unlikely and checking vital signs every 15 minutes during the injection does not make a prior airway reaction safe. Monitoring is used when the provider has already chosen a plan. This dose is held. Giving the contrast slowly and stopping it if the throat starts to feel tight is a trial exposure. Stopping after symptoms start means the contrast was already given. The provider is told before any contrast. Documenting the history and letting the technologist decide whether to inject leaves the provider out of a prior airway reaction. The history is documented, and the contrast is held until the provider makes a plan. Takeaway: Hold contrast and tell the provider about a prior reaction with throat tightness and wheezing before any injection.",
     "options": [
       {
         "id": "a",
         "text": "Hold the contrast and tell the provider about the prior throat tightness and wheezing.",
-        "rationale": "A prior airway reaction is reported before another dose."
+        "rationale": "Throat tightness and wheezing after the last contrast are reported before another dose, so the contrast is held and the provider is told. A slow injection or closer vital signs do not replace that call."
       },
       {
         "id": "b",
-        "text": "Tell the client that contrast never causes a second reaction.",
-        "rationale": "A past reaction can happen again. The nurse does not promise otherwise."
+        "text": "Tell the client a repeat reaction is unlikely and check vital signs every 15 minutes during the injection.",
+        "rationale": "Closer vital signs do not make a prior airway reaction safe. Monitoring is used when the provider has already chosen a plan. This dose is held."
       },
       {
         "id": "c",
-        "text": "Give the contrast now so the schedule is kept.",
-        "rationale": "The schedule does not override a prior airway reaction."
+        "text": "Give the contrast slowly and stop it if the throat starts to feel tight.",
+        "rationale": "A slow rate is not a trial for a client who previously wheezed and had throat tightness. Stopping after symptoms start means the exposure already happened. The provider is told before any contrast."
       },
       {
         "id": "d",
-        "text": "Offer diphenhydramine from the medication room without an order and then start the contrast.",
-        "rationale": "The nurse does not invent a pretreatment and then give the contrast."
+        "text": "Document the history and let the technologist decide whether to inject.",
+        "rationale": "The technologist does not replace the provider after a prior airway reaction. The history is documented, and the contrast is held until the provider makes a plan."
       }
     ],
     "correct": "a"

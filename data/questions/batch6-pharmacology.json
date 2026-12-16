@@ -11,7 +11,7 @@
       "amoxicillin"
     ],
     "stem": "A child weighs 15 kg. The order is amoxicillin 40 mg/kg/day in two divided doses. The bottle is 400 mg per 5 mL. How many mL should the nurse give for one dose? Round the final answer to 2 decimal places.",
-    "rationale": "Fifteen kilograms times 40 mg is 600 mg per day. Half of that is 300 mg per dose. The bottle has 80 mg per mL, and 300 divided by 80 is 3.75 mL.",
+    "rationale": "Fifteen kilograms times 40 mg/kg/day is 600 mg/day. Half of that, for two divided doses, is 300 mg. The bottle has 400 mg in 5 mL, which is 80 mg/mL, and 300 divided by 80 is 3.75 mL. Giving the full daily 600 mg in one dose, or dividing 300 by 400 without using the 5 mL, does not match one dose. Takeaway: Multiply mg/kg/day by the weight, divide by the number of doses, then divide that milligram dose by the mg in each milliliter.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -40,7 +40,7 @@
       "gravity"
     ],
     "stem": "An order is 500 mL of fluid over 6 hours by gravity tubing. The drop factor is 20 gtt/mL. How many drops per minute should the nurse set? Round the final answer to a whole number.",
-    "rationale": "Five hundred milliliters over 6 hours is about 83.3 mL per hour. Times 20 drops per mL, divided by 60, is 27.8, which rounds to 28 drops per minute.",
+    "rationale": "Five hundred milliliters over 6 hours is about 83.3 mL per hour. Times 20 drops per mL, divided by 60, is 27.8, which rounds to 28 drops per minute. Forgetting to divide by 60, using a drop factor that is not on this tubing, or setting a pump rate in mL/hr does not answer a gravity question. Takeaway: Hourly volume times the tubing drop factor, divided by 60, is the gravity rate in whole drops per minute.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -69,7 +69,7 @@
       "bleeding"
     ],
     "stem": "The nurse is reviewing a client's warfarin order. The order lists a target INR of 2 to 3. The client reports black stools, and the dose is due now. Which action should the nurse take?",
-    "rationale": "The INR is above the target written on this order, and black stools can mean bleeding. The dose is held and the provider is notified. The nurse does not give the tablet or start vitamin K without an order.",
+    "rationale": "The laboratory exhibit shows an INR of 5.2 today, above the target of 2 to 3 on the order, and the client reports black stools. The parenthetical range on the report is the untreated adult reference, not this client's goal. The nurse holds the dose, assesses the bleeding, and notifies the provider. Giving the dose because none was missed this week continues anticoagulation while the INR is high and the client may be bleeding. Vitamin K from floor stock without an order is not the nurse's next step. Giving today's dose and adding extra vitamin K foods does not treat a high INR with possible bleeding. Takeaway: Hold warfarin and call the provider when the INR is above the ordered target and black stools suggest bleeding.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -85,22 +85,22 @@
       {
         "id": "hold",
         "text": "Hold the dose, assess the bleeding, and notify the provider.",
-        "rationale": "An INR above the stated target plus black stools is a reason to hold and call. The nurse does not treat it alone."
+        "rationale": "An INR of 5.2 is above the ordered target of 2 to 3, and black stools can mean bleeding. The dose is held, the bleeding is assessed, and the provider is notified. The nurse does not treat that bleeding alone."
       },
       {
         "id": "give",
-        "text": "Give the dose because the client has not missed one this week.",
-        "rationale": "A high INR and signs of bleeding are reasons to hold, not reasons to stay on schedule."
+        "text": "Give the dose, because no dose was missed this week, and recheck the INR at the next scheduled lab.",
+        "rationale": "Giving the scheduled dose when the INR is 5.2 and the client has black stools continues anticoagulation during possible bleeding. Giving the daily dose is reasonable when the INR is inside the ordered target and there is no sign of bleeding."
       },
       {
         "id": "vitamin",
         "text": "Give a vitamin K tablet from the floor stock without an order.",
-        "rationale": "Vitamin K is not given from stock without a provider order."
+        "rationale": "Vitamin K is not taken from floor stock without a provider order. It is reasonable when the provider orders it for serious bleeding."
       },
       {
         "id": "double",
-        "text": "Give two doses so the INR comes back into range faster.",
-        "rationale": "More warfarin would push the INR higher. The direction of the problem is the opposite."
+        "text": "Give today's dose and have the client eat extra vitamin K foods so the INR drifts down by morning.",
+        "rationale": "Today's dose plus a sudden increase in vitamin K foods is not the response to an INR of 5.2 with possible bleeding. A steady vitamin K intake is the teaching when the INR is in the ordered target and the client is not bleeding."
       }
     ],
     "exhibit": {
@@ -128,7 +128,7 @@
       "ace-inhibitor"
     ],
     "stem": "A new lisinopril order is written for several clients. Which situations should the nurse question before giving the first dose? Select all that apply.",
-    "rationale": "An ACE inhibitor is questioned in pregnancy, after angioedema on an ACE inhibitor, and when the potassium is already high. It is an appropriate new order for high blood pressure when those problems are absent, and acetaminophen is not a reason to hold it.",
+    "rationale": "The nurse questions a new lisinopril order when the client is pregnant, when the client had angioedema on enalapril, and when the serum potassium is 5.9 mEq/L with no plan to address it. A blood pressure of 152/94, with no pregnancy, a normal potassium, and no angioedema history, is a typical reason the drug was prescribed. A dry cough on amlodipine last year is not angioedema and is not a reason to hold the first ACE-inhibitor dose. Takeaway: Question an ACE inhibitor in pregnancy, after ACE-inhibitor angioedema, and when the potassium is already high with no plan.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -163,12 +163,12 @@
       {
         "id": "bp",
         "text": "The blood pressure is 152/94, the client is not pregnant, potassium is normal, and there is no angioedema history.",
-        "rationale": "This is a typical reason the drug was prescribed. It is not a reason to question the dose."
+        "rationale": "A pressure of 152/94, with no pregnancy, a normal potassium, and no angioedema history, is a typical reason the drug was prescribed. The nurse would question the dose if the pressure met a hold parameter or one of those risks was present."
       },
       {
         "id": "acet",
-        "text": "The client takes acetaminophen for an occasional headache.",
-        "rationale": "Acetaminophen is not a reason to hold the first ACE-inhibitor dose."
+        "text": "The client had a dry cough while taking amlodipine last year.",
+        "rationale": "A cough on amlodipine is not angioedema and is not a reason to hold the first ACE-inhibitor dose. A cough that started on an ACE inhibitor, or angioedema, would be a reason to ask the prescriber."
       }
     ]
   }

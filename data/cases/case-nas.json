@@ -49,7 +49,7 @@
       "difficulty": 3,
       "specialty": "maternity",
       "stem": "The nurse is reviewing the client record. Select the findings that are consistent with neonatal opioid withdrawal.",
-      "rationale": "A high-pitched cry, tremors at rest, sneezing, loose stools, and a poor suck in a baby exposed to opioids are withdrawal. A saturation of 96 percent is not the syndrome. The mother's treatment program is context, not a reason to skip scoring.",
+      "rationale": "A high-pitched cry with sneezing and tremors when she is not being touched, loose stools with a red diaper area, and a poor uncoordinated suck with a heart rate of 170 are consistent with neonatal opioid withdrawal. Startling when the overhead light is turned on can be ordinary or a sign of a sensitive newborn. Tremors when she is not being touched are the withdrawal finding. A startle only during care is not the same cue. Takeaway: Select tremors at rest, the neuro cry, loose stools with skin breakdown, a poor suck, and a fast heart rate; a startle to the light is not the syndrome by itself.",
       "segments": [
         {
           "id": "s1",
@@ -65,9 +65,9 @@
         },
         {
           "id": "s3",
-          "text": "Oxygen saturation 96 percent. ",
+          "text": "She startles when the overhead light is turned on. ",
           "selectable": true,
-          "rationale": "This saturation is not the withdrawal finding."
+          "rationale": "A startle to a sudden light can be ordinary or a sign of a sensitive newborn. Tremors when she is not being touched are the withdrawal finding. A startle only during care is not the same cue."
         },
         {
           "id": "s4",
@@ -90,13 +90,13 @@
       "subcategory": "physiological-adaptation",
       "difficulty": 3,
       "specialty": "maternity",
-      "stem": "Sofia's mother is ashamed and says the baby should be left to cry it out. What should the nurse explain?",
-      "rationale": "Withdrawal is a medical condition, not a behavior to punish. The baby is scored, swaddled, fed, and medicated if the protocol says so. The mother is supported, not shamed. Crying it out worsens the distress.",
+      "stem": "Sofia's mother is ashamed and says the baby should be left to cry it out. What is the best explanation the nurse should give?",
+      "rationale": "The best explanation is that this is opioid withdrawal, so scoring, a quiet environment, and the protocol's medicine if the score is high are the care, and the mother is included without shame. Crying it out for a set time to teach her to settle and shorten the withdrawal is sometimes taught as a brief pause for an older infant who is not in withdrawal. Withdrawal is not a habit, and leaving her to cry increases distress. Skipping the withdrawal score today because the mother is already in a treatment program and the baby is admitted uses the mother's treatment as history. It does not replace the baby's score. Waiting until tomorrow for comfort measures and scoring if the high-pitched cry is the only finding tonight might fit a mild isolated finding the protocol says to rescore later. Tremors, a poor suck, loose stools, and a fast rate are already a cluster. Takeaway: Explain withdrawal, score it, keep the room quiet, and use the protocol's medicine if the score is high; do not cry it out, skip the score, or wait a day.",
       "options": [
         {
           "id": "a",
-          "text": "Crying it out will teach the baby not to withdraw.",
-          "rationale": "Withdrawal is not a habit. Leaving her to cry increases stimulation and distress."
+          "text": "Crying it out for a set time will teach the baby to settle and will shorten the withdrawal.",
+          "rationale": "A brief pause before answering a cry is sometimes taught for an older infant who is not in withdrawal. Withdrawal is not a habit. Leaving her to cry increases distress and stimulation."
         },
         {
           "id": "b",
@@ -105,13 +105,13 @@
         },
         {
           "id": "c",
-          "text": "The baby should be given an adult opioid tablet from home.",
-          "rationale": "Adult tablets are not the neonatal protocol and can kill an infant."
+          "text": "Skip the withdrawal score today because the mother is already in a treatment program and the baby is admitted.",
+          "rationale": "The mother's treatment is relevant history and supports family-centered care. It does not replace the baby's score. Scoring guides whether nonpharmacologic care is enough."
         },
         {
           "id": "d",
-          "text": "No scoring is needed because the mother is already in treatment.",
-          "rationale": "The mother's treatment does not replace the baby's assessment."
+          "text": "Wait until tomorrow for comfort measures and scoring if the high-pitched cry is the only finding tonight.",
+          "rationale": "Waiting overnight might be considered for a mild, isolated finding the protocol says to rescore later. Tremors, a poor suck, loose stools, and a fast rate are already a cluster. Comfort measures and scoring start now. Medicine is added if the score reaches the protocol's line."
         }
       ],
       "correct": "b",
@@ -125,7 +125,7 @@
       "difficulty": 3,
       "specialty": "maternity",
       "stem": "The nurse is caring for this client. Sofia is tremulous, tachypneic, and feeding poorly at 36 hours. What is the priority problem?",
-      "rationale": "Withdrawal affecting breathing, feeding, and neurologic comfort is the priority. A lecture to the mother is not first. She is not simply hungry for water.",
+      "rationale": "The priority is neonatal opioid withdrawal with poor feeding and a fast respiratory rate. She is tremulous, tachypneic, and feeding poorly at 36 hours. A talk with the mother about her guilt before the baby is scored supports the mother and does not come before scoring and comforting the baby. The conversation is reasonable once the baby's immediate care is underway. Ordinary newborn hiccups during a feed are common and need no special treatment. They do not cause tremors at rest, loose stools, and a respiratory rate of 70. A warm bath before any scoring so the cry can settle can be part of care later, when she is stable. Extra handling can worsen withdrawal. Scoring and a quiet swaddle come first. Takeaway: Breathing, feeding, and neurologic comfort in withdrawal come before a guilt talk, hiccups, or a bath.",
       "options": [
         {
           "id": "a",
@@ -134,18 +134,18 @@
         },
         {
           "id": "b",
-          "text": "A need to scold the mother before any care.",
-          "rationale": "Shame does not treat the baby and drives the mother away."
+          "text": "A talk with the mother about her guilt before the baby is scored.",
+          "rationale": "Support for the mother matters and should happen. It does not come before scoring and comforting the baby. The conversation is reasonable once the baby's immediate care is underway."
         },
         {
           "id": "c",
-          "text": "Ordinary newborn hiccups.",
-          "rationale": "Hiccups do not cause tremors at rest, loose stools, and a rate of 70."
+          "text": "Ordinary newborn hiccups during a feed.",
+          "rationale": "Hiccups during a feed are common and need no special treatment. They do not cause tremors at rest, loose stools, and a respiratory rate of 70. Those findings are withdrawal."
         },
         {
           "id": "d",
-          "text": "A reason to give plain water and skip scoring.",
-          "rationale": "Water is not a feeding, and scoring guides the medicine."
+          "text": "A warm bath before any scoring, so the cry has a chance to settle.",
+          "rationale": "A bath can be part of care later, when the baby is stable. It is not a substitute for the score, and extra handling can worsen withdrawal. Scoring and a quiet swaddle come first."
         }
       ],
       "correct": "a",
@@ -159,22 +159,22 @@
       "difficulty": 2,
       "specialty": "maternity",
       "stem": "The nurse is reviewing the client record. Which actions help Sofia? Select all that apply.",
-      "rationale": "Swaddle, dim the room, offer frequent small feeds, protect the skin, and give the protocol medicine if the score requires it. Do not overstimulate. Do not use an adult pill.",
+      "rationale": "Actions that help are swaddling her in a dim, quiet room, frequent small feeds with diaper-skin protection, and the medication the protocol orders when the score is high enough. Keeping the lights up and passing her among staff so she stays awake for the score adds handling and noise. One person can complete the exam with as little stimulation as possible. Acetaminophen so the fast heart rate comes down is reasonable for a fever or for pain when it is ordered and the cause is not withdrawal. The fast rate here is autonomic withdrawal. The protocol's medicine, if the score is high enough, is a different drug. Takeaway: Swaddle, feed in small amounts, protect the skin, and give the protocol medicine if the score requires it; do not overstimulate her for the score or treat the heart rate with acetaminophen.",
       "options": [
         {
           "id": "a",
           "text": "Swaddle her and keep the room dim and quiet.",
-          "rationale": "Less stimulation lowers the neurologic distress."
+          "rationale": "Swaddling and a dim, quiet room lower stimulation, which lowers the neurologic distress of withdrawal."
         },
         {
           "id": "b",
-          "text": "Play loud music and pass her from person to person so she stays alert.",
-          "rationale": "Extra handling and noise worsen withdrawal."
+          "text": "Keep the lights up and pass her among staff so she stays awake for the score.",
+          "rationale": "A good exam needs a look at her, and one person can do that. Extra handling, bright light, and being passed around worsen withdrawal. The score is done with as little stimulation as possible."
         },
         {
           "id": "c",
           "text": "Offer frequent small feeds and protect the diaper skin.",
-          "rationale": "Calories and skin care address the poor suck and the loose stools."
+          "rationale": "Frequent small feeds and diaper-skin care address the poor suck and the loose stools. Calories and skin are part of the same plan."
         },
         {
           "id": "d",
@@ -183,8 +183,8 @@
         },
         {
           "id": "e",
-          "text": "Crush an adult opioid tablet into the bottle.",
-          "rationale": "An adult dose is dangerous. Only the neonatal order is used."
+          "text": "Give a dose of acetaminophen so the fast heart rate comes down.",
+          "rationale": "Acetaminophen is reasonable for a fever or for pain when it is ordered and the cause is not withdrawal. The fast rate here is autonomic withdrawal. It is not treated with an antipyretic. The protocol's medicine, if the score is high enough, is a different drug."
         }
       ],
       "correct": [
@@ -202,27 +202,27 @@
       "difficulty": 3,
       "specialty": "maternity",
       "stem": "The nurse is caring for this client. Her withdrawal score is above the protocol's treatment line and she is still inconsolable after swaddling. Place the actions in order.",
-      "rationale": "Nonpharmacologic care is already in place. The nurse confirms the score, gives the ordered medicine, and rechecks. A lecture is not inserted before the dose.",
+      "rationale": "The score is already above the protocol's treatment line and she is still inconsolable after swaddling, so the nurse confirms the score with a second nurse if the protocol requires it. The ordered neonatal dose is given next, and she stays swaddled. An adult tablet is not substituted. Breathing and the suck are watched after the dose, because the drug can affect breathing. She is rescored on the protocol's interval. A lecture is not inserted before the dose, and one check is not the end. Takeaway: Confirm the score, give the ordered neonatal dose, watch breathing and feeding, and rescore on the protocol interval.",
       "options": [
         {
           "id": "score",
           "text": "Confirm the score with a second nurse if the protocol requires it.",
-          "rationale": "A high score that starts medicine is checked so the dose is based on a real exam."
+          "rationale": "A high score that starts medicine is confirmed with a second nurse if the protocol requires it, so the dose is based on a real exam."
         },
         {
           "id": "give",
           "text": "Give the ordered neonatal dose and keep her swaddled.",
-          "rationale": "The medicine and the quiet environment work together. The adult tablet is not substituted."
+          "rationale": "The ordered neonatal dose is given while she stays swaddled. The quiet environment and the medicine work together. An adult tablet is not substituted."
         },
         {
           "id": "watch",
           "text": "Watch breathing and the suck after the dose.",
-          "rationale": "The drug can affect breathing. Feeding and respirations are rechecked."
+          "rationale": "Breathing and the suck are watched after the dose because the drug can slow respirations and change feeding."
         },
         {
           "id": "repeat",
           "text": "Rescore on the protocol's interval.",
-          "rationale": "The next score decides whether the dose is working."
+          "rationale": "The next score, on the protocol's interval, decides whether the dose is working. One dose is not assumed to be the end of the plan."
         }
       ],
       "correct": [
@@ -273,31 +273,31 @@
       "difficulty": 2,
       "specialty": "maternity",
       "stem": "The nurse is reviewing the client record. Select the findings that show Sofia is more comfortable than yesterday.",
-      "rationale": "Consolability, milder tremors, successful feeds, and a slower respiratory rate are improvement. Stopping the scoring because she looks better is not the success.",
+      "rationale": "Being able to be consoled with milder tremors, taking three small feeds with a less red diaper area, and a respiratory rate of 48, down from 70, show she is more comfortable than yesterday. Sleeping for 40 minutes and startling awake twice is some sleep, and startling twice in a short sleep is not a settled baby. One calm sleep with easy consoling would be the stronger sign. Scoring still continues, because withdrawal can rebound. Takeaway: Comfort is consolability, milder tremors, feeds, healthier skin, and a slower rate; a short sleep broken by startling is not the same, and scoring continues.",
       "segments": [
         {
           "id": "s1",
           "text": "She can be consoled and the tremors are milder. ",
           "selectable": true,
-          "rationale": "The neurologic distress is easing."
+          "rationale": "Consolability and milder tremors mean the neurologic distress is easing compared with the inconsolable tremors yesterday."
         },
         {
           "id": "s2",
           "text": "She took three small feeds and the diaper area is less red. ",
           "selectable": true,
-          "rationale": "Feeding and skin are recovering."
+          "rationale": "Three small feeds and a less red diaper area mean feeding and skin are recovering from the poor suck and the loose stools."
         },
         {
           "id": "s3",
           "text": "Respiratory rate 48, down from 70. ",
           "selectable": true,
-          "rationale": "The work of breathing has eased."
+          "rationale": "A respiratory rate of 48, down from 70, means the work of breathing has eased. The rate is read with the rest of the comfort picture."
         },
         {
           "id": "s4",
-          "text": "Scoring will be stopped tonight because she had one good hour.",
+          "text": "She slept for 40 minutes and startled awake twice.",
           "selectable": true,
-          "rationale": "One good hour does not end the protocol. Withdrawal can rebound."
+          "rationale": "Some sleep is progress. Startling awake twice in a short sleep is not a settled baby. One calm sleep with easy consoling would be the stronger sign. Scoring still continues, because withdrawal can rebound."
         }
       ],
       "correct": [

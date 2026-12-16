@@ -53,7 +53,7 @@
       "difficulty": 3,
       "specialty": "med-surg",
       "stem": "The nurse is reviewing the client record. Select the findings that show this is more than her usual emphysema.",
-      "rationale": "A saturation below her ordered range, a fast respiratory rate, thicker sputum, drowsiness, and a gas that is more acid than her usual baseline picture need action. The fact that she owns a cat is not the change.",
+      "rationale": "A saturation of 86 percent on her usual 2 liters with a rate of 28, thicker sputum with a temperature of 37.6 C, and drowsiness with a pH of 7.32 and a PaCO2 of 58 show this is more than her usual emphysema. Using the same brand of home oxygen tubing for a year is equipment history. It would matter if the tubing were broken, not as the reason she is drowsy and below her ordered saturation. Takeaway: A drop below the ordered saturation, a sputum change, and acidosis with drowsiness are the exacerbation; the tubing brand is not.",
       "segments": [
         {
           "id": "s1",
@@ -65,13 +65,13 @@
           "id": "s2",
           "text": "Thicker sputum and a temperature of 37.6 C. ",
           "selectable": true,
-          "rationale": "A change in sputum can mean infection driving the exacerbation."
+          "rationale": "Thicker sputum and a temperature of 37.6 C can mean infection driving the exacerbation. That change is followed, not written off as her usual emphysema."
         },
         {
           "id": "s3",
-          "text": "She has a cat at home. ",
+          "text": "She has used the same brand of home oxygen tubing for a year. ",
           "selectable": true,
-          "rationale": "A pet is not the acute finding."
+          "rationale": "The tubing brand is equipment, not an acute change. It would matter if the question were about replacing broken supplies, not about why she is drowsy and below her ordered saturation."
         },
         {
           "id": "s4",
@@ -94,28 +94,28 @@
       "subcategory": "physiological-adaptation",
       "difficulty": 4,
       "specialty": "med-surg",
-      "stem": "How should the nurse read the gas together with her history?",
-      "rationale": "The low pH and high carbon dioxide, on top of a bicarbonate that is already 30, fit acute ventilation failure on chronic retention. Oxygen is still given to the ordered saturation. She is not 'fine because people with emphysema always have odd gases.'",
+      "stem": "What is the best way for the nurse to read the gas together with her history?",
+      "rationale": "The best reading is acute-on-chronic ventilatory failure: she is retaining carbon dioxide, the pH is low, and she is drowsy, on top of a bicarbonate that is already high from chronic retention. Watching the new drowsiness until morning labs would fit a retainer whose pH is near baseline and who is awake. A pH of 7.32 with new drowsiness is the acute change. Calling the high bicarbonate the main problem and labeling this metabolic alkalosis from diuretics would fit a high bicarbonate with a high pH. Her pH is low, so the bicarbonate is chronic compensation. Leaving the oxygen at 2 liters because 86 percent is close to a target below a healthy adult's ignores the ordered floor. A lower target is expected, and 86 percent is already under 88 percent. Takeaway: A low pH with a high carbon dioxide and new drowsiness is acute ventilatory failure on chronic retention; do not wait until morning, call it metabolic alkalosis, or accept 86 percent.",
       "options": [
         {
           "id": "a",
-          "text": "The gas is normal for anyone with emphysema, so no treatment is needed.",
-          "rationale": "A pH of 7.32 and new drowsiness are not left alone because of the diagnosis."
+          "text": "This gas matches her chronic retention, so the new drowsiness can be watched until morning labs.",
+          "rationale": "A retainer often lives with a high carbon dioxide when the pH is near her baseline and she is awake. A pH of 7.32 with new drowsiness is the acute change, and it is not left until morning."
         },
         {
           "id": "b",
           "text": "She is retaining carbon dioxide and is acidotic, with drowsiness. This is acute-on-chronic ventilatory failure.",
-          "rationale": "The pH shows the acute part. The elevated bicarbonate fits a chronic retainer who is now failing."
+          "rationale": "The pH shows the acute part. The elevated bicarbonate matches a chronic retainer who is now failing."
         },
         {
           "id": "c",
-          "text": "She is in metabolic alkalosis and needs a paper bag.",
-          "rationale": "The pH is acid, not alkaline. A paper bag would worsen the oxygen and the carbon dioxide."
+          "text": "The high bicarbonate is the main problem, so this is metabolic alkalosis from her diuretics.",
+          "rationale": "A high bicarbonate with a high pH would be metabolic alkalosis, and diuretics can cause that. Her pH is low, so the bicarbonate is the chronic compensation, not the cause of this gas."
         },
         {
           "id": "d",
-          "text": "The low oxygen is desirable and the saturation should be pushed under 80 percent.",
-          "rationale": "Her ordered floor is 88 percent. 86 percent is already below it."
+          "text": "Her ordered saturation is below a healthy adult's, so 86 percent is close enough to leave the oxygen at 2 liters.",
+          "rationale": "A target below 95 percent is expected in this order, and oxygen is not pushed to a normal saturation. Eighty-six percent is already under the ordered floor of 88 percent, so it is not left there."
         }
       ],
       "correct": "b",
@@ -129,27 +129,27 @@
       "difficulty": 3,
       "specialty": "med-surg",
       "stem": "The nurse is caring for this client. June is drowsy, acidotic, and below her ordered saturation. What is the priority problem?",
-      "rationale": "Ventilation and oxygenation are failing. The cat and the home oxygen paperwork can wait. Breathing comes first.",
+      "rationale": "The priority is acute ventilatory failure with hypoxia below her ordered range, because she is drowsy, acidotic, and saturating at 86 percent. An overdue vaccine record is long-term care and can be updated once she is awake and ventilating. It does not come before oxygen and a provider call. A meal tray before the nebulizer is reasonable after the work of breathing has eased and she is awake enough to eat. A tray does not treat ventilatory failure. Removing the 2 liters to restore her drive to breathe worsens hypoxia that is already below the ordered range. Oxygen is titrated to 88 to 92 percent, not taken away. Takeaway: Drowsiness, acidosis, and a saturation under the ordered floor are ventilatory failure; vaccines, a meal, and removing oxygen do not come first.",
       "options": [
         {
           "id": "a",
-          "text": "A missing vaccine record from 10 years ago.",
-          "rationale": "The record can be found later. It is not the priority while she is drowsy and acidotic."
+          "text": "An overdue vaccine record that should be completed before any breathing treatment.",
+          "rationale": "Vaccines are part of long-term care and can be updated once she is awake and ventilating. They do not come before oxygen and a provider call while she is drowsy and acidotic."
         },
         {
           "id": "b",
-          "text": "Hunger, because she has not mentioned breakfast.",
-          "rationale": "Nutrition is not the priority during respiratory failure."
+          "text": "Low intake, so a meal tray is the first intervention before the nebulizer.",
+          "rationale": "A meal is reasonable after the work of breathing has eased and she is awake enough to eat safely. A tray does not treat ventilatory failure."
         },
         {
           "id": "c",
           "text": "Acute ventilatory failure with hypoxia below her ordered range.",
-          "rationale": "The gas, the drowsiness, and the saturation name the problem."
+          "rationale": "The gas, the drowsiness, and the saturation of 86 percent name acute ventilatory failure below her ordered range. That is the problem treated first."
         },
         {
           "id": "d",
-          "text": "A need to remove her home oxygen permanently.",
-          "rationale": "She needs oxygen to the ordered range. Removing it is the wrong direction."
+          "text": "Dependence on home oxygen, so the 2 liters should be removed to restore her drive to breathe.",
+          "rationale": "A chronic retainer has an ordered saturation range, and oxygen is titrated to that range. Removing it while she is already below the range makes the hypoxia worse. Weaning is a later conversation when she is at baseline."
         }
       ],
       "correct": "c",
@@ -163,22 +163,22 @@
       "difficulty": 3,
       "specialty": "med-surg",
       "stem": "The nurse is reviewing the client record. Which actions belong in the next hour? Select all that apply.",
-      "rationale": "Sit her up, give the ordered bronchodilator, adjust oxygen toward 88 to 92 percent, and notify the provider of the gas and the drowsiness. High-flow oxygen to a normal saturation of 99 percent is not the goal in this order. A flat position is avoided.",
+      "rationale": "In the next hour she is sat upright and not left alone, the ordered nebulized bronchodilator is given, and the provider is told about the gas, the drowsiness, and the sputum change. Oxygen is aimed at the ordered 88 to 92 percent, which is part of supporting her while those actions happen. Raising the oxygen until the saturation is 99 percent and leaving that flow for the shift leaves the ordered range and can worsen carbon dioxide retention. More oxygen is reasonable only while she is under the ordered floor, and it is titrated back to the range. Laying her flat with a large meal might be rest and calories after the exacerbation eases. A flat position worsens dyspnea, and a large meal is not the treatment of respiratory failure. Takeaway: Sit her up, give the ordered bronchodilator, target 88 to 92 percent, and call about the gas; do not chase 99 percent or lay her flat with a large meal.",
       "options": [
         {
           "id": "a",
           "text": "Sit her upright, leaning forward, and stay with her.",
-          "rationale": "Upright position helps, and a drowsy client is not left alone."
+          "rationale": "An upright, forward-leaning position helps her breathe, and a drowsy client is not left alone while the saturation is under the ordered range."
         },
         {
           "id": "b",
           "text": "Give the ordered nebulized bronchodilator.",
-          "rationale": "Opening the airways is part of treating the exacerbation."
+          "rationale": "The ordered nebulized bronchodilator opens airways as part of treating the exacerbation. It is given in this hour, not saved for after a meal."
         },
         {
           "id": "c",
-          "text": "Turn the oxygen up until the saturation is 99 percent and leave it there.",
-          "rationale": "Her order is 88 to 92 percent. A saturation of 99 percent is not the target and can worsen retention."
+          "text": "Raise the oxygen until the saturation is 99 percent and leave that flow for the rest of the shift.",
+          "rationale": "More oxygen is reasonable while the saturation is under the ordered floor. Her order is 88 to 92 percent. A saturation of 99 percent leaves that order and can worsen carbon dioxide retention."
         },
         {
           "id": "d",
@@ -187,8 +187,8 @@
         },
         {
           "id": "e",
-          "text": "Lay her flat and offer a large meal.",
-          "rationale": "Flat positioning worsens dyspnea, and a large meal is not the treatment of respiratory failure."
+          "text": "Lay her flat for a rest and bring a large meal so she has energy for the nebulizer.",
+          "rationale": "Rest and calories matter after the exacerbation eases and she is awake. A flat position worsens dyspnea, and a large meal is not the treatment of respiratory failure."
         }
       ],
       "correct": [
@@ -206,17 +206,17 @@
       "difficulty": 4,
       "specialty": "med-surg",
       "stem": "The nurse is caring for this client. She becomes harder to wake and her saturation is 84 percent. Place the actions in order.",
-      "rationale": "The airway and breathing are supported first. Help is called. A meal tray is not the sequence.",
+      "rationale": "When she is harder to wake and the saturation is 84 percent, the nurse stays, sits her up, and supports breathing with the oxygen device the order allows. The provider and the respiratory therapist are called next for possible ventilatory support. The ordered bronchodilator is given if it is not already running, after she is supported and help is coming. The gas, the saturation, and who was called are documented after those actions. A meal tray is not part of this sequence. Takeaway: Support breathing and stay, call for ventilatory help, give the ordered bronchodilator, and document after she is protected.",
       "options": [
         {
           "id": "up",
           "text": "Stay with her, sit her up, and support her breathing with the oxygen device the order allows.",
-          "rationale": "Position and oxygen to the ordered goal are immediate. She is not left to fetch a tray."
+          "rationale": "She is sat up and not left, and oxygen is given with the device the order allows. Going for a tray before this leaves a saturation of 84 percent unattended."
         },
         {
           "id": "help",
           "text": "Call the provider and the respiratory therapist for possible ventilatory support.",
-          "rationale": "Drowsiness and a falling saturation may need noninvasive ventilation. That is a team decision."
+          "rationale": "Drowsiness and a falling saturation may need noninvasive ventilation. The provider and the respiratory therapist are called after she is supported, not after the note."
         },
         {
           "id": "meds",
@@ -226,7 +226,7 @@
         {
           "id": "note",
           "text": "Document the gas, the saturation, and who was called.",
-          "rationale": "The note follows the actions that protect her breathing."
+          "rationale": "The gas, the saturation, and who was called are documented after the actions that protect her breathing. The note does not come first."
         }
       ],
       "correct": [
@@ -277,7 +277,7 @@
       "difficulty": 3,
       "specialty": "med-surg",
       "stem": "The nurse is reviewing the client record. Which findings show the exacerbation is improving? Select all that apply.",
-      "rationale": "A pH moving toward normal, a lower carbon dioxide, a saturation inside 88 to 92 percent, and being awake are improvement. Asking to lie flat is not required, and a saturation of 99 percent would actually leave her ordered range.",
+      "rationale": "A pH of 7.36 and a PaCO2 of 48, improved from 7.32 and 58, a saturation of 91 percent inside the ordered 88 to 92 percent, and being awake and answering show the exacerbation is improving. A saturation pushed to 99 percent with sleepiness again leaves the ordered range and repeats the carbon dioxide warning. Being more comfortable on one pillow and asking to nap right after the nebulizer can be rest when she is easy to wake and the gas is improving. New sleepiness was the original warning, so a nap request is not, by itself, proof the exacerbation has turned. Takeaway: Improvement is a better pH, less carbon dioxide, a saturation inside 88 to 92 percent, and being awake; sleepiness at 99 percent, or a nap request alone, is not the same.",
       "options": [
         {
           "id": "a",
@@ -287,12 +287,12 @@
         {
           "id": "b",
           "text": "Saturation 91 percent, inside the ordered 88 to 92 percent.",
-          "rationale": "The target was met without overshooting it."
+          "rationale": "A saturation of 91 percent meets the ordered 88 to 92 percent without the overshoot to 99 percent that can worsen retention."
         },
         {
           "id": "c",
           "text": "She is awake and answering.",
-          "rationale": "Clearer thinking fits better ventilation."
+          "rationale": "Being awake and answering goes with better ventilation. Drowsiness was the warning that carbon dioxide was rising."
         },
         {
           "id": "d",
@@ -301,8 +301,8 @@
         },
         {
           "id": "e",
-          "text": "She refuses all inhalers and wants to lie flat.",
-          "rationale": "Stopping the bronchodilator and lying flat are not signs of recovery."
+          "text": "She is more comfortable on one pillow and asks to nap right after the nebulizer.",
+          "rationale": "Rest after a treatment can be recovery when she is easy to wake and the gas is improving. New sleepiness was the original warning of carbon dioxide retention, so a nap request is not, by itself, proof the exacerbation has turned."
         }
       ],
       "correct": [

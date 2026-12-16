@@ -11,7 +11,7 @@
       "priority"
     ],
     "stem": "The nurse has just received report. Which client should the nurse see first?",
-    "rationale": "New restlessness with an oxygen saturation of 86 percent after surgery is a breathing problem. A request for a magazine, a stable dressing due later, and a client waiting to sign routine papers can wait.",
+    "rationale": "The client who is six hours after abdominal surgery, newly restless, with an oxygen saturation of 86 percent on room air has a breathing problem and is seen first. The client who is walking and asking for a magazine has a comfort request that can wait. A stable client whose dressing change is due in two hours does not outrank poor oxygenation. A client waiting to sign routine discharge papers, with no new symptoms, can wait behind the client who is not oxygenating well. Comfort, a later dressing, and paperwork are reasonable once the restless postoperative client has been assessed. Takeaway: New restlessness with a saturation of 86 percent after surgery is seen before comfort requests and routine paperwork.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -57,17 +57,17 @@
       {
         "id": "b",
         "text": "Client B",
-        "rationale": "A magazine is a comfort request, not the first assessment."
+        "rationale": "Asking for a magazine while walking is a comfort request, not the first assessment. That visit is reasonable after the restless postoperative client with a saturation of 86 percent has been seen."
       },
       {
         "id": "c",
         "text": "Client C",
-        "rationale": "A later dressing on a stable client can wait."
+        "rationale": "A dressing due in two hours on a stable client can wait. A scheduled dressing is the right visit when no one has a new breathing problem."
       },
       {
         "id": "d",
         "text": "Client D",
-        "rationale": "Routine discharge papers wait behind a client who is not oxygenating well."
+        "rationale": "Routine discharge papers, with no new symptoms, wait behind a client who is not oxygenating well. Paperwork is the right first visit when every client is stable."
       }
     ]
   },
@@ -83,7 +83,7 @@
       "delegation"
     ],
     "stem": "The nurse is assigning work. On this unit an LPN may give oral medicines to stable clients, and an assistive person may help with hygiene. Which two tasks should the RN keep?",
-    "rationale": "The first assessment of a new admission and the first teaching of a new insulin skill stay with the RN. A bath for a stable client and an oral dose for a stable client whose plan is already set can be assigned as the stem allows.",
+    "rationale": "The RN keeps the first assessment of a client who just arrived from the emergency department and the first teaching session on drawing up a new insulin dose. Those are initial assessment and new teaching, which are not delegated. A bath for a stable client who can follow directions may be assigned to an assistive person. An oral acetaminophen dose for a stable client, already in the plan, may be given by the LPN because the stem allows that. Recording the water a stable client drank with breakfast is assistive work, not a task the RN must keep. Hygiene, a stable oral dose, and intake recording are appropriate assignments after the RN has kept the new assessment and the new teaching. Takeaway: The RN keeps the first assessment and the first teaching, and assigns stable hygiene, stable oral medicine, and intake recording as the unit rules allow.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -102,22 +102,22 @@
       {
         "id": "admit",
         "text": "The first assessment of a client who just arrived from the emergency department.",
-        "rationale": "The initial assessment of a new, unassessed client is RN work."
+        "rationale": "The first assessment of a client who just arrived from the emergency department is RN work because the client has not been assessed. An LPN may later help with stable parts of a plan the RN has already set."
       },
       {
         "id": "teach",
         "text": "The first teaching session on drawing up a new insulin dose.",
-        "rationale": "New teaching is not delegated. The RN does the first teaching."
+        "rationale": "The first teaching on drawing up a new insulin dose stays with the RN. An LPN on this unit may reinforce teaching that has already been done."
       },
       {
         "id": "bath",
         "text": "A bath for a stable client who can follow directions.",
-        "rationale": "Hygiene for a stable client may be assigned to an assistive person."
+        "rationale": "A bath for a stable client who can follow directions may be assigned to an assistive person. The RN does not have to keep routine hygiene."
       },
       {
         "id": "oral",
         "text": "An oral acetaminophen dose for a stable client, already in the plan.",
-        "rationale": "The stem allows the LPN to give oral medicine to a stable client."
+        "rationale": "An oral acetaminophen dose for a stable client, already in the plan, may be given by the LPN because the stem allows that. The RN keeps the first assessment and the first teaching."
       },
       {
         "id": "water",
@@ -137,7 +137,7 @@
       "confidentiality"
     ],
     "stem": "The nurse is caring for a capacitated client who said, 'Share my results with me and with the chaplain I named. Do not share them with my coworker.' Which decision applies to each caller?",
-    "rationale": "The client may hear their own results. A chaplain the client named may be included because the client allowed it. A coworker gets no information. Curiosity is not permission.",
+    "rationale": "The client may hear today's result because the client asked for their own information. Sharing only whether the result is normal, not the number, gives the client less than was requested. Limiting detail is reasonable for a caller the client did not authorize. Asking the client to use the portal first is not required when the nurse already has the result the client is requesting. The portal is an extra route the client may choose. The chaplain the client named may receive the update the client allowed. Sharing only that the client is stable withholds an update the client already permitted. A limited statement is for someone the client did not name. Giving the allowed update at the nurses' station, where other visitors can hear, discloses it to people the client did not include. A private talk with the named chaplain matches the permission. A coworker who is not on the team, even one who knows the client, gets no information because the client forbade that sharing. Sharing the result so the coworker can help puts helpfulness ahead of the refusal. Sharing is appropriate for the client and for the chaplain the client named. Saying only that the client is here for a procedure still confirms private information. The nurse may tell the coworker that the information cannot be shared. Takeaway: Share with the client and with the person the client named, and give a coworker who was excluded no information at all.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -164,17 +164,17 @@
               {
                 "id": "share",
                 "text": "Share the result with this person",
-                "rationale": "The client may receive their own information."
+                "rationale": "The client may receive their own result when they ask for it. Limiting the client to a normal-or-not label is for a caller the client did not authorize."
               },
               {
                 "id": "refuse",
-                "text": "Refuse all details",
-                "rationale": "Refusing the client their own result is not the limit the client set."
+                "text": "Share only whether the result is normal, not the number",
+                "rationale": "A label without the number is less than the client asked to receive. Limiting detail is reasonable for a caller the client did not authorize."
               },
               {
                 "id": "wait",
-                "text": "Wait until a coworker asks first",
-                "rationale": "The client's request does not depend on a coworker."
+                "text": "Ask the client to request the result in the portal before discussing it",
+                "rationale": "A portal step is not required when the client is asking the nurse for a result the nurse already has. The portal is an extra route the client may choose."
               }
             ]
           }
@@ -191,17 +191,17 @@
               {
                 "id": "share",
                 "text": "Share the update the client allowed",
-                "rationale": "The client named this person and allowed the update."
+                "rationale": "The client named the chaplain and allowed the update, so that update may be shared in private. A coworker the client excluded does not receive the same information."
               },
               {
                 "id": "refuse",
-                "text": "Refuse because clergy can never be told anything",
-                "rationale": "A person the client named and authorized is not barred as a group."
+                "text": "Share only that the client is stable, not the update the client allowed",
+                "rationale": "Withholding an update the client already allowed is more restriction than the client set. A limited statement is reasonable for someone the client did not name."
               },
               {
                 "id": "chart",
-                "text": "Read the entire chart aloud in the hallway",
-                "rationale": "A hallway reading is more disclosure than the client allowed."
+                "text": "Give the allowed update at the nurses' station, where other visitors can hear",
+                "rationale": "A station conversation can disclose the update to people the client did not include. A private talk with the named chaplain matches what the client allowed."
               }
             ]
           }
@@ -223,12 +223,12 @@
               {
                 "id": "share",
                 "text": "Share the result so the coworker can help",
-                "rationale": "Helpfulness does not override the client's refusal."
+                "rationale": "Helpfulness does not override the client's refusal. Sharing is appropriate for the client and for the chaplain the client named."
               },
               {
                 "id": "hint",
-                "text": "Hint at the diagnosis without using the name",
-                "rationale": "A hint in this context still discloses. The nurse does not hint."
+                "text": "Say only that the client is here for a procedure, without naming the result",
+                "rationale": "Even a vague hint confirms private information. The nurse may tell the coworker that the information cannot be shared."
               }
             ]
           }
@@ -253,7 +253,7 @@
       "consent"
     ],
     "stem": "The nurse is caring for a capacitated client who is about to sign a consent the provider explained yesterday. The client now asks, 'What happens if I refuse?' The nurse does not know the clinical answer. Which action and reason should the nurse choose?",
-    "rationale": "A new question about refusing has to be answered by the provider before the signature. The nurse does not guess and does not have a relative sign while the client is still asking.",
+    "rationale": "A capacitated client who asks what happens if the procedure is refused has a new question the nurse cannot answer, so signing stops and the provider returns to explain. Answering from the general risk list on the form so the client can sign now treats the form as the provider's answer. The form can help the client review risks the provider already explained. Having a relative sign while the client is still asking replaces a capacitated client's decision with someone else's signature. A surrogate signs only when the client lacks capacity and that person is authorized to decide. The schedule should not close a question the nurse cannot answer from the form. Timing matters after the provider has answered. Yesterday's explanation does not cover every new question automatically. That earlier talk is enough when the client has no new question and can restate the plan. Takeaway: A new question about refusing stops the signature until the provider, not the form or a relative, answers it.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -275,34 +275,34 @@
           {
             "id": "call",
             "text": "stop the signing and ask the provider to answer the question",
-            "rationale": "The provider owns the explanation of what refusal means."
+            "rationale": "The provider owns the explanation of what refusal means, so signing stops until that answer is given. The nurse does not fill the gap from the risk list on the form."
           },
           {
             "id": "guess",
-            "text": "guess at the outcome so the schedule stays on time",
-            "rationale": "A guessed risk is not informed consent."
+            "text": "answer from the general risk list on the form so the client can sign now",
+            "rationale": "Reading a form is not the provider's answer to a new question. The form can help the client review risks the provider already explained."
           },
           {
             "id": "family",
             "text": "have a relative sign while the client is still asking",
-            "rationale": "A capacitated client's question is not solved by someone else's signature."
+            "rationale": "A capacitated client's question is not solved by someone else's signature. A surrogate signs only when the client lacks capacity and that person is authorized to decide."
           }
         ],
         "reasons": [
           {
             "id": "informed",
             "text": "the client asked a new question the nurse cannot answer",
-            "rationale": "Signing waits until that question is answered by the provider."
+            "rationale": "The client asked a new question the nurse cannot answer, so signing waits until the provider answers it. Yesterday's explanation is enough only when the client has no new question."
           },
           {
             "id": "clock",
-            "text": "the operating room clock is more important than the question",
-            "rationale": "The schedule does not outrank an unanswered consent question."
+            "text": "the schedule should not wait on a question the nurse can answer from the form",
+            "rationale": "The schedule does not close a new question, and the nurse does not own the risk explanation. Timing matters after the provider has answered."
           },
           {
             "id": "done",
             "text": "yesterday's talk covers every new question automatically",
-            "rationale": "A new question is not automatically covered. It needs an answer."
+            "rationale": "A new question is not covered automatically by yesterday's explanation. That earlier talk is enough when the client has no new question and can restate the plan."
           }
         ]
       }
@@ -324,7 +324,7 @@
       "refusal"
     ],
     "stem": "The nurse is caring for a capacitated client whose migraine has resolved. The provider explained the risk of leaving before the observation period, and the client can restate that risk and still wants to leave. Which actions, condition, and parameters should the nurse choose?",
-    "rationale": "A capacitated client who understands the risk may refuse further observation. The nurse supports the informed refusal, has the form signed, notifies the provider, and documents what the client understood. The door is not locked and a sedative is not used to keep the client.",
+    "rationale": "A capacitated client whose migraine has resolved, who can restate the risk of leaving and still wants to leave, may refuse further observation. The nurse accepts the refusal, has the facility refusal form signed, notifies the provider, and documents what the client understood. Asking the client to stay for one more set of vital signs before signing does not replace an informed refusal. Extra observation is reasonable when the client agrees to stay. Offering the as-needed analgesic and continuing the observation period uses a medicine to extend a stay the client has refused, and the migraine has resolved. An analgesic is reasonable when the client still has pain and agrees to stay. Telling the client that leaving will be charted as against advice and that insurance may not pay uses a payment threat. Coverage questions go to the billing office. The record documents the refusal and the understanding. Lack of decision-making capacity is not this picture, because the client is capacitated and can restate the risk. Elopement risk in a client who cannot restate the plan needs a safety plan, which is not this client. A client who agrees to stay until a ride arrives is not refusing. A pain score is assessed, but the migraine has resolved and a score does not show that the refusal was informed. A follow-up appointment is useful planning and does not replace the restatement or the signed form. Returned belongings are part of leaving and do not show that the refusal was informed. The parameters are the restated risk and the signed form with the provider notified. Takeaway: A capacitated client who can restate the risk may leave, and the nurse records that informed refusal and tells the provider.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -344,71 +344,71 @@
       {
         "id": "tell",
         "text": "Notify the provider and document what the client said they understood.",
-        "rationale": "The provider is told, and the record shows the understanding."
+        "rationale": "The provider is notified and the record shows what the client understood, which completes an informed refusal. Those steps follow the client's signature. They do not replace it."
       },
       {
         "id": "lock",
-        "text": "Lock the door until the observation period ends.",
-        "rationale": "Locking a capacitated client in is not informed care."
+        "text": "Ask the client to stay for one more set of vital signs, then sign if the wish is unchanged.",
+        "rationale": "One more set of vital signs does not replace accepting an informed refusal. Extra observation is reasonable when the client agrees to stay."
       },
       {
         "id": "sedate",
-        "text": "Give a sedative so the client sleeps through the observation period.",
-        "rationale": "A sedative to override a refusal is not consent."
+        "text": "Offer the as-needed analgesic for migraine and continue the observation period.",
+        "rationale": "A medicine is not used to extend an observation the client has refused, and the migraine has resolved. An analgesic is reasonable when the client still has pain and agrees to stay."
       },
       {
         "id": "arrest",
-        "text": "Tell the client they will be arrested if they leave.",
-        "rationale": "A threat of arrest is not the process for an informed refusal."
+        "text": "Tell the client that leaving will be charted as against advice and that insurance may not pay.",
+        "rationale": "A payment threat is not part of informed refusal. The nurse documents the refusal and what the client understood. Coverage questions go to the billing office, not into the consent talk."
       }
     ],
     "conditions": [
       {
         "id": "informed",
         "text": "Informed refusal by a capacitated client",
-        "rationale": "Capacity plus a restatement of the risk is the condition."
+        "rationale": "Capacity plus a restatement of the risk of leaving is informed refusal. Lack of capacity would be a different condition and is not this client."
       },
       {
         "id": "incapable",
         "text": "Lack of decision-making capacity",
-        "rationale": "The client is capacitated and can restate the risk."
+        "rationale": "Lack of decision-making capacity is not this picture. The client is capacitated and can restate the risk, so a surrogate is not the decision maker."
       },
       {
         "id": "restraint",
-        "text": "A need for restraints",
-        "rationale": "Leaving after an explanation is not an indication for restraints."
+        "text": "Elopement risk in a client who cannot restate the plan",
+        "rationale": "A client who cannot understand may need a safety plan. This client is capacitated and can restate the risk of leaving."
       },
       {
         "id": "cnear",
-        "text": "A request to wait for a ride, while the client still agrees to stay",
-        "rationale": "The client still agrees with the plan and only needs a ride."
+        "text": "A client who agrees to stay until a ride arrives",
+        "rationale": "Waiting for a ride is not a refusal. This client understands the risk and still wants to leave."
       }
     ],
     "parameters": [
       {
         "id": "restate",
         "text": "The client can restate the risk of leaving",
-        "rationale": "Understanding is checked by what the client can say back."
+        "rationale": "Understanding is checked by what the client can say back about the risk of leaving. A signature without that restatement does not show an informed refusal."
       },
       {
         "id": "signed",
         "text": "The refusal form is signed and the provider is notified",
-        "rationale": "Those two steps show the refusal was completed."
+        "rationale": "A signed refusal form and a provider notification show the refusal was completed. Returned belongings and a pain score do not show that the client understood the risk."
       },
       {
         "id": "shoes",
-        "text": "Whether a ride is already booked for next week",
-        "rationale": "That detail does not show whether this problem is resolving."
+        "text": "The client's pain score at the time of leaving",
+        "rationale": "Pain is assessed, but the migraine has resolved. A pain score does not show that the refusal was informed and completed."
       },
       {
         "id": "meter",
-        "text": "The time of tomorrow's routine laboratory draw",
-        "rationale": "That detail does not show whether this problem is resolving."
+        "text": "Whether a follow-up appointment was offered",
+        "rationale": "A follow-up offer is useful planning. It does not show that the client restated the risk or that the refusal form was signed."
       },
       {
         "id": "proutine",
-        "text": "The date of the next routine clinic visit",
-        "rationale": "A later routine visit does not show whether the problem in front of the nurse is resolving."
+        "text": "Whether the client's belongings were returned",
+        "rationale": "Belongings are returned when a client leaves. That step does not show that the refusal was informed."
       }
     ],
     "correct": {
@@ -434,7 +434,7 @@
       "delegation"
     ],
     "stem": "The nurse is assigning work on a medical unit. The LPN may give oral medicine to stable clients and may reinforce teaching already done. The assistive person may record intake. For each task, select every role that may do it.",
-    "rationale": "The first look at a client just back from surgery stays with the RN. Recording a cup of water is assistive work, and an oral dose for a stable client may be given by the LPN, so that combined row has two roles. The first insulin teaching stays with the RN.",
+    "rationale": "The first assessment of a client who just returned from surgery stays with the RN. It is not assigned to the LPN or the assistive person. Giving the scheduled oral acetaminophen to a stable client may be done by the LPN, and recording the cup of water may be done by the assistive person, so that row has both of those roles and not the RN as the only person who may do it. The first teaching on drawing up insulin stays with the RN. Reinforcing teaching already done can fit an LPN on this unit, but the first teaching is not that task. Recording intake is assistive work and is not the insulin teaching. Takeaway: The RN keeps the first postoperative assessment and the first insulin teaching, while a stable oral dose and intake recording follow the roles the stem allows.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -473,7 +473,7 @@
       {
         "id": "insulin",
         "text": "Teach a client for the first time how to draw up insulin",
-        "rationale": "New teaching stays with the RN."
+        "rationale": "The first teaching on drawing up insulin stays with the RN. An LPN may reinforce teaching already done, and an assistive person may record intake, which are different tasks."
       }
     ],
     "correct": {
@@ -500,7 +500,7 @@
       "advocacy"
     ],
     "stem": "The nurse is caring for a capacitated client who says, 'I want comfort care only.' Two adult children at the desk demand that every treatment continue. Which action should the nurse take?",
-    "rationale": "The client has capacity and has stated the wish. The children's demand does not override it. The nurse documents the client's words and notifies the provider. The nurse does not follow the louder relative.",
+    "rationale": "A capacitated client who wants comfort care only decides that plan. The nurse documents the client's words and notifies the provider. The adult children's demand that every treatment continue does not replace the decision. Asking the children to meet with the client and waiting to record the wish until they agree makes family agreement a requirement. A family meeting is reasonable after the wish is documented and the provider is told. Documenting the wish but waiting to tell the provider until the children have left hides the current plan. Privacy from visitors is reasonable. Privacy from the provider is not. Continuing every current treatment until the provider has spoken with the children lets the children outrank the client. The provider should hear the client's wish, and family updates can follow. Takeaway: A capacitated client's request for comfort care is documented and given to the provider, and the family's demand does not override it.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -520,18 +520,18 @@
       },
       {
         "id": "children",
-        "text": "Follow the children because two people outvote one.",
-        "rationale": "Family votes do not override a capacitated client."
+        "text": "Ask the children to meet with the client and wait to record the wish until they agree.",
+        "rationale": "The children's agreement is not required. A family meeting is reasonable after the client's decision is documented and the provider is told."
       },
       {
         "id": "secret",
-        "text": "Keep the client's wish unspoken so the family stays calm.",
-        "rationale": "Hiding the wish is not advocacy."
+        "text": "Document the wish, but wait to tell the provider until the children have left the unit.",
+        "rationale": "The provider needs the current wish while the plan is being made. Waiting until the family leaves hides it. Privacy from visitors is reasonable. Privacy from the provider is not."
       },
       {
         "id": "all",
-        "text": "Start every treatment the children name and tell the client later.",
-        "rationale": "Starting unwanted treatment against a capacitated refusal is not the plan."
+        "text": "Continue every current treatment until the provider has spoken with the children.",
+        "rationale": "The children's conversation does not outrank a capacitated client's request. The provider should hear the client's wish. Family updates can follow."
       }
     ]
   },
@@ -547,7 +547,7 @@
       "ostomy"
     ],
     "stem": "The nurse is caring for a client who is going home tomorrow with a new colostomy and says, 'I cannot look at it or empty it.' Which action should the nurse take?",
-    "rationale": "A client who cannot manage a new ostomy needs the ostomy nurse or the equivalent referral before discharge, plus teaching the client can take in. A pamphlet alone does not close that gap.",
+    "rationale": "A client going home tomorrow with a new colostomy who cannot look at it or empty it needs ostomy-nurse teaching before discharge and practice emptying the pouch. Handing over a pamphlet and discharging this afternoon does not replace hands-on teaching. Written steps are useful after that teaching, not instead of it. Teaching only the relative to empty the pouch and discharging after the relative demonstrates it leaves the client without a plan for living with the ostomy. Family teaching is an addition after the client has a referral and practice. A home-health visit next week with written steps only leaves a gap for a client who cannot empty the pouch today. Home health is useful after hands-on teaching is in place. Takeaway: A new ostomy the client cannot manage needs hands-on teaching and a referral before discharge, not a pamphlet or a later visit alone.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -563,22 +563,22 @@
       {
         "id": "refer",
         "text": "Arrange ostomy-nurse teaching before discharge and practice emptying the pouch with the client.",
-        "rationale": "The skill and the referral are both part of a safe discharge."
+        "rationale": "Ostomy-nurse teaching before discharge and practice emptying the pouch are both part of a safe discharge for a client who cannot look at or empty the pouch. A pamphlet or a visit next week does not close that gap."
       },
       {
         "id": "pamphlet",
         "text": "Hand over a pamphlet and discharge the client this afternoon.",
-        "rationale": "A pamphlet does not replace hands-on teaching the client says they cannot do."
+        "rationale": "A pamphlet does not replace hands-on teaching for a client who says they cannot look at or empty the pouch. Written steps are useful after that teaching, not instead of it."
       },
       {
         "id": "family",
-        "text": "Tell a relative to figure it out after they get home.",
-        "rationale": "Sending an unprepared family home without a plan is not the referral."
+        "text": "Teach the relative to empty the pouch and discharge the client after the relative demonstrates it.",
+        "rationale": "A relative's return demonstration does not replace the client's own plan when the client will live with the ostomy. Family teaching is an addition after the client has a referral and practice."
       },
       {
         "id": "hide",
-        "text": "Avoid mentioning the ostomy so the client does not feel sad.",
-        "rationale": "Silence does not teach the skill or start the referral."
+        "text": "Arrange a home-health visit for next week and send the client today with written steps only.",
+        "rationale": "Written steps and a visit next week leave a gap for a client who cannot empty the pouch. Home health is useful after hands-on teaching is in place."
       }
     ]
   },
@@ -594,7 +594,7 @@
       "interpreter"
     ],
     "stem": "The nurse is caring for a client who reads Spanish and does not read English. The consent form is only in English. An 8-year-old offers to explain it. Which action should the nurse take?",
-    "rationale": "Consent needs a qualified interpreter and a form or explanation the client can understand. A child does not interpret the consent. Pointing at a signature line in an unread language is not informed consent.",
+    "rationale": "A client who reads Spanish and not English cannot sign an English-only consent until a qualified interpreter provides an explanation the client can understand, so the signature waits. Letting an 8-year-old interpret because the child speaks both languages and the client trusts the child uses a child for consent. The child may stay for comfort. The explanation still needs a qualified interpreter. A phone translation app that reads the English form, followed by a signature, is not a qualified interpretation of consent. An app may help with simple courtesy directions after the consent explanation is done. Asking a nearby bilingual coworker who is not a qualified interpreter to explain the form uses staff who are not credentialed for that role. Staff may help with nonclinical courtesy after the explanation. Takeaway: Consent waits for a qualified interpreter, and a child, an app, or an uncredentialed coworker does not replace that step.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -614,18 +614,18 @@
       },
       {
         "id": "child",
-        "text": "Let the child interpret so the schedule stays on time.",
-        "rationale": "Speed does not make a child an appropriate interpreter for consent."
+        "text": "Let the child interpret because the child speaks both languages and the client trusts the child.",
+        "rationale": "Trust and speaking both languages do not make a child a qualified interpreter for consent. The child may stay for comfort. The explanation still needs a qualified interpreter."
       },
       {
         "id": "point",
-        "text": "Point to the signature line and ask the client to sign.",
-        "rationale": "A signature without understanding is not informed consent."
+        "text": "Use a phone translation app to read the English form, then obtain the signature.",
+        "rationale": "An app is not a qualified interpreter for consent. An app may help with simple courtesy directions after the consent explanation is done."
       },
       {
         "id": "skip",
-        "text": "Skip consent because the procedure was already scheduled.",
-        "rationale": "A scheduled time does not remove the need for understanding."
+        "text": "Ask a nearby bilingual coworker, who is not a qualified interpreter, to explain the form.",
+        "rationale": "A bilingual coworker is not a qualified interpreter for consent unless that person is credentialed for the role. Staff may help with nonclinical courtesy after the explanation."
       }
     ]
   },
@@ -641,7 +641,7 @@
       "discharge"
     ],
     "stem": "The nurse is deciding whether a client is ready for discharge teaching about a new oral medicine. Which three findings support starting that teaching now?",
-    "rationale": "Teaching waits until the client can take it in. Pain at 2 out of 10, the ability to say the medicine's name and time, and a planned ride home support teaching. Vomiting and drowsiness after a sedative do not.",
+    "rationale": "Teaching about a new oral medicine can start when pain is 2 out of 10 and the client is comfortable enough to talk, when the client can say the medicine's name and when to take it, and when a ride home is arranged so the client is not distracted by having no way home. Pain at 6 out of 10 with only a minute of attention is a poor start for a new plan. A brief reminder is reasonable for a point the client already knows, after comfort improves. A client who says a spouse will learn the medicine so the client does not need to is handing the learning away. A spouse can be included, but the person who will take the medicine still participates. Family help is an addition, not a substitute for readiness. Takeaway: Start discharge teaching when the client is comfortable, can say the plan back, and has a way home, not when pain blocks attention or the client opts out.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -661,12 +661,12 @@
       {
         "id": "pain",
         "text": "Pain is 2 out of 10 and the client is comfortable enough to talk.",
-        "rationale": "Comfort enough to converse is a sign teaching can start."
+        "rationale": "Pain at 2 out of 10 with enough comfort to talk is a sign teaching can start. Pain at 6 out of 10 with only a minute of attention is not that window."
       },
       {
         "id": "name",
         "text": "The client can say the medicine's name and when to take it.",
-        "rationale": "Being able to say the plan back shows readiness to learn the rest."
+        "rationale": "Being able to say the medicine's name and when to take it shows readiness to learn the rest. Handing the whole plan to a spouse does not show that the client is ready."
       },
       {
         "id": "ride",
@@ -675,13 +675,13 @@
       },
       {
         "id": "vomit",
-        "text": "The client is vomiting and cannot keep water down.",
-        "rationale": "Active vomiting is a poor time to start new teaching."
+        "text": "Pain is 6 out of 10, and the client says, 'I can listen for a minute.'",
+        "rationale": "Pain at 6 out of 10 and a one-minute window are a poor start for a new medicine plan. A brief reminder is reasonable for a point the client already knows, after comfort improves."
       },
       {
         "id": "drowsy",
-        "text": "The client received a sedative 20 minutes ago and is hard to keep awake.",
-        "rationale": "A drowsy client cannot take in new teaching."
+        "text": "The client says, 'My spouse will learn the medicine, so I do not need to.'",
+        "rationale": "A spouse can be included, but the client who will take the medicine still needs to participate. Family help is an addition to the client's own teaching, not a substitute for readiness."
       }
     ]
   },
@@ -697,7 +697,7 @@
       "float"
     ],
     "stem": "The charge nurse is assigning a nurse who usually works in the newborn nursery and has been floated to the medical unit. Which client is the best assignment?",
-    "rationale": "The float nurse receives a stable client and a named medical nurse as a resource. A new chest tube and a titrated drip the float has never used stay with an experienced medical nurse.",
+    "rationale": "A nurse who usually works in the newborn nursery and is floated to the medical unit is best assigned a stable client whose care is familiar to any RN, with a medical nurse named as a resource. A client two days after chest-tube insertion, even with stable vital signs, is not familiar newborn-nursery work. Stable vital signs do not replace training with that device. A heparin infusion that has not needed a rate change, with the charge nurse available only by phone, is a high-alert infusion the float has not been trained to manage. Phone support is for a stable client whose care the nurse already knows. The next admission from the emergency department, after a 10-minute chart review, may be unstable, and a short review does not replace medical-unit experience. A review is useful for a stable client whose care is already familiar. Takeaway: Float a nurse into care that matches prior training and name a resource, and do not assign an unfamiliar device, a heparin infusion, or a new admission.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -713,22 +713,22 @@
       {
         "id": "stable",
         "text": "A stable client whose care is familiar to any RN, with a medical nurse named as a resource.",
-        "rationale": "Stability plus a resource matches a float from another specialty."
+        "rationale": "A stable client whose care is familiar to any RN, with a medical nurse named as a resource, matches a float from the newborn nursery. A chest tube, a heparin infusion, or a new admission does not."
       },
       {
         "id": "chest",
-        "text": "A client with a chest tube placed two hours ago, because the float nurse wants a challenge.",
-        "rationale": "A fresh chest tube is not the float assignment."
+        "text": "A client two days after chest-tube insertion, with stable vital signs, because the float has cared for surgical clients.",
+        "rationale": "A chest tube is not familiar newborn-nursery work, even on the second day. Stable vital signs do not replace training with that device. The better assignment is care the float already knows."
       },
       {
         "id": "drip",
-        "text": "A client on a titrated vasoactive drip the float nurse has never used.",
-        "rationale": "An unfamiliar high-risk drip is not assigned for exposure."
+        "text": "A client whose heparin infusion has not needed a rate change, with the charge nurse available by phone.",
+        "rationale": "A heparin infusion the float has never managed is not made safe by a quiet shift or a phone call. Phone support is appropriate for a stable client whose care the nurse already knows."
       },
       {
         "id": "all",
-        "text": "Every unstable admission, so the regular staff can rest.",
-        "rationale": "The float is not given the whole unstable group."
+        "text": "The next admission from the emergency department, after a 10-minute chart review with the charge nurse.",
+        "rationale": "A new admission may be unstable, and a short review does not replace medical-unit experience. A review is useful for a stable client whose care is already familiar."
       }
     ]
   },
@@ -743,7 +743,7 @@
       "advance-directive"
     ],
     "stem": "The nurse finds a blank advance-directive form in the chart of a client who is asleep. No one has discussed it with the client. Which action should the nurse take?",
-    "rationale": "A blank form is not filled in by the nurse and is not signed by a relative while the client sleeps. The nurse waits until the client is awake and can discuss it, then notifies the provider if the client wants to complete one.",
+    "rationale": "A blank advance-directive form is the client's document, so it stays blank until the client is awake and can discuss it. Asking the provider to mark comfort-care choices while the client is asleep invents the client's wishes. The provider can answer questions when the client is awake and wants to complete the form. Asking a listed proxy to complete the form without waking the client treats sleep as a loss of capacity. A proxy decides when the client cannot decide. This client can be asked after waking. Recording that advance-directive teaching was finished while the client was asleep hides that the client has not been asked. Teaching is documented after the conversation. Takeaway: An advance directive is discussed when the client is awake, and it is not filled in by the provider, a proxy, or a chart note during sleep.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -763,18 +763,18 @@
       },
       {
         "id": "fill",
-        "text": "Fill in comfort-care choices so the chart looks complete.",
-        "rationale": "The nurse does not invent the client's wishes."
+        "text": "Ask the provider to mark comfort-care choices on the form while the client is asleep.",
+        "rationale": "The provider does not invent the client's wishes. The provider can answer questions when the client is awake and wants to complete the form."
       },
       {
         "id": "family",
-        "text": "Ask a relative to sign the blank form now.",
-        "rationale": "A relative does not sign a blank directive for a client who has not been asked."
+        "text": "If a proxy is listed, ask that person to complete the form without waking the client.",
+        "rationale": "Sleep is not a loss of capacity. A proxy decides when the client cannot decide. This client can be asked after waking."
       },
       {
         "id": "shred",
-        "text": "Throw the form away so the topic never comes up.",
-        "rationale": "Discarding the form hides a conversation the client may want when awake."
+        "text": "Record that advance-directive teaching was finished while the client was asleep.",
+        "rationale": "Charting the teaching as finished hides that the client has not been asked. The form stays blank until the client is awake and can discuss it. Teaching is documented after that conversation."
       }
     ]
   }

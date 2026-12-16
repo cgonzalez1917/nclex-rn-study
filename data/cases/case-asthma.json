@@ -49,13 +49,13 @@
       "difficulty": 4,
       "specialty": "peds",
       "stem": "The nurse is reviewing the client record. Select the findings that mean this asthma attack is severe.",
-      "rationale": "One-word speech, a quiet chest, hypoxia, sweating, and fatigue mean air is barely moving. A loud wheeze would actually mean some air is still moving. Quiet is worse.",
+      "rationale": "Speaking only one word at a time, a quiet chest with almost no wheeze, and a saturation of 89 percent with sweating and fatigue mean this asthma attack is severe. Using a rescue inhaler earlier in the day is useful history, and the use itself is not the severe finding. The failure of those doses, shown by the quiet chest and the hypoxia, is. Takeaway: A silent chest with one-word speech and hypoxia means air is barely moving, which is worse than a loud wheeze.",
       "segments": [
         {
           "id": "s1",
           "text": "He can speak only one word at a time. ",
           "selectable": true,
-          "rationale": "Severe obstruction leaves no air for sentences."
+          "rationale": "One-word speech means there is not enough airflow for a sentence. That is a severe-obstruction finding, not ordinary breathlessness."
         },
         {
           "id": "s2",
@@ -73,7 +73,7 @@
           "id": "s4",
           "text": "Saturation 89 percent, sweating, and looking tired. ",
           "selectable": true,
-          "rationale": "Hypoxia and fatigue mean he may stop breathing effectively."
+          "rationale": "Saturation of 89 percent with sweating and fatigue means he is hypoxic and tiring. He may stop breathing effectively if the airway is not opened."
         }
       ],
       "correct": [
@@ -91,27 +91,27 @@
       "difficulty": 4,
       "specialty": "peds",
       "stem": "The nurse is caring for this client. A classmate says the quiet chest means the wheeze is better. What is the best response?",
-      "rationale": "Losing the wheeze while he can barely speak is worsening, not improvement. Air is not moving. Treatment is escalated, not stopped.",
+      "rationale": "A quiet chest with one-word speech means air is barely moving, so the lost wheeze is worse, not better, and treatment continues now. Agreeing that less wheezing is improvement and spacing the next treatment to every four hours would fit a child who is speaking and moving air. Finishing this nebulizer and sending him to clinic later today would fit after speech and saturation have recovered, and it leaves a failing airway unmonitored. Having him breathe deeply and cough to hear whether the wheeze returns delays the nebulizer to reproduce a sound while he is hypoxic and tired. Takeaway: When the wheeze disappears and the child can barely speak, treat the attack as worse and do not space, discharge, or delay the nebulizer.",
       "options": [
         {
           "id": "a",
           "text": "A quiet chest with one-word speech means air is barely moving. This is worse, not better.",
-          "rationale": "The wheeze went away because flow is too low to make the sound."
+          "rationale": "The wheeze disappeared because flow is too low to make the sound. One-word speech confirms the chest is quiet from obstruction, not from recovery."
         },
         {
           "id": "b",
-          "text": "You are right. Stop the treatments and send him back to class.",
-          "rationale": "Stopping treatment on a silent chest is how a child arrests."
+          "text": "Agree that less wheezing is improvement and space the next treatment to every four hours.",
+          "rationale": "A wider interval is reasonable once he is speaking and air is moving. A quiet chest with one-word speech means flow is too low to make a wheeze, so the treatments are not spaced out."
         },
         {
           "id": "c",
-          "text": "A quiet chest is expected and should be watched for a few hours at home.",
-          "rationale": "This cannot go home. He needs emergency treatment now."
+          "text": "The wheeze has resolved, so finish this nebulizer and recheck him in clinic later today.",
+          "rationale": "Clinic follow-up is reasonable after emergency treatment when speech and saturation have recovered. Sending him out while he can barely speak leaves a failing airway unmonitored."
         },
         {
           "id": "d",
-          "text": "Have him run laps so the wheeze comes back.",
-          "rationale": "Exercise will worsen the obstruction."
+          "text": "Have him breathe deeply and cough so you can hear if the wheeze returns before you treat.",
+          "rationale": "A cough and a listen are reasonable when he is moving air and the diagnosis is unclear. Delaying the nebulizer to reproduce a sound is not safe while he is hypoxic and tired."
         }
       ],
       "correct": "a",
@@ -125,17 +125,17 @@
       "difficulty": 4,
       "specialty": "peds",
       "stem": "The nurse is caring for this client. Jamal is hypoxic, tired, and barely moving air. What is the priority problem?",
-      "rationale": "Airway and breathing are failing. A discussion of trigger avoidance is for after he is moving air again.",
+      "rationale": "The priority is severe asthma with impending respiratory failure: he is hypoxic, tired, and barely moving air. Fear of the mask can be calmed with a short explanation in a child who is still moving air, and hypoxia does not wait on reassurance before the nebulizer. An oral drink would be reasonable after he is moving air and can swallow safely, and it does not open a closed airway. Calling the attack resolved because the wheeze is gone and he is quiet confuses fatigue and a silent chest with recovery. Takeaway: A quiet chest, one-word speech, and hypoxia are impending respiratory failure, not fear, thirst, or a resolved wheeze.",
       "options": [
         {
           "id": "a",
-          "text": "A need to review gym excuses for next month.",
-          "rationale": "Paperwork waits."
+          "text": "Fear of the mask, to be calmed before the nebulizer starts.",
+          "rationale": "A short explanation helps a scared child who is still moving air. Hypoxia and a quiet chest are not waiting on reassurance."
         },
         {
           "id": "b",
-          "text": "Dehydration only.",
-          "rationale": "He may be dry, but the silent chest is the emergency."
+          "text": "Fluid deficit, so an oral drink comes before the nebulizer.",
+          "rationale": "Fluids are reasonable after he is moving air and can swallow safely. A drink does not open a closed airway."
         },
         {
           "id": "c",
@@ -144,8 +144,8 @@
         },
         {
           "id": "d",
-          "text": "A calm child who no longer needs a nebulizer.",
-          "rationale": "He is not calm. He is tired, which is a warning."
+          "text": "Resolved bronchospasm, because the wheeze is gone and he is quiet.",
+          "rationale": "Easier speech and a milder wheeze can mean the worst has passed. Tired and quiet, with a silent chest, is fatigue from not moving air."
         }
       ],
       "correct": "c",
@@ -159,12 +159,12 @@
       "difficulty": 3,
       "specialty": "peds",
       "stem": "Which actions should the nurse take now? Select all that apply.",
-      "rationale": "Oxygen, continuous or back-to-back albuterol as ordered, a steroid as ordered, and a provider who can escalate to magnesium or ventilation. He is not left in the waiting room and he is not given a sedative to stop the anxiety.",
+      "rationale": "The nurse applies oxygen and keeps him sitting up, starts the ordered continuous or repeated albuterol, and notifies the provider for possible escalation, including the ordered steroid. Lorazepam to stop him looking anxious would be a consideration for a procedure when ventilation is solid, and here the anxious look is hypoxia and a sedative can blunt the drive to breathe. Pausing the nebulizer for a peak-flow effort would be useful later, once he can follow directions and move air, and it is not a reason to stop treatment while he is hypoxic. Takeaway: Severe asthma gets oxygen, the ordered bronchodilator, and a call for escalation; do not sedate the drive to breathe or pause treatment for a peak flow he cannot perform.",
       "options": [
         {
           "id": "a",
           "text": "Apply oxygen and keep him sitting up.",
-          "rationale": "Oxygen and the position he can breathe in come immediately."
+          "rationale": "Oxygen and an upright position come immediately because the saturation is 89 percent and he can speak only one word at a time."
         },
         {
           "id": "b",
@@ -173,8 +173,8 @@
         },
         {
           "id": "c",
-          "text": "Give a sedative so he stops looking anxious, and turn off the oxygen.",
-          "rationale": "A sedative can remove the drive to breathe. Oxygen stays."
+          "text": "Give lorazepam so he stops looking anxious while the nebulizer is running.",
+          "rationale": "A sedative can be reasonable for a procedure when ventilation is solid. In severe asthma it can blunt the drive to breathe, and the anxious look here is from hypoxia."
         },
         {
           "id": "d",
@@ -183,8 +183,8 @@
         },
         {
           "id": "e",
-          "text": "Send him to the waiting room to finish the nebulizer alone.",
-          "rationale": "A child this tight is not left alone."
+          "text": "Pause the nebulizer so he can do a peak-flow effort before any more medication.",
+          "rationale": "Peak flow helps later, once he can follow directions and move air. It is not a reason to stop treatment while he is hypoxic and too tight to perform the test."
         }
       ],
       "correct": [
@@ -202,27 +202,27 @@
       "difficulty": 3,
       "specialty": "peds",
       "stem": "The nurse is caring for this client. The nebulizer is ready and he is still hypoxic. Place the actions in order.",
-      "rationale": "Oxygen and the nebulizer happen while help is in the room. A peak flow that he cannot perform is not forced. Documentation follows.",
+      "rationale": "Oxygen stays on and the nurse stays with him first, because the saturation is still 89 percent. The ordered albuterol nebulizer is started next while he sits up. The provider is updated if the chest stays quiet or the saturation does not rise. The treatments and the response are documented after the care. Charting first, or leaving him to fetch supplies, delays the nebulizer while he is hypoxic. Takeaway: Stay and give oxygen, start the ordered nebulizer, escalate if he does not improve, and document after the breathing is supported.",
       "options": [
         {
           "id": "ox",
           "text": "Keep oxygen on and stay with him.",
-          "rationale": "He is not left, and the saturation of 89 percent still needs oxygen."
+          "rationale": "He is not left alone, and oxygen stays on because the saturation is 89 percent. The nebulizer is not started by walking away from him."
         },
         {
           "id": "neb",
           "text": "Start the ordered albuterol nebulizer while he sits up.",
-          "rationale": "The bronchodilator is the treatment. Upright is the position."
+          "rationale": "The ordered albuterol is the treatment that opens the airway, and sitting up is the position he can breathe in. It follows oxygen and presence, not a note."
         },
         {
           "id": "call",
           "text": "Update the provider if the chest stays quiet or the saturation does not rise.",
-          "rationale": "Failure to improve is an escalation, not a reason to wait out the shift."
+          "rationale": "If the chest stays quiet or the saturation does not rise, the provider is updated for escalation. Waiting out the shift after a failed treatment is not the sequence."
         },
         {
           "id": "doc",
           "text": "Document the treatments and the response.",
-          "rationale": "The note follows the care."
+          "rationale": "The treatments and the response are documented after oxygen, the nebulizer, and any needed call. The note does not come before the care."
         }
       ],
       "correct": [
@@ -273,31 +273,31 @@
       "difficulty": 3,
       "specialty": "peds",
       "stem": "The nurse is reviewing the client record. Select the findings that show air is moving better than at arrival.",
-      "rationale": "A returning wheeze, short sentences, a slower rate, and a higher saturation mean air is moving again. A quiet chest now would be a relapse, not the goal.",
+      "rationale": "A short sentence, a returning wheeze with a respiratory rate of 24, and a saturation of 95 percent on oxygen show air is moving better than at arrival. Sleepiness and asking to lie flat right after the nebulizer can be ordinary rest when he is speaking and the saturation is up, and right after a silent chest those findings can be fatigue rather than proof that air is moving. Takeaway: Recovery from a silent chest is words, a returning wheeze, and a higher saturation, not sleepiness and wanting to lie flat.",
       "segments": [
         {
           "id": "s1",
           "text": "He can speak a short sentence. ",
           "selectable": true,
-          "rationale": "Air is available for words. That is a change from one word at a time."
+          "rationale": "A short sentence means air is available for words. That is a change from speaking one word at a time."
         },
         {
           "id": "s2",
           "text": "A wheeze has returned and the rate is 24. ",
           "selectable": true,
-          "rationale": "The return of wheeze means flow is back. The rate is lower."
+          "rationale": "A returning wheeze means enough flow is back to make the sound, and a rate of 24 is lower than the severe work of breathing he arrived with."
         },
         {
           "id": "s3",
           "text": "Saturation 95 percent on oxygen. ",
           "selectable": true,
-          "rationale": "Gas exchange has improved from 89 percent."
+          "rationale": "Saturation of 95 percent on oxygen is better gas exchange than the 89 percent at arrival. The oxygen is still on, and the number has moved the right way."
         },
         {
           "id": "s4",
-          "text": "The chest is quiet again and he is too tired to speak.",
+          "text": "He is sleepy and asks to lie flat now that the nebulizer is finished.",
           "selectable": true,
-          "rationale": "A silent tired chest would be deterioration, not recovery."
+          "rationale": "Rest after a treatment can be recovery when he is speaking and the saturation is up. Sleepiness and wanting to lie flat, right after a silent chest, can be fatigue rather than proof that air is moving."
         }
       ],
       "correct": [

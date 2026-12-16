@@ -79,31 +79,31 @@
           "id": "s1",
           "text": "Deep breathing at 28 breaths per minute",
           "selectable": true,
-          "rationale": "Deep, fast breathing can be the body blowing off acid. It needs follow-up."
+          "rationale": "Deep, fast breathing can be the body blowing off acid. A rate of 28 that is deep needs follow-up rather than being charted as anxiety."
         },
         {
           "id": "s2",
           "text": ". Glucose 486 mg/dL with large urine ketones. ",
           "selectable": true,
-          "rationale": "Very high glucose plus ketones fits ketoacidosis, not a routine high reading alone."
+          "rationale": "Very high glucose plus ketones is ketoacidosis, not a routine high reading alone."
         },
         {
           "id": "s3",
-          "text": "She likes herbal tea.",
+          "text": "She is oriented and names the hospital correctly.",
           "selectable": true,
-          "rationale": "A drink preference is not a clinical cue for this emergency."
+          "rationale": "Orientation is worth knowing, and a new change in thinking would need follow-up. Naming the hospital correctly is not a cue of ketoacidosis. Confusion would be the neurologic finding to select."
         },
         {
           "id": "s4",
           "text": " Blood pressure 96/60, pulse 122, and dry mucous membranes.",
           "selectable": true,
-          "rationale": "Low blood pressure, a fast pulse, and dry membranes show dehydration."
+          "rationale": "Blood pressure of 96/60, pulse of 122, and dry mucous membranes show dehydration. Those findings go with the high glucose and the ketones."
         },
         {
           "id": "s5",
-          "text": " A small scar on the knee from childhood.",
+          "text": " The intravenous site is clean and flushes without redness.",
           "selectable": true,
-          "rationale": "An old scar is not related to this visit."
+          "rationale": "A clean site means the line can be used. It is not a sign of acidosis or dehydration. Redness or swelling at the site would be the finding that needs its own follow-up."
         }
       ],
       "correct": [
@@ -111,7 +111,7 @@
         "s2",
         "s4"
       ],
-      "rationale": "The important cues are acidotic breathing, high glucose with ketones, and dehydration. Preferences and old scars do not change the emergency."
+      "rationale": "Deep breathing at 28 breaths per minute, glucose of 486 mg/dL with large urine ketones, and a blood pressure of 96/60 with a pulse of 122 and dry mucous membranes need follow-up. Being oriented and naming the hospital correctly is reassuring, and a new change in thinking would be the neurologic finding to select. This line is not a cue of ketoacidosis. A clean intravenous site that flushes without redness means the line can be used. It is not a sign of acidosis or dehydration. Redness or swelling at the site would be its own follow-up. Takeaway: Follow the deep breathing, the glucose with ketones, and the dry, fast circulation; orientation and a clean line are not the emergency."
     },
     {
       "id": "case-dka-2",
@@ -135,22 +135,22 @@
         {
           "id": "r1",
           "text": "Venous pH 7.22 (adult reference 7.35 to 7.45) and bicarbonate 12 mEq/L (adult reference 21 to 28 mEq/L)",
-          "rationale": "A low pH and low bicarbonate are metabolic acidosis, which is part of ketoacidosis."
+          "rationale": "A pH of 7.22 and bicarbonate of 12 mEq/L are metabolic acidosis, which is part of ketoacidosis. A normal pH would not support it."
         },
         {
           "id": "r2",
           "text": "Large urine ketones",
-          "rationale": "Ketones explain the acidosis and separate this from a high-glucose state without ketoacidosis."
+          "rationale": "Large urine ketones explain the acidosis and separate this from a high-glucose state without ketoacidosis."
         },
         {
           "id": "r3",
           "text": "Glucose 486 mg/dL (fasting adult reference about 70 to 99 mg/dL)",
-          "rationale": "Marked hyperglycemia is expected in ketoacidosis, together with the acidosis and ketones."
+          "rationale": "Glucose of 486 mg/dL is marked hyperglycemia and is expected in ketoacidosis together with the acidosis and the ketones."
         },
         {
           "id": "r4",
-          "text": "A childhood knee scar",
-          "rationale": "The scar has nothing to do with the acid-base problem."
+          "text": "Last year's metabolic panel was reported as normal, with no ketone result",
+          "rationale": "An old normal panel is useful background. It does not show acidosis, ketones, or today's glucose. A new abnormal panel would be the finding that supports the current problem."
         }
       ],
       "correct": {
@@ -159,7 +159,7 @@
         "r3": "yes",
         "r4": "no"
       },
-      "rationale": "Ketoacidosis is high glucose, ketones, and acidosis. The scar is unrelated. A hyperosmolar state would have very high glucose and dehydration with little ketoacidosis."
+      "rationale": "A venous pH of 7.22 with bicarbonate of 12 mEq/L, large urine ketones, and glucose of 486 mg/dL support diabetic ketoacidosis. Last year's metabolic panel, reported as normal with no ketone result, is background. It does not show today's acidosis, ketones, or glucose. Takeaway: Ketoacidosis is supported by acidosis, ketones, and marked hyperglycemia together; an old normal panel does not support today's emergency."
     },
     {
       "id": "case-dka-3",
@@ -168,12 +168,12 @@
       "subcategory": "physiological-adaptation",
       "difficulty": 4,
       "step": "prioritize-hypotheses",
-      "stem": "Potassium is 5.4 mEq/L (adult reference 3.5 to 5.0 mEq/L). Which actions, condition, and parameters should the nurse choose?",
+      "stem": "Potassium is 5.4 mEq/L (adult reference 3.5 to 5.0 mEq/L). Which priority actions, condition, and parameters should the nurse choose?",
       "actions": [
         {
           "id": "a1",
           "text": "Start isotonic intravenous fluids.",
-          "rationale": "She is dry. Fluids come first and also begin to lower glucose."
+          "rationale": "She is dry. Isotonic fluids come first and also begin to lower the glucose. Insulin follows once the fluids are running and potassium is known not to be low."
         },
         {
           "id": "a2",
@@ -182,30 +182,30 @@
         },
         {
           "id": "a3",
-          "text": "Give a potassium infusion immediately before any fluid.",
-          "rationale": "Potassium is already 5.4. Extra potassium now is not the first move."
+          "text": "Add potassium to the first intravenous fluids before insulin, because the level will fall.",
+          "rationale": "Potassium is added when the level is low or when the protocol says replacement has started. At 5.4, more potassium is not the first move. Replacement becomes reasonable after the level falls."
         },
         {
           "id": "a4",
-          "text": "Give sodium bicarbonate as the only drug.",
-          "rationale": "Bicarbonate is not routine first treatment."
+          "text": "Give intravenous bicarbonate as the main treatment and delay insulin until the pH rises.",
+          "rationale": "Bicarbonate is sometimes considered for severe acidosis with instability, under a specific order. It is not the routine first drug. Insulin and fluids treat the cause."
         },
         {
           "id": "a5",
-          "text": "Send her to walk so the glucose falls.",
-          "rationale": "She is volume depleted and drowsy. Walking is unsafe."
+          "text": "Give subcutaneous insulin glargine now and delay intravenous fluids until she can drink.",
+          "rationale": "Glargine is reasonable later as basal insulin when she is eating and the infusion is transitioning. It does not treat this emergency, and fluids are not delayed while she is dry and vomiting."
         }
       ],
       "conditions": [
         {
           "id": "c1",
           "text": "Diabetic ketoacidosis with dehydration",
-          "rationale": "Acidosis, ketones, high glucose, and dry signs name the problem."
+          "rationale": "Acidosis, large ketones, high glucose, and dry signs name diabetic ketoacidosis with dehydration. That is the condition the first actions treat."
         },
         {
           "id": "c2",
-          "text": "Hypoglycemia",
-          "rationale": "Glucose is 486, not low."
+          "text": "Sepsis, with the acidosis only a late finding.",
+          "rationale": "Infection can trigger ketoacidosis and is looked for. The large ketones, the glucose, and the low pH name ketoacidosis with dehydration, not sepsis as the only problem."
         },
         {
           "id": "c3",
@@ -214,8 +214,8 @@
         },
         {
           "id": "c4",
-          "text": "Simple viral nausea only",
-          "rationale": "Nausea is present, but the labs show a metabolic emergency."
+          "text": "Gastroenteritis with dehydration and no primary acid problem.",
+          "rationale": "Vomiting and dehydration can be gastroenteritis, and fluids would still be started. The pH, bicarbonate, ketones, and glucose make this a metabolic emergency, not a simple stomach illness."
         }
       ],
       "parameters": [
@@ -227,22 +227,22 @@
         {
           "id": "p2",
           "text": "Glucose and mental status",
-          "rationale": "Glucose should fall gradually, and she should become more alert."
+          "rationale": "Glucose should fall gradually, and she should become more alert. A sudden drop with less responsiveness would be a different warning."
         },
         {
           "id": "p3",
-          "text": "Favorite tea flavor",
-          "rationale": "Tea preference is not a safety parameter."
+          "text": "Fingerstick glucose once a shift during the infusion.",
+          "rationale": "Glucose is followed closely during an infusion so the rate can be adjusted. Once a shift is too seldom while insulin is running. It would be a later interval only after she has transitioned off the infusion."
         },
         {
           "id": "p4",
-          "text": "Knee scar size",
-          "rationale": "The scar is unrelated."
+          "text": "Pain score an hour after an antiemetic.",
+          "rationale": "Pain after an antiemetic is worth reassessing, and nausea care is real. It is not the parameter that shows the potassium, the rhythm, the glucose, and the thinking are safe."
         },
         {
           "id": "p5",
-          "text": "Hair length",
-          "rationale": "Hair length is unrelated."
+          "text": "Whether she eats a regular diet this evening.",
+          "rationale": "Diet advancement is a later step once vomiting has stopped and the gap is closing. It is not the safety parameter during the first hours of the infusion."
         }
       ],
       "correct": {
@@ -256,7 +256,7 @@
           "p2"
         ]
       },
-      "rationale": "The priority is ketoacidosis with dehydration. Start fluids and, because potassium is 5.4 rather than low, start intravenous regular insulin with close potassium checks. Do not give potassium while the level is high, and do not rely on bicarbonate."
+      "rationale": "The priority actions are isotonic intravenous fluids and a regular insulin infusion after fluids are started, because potassium is 5.4 mEq/L and not low. The condition is diabetic ketoacidosis with dehydration. The parameters are potassium with the heart rhythm, and glucose with mental status. Adding potassium to the first fluids before insulin is the right move when the level is low or the protocol has reached replacement. At 5.4 mEq/L, more potassium is not first. Intravenous bicarbonate as the main treatment, with insulin delayed until the pH rises, is sometimes considered for severe acidosis with instability under a specific order. It is not the routine first drug. Insulin and fluids treat the cause. Subcutaneous insulin glargine now, with fluids delayed until she can drink, is a later basal insulin when she is eating. It does not treat this emergency, and fluids are not delayed while she is dry and vomiting. Only regular insulin is given intravenously. Glargine is not mixed in as the acute infusion. Sepsis with the acidosis only a late finding can be a trigger to look for, and the large ketones, the glucose, and the low pH name ketoacidosis with dehydration. A hyperosmolar state without acidosis does not match a pH of 7.22 and large ketones. Gastroenteritis with no primary acid problem can cause vomiting, and the pH, bicarbonate, ketones, and glucose make this a metabolic emergency. A fingerstick once a shift during the infusion is too seldom while insulin is running. A pain score an hour after an antiemetic does not show that potassium, rhythm, glucose, and thinking are safe. Whether she eats a regular diet this evening is a later step, not the safety parameter in the first hours. Takeaway: In ketoacidosis with potassium still above the low range, start fluids and intravenous regular insulin, and watch potassium, rhythm, glucose, and thinking; do not lead with potassium, bicarbonate, or glargine."
     },
     {
       "id": "case-dka-4",
@@ -270,7 +270,7 @@
         {
           "id": "a",
           "text": "Cardiac monitoring.",
-          "rationale": "Potassium shifts can cause dangerous rhythms."
+          "rationale": "Potassium shifts during treatment can cause dangerous rhythms. Cardiac monitoring is expected while the insulin infusion is running."
         },
         {
           "id": "b",
@@ -280,17 +280,17 @@
         {
           "id": "c",
           "text": "A potassium replacement protocol ready for when the level falls.",
-          "rationale": "The level is high now but will drop. A plan to replace it is needed."
+          "rationale": "Potassium is 5.4 mEq/L now and will drop as insulin and fluids work. A replacement protocol is ready for that fall. It is not started while the level is still high."
         },
         {
           "id": "d",
           "text": "Nothing by mouth until vomiting stops and the team advances the diet.",
-          "rationale": "She is vomiting and acidotic. Oral intake waits."
+          "rationale": "She is vomiting and acidotic, so oral intake waits until vomiting stops and the team advances the diet. A meal would be reasonable after that point."
         },
         {
           "id": "e",
-          "text": "A large dose of subcutaneous insulin glargine as the only insulin, with no fluids.",
-          "rationale": "Basal insulin alone does not treat this emergency. She needs fluids and an intravenous regular insulin infusion."
+          "text": "Subcutaneous insulin glargine in place of the intravenous regular insulin infusion, with fluids still running.",
+          "rationale": "Glargine is a basal insulin for later, when she is transitioning off the infusion and eating. It does not replace intravenous regular insulin for ketoacidosis. Fluids continue either way."
         }
       ],
       "correct": [
@@ -299,7 +299,7 @@
         "c",
         "d"
       ],
-      "rationale": "Monitor the heart, check glucose often, be ready to replace potassium, and keep her from eating while she is vomiting. Intravenous regular insulin plus fluids is the acute plan, not glargine alone."
+      "rationale": "The nurse should expect cardiac monitoring, hourly glucose checks during the insulin infusion, a potassium replacement protocol ready for when the level falls, and nothing by mouth until vomiting stops and the team advances the diet. Subcutaneous insulin glargine in place of the intravenous regular insulin infusion, even with fluids still running, is basal insulin for later. It does not replace intravenous regular insulin for ketoacidosis. Takeaway: Expect a monitor, frequent glucose checks, a plan for falling potassium, and nothing by mouth; do not swap the infusion for glargine."
     },
     {
       "id": "case-dka-5",
@@ -339,7 +339,7 @@
           }
         ]
       },
-      "stem": "Use the new labs. Complete the nurse's action.",
+      "stem": "Use the new labs. Complete the nurse's next action.",
       "parts": [
         {
           "kind": "text",
@@ -353,17 +353,17 @@
             {
               "id": "hold",
               "text": "hold the insulin infusion and replace potassium as ordered",
-              "rationale": "Potassium is now 3.1. Continuing insulin will push it lower."
+              "rationale": "Potassium is 3.1 mEq/L. Continuing insulin will push it lower, so the infusion is held and potassium is replaced as ordered."
             },
             {
               "id": "speed",
-              "text": "double the insulin infusion because glucose is still above 200",
-              "rationale": "Glucose is falling, but potassium is the danger. More insulin is unsafe right now."
+              "text": "continue the insulin infusion at the current rate and recheck potassium in two hours",
+              "rationale": "Keeping the rate is reasonable when potassium is in range and glucose is falling on schedule. At 3.1 mEq/L, more insulin drives potassium lower. The infusion is held and potassium is replaced."
             },
             {
               "id": "stopfluids",
-              "text": "stop all fluids and discharge her",
-              "rationale": "She is still acidotic and not ready for discharge. Fluids continue."
+              "text": "stop the fluids and the insulin together now that the glucose is falling",
+              "rationale": "Both can be adjusted later, when the gap is closing and she is drinking. Stopping fluids while she is still acidotic and dry is not the next step. The immediate problem is the low potassium."
             }
           ]
         },
@@ -379,17 +379,17 @@
             {
               "id": "rhythm",
               "text": "watch the cardiac monitor for changes",
-              "rationale": "Low potassium can cause dangerous rhythms."
+              "rationale": "Low potassium can cause dangerous rhythms. The cardiac monitor is watched while potassium is replaced. A chair or a snack is not that monitoring step."
             },
             {
               "id": "walk",
-              "text": "send her for a long walk",
-              "rationale": "Walking is not safe while she is being treated for ketoacidosis."
+              "text": "have her sit in a chair and start sipping clear liquids",
+              "rationale": "A chair and sips are reasonable once vomiting has stopped and she is alert. They are not the monitoring step while potassium is 3.1 mEq/L. The cardiac monitor is watched."
             },
             {
               "id": "meal",
-              "text": "start a high-sugar meal immediately",
-              "rationale": "A high-sugar meal is not the treatment while she is still acidotic and nauseated."
+              "text": "offer a small carbohydrate snack and advance the diet",
+              "rationale": "A snack is reasonable when glucose is low and she can eat safely. She is still acidotic and the threat right now is potassium. Diet advancement waits for the team's plan."
             }
           ]
         },
@@ -402,7 +402,7 @@
         "b1": "hold",
         "b2": "rhythm"
       },
-      "rationale": "When potassium falls to 3.1 during treatment, insulin is held and potassium is replaced. The heart is monitored. Glucose has improved, but the low potassium is the immediate threat."
+      "rationale": "Potassium is 3.1 mEq/L while insulin is still infusing and the pH is still low, so the nurse holds the insulin infusion and replaces potassium as ordered, and watches the cardiac monitor. Continuing the insulin infusion at the current rate and rechecking potassium in two hours is reasonable when potassium is in range and glucose is falling on schedule. At 3.1 mEq/L, more insulin drives potassium lower. Stopping the fluids and the insulin together because the glucose is falling can be a later adjustment when the gap is closing and she is drinking. Stopping fluids while she is still acidotic and dry is not the next step. Sitting in a chair and sipping clear liquids is reasonable once vomiting has stopped and she is alert. It is not the monitoring step while potassium is 3.1 mEq/L. A small carbohydrate snack and diet advancement are reasonable when glucose is low and she can eat safely. She is still acidotic, and the threat right now is potassium. Takeaway: When potassium falls to 3.1 mEq/L on an insulin infusion, hold the insulin, replace potassium as ordered, and watch the heart; do not keep infusing insulin, stop the fluids, or start a snack."
     },
     {
       "id": "case-dka-6",
@@ -482,7 +482,7 @@
               "id": "k",
               "text": "4.2 mEq/L (adult reference 3.5 to 5.0 mEq/L)",
               "selectable": true,
-              "rationale": "Potassium is back in a safer range after replacement."
+              "rationale": "Potassium of 4.2 mEq/L is back inside the adult reference range of 3.5 to 5.0 after replacement. That is the direction wanted after the earlier fall to 3.1."
             }
           ]
         },
@@ -496,7 +496,7 @@
               "id": "ph",
               "text": "7.34 (adult reference 7.35 to 7.45)",
               "selectable": true,
-              "rationale": "The pH is moving toward the normal range. The gap is closing."
+              "rationale": "A pH of 7.34 is moving toward the adult reference range of 7.35 to 7.45. The acidosis is closing, even though she is not fully there yet."
             }
           ]
         },
@@ -508,9 +508,9 @@
             },
             {
               "id": "br",
-              "text": "Still asking to go for a run",
+              "text": "Still breathing deeply and asking to lie flat",
               "selectable": true,
-              "rationale": "Wanting to run is not proof the acidosis has resolved. The lab trend is the evidence of improvement."
+              "rationale": "Wanting to rest can look like comfort. Deep breathing is still the compensation for acid, and lying flat is not a sign the gap has closed. Easier breathing and a clearer client would be the clinical sign to pair with the labs."
             }
           ]
         }
@@ -520,7 +520,7 @@
         "k",
         "ph"
       ],
-      "rationale": "Improvement is a falling glucose, a safer potassium, a rising pH, and a clearer client. She is not finished. Bicarbonate is still a bit low, and the insulin and fluids continue under the protocol."
+      "rationale": "Glucose of 210 mg/dL, down from 486, potassium of 4.2 mEq/L back inside the adult reference range, and a pH of 7.34 moving toward the reference range show she is improving. Still breathing deeply and asking to lie flat can look like a wish to rest. Deep breathing is still compensation for acid, and lying flat is not proof the gap has closed. Takeaway: Improvement is a falling glucose, a potassium back in range, and a pH moving toward normal; deep breathing with a request to lie flat is not that proof."
     }
   ]
 }

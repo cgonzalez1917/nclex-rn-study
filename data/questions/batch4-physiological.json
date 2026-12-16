@@ -11,7 +11,7 @@
       "bladder"
     ],
     "stem": "The nurse is caring for a client with long-standing diabetes who has a full bladder, only dribbles urine, and says the urge to void is weak. Which problem is most likely, and what is the first nursing concern?",
-    "rationale": "Long-standing diabetes can damage the nerves that empty the bladder. A full bladder, dribbling, and a weak urge suggest retention. The residual is checked as ordered. Fluids are not stopped completely.",
+    "rationale": "A full bladder, dribbling, and a weak urge in long-standing diabetes is most likely neurogenic bladder with retention. Residual urine is checked as ordered. A voiding diary without a residual check is the tool for urge incontinence from a small bladder with frequent small voids. Limiting fluids after dinner can help nocturia in a client who empties the bladder, and a full bladder is not left until tomorrow. Neuropathy is common, and retention is still checked now rather than at the next annual visit because of infection and kidney backup. Takeaway: Check residual urine for a full bladder with a weak urge. Do not file retention as expected aging.",
     "sources": [
       {
         "label": "MedlinePlus: neurogenic bladder",
@@ -22,22 +22,22 @@
       {
         "id": "a",
         "text": "Neurogenic bladder with retention. Check residual urine as ordered and do not ignore a full bladder.",
-        "rationale": "Autonomic neuropathy can leave the bladder full with a weak urge. Retention invites infection and kidney backup."
+        "rationale": "Autonomic neuropathy can leave the bladder full with a weak urge. Retention invites infection and kidney backup, so residual urine is checked as ordered."
       },
       {
         "id": "b",
-        "text": "A stomach ulcer. Give an antacid and skip the bladder.",
-        "rationale": "The story is urinary, not epigastric burning."
+        "text": "Urge incontinence from a small bladder. Start a voiding diary and skip a residual check.",
+        "rationale": "A diary is useful for urgency with small, frequent voids. A full bladder, dribbling, and a weak urge suggest retention. The residual is checked rather than skipped."
       },
       {
         "id": "c",
-        "text": "Tell the client to stop all fluids so the bladder stays empty.",
-        "rationale": "Stopping all fluids worsens dehydration and concentrates urine. Timed voiding and treating retention are the ideas, not a fluid ban."
+        "text": "Limit fluids after dinner, and recheck the bladder only if the client cannot void at all tomorrow.",
+        "rationale": "An evening fluid limit can help nocturia in a client who empties the bladder. It does not treat retention. A full bladder is not left until the client cannot void at all tomorrow."
       },
       {
         "id": "d",
-        "text": "This is normal for every adult with diabetes, so no assessment is needed.",
-        "rationale": "Retention is a complication, not a finding to ignore."
+        "text": "Expected autonomic change in diabetes, so a bladder scan can wait until the next annual visit.",
+        "rationale": "Neuropathy is common, and retention is still a complication. Infection and kidney backup are the reasons the residual is checked now, not at the annual visit."
       }
     ],
     "correct": "a"
@@ -54,7 +54,7 @@
       "infant"
     ],
     "stem": "The nurse is reviewing the client record. Select the findings that are consistent with heart failure in an infant with a congenital heart defect.",
-    "rationale": "In an infant, heart failure from a significant heart defect shows up as tiring or sweating with feeds, fast breathing, and poor weight gain. A single jump on the scale from fluid can also happen, but that number was not used as the keyed sign. Easy feeding is not a failure sign.",
+    "rationale": "Findings consistent with heart failure in an infant with a congenital heart defect are tiring and sweating during feeds, breathing fast, and gaining weight poorly. Long eager feeds without tiring are reassuring and are not selected. One good feed does not erase the other signs. A fluid-weight number was not the keyed sign. Takeaway: Tiring or sweating with feeds, fast breathing, and poor weight gain are the infant heart-failure findings. Easy feeding is not.",
     "sources": [
       {
         "label": "CDC: ventricular septal defect signs",
@@ -75,25 +75,25 @@
         "id": "s1",
         "text": "Tires and sweats during feeds. ",
         "selectable": true,
-        "rationale": "CDC lists tiredness while feeding and sweating among signs when a defect is large."
+        "rationale": "Tiring and sweating during feeds are consistent with heart failure when a defect is significant. That finding is selected."
       },
       {
         "id": "s2",
         "text": "Breathes fast. ",
         "selectable": true,
-        "rationale": "Fast or heavy breathing is a listed sign."
+        "rationale": "Breathing fast is a listed sign of infant heart failure with a significant defect and is selected."
       },
       {
         "id": "s3",
         "text": "Gains weight poorly. ",
         "selectable": true,
-        "rationale": "Poor weight gain follows feeds that are too tiring."
+        "rationale": "Poor weight gain follows feeds that are too tiring and is selected. It is a feeding-failure pattern, not a single scale jump."
       },
       {
         "id": "s4",
-        "text": "Takes long eager feeds with no tiring, which rules heart trouble out.",
+        "text": "Takes long eager feeds and does not tire.",
         "selectable": true,
-        "rationale": "Easy long feeds are reassuring. They are not a heart-failure sign, and one good feed does not erase other signs."
+        "rationale": "Long eager feeds without tiring are reassuring. They are not a heart-failure finding. One good feed does not erase tiring, fast breathing, or poor gain when those are present."
       }
     ]
   },
@@ -108,7 +108,7 @@
       "meningitis"
     ],
     "stem": "The nurse is reviewing the client record. Which findings in an adult raise concern for meningitis? Select all that apply.",
-    "rationale": "Adult meningitis often includes fever, headache, a stiff neck, light sensitivity, and vomiting. Wanting bright lights with a soft neck does not fit. A petechial rash pushes the concern toward meningococcal disease and droplet precautions, which are a separate safety item.",
+    "rationale": "Fever, a stiff neck, photophobia, and vomiting are the findings that raise concern for meningitis in an adult. A productive cough can occur with many infections and is not one of the findings that raise that concern on this list. A petechial rash would push concern toward meningococcal disease and is a separate safety question. The cough would matter for a separate respiratory problem. Takeaway: Fever, neck stiffness, light sensitivity, and vomiting raise concern for meningitis. A productive cough alone does not.",
     "sources": [
       {
         "label": "CDC clinical features of meningococcal disease",
@@ -119,27 +119,27 @@
       {
         "id": "a",
         "text": "Fever",
-        "rationale": "Fever is a common feature of meningococcal meningitis and of meningitis more broadly."
+        "rationale": "Fever is a common feature of meningitis and is selected. Fever with neck stiffness, light sensitivity, or vomiting is the pattern that raises this concern."
       },
       {
         "id": "b",
         "text": "Stiff neck",
-        "rationale": "Neck stiffness is a classic meningitis finding."
+        "rationale": "Neck stiffness is a classic meningitis finding and is selected. A stiff neck from muscle strain without fever or light sensitivity is a different problem."
       },
       {
         "id": "c",
         "text": "Photophobia",
-        "rationale": "Light sensitivity fits meningeal irritation."
+        "rationale": "Light sensitivity is expected with meningeal irritation and is selected. Dislike of bright light without fever or a stiff neck is not this picture by itself."
       },
       {
         "id": "d",
         "text": "Vomiting",
-        "rationale": "Nausea and vomiting are common and are listed among warning symptoms in close contacts."
+        "rationale": "Vomiting is common and is selected among the warning symptoms. It is not dismissed because a cough is also possible."
       },
       {
         "id": "e",
-        "text": "A request for bright lights and a large meal, with a soft neck",
-        "rationale": "Comfort with bright light and a soft neck argues against this picture."
+        "text": "Productive cough",
+        "rationale": "A productive cough can occur with many infections. It is not one of the findings that raise concern for meningitis on this list. It would matter for a separate respiratory problem."
       }
     ],
     "correct": [
@@ -160,7 +160,7 @@
       "stemi"
     ],
     "stem": "The nurse is caring for a client who has a clear ST-elevation myocardial infarction and a nearby hospital can open the artery in the cath lab without a long delay. Which reperfusion plan should the nurse anticipate?",
-    "rationale": "When PCI can be done in time, it is the preferred reperfusion for ST-elevation myocardial infarction. If it cannot, a fibrinolytic such as tenecteplase or alteplase is used. Streptokinase is not the current teaching. Exact minute cutoffs were left out of the stem.",
+    "rationale": "When a client has a clear ST-elevation myocardial infarction and a nearby hospital can open the artery in the cath lab without a long delay, the nurse anticipates percutaneous coronary intervention. A fibrinolytic such as tenecteplase or alteplase is the alternative only if timely PCI is not available. Streptokinase is not the preferred drug when a cath lab is nearby. Starting a fibrinolytic first and transferring the next day misses the window when PCI can be done in time. Nitroglycerin and morphine can treat pain while reperfusion is arranged, and they do not open the artery or justify waiting until morning to choose. Exact minute cutoffs are not added. Takeaway: Prefer timely PCI for ST-elevation myocardial infarction, and use a modern fibrinolytic only when PCI will be too late.",
     "sources": [
       {
         "label": "American Heart Association: heart attack treatment",
@@ -171,22 +171,22 @@
       {
         "id": "a",
         "text": "Prefer percutaneous coronary intervention. Use a fibrinolytic such as tenecteplase or alteplase only if timely PCI is not available.",
-        "rationale": "PCI is preferred when it can be done in time. A modern fibrinolytic is the alternative when PCI will be too late. Streptokinase is not the drug taught here."
+        "rationale": "PCI is preferred when it can be done without a long delay. A modern fibrinolytic is the alternative when timely PCI is not available. Streptokinase is not the drug taught here."
       },
       {
         "id": "b",
-        "text": "Give streptokinase in the hallway and cancel the cath lab.",
-        "rationale": "Streptokinase is not the current choice, and a ready cath lab is not cancelled."
+        "text": "Give streptokinase now, because it is the preferred drug when a cath lab is nearby.",
+        "rationale": "Streptokinase is not the fibrinolytic taught for this situation, and a ready cath lab is not cancelled for it. A modern fibrinolytic is the alternative only when timely PCI is not available."
       },
       {
         "id": "c",
-        "text": "Wait until the next morning so the client can eat breakfast first.",
-        "rationale": "Reperfusion is time sensitive. Breakfast does not come first."
+        "text": "Start a fibrinolytic first, and transfer for PCI the next day if chest pain continues.",
+        "rationale": "A fibrinolytic is the plan when PCI cannot be done in time. When the artery can be opened in a nearby lab without a long delay, PCI is preferred. Next-day transfer misses that window."
       },
       {
         "id": "d",
-        "text": "Treat with acetaminophen only.",
-        "rationale": "Acetaminophen does not open a coronary artery."
+        "text": "Give nitroglycerin and morphine, and reassess the ST segment in the morning before choosing reperfusion.",
+        "rationale": "Nitroglycerin and morphine can treat pain while reperfusion is arranged. They do not open the artery. The ST segment is not rechecked in the morning before a decision that is time sensitive."
       }
     ],
     "correct": "a"

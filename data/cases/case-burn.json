@@ -49,13 +49,13 @@
       "difficulty": 4,
       "specialty": "critical-care",
       "stem": "The nurse is reviewing the client record. Select the findings that threaten the airway.",
-      "rationale": "Singed brows, soot, a hoarse voice, and a fast respiratory rate are inhalation injury. Pain and shivering matter but are not the airway cues. A present radial pulse is a circulation finding, not the airway.",
+      "rationale": "Singed eyebrows, soot in the nostrils, and a hoarse voice, together with a respiratory rate of 26 and a saturation of 93 percent, threaten the airway. Soot on the shirt that is being cut away shows there was smoke, and it is not the same as soot in the nose or a hoarse voice. A chest burn that is red and painful when air hits it needs cover and pain medicine, and pain in the skin is not the airway closing. Takeaway: Airway threat after a fire is soot in the airway, a hoarse voice, and a changing respiratory status, not soot on clothing or pain in the burn.",
       "segments": [
         {
           "id": "s1",
           "text": "Singed eyebrows, soot in the nostrils, and a hoarse voice. ",
           "selectable": true,
-          "rationale": "These are signs the airway itself was burned and may swell shut."
+          "rationale": "Singed eyebrows, soot in the nostrils, and a hoarse voice mean the airway itself was burned and may swell shut. These are the findings that pull intubation forward."
         },
         {
           "id": "s2",
@@ -65,15 +65,15 @@
         },
         {
           "id": "s3",
-          "text": "Pain rated 9 out of 10 and shivering. ",
+          "text": "Soot is on the shirt, and the shirt is being cut away. ",
           "selectable": true,
-          "rationale": "Pain and heat loss are real and will be treated. They are not the airway findings to select here."
+          "rationale": "Soot on clothing shows there was smoke. It is not the same as soot in the nose or a hoarse voice. Removing the clothing would be the finding if the question were about exposure of the wound."
         },
         {
           "id": "s4",
-          "text": "The right radial pulse is present.",
+          "text": "The chest burn is red and painful when air hits it.",
           "selectable": true,
-          "rationale": "A present pulse is reassuring for that hand. It is not an airway cue."
+          "rationale": "A painful chest burn needs cover and pain medicine. Pain in the skin is not the airway. It would be the cue if the question were about burn comfort or depth."
         }
       ],
       "correct": [
@@ -89,8 +89,8 @@
       "subcategory": "physiological-adaptation",
       "difficulty": 5,
       "specialty": "critical-care",
-      "stem": "Marcus has soot in the nose and a hoarse voice after a fire. Which actions, condition, and parameters should the nurse choose?",
-      "rationale": "Inhalation injury can close the airway after the person still looks awake. The nurse gives oxygen, prepares for intubation, and starts the ordered fluids through large lines. Butter, ice, and a delay for photos are harmful.",
+      "stem": "Marcus has soot in the nose and a hoarse voice after a fire. Which priority actions, condition, and parameters should the nurse choose?",
+      "rationale": "The priority actions are oxygen with preparation for early intubation while the airway is still open, and two large-bore lines with the ordered fluid resuscitation. Cool sterile saline soaks left on during the airway assessment can be a brief step on a small burn, and leaving them on a large burn drops the temperature and delays oxygen. A burn diagram and oral pain medicine before oxygen are real tasks after the airway is protected, not before a hoarse voice is addressed. Oral electrolyte solution so the intravenous lines can wait is reasonable for a small burn in a client who is not heading for intubation. A hoarse client stays nothing by mouth, and resuscitation is intravenous. The condition is inhalation injury with a major burn. Carbon monoxide poisoning as the only injury misses the soot and the hoarseness. Hypovolemic shock with no airway injury to treat misses the same airway findings. Smoke-triggered asthma discharged after one nebulizer does not cover a large burn and a hoarse voice. The parameters are voice, work of breathing, and oxygen saturation, plus heart rate, blood pressure, and urine output once fluids start. A pain score after the dressing does not show the airway is protected. Breath sounds once a shift miss swelling that can close the airway between checks. Urine output alone misses the airway, which can close before the pressure falls. Takeaway: After soot and hoarseness with a major burn, protect the airway and start ordered fluids, and watch the voice and the circulation, not the dressing, a once-a-shift listen, or urine alone.",
       "actions": [
         {
           "id": "a1",
@@ -104,18 +104,18 @@
         },
         {
           "id": "a3",
-          "text": "Spread butter on the burns and cover them with ice.",
-          "rationale": "Butter holds heat and contaminates the wound. Ice worsens the injury."
+          "text": "Cool the burns with sterile saline soaks and leave the soaks on during the airway assessment.",
+          "rationale": "A brief cool application is sometimes used in the first minutes on a small burn. Leaving wet soaks on a large burn drops the temperature, and it must not delay oxygen and airway protection."
         },
         {
           "id": "a4",
-          "text": "Wait two hours for family photos before any oxygen.",
-          "rationale": "The airway does not wait for photographs."
+          "text": "Finish a burn diagram and give oral pain medicine before oxygen is started.",
+          "rationale": "Mapping the burn and treating pain are real tasks once the airway is protected. Oral medicine and a diagram do not come before oxygen when the voice is already hoarse."
         },
         {
           "id": "a5",
-          "text": "Give him a large oral drink so the lines are unnecessary.",
-          "rationale": "He may lose the airway. Oral fluid is not resuscitation, and he should be nothing by mouth if intubation is coming."
+          "text": "Give oral electrolyte solution so the intravenous lines can wait until the burn center.",
+          "rationale": "Oral fluid can maintain a client with a small burn who is not heading for intubation. A hoarse client should be nothing by mouth, and resuscitation is intravenous."
         }
       ],
       "conditions": [
@@ -126,25 +126,25 @@
         },
         {
           "id": "c2",
-          "text": "A minor sunburn",
-          "rationale": "Sunburn does not include soot and a hoarse voice."
+          "text": "Carbon monoxide poisoning as the only injury.",
+          "rationale": "Carbon monoxide is considered after a fire, and a level is reasonable when it is ordered. Soot and hoarseness add an airway burn, so poisoning alone does not cover him."
         },
         {
           "id": "c3",
-          "text": "Simple thirst",
-          "rationale": "Thirst does not singe the eyebrows."
+          "text": "Hypovolemic shock from the burn, with no airway injury to treat.",
+          "rationale": "Large burns shift fluid, and shock is part of the plan. Leaving out the airway misses the hoarseness and the soot, which can close the airway before the pressure falls."
         },
         {
           "id": "cnear",
-          "text": "A long-standing problem that does not explain today's sudden change",
-          "rationale": "A chronic diagnosis does not, by itself, account for the new emergency."
+          "text": "Smoke-triggered asthma to discharge after one nebulizer.",
+          "rationale": "Wheeze after smoke can be asthma, and a nebulizer is reasonable for that problem. Hoarseness, soot, and a large burn are not an asthma attack that goes home."
         }
       ],
       "parameters": [
         {
           "id": "p1",
           "text": "Voice, work of breathing, and oxygen saturation",
-          "rationale": "A tighter voice or a falling saturation means the airway is closing."
+          "rationale": "A tighter voice, harder work of breathing, or a falling saturation means the airway is closing. Those are checked often, not once a shift."
         },
         {
           "id": "p2",
@@ -153,18 +153,18 @@
         },
         {
           "id": "p3",
-          "text": "The date the home smoke alarm was last tested",
-          "rationale": "A past alarm test does not show that today's airway threat is controlled."
+          "text": "Pain score after the dressing, used as the sign the airway is protected.",
+          "rationale": "Pain scores guide analgesia after the airway is safe. A lower pain score does not show that the voice and the saturation are holding."
         },
         {
           "id": "p4",
-          "text": "How many photos the family takes",
-          "rationale": "Photos do not measure the airway."
+          "text": "Breath sounds once a shift, with no check of the voice between those times.",
+          "rationale": "A shift assessment is reasonable for a stable client. An inhalation injury can swell over a short time, so the voice and the work of breathing are checked much more often."
         },
         {
           "id": "p5",
-          "text": "Which lotion the family usually buys",
-          "rationale": "A household product brand is not a sign the airway is protected."
+          "text": "Urine output alone, without repeat checks of the airway or the blood pressure.",
+          "rationale": "Urine output is the right circulation parameter once fluids are running. As the only parameter, it misses the airway, which can close first."
         }
       ],
       "correct": {
@@ -188,12 +188,12 @@
       "difficulty": 4,
       "specialty": "critical-care",
       "stem": "The nurse is caring for this client. Marcus is hoarse with soot in the nose and a large chest burn. What is the priority?",
-      "rationale": "The airway can close from swelling. Pain medicine is given, but not before the airway is secured or being secured. Photos and butter are not care.",
+      "rationale": "The priority is protecting the airway before swelling closes it, because he is hoarse with soot in the nose and a large chest burn. A complete wound diagram and photos for the burn center help the receiving team after oxygen is on and the airway plan is moving. A high-calorie meal replaces energy in the days after a major burn, once the airway is protected and he is allowed to eat. He stays nothing by mouth while intubation is likely. Cool sterile saline soaks left on the chest are sometimes a brief step on a small fresh burn, and prolonged wet soaks on a large burn cause heat loss without protecting a swelling airway. Takeaway: Hoarseness and soot mean the airway is protected before diagrams, food, or prolonged cooling.",
       "options": [
         {
           "id": "a",
-          "text": "A photo session so the wounds are documented by the family first.",
-          "rationale": "Documentation of that kind waits. The airway does not."
+          "text": "A complete wound diagram and photos for the burn center before oxygen is applied.",
+          "rationale": "Photos and a diagram help the receiving team after oxygen is on and the airway plan is moving. They would lead only if the airway were already secure."
         },
         {
           "id": "b",
@@ -202,13 +202,13 @@
         },
         {
           "id": "c",
-          "text": "A large meal to replace calories lost in the fire.",
-          "rationale": "He is nothing by mouth while the airway is in doubt."
+          "text": "A high-calorie meal now to replace energy lost during the fire.",
+          "rationale": "Calories matter in the days after a major burn, once the airway is protected and the diet is advanced. He stays nothing by mouth while intubation is likely."
         },
         {
           "id": "d",
-          "text": "Ice baths for the chest so the burn reverses.",
-          "rationale": "Ice deepens tissue injury. It is not used."
+          "text": "Cool sterile saline soaks left on the chest so the burn stops deepening.",
+          "rationale": "Brief cooling of a small burn is sometimes used in the first minutes. Prolonged wet soaks on a large burn cause heat loss, and they do not protect an airway that is swelling."
         }
       ],
       "correct": "b",
@@ -222,7 +222,7 @@
       "difficulty": 3,
       "specialty": "critical-care",
       "stem": "The nurse is reviewing the client record. Which actions belong in the first phase of burn care? Select all that apply.",
-      "rationale": "Oxygen, large-bore access, the ordered fluids, covering the burns with clean dry dressings, and pain medicine once the airway plan is underway. Ice, butter, and a delay are excluded.",
+      "rationale": "In the first phase, after the airway is addressed, the burns are covered with clean dry dressings, the ordered fluids are infused with urine tracked, and the ordered pain medicine is given while he is kept warm. Leaving cool saline soaks on to keep pulling the heat out is sometimes a short step on a small fresh burn, and continuous wet soaks on a large burn drop the temperature. Clear liquids before the intravenous lines are placed would be reasonable after the airway is secure and he is cleared to drink. While intubation is likely, the stomach stays empty. Takeaway: Early burn care is a dry cover, ordered fluids with urine output, and pain control with warmth, not prolonged wet soaks or oral liquids before the airway is safe.",
       "options": [
         {
           "id": "a",
@@ -231,8 +231,8 @@
         },
         {
           "id": "b",
-          "text": "Apply ice and butter to pull the heat out.",
-          "rationale": "Both worsen the wound."
+          "text": "Leave cool saline soaks on the burns to keep pulling the heat out.",
+          "rationale": "A short cool application is sometimes used on a small fresh burn. Continuous wet soaks on a large burn drop the temperature. A clean dry cover is the step once the airway is addressed."
         },
         {
           "id": "c",
@@ -241,8 +241,8 @@
         },
         {
           "id": "d",
-          "text": "Offer a bottle of water and a sandwich.",
-          "rationale": "The airway is not secure. He stays nothing by mouth."
+          "text": "Start clear liquids so he does not get dry before the intravenous lines are placed.",
+          "rationale": "Clear liquids are reasonable after the airway is secure and he is cleared to drink. While intubation is likely, the stomach stays empty and fluid goes through the lines."
         },
         {
           "id": "e",
@@ -264,18 +264,18 @@
       "subcategory": "physiological-adaptation",
       "difficulty": 4,
       "specialty": "critical-care",
-      "stem": "He has been intubated. The right hand, below a circumferential arm burn, becomes pale and the radial pulse disappears. What should the nurse do?",
-      "rationale": "A burn that wraps the limb can act like a tourniquet as it swells. A lost pulse is reported immediately for possible escharotomy. The nurse does not wrap the arm tighter.",
+      "stem": "He has been intubated. The right hand, below a circumferential arm burn, becomes pale and the radial pulse disappears. What should the nurse do first?",
+      "rationale": "A pale hand and a disappeared radial pulse below a circumferential arm burn are reported immediately, and the nurse prepares for escharotomy of the tight burn. A snug elastic wrap to keep swelling from spreading acts like a tourniquet on a circumferential burn. A light dressing is for protection, not compression. Documenting the color change and rechecking the radial pulse in 30 minutes is reasonable for a pulse that is weak but present in a warm hand. A pulse that has disappeared is not watched for half an hour. Elevating the arm on pillows helps ordinary soft-tissue swelling, and it does not open a tight burn that has already erased the pulse. Takeaway: A lost pulse below a circumferential burn is an immediate call for escharotomy, not a wrap, a delayed recheck, or elevation alone.",
       "options": [
         {
           "id": "a",
-          "text": "Wrap the arm tighter so the swelling stays in.",
-          "rationale": "Tighter wrapping worsens the ischemia."
+          "text": "Apply a snug elastic wrap so the swelling does not spread farther up the arm.",
+          "rationale": "A light dressing protects an open burn. A snug wrap on a circumferential burn acts like a tourniquet and worsens ischemia. Compression is for a different bleeding wound, not a tight burn."
         },
         {
           "id": "b",
-          "text": "Document the absent pulse and recheck at the next shift.",
-          "rationale": "A lost pulse does not wait a shift."
+          "text": "Document the color change and recheck the radial pulse in 30 minutes.",
+          "rationale": "A short recheck is reasonable when the pulse is weak but present and the hand is warm. A pulse that has disappeared is reported now so the tight burn can be released."
         },
         {
           "id": "c",
@@ -284,8 +284,8 @@
         },
         {
           "id": "d",
-          "text": "Elevate the arm above the head and apply ice.",
-          "rationale": "Extreme elevation and ice are not the release of a tight eschar, and ice harms the burn."
+          "text": "Elevate the arm on pillows and recheck the pulse at the next vital signs.",
+          "rationale": "Elevation helps ordinary soft-tissue swelling. It does not open a tight burn that has already erased the pulse, and waiting for the next vital signs delays the release."
         }
       ],
       "correct": "c",
@@ -331,7 +331,7 @@
       "difficulty": 3,
       "specialty": "critical-care",
       "stem": "The nurse is reviewing the client record. Which findings show the immediate threats are being managed? Select all that apply.",
-      "rationale": "A secure airway with a good saturation, a returned pulse, and urine that is flowing and not full of myoglobin are the right direction. Tea-colored urine or a lost pulse would be setbacks.",
+      "rationale": "A secure breathing tube with a saturation of 99 percent, a returned palpable radial pulse with a pink hand, and urine that is present and not tea-colored show the immediate threats are being managed. Urine output that has slowed, with the urine that remains dark, can be simple concentration in another setting, and after a major burn it is a perfusion or pigment warning rather than proof the resuscitation is working. A hand that feels warm while the pulse is heard only with a Doppler and the fingers blanch slowly still has marginal perfusion. The goal was a palpable pulse and a pink hand. Takeaway: The airway, the hand's pulse, and flowing urine that is not tea-colored are the early wins; slow dark urine or a Doppler-only pulse is not success.",
       "options": [
         {
           "id": "a",
@@ -341,12 +341,12 @@
         {
           "id": "b",
           "text": "The radial pulse returned and the hand is pink.",
-          "rationale": "The escharotomy restored flow to the hand."
+          "rationale": "A returned radial pulse and a pink hand mean the escharotomy restored flow. Warmth alone, without a palpable pulse, would not be enough."
         },
         {
           "id": "c",
-          "text": "The urine turns tea-colored and then stops.",
-          "rationale": "Tea-colored urine that stops is muscle pigment and kidney trouble, not success."
+          "text": "Urine output has slowed, and the urine that remains is dark.",
+          "rationale": "Some urine means the kidneys are still making fluid, and a dark color can be simple concentration. Slowing dark urine after a major burn is a perfusion or pigment warning, not proof the resuscitation is working. Brisk urine that is not tea-colored is the better sign."
         },
         {
           "id": "d",
@@ -355,8 +355,8 @@
         },
         {
           "id": "e",
-          "text": "The hand is pale again and pulseless.",
-          "rationale": "That is the emergency returning, not resolution."
+          "text": "The hand feels warm, but the pulse is heard only with a Doppler and the fingers blanch slowly.",
+          "rationale": "Warm skin can look recovered. Flow heard only with a Doppler, plus slow blanching, means perfusion is still marginal and is reported. Those findings are a trend to watch, not the goal of a palpable pulse and a pink hand."
         }
       ],
       "correct": [

@@ -10,7 +10,7 @@
       "subdural"
     ],
     "stem": "An 82-year-old who fell last week is now confused, with a new weak right arm and a worsening headache. Which actions, condition, and parameters should the nurse choose?",
-    "rationale": "An older adult can bleed under the dura after a modest fall, and the signs can show up days later. New confusion, one-sided weakness, and headache need a prompt look and head imaging, usually a noncontrast CT first. The client is not left alone and is not written off as 'just old.'",
+    "rationale": "An 82-year-old who fell last week and is now confused, with a new weak right arm and a worsening headache, may have a subdural hematoma. The nurse stays, repeats a neuro check, notifies the provider now, and prepares for urgent head imaging, with noncontrast CT as the usual first test. Acetaminophen and the next scheduled neuro check fit an ordinary headache with an unchanged exam. A sleep medication until morning hides a declining exam. Physical therapy and a clinic visit later this week fit a stable weakness that has been explained. Ischemic stroke is also urgent, and age, a recent fall, delayed confusion, and headache point first to bleeding under the dura. A migraine or chronic dementia does not create this new one-sided weakness. The parameters are consciousness and sided strength, plus pupils, vomiting, and whether the headache is worse. Appetite, bowel function, and yesterday's walking do not show whether the neurologic exam is worsening. Takeaway: New confusion, one-sided weakness, and headache days after a fall need a neuro check and urgent head imaging now.",
     "sources": [
       {
         "label": "MedlinePlus: chronic subdural hematoma",
@@ -36,76 +36,76 @@
       {
         "id": "a1",
         "text": "Stay with the client, repeat a neuro check, and notify the provider now.",
-        "rationale": "New focal weakness and confusion after a fall are reported at once. The client is not left alone."
+        "rationale": "New focal weakness and confusion after a fall are reported at once. The nurse stays, repeats a neuro check, and notifies the provider now. The client is not left alone."
       },
       {
         "id": "a2",
         "text": "Prepare for urgent head imaging, with noncontrast CT as the usual first test.",
-        "rationale": "CT is the rapid test for a clinically important subdural collection."
+        "rationale": "Urgent head imaging is prepared, with noncontrast CT as the usual first test for a clinically important subdural collection."
       },
       {
         "id": "a3",
-        "text": "Send the client alone to the bathroom to walk off the headache.",
-        "rationale": "A confused client with new weakness is a fall risk and may be worsening."
+        "text": "Give the prescribed acetaminophen and repeat the neuro check at the next scheduled time.",
+        "rationale": "Acetaminophen can treat an ordinary headache when the exam is unchanged. New arm weakness and confusion after a fall are not left until the next routine check."
       },
       {
         "id": "a4",
-        "text": "Give a sleeping pill so the confusion is quieter overnight.",
-        "rationale": "Sedation hides a declining exam."
+        "text": "Give the as-needed sleep medication so the client rests, and repeat the exam in the morning.",
+        "rationale": "A sleep medication can be right for a stable client who cannot sleep. It hides a declining exam. The neuro check is repeated now and the provider is called."
       },
       {
         "id": "a5",
-        "text": "Decide it is ordinary aging and schedule a routine visit next month.",
-        "rationale": "A new one-sided deficit is not ordinary aging."
+        "text": "Request physical therapy for the weak arm and a clinic visit later this week.",
+        "rationale": "Therapy is useful for a stable weakness that has been explained. Today's new deficit needs a provider and imaging now, not a clinic slot this week."
       }
     ],
     "conditions": [
       {
         "id": "c1",
         "text": "Possible subdural hematoma",
-        "rationale": "Age, a recent fall, delayed confusion, headache, and one-sided weakness fit a subdural collection."
+        "rationale": "Age, a recent fall, delayed confusion, headache, and one-sided weakness fit a possible subdural hematoma."
       },
       {
         "id": "c2",
-        "text": "Ordinary muscle stiffness from a nap",
-        "rationale": "A nap does not cause a new weak arm and confusion."
+        "text": "Ischemic stroke, with last week's fall unrelated to today's findings.",
+        "rationale": "A new one-sided deficit can be a stroke, and that pathway is also urgent. Age, a recent fall, delayed confusion, and headache point first to bleeding under the dura."
       },
       {
         "id": "c3",
-        "text": "Hunger only",
-        "rationale": "Hunger does not lateralize an arm."
+        "text": "A worsening migraine.",
+        "rationale": "Migraine can cause a severe headache. It does not cause a new weak arm and confusion a week after a fall."
       },
       {
         "id": "cnear",
-        "text": "A long-standing problem that does not explain today's sudden change",
-        "rationale": "A chronic diagnosis does not, by itself, account for the new emergency."
+        "text": "Chronic dementia as the cause of the new one-sided weakness.",
+        "rationale": "Dementia can explain a slow change in memory. It does not create a sudden weak arm and a worsening headache. A chronic diagnosis is the baseline, not this emergency."
       }
     ],
     "parameters": [
       {
         "id": "p1",
         "text": "Level of consciousness and strength on each side",
-        "rationale": "A lower level of consciousness or a weaker side means the pressure may be rising."
+        "rationale": "Level of consciousness and strength on each side show whether the pressure may be rising. A lower level or a weaker side is escalation."
       },
       {
         "id": "p2",
         "text": "Pupils, vomiting, and whether the headache is worse",
-        "rationale": "New pupil change, repeated vomiting, or a worsening headache is escalation."
+        "rationale": "Pupils, vomiting, and whether the headache is worse show escalation. New pupil change or repeated vomiting is reported."
       },
       {
         "id": "p3",
-        "text": "The channel on the television",
-        "rationale": "Television choice is not a neuro parameter."
+        "text": "Appetite and the percent of breakfast eaten.",
+        "rationale": "Appetite and breakfast intake are part of a daily assessment. They do not show whether the neurologic exam is worsening."
       },
       {
         "id": "p4",
-        "text": "How many flowers are on the tray",
-        "rationale": "Flowers do not measure intracranial pressure."
+        "text": "Bowel sounds and the time of the last bowel movement.",
+        "rationale": "Bowel sounds and the last bowel movement are monitored on a medical unit. They are not parameters for a possible subdural collection."
       },
       {
         "id": "plater",
-        "text": "The date of the next routine clinic visit",
-        "rationale": "A future routine visit does not show whether this acute problem is easing."
+        "text": "Hip pain and how far the client walked yesterday.",
+        "rationale": "Hip pain and yesterday's walking are musculoskeletal details and are assessed when the neurologic exam is stable. They are not the measures now."
       }
     ]
   },
@@ -120,7 +120,7 @@
       "thyroid"
     ],
     "stem": "An older adult has gained weight, feels cold, and moves more slowly than last year. Which test should the nurse expect the provider to consider first for this pattern?",
-    "rationale": "Weight gain, cold intolerance, and slowing can be hypothyroidism, including in older adults where the picture is easy to miss. Thyroid testing is the expected next lab. A single glucose or a stool study does not answer it.",
+    "rationale": "Weight gain, feeling cold, and moving more slowly than last year in an older adult are a pattern for which the nurse expects thyroid tests, including TSH, to be considered first. Fasting glucose as the only test is the right look for thirst, frequent urination, or known diabetes. A blood count as the only test can explain fatigue from anemia and does not lead this cold-intolerance and weight-gain picture. No test until the next annual visit files a pattern that can be hypothyroidism as ordinary aging. Takeaway: Cold intolerance, weight gain, and slowing point to thyroid testing, including TSH, rather than waiting a year.",
     "sources": [
       {
         "label": "MedlinePlus: hypothyroidism",
@@ -131,22 +131,22 @@
       {
         "id": "a",
         "text": "Thyroid tests, including TSH.",
-        "rationale": "Cold intolerance, weight gain, and slowing in an older adult can be hypothyroidism. TSH is the usual first lab."
+        "rationale": "Cold intolerance, weight gain, and slowing in an older adult can be hypothyroidism. TSH is the usual first lab the provider considers."
       },
       {
         "id": "b",
-        "text": "A random fingerstick only, with no thyroid tests, because every slow older adult has low glucose.",
-        "rationale": "Low glucose is sweaty and shaky more than cold and slow. It does not explain this pattern by itself."
+        "text": "Fasting glucose as the only test.",
+        "rationale": "A glucose is reasonable when the story is thirst, frequent urination, or known diabetes. It is not the only test for cold intolerance, weight gain, and slowing."
       },
       {
         "id": "c",
-        "text": "A stool test for fat only.",
-        "rationale": "Fat in the stool is a different problem. It is not the first test for cold intolerance and slowing."
+        "text": "A blood count as the only test.",
+        "rationale": "Anemia can cause fatigue and is often checked. A blood count as the only test does not explain cold intolerance with weight gain as the leading pattern."
       },
       {
         "id": "d",
-        "text": "No tests. These changes are always normal aging.",
-        "rationale": "They can be disease. They are not dismissed as age without a look."
+        "text": "No test until the next annual visit.",
+        "rationale": "A next-year visit is reasonable for a mild change that has a clear benign explanation. This pattern can be hypothyroidism and is not dismissed as age without a look."
       }
     ],
     "correct": "a"
@@ -162,7 +162,7 @@
       "contrast"
     ],
     "stem": "The nurse is caring for a client who is about to have a CT scan with intravenous contrast. Which teaching is best?",
-    "rationale": "Intravenous contrast can cause a warm feeling. Hives, swelling, or trouble breathing are reported immediately. The item does not claim that every warm feeling is harmless or give one kidney cutoff.",
+    "rationale": "Before a CT scan with intravenous contrast, the nurse teaches that a warm feeling can happen as the contrast goes in, and that hives, swelling, or trouble breathing are called out right away. Stopping the scan for every client who feels warm treats a known sensation as an overdose. Kidney history checked at registration does not replace the nurse's question about kidney disease or metformin. Extra fluids after the scan are not harmful for every client. A home fluid limit, such as in heart failure, is still followed when one is ordered. The item does not give one kidney cutoff. Takeaway: Warmth can be expected. Hives, swelling, or trouble breathing are reported immediately, and kidney history is still checked.",
     "sources": [
       {
         "label": "MedlinePlus: CT scans",
@@ -173,22 +173,22 @@
       {
         "id": "a",
         "text": "A warm feeling can happen as the contrast goes in. Call out right away for hives, swelling, or trouble breathing.",
-        "rationale": "Warmth is a known sensation with some contrast injections. Allergic signs are not a normal flush and are reported at once."
+        "rationale": "Warmth is a known sensation with some contrast injections. Hives, swelling, or trouble breathing are not a normal flush and are reported at once."
       },
       {
         "id": "b",
-        "text": "Hives and wheezing are the normal warm feeling and can be ignored.",
-        "rationale": "Hives and wheezing are allergic signs, not a harmless flush."
+        "text": "Stop the scan for every client who feels warm, because warmth means the dose was too high.",
+        "rationale": "Warmth can be a known sensation as contrast goes in. Stopping every scan for warmth alone treats a normal sensation as an overdose. Allergic signs are the reason to call out immediately."
       },
       {
         "id": "c",
-        "text": "The scan uses no contrast, so kidney history does not matter.",
-        "rationale": "This scan uses intravenous contrast. Kidney history and metformin plans are already screened. They still matter."
+        "text": "Kidney history was checked at registration, so the nurse does not ask again about kidney disease or metformin.",
+        "rationale": "Registration screening does not replace the nurse's check when contrast is about to be given. Kidney history and the metformin plan still matter. This scan uses intravenous contrast."
       },
       {
         "id": "d",
-        "text": "Drink nothing for the rest of the day after the scan, even if fluids were encouraged.",
-        "rationale": "Many clients are asked to drink after contrast unless a fluid limit is ordered. A blanket fluid ban is not the teaching."
+        "text": "Extra fluids after the scan are harmful, so continue any home fluid limit even if the team encouraged drinking.",
+        "rationale": "A fluid limit is followed when one is ordered, such as in heart failure. Many clients are asked to drink after contrast unless that limit exists. A blanket ban on extra fluids is not the teaching."
       }
     ],
     "correct": "a"
@@ -205,7 +205,7 @@
       "albumin"
     ],
     "stem": "The nurse is reviewing the laboratory results of a client whose serum albumin is 2.4 g/dL (adult reference about 3.5 to 5.0 g/dL). The client ate breakfast this morning. Which interpretation is sound?",
-    "rationale": "Albumin is a slow marker. A low result can fit prolonged poor intake, liver disease, inflammation, or protein loss. It does not mean the client skipped breakfast, and one dinner will not fix it by morning.",
+    "rationale": "A serum albumin of 2.4 g/dL, with the adult reference of about 3.5 to 5.0 g/dL already printed in the stem, can go with longer poor intake, liver disease, inflammation, or losses. Breakfast this morning does not explain it, because albumin changes slowly. The low result does not mean the client skipped breakfast and nothing else. Parenteral nutrition is not started today from one albumin. A protein shake tonight will not make a morning redraw normal. The reference is the one already printed. No new cutoff is added. Takeaway: A low albumin is a slow marker of a longer problem, not of one missed meal or one shake.",
     "sources": [
       {
         "label": "MedlinePlus: albumin blood test",
@@ -216,22 +216,22 @@
       {
         "id": "a",
         "text": "A low albumin can go with longer poor intake, liver disease, inflammation, or losses. It is not explained by skipping one meal.",
-        "rationale": "Albumin changes slowly. One breakfast does not set the level."
+        "rationale": "Albumin changes slowly. A low result can go with longer poor intake, liver disease, inflammation, or losses. One breakfast does not set the level. The adult reference is the one already printed in the stem."
       },
       {
         "id": "b",
         "text": "The low albumin means the client skipped breakfast today and nothing else.",
-        "rationale": "One meal does not move albumin that way."
+        "rationale": "One meal does not move albumin that way. Skipping breakfast today is not the interpretation of 2.4 g/dL. The level reflects a longer process."
       },
       {
         "id": "c",
-        "text": "A normal albumin proves the client has been eating well for years, so no nutrition history is needed.",
-        "rationale": "Albumin is not a complete nutrition history. Inflammation and liver disease change it too."
+        "text": "A single albumin of 2.4 means the diet has failed and parenteral nutrition should start today.",
+        "rationale": "Parenteral nutrition is a prescriber decision for a client who cannot use the gut, not the automatic response to one albumin. The level can reflect liver disease, inflammation, or losses as well as longer poor intake."
       },
       {
         "id": "d",
-        "text": "Give a double steak tonight and expect the albumin to be normal by morning.",
-        "rationale": "Albumin will not correct overnight from one meal."
+        "text": "Add a protein shake tonight and redraw the albumin in the morning to confirm it has corrected.",
+        "rationale": "A protein shake can be part of a longer nutrition plan. Albumin will not be normal by morning because of one shake. One breakfast also does not explain the level."
       }
     ],
     "correct": "a"
@@ -247,7 +247,7 @@
       "gallbladder"
     ],
     "stem": "The nurse is caring for a client who has episodes of right upper abdominal pain after fatty meals. Which test does the nurse expect as the usual first imaging?",
-    "rationale": "Right-upper pain after fatty meals raises concern for gallstones. Ultrasound is the usual first imaging test. Intravenous cholangiography is not the current routine first test.",
+    "rationale": "Right upper abdominal pain after fatty meals is a story for which the usual first imaging is an ultrasound of the gallbladder. An intravenous cholangiogram is not the routine first test now. Abdominal CT is sometimes used when ultrasound is inconclusive or another diagnosis is likely, and it is not the usual first picture for suspected gallstones. Antacids for a month before any imaging can suit burning pain without a biliary pattern, and this story is not delayed a month. Takeaway: Suspect gallstones, and expect ultrasound as the usual first imaging test.",
     "sources": [
       {
         "label": "MedlinePlus: gallstones",
@@ -258,22 +258,22 @@
       {
         "id": "a",
         "text": "An ultrasound of the gallbladder.",
-        "rationale": "Ultrasound is the usual first picture for suspected gallstones."
+        "rationale": "Ultrasound is the usual first picture for suspected gallstones when the pain is in the right upper abdomen after fatty meals."
       },
       {
         "id": "b",
         "text": "An intravenous cholangiogram as the routine first test.",
-        "rationale": "That older test is not the usual first step now."
+        "rationale": "An intravenous cholangiogram is an older test and is not the usual first step now. Ultrasound is the expected first imaging."
       },
       {
         "id": "c",
-        "text": "A foot x-ray.",
-        "rationale": "The pain is abdominal. A foot film does not look at the gallbladder."
+        "text": "Abdominal CT as the first imaging test.",
+        "rationale": "CT is sometimes used when ultrasound is inconclusive or another diagnosis is likely. It is not the usual first picture for suspected gallstones."
       },
       {
         "id": "d",
-        "text": "No imaging, because fatty-meal pain is always heartburn and never biliary.",
-        "rationale": "Biliary pain can follow fatty meals. It is not dismissed without a look when the story fits."
+        "text": "Antacids for a month before any imaging.",
+        "rationale": "A short antacid trial can suit burning pain without a biliary pattern. Right-upper pain after fatty meals is not delayed for a month. Ultrasound is the usual first test."
       }
     ],
     "correct": "a"

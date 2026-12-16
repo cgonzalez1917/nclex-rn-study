@@ -12,27 +12,27 @@
     "options": [
       {
         "id": "a",
-        "text": "A shared room and a surgical mask only when giving a bath.",
-        "rationale": "Tuberculosis spreads through the air. A shared room and occasional mask use do not protect others."
+        "text": "A private room with the door closed, surgical masks for staff, and a surgical mask on the client during transport.",
+        "rationale": "A private room and a mask for transport are used, and a surgical mask does not replace a respirator or negative pressure. Surgical masks are reasonable for droplet illnesses such as influenza."
       },
       {
         "id": "b",
         "text": "A private negative-pressure room and a fit-tested respirator for anyone who enters.",
-        "rationale": "Airborne precautions for tuberculosis use a negative-pressure room, a closed door, and a respirator such as an N95."
+        "rationale": "Airborne precautions for tuberculosis use a negative-pressure room, a closed door, and a fit-tested respirator such as an N95 for anyone who enters."
       },
       {
         "id": "c",
         "text": "A positive-pressure protective room and no mask, because the client is the one at risk.",
-        "rationale": "Positive pressure is used to protect a severely immunocompromised client from outside air, not to contain tuberculosis."
+        "rationale": "Positive pressure protects a severely immunocompromised client, such as after a stem-cell transplant. It is not the room that contains tuberculosis. That room is reasonable for protective isolation, not for this admission."
       },
       {
         "id": "d",
-        "text": "Standard precautions only, because tuberculosis spreads by a bloodborne route.",
-        "rationale": "Pulmonary tuberculosis is airborne, not bloodborne. Standard precautions alone are not enough."
+        "text": "Standard precautions only until a sputum smear is positive, then a negative-pressure room and respirators.",
+        "rationale": "Airborne precautions start when pulmonary tuberculosis is suspected, not after the smear turns positive. Standard precautions continue with airborne precautions. Waiting for a result is reasonable only for an illness that does not spread through the air while the test is pending."
       }
     ],
     "correct": "b",
-    "rationale": "Suspected or confirmed pulmonary tuberculosis needs airborne precautions: a closed negative-pressure room and a respirator. The door stays shut, and precautions continue until the infection team stops them.",
+    "rationale": "Suspected pulmonary tuberculosis needs a private negative-pressure room and a fit-tested respirator for anyone who enters. A private room with surgical masks for staff is droplet protection and does not filter tuberculosis nuclei. Positive pressure protects a severely immunocompromised client from outside air and does not contain tuberculosis. Waiting for a positive sputum smear before starting airborne precautions leaves other people exposed. The door stays shut, and precautions continue until the infection team stops them. Standard precautions continue along with airborne precautions. Takeaway: Suspected pulmonary tuberculosis gets a negative-pressure room and a respirator now, not a surgical mask and not a wait for the final smear.",
     "specialty": "fundamentals"
   },
   {
@@ -49,26 +49,26 @@
       {
         "id": "a",
         "text": "Alcohol gel alone is enough because it kills spores quickly.",
-        "rationale": "Alcohol gel does not reliably kill C. difficile spores."
+        "rationale": "Alcohol gel does not reliably kill C. difficile spores, even though it is fast. Gel is reasonable for many other organisms when the hands are not visibly soiled."
       },
       {
         "id": "b",
         "text": "Wash with soap and water.",
-        "rationale": "Soap and water physically remove spores. That is the hand hygiene to use with C. difficile."
+        "rationale": "Soap and water physically remove C. difficile spores. That is the hand hygiene after the gloves come off."
       },
       {
         "id": "c",
-        "text": "Rinse with water only so the skin is not dried out.",
-        "rationale": "Water alone does not substitute for washing with soap."
+        "text": "Use alcohol gel when the hands are not visibly soiled, and soap and water only if stool is seen on the skin.",
+        "rationale": "Spores are not reliably killed by gel, even when the hands look clean. Soap and water are used after glove removal for this organism. Gel for hands that look clean is reasonable for organisms that gel can kill."
       },
       {
         "id": "d",
-        "text": "Skip hand hygiene if the gloves looked clean.",
-        "rationale": "Gloves do not replace hand hygiene. Hands are cleaned after gloves come off."
+        "text": "Wash with soap and water before putting gloves on, then use alcohol gel after the gloves come off.",
+        "rationale": "Washing before gloves is fine, and gel after removal does not finish C. difficile care. Soap and water are required after the gloves come off. Gel after gloves is reasonable for organisms that alcohol can kill."
       }
     ],
     "correct": "b",
-    "rationale": "C. difficile spores survive alcohol gel. After glove removal, wash with soap and water. The room also needs a sporicidal cleaner per facility policy, and contact precautions stay in place.",
+    "rationale": "After glove removal the nurse washes with soap and water. Alcohol gel does not reliably kill C. difficile spores. Gel only when the hands look clean, with soap reserved for visible stool, misses spores on hands that look clean. Washing before gloves and then using gel after removal does the wrong step at the end. The room also needs a sporicidal cleaner the facility lists, and contact precautions stay in place. Takeaway: For C. difficile, soap and water after the gloves come off. Alcohol gel does not replace that wash.",
     "specialty": "fundamentals"
   },
   {
@@ -85,27 +85,27 @@
       {
         "id": "a",
         "text": "Wear a gown and gloves for contact with the client or the wound.",
-        "rationale": "A draining resistant-organism wound needs contact precautions, including gown and gloves."
+        "rationale": "Gown and gloves are the contact-precaution barrier for a draining resistant-organism wound."
       },
       {
         "id": "b",
         "text": "Place the client in a negative-pressure airborne room as the only precaution.",
-        "rationale": "MRSA in a wound is not treated as airborne tuberculosis. Contact precautions are the transmission-based addition."
+        "rationale": "MRSA in a wound is not airborne tuberculosis. A negative-pressure room is reasonable for tuberculosis, measles, or varicella. It is not the precaution that replaces gown and gloves here."
       },
       {
         "id": "c",
         "text": "Dedicate equipment such as a blood-pressure cuff to this client when possible.",
-        "rationale": "Keeping equipment in the room reduces carrying organisms to the next client."
+        "rationale": "Equipment that stays with this client, such as a blood-pressure cuff, is less likely to carry the organism to the next room."
       },
       {
         "id": "d",
         "text": "Perform hand hygiene before and after contact.",
-        "rationale": "Hand hygiene is part of standard precautions and still applies with contact precautions."
+        "rationale": "Hand hygiene before and after contact is part of standard precautions and still applies with contact precautions."
       },
       {
         "id": "e",
-        "text": "Double-bag the meal tray as medical waste and do not let the client eat.",
-        "rationale": "A draining wound does not mean the client cannot eat. Meal trays are not routinely treated as regulated medical waste for this reason."
+        "text": "Wear a respirator, keep the door closed, and use gloves without a gown while changing the wound dressing.",
+        "rationale": "A respirator and a closed negative-pressure room are for airborne illness. Wound care for MRSA needs a gown and gloves. Gloves without a gown miss the contact barrier. A respirator is reasonable if splashing to the face is expected, and it does not replace the gown."
       }
     ],
     "correct": [
@@ -113,7 +113,7 @@
       "c",
       "d"
     ],
-    "rationale": "Draining MRSA needs contact precautions plus standard precautions: gown, gloves, hand hygiene, and dedicated equipment when possible. It does not require an airborne isolation room, and it does not stop meals.",
+    "rationale": "A draining methicillin-resistant Staphylococcus aureus wound needs contact precautions plus standard precautions: gown and gloves for contact with the client or the wound, dedicated equipment such as a blood-pressure cuff when possible, and hand hygiene before and after contact. A negative-pressure room as the only precaution treats a wound organism as airborne tuberculosis and skips the gown. A respirator, a closed door, and gloves without a gown for wound care add the wrong barrier and leave out the right one. A draining wound does not stop meals. Takeaway: Draining MRSA needs gown, gloves, hand hygiene, and dedicated equipment. It does not need an airborne room.",
     "specialty": "fundamentals"
   },
   {
@@ -125,31 +125,31 @@
     "tags": [
       "falls"
     ],
-    "stem": "The nurse is caring for an older client is at high risk for falls and tries to climb over the side rails. Which plan is safest?",
+    "stem": "The nurse is caring for an older client who is at high risk for falls and tries to climb over the side rails. Which plan is the safest?",
     "options": [
       {
         "id": "a",
         "text": "Raise all four side rails so the client cannot get out, and call that a mobility aid.",
-        "rationale": "Four rails used to keep a client from getting up can be a restraint and can lead to climbing and a worse fall."
+        "rationale": "Four rails used to keep a client from getting up can be a restraint and can turn a climb into a higher fall. Rails as a mobility aid are reasonable when the client uses them to turn, not when they are raised to block getting out of bed."
       },
       {
         "id": "b",
         "text": "Keep the bed low and locked, place the call light and belongings in reach, use nonskid footwear, and round often, including toileting.",
-        "rationale": "These steps lower fall risk without trapping the client in bed."
+        "rationale": "A low locked bed, a reachable call light and belongings, nonskid footwear, and rounds that include toileting lower fall risk without trapping the client."
       },
       {
         "id": "c",
-        "text": "Turn out the lights so the client sleeps and does not try to get up.",
-        "rationale": "A dark room makes nighttime falls more likely. A night light is safer."
+        "text": "Use a night light, and move the commode across the room so the client has less reason to get up.",
+        "rationale": "A night light helps. Moving the commode out of reach makes a fall more likely, not less. A dim room with a light is reasonable when the path, the call light, and the toilet are close."
       },
       {
         "id": "d",
-        "text": "Ask the family to tie a bedsheet across the client so they stay in bed.",
-        "rationale": "A tied sheet is a restraint done without an order or safety checks. It is not an acceptable plan."
+        "text": "Ask the provider for a vest restraint to be used as needed overnight so the client cannot climb.",
+        "rationale": "A restraint order is never written as needed, and a vest used to keep a client in bed is a restraint. A time-limited order is reasonable only for an immediate safety threat after less restrictive measures have failed."
       }
     ],
     "correct": "b",
-    "rationale": "Fall prevention uses a low locked bed, a reachable call light, clear floors, nonskid shoes, light at night, and regular rounding. Four rails or a tied sheet used to stop getting up are restraints, not simple safety aids.",
+    "rationale": "The safest plan is a low locked bed, the call light and belongings in reach, nonskid footwear, and frequent rounds that include toileting. Four side rails used so the client cannot get out are a restraint and can lead to a climb and a worse fall. A night light helps, and moving the commode across the room makes the nighttime trip longer. A vest restraint ordered as needed overnight is still a restraint, and restraint orders are not written as needed. Less restrictive steps come first. Takeaway: Prevent the fall with a low bed, a clear path, and rounding. Do not trap the client with four rails or an as-needed restraint.",
     "specialty": "fundamentals"
   },
   {
@@ -166,26 +166,26 @@
       {
         "id": "a",
         "text": "Apply the restraints whenever the client is restless, because the order says as needed.",
-        "rationale": "Restraint orders are never written as standing or as-needed orders. Restlessness alone is not a reason to tie someone."
+        "rationale": "As-needed restraint orders are not valid, and restlessness alone is not a reason to apply them. A time-limited order is reasonable when a specific unsafe behavior is happening now and less restrictive measures have failed."
       },
       {
         "id": "b",
         "text": "Ask the provider for a time-limited order that names the unsafe behavior, and try less restrictive measures first.",
-        "rationale": "Restraints need a current order for an immediate safety threat, use the least restriction that works, and are never PRN."
+        "rationale": "The nurse asks for a time-limited order that names the behavior and tries less restrictive measures first. That is the safest reading of an as-needed restraint order, which is not usable as written."
       },
       {
         "id": "c",
         "text": "Apply the restraints and document that the order can be reused all week.",
-        "rationale": "Restraint orders are time-limited and are not a week-long permission slip."
+        "rationale": "Restraint orders are time-limited and are not a week-long permission slip. Renewing for a new time-limited period is reasonable only after a new assessment, within the limits that apply."
       },
       {
         "id": "d",
-        "text": "Have an assistive person decide each hour whether restraints are needed.",
-        "rationale": "The decision to restrain is not delegated. It requires a licensed assessment and an authorized order."
+        "text": "Use a sitter first, and if the sitter steps out, apply wrist restraints under the as-needed order.",
+        "rationale": "A sitter is a less restrictive step, and an as-needed order still does not authorize restraints when the sitter leaves. Applying restraints is reasonable only with a current time-limited order for an immediate threat, after less restrictive measures are not enough."
       }
     ],
     "correct": "b",
-    "rationale": "Restraints are a last resort for immediate safety, with a proper order, never as needed. Less restrictive steps come first, and the restraint stops as soon as it is safe. For violent or self-destructive behavior, renewal limits are short and state law may be stricter.",
+    "rationale": "The nurse asks the provider for a time-limited order that names the unsafe behavior, and tries less restrictive measures first. An order that says as needed for agitation is not a valid restraint order, and restlessness alone is not a reason to tie someone. Applying restraints and treating the order as permission for the whole week skips the time limit. Using the as-needed order the moment a sitter steps out still treats a standing order as authority to restrain. Restraint decisions are not delegated. For violent or self-destructive behavior, renewal limits are short, and state law may be stricter. The restraint stops as soon as it is safe. Takeaway: Restraints need a current, time-limited order for an immediate threat. They are never as needed, and less restrictive steps come first.",
     "specialty": "fundamentals"
   },
   {
@@ -202,27 +202,27 @@
       {
         "id": "a",
         "text": "Perform hand hygiene.",
-        "rationale": "Clean hands before putting on equipment so the nurse does not contaminate the gear."
+        "rationale": "Hand hygiene comes first so the nurse does not contaminate the equipment while putting it on."
       },
       {
         "id": "b",
         "text": "Put on the gown and fasten it.",
-        "rationale": "The gown goes on before the mask, eye protection, and gloves in the usual sequence."
+        "rationale": "The gown is next and is fastened before the mask, eye protection, and gloves. Putting it on later would mean reaching over a clean mask with ungloved hands or uncovering the sleeves."
       },
       {
         "id": "c",
         "text": "Put on the mask and fit it to the face.",
-        "rationale": "The mask is placed after the gown and before eye protection and gloves."
+        "rationale": "The mask is placed after the gown and before eye protection, so the eyewear can sit correctly over it."
       },
       {
         "id": "d",
         "text": "Put on goggles or a face shield.",
-        "rationale": "Eye protection comes after the mask so it sits correctly over the face."
+        "rationale": "Goggles or a face shield come after the mask. They are not the first piece, and they are not left until after the gloves."
       },
       {
         "id": "e",
         "text": "Put on gloves and pull the cuffs over the gown sleeves.",
-        "rationale": "Gloves are last so the cuffs cover the gown and the hands stay clean until entry."
+        "rationale": "Gloves are last, with the cuffs over the gown sleeves, so the wrists are covered and the hands stay clean until the nurse enters."
       }
     ],
     "correct": [
@@ -232,7 +232,7 @@
       "d",
       "e"
     ],
-    "rationale": "Clean the hands, then gown, mask, eye protection, and gloves. Match the pieces to the precaution. A respirator, when used, is fitted and checked. Take equipment off in a way that keeps the dirty outside away from the skin, and clean the hands again.",
+    "rationale": "The nurse performs hand hygiene, then puts on the gown, the mask, the goggles or face shield, and the gloves, with the glove cuffs over the gown sleeves. Hands are clean before the equipment is touched. The gown is on before the mask and eye protection so those pieces are not handled again while the gown is fastened. Gloves are last so the cuffs cover the gown. A respirator, when used, is fitted and checked. Equipment comes off in a way that keeps the dirty outside away from the skin, and the hands are cleaned again. Takeaway: Clean the hands, then gown, mask, eye protection, and gloves, with the gloves pulled over the gown cuffs.",
     "specialty": "fundamentals"
   },
   {
@@ -244,31 +244,31 @@
     "tags": [
       "ppe"
     ],
-    "stem": "A nurse is leaving a droplet-precaution room and wore gloves, goggles, a gown, and a surgical mask. Which item comes off first?",
+    "stem": "A nurse is leaving a droplet-precaution room and wore gloves, goggles, a gown, and a surgical mask. Which item should the nurse remove first?",
     "options": [
       {
         "id": "a",
-        "text": "The surgical mask, so the nurse can talk to the client while leaving.",
-        "rationale": "The mask is not the first item off. The hands and the outside of the gloves are the most contaminated."
+        "text": "The surgical mask, by the ear loops, before the gloves.",
+        "rationale": "The mask is removed after the gloves, eye protection, and gown. Taking it off first puts contaminated gloves near the face. Removing the mask by the loops is reasonable at its own step, later in the sequence, inside the room for a surgical mask."
       },
       {
         "id": "b",
         "text": "The gloves.",
-        "rationale": "Gloves come off first because the outsides are contaminated. Hands are cleaned if they get dirty during the rest of the removal."
+        "rationale": "The outsides of the gloves are the most contaminated, so they come off first, inside the room. Hands are cleaned if they get dirty during the rest of the removal."
       },
       {
         "id": "c",
-        "text": "The gown, while the gloves stay on until the hallway.",
-        "rationale": "Walking into the hall still gloved spreads organisms. Gloves come off in the room."
+        "text": "The gown, rolled inward, with the gloves left on until the hallway sink.",
+        "rationale": "Walking into the hall still gloved spreads organisms. The gown can come off after the gloves, or together with them, inside the room. A hallway sink is reasonable for hand hygiene after the gloves are already off."
       },
       {
         "id": "d",
-        "text": "The goggles, before the gloves, using the front of the eyewear.",
-        "rationale": "Eye protection is removed by the clean parts after the gloves, not by grabbing the front first."
+        "text": "The goggles, by grasping the front of the lens, before the gloves.",
+        "rationale": "Eye protection is removed after the gloves, by the clean headband or ear pieces, not by the front lens. Touching the band is reasonable at that later step. Doing it first, by the front, contaminates the hands and the face."
       }
     ],
     "correct": "b",
-    "rationale": "In the usual removal sequence, gloves come off first, then eye protection, gown, and mask, followed by hand hygiene. A respirator is removed after leaving the room and closing the door. Gown and gloves are sometimes removed together, but the gloves are still not worn into the hallway.",
+    "rationale": "Gloves come off first because the outsides are the most contaminated. The mask is not removed first so the nurse can talk on the way out. Untying the gown and then walking to the hallway sink still wearing the gloves spreads organisms. Grabbing the front of the goggles before the gloves touches a dirty surface with a contaminated glove in the wrong order and handles the dirty lens. In the usual sequence, gloves come off first, then eye protection by the clean band, then the gown turned inward, then the mask, then hand hygiene. A respirator is removed after leaving the room and closing the door. Gown and gloves are sometimes removed together, and gloves are still not worn into the hallway. Takeaway: In a droplet room, gloves come off first, inside the room. The mask is not the first item off.",
     "specialty": "fundamentals"
   },
   {
@@ -285,27 +285,27 @@
       {
         "id": "a",
         "text": "Do not smoke or allow open flames in the room where oxygen is used.",
-        "rationale": "Oxygen supports combustion. Flames and smoking are fire hazards."
+        "rationale": "Oxygen supports combustion. No smoking and no open flames in the room where it is used."
       },
       {
         "id": "b",
         "text": "Store cylinders secured so they cannot fall.",
-        "rationale": "A falling cylinder can become a projectile if the valve breaks. Tanks are secured."
+        "rationale": "A cylinder that falls can become a projectile if the valve breaks. Tanks are secured."
       },
       {
         "id": "c",
         "text": "Use petroleum jelly inside the nostrils if they are dry.",
-        "rationale": "Oil-based products are avoided on the face with oxygen. A water-based product is the safer choice if a moisturizer is needed."
+        "rationale": "Petroleum jelly is oil-based and is avoided on the face with oxygen. A water-based moisturizer is reasonable if the nostrils are dry and the provider or the teaching sheet allows it."
       },
       {
         "id": "d",
         "text": "Turn the flow up to the highest number whenever the client feels tired.",
-        "rationale": "The flow is the ordered rate or the ordered saturation target. More is not automatically better, especially for some people with chronic lung disease."
+        "rationale": "The flow is the ordered rate or the ordered saturation target. Turning it up for tiredness is not the plan. A higher flow is reasonable only when the order or the target says to titrate, which this teaching does not."
       },
       {
         "id": "e",
         "text": "Keep the tubing off walking paths.",
-        "rationale": "Tubing on the floor is a trip hazard."
+        "rationale": "Tubing on the floor is a trip hazard. Keeping it off walking paths is part of home oxygen safety."
       }
     ],
     "correct": [
@@ -313,7 +313,7 @@
       "b",
       "e"
     ],
-    "rationale": "Home oxygen teaching covers fire, secured tanks, and preventing trips. Petroleum jelly is avoided. The flow rate follows the order, not fatigue alone.",
+    "rationale": "Home oxygen teaching includes no smoking and no open flames where oxygen is used, cylinders secured so they cannot fall, and tubing kept off walking paths. Petroleum jelly inside the nostrils is avoided because oil-based products near oxygen are a fire risk. A water-based product is the safer choice if a moisturizer is needed. Turning the flow to the highest number whenever the client is tired ignores the ordered rate or the ordered saturation target. More is not automatically better, especially for some people with chronic lung disease. Takeaway: Home oxygen teaching is fire safety, secured tanks, and tubing that is not a trip hazard. The flow follows the order, not fatigue.",
     "specialty": "community"
   },
   {
@@ -325,31 +325,31 @@
     "tags": [
       "fire"
     ],
-    "stem": "The nurse smells smoke and sees flames in a client's wastebasket. What is the first action?",
+    "stem": "The nurse smells smoke and sees flames in a client's wastebasket. What is the nurse's first action?",
     "options": [
       {
         "id": "a",
-        "text": "Search the supply room for the fire extinguisher.",
-        "rationale": "Getting an extinguisher before moving the client leaves the person closest to the fire in danger."
+        "text": "Go to the nurses' station and activate the alarm before moving the client.",
+        "rationale": "The alarm is the step after rescue, not before it. Activating the alarm first is reasonable only when no person is still in the room with the fire."
       },
       {
         "id": "b",
         "text": "Move the client out of the room, away from the fire.",
-        "rationale": "Rescue the person in immediate danger first, then alarm, contain, and extinguish or evacuate if it is safe."
+        "rationale": "The client is moved out of the room first. Rescue comes before alarm, contain, and extinguish."
       },
       {
         "id": "c",
-        "text": "Close the door and leave the client inside so smoke stays in one room.",
-        "rationale": "Closing doors helps contain a fire, but not while a client is left in the burning room."
+        "text": "Close the door from the hallway before moving the client, so the smoke stays in one room.",
+        "rationale": "Closing doors is reasonable after the people are out, to contain the fire. Closing this door while the client is still inside traps the client with the fire."
       },
       {
         "id": "d",
-        "text": "Open the windows wide to clear the smoke before moving anyone.",
-        "rationale": "Opening windows can feed the fire with air. Moving the client comes first."
+        "text": "Pull the pin and sweep an extinguisher at the wastebasket while the client remains in the chair beside it.",
+        "rationale": "The extinguisher is used only after the client is away and help is coming, and only if the fire is small enough to fight safely. Sweeping at the base is reasonable at that later step, not while the client is still beside the flames."
       }
     ],
     "correct": "b",
-    "rationale": "Fire response starts by rescuing anyone in immediate danger. Then activate the alarm, contain the fire by closing doors, and extinguish it only if that can be done safely.",
+    "rationale": "The nurse moves the client out of the room, away from the fire. Rescue comes before the alarm, before containing the room, and before the extinguisher. Going to the nurses' station to pull the alarm first leaves the client next to the flames. Closing the door from the hallway before anyone moves the client contains smoke and traps the person inside. Pulling the pin and sweeping while the client is still in the chair fights the fire before the rescue. Opening windows can feed the fire. After the client is out, the nurse activates the alarm, closes doors, and extinguishes only if that can be done safely. Takeaway: Rescue the person in immediate danger first. Then alarm, contain, and extinguish.",
     "specialty": "fundamentals"
   },
   {
@@ -366,22 +366,22 @@
       {
         "id": "a",
         "text": "Pull the pin.",
-        "rationale": "The pin is removed first so the handle can be squeezed."
+        "rationale": "The pin is pulled first so the handle can be squeezed. It is not saved until after the sweep starts."
       },
       {
         "id": "b",
         "text": "Aim at the base of the fire.",
-        "rationale": "Aiming at the base hits the fuel, not just the flames above it."
+        "rationale": "The nozzle is aimed at the base of the fire, where the fuel is, before the agent is released."
       },
       {
         "id": "c",
         "text": "Squeeze the handle.",
-        "rationale": "Squeezing releases the agent after the nozzle is aimed."
+        "rationale": "The handle is squeezed after the pin is out and the nozzle is aimed. Squeezing first sprays the agent in the wrong place."
       },
       {
         "id": "d",
         "text": "Sweep from side to side.",
-        "rationale": "Sweeping covers the base of the fire until it is out."
+        "rationale": "Sweeping from side to side covers the base until the fire is out. It is the last of these four steps, not the first."
       }
     ],
     "correct": [
@@ -390,7 +390,7 @@
       "c",
       "d"
     ],
-    "rationale": "Use the extinguisher only after people are safe and help is coming. Pull the pin, aim at the base, squeeze, and sweep.",
+    "rationale": "After the client is away and the alarm is going, the nurse pulls the pin, aims at the base of the fire, squeezes the handle, and sweeps from side to side. The pin comes off first so the handle can work. Aiming at the flames above the fuel misses the base. Squeezing before the nozzle is aimed wastes the agent. Sweeping covers the base until the fire is out. The extinguisher is not the first fire action when a person is still in danger. Takeaway: When the extinguisher is the right tool, pull the pin, aim at the base, squeeze, and sweep.",
     "specialty": "fundamentals"
   },
   {
@@ -421,22 +421,22 @@
       {
         "id": "measles",
         "text": "Measles",
-        "rationale": "Measles spreads by the airborne route and needs a respirator and a negative-pressure room, plus standard precautions."
+        "rationale": "Measles is airborne. Droplet precautions are reasonable for influenza or pertussis. Contact precautions are reasonable for scabies. Measles needs a respirator and negative-pressure airflow."
       },
       {
         "id": "flu",
         "text": "Influenza",
-        "rationale": "Influenza is a droplet illness. A surgical mask and related droplet practices are used, not a negative-pressure room as the main plan."
+        "rationale": "Influenza is droplet. Airborne precautions are reasonable for measles, tuberculosis, or varicella. Contact precautions are reasonable for scabies or a draining resistant wound. A surgical mask is the added barrier for close influenza care."
       },
       {
         "id": "scabies",
         "text": "Scabies",
-        "rationale": "Scabies spreads by direct contact. Gown and gloves for contact precautions are used."
+        "rationale": "Scabies is contact. Airborne and droplet barriers are reasonable for the illnesses that travel those ways. Gown and gloves are the added precautions here."
       },
       {
         "id": "pertussis",
         "text": "Pertussis",
-        "rationale": "Pertussis spreads by droplets. Mask and droplet precautions are added to standard precautions."
+        "rationale": "Pertussis is droplet, like influenza. Airborne precautions are reasonable for measles. Contact precautions are reasonable for scabies. A mask for close care is the droplet addition."
       }
     ],
     "correct": {
@@ -445,7 +445,7 @@
       "scabies": "con",
       "pertussis": "drop"
     },
-    "rationale": "Airborne illnesses such as measles, tuberculosis, and varicella need respirator protection and special airflow. Droplet illnesses such as influenza and pertussis need a mask for close care. Contact illnesses such as scabies and draining resistant wounds need gown and gloves.",
+    "rationale": "Measles is airborne and needs a respirator and a negative-pressure room, plus standard precautions. Influenza is droplet, so a surgical mask and droplet practice are added, not a negative-pressure room as the main plan. Scabies spreads by direct contact, so gown and gloves are added. Pertussis spreads by droplets, so a mask and droplet precautions are added. Tuberculosis and varicella are the other classic airborne illnesses. A surgical mask does not replace a respirator for measles. Takeaway: Add airborne precautions for measles, droplet precautions for influenza and pertussis, and contact precautions for scabies.",
     "specialty": "fundamentals"
   },
   {
@@ -463,32 +463,32 @@
         "id": "s1",
         "text": "Productive cough for 3 weeks, night sweats, and a pending tuberculosis test",
         "selectable": true,
-        "rationale": "A prolonged cough with night sweats while tuberculosis is pending needs airborne precautions now, not after the final result."
+        "rationale": "Three weeks of productive cough, night sweats, and a pending tuberculosis test need airborne precautions now, not after the final result."
       },
       {
         "id": "s2",
-        "text": ". The client likes warm tea. ",
+        "text": ". Temperature is 37.4 C and yesterday's lung exam was clear. ",
         "selectable": true,
-        "rationale": "A drink preference does not change precautions."
+        "rationale": "A temperature of 37.4 C with a clear lung exam yesterday is not a reason to add transmission-based precautions. A fever with a new respiratory illness is reasonable to evaluate, and it does not by itself mean airborne isolation."
       },
       {
         "id": "s3",
         "text": "Watery diarrhea today after recent antibiotics, with a C. difficile test pending",
         "selectable": true,
-        "rationale": "Antibiotic-associated watery diarrhea pending C. difficile testing needs contact precautions and soap-and-water hand hygiene now."
+        "rationale": "Watery diarrhea after recent antibiotics, with a C. difficile test pending, needs contact precautions and soap-and-water hand hygiene now."
       },
       {
         "id": "s4",
-        "text": " A healed scar on the knee from childhood.",
+        "text": ". One soft stool this morning, with no antibiotics in the past month.",
         "selectable": true,
-        "rationale": "An old healed scar is not an infection risk that changes precautions."
+        "rationale": "One soft stool without recent antibiotics is not the picture used to start C. difficile precautions. Contact precautions are reasonable when the diarrhea is watery and follows antibiotics, or when the test is already pending for that reason."
       }
     ],
     "correct": [
       "s1",
       "s3"
     ],
-    "rationale": "Do not wait for final cultures when the picture already suggests tuberculosis or C. difficile. Start the matching precautions and the right hand hygiene. Unrelated comfort details and old scars do not change the plan.",
+    "rationale": "The nurse starts more than standard precautions now for a productive cough of 3 weeks with night sweats and a pending tuberculosis test, and for watery diarrhea today after recent antibiotics with a C. difficile test pending. Those pictures are airborne precautions and contact precautions with soap and water, without waiting for the final result. A temperature of 37.4 C with a clear lung exam yesterday is not that tuberculosis picture. One soft stool with no recent antibiotics is not the C. difficile picture. Unrelated comfort details do not change the plan. Takeaway: Start the matching precautions when the story already suggests tuberculosis or C. difficile. Do not wait for the final test, and do not isolate for a soft stool or a near-normal temperature alone.",
     "specialty": "fundamentals"
   },
   {
@@ -505,26 +505,26 @@
       {
         "id": "a",
         "text": "Flush the eye with water at the eyewash station, then report the exposure.",
-        "rationale": "Flushing starts immediately. Reporting follows."
+        "rationale": "Flushing starts immediately at the eyewash station. The exposure report follows. That order removes the chemical before paperwork or the rest of the assignment."
       },
       {
         "id": "b",
-        "text": "Rub the eye hard, then go back to the medication pass.",
-        "rationale": "Rubbing spreads the chemical. The medication pass waits."
+        "text": "Finish the current medication pass, then flush the eye if it is still stinging.",
+        "rationale": "The medication pass waits. A chemical stays on the eye during that delay. Finishing a task first is reasonable only when no exposure is on the skin or the eye."
       },
       {
         "id": "c",
-        "text": "Cover the eye with a dry patch and keep working.",
-        "rationale": "A dry cover does not remove the chemical."
+        "text": "Cover the eye with a dry patch and complete the current client's care before using the eyewash.",
+        "rationale": "A dry cover does not remove the chemical, and the eyewash should not wait. A patch is reasonable later if a provider orders protection after the eye has been flushed."
       },
       {
         "id": "d",
-        "text": "Wait until the end of the shift to see if the stinging stops.",
-        "rationale": "A chemical in the eye is not watched for hours."
+        "text": "Rinse the eye for a few seconds and return to the medication pass if the pain lessens.",
+        "rationale": "A brief rinse that stops when the pain eases can leave chemical behind, and the exposure still needs a report. Returning to work is reasonable after a full flush and the report, if the employee health plan says the nurse may continue."
       }
     ],
     "correct": "a",
-    "rationale": "The eye is flushed at once at an eyewash station, then the exposure is reported. Rubbing the eye, covering it dry, or waiting until the end of the shift leaves the chemical in place.",
+    "rationale": "The nurse flushes the eye with water at the eyewash station immediately, then reports the exposure. Finishing the medication pass first leaves the chemical on the eye. A dry patch does not remove it. A few seconds of rinsing, then returning to the medication pass if the pain lessens, is too short a flush and skips the report. Rubbing spreads the chemical. Takeaway: Flush a chemical splash at the eyewash station now, then report it. Do not finish the medication pass first.",
     "specialty": "fundamentals"
   },
   {
@@ -541,27 +541,27 @@
       {
         "id": "a",
         "text": "Stay with the client and keep suction and oxygen ready.",
-        "rationale": "The airway can still need support after the movements stop."
+        "rationale": "The airway can still need help after the movements stop. The nurse stays, with suction and oxygen ready."
       },
       {
         "id": "b",
         "text": "Place the client on the side if no injury prevents turning.",
-        "rationale": "A side-lying position lets secretions drain when turning is safe."
+        "rationale": "A side-lying position lets secretions drain when no injury prevents the turn."
       },
       {
         "id": "c",
-        "text": "Restrain all limbs tightly so the client cannot move.",
-        "rationale": "Restraints are not used after a seizure."
+        "text": "Keep a padded tongue blade at the bedside and restrain the arms so they cannot strike the rail.",
+        "rationale": "A tongue blade is not used for seizures, and restraints are not applied because a seizure just ended. Padding a rail before a known seizure pattern is reasonable as injury prevention. Restraining the arms is not."
       },
       {
         "id": "d",
         "text": "Check the airway, breathing, and how responsive the client is.",
-        "rationale": "The first assessment after a seizure is airway and responsiveness."
+        "rationale": "Airway, breathing, and responsiveness are the assessment once the movements stop."
       },
       {
         "id": "e",
-        "text": "Leave the client alone in a locked bathroom to rest.",
-        "rationale": "The client is not left alone while recovering."
+        "text": "Step out to notify the provider and leave the client supine while the room is put back in order.",
+        "rationale": "The client is not left alone, and supine is a poor position for secretions. Notifying the provider is reasonable after the airway is supported and someone is still with the client."
       }
     ],
     "correct": [
@@ -569,7 +569,7 @@
       "b",
       "d"
     ],
-    "rationale": "After a seizure the nurse stays, keeps suction and oxygen ready, turns the client to the side if no injury prevents it, and checks the airway and breathing. Limbs are not restrained, and the client is not left alone in a locked room.",
+    "rationale": "The seizure has just ended. The nurse stays, keeps suction and oxygen ready, places the client on the side if no injury prevents turning, and checks the airway, breathing, and responsiveness. A padded tongue blade at the bedside and arm restraints now set up an injury and a restraint the client does not need. Stepping out to call the provider and leaving the client on the back, alone, drops the airway support. Nothing was put in the mouth during the seizure, and nothing is put in afterward. Takeaway: After a seizure, stay, support the airway, turn the client to the side if it is safe, and do not restrain the limbs.",
     "specialty": "fundamentals"
   },
   {
@@ -586,27 +586,27 @@
       {
         "id": "a",
         "text": "Stay with the client and arrange continuous observation.",
-        "rationale": "A client with a current plan is not left alone. One-to-one observation is used."
+        "rationale": "A current plan means the client is not left alone. Continuous observation is arranged."
       },
       {
         "id": "b",
         "text": "Remove belts, plastic bags, sharps, and other items that could be used for self-harm.",
-        "rationale": "The environment is made safer by removing means."
+        "rationale": "Belts, bags, sharps, and similar items are removed so the stated plan is harder to carry out."
       },
       {
         "id": "c",
         "text": "Ask directly about the plan and tell the provider.",
-        "rationale": "Direct questions do not plant the idea. The provider must know so the plan of care changes."
+        "rationale": "Asking directly about the plan does not give the client the idea. The provider is told so the plan of care changes."
       },
       {
         "id": "d",
         "text": "Promise to keep the statement a secret from the care team.",
-        "rationale": "Suicidal intent is not a secret. The team needs it to keep the client safe."
+        "rationale": "Suicidal intent is not a secret from the care team. Privacy from people outside the team is reasonable. Secrecy from the clinicians who must protect the client is not."
       },
       {
         "id": "e",
         "text": "Rely on a signed no-harm contract as the only safety plan.",
-        "rationale": "A contract is not protection. Observation and a safe room are."
+        "rationale": "A no-harm contract does not protect the client. Observation and a safer room do. A written agreement is reasonable only as a small part of a larger plan, never as the only safety step."
       }
     ],
     "correct": [
@@ -614,7 +614,7 @@
       "b",
       "c"
     ],
-    "rationale": "When a client reports a suicide plan, stay with them, search and clear hazards, ask about the plan, and notify the provider. Do not promise secrecy and do not treat a no-harm contract as enough.",
+    "rationale": "A client who says there is a plan to die by suicide tonight is not left alone. The nurse stays and arranges continuous observation, removes belts, plastic bags, sharps, and other means of harm, asks directly about the plan, and tells the provider. Direct questions do not plant the idea. Promising to keep the statement a secret from the care team hides the information the team needs. A signed no-harm contract is not a safety plan and does not replace observation and a safer room. Takeaway: Stay with a client who has a current suicide plan, clear the means of harm, ask about the plan, and tell the provider. Do not promise secrecy.",
     "specialty": "psych"
   },
   {
@@ -631,76 +631,76 @@
       {
         "id": "a1",
         "text": "Stay with the client or assign a sitter and reorient them.",
-        "rationale": "A person at the bedside is less restrictive than tying the wrists and directly protects the line."
+        "rationale": "A sitter or the nurse at the bedside is less restrictive than wrist restraints and directly protects the line."
       },
       {
         "id": "a2",
         "text": "Cover and secure the dressing so the line is harder to grab, and keep the call light in reach.",
-        "rationale": "Camouflage and easy access to help reduce pulling without a restraint."
+        "rationale": "Securing the dressing and keeping the call light in reach make the line harder to grab without tying the wrists."
       },
       {
         "id": "a3",
         "text": "Apply wrist restraints now and ask for an as-needed order later tonight.",
-        "rationale": "Restraints are not applied first, and an as-needed order is not acceptable."
+        "rationale": "Restraints are not the first step, and an as-needed order is not acceptable. A time-limited restraint is reasonable only after less restrictive measures fail and an immediate threat remains."
       },
       {
         "id": "a4",
         "text": "Tie all four side rails and a bedsheet across the chest.",
-        "rationale": "A sheet and four rails used to pin the client down are restraints without a proper order."
+        "rationale": "Four rails and a sheet used to pin the client down are restraints without a proper order. Rails are reasonable when the client uses them to reposition, not as a restraint."
       },
       {
         "id": "a5",
         "text": "Leave the client alone so they can settle.",
-        "rationale": "Leaving a client who is pulling at a central line is unsafe."
+        "rationale": "A client who has already pulled at a new central line is not left alone to settle. Time alone is reasonable for a calm client whose line is dressed and who can use the call light."
       }
     ],
     "conditions": [
       {
         "id": "c1",
         "text": "Risk of dislodging a needed central line",
-        "rationale": "The immediate problem is loss of a line that may be needed for treatment, plus bleeding or air at the site."
+        "rationale": "The problem is loss of a line that may be needed, plus bleeding or air at the site if it is pulled out."
       },
       {
         "id": "c2",
-        "text": "Need for a newspaper",
-        "rationale": "Reading material is not the safety problem."
+        "text": "Pain at the insertion site that is best treated by restraining the wrists.",
+        "rationale": "Pain is treated with the ordered analgesic and a dressing check, not with restraints. Restraint for pain is not the condition. Pain care without restraints is reasonable when the line is not being pulled."
       },
       {
         "id": "c3",
-        "text": "Hunger as the only issue",
-        "rationale": "Hunger does not explain picking at a fresh line."
+        "text": "Delirium that requires wrist restraints before a sitter is tried.",
+        "rationale": "Delirium may be present, and restraints are not the first response to it. A sitter, reorientation, and treating the cause come first. Restraints are reasonable only for an immediate threat after those steps fail, with a proper order."
       },
       {
         "id": "c4",
-        "text": "Request for a routine bath",
-        "rationale": "A bath is not the urgent risk."
+        "text": "A wish to have the line removed, which can be charted and left for the day shift.",
+        "rationale": "Charting a request and waiting until day shift leaves the line unprotected tonight. Discussing removal with the provider is reasonable when the line is no longer needed. It is not a substitute for protecting it now."
       }
     ],
     "parameters": [
       {
         "id": "p1",
         "text": "Whether the line and dressing stay intact",
-        "rationale": "The site is checked so pulling is caught early."
+        "rationale": "The line and the dressing are checked so pulling is caught before the line comes out."
       },
       {
         "id": "p2",
         "text": "The client's agitation and ability to follow directions",
-        "rationale": "Mental status tells the nurse whether the less restrictive plan is working."
+        "rationale": "Agitation and the ability to follow directions show whether presence and reorientation are enough."
       },
       {
         "id": "p3",
-        "text": "The television volume",
-        "rationale": "Volume is not the safety parameter for a central line."
+        "text": "Whether the client ate at least half of the meal",
+        "rationale": "Meal intake matters for nutrition and does not show that the central line is still in place. It is reasonable to track for a client who is not eating, after the line is safe."
       },
       {
         "id": "p4",
-        "text": "Shoe size",
-        "rationale": "Shoe size is unrelated."
+        "text": "How many times the call light is pressed this shift",
+        "rationale": "Call-light use can show restlessness, and it is not the check of the dressing or of whether directions are followed. Counting calls is reasonable as a unit trend, not as the line-safety parameter."
       },
       {
         "id": "p5",
-        "text": "Favorite meal",
-        "rationale": "Food preference is not the monitor for line safety."
+        "text": "Whether a family member plans to visit tomorrow afternoon",
+        "rationale": "A visit tomorrow does not protect the line tonight. Family presence is reasonable as help when someone is actually at the bedside now and the nurse has asked them to call if the client reaches for the line."
       }
     ],
     "correct": {
@@ -714,7 +714,7 @@
         "p2"
       ]
     },
-    "rationale": "The risk is losing the central line. Start with presence, reorientation, and securing the dressing. Watch the site and whether the client can stop pulling. Restraints are not the first move and are never as-needed.",
+    "rationale": "The immediate risk is dislodging a needed central line. The nurse stays or assigns a sitter and reorients the client, and covers and secures the dressing so the line is harder to grab, with the call light in reach. Wrist restraints now, with an as-needed order requested later, skip less restrictive steps and use an order type that is not acceptable. Four side rails and a bedsheet across the chest are restraints without a proper order. Leaving the client to settle leaves the line unprotected. Pain at the site, delirium, and a request to remove the line are not the condition to name. The parameters are whether the line and dressing stay intact, and whether agitation is easing enough that the client can follow directions. Meal intake, call-light counts, and a family visit do not show that the line is safe. Takeaway: Protect a central line with presence, reorientation, and a secured dressing before any restraint. Restraints are not the first move and are never as needed.",
     "specialty": "fundamentals"
   },
   {
@@ -749,17 +749,17 @@
       {
         "id": "tb",
         "text": "Entering the room of a client on airborne precautions for tuberculosis.",
-        "rationale": "Airborne precautions require a respirator. A surgical mask does not filter tuberculosis nuclei. Gown and gloves are added if contact with fluids is expected, but the defining item here is the respirator."
+        "rationale": "A respirator is required to enter an airborne tuberculosis room. A surgical mask is reasonable for droplet precautions, not for tuberculosis. A gown and gloves are reasonable when fluid contact is expected. They are not the item that defines entry into this room."
       },
       {
         "id": "cdiff",
         "text": "Cleaning an incontinent client who has C. difficile.",
-        "rationale": "Contact with stool requires gown and gloves. A respirator or surgical mask is not the precaution that defines C. difficile care unless splashing to the face is expected."
+        "rationale": "Gown and gloves are required for stool contact with C. difficile. A respirator is reasonable for airborne illness. A surgical mask is reasonable for droplet illness or for a splash to the face. Soap and water follow glove removal."
       },
       {
         "id": "flu",
         "text": "Giving medications to a client on droplet precautions for influenza, with no expected splash.",
-        "rationale": "Droplet precautions use a surgical mask for close care. A respirator, gown, and gloves are not automatically required for a simple medication pass with no body-fluid contact."
+        "rationale": "A surgical mask is required for close care of influenza with no expected splash. A respirator is reasonable for tuberculosis, measles, or varicella. A gown and gloves are reasonable when body-fluid contact is expected, not for a simple medication pass."
       }
     ],
     "correct": {
@@ -774,7 +774,7 @@
         "mask"
       ]
     },
-    "rationale": "Match the barrier to the route. Tuberculosis needs a respirator. C. difficile care with stool needs gown and gloves, plus soap and water after. Influenza droplet care needs a surgical mask. Add more barriers if splashing is likely.",
+    "rationale": "Entering an airborne tuberculosis room requires a respirator. A surgical mask does not filter those nuclei. Gown and gloves are added if contact with fluids is expected, and they are not the defining item for simply entering. Cleaning an incontinent client with C. difficile requires a gown and gloves. A respirator or a surgical mask is not the precaution that defines that care unless splashing to the face is expected, and soap and water are used after. Giving medications to a client on droplet precautions for influenza, with no expected splash, requires a surgical mask. A respirator, gown, and gloves are not automatic for that medication pass. Takeaway: Tuberculosis needs a respirator. C. difficile care with stool needs a gown and gloves. Influenza droplet care needs a surgical mask. Add more only when splashing is likely.",
     "specialty": "fundamentals"
   },
   {
@@ -802,7 +802,7 @@
             "id": "c1",
             "text": "Hand is pale and cool beyond the restraint",
             "selectable": true,
-            "rationale": "Pale cool skin means the restraint is too tight or circulation is compromised. Loosen it and reassess."
+            "rationale": "A pale, cool hand beyond the restraint means circulation is compromised. Loosen it and reassess now."
           }
         ]
       },
@@ -816,7 +816,7 @@
             "id": "c2",
             "text": "Client reports numbness in the restrained hand",
             "selectable": true,
-            "rationale": "Numbness is a nerve or circulation warning and needs an immediate change in the restraint."
+            "rationale": "Numbness is a nerve or circulation warning. The restraint is changed immediately."
           }
         ]
       },
@@ -830,7 +830,7 @@
             "id": "c3",
             "text": "Fingers are warm, pink, and move on request",
             "selectable": true,
-            "rationale": "Warm pink fingers that move are the expected check, not an emergency finding."
+            "rationale": "Warm, pink fingers that move on request are the expected check, not an emergency. Removing a restraint for this finding alone is not required. An emergency response is reasonable when the hand is pale, cool, numb, or will not move."
           }
         ]
       },
@@ -844,7 +844,7 @@
             "id": "c4",
             "text": "Two fingers fit between the restraint and the wrist",
             "selectable": true,
-            "rationale": "Room for two fingers is the expected slack, not a problem by itself."
+            "rationale": "Two fingers of slack are the expected fit, not a problem by themselves. Tightening the restraint because the slack feels loose is not the action. More concern is reasonable when the nurse cannot fit two fingers or the skin is pale."
           }
         ]
       }
@@ -853,7 +853,7 @@
       "c1",
       "c2"
     ],
-    "rationale": "Restraint checks look for pallor, coolness, numbness, pain, and loss of movement. Those findings mean the device is harming circulation or nerves. Warm, moving fingers and two-finger slack are the expected picture.",
+    "rationale": "The nurse acts now on a hand that is pale and cool beyond the restraint and on numbness in the restrained hand. Those findings mean circulation or a nerve is being compressed, so the restraint is loosened and the limb is reassessed. Fingers that are warm, pink, and move on request are the expected check. Room for two fingers between the restraint and the wrist is the expected slack. Pallor, coolness, numbness, pain, and loss of movement are the findings that mean the device is causing harm. Takeaway: Act on a pale, cool, or numb hand beyond a restraint. Warm, moving fingers and two-finger slack are the expected picture.",
     "specialty": "fundamentals"
   },
   {
@@ -884,12 +884,12 @@
           {
             "id": "rail",
             "text": "side rail",
-            "rationale": "A rail that is raised or lowered can tighten the restraint or pull the limb. Do not tie to the side rail."
+            "rationale": "A side rail moves and can tighten the restraint or pull the limb. Tying there is not correct. A rail is reasonable as a mobility aid the client uses, not as the anchor for a restraint."
           },
           {
             "id": "mattress",
-            "text": "mattress handle",
-            "rationale": "A mattress handle is not a secure, correct anchor."
+            "text": "bedside cabinet, so the knot is easy to reach",
+            "rationale": "A bedside cabinet is not a secure anchor and can pull the limb if it is moved. A quick-release knot on the movable bed frame is reasonable because the nurse can release it and the rail can move without tightening the limb."
           }
         ]
       },
@@ -910,12 +910,12 @@
           {
             "id": "shift",
             "text": "only at the end of the nurse's 12-hour shift",
-            "rationale": "Waiting until the shift ends keeps a restraint on after it is no longer needed."
+            "rationale": "Waiting until the end of a 12-hour shift keeps the restraint on after the behavior has stopped. End-of-shift removal is reasonable only if the unsafe behavior is still present and a new order or a continued need has been assessed, not as the planned stop time."
           },
           {
             "id": "never",
-            "text": "only if the family asks",
-            "rationale": "Removal is a safety decision, not something that waits for a family request."
+            "text": "only after the provider writes a discontinue order at the next day's rounds",
+            "rationale": "Removal does not wait for the next day's rounds. The nurse removes the restraint as soon as the unsafe behavior stops and tells the provider. A discontinue order is reasonable documentation of a decision that has already been made when it is safe."
           }
         ]
       },
@@ -928,7 +928,7 @@
       "b1": "frame",
       "b2": "early"
     },
-    "rationale": "Use a quick-release knot on the bed frame, leave room for circulation, offer fluids and toileting, and remove the restraint as soon as it is safe. Do not tie it to the side rail.",
+    "rationale": "The nurse ties a quick-release knot to the movable part of the bed frame, not to the side rail and not to the bedside cabinet. The frame lets the bed move without tightening the limb. A side rail that is raised or lowered can tighten the restraint or pull the arm. The restraint is removed as soon as the unsafe behavior stops, not at the end of a 12-hour shift and not only when the provider writes a discontinue order the next day. Circulation is checked, and fluids and toileting are offered. Takeaway: Tie a quick-release knot to the bed frame, and remove the restraint as soon as it is safe. Do not tie it to the side rail.",
     "specialty": "fundamentals"
   },
   {
@@ -940,7 +940,7 @@
     "tags": [
       "falls"
     ],
-    "stem": "Which client should the nurse see first during hourly rounds?",
+    "stem": "The nurse is making hourly rounds. Complete the statement about which client the nurse should see first.",
     "sentence": [
       {
         "kind": "text",
@@ -969,34 +969,34 @@
       {
         "id": "o1",
         "text": "a fall with injury",
-        "rationale": "A client already climbing out of bed is the immediate fall risk."
+        "rationale": "A fall with injury is the risk created by climbing, a silenced alarm, and recent opioid sedation."
       },
       {
         "id": "o2",
         "text": "one leg over the side rail, a low bed alarm that was silenced, and an opioid given 20 minutes ago",
-        "rationale": "Climbing, a silenced alarm, and recent opioid sedation stack into an imminent fall."
+        "rationale": "One leg over the rail, a silenced alarm, and an opioid 20 minutes ago are the evidence of an imminent fall."
       },
       {
         "id": "o3",
-        "text": "boredom",
-        "rationale": "Boredom is not the danger being prioritized here."
+        "text": "missing a scheduled oral medication",
+        "rationale": "A late oral dose matters and is not the greatest risk while another client is climbing out of bed. Giving that dose is reasonable once the client who is climbing is safe."
       },
       {
         "id": "o4",
-        "text": "a finished crossword puzzle",
-        "rationale": "A finished puzzle does not show an imminent fall."
+        "text": "a call light that was answered, a return to bed, and the alarm turned back on",
+        "rationale": "That client has already been helped and the alarm is on. Seeing them next is reasonable. They are not the client at greatest risk right now."
       },
       {
         "id": "o5",
-        "text": "a request for a second blanket",
-        "rationale": "A blanket request is comfort, not evidence of an imminent fall."
+        "text": "a request for a second blanket while resting with the bed alarm on",
+        "rationale": "A blanket request with the alarm on is comfort, not an imminent fall. Answering it is reasonable after the client who is climbing has been made safe."
       }
     ],
     "correct": {
       "b1": "o1",
       "b2": "o2"
     },
-    "rationale": "See the client who is already trying to climb out of bed, especially after an opioid and with the alarm off. Comfort requests can follow once that client is safe.",
+    "rationale": "The greatest risk is a fall with injury, and the client to see first already has one leg over the side rail, a bed alarm that was silenced, and an opioid given 20 minutes ago. Those findings stack into an imminent fall. Missing a scheduled oral medication is a real problem and is not the fall about to happen. A client who used the call light, got back to bed, and has the alarm on again is the safer picture. A request for a second blanket while resting with the alarm on is comfort. Takeaway: See the client who is already climbing out of bed, especially after an opioid and with the alarm off. Comfort and a late oral dose can follow.",
     "specialty": "fundamentals"
   },
   {
@@ -1018,22 +1018,22 @@
       {
         "id": "eyes",
         "text": "Remove the goggles or face shield by the headband or ear pieces.",
-        "rationale": "Eye protection is next. It is lifted from the clean band, not by grabbing the front."
+        "rationale": "Eye protection is next and is lifted by the headband or ear pieces, not by the front lens."
       },
       {
         "id": "gown",
         "text": "Remove the gown, touching the inside only, and turn it inward.",
-        "rationale": "The gown front and sleeves are contaminated. The inside is the cleaner surface to touch."
+        "rationale": "The gown comes off after the gloves and eye protection. The outside is contaminated, so the nurse touches the inside and turns the gown inward."
       },
       {
         "id": "mask",
         "text": "Remove the mask or respirator without touching the front.",
-        "rationale": "The front is contaminated. A surgical mask comes off in the room. A respirator comes off after leaving the room and closing the door."
+        "rationale": "The mask comes off without touching the front. A surgical mask is removed in the room. A respirator is removed after leaving an airborne room and closing the door."
       },
       {
         "id": "hands",
         "text": "Clean the hands.",
-        "rationale": "Hand hygiene is the last step, immediately after the equipment is off. Hands are also cleaned if they become dirty during removal."
+        "rationale": "Hand hygiene is the last step, immediately after the equipment is off. Hands are also cleaned during removal if they become dirty."
       }
     ],
     "correct": [
@@ -1043,7 +1043,7 @@
       "mask",
       "hands"
     ],
-    "rationale": "The usual removal order is gloves, then eye protection, then gown, then mask or respirator, then hand hygiene. Remove everything except a respirator before leaving the room. Take the respirator off after the door is closed. Gown and gloves can sometimes come off together, but gloves are not worn into the hallway.",
+    "rationale": "The usual removal order is gloves, then goggles or face shield by the headband or ear pieces, then the gown turned inward and touched on the inside, then the mask or respirator without touching the front, then hand hygiene. Gloves are most contaminated and come off first, inside the room. Eye protection is lifted by the clean band, not by the front. The gown's outside is dirty, so it is rolled inward. A surgical mask comes off in the room. A respirator comes off after the nurse leaves and the door is closed. Hands are cleaned at the end, and also if they become dirty during removal. Gown and gloves can sometimes come off together, and gloves are not worn into the hallway. Takeaway: Remove gloves, then eye protection, then the gown, then the mask, and clean the hands. Take a respirator off after the airborne-room door is closed.",
     "specialty": "fundamentals",
     "sources": [
       {

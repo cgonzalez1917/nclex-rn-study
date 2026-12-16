@@ -9,7 +9,7 @@
       "calculation"
     ],
     "stem": "An adult has an order for 1000 mL of intravenous fluid over 6 hours on a pump. How many mL/hr should the nurse set? Round the final answer to a whole number.",
-    "rationale": "Pump rate is volume divided by hours. One thousand milliliters over six hours is 166.67, which rounds to 167 mL/hr.",
+    "rationale": "The pump is set in milliliters per hour. One thousand milliliters divided by six hours is 166.67, which rounds to 167 mL/hr. Setting 166 drops the fraction instead of rounding. Multiplying 1000 by 6, or dividing by 6 minutes, produces a rate the order did not ask for. Takeaway: Divide the volume by the hours and round 0.5 and above up to a whole number.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -33,7 +33,7 @@
       "calculation"
     ],
     "stem": "An antibiotic is ordered as 300 mL to infuse over 2 hours on a pump. How many mL/hr should the nurse program? Round the final answer to a whole number.",
-    "rationale": "Pump rate is volume divided by hours. Three hundred milliliters over two hours is 150 mL/hr.",
+    "rationale": "Three hundred milliliters over two hours is 150 mL/hr on the pump. Using 120 minutes as the divisor, or multiplying 300 by 2, does not give milliliters per hour. The result is already a whole number, so no further rounding is needed. Takeaway: Pump rate is volume in milliliters divided by time in hours.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -57,7 +57,7 @@
       "calculation"
     ],
     "stem": "The order is 500 mg of a tablet. The supply is 250 mg per tablet. How many tablets should the nurse give? Round the final answer to a whole number.",
-    "rationale": "Desired dose divided by the strength on hand is two tablets. The nurse still checks the name and the client.",
+    "rationale": "Five hundred milligrams divided by 250 mg per tablet is 2 tablets. Dividing the other way, 250 by 500, gives half a tablet and underdoses the order. The nurse still checks the drug name and the client before giving the two tablets. Takeaway: Tablets equal the ordered dose divided by the strength of one tablet.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -81,7 +81,7 @@
       "calculation"
     ],
     "stem": "A child weighs 20 kg. The order is 10 mg/kg. The bottle is 100 mg in each 5 mL. How many mL should the nurse give? Round the final answer to a whole number.",
-    "rationale": "Weight times the ordered milligrams per kilogram is 200 mg. At 100 mg per 5 mL, that volume is 10 mL. Check the safe range before you give it.",
+    "rationale": "Ten milligrams per kilogram times 20 kg is 200 mg. The bottle has 100 mg in each 5 mL, so 200 mg is 10 mL. Using 2 mL forgets that each 100 mg is in 5 mL, not in 1 mL. Giving 100 mL treats the milligram strength as if it were the volume. The safe range is checked before the dose is given. Takeaway: Convert weight to milligrams first, then use the labeled concentration to get milliliters.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -105,7 +105,7 @@
       "calculation"
     ],
     "stem": "The nurse is caring for this client. Gravity tubing must be used. The order is 100 mL over 60 minutes. The drop factor is 15 gtt/mL. How many drops per minute? Round the final answer to a whole number.",
-    "rationale": "Convert to an hourly rate, multiply by the drop factor, and divide by 60. A partial drop is rounded to a whole drop. Here the result is 25.",
+    "rationale": "One hundred milliliters over 60 minutes is 100 mL/hr. Times a drop factor of 15, divided by 60, is 25 drops per minute. Forgetting to divide by 60 leaves 1500, which is not a drip rate a person can count. Rounding is to a whole drop, and this result is already whole. Takeaway: Hourly rate times the drop factor, divided by 60, is the gravity drip rate in whole drops.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -129,7 +129,7 @@
       "calculation"
     ],
     "stem": "A 50 mL infusion is ordered over 30 minutes on a pump. How many mL/hr should the nurse set? Round the final answer to a whole number.",
-    "rationale": "The pump still wants milliliters per hour. Half an hour means the hourly rate is twice the 30-minute volume.",
+    "rationale": "Thirty minutes is half an hour. Fifty milliliters divided by 0.5 hour is 100 mL/hr. Setting the pump at 50 mL/hr would deliver the volume over a full hour, not over the ordered 30 minutes. Setting 50 divided by 30 gives a rate in milliliters per minute, which the pump does not use. Takeaway: Convert the infusion time to hours before dividing the volume.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -153,7 +153,7 @@
       "calculation"
     ],
     "stem": "The order is 0.375 mg. Tablets on hand are 0.125 mg each. How many tablets should the nurse give? Round the final answer to a whole number.",
-    "rationale": "The ordered dose divided by the tablet strength is the number of tablets. 0.375 divided by 0.125 is 3.",
+    "rationale": "The ordered 0.375 mg divided by 0.125 mg per tablet is 3 tablets. Giving one tablet delivers only 0.125 mg. Giving two tablets delivers 0.25 mg and still misses the order. The arithmetic is exact, so the whole-number answer is 3. Takeaway: Divide the ordered dose by the strength printed on one tablet.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -177,7 +177,7 @@
       "calculation"
     ],
     "stem": "The nurse is caring for this client. The order is 480 mL of fluid over 4 hours on a pump. How many mL/hr? Round the final answer to a whole number.",
-    "rationale": "Four hundred eighty milliliters divided by four hours is 120 mL/hr.",
+    "rationale": "Four hundred eighty milliliters divided by four hours is 120 mL/hr. Setting 480 as the hourly rate would infuse the whole volume in one hour. Dividing by 4 minutes instead of 4 hours is not the pump setting. The result is already a whole number. Takeaway: Milliliters divided by hours is the pump rate, and this order is 120 mL/hr.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -201,7 +201,7 @@
       "calculation"
     ],
     "stem": "The order is 40 mg intravenous. The vial is 10 mg/mL. How many mL should the nurse draw? Round the final answer to a whole number.",
-    "rationale": "Dose divided by concentration is 4 mL. Read the vial before you draw.",
+    "rationale": "Forty milligrams divided by 10 mg/mL is 4 mL. Drawing 10 mL uses the concentration number as the volume. Drawing 0.4 mL divides the concentration by the dose. The vial is read again before the syringe is filled. Takeaway: Volume is the ordered dose divided by the concentration on the vial.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -225,7 +225,7 @@
       "calculation"
     ],
     "stem": "The nurse is caring for this client. An order reads 900 mL over 5 hours on a pump. How many mL/hr? Round the final answer to a whole number.",
-    "rationale": "Nine hundred milliliters divided by five hours is 180 mL/hr.",
+    "rationale": "Nine hundred milliliters divided by five hours is 180 mL/hr. Setting 900 mL/hr finishes the bag in one hour. Multiplying 900 by 5 is not a rate. The result is already a whole number, which is what the stem asked to round to. Takeaway: Divide the ordered volume by the ordered hours and set that whole number on the pump.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -249,7 +249,7 @@
       "calculation"
     ],
     "stem": "The nurse is caring for this client. A pediatric infusion is 120 mL over 60 minutes by gravity. The drop factor is 10 gtt/mL. How many drops per minute? Round the final answer to a whole number.",
-    "rationale": "Hourly rate times drop factor, divided by 60, is 20 whole drops per minute.",
+    "rationale": "One hundred twenty milliliters over 60 minutes is 120 mL/hr. Times a drop factor of 10, divided by 60, is 20 drops per minute. Skipping the division by 60 leaves 1200. Using 15 as the drop factor when the tubing says 10 changes the count. The answer is already a whole number of drops. Takeaway: Gravity drops per minute are the hourly volume times the drop factor, divided by 60.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -273,7 +273,7 @@
       "calculation"
     ],
     "stem": "The order is 2.5 mg. The supply is 1 mg/mL. How many mL should the nurse draw? Round the final answer to 1 decimal place.",
-    "rationale": "The concentration is 1 mg in each milliliter, so 2.5 mg is 2.5 mL. The stem asked for the nearest tenth, and the result is already a tenth.",
+    "rationale": "The supply is 1 mg in each milliliter, so 2.5 mg is 2.5 mL. Rounding to a whole number would make it 3 mL or 2 mL and would miss the stem, which asks for one decimal place. The result is already a tenth, so no further rounding is applied. Takeaway: When the concentration is 1 mg/mL, the milliliters equal the milligrams, to the decimal the stem requests.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -297,28 +297,28 @@
       "amoxicillin"
     ],
     "stem": "The nurse is caring for a client who was prescribed amoxicillin and asks whether to save the last pills for a future cold. What should the nurse say?",
-    "rationale": "Finish the ordered course. Do not save, share, or double amoxicillin. A rash is reported. Nausea alone is not the same as anaphylaxis.",
+    "rationale": "The client finishes this amoxicillin course. Leftover pills are not treatment for a later cold, which is often a virus. Stopping when the client feels better, and keeping the rest, invites relapse and resistance. Skipping today's doses and finishing only if the sore throat returns is an early stop the client is choosing. Stopping after the fever is gone and restarting the same pills for a cough next week reuses leftovers for a new illness. Takeaway: Finish the ordered antibiotic course, and do not save the leftovers for a later illness.",
     "type": "multiple-choice",
     "options": [
       {
         "id": "a",
         "text": "Finish this course. Leftover pills are not treatment for a later cold, which is often a virus.",
-        "rationale": "The course is finished. A later cold is not an excuse to reuse leftovers."
+        "rationale": "The ordered course is finished. A later cold is often a virus and is not treated with leftover pills from this prescription."
       },
       {
         "id": "b",
         "text": "Stop when you feel better and keep the rest.",
-        "rationale": "Stopping early breeds resistance and a relapse."
+        "rationale": "Stopping early when symptoms ease breeds resistance and a relapse. Feeling better is not the end of an ordered course."
       },
       {
         "id": "c",
-        "text": "Share the remaining pills with a family member who coughs.",
-        "rationale": "Sharing antibiotics is unsafe."
+        "text": "Skip today's doses if you feel better, and finish the bottle only if the sore throat returns.",
+        "rationale": "A pause is a prescriber decision. Skipping today's doses because the day feels better, and restarting only if the sore throat returns, is not the plan."
       },
       {
         "id": "d",
-        "text": "Double the dose tomorrow to finish faster.",
-        "rationale": "Doubling is not the order."
+        "text": "Stop after the fever is gone, and restart the same pills if a cough comes back next week.",
+        "rationale": "The ordered course is finished even after the fever is gone. A cough next week needs a new evaluation, not the same leftover pills."
       }
     ],
     "correct": "a"
@@ -333,28 +333,28 @@
       "ciprofloxacin"
     ],
     "stem": "The nurse is caring for a client on ciprofloxacin who calls to report new pain in the back of the ankle. What should the nurse teach?",
-    "rationale": "New tendon pain means unload the limb and call. Do not exercise through it, and separate antacids from the dose.",
+    "rationale": "New pain in the back of the ankle on ciprofloxacin is treated as possible tendon injury. The client stops bearing weight on that leg and contacts the prescriber today. Continuing usual walking until the next routine visit loads a painful tendon. An antacid at the same moment as the dose binds the drug and does not treat the tendon. Adding a steroid for tendon pain raises the chance of rupture on a fluoroquinolone. Takeaway: Unload a painful tendon and call the prescriber the same day.",
     "type": "multiple-choice",
     "options": [
       {
         "id": "a",
         "text": "Stop bearing weight on that leg and contact the prescriber today. Tendon injury is a known risk.",
-        "rationale": "Achilles pain on a fluoroquinolone is a stop-and-call, not a workout."
+        "rationale": "Achilles pain on a fluoroquinolone is a stop-and-call today. The limb is not loaded, and the nurse does not wait for a routine visit."
       },
       {
         "id": "b",
-        "text": "Run on it to stretch the tendon.",
-        "rationale": "Loading a painful tendon can rupture it."
+        "text": "Continue usual walking, and mention the ankle pain at the next routine visit.",
+        "rationale": "A later visit is appropriate for an ache that has already been evaluated. Loading a painful tendon on this drug can lead to rupture, so walking continues only after the prescriber has said so."
       },
       {
         "id": "c",
         "text": "Take an antacid at the same moment as the next dose to coat the stomach.",
-        "rationale": "Antacids bind the drug. Separate them. They do not treat the tendon."
+        "rationale": "Antacids are separated from ciprofloxacin because they bind the drug. They do not treat tendon pain, even when stomach coating is the reason a client reaches for one."
       },
       {
         "id": "d",
-        "text": "Ignore it because only older steroids cause tendon pain.",
-        "rationale": "This class itself is linked with tendon injury."
+        "text": "Keep taking ciprofloxacin and add a steroid for the tendon, since steroids treat tendon pain.",
+        "rationale": "A steroid can be used for some tendon problems in clients who are not on a fluoroquinolone. With this drug it raises the chance of rupture. The prescriber is called instead."
       }
     ],
     "correct": "a"
@@ -369,28 +369,28 @@
       "nitrofurantoin"
     ],
     "stem": "The nurse is caring for a client who is prescribed nitrofurantoin for a bladder infection and asks what to expect. Which teaching is best?",
-    "rationale": "Take nitrofurantoin with food, expect darker urine, and know it depends on working kidneys. Do not use old letter categories to decide pregnancy use.",
+    "rationale": "Nitrofurantoin is taken with food, urine may darken, and the drug treats the urine rather than every infection. It is a poor choice if the kidneys are failing because it needs working kidneys to reach useful urine levels. Orange urine is the classic effect of phenazopyridine, not proof that this drug is that pain medicine. Darkening alone is expected and is not a reason to stop. Stopping for color would be right for a change that means bleeding, which is a different report. Takeaway: Take nitrofurantoin with food, expect darker urine, and do not use it as the drug for failing kidneys.",
     "type": "multiple-choice",
     "options": [
       {
         "id": "a",
         "text": "Take it with food. Urine may darken. It treats the urine, not every infection, and it is a poor choice if the kidneys are failing.",
-        "rationale": "Food, color change, and the kidney limit are the teaching. No letter categories."
+        "rationale": "Food, a possible darker urine, and the need for working kidneys are the teaching. The drug treats urine infection, not every infection."
       },
       {
         "id": "b",
         "text": "It will turn the urine orange and that means it is the pain drug phenazopyridine.",
-        "rationale": "Dark urine can happen. Orange urine is the classic phenazopyridine effect. Do not mix up the drugs."
+        "rationale": "Dark urine can happen with nitrofurantoin. Orange urine is the classic phenazopyridine effect. The two drugs are not the same product."
       },
       {
         "id": "c",
-        "text": "Save it for a skin infection next month.",
-        "rationale": "It concentrates in urine. It is not a skin drug."
+        "text": "It is a strong choice when the kidneys are failing, because the drug then stays in the blood longer.",
+        "rationale": "Nitrofurantoin needs working kidneys to reach useful urine levels. Poor kidney function is a reason to choose a different antibiotic, not a reason to pick this one because it stays in the blood."
       },
       {
         "id": "d",
-        "text": "Stop it if the urine changes color at all.",
-        "rationale": "A color change alone is expected. Fever, rash, or breathing trouble is the call."
+        "text": "Stop the drug as soon as the urine darkens, because any color change means it should be discontinued.",
+        "rationale": "A darker color alone is expected. The drug is stopped for fever, rash, or breathing trouble, not for the expected color. A color change from bleeding is a separate report."
       }
     ],
     "correct": "a"
@@ -405,28 +405,28 @@
       "maoi"
     ],
     "stem": "The nurse is caring for a client who is starting tranylcypromine and asks what to eat. What should the nurse teach?",
-    "rationale": "Tyramine foods and a sudden severe headache are the teaching. Do not overlap an SSRI. The prescriber sets any switch.",
+    "rationale": "A client starting tranylcypromine avoids aged cheese, cured meats, and tap beer, and treats a sudden severe headache as an emergency. Aged cheese is not safe in small servings. An SSRI is not started the morning an MAOI is stopped, because the prescriber sets a washout and overlap can cause serotonin toxicity. Rest is enough for an ordinary mild headache, and a sudden severe headache on this drug is not waited out until the next dose. Takeaway: Tyramine foods stay off the plate, and a sudden severe headache is an emergency.",
     "type": "multiple-choice",
     "options": [
       {
         "id": "a",
         "text": "Avoid aged cheese, cured meats, and tap beer. A sudden severe headache is an emergency.",
-        "rationale": "Tyramine with an MAOI can cause a hypertensive crisis."
+        "rationale": "Tyramine with an MAOI can cause a hypertensive crisis. Aged cheese, cured meats, and tap beer are avoided, and a sudden severe headache is an emergency."
       },
       {
         "id": "b",
-        "text": "Eat extra aged cheese so the drug works better.",
-        "rationale": "Aged cheese is a classic trigger, not a booster."
+        "text": "Aged cheese is safe in small servings. Avoid only tap beer and red wine.",
+        "rationale": "Limiting alcohol can be part of the plan. Aged cheese and cured meats are major tyramine sources, not a safe small serving."
       },
       {
         "id": "c",
-        "text": "Start an SSRI the same morning and stop the MAOI at noon.",
-        "rationale": "The drugs are not overlapped. The label sets the washout."
+        "text": "An SSRI can start the morning the MAOI is stopped, because a washout is only for older combinations.",
+        "rationale": "These drug classes are not taken on the same day. A planned switch is the prescriber's job, with a washout. Overlap can cause serotonin toxicity."
       },
       {
         "id": "d",
-        "text": "A headache means the dose is working and should be repeated.",
-        "rationale": "A sudden severe headache is a crisis, not a sign to redose."
+        "text": "Treat a sudden severe headache with rest, and take the next dose at the usual time.",
+        "rationale": "Rest is enough for an ordinary mild headache. A sudden severe headache on this drug can be a hypertensive crisis and is not waited out until the next dose."
       }
     ],
     "correct": "a"
@@ -441,28 +441,28 @@
       "stjohns"
     ],
     "stem": "The nurse is caring for a client on sertraline who wants to add St. John's wort for mood. What should the nurse say?",
-    "rationale": "St. John's wort plus an SSRI can cause serotonin toxicity and changes other drug levels. Do not combine them on your own.",
+    "rationale": "St. John's wort is not added to sertraline. The herb can add to serotonin effects and can change the levels of many drugs. Calling the herb too weak to matter skips a real interaction. Taking it two hours later does not keep the effects from overlapping. Stopping sertraline tonight and starting the herb in the morning is an abrupt switch, not a prescriber's washout. Takeaway: Do not combine St. John's wort with an SSRI, and do not stop the SSRI overnight to start the herb.",
     "type": "multiple-choice",
     "options": [
       {
         "id": "a",
         "text": "Do not combine them. The herb can add to serotonin effects and can change the levels of many drugs.",
-        "rationale": "The combination is a serotonin risk. The prescriber should know before any herb is added."
+        "rationale": "The combination is a serotonin risk and can change other drug levels. The prescriber should know before any herb is added. The two are not combined."
       },
       {
         "id": "b",
-        "text": "Herbs are too weak to matter.",
-        "rationale": "This herb is not weak in combination."
+        "text": "The herb is too weak to change sertraline, so it can be added without telling the prescriber.",
+        "rationale": "Many herbs have little clinical effect. St. John's wort is not one of them with an SSRI. A weak tea or food flavoring is a different situation. The prescriber is told before any herb is added."
       },
       {
         "id": "c",
-        "text": "Double the sertraline so the herb is covered.",
-        "rationale": "The nurse does not double an antidepressant."
+        "text": "Take the herb two hours after sertraline so the effects cannot overlap.",
+        "rationale": "Separating the clock times does not prevent the interaction. The herb can still add to serotonin effects. Spacing is reasonable for some binding interactions, not for this one."
       },
       {
         "id": "d",
         "text": "Stop sertraline tonight and start the herb in the morning.",
-        "rationale": "An abrupt stop plus the herb is not a safe switch."
+        "rationale": "A supervised taper is a different situation. An abrupt stop tonight plus the herb in the morning is not a safe switch. Any change is the prescriber's plan."
       }
     ],
     "correct": "a"
@@ -477,28 +477,28 @@
       "opioid"
     ],
     "stem": "The nurse is caring for a client who received hydromorphone and is now hard to wake, with a respiratory rate of 7. What should the nurse do first?",
-    "rationale": "Unresponsive and breathing very slowly after an opioid is a reversal-and-airway emergency. Do not give more drug and do not leave.",
+    "rationale": "A client who received hydromorphone and is now hard to wake, with a respiratory rate of 7, needs the nurse to stay, stimulate, support breathing, and give naloxone if that is the emergency plan. The next scheduled dose is not given because an earlier pain score was high. One stimulus is part of the assessment, and waiting for the next routine vital signs leaves the airway unprotected. Recording a pain score of zero because the client is not complaining treats sedation as pain relief. Takeaway: Hard to wake and breathing fewer than 12 times a minute after an opioid is a hold and an airway emergency, not another dose.",
     "type": "multiple-choice",
     "options": [
       {
         "id": "a",
         "text": "Stay, stimulate, support breathing, and give naloxone if that is the emergency plan.",
-        "rationale": "A very slow rate and unresponsiveness is the opioid emergency."
+        "rationale": "A respiratory rate of 7 in a client who is hard to wake is the opioid emergency. The nurse stays, stimulates, supports breathing, and gives naloxone if that is the emergency plan."
       },
       {
         "id": "b",
-        "text": "Give another dose because the pain scale was high an hour ago.",
-        "rationale": "More opioid deepens the sedation."
+        "text": "Give the next scheduled dose because the pain score was high an hour ago, and recheck the rate afterward.",
+        "rationale": "A high pain score from an hour ago would matter in a client who is awake and breathing well. A rate of 7 in a client who is hard to wake is a hold. More opioid deepens the sedation."
       },
       {
         "id": "c",
-        "text": "Leave to finish a bath and recheck at the next round.",
-        "rationale": "This client is not left."
+        "text": "Stimulate the client once, then recheck the respiratory rate at the next scheduled vital signs.",
+        "rationale": "One stimulus is part of the assessment. Waiting until the next routine vital signs leaves a client who may not be protecting the airway. The nurse stays and supports breathing now."
       },
       {
         "id": "d",
-        "text": "Offer a large cup of water to a client who cannot wake.",
-        "rationale": "A client who cannot protect the airway does not get oral fluid."
+        "text": "Record a pain score of zero because the client is not complaining, and continue the opioid schedule.",
+        "rationale": "A pain score is recorded when the client can respond. Silence in a client who cannot wake is sedation, not a pain score of zero, and the opioid schedule is not continued."
       }
     ],
     "correct": "a"
@@ -513,28 +513,28 @@
       "sglt2"
     ],
     "stem": "The nurse is caring for a client on empagliflozin who is vomiting and not eating. What should the nurse expect?",
-    "rationale": "Hold SGLT2 inhibitors when the client is acutely ill or not eating, and tell the prescriber. Ketoacidosis can occur without a very high glucose.",
+    "rationale": "Empagliflozin is often held when the client is vomiting and not eating, because ketoacidosis can occur even when the glucose is not extremely high. Continuing the usual dose so the glucose does not rise during illness raises that risk. The drug is not insulin, and it still has a sick-day problem. Holding the drug and also stopping glucose checks until regular meals resume misses glucose changes and ketoacidosis without a very high reading. Takeaway: Hold the SGLT2 inhibitor in acute illness, tell the prescriber, and keep checking glucose.",
     "type": "multiple-choice",
     "options": [
       {
         "id": "a",
         "text": "The drug is often held in acute illness because ketoacidosis can occur even when the glucose is not extremely high.",
-        "rationale": "Sick-day holding is the point. Genital yeast and dehydration are the other teaching."
+        "rationale": "Sick-day holding is the point. Ketoacidosis can occur on this drug even when the glucose is not extremely high. The prescriber is told."
       },
       {
         "id": "b",
-        "text": "Double the dose so the glucose does not rise while the client is ill.",
-        "rationale": "Doubling during illness raises the ketoacidosis risk."
+        "text": "Continue the usual dose through the vomiting so the glucose does not rise while the client is ill.",
+        "rationale": "Continuing an SGLT2 inhibitor during vomiting and poor intake raises the chance of ketoacidosis. The drug is often held. Continuing a dose is reasonable when the client is eating and the prescriber has not ordered a hold."
       },
       {
         "id": "c",
         "text": "The drug has no sick-day issues because it is not insulin.",
-        "rationale": "It is not insulin, and it still has a sick-day risk."
+        "rationale": "It is not insulin, and it still has a sick-day risk. Being a non-insulin drug does not mean acute illness can be ignored."
       },
       {
         "id": "d",
-        "text": "Give it with a sugary drink the client is vomiting back up.",
-        "rationale": "Vomited doses and sugary drinks are not the plan."
+        "text": "Hold the drug, and also stop glucose checks until the client is eating regular meals again.",
+        "rationale": "Holding the drug in acute illness is often right. Glucose can still change and is still checked. Wider spacing of checks is reasonable only when the prescriber changes the plan."
       }
     ],
     "correct": "a"
@@ -549,28 +549,28 @@
       "misoprostol"
     ],
     "stem": "A pregnant client is handed misoprostol and believes it is an ordinary stomach pill like the one her friend takes with ibuprofen. What should the nurse do?",
-    "rationale": "Confirm the order. Misoprostol can start labor. It is not the friend's stomach pill.",
+    "rationale": "Misoprostol is not given to a pregnant client until the reason for the order is confirmed, because it can start contractions and is not a casual stomach drug in pregnancy. A friend's use with ibuprofen does not make it routine here. An old letter pregnancy category does not decide the dose. Giving it with food, the way a stomach medicine is used, still delivers a drug that can start contractions. Takeaway: Confirm why misoprostol was ordered before it is given in pregnancy.",
     "type": "multiple-choice",
     "options": [
       {
         "id": "a",
         "text": "Do not give it until the reason is confirmed. Misoprostol can start contractions and is not a casual stomach drug in pregnancy.",
-        "rationale": "The indication has to match. Contractions are the risk."
+        "rationale": "The indication has to match the client. Misoprostol can start contractions and is not given as a casual stomach drug in pregnancy."
       },
       {
         "id": "b",
-        "text": "Give it because natural prostaglandins are always safe in pregnancy.",
-        "rationale": "This drug starts uterine activity. Casual use is not safe."
+        "text": "Give it, because the friend's use with ibuprofen shows it is a routine stomach medicine.",
+        "rationale": "That combination is sometimes used for stomach protection in a client who is not pregnant. It is not a reason to give the drug in pregnancy before the indication is confirmed."
       },
       {
         "id": "c",
         "text": "Use a letter pregnancy category from an old book to decide.",
-        "rationale": "Letter categories are outdated."
+        "rationale": "Letter pregnancy categories are an outdated system. They are not used to decide this dose. Current product guidance and the prescriber's indication are the check."
       },
       {
         "id": "d",
-        "text": "Tell her to take two if the stomach still hurts.",
-        "rationale": "The nurse does not invent a dose."
+        "text": "Give it with food, the way the friend's stomach medicine is used with ibuprofen.",
+        "rationale": "Misoprostol is sometimes paired with an NSAID for stomach protection in a client who is not pregnant. Food does not make it safe as that casual stomach pill in pregnancy."
       }
     ],
     "correct": "a"
@@ -585,28 +585,28 @@
       "enzymes"
     ],
     "stem": "A child with cystic fibrosis is about to eat. The pancrelipase is still in the medication room. What should the nurse do?",
-    "rationale": "Enzymes with meals and snacks. Do not crush the beads and do not feed without them.",
+    "rationale": "Pancrelipase is given with the meal so the enzymes meet the food. Enteric-coated beads are not crushed. Opening a capsule and sprinkling intact beads is a different instruction from crushing them into applesauce. Giving the enzymes an hour after the meal misses the food that was just eaten. A bedtime catch-up dose does not digest a meal that was eaten without enzymes. Takeaway: Enzymes go with the meal, and enteric-coated beads are not crushed.",
     "type": "multiple-choice",
     "options": [
       {
         "id": "a",
         "text": "Give the enzymes with the meal. Do not let the child eat the fat without them, and do not crush enteric beads.",
-        "rationale": "Enzymes go with the food. Beads are not crushed."
+        "rationale": "Enzymes are given with the meal so they meet the fat in the food. Enteric-coated beads are not crushed."
       },
       {
         "id": "b",
-        "text": "Crush the beads into a hot drink.",
-        "rationale": "Heat and crushing destroy the coating."
+        "text": "Open the capsule, crush the enteric-coated beads, and mix them with applesauce.",
+        "rationale": "Intact beads may be sprinkled on soft food if the product allows it. Crushing the beads destroys the coating. The enzymes are given with the meal, not destroyed to make them easier to swallow."
       },
       {
         "id": "c",
-        "text": "Skip enzymes today so the child can enjoy the meal.",
-        "rationale": "Skipping enzymes means the meal is not absorbed."
+        "text": "Give the enzymes an hour after the meal so the child can eat first.",
+        "rationale": "A dose with the first bites is the usual timing. An hour after the meal misses the food that needed the enzymes."
       },
       {
         "id": "d",
-        "text": "Give tomorrow's enzymes tonight and skip breakfast.",
-        "rationale": "The timing is with the food, not a double dose later."
+        "text": "Give the missed mealtime doses at bedtime if the child has already eaten.",
+        "rationale": "The next dose is given with the next food. A bedtime catch-up does not digest the meal already eaten. The prescriber is told if several doses were missed."
       }
     ],
     "correct": "a"
@@ -620,29 +620,29 @@
     "tags": [
       "vincristine"
     ],
-    "stem": "A vincristine infusion burns at the site. What should the nurse do?",
-    "rationale": "Stop a burning vesicant and follow the extravasation plan. Vincristine is never intrathecal.",
+    "stem": "A vincristine infusion burns at the site. What should the nurse do first?",
+    "rationale": "A burning vincristine infusion is stopped, and the extravasation plan is followed. Vincristine is a vesicant and is never given into the spinal fluid. Slowing the rate and applying a warm pack while the infusion continues is a step for some irritants after the line is known to be in the vein. Finishing the bag and then applying a cold pack pushes more vesicant into tissue if the line has infiltrated. Charting the burn as an expected sensation and waiting for the next vital signs leaves the injury running. Takeaway: Stop a burning vincristine infusion and follow the extravasation plan.",
     "type": "multiple-choice",
     "options": [
       {
         "id": "a",
         "text": "Stop the infusion and follow the extravasation plan. Vincristine is a vesicant and is never given into the spinal fluid.",
-        "rationale": "Burning means stop. The route is intravenous only."
+        "rationale": "Burning at a vincristine site means stop and follow the extravasation plan. The drug is intravenous only and is never given into the spinal fluid."
       },
       {
         "id": "b",
-        "text": "Speed the infusion so the burning ends sooner.",
-        "rationale": "Faster delivery of a vesicant into tissue is worse."
+        "text": "Slow the rate and apply a warm pack while the infusion continues.",
+        "rationale": "Slowing the rate and a warm pack are used for some irritant infusions after the line is known to be in the vein. Burning from a vesicant is a stop."
       },
       {
         "id": "c",
-        "text": "Flush the line hard and continue.",
-        "rationale": "A hard flush can push more drug into tissue."
+        "text": "Finish this bag, then apply a cold pack and notify the provider if redness is still there.",
+        "rationale": "Finishing the bag pushes more vesicant into tissue if the line has infiltrated. A cold or warm pack, if used, follows the extravasation plan after the infusion stops."
       },
       {
         "id": "d",
-        "text": "Reassure the client that burning is proof the drug is working.",
-        "rationale": "Burning is injury, not efficacy."
+        "text": "Document burning as an expected sensation and reassess at the next vital-sign check.",
+        "rationale": "Some drugs cause a brief flush that is explained in advance. Burning at a vincristine site is injury until proven otherwise, not a finding to reassess at the next vital signs."
       }
     ],
     "correct": "a"
@@ -656,29 +656,29 @@
     "tags": [
       "lamotrigine"
     ],
-    "stem": "The nurse is caring for a client who had a lamotrigine dose increase last week and now reports a new rash. What should the nurse do?",
-    "rationale": "A new rash is a hold and a same-day call. Do not give the next dose while you wait.",
+    "stem": "The nurse is caring for a client who had a lamotrigine dose increase last week and now reports a new rash. What should the nurse do first?",
+    "rationale": "A new rash after a lamotrigine dose increase last week is a reason to hold the next dose and notify the prescriber now. A rash on this drug can become severe. An antihistamine at home does not make the next dose safe. A flat rash without blisters is not watched until the next refill. Continuing through the weekend and calling on Monday if the rash remains waits too long. Takeaway: Hold lamotrigine and call the same day when a new rash appears after a dose increase.",
     "type": "multiple-choice",
     "options": [
       {
         "id": "a",
         "text": "Hold the next dose and notify the prescriber now. A rash on this drug can become severe.",
-        "rationale": "Rash after lamotrigine is not watched at home for a week."
+        "rationale": "Rash after a lamotrigine increase can become severe. The next dose is held and the prescriber is notified now, not watched at home for a week."
       },
       {
         "id": "b",
         "text": "Give the next dose with an antihistamine the client has at home.",
-        "rationale": "An antihistamine does not make the next dose safe."
+        "rationale": "An antihistamine can ease itching from a different cause. It does not make the next lamotrigine dose safe after a new rash."
       },
       {
         "id": "c",
-        "text": "Tell the client rashes on this drug are only cosmetic.",
-        "rationale": "Some rashes progress to a severe reaction."
+        "text": "Tell the client a flat rash without blisters can be watched at home until the next refill.",
+        "rationale": "A mild rash on a different drug may be watched if the prescriber has said so. After a lamotrigine increase, a new rash is reported before blisters appear."
       },
       {
         "id": "d",
-        "text": "Stop it forever and also stop every other medicine in the house.",
-        "rationale": "The prescriber manages the stop. Other needed drugs are not thrown out."
+        "text": "Continue the current dose through the weekend and call the prescriber on Monday if the rash remains.",
+        "rationale": "A mild nuisance rash on a different drug might be reported at the next visit. A new rash after a lamotrigine increase is not continued through the weekend."
       }
     ],
     "correct": "a"
@@ -693,33 +693,33 @@
       "alendronate"
     ],
     "stem": "The nurse is reviewing the client record. Which teaching about alendronate is correct? Select all that apply.",
-    "rationale": "Morning, full glass of water, empty stomach, stay upright, and report swallowing pain. Do not lie down with it and do not chew it.",
+    "rationale": "Alendronate is taken in the morning with a full glass of water on an empty stomach, the client stays upright for the time the label requires, and chest pain or trouble swallowing is reported. Taking it at bedtime while lying down is the esophageal injury. Swallowing it with coffee, even while upright, cuts absorption and can leave the tablet in the esophagus. Takeaway: Morning, plain water, an empty stomach, stay upright, and report swallowing pain or chest pain.",
     "type": "sata",
     "options": [
       {
         "id": "a",
         "text": "Take it in the morning with a full glass of water, on an empty stomach.",
-        "rationale": "Water and an empty stomach are how it is absorbed without sticking."
+        "rationale": "A full glass of water on an empty stomach is how the tablet is absorbed without sticking. That is the morning method."
       },
       {
         "id": "b",
         "text": "Stay upright afterward for the time the label requires, and do not lie down.",
-        "rationale": "Upright time protects the esophagus."
+        "rationale": "Staying upright for the time the label requires protects the esophagus. Lying down after the dose is the injury to avoid."
       },
       {
         "id": "c",
         "text": "Take it at bedtime lying down so it will not be forgotten.",
-        "rationale": "Lying down is the injury."
+        "rationale": "A bedtime dose can help a client remember some other medicines. Lying down with alendronate is how the tablet injures the esophagus."
       },
       {
         "id": "d",
         "text": "Stop and report chest pain or trouble swallowing.",
-        "rationale": "Those symptoms can be esophageal injury."
+        "rationale": "Chest pain or trouble swallowing can be esophageal injury and is reported. Those symptoms are not watched as ordinary heartburn from the tablet."
       },
       {
         "id": "e",
-        "text": "Chew it with a sip of coffee.",
-        "rationale": "It is swallowed whole with plain water, not chewed with coffee."
+        "text": "Swallow it with coffee if a full glass of water is not available, as long as the client stays upright.",
+        "rationale": "Staying upright is part of the plan. Coffee and a small sip still cut absorption and can leave the tablet in the esophagus. Plain water on an empty stomach is the usual method."
       }
     ],
     "correct": [
@@ -737,29 +737,29 @@
     "tags": [
       "methotrexate"
     ],
-    "stem": "A child with arthritis is on weekly methotrexate. The parent gave it every day for three days by mistake. What should the nurse do?",
-    "rationale": "Weekly methotrexate taken daily is an emergency. Leucovorin rescue, if used, is the prescriber's order. No live vaccines.",
+    "stem": "A child with arthritis is on weekly methotrexate. The parent gave it every day for three days by mistake. What should the nurse do first?",
+    "rationale": "Weekly methotrexate given every day for three days by mistake is an emergency. The child is seen now. Skipping tomorrow and resuming the usual weekly day next week would fit a single extra tablet the prescriber has already reviewed, not three daily doses. Waiting for next month's appointment, or arranging a blood count at the next routine visit and keeping the child home from school, is too slow. Leucovorin rescue, if it is used, is the prescriber's order. Takeaway: Daily dosing of a weekly methotrexate schedule is seen now, not restarted next week.",
     "type": "multiple-choice",
     "options": [
       {
         "id": "a",
         "text": "Treat the daily dosing as an emergency and get the child seen now. The schedule is weekly, not daily.",
-        "rationale": "A daily-by-mistake course is toxicity until proven otherwise."
+        "rationale": "Three daily doses of a weekly drug are toxicity until proven otherwise. The child is seen now. The schedule is weekly, not daily."
       },
       {
         "id": "b",
-        "text": "Continue daily doses so the level stays high.",
-        "rationale": "Daily dosing of a weekly drug is the error."
+        "text": "Have the parent skip tomorrow and resume the usual weekly day next week.",
+        "rationale": "Skipping one day and waiting a week would fit a single extra tablet that the prescriber has already reviewed. Three daily doses are an emergency."
       },
       {
         "id": "c",
         "text": "Wait for the next regular appointment next month.",
-        "rationale": "This cannot wait a month."
+        "rationale": "This cannot wait for the next regular appointment next month. A routine visit is reasonable for a stable child on the correct weekly schedule."
       },
       {
         "id": "d",
-        "text": "Give a live vaccine today to boost immunity.",
-        "rationale": "Live vaccines are avoided, and they do not fix an overdose."
+        "text": "Arrange a blood count at the next routine visit and keep the child home from school until then.",
+        "rationale": "A later blood count is part of ordinary monitoring. It is too slow after daily dosing. School limits do not treat toxicity. The child is evaluated now."
       }
     ],
     "correct": "a"
@@ -774,28 +774,28 @@
       "olanzapine"
     ],
     "stem": "The nurse is caring for a client who is starting olanzapine and asks what to watch for at home. What should the nurse teach?",
-    "rationale": "Teach weight and glucose, and report fever with stiffness. Do not stop it abruptly and do not share it.",
+    "rationale": "Olanzapine teaching covers weight, thirst, and urination, because glucose and weight may rise, and it covers high fever with severe stiffness as an emergency. Sleep may improve before mood does, and the drug is not stopped after a good week. Fever with severe stiffness is not saved for the next clinic visit. Weight gain is not only cosmetic, so glucose checks stay on the plan even if meals do not change. Takeaway: Watch weight and glucose, and treat fever with severe stiffness as an emergency.",
     "type": "multiple-choice",
     "options": [
       {
         "id": "a",
         "text": "Weight, thirst, and urination can change because glucose and weight may rise. Report high fever and severe stiffness.",
-        "rationale": "Metabolic effects and neuroleptic malignant syndrome are the teaching."
+        "rationale": "Metabolic effects can change weight, thirst, and urination. High fever with severe stiffness can be neuroleptic malignant syndrome and is reported. Both belong in the teaching."
       },
       {
         "id": "b",
-        "text": "It cures schizophrenia in a week, so stop it when sleep improves.",
-        "rationale": "It does not cure, and it is not stopped on a good week."
+        "text": "Sleep often improves first, so the drug can be stopped once nights are better, usually within a week.",
+        "rationale": "Sleep may change before mood does. The drug is not a cure and is not stopped after a good week. Any stop is the prescriber's plan."
       },
       {
         "id": "c",
-        "text": "Stiffness and a high fever mean the drug is finally working.",
-        "rationale": "That pair is an emergency, not success."
+        "text": "A high fever with severe stiffness can be reported at the next clinic visit if the client is still taking the drug.",
+        "rationale": "Mild restlessness can be discussed at a planned visit. Fever with severe stiffness is an emergency, not a sign the drug is working and not a finding for the next clinic visit."
       },
       {
         "id": "d",
-        "text": "Share the tablets with a relative who cannot sleep.",
-        "rationale": "The drug is not a shared sleep aid."
+        "text": "Weight gain is expected and only cosmetic, so glucose does not need to be checked if meals stay the same.",
+        "rationale": "Weight and glucose can both rise. A cosmetic change on a different drug would not cancel metabolic follow-up. Meals staying the same does not remove the glucose check."
       }
     ],
     "correct": "a"

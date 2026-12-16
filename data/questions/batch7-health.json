@@ -12,7 +12,7 @@
       "glucose"
     ],
     "stem": "The nurse is caring for a large newborn whose mother has diabetes. At 2 hours of age the infant is jittery and is not interested in feeding. No glucose number is on the chart yet. Which actions, condition, and parameters should the nurse choose?",
-    "rationale": "Jitteriness and a poor feed in this infant are treated as a glucose concern until the nursery protocol says otherwise. The nurse helps the infant feed and checks glucose by that protocol. Plain water, a long bath, and waiting for the next shift delay the feed.",
+    "rationale": "A large newborn whose mother has diabetes, who is jittery at 2 hours and not interested in feeding, is treated as a glucose concern until the nursery protocol says otherwise. Helping the infant feed now supplies calories. Checking glucose by that protocol, and notifying if the protocol says to, avoids inventing a cutoff that is not on the chart. Offering sterile water and waiting until the next feeding time is not a milk feed and delays support. Swaddling and reassessing jitteriness after the next scheduled feed waits past an infant who is already jittery and not feeding. A short sponge bath before the feed delays calories and can cool the infant. A bath is reasonable after the infant has fed and the protocol glucose check is done. Tremors that stop when the limb is held, in an infant who feeds well, can be ordinary. Early infection is the leading concern when there is fever, poor tone, or breathing trouble, which this stem does not give. A sleepy suck without jitteriness is a feeding-support issue. Temperature matters because a cold infant can look jittery, but it does not replace feeding and the protocol check. Wet diapers by the end of the shift show later hydration. Weight change from birth weight at 24 hours is routine newborn care, not proof that the feed and the glucose check happened. Takeaway: For a jittery, poorly feeding infant of a mother with diabetes, help the infant feed and check glucose by the nursery protocol rather than guessing a number.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -36,18 +36,18 @@
       },
       {
         "id": "water",
-        "text": "Give a bottle of plain water and skip the feed.",
-        "rationale": "Plain water is not the feed and does not replace milk or formula."
+        "text": "Offer sterile water and check the infant again at the next feeding time.",
+        "rationale": "Water is not a milk feed, and waiting delays glucose support. A later check is reasonable after an effective feed and the protocol glucose check."
       },
       {
         "id": "wait",
-        "text": "Wait until the next shift because jitteriness can be ignored.",
-        "rationale": "Jitteriness with a poor feed in this infant is not left until the next shift."
+        "text": "Swaddle the infant and reassess jitteriness after the next scheduled feed.",
+        "rationale": "Waiting for the next scheduled feed delays care in a large infant who is already jittery and not feeding. Swaddling is reasonable once a feed and the glucose check are underway."
       },
       {
         "id": "bath",
-        "text": "Give a long bath before any feed so the infant wakes up later.",
-        "rationale": "A bath delays feeding and can cool the infant."
+        "text": "Give a short sponge bath so the infant is more awake, then offer the feed.",
+        "rationale": "A bath first delays calories and can cool the infant. A bath is reasonable after the infant has fed and the protocol glucose check is done."
       }
     ],
     "conditions": [
@@ -58,25 +58,25 @@
       },
       {
         "id": "home",
-        "text": "Ready for immediate discharge",
-        "rationale": "This infant still needs a feed and a protocol glucose check."
+        "text": "Tremors that stop when the limb is held",
+        "rationale": "Tremors that stop with holding, in an infant who feeds well, can be ordinary. This infant is jittery and is not interested in feeding."
       },
       {
         "id": "sneeze",
-        "text": "Ordinary newborn sneezing",
-        "rationale": "Sneezing is not the finding. Jitteriness and not feeding are."
+        "text": "Early infection before a glucose check",
+        "rationale": "Infection is the leading concern when there is fever, poor tone, or breathing trouble. Jitteriness and a poor feed in this large infant point to glucose first."
       },
       {
         "id": "cnear",
-        "text": "A term infant who is feeding well and is not jittery",
-        "rationale": "A feeding infant who is not jittery is not the low-glucose picture."
+        "text": "A sleepy suck without jitteriness",
+        "rationale": "A sleepy suck in an alert infant is a feeding-support issue. Jitteriness plus a poor feed is a glucose concern until the protocol check is done."
       }
     ],
     "parameters": [
       {
         "id": "interest",
         "text": "Whether the infant feeds",
-        "rationale": "Feeding interest is rechecked after help is given."
+        "rationale": "Whether the infant feeds is rechecked after help is given, because a feed is the support for this glucose concern. A later weight does not show that the feed happened."
       },
       {
         "id": "done",
@@ -85,18 +85,18 @@
       },
       {
         "id": "color",
-        "text": "The time of a routine hearing screen next month",
-        "rationale": "That detail does not show whether this problem is resolving."
+        "text": "Whether the infant's temperature stays normal",
+        "rationale": "Temperature matters because a cold infant can look jittery. It does not replace feeding and the protocol glucose check as the parameters for this problem."
       },
       {
         "id": "visitors",
-        "text": "Whether the bassinet card was filled out at admission",
-        "rationale": "That detail does not show whether this problem is resolving."
+        "text": "Wet diapers by the end of the shift",
+        "rationale": "Wet diapers show later hydration. They do not show whether the feed and the protocol glucose check happened in these first hours."
       },
       {
         "id": "proutine",
-        "text": "The date of the next routine clinic visit",
-        "rationale": "A later routine visit does not show whether the problem in front of the nurse is resolving."
+        "text": "Weight change from birth weight at 24 hours",
+        "rationale": "A 24-hour weight is part of routine newborn care. It does not show whether the infant fed or whether the protocol glucose check was done."
       }
     ],
     "correct": {
@@ -121,8 +121,8 @@
     "tags": [
       "prenatal"
     ],
-    "stem": "The nurse is caring for a client at 32 weeks of pregnancy who calls to report a severe headache and spots in the vision. Which instruction should the nurse give?",
-    "rationale": "A severe headache with visual changes in the third trimester can be a hypertensive problem of pregnancy. The client is evaluated the same day. The next routine visit is too late, and a dark room at home is not the evaluation.",
+    "stem": "The nurse is caring for a client at 32 weeks of pregnancy who calls to report a severe headache and spots in the vision. Which instruction is the best one for the nurse to give?",
+    "rationale": "A severe headache with spots in the vision at 32 weeks can be a hypertensive problem of pregnancy, so the client comes in today and does not wait for the next routine visit. Resting at home and calling tomorrow if the headache or the spots remain is too late. Home rest is reasonable for a mild headache without visual change after the client has been seen. Lying down in a quiet room, drinking a glass of water, and calling only if the spots return does not check blood pressure. Quiet rest may ease a tension headache after a dangerous cause has been ruled out. Extra water and a short walk do not rule out a hypertensive problem. That advice is for a mild headache without visual symptoms. Takeaway: Severe headache plus visual change in the third trimester is a same-day evaluation, not a home remedy.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -138,22 +138,22 @@
       {
         "id": "today",
         "text": "Come in today to be evaluated. Do not wait for the next routine visit.",
-        "rationale": "Headache plus visual change at 32 weeks needs same-day assessment."
+        "rationale": "A severe headache plus spots in the vision at 32 weeks can be a hypertensive problem of pregnancy and needs same-day assessment. Home rest is for a mild headache without visual change after the client has been seen."
       },
       {
         "id": "week",
-        "text": "Mention it at the visit next week if the headache is still there.",
-        "rationale": "A week is too long for this pair of symptoms."
+        "text": "Rest at home and call tomorrow if the headache or the spots are still there.",
+        "rationale": "A next-day call is too late for a severe headache with visual change at 32 weeks. Home rest is reasonable for a mild headache without visual change after the client has been seen."
       },
       {
         "id": "dark",
-        "text": "Stay in a dark room at home and skip fluids until the spots fade.",
-        "rationale": "Home rest without an evaluation misses a possible hypertensive emergency."
+        "text": "Lie down in a quiet room, drink a glass of water, and call if the spots return.",
+        "rationale": "Quiet rest does not check blood pressure or other signs of a hypertensive problem. It may ease a tension headache after a dangerous cause has been ruled out."
       },
       {
         "id": "exercise",
-        "text": "Go for a long run so the headache will clear.",
-        "rationale": "Strenuous exercise is not the response to this warning."
+        "text": "Drink extra water and take a short walk to see if the headache eases.",
+        "rationale": "Fluids and a walk do not rule out a hypertensive problem of pregnancy. That advice is reasonable for a mild headache without visual symptoms."
       }
     ]
   },
@@ -169,7 +169,7 @@
       "jaundice"
     ],
     "stem": "The nurse is caring for a newborn who is 18 hours old and has yellow skin on the face and chest. Which finding requires follow-up?",
-    "rationale": "Yellow skin in the first day of life is not the ordinary later jaundice. It is reported the same day. Yellowing that starts after the first several days, in a well infant, is a different picture and is not what this infant has.",
+    "rationale": "Yellow skin on the face and chest at 18 hours of age is jaundice in the first day of life, and that finding is reported the same day rather than watched until discharge. A soft yellow stool in a formula-fed newborn can be an ordinary stool and is not the warning. A strong cry when the infant is hungry is expected. Mild peeling of the skin on the hands and feet can be ordinary newborn skin and is not the finding that needs this follow-up. Yellowing that starts after the first several days in a well infant is a different picture from jaundice at 18 hours. Takeaway: Jaundice in the first 24 hours is reported, while an ordinary stool, a hunger cry, and mild peeling are not that warning.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -190,12 +190,12 @@
       {
         "id": "stool",
         "text": "A soft yellow stool in a formula-fed newborn.",
-        "rationale": "A soft yellow stool can be an ordinary newborn stool. It is not the warning."
+        "rationale": "A soft yellow stool can be an ordinary newborn stool and is not the warning. It would matter if the stool were pale or if the infant were not feeding, which is not this finding."
       },
       {
         "id": "cry",
         "text": "A strong cry when the infant is hungry.",
-        "rationale": "A strong hunger cry is expected."
+        "rationale": "A strong cry when the infant is hungry is expected and is not the finding that needs follow-up. The warning in this infant is yellow skin at 18 hours of age."
       },
       {
         "id": "peel",
@@ -215,7 +215,7 @@
       "immunization"
     ],
     "stem": "The nurse is reviewing vaccine questions. For each client, choose the decision that applies. None of these clients has a severe illness today.",
-    "rationale": "A mild runny nose without a serious illness is not a reason to cancel a routine inactivated vaccine. A severe allergic reaction after a previous dose of that vaccine means the dose is not given until the history is reviewed. The live nasal influenza vaccine is not the one used in pregnancy; an inactivated influenza vaccine can be discussed instead.",
+    "rationale": "A child with a mild runny nose, no fever, and no severe vaccine reaction can receive the routine inactivated vaccine. Delaying it until the nose has been clear for two weeks treats a mild illness as a reason to wait. A delay is reasonable for a moderate or severe acute illness. Sending the child for an allergy evaluation because of the cold treats a mild illness as anaphylaxis. Referral is reasonable after a severe reaction to a vaccine. An adult who had anaphylaxis after the same vaccine is not given that vaccine until the reaction is reviewed. An antihistamine does not make a prior anaphylaxis safe, and years passing do not erase it. Premedication is a specialist plan for a different kind of reaction. Giving the vaccine because the reaction was long ago ignores anaphylaxis. A remote mild local reaction is a different history. A client at 20 weeks who wants influenza protection is offered a discussion of the inactivated vaccine, not the live nasal vaccine. The live nasal vaccine is used for some nonpregnant clients when that product is the one selected. Saying that no influenza vaccine is ever used in pregnancy is not the teaching. A client may still decline after the inactivated option is explained. Takeaway: A mild cold does not cancel an inactivated vaccine, prior anaphylaxis stops that vaccine, and pregnancy uses the inactivated influenza vaccine rather than the live nasal one.",
     "sources": [
       {
         "label": "CDC vaccines",
@@ -246,13 +246,13 @@
               },
               {
                 "id": "year",
-                "text": "Wait one year because of the runny nose",
-                "rationale": "A year-long delay for a mild cold is not the guidance."
+                "text": "Delay the vaccine until the runny nose has been gone for two weeks",
+                "rationale": "A mild runny nose without a serious illness is not a reason for a two-week delay. A delay is reasonable when the client has a moderate or severe acute illness."
               },
               {
                 "id": "skip",
-                "text": "Stop all future vaccines",
-                "rationale": "A mild cold does not end the vaccine schedule."
+                "text": "Hold today's dose and send the child for an allergy evaluation because of the cold",
+                "rationale": "A mild cold is not a reason for an allergy evaluation. Referral is reasonable after anaphylaxis or another severe reaction to a vaccine."
               }
             ]
           }
@@ -273,13 +273,13 @@
               },
               {
                 "id": "now",
-                "text": "Give a double dose in the clinic hallway",
-                "rationale": "A prior anaphylaxis is not treated with a larger dose."
+                "text": "Give the vaccine today after an antihistamine, because the reaction was years ago",
+                "rationale": "An antihistamine does not make a prior anaphylaxis safe, and years passing do not erase it. Premedication is a specialist plan for a different kind of reaction."
               },
               {
                 "id": "ignore",
                 "text": "Give it because the reaction was a long time ago",
-                "rationale": "Time passing does not erase anaphylaxis to that vaccine."
+                "rationale": "Time passing does not erase anaphylaxis to that vaccine. A remote mild local reaction is a different history and does not by itself stop a later dose."
               }
             ]
           }
@@ -301,12 +301,12 @@
               {
                 "id": "nasal",
                 "text": "Give the live nasal vaccine today",
-                "rationale": "The live nasal product is not the pregnancy choice."
+                "rationale": "The live nasal influenza vaccine is not the pregnancy choice. It is an option for some nonpregnant clients when that product is the one selected."
               },
               {
                 "id": "never",
                 "text": "Say that no influenza vaccine is ever used in pregnancy",
-                "rationale": "Inactivated influenza vaccine is used in pregnancy. A blanket refusal is not the teaching."
+                "rationale": "Inactivated influenza vaccine is used in pregnancy. Saying that no influenza vaccine is ever used is not the teaching. A client may still decline after the inactivated option is explained."
               }
             ]
           }

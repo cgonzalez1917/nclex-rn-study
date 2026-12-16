@@ -46,33 +46,33 @@
         "cf"
       ],
       "stem": "The nurse is reviewing the client record. Which findings require follow-up for this admission? Select all that apply.",
-      "rationale": "Breathing effort, sputum, missed enzymes, and a sick visitor are the cues. Age is not.",
+      "rationale": "Thicker sputum with a harder time breathing, enzymes not yet given with a meal in front of her, a recent visitor with a cold, and oxygen of 94 percent with increased work of breathing require follow-up for this admission. Having had cystic fibrosis since infancy and being able to describe the usual home airway routine helps the plan, and it is not a new finding that requires follow-up. The change in sputum and work of breathing does. Takeaway: Follow the new sputum, the missed enzymes, the sick visitor, and the increased work of breathing; a long-standing home routine is background.",
       "type": "sata",
       "options": [
         {
           "id": "a",
           "text": "Thicker sputum and a harder time breathing.",
-          "rationale": "Those are the exacerbation cues."
+          "rationale": "Thicker sputum and harder breathing are the exacerbation cues. They are not her usual baseline just because she has had cystic fibrosis since infancy."
         },
         {
           "id": "b",
           "text": "Enzymes not yet given and a meal in front of her.",
-          "rationale": "Enzymes belong with the meal."
+          "rationale": "Pancreatic enzymes belong with the meal that is already in front of her. A meal without them is a finding that needs follow-up on this admission."
         },
         {
           "id": "c",
           "text": "A recent visitor with a cold.",
-          "rationale": "Infection exposure matters in cystic fibrosis."
+          "rationale": "A recent visitor with a cold is an infection exposure that matters in cystic fibrosis. It is reported and the visit rules are kept."
         },
         {
           "id": "d",
-          "text": "Her age being 9.",
-          "rationale": "Age alone is not a cue."
+          "text": "She has had cystic fibrosis since infancy and can describe her usual home airway routine.",
+          "rationale": "Knowing the home routine helps the plan, and a client who cannot describe it needs teaching. It is not a new finding that requires follow-up on this admission. The change in sputum and work of breathing does."
         },
         {
           "id": "e",
           "text": "Oxygen of 94 percent with increased work of breathing.",
-          "rationale": "The work of breathing is the cue, not a single comfortable saturation."
+          "rationale": "Oxygen of 94 percent is read with the increased work of breathing. The work, not a single comfortable number, is the cue."
         }
       ],
       "correct": [
@@ -92,8 +92,8 @@
       "tags": [
         "cf"
       ],
-      "stem": "The nurse is caring for this client. What do the thicker sputum and the increased work of breathing mean together?",
-      "rationale": "This is a pulmonary exacerbation. Clear the airway and treat infection. Enzymes stay with meals.",
+      "stem": "The nurse is caring for this client. What do the thicker sputum and the increased work of breathing most likely mean together?",
+      "rationale": "Thicker sputum and increased work of breathing together most likely mean a pulmonary exacerbation, so airway clearance and infection treatment are the center of the plan. Calling gas exchange adequate because she is still speaking between coughs would fit full sentences and an easy rate, not this increased work. Postponing airway clearance because she is tired of the treatments might allow a short rest between sessions, and skipping clearance leaves the thicker sputum in place. Pancreatic enzymes with the next meal are still given so she absorbs food, and they do not clear sputum or treat the lung infection. Takeaway: Thicker sputum plus harder breathing is a pulmonary exacerbation; do not call speech adequate, skip clearance, or expect enzymes to treat the cough.",
       "type": "multiple-choice",
       "options": [
         {
@@ -103,18 +103,18 @@
         },
         {
           "id": "b",
-          "text": "The disease is cured because she is talking.",
-          "rationale": "Talking does not mean the exacerbation is over."
+          "text": "Gas exchange is adequate, because she is still speaking between coughs.",
+          "rationale": "Speaking in full sentences with an easy rate would support adequate exchange. Increased work of breathing with thicker sputum is an exacerbation, even when she can still talk."
         },
         {
           "id": "c",
-          "text": "She should skip clearance because she is tired of it.",
-          "rationale": "Skipping clearance is how the sputum stays."
+          "text": "Airway clearance can be postponed today because she is tired of the treatments.",
+          "rationale": "A short rest between sessions is reasonable when she is exhausted and a later session is planned. Skipping clearance is how the thicker sputum stays. Fatigue is a reason to pace the session, not to cancel it."
         },
         {
           "id": "d",
-          "text": "Enzymes treat the cough by themselves.",
-          "rationale": "Enzymes are for absorption. They do not replace airway clearance."
+          "text": "The pancreatic enzymes will treat the cough if they are given with the next meal.",
+          "rationale": "Enzymes with meals are necessary so she absorbs food, and that dose is still given. They do not clear sputum or treat the lung infection."
         }
       ],
       "correct": "a",
@@ -130,7 +130,7 @@
         "cf"
       ],
       "stem": "The nurse is caring for this client. What is the priority problem this morning?",
-      "rationale": "The priority is the airway and keeping infection from spreading, with enzymes given before she eats.",
+      "rationale": "The priority this morning is airway clearance and infection control before the meal is finished without enzymes. A phone call to a classmate can happen after the airway treatment, and it is not the morning priority. Choosing the flavor of the high-calorie snack can be done with the meal, and the choice is not the priority while she is in an exacerbation. Packing clothes for a possible discharge tomorrow is reasonable when discharge is ordered and she is stable. She is not at that point this morning. Takeaway: Airway clearance, infection control, and enzymes with the meal come before a phone call, a snack flavor, and packing.",
       "type": "multiple-choice",
       "options": [
         {
@@ -140,18 +140,18 @@
         },
         {
           "id": "b",
-          "text": "Choosing a movie.",
-          "rationale": "A movie is not the priority."
+          "text": "A phone call to a classmate after the airway treatment is finished.",
+          "rationale": "A call can happen once she is breathing more easily. It is not the morning priority. Contact with friends is reasonable after the exacerbation care is underway."
         },
         {
           "id": "c",
-          "text": "A need to stop all calories.",
-          "rationale": "Calories are needed. They are not stopped."
+          "text": "Choosing the flavor of the high-calorie snack for this afternoon.",
+          "rationale": "A snack flavor can be chosen with the meal. Calories are not stopped, and the choice is not the priority. It would matter in a question about preferred foods after the airway plan is set."
         },
         {
           "id": "d",
-          "text": "Discharge teaching only.",
-          "rationale": "She is in an exacerbation. Discharge is not today's first problem."
+          "text": "Packing clothes for a possible discharge tomorrow.",
+          "rationale": "Packing is reasonable when discharge is ordered and she is stable. She is in an exacerbation this morning, so discharge tasks wait."
         }
       ],
       "correct": "a",
@@ -167,33 +167,33 @@
         "cf"
       ],
       "stem": "The nurse is reviewing the client record. Which actions could help? Select all that apply.",
-      "rationale": "Clearance, enzymes with food, and calories. Do not share equipment or skip the meal.",
+      "rationale": "Actions that help are airway clearance before she is exhausted, enzymes with the breakfast that is already here, and the high-calorie foods the dietitian planned. Using the same nebulizer mouthpiece for the next treatment without washing it saves time between tasks that are not infection risks, and respiratory equipment is cleaned so germs are not pushed back into the airway. Letting her eat breakfast now and giving the enzymes at bedtime misses this meal. A short wait for the enzymes is reasonable. Enzymes work on the food in front of her. Takeaway: Clear the airway, give enzymes with this meal, and keep the high-calorie plan; do not skip cleaning the mouthpiece or save the enzymes for bedtime.",
       "type": "sata",
       "options": [
         {
           "id": "a",
           "text": "Airway clearance before she is exhausted.",
-          "rationale": "Clearance is treatment."
+          "rationale": "Airway clearance is the treatment for thicker sputum. It is done before she is too exhausted to participate, not cancelled because she is tired of it."
         },
         {
           "id": "b",
           "text": "Enzymes with the breakfast that is already here.",
-          "rationale": "Enzymes match the meal."
+          "rationale": "Enzymes are given with the breakfast that is already here so this meal is absorbed. A dose hours later does not cover food she has already eaten."
         },
         {
           "id": "c",
-          "text": "Sharing her nebulizer with the child in the next bed.",
-          "rationale": "Equipment is not shared."
+          "text": "Use the same nebulizer mouthpiece for the next treatment without washing it, to save time.",
+          "rationale": "Saving steps is reasonable between two tasks that are not infection risks. Respiratory equipment is cleaned between uses so germs are not pushed back into the airway. Sharing it with another child would be a still larger problem."
         },
         {
           "id": "d",
           "text": "High-calorie foods as the dietitian planned.",
-          "rationale": "CF nutrition is usually energy-dense."
+          "rationale": "Cystic fibrosis nutrition is usually energy-dense, as the dietitian planned. Calories are not cut because she is in the hospital."
         },
         {
           "id": "e",
-          "text": "Skipping breakfast so enzymes are unnecessary.",
-          "rationale": "Skipping food is not the fix."
+          "text": "Let her eat breakfast now and give the enzymes at bedtime so the meal is not delayed.",
+          "rationale": "A short wait for the enzymes is reasonable. Giving them at bedtime misses this meal. Enzymes work on the food that is in front of her, not on a meal eaten hours earlier."
         }
       ],
       "correct": [
@@ -212,8 +212,8 @@
       "tags": [
         "enzymes"
       ],
-      "stem": "The tray is in front of Maya and the enzymes are still in the medication room. What should the nurse do?",
-      "rationale": "Bring the enzymes and give them with the meal. Do not crush the beads and do not delay them until bedtime.",
+      "stem": "The tray is in front of Maya and the enzymes are still in the medication room. What should the nurse do first?",
+      "rationale": "The first action is to hold the meal for the few minutes it takes to bring the enzymes, then give them with the first bites. Letting her finish the meal and giving the enzymes with a bedtime snack covers the snack, not the breakfast she is about to finish. Opening the capsule and stirring the beads into hot cereal destroys the coating if the beads are heated or crushed. Opening is reasonable only when the product allows it and the beads stay intact and unheated. Asking the kitchen to mix the dose into the tray and charting it as given when the tray arrives treats a medication as a food additive and records a dose she has not swallowed. Takeaway: Enzymes go with the first bites of this meal; do not delay them to bedtime, heat the beads, or chart them before she takes them.",
       "type": "multiple-choice",
       "options": [
         {
@@ -223,18 +223,18 @@
         },
         {
           "id": "b",
-          "text": "Let her finish and give the enzymes at bedtime.",
-          "rationale": "Bedtime enzymes do not digest this meal."
+          "text": "Let her finish the meal and give the enzymes with a bedtime snack.",
+          "rationale": "A bedtime dose is reasonable for a snack eaten then. It does not digest the breakfast she is about to finish. Enzymes go with the food they are meant to cover."
         },
         {
           "id": "c",
-          "text": "Crush enteric beads into hot oatmeal.",
-          "rationale": "Heat and crushing destroy the coating."
+          "text": "Open the capsule and stir the beads into the hot cereal so she will not taste them.",
+          "rationale": "Opening a capsule is reasonable only when the product allows it and the beads are not crushed or heated. Heat and crushing destroy the coating that protects the enzymes."
         },
         {
           "id": "d",
-          "text": "Skip enzymes because she is in the hospital.",
-          "rationale": "The hospital does not cancel the enzymes."
+          "text": "Ask the kitchen to mix the enzyme dose into the tray and chart it as given when the tray arrives.",
+          "rationale": "The kitchen can send the meal. Enzymes are a medication the nurse gives with the first bites, not a food additive that is cooked into the tray. Charting them as given before she swallows them is not accurate."
         }
       ],
       "correct": "a",
@@ -250,28 +250,28 @@
         "cf"
       ],
       "stem": "The nurse is caring for this client. Later, Maya's work of breathing is easier and she cleared sputum during chest physiotherapy. Which statement is the best evaluation?",
-      "rationale": "Easier work of breathing means the clearance helped. It does not end the plan.",
+      "rationale": "Easier work of breathing after she cleared sputum means the airway treatment helped, so the same clearance schedule continues. Dropping clearance to once a day because this session moved sputum may match a home plan at baseline, and one better session during an exacerbation is not a reason to thin the schedule. Holding the enzymes at the next meal because the cough is better treats a lung improvement as a reason to skip a drug that absorbs the next meal. Enzymes are held only if the prescriber stops them. Letting the visitor who had a cold sit in the room if both people wear a mask adds a barrier that is not enough. A recent cold is still a reason to keep that person out of a cystic fibrosis room. Takeaway: One better clearance session means continue the schedule and the enzymes, and keep a recent cold out of the room.",
       "type": "multiple-choice",
       "options": [
         {
           "id": "a",
           "text": "The airway treatment helped. Keep the same clearance schedule.",
-          "rationale": "Easier breathing after clearance is the outcome you wanted."
+          "rationale": "Easier breathing after clearance is the outcome this session was for. The schedule stays the same while she is still admitted for the flare."
         },
         {
           "id": "b",
-          "text": "She is cured and clearance can stop.",
-          "rationale": "One better hour is not a cure."
+          "text": "Clearance can drop to once a day because this session moved the sputum.",
+          "rationale": "Once a day may be the home plan when she is at baseline. One better session during an exacerbation is not a reason to thin the schedule. The same schedule continues while she is still admitted for the flare."
         },
         {
           "id": "c",
-          "text": "Enzymes can be stopped because the cough improved.",
-          "rationale": "Enzymes are for food, not a cough cure."
+          "text": "Hold the enzymes at the next meal because the cough is better.",
+          "rationale": "Enzymes would be held only if the prescriber stopped them. The cough is a lung problem. Enzymes are for absorbing the next meal, and that dose is still given."
         },
         {
           "id": "d",
-          "text": "The visitor with a cold can share her nebulizer now.",
-          "rationale": "Sharing equipment is still wrong."
+          "text": "The visitor who had a cold may sit in the room if both people wear a mask.",
+          "rationale": "A mask is reasonable extra protection for some brief contacts. A recent cold in a visitor is still a reason to keep that person out of a cystic fibrosis room. Equipment is also not shared."
         }
       ],
       "correct": "a",

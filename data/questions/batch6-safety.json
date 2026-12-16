@@ -11,8 +11,8 @@
       "airborne",
       "transport"
     ],
-    "stem": "The nurse is caring for a client with suspected pulmonary tuberculosis must go to radiology. Which mask plan is correct for the trip?",
-    "rationale": "The client wears a surgical mask for transport. Staff who enter the airborne room wear a respirator such as an N95. The N95 is not the mask strapped on the client for the hallway.",
+    "stem": "The nurse is caring for a client with suspected pulmonary tuberculosis who must go to radiology. Which mask plan is correct for the trip?",
+    "rationale": "For suspected pulmonary tuberculosis, the client wears a surgical mask for the trip to radiology. Staff use a respirator in the airborne room, not as the client's hallway mask. Strapping an N95 on the client and letting staff go unmasked in the room swaps the equipment. A surgical mask on the transporting staff, with the client unmasked for a short trip, misses source control. An N95 on the client in the hallway and a surgical mask on staff inside the airborne room reverses who wears which device. Takeaway: The client wears a surgical mask for transport, and staff wear a respirator in the airborne room.",
     "sources": [
       {
         "label": "CDC isolation precautions: appendix A",
@@ -32,18 +32,18 @@
       },
       {
         "id": "n95client",
-        "text": "Strap an N95 on the client and let staff wear no mask in the room.",
-        "rationale": "The client is not given the staff respirator as the transport plan, and staff still need a respirator in the room."
+        "text": "Strap an N95 on the client for the trip and let staff wear no mask inside the room.",
+        "rationale": "The client is not given the staff respirator as the transport mask, and staff still need a respirator in the airborne room. An N95 on the worker is the right device inside that room."
       },
       {
         "id": "none",
-        "text": "No mask is needed if the client promises not to cough.",
-        "rationale": "A promise does not replace the mask for an airborne illness."
+        "text": "A surgical mask on the transporting staff is enough, and the client may go without a mask if the trip is short.",
+        "rationale": "A staff mask does not replace source control on the client. A surgical mask on staff is reasonable for some droplet trips. Tuberculosis transport still masks the client, and staff use a respirator in the airborne room."
       },
       {
         "id": "cloth",
-        "text": "A cloth scarf is enough for both the client and the staff.",
-        "rationale": "A scarf is not the mask used for tuberculosis transport or for staff in the room."
+        "text": "The client wears an N95 in the hallway, and staff wear a surgical mask inside the airborne room.",
+        "rationale": "That plan swaps the equipment. The client wears a surgical mask for transport. Staff wear a respirator in the airborne room. A surgical mask is the staff mask for droplet precautions, not the only protection in a tuberculosis room."
       }
     ]
   },
@@ -59,7 +59,7 @@
       "contact"
     ],
     "stem": "The nurse is caring for a client who is diagnosed with scabies, and treatment is just starting. Which precaution plan should the nurse use?",
-    "rationale": "Scabies is managed with contact precautions until effective treatment has been underway for the period in the facility policy, often about 24 hours. Linen is handled as contact linen. A private airborne room is not the reason for scabies.",
+    "rationale": "Scabies at the start of treatment is managed with contact precautions and contact linen handling until treatment has made transmission unlikely, for the period the facility policy uses. A negative-pressure room and a respirator, without contact precautions, are the airborne plan and do not fit scabies. Standard precautions alone, because treatment has started and clothing covers the rash, end contact precautions too soon. Droplet precautions with a surgical mask and ordinary linen miss skin and linen spread. Takeaway: Use contact precautions and contact linen handling for scabies until the facility policy says transmission is unlikely.",
     "sources": [
       {
         "label": "CDC isolation precautions: appendix A",
@@ -79,18 +79,18 @@
       },
       {
         "id": "air",
-        "text": "Use a negative-pressure room and a respirator only.",
-        "rationale": "Scabies is not an airborne disease. A respirator room does not replace contact precautions."
+        "text": "Use a negative-pressure room and a respirator only, with no contact precautions.",
+        "rationale": "Scabies is not airborne. A respirator and a negative-pressure room are reasonable for tuberculosis, measles, or varicella, and they do not replace contact precautions here."
       },
       {
         "id": "none",
-        "text": "Use no extra precautions because scabies cannot spread between people.",
-        "rationale": "Scabies does spread by close contact and by linen."
+        "text": "Use standard precautions only, because treatment has started and clothing covers the rash.",
+        "rationale": "Starting treatment does not immediately end contact precautions, and covering the rash is not the full plan. Standard precautions alone are reasonable after the facility's treatment window has passed and policy says spread is unlikely."
       },
       {
         "id": "drop",
-        "text": "Use droplet precautions and leave the linen in the hallway.",
-        "rationale": "A mask-only plan misses skin contact, and linen does not sit in the hall."
+        "text": "Use droplet precautions with a surgical mask, and send linen out in an ordinary bag.",
+        "rationale": "Scabies is not spread by droplets, and linen needs contact handling. A surgical mask and ordinary linen are reasonable for a droplet illness, not for scabies at the start of treatment."
       }
     ]
   },
@@ -106,7 +106,7 @@
       "disclosure"
     ],
     "stem": "A nurse gave Mr. Cole's morning blood-pressure tablet to Mr. Chen, and Mr. Chen swallowed it. Which actions are appropriate? Select all that apply.",
-    "rationale": "The client who got the dose is assessed, told what happened in plain language, and the provider is called. The facility report is completed. The error is not hidden and the record is not falsified.",
+    "rationale": "After Mr. Chen swallows Mr. Cole's blood-pressure tablet, the nurse assesses Mr. Chen now, tells him in plain language what medicine was given, notifies the provider, and completes the facility occurrence report. Telling him only if new symptoms develop hides the error. Correcting the record and skipping the occurrence report because he feels well leaves out the safety report. The record should show what happened. Takeaway: Assess the client who got the wrong dose, disclose it in plain language, call the provider, and file the occurrence report.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -146,13 +146,13 @@
       },
       {
         "id": "secret",
-        "text": "Ask both clients to keep the mix-up a secret.",
-        "rationale": "Hiding an error from the people involved is not acceptable."
+        "text": "Tell Mr. Chen what happened only if he develops new symptoms.",
+        "rationale": "The client is told in plain language now, not only if symptoms appear. Watching for symptoms is reasonable after he has been informed, assessed, and the provider has been called."
       },
       {
         "id": "false",
-        "text": "Write only that all medications were given as ordered.",
-        "rationale": "A false medication record hides what happened."
+        "text": "Correct the record and skip the occurrence report because Mr. Chen feels well.",
+        "rationale": "The record should show what happened, and feeling well does not replace the facility report. Correcting the entry is reasonable together with provider notification and the occurrence report."
       }
     ]
   },
@@ -168,7 +168,7 @@
       "decontamination"
     ],
     "stem": "The nurse is caring for this client. A walking adult arrives at the emergency entrance covered in an unknown industrial powder. The person is talking and has no immediate airway problem. What should happen before they enter the waiting room?",
-    "rationale": "A stable, walking person covered in unknown powder should not cross the clean waiting room. They stay outside and follow the facility decontamination plan so other people are not exposed. Life-saving care would come first if they were unstable.",
+    "rationale": "A walking adult who is talking, has no immediate airway problem, and is covered in an unknown industrial powder is stopped outside. Others are kept away, and the facility decontamination plan is followed before the person enters the clean area. Walking along the edge of the waiting room into an exam room, brushing the powder off in the triage bay, or seating the person under a sheet in the waiting room can spread the powder. Takeaway: Keep a stable person covered in unknown powder outside, and follow the facility decontamination plan before they enter the clean area.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -188,18 +188,18 @@
       },
       {
         "id": "lobby",
-        "text": "Walk them through the crowded waiting room to a regular exam room.",
-        "rationale": "That spreads the powder to other people."
+        "text": "Walk them along the edge of the waiting room into an empty exam room and close the door.",
+        "rationale": "Any path through the waiting area can spread the powder. An exam room is reasonable after decontamination, or for a person who was never contaminated."
       },
       {
         "id": "fan",
-        "text": "Have them shake the powder off next to the intake desk.",
-        "rationale": "Shaking the powder indoors spreads it."
+        "text": "Brush the powder off the clothes in the triage bay, then place the client in a regular room.",
+        "rationale": "Brushing the powder indoors spreads it. Removing outer clothing belongs in the decontamination area the facility designates, not in triage."
       },
       {
         "id": "ignore",
-        "text": "Tell them to sit in the waiting room because powder is always harmless.",
-        "rationale": "An unknown industrial powder is not assumed to be harmless."
+        "text": "Seat them in a corner of the waiting room with a sheet over their clothes until a room is free.",
+        "rationale": "A sheet does not contain an unknown industrial powder, and the waiting room is a clean area. A cover for comfort is reasonable after decontamination, not instead of it."
       }
     ]
   },
@@ -215,7 +215,7 @@
       "fire"
     ],
     "stem": "The nurse is caring for this client. A home visit shows a space heater pushed against the curtains and an extension cord running under a rug. What teaching is best?",
-    "rationale": "Heaters stay away from fabric, and cords do not run under rugs where they can overheat and be hidden. This is ordinary home fire safety.",
+    "rationale": "A space heater pushed against the curtains is moved away from the fabric, and an extension cord under a rug is taken out so it is visible and cannot overheat. Pushing the heater closer so the room warms faster raises the fire risk. Taping the rug tighter over the cord hides heat buildup. Leaving both as they are and reminding the client to stay in the room does not fix either hazard. Takeaway: Keep heaters away from fabric, and do not run cords under rugs.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -236,17 +236,17 @@
       {
         "id": "closer",
         "text": "Push the heater closer so the room warms faster.",
-        "rationale": "Closer to curtains raises the chance of a fire."
+        "rationale": "Closer to curtains raises the chance of a fire. Moving a heater closer is not a warming plan. A heater in an open area, away from fabric, is the setup that is reasonable."
       },
       {
         "id": "tape",
         "text": "Tape the rug down tighter over the cord so nobody trips.",
-        "rationale": "Covering the cord hides heat buildup. The cord should come out."
+        "rationale": "Covering the cord hides heat buildup. The cord should come out. Taping a rug edge is reasonable to prevent a trip when no cord is underneath it."
       },
       {
         "id": "ok",
-        "text": "Leave both as they are because home heaters cannot start fires.",
-        "rationale": "Heaters and covered cords do start fires."
+        "text": "Leave the heater and the cord as they are, and remind the client to stay in the room while the heater is on.",
+        "rationale": "Staying nearby does not fix a heater against curtains or a cord under a rug. Supervision is an extra habit after the heater is away from fabric and the cord is out in the open."
       }
     ]
   },
@@ -261,8 +261,8 @@
       "ergonomics",
       "lift"
     ],
-    "stem": "The nurse is caring for a client who has slid to the floor, is awake, and is too heavy for one nurse to lift safely. What should the nurse do?",
-    "rationale": "The nurse gets help and uses a lift device. Pulling the client up by the arms injures the client and the nurse.",
+    "stem": "The nurse is caring for a client who has slid to the floor, is awake, and is too heavy for one nurse to lift safely. What should the nurse do first?",
+    "rationale": "A client who has slid to the floor, is awake, and is too heavy for one nurse to lift is not pulled up alone. The nurse calls for help and uses a lift device. Lifting by both arms, even with a second nurse and without a device, can injure the shoulders. Sliding the client across the floor on a sheet and then pulling them onto the bed still drags a heavy person. Staying with the client but postponing the move until one nurse can lift alone does not make the lift safe. Takeaway: Call for help and use a lift device, and do not pull a heavy client up by the arms.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -282,18 +282,18 @@
       },
       {
         "id": "arms",
-        "text": "Pull the client up by both arms in one quick jerk.",
-        "rationale": "A jerk by the arms can injure the shoulders and the nurse's back."
+        "text": "With a second nurse, lift the client by both arms in one motion and do not use a lift device.",
+        "rationale": "Pulling on the arms can injure the shoulders even when two people help. A second person is the right help when they use a lift device or another method that does not drag the arms."
       },
       {
         "id": "sheet",
-        "text": "Drag the client across the floor by a sheet alone.",
-        "rationale": "Dragging one person across the floor is not a safe lift."
+        "text": "Use a sheet to slide the client across the floor to the bed, then pull the client up onto it.",
+        "rationale": "Sliding a heavy client across the floor and then pulling them up still risks injury. A sheet is a reasonable aid when enough people use it with a lift or friction device the policy names."
       },
       {
         "id": "leave",
-        "text": "Leave the client on the floor until the next shift.",
-        "rationale": "The client is not abandoned. Help is obtained now."
+        "text": "Stay with the client and postpone the move until you can lift the client alone without straining.",
+        "rationale": "Waiting to lift alone does not make the move safe. Staying with the client is reasonable while help and a lift device are coming."
       }
     ]
   },
@@ -309,7 +309,7 @@
       "precautions"
     ],
     "stem": "The nurse is caring for a client who is on droplet precautions. Select the parts of this setup that are unsafe.",
-    "rationale": "A droplet room does not need negative pressure, and the door may stay open. Staff wear a mask for close contact, and the client wears a mask outside the room. A mask under the chin and an unmasked visitor are unsafe. Hand hygiene and equipment that stays in the room are appropriate.",
+    "rationale": "On droplet precautions, taking the client to radiology with no mask, talking with the surgical mask under the chin, and an unmasked visitor sitting on the bed are unsafe. Hand hygiene on the way out and a blood-pressure cuff that stays in the room are appropriate. A droplet room does not require negative pressure, and the door may stay open. The error in the transport sentence is the missing mask, not an open door by itself. Takeaway: For droplet precautions, mask the client outside the room, keep staff and visitor masks over the nose and mouth for close contact, and keep doing hand hygiene.",
     "sources": [
       {
         "label": "CDC isolation precautions",
@@ -330,19 +330,19 @@
         "id": "door",
         "text": "The client is taken to radiology with no mask. ",
         "selectable": true,
-        "rationale": "The client wears a surgical mask outside a droplet room. An open door is not itself the error."
+        "rationale": "The client wears a surgical mask outside a droplet room. Transport with no mask is unsafe. An open door is not itself the error on droplet precautions."
       },
       {
         "id": "chin",
         "text": "A staff member talks with the surgical mask pulled under the chin. ",
         "selectable": true,
-        "rationale": "A mask under the chin does not cover the nose and mouth."
+        "rationale": "A mask under the chin does not cover the nose and mouth. A mask worn over both is the correct close-contact protection."
       },
       {
         "id": "visitor",
         "text": "A visitor with no mask sits on the bed and holds the client's hand. ",
         "selectable": true,
-        "rationale": "Close contact without a mask is unsafe on droplet precautions."
+        "rationale": "Close contact without a mask is unsafe on droplet precautions. A visitor who wears a mask and follows the unit rules may visit."
       },
       {
         "id": "hands",
@@ -354,7 +354,7 @@
         "id": "cuff",
         "text": "A blood-pressure cuff stays in the room.",
         "selectable": true,
-        "rationale": "Leaving equipment in the room is appropriate. It is not an error."
+        "rationale": "Leaving a blood-pressure cuff in the room is appropriate. It is not an error."
       }
     ]
   },
@@ -369,8 +369,8 @@
       "falls",
       "older-adult"
     ],
-    "stem": "The nurse is caring for an older client is starting a new night sedative. The client got up alone last night and stumbled. Which plan is safest?",
-    "rationale": "A new sedative raises the fall risk. The nurse offers a toileting schedule and a call light, and keeps the bed low. Restraints are not the fall plan.",
+    "stem": "The nurse is caring for an older client who is starting a new night sedative. The client got up alone last night and stumbled. Which plan is best?",
+    "rationale": "An older client starting a new night sedative who got up alone and stumbled gets scheduled toileting, a call light in reach, and a low bed. A nighttime restraint so the client cannot get out of bed is not the routine plan. Turning the night light off after toileting makes a sedated walk more dangerous. Moving the call light to the far side rail so it is not pressed by accident puts it out of reach. Takeaway: For a new night sedative, offer toileting, keep the call light in reach, and keep the bed low, because restraints are not the fall plan.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -390,18 +390,18 @@
       },
       {
         "id": "tie",
-        "text": "Apply wrist restraints every night so the client cannot get up.",
-        "rationale": "Restraints are not a routine fall plan, and they create their own harm."
+        "text": "Request a nighttime restraint so the client cannot get out of bed without a staff member.",
+        "rationale": "A restraint is not the routine plan for a new sedative, and it adds its own harm. A restraint is reasonable only for imminent danger when less restrictive steps have failed."
       },
       {
         "id": "dark",
-        "text": "Turn off all night lights so the client sleeps more deeply.",
-        "rationale": "A dark path makes a sedated walk more dangerous."
+        "text": "Turn the night light off after toileting so the client is not stimulated to get up again.",
+        "rationale": "A dark path makes a sedated walk more dangerous. Dimming bright overhead lights is reasonable when a night light still shows the way to the bathroom."
       },
       {
         "id": "far",
-        "text": "Move the call light to the hallway so it is not in the way.",
-        "rationale": "The call light has to be within reach or it cannot prevent a solo trip."
+        "text": "Move the call light to the far side rail so the client does not press it by accident.",
+        "rationale": "A call light the client cannot reach will not prevent a solo trip. Moving a cord clear of a tangle is reasonable when the button stays within reach."
       }
     ]
   },
@@ -417,7 +417,7 @@
       "spill"
     ],
     "stem": "The nurse is caring for this client. A small amount of intravenous chemotherapy has spilled on the floor. Nobody's skin was soaked. Place the actions in order from first to last.",
-    "rationale": "People are kept out first. Then the spill-kit protection goes on, the kit pads contain the liquid, and the charge nurse is told so the exposure policy is followed. A household mop is not the tool.",
+    "rationale": "For a small intravenous chemotherapy spill on the floor, with nobody's skin soaked, the nurse first keeps other people out of the spill area, then puts on the gown, gloves, and eye protection from the chemo spill kit, then contains the spill with the pads from that kit, and then notifies the charge nurse and follows the exposure policy. Handling the liquid before the kit protection is on, using a household mop, or notifying before the area is restricted leaves people exposed. Takeaway: Restrict the area, put on the spill-kit protection, contain the spill with the kit pads, and then follow the exposure policy.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -438,22 +438,22 @@
       {
         "id": "out",
         "text": "Keep other people out of the spill area.",
-        "rationale": "Restricting the area comes before anyone leans over the liquid."
+        "rationale": "Restricting the area comes before anyone leans over the liquid. Notification follows containment."
       },
       {
         "id": "ppe",
         "text": "Put on the gown, gloves, and eye protection from the chemo spill kit.",
-        "rationale": "The kit's protection goes on before the liquid is handled."
+        "rationale": "The kit's gown, gloves, and eye protection go on before the liquid is handled. They are not skipped because the spill looks small."
       },
       {
         "id": "pads",
         "text": "Contain the spill with the pads from that kit.",
-        "rationale": "The designated pads are used, not a regular floor mop."
+        "rationale": "The designated pads contain the spill. A regular floor mop is not the tool. Pads come after protection is on."
       },
       {
         "id": "tell",
         "text": "Notify the charge nurse and follow the exposure policy.",
-        "rationale": "After the spill is contained, the policy steps and any exposure check are completed."
+        "rationale": "The charge nurse and the exposure policy come after the spill is contained. Calling first, before people are kept out and the kit is on, delays protection."
       }
     ]
   },
@@ -471,7 +471,7 @@
       "hepatitis"
     ],
     "stem": "The nurse is reviewing the client record. For each situation, choose the transmission-based precaution added to standard precautions. Use CDC isolation categories.",
-    "rationale": "Mumps needs droplet precautions. Head lice and hepatitis A in an incontinent client need contact precautions. Hepatitis B during routine care uses standard precautions, not an airborne room.",
+    "rationale": "Mumps with swollen salivary glands that started today adds droplet precautions. Head lice found this morning, before treatment, adds contact precautions. Hepatitis A in a client who is incontinent of stool adds contact precautions. Hepatitis B, when the nurse is about to draw blood with gloves, uses standard precautions only. An airborne room is not the category for any of these four. Takeaway: Add droplet precautions for mumps, contact precautions for untreated lice and for hepatitis A with incontinence, and standard precautions for hepatitis B during a gloved blood draw.",
     "sources": [
       {
         "label": "CDC isolation precautions: appendix A",
@@ -500,17 +500,17 @@
       {
         "id": "mumps",
         "text": "Mumps, with swollen salivary glands that started today",
-        "rationale": "Mumps is a droplet illness. A respirator room is not the category."
+        "rationale": "Mumps is a droplet illness. It is not contact isolation and it is not standard precautions alone. A respirator room is not the category."
       },
       {
         "id": "lice",
         "text": "Head lice found this morning, treatment not yet started",
-        "rationale": "Lice are managed with contact precautions until treatment has made spread unlikely."
+        "rationale": "Head lice are managed with contact precautions until treatment has made spread unlikely. Droplet precautions and standard precautions alone are not enough before treatment."
       },
       {
         "id": "hepa",
         "text": "Hepatitis A in a client who is incontinent of stool",
-        "rationale": "Hepatitis A in a diapered or incontinent client adds contact precautions."
+        "rationale": "Hepatitis A in a client who is incontinent of stool adds contact precautions. Droplet precautions are not the route, and standard precautions alone miss the stool contact."
       },
       {
         "id": "hepb",
@@ -536,7 +536,7 @@
       "standard-precautions"
     ],
     "stem": "A student says, 'Standard precautions are only for clients who already have a known infection.' What should the nurse teach?",
-    "rationale": "Standard precautions are used with every client because infection is not always known. Hand hygiene is part of that care even when no blood was touched.",
+    "rationale": "Standard precautions are used with every client, because infection status is not always known. Skipping hand hygiene unless the chart says the client is infectious, wearing gloves for a blood draw only if the client looks ill, and treating standard precautions as a replacement for airborne precautions in measles are all wrong. Measles still needs airborne precautions added. Takeaway: Use standard precautions with every client, and add transmission-based precautions when the illness requires them.",
     "sources": [
       {
         "label": "CDC isolation precautions",
@@ -557,17 +557,17 @@
       {
         "id": "known",
         "text": "Skip hand hygiene unless the chart says the client is infectious.",
-        "rationale": "Hand hygiene is for every client, not only labeled ones."
+        "rationale": "Hand hygiene is for every client, not only labeled ones. Extra precautions are added when a specific illness requires them, on top of standard precautions."
       },
       {
         "id": "blood",
         "text": "Gloves are needed only if the client looks ill, even for a blood draw.",
-        "rationale": "Blood draws need gloves regardless of how the client looks."
+        "rationale": "Blood draws need gloves regardless of how the client looks. Gloves for anticipated blood contact are part of standard precautions for every client."
       },
       {
         "id": "never",
         "text": "Standard precautions replace transmission-based precautions for measles.",
-        "rationale": "Airborne precautions are added for measles. They are not replaced by standard precautions."
+        "rationale": "Airborne precautions are added for measles. They are not replaced by standard precautions. Standard precautions continue underneath those added precautions."
       }
     ]
   },
@@ -583,7 +583,7 @@
       "visitor"
     ],
     "stem": "A visitor who is coughing and febrile wants to hold a newborn. Complete the nurse's decision.",
-    "rationale": "A febrile, coughing visitor should not hold the newborn today. The visit can happen later when the visitor is well. A mask on the baby is not the solution, and the visitor is not sent into the nursery.",
+    "rationale": "A visitor who is coughing and febrile should delay holding the newborn until the fever and cough are gone, and the nurse offers a later visit when the visitor is well. Holding the baby now with a mask and clean hands, a few minutes from the doorway, a room visit because the parents want the hold, or a parent waiver so the visitor can hold the baby today still exposes the newborn. Takeaway: A febrile, coughing visitor does not hold the newborn today, and the visit can happen when the visitor is well.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -611,13 +611,13 @@
           },
           {
             "id": "now",
-            "text": "hold the baby now if they stand near an open window",
-            "rationale": "A window does not make a febrile coughing person safe for a newborn."
+            "text": "hold the baby now if the visitor wears a mask and washes their hands",
+            "rationale": "A mask and clean hands do not make a febrile, coughing visitor safe for a newborn. Those steps are reasonable for a well visitor when the facility asks for them during respiratory season."
           },
           {
             "id": "maskbaby",
-            "text": "put a mask on the newborn and then cough over the crib",
-            "rationale": "Masks are not put on newborns to allow a sick visitor to lean in."
+            "text": "hold the baby from the doorway for only a few minutes",
+            "rationale": "A short doorway visit still exposes the newborn to a febrile cough. A brief visit is reasonable after the fever and cough have resolved."
           }
         ]
       },
@@ -637,13 +637,13 @@
           },
           {
             "id": "nursery",
-            "text": "a tour of the nursery so the visitor can touch every infant",
-            "rationale": "A sick visitor does not go down a row of infants."
+            "text": "a room visit today if the parents say the hold matters",
+            "rationale": "The parents' wish does not remove the exposure. Supporting bonding is reasonable when the visitor is well, or by a video visit until the illness passes."
           },
           {
             "id": "secret",
-            "text": "to hide the fever from the parents so the hold can happen",
-            "rationale": "Hiding the illness from the parents is not a safety plan."
+            "text": "a parent waiver so the visitor can hold the baby today",
+            "rationale": "A waiver does not protect the newborn from a febrile cough. A consent form is reasonable for a procedure, not as a substitute for keeping a sick visitor from holding the infant."
           }
         ]
       },

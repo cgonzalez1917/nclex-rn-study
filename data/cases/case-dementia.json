@@ -42,33 +42,33 @@
         "falls"
       ],
       "stem": "The nurse is reviewing the client record. Which findings require follow-up on this visit? Select all that apply.",
-      "rationale": "The fall, the rugs, the medicines, and the caregiver are the cues.",
+      "rationale": "A recent fall, throw rugs on the path, medicines that may be duplicated or taken extra, and dementia with a daughter who is the caregiver require follow-up on this visit. Being able to describe the afternoon programs he has watched for years shows some memory, and losing that recall would be a cognition note. It is not the fall, the rugs, or the medicine problem that brought the nurse today. Takeaway: Follow the fall, the rugs, the crowded medicines, and the caregiver; a long-standing television habit is not the safety finding.",
       "type": "sata",
       "options": [
         {
           "id": "a",
           "text": "A recent fall.",
-          "rationale": "The fall is why you are there."
+          "rationale": "The recent fall is why the visit is happening. It is assessed even if he cannot describe it."
         },
         {
           "id": "b",
           "text": "Throw rugs on the path.",
-          "rationale": "Rugs are a fall hazard."
+          "rationale": "Throw rugs on the path are a fall hazard. They are addressed on this visit, not left because he has walked that path for years."
         },
         {
           "id": "c",
           "text": "Medicines that may be duplicated or taken extra.",
-          "rationale": "The pill box is a reconciliation problem."
+          "rationale": "A crowded pill box that may contain duplicates or extra doses is a reconciliation problem. It can explain dizziness and the fall."
         },
         {
           "id": "d",
-          "text": "Which afternoon programs he usually watches",
-          "rationale": "Television habits are not the safety finding on this visit."
+          "text": "He can describe the afternoon programs he has watched for years.",
+          "rationale": "Recalling a long habit shows some memory, and losing that recall would be worth a cognition note. It is not the fall, the rugs, or the medicine problem that brought the nurse today."
         },
         {
           "id": "e",
           "text": "Dementia plus a daughter who is the caregiver.",
-          "rationale": "The caregiver is part of the plan."
+          "rationale": "Dementia plus a daughter who is the caregiver means the plan includes the person who will carry it out at home."
         }
       ],
       "correct": [
@@ -89,28 +89,28 @@
         "dementia"
       ],
       "stem": "The nurse is caring for this client. Eliot says he does not remember falling. What is the best interpretation?",
-      "rationale": "Do not argue about the memory. Remove hazards and reconcile medicines.",
+      "rationale": "The best interpretation is that memory loss is part of the dementia, the fall still happened, and the home still needs a change. He is not argued into a memory he does not have. Focusing the visit on teaching only, because he cannot describe the fall, treats missing memory as evidence the fall was invented. Teaching is part of the visit, and the hazards are still fixed. Postponing the rugs until he agrees that he remembers falling leaves the hazard in the path. Agreement is worth seeking when he can participate, and the rugs can be changed with the daughter's help today. Limiting walking to times when someone is holding a gait belt for the rest of the day and night is reasonable for a supervised transfer while he is unsteady. Around-the-clock restriction can weaken him further. A clear path and a reconciled medicine list come first. Takeaway: Do not force the memory of the fall; still remove the hazard and reconcile the medicines, without cancelling the visit or locking down all walking.",
       "type": "multiple-choice",
       "options": [
         {
           "id": "a",
           "text": "Memory loss is part of the dementia. The fall still happened and the home still needs a change. Do not argue him into a memory.",
-          "rationale": "You do not force recall. You still fix the hazard."
+          "rationale": "Memory of the fall is not forced. The fall still happened, so the rugs and the medicines are still addressed."
         },
         {
           "id": "b",
-          "text": "He is lying, so no changes are needed.",
-          "rationale": "Lack of memory is not a lie and it does not cancel the fall."
+          "text": "He cannot describe the fall, so it may not have happened and the visit can focus on teaching only.",
+          "rationale": "Teaching is part of the visit. Lack of memory is the dementia, not evidence the fall was invented. The hazards are still fixed."
         },
         {
           "id": "c",
-          "text": "The daughter should be blamed in front of him.",
-          "rationale": "Blame does not prevent the next fall."
+          "text": "Postpone moving the rugs until Eliot agrees that he remembers falling, so the change is his own choice.",
+          "rationale": "Agreement is worth seeking when the client can participate. Waiting for a memory he does not have leaves the hazard in the path. The rugs can be changed with the daughter's help today."
         },
         {
           "id": "d",
-          "text": "He should be restrained in a chair all day.",
-          "rationale": "Restraints are not the home plan."
+          "text": "Limit his walking to times when someone is holding a gait belt, for the rest of the day and night.",
+          "rationale": "A gait belt is reasonable during a supervised transfer while he is unsteady. Around-the-clock restriction of walking is not the home plan and can weaken him further. A clear path and a reconciled medicine list come first."
         }
       ],
       "correct": "a",
@@ -126,28 +126,28 @@
         "reconciliation"
       ],
       "stem": "Which problem should the nurse treat first?",
-      "rationale": "The priority is the next fall: medicines and the path.",
+      "rationale": "The problem treated first is the next fall: a medicine list that may be making him dizzy, plus throw rugs in the path. Which coat to wear for the ride to the clinic is a comfort choice and does not change the fall risk. The daughter's work schedule for next month matters when planning coverage, and it is not the hazard in front of him today. Rearranging photo frames can wait unless a frame is blocking the path he uses at night. It is not why he fell. Takeaway: Dizzying medicines and rugs come before a coat, next month's schedule, and the photo frames.",
       "type": "multiple-choice",
       "options": [
         {
           "id": "a",
           "text": "A fall with a medicine list that may be making him dizzy, plus a physical hazard.",
-          "rationale": "Medicines and rugs together explain the risk."
+          "rationale": "The fall risk is the medicines that may be making him dizzy together with the rugs in the path. Those are treated before comfort and scheduling."
         },
         {
           "id": "b",
-          "text": "A need for a new coat.",
-          "rationale": "Clothing is not the priority."
+          "text": "Which coat he should wear for the ride to the clinic.",
+          "rationale": "A coat is a reasonable comfort choice before a ride. It does not change the fall risk. Clothing would matter if the question were about dressing for the weather."
         },
         {
           "id": "c",
-          "text": "The daughter's work schedule only.",
-          "rationale": "Her schedule matters later. The fall risk is now."
+          "text": "The daughter's request to review her work schedule for next month.",
+          "rationale": "The caregiver's schedule matters when planning coverage. It is not the hazard in front of him today. Next month's calendar can be discussed after the path and the medicines are addressed."
         },
         {
           "id": "d",
-          "text": "A request to stop all food.",
-          "rationale": "Food is not the problem."
+          "text": "A request to rearrange the photo frames on the shelf.",
+          "rationale": "Rearranging frames is a home task that can wait. It is not why he fell. It would be relevant if a frame were blocking the path he uses at night."
         }
       ],
       "correct": "a",
@@ -163,33 +163,33 @@
         "falls"
       ],
       "stem": "The nurse is reviewing the client record. Which actions could help? Select all that apply.",
-      "rationale": "Rugs, lights, and a reconciled medicine list. No restraints and no fluid ban.",
+      "rationale": "Helpful actions are removing or taping the throw rugs, reconciling the medicines with the prescriber including the extra diuretic, and a night light with a clear path to the bathroom. Locking the bedroom door at night so he cannot get up to the bathroom is confinement. A closed door for privacy is reasonable when he can leave the room safely. A night light and a clear path replace the lock. Drinking less after dinner so he does not walk to the bathroom can include limiting evening caffeine if nocturia is the only issue and he is well hydrated. Cutting fluids in an older adult causes more confusion and more falls. Takeaway: Make the path safer and reconcile the dizzying medicines; do not lock him in or dry him out to prevent a night walk.",
       "type": "sata",
       "options": [
         {
           "id": "a",
           "text": "Remove the throw rugs or tape them down.",
-          "rationale": "The path gets safer."
+          "rationale": "Removing the throw rugs or taping them down takes the trip hazard out of the path he uses."
         },
         {
           "id": "b",
           "text": "Reconcile the medicines with the prescriber, including the extra diuretic.",
-          "rationale": "The dizzying drugs are reviewed."
+          "rationale": "The extra diuretic and any duplicate blood-pressure bottles are reconciled with the prescriber before another dizzying dose is given."
         },
         {
           "id": "c",
-          "text": "Tie him in a chair while the daughter is at work.",
-          "rationale": "A restraint is not the home plan."
+          "text": "Ask the daughter to lock the bedroom door at night so he cannot get up to the bathroom.",
+          "rationale": "A closed door is reasonable for privacy when he can leave the room safely. Locking him in is confinement. A night light and a clear path let him reach the bathroom without a lock."
         },
         {
           "id": "d",
           "text": "A night light and a clear path to the bathroom.",
-          "rationale": "Seeing the path prevents the rush."
+          "rationale": "A night light and a clear path let him see the way to the bathroom. That prevents the rush that leads to a fall."
         },
         {
           "id": "e",
-          "text": "Tell him to stop drinking all fluids so he does not walk to the bathroom.",
-          "rationale": "Dehydration causes more falls and more confusion."
+          "text": "Have him drink less after dinner so he does not need to walk to the bathroom at night.",
+          "rationale": "Limiting evening caffeine is reasonable if nocturia is the only issue and he is well hydrated. Cutting fluids in an older adult causes more confusion and more falls. The path is made safer instead."
         }
       ],
       "correct": [
@@ -208,29 +208,29 @@
       "tags": [
         "reconciliation"
       ],
-      "stem": "The daughter asks if Eliot should take both blood pressure bottles plus the extra diuretic today. What should the nurse say?",
-      "rationale": "Hold the uncertain doses and call the prescriber. Do not give everything and do not throw everything away.",
+      "stem": "The daughter asks if Eliot should take both blood pressure bottles plus the extra diuretic today. What is the best response the nurse should give?",
+      "rationale": "The extra diuretic and any possible duplicate are not given until the prescriber confirms the list. Giving every bottle today so a prescribed medicine is not missed is how a double dose happens. A confirmed daily medicine is reasonable. An unconfirmed extra bottle is not. Stopping the blood pressure pills and the extra diuretic until next month holds more than today's uncertain dose. Stopping all blood pressure treatment for a month can let the pressure rise. The prescriber decides what continues. Giving the blood pressure pills and the extra diuretic only if the ankles look swollen tonight treats swelling he feels as a contingent order. That plan is reasonable only when a prescriber has written it. This extra diuretic is not confirmed. Takeaway: Hold the uncertain extra diuretic and any possible duplicate until the prescriber confirms the list; do not give every bottle, stop everything for a month, or dose the diuretic by ankle swelling.",
       "type": "multiple-choice",
       "options": [
         {
           "id": "a",
           "text": "Do not give the extra diuretic or a possible duplicate until the prescriber confirms the list.",
-          "rationale": "Reconciliation happens before another dizzying dose."
+          "rationale": "Reconciliation with the prescriber happens before another dizzying dose. The extra diuretic and a possible duplicate stay held until that confirmation."
         },
         {
           "id": "b",
-          "text": "Give all of them so nothing is missed.",
-          "rationale": "Giving every bottle is how double doses happen."
+          "text": "Give every bottle today so a prescribed medicine is not missed.",
+          "rationale": "Giving a confirmed daily medicine is reasonable. Giving every bottle, including a possible duplicate and an extra diuretic, is how a double dose happens. The prescriber clarifies the list first."
         },
         {
           "id": "c",
-          "text": "Throw all medicines away.",
-          "rationale": "Needed medicines are not discarded. They are clarified."
+          "text": "Stop the blood pressure pills and the extra diuretic until the clinic visit next month.",
+          "rationale": "Holding a dizzying extra dose today is reasonable. Stopping all blood pressure treatment for a month can let the pressure rise. The prescriber decides what continues and what is held."
         },
         {
           "id": "d",
-          "text": "Let Eliot decide the doses based on swelling he feels.",
-          "rationale": "Self-adjusted diuretics are part of why he fell."
+          "text": "Give the blood pressure pills, and give the extra diuretic only if the ankles look swollen tonight.",
+          "rationale": "Checking ankles is part of heart-failure teaching when a prescriber has written a contingent dose. This extra diuretic is not a confirmed order. Swelling he feels is not a safe way to choose the dose after a fall."
         }
       ],
       "correct": "a",
@@ -246,28 +246,28 @@
         "caregiver"
       ],
       "stem": "The nurse is caring for this client. The rugs are up and the prescriber has simplified the list. Eliot is steady when he stands with his daughter. What is the best evaluation?",
-      "rationale": "The house and the list are safer. Dementia remains, and the caregiver still needs a plan.",
+      "rationale": "The immediate fall risks that could be changed have improved: the rugs are up, the list is simpler, and he is steady when he stands with his daughter. The simpler list and the clear path are kept. Calling the teaching finished because he stood up once with help overreads one stand. Teaching continues as his condition allows. Stopping home visits after this one because the rugs and the medicine list are fixed assumes the changes will stick without a later check. Returning the daughter to her usual work hours tomorrow without arranging backup assumes a safety that one steady stand does not prove. Work is reasonable when another person or a service covers the hours he is alone. Takeaway: Today's success is a clearer path, a simpler list, and a steadier stand; it does not end teaching, cancel visits, or leave him without backup.",
       "type": "multiple-choice",
       "options": [
         {
           "id": "a",
           "text": "The immediate fall risks that you could change have improved. Keep the simpler list and the clear path.",
-          "rationale": "The visit's goals are met for today and need to stick."
+          "rationale": "The rugs and the simplified list meet today's goals and need to stay in place. One good visit does not mean the plan can be dropped."
         },
         {
           "id": "b",
-          "text": "Dementia is cured.",
-          "rationale": "The disease is not cured."
+          "text": "The teaching is finished because he stood up once with help.",
+          "rationale": "Standing with help is the outcome wanted today. One stand does not finish dementia teaching or prove the next day will look the same. Teaching continues as his condition allows."
         },
         {
           "id": "c",
-          "text": "He will never fall again, so no further visits are useful.",
-          "rationale": "Risk remains. Follow-up still helps."
+          "text": "Home visits can stop after this one because the rugs and the medicine list are fixed.",
+          "rationale": "Fixing the rugs and the list meets today's goals. Risk remains, and a later visit checks that the changes stuck. Visits stop when the team and the family have a plan that is holding, not after one success."
         },
         {
           "id": "d",
-          "text": "The daughter can leave him alone for a weekend without a plan.",
-          "rationale": "A weekend alone needs a real plan, not an assumption."
+          "text": "The daughter can return to her usual work hours tomorrow without arranging backup.",
+          "rationale": "Returning to work is reasonable when another person or a service is covering the hours he is alone. Tomorrow with no backup assumes a safety that one steady stand does not prove."
         }
       ],
       "correct": "a",
