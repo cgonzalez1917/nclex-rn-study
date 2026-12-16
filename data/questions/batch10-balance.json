@@ -11,7 +11,7 @@
       "admission"
     ],
     "stem": "The nurse is admitting a client whose respiratory rate is 32, who is newly restless, and whose blood pressure is 122/78. For each admission order, choose high priority or low priority.",
-    "rationale": "A respiratory rate of 32 with new restlessness is acted on now even though the blood pressure is still 122/78. Vital signs with a call to the provider, oxygen if the saturation is low, staying with the client, an allergy check before the first dose, and a rapid response if the client worsens are high priority. Tomorrow's discharge packet, a television channel, tomorrow's menu, a clinic visit four weeks away, and arranging photographs are real tasks that can wait. Takeaway: Treat the breathing change, oxygen, presence, allergies, and a worsening trend as high priority. Comfort and future paperwork are low priority.",
+    "rationale": "A respiratory rate of 32 with new restlessness needs action now even though the blood pressure is still 122/78. Telling the provider, raising the head of the bed and giving oxygen when it is indicated, drawing an arterial blood gas, placing an intravenous catheter, and holding lorazepam are high priority because they address breathing or prevent a sedative from making it worse. Calling the rapid response team and staying at the bedside is high priority if the client becomes hard to wake or the rate rises after oxygen is started. A full skin assessment, routine admission labs, home-medication reconciliation, a physical therapy consult, and discharge teaching about the ride home are real admission work that can follow. Takeaway: Treat the breathing change, the gas, intravenous access, and the held sedative as high priority. Complete the routine admission tasks after the client is stable.",
     "columns": [
       {
         "id": "high",
@@ -25,66 +25,66 @@
     "rows": [
       {
         "id": "vitals",
-        "text": "Obtain vital signs now and tell the provider the respiratory rate is 32 with new restlessness.",
-        "rationale": "The rate and the new restlessness are the reason for admission concern. The provider needs those numbers now, even though the blood pressure is still acceptable."
+        "text": "Repeat the vital signs now and tell the provider the respiratory rate is 32 with new restlessness.",
+        "rationale": "The provider needs the fast rate and the new restlessness now. A blood pressure of 122/78 does not make this a routine call."
       },
       {
         "id": "oxygen",
-        "text": "Give oxygen if the saturation is low or oxygen is ordered, and raise the head of the bed.",
-        "rationale": "Supporting oxygenation and an upright position address the breathing change. They are not saved for later in the admission."
+        "text": "Raise the head of the bed and give oxygen if the saturation is low or oxygen is already ordered.",
+        "rationale": "An upright position and oxygen, when the saturation is low or an order exists, support breathing during this admission. They are not saved for the end of the paperwork."
       },
       {
-        "id": "stay",
-        "text": "Stay with the client until breathing is easier or more help has arrived.",
-        "rationale": "A client with a fast rate and new restlessness is not left to finish the rest of the admission paperwork alone."
+        "id": "abg",
+        "text": "Draw an arterial blood gas now because of the fast respiratory rate and restlessness.",
+        "rationale": "The gas is tied to the breathing change. A new graduate may think it can wait because the blood pressure still looks acceptable."
       },
       {
-        "id": "allergy",
-        "text": "Confirm allergies before the first medication is given.",
-        "rationale": "The first dose is unsafe without an allergy check. That check comes before routine comfort tasks."
+        "id": "iv",
+        "text": "Insert a peripheral intravenous catheter now so treatment can be given if breathing worsens.",
+        "rationale": "Access is needed before the client tires further. It is easy to postpone while other admission boxes are checked."
       },
       {
-        "id": "rapid",
-        "text": "Call a rapid response if the respiratory rate stays high or the client becomes harder to wake.",
-        "rationale": "A pulse is still present, and a climbing rate or a falling level of consciousness is a rapid-response call rather than a later note."
+        "id": "hold",
+        "text": "Hold the as-needed lorazepam ordered for anxiety until the provider reviews the breathing.",
+        "rationale": "Restlessness may be from poor breathing. A sedative can slow that breathing further, so holding it is urgent rather than giving it to calm the client."
       },
       {
-        "id": "packet",
-        "text": "Complete the discharge teaching packet that is planned for tomorrow afternoon.",
-        "rationale": "Discharge teaching tomorrow is real work. It does not come before the breathing change."
+        "id": "rrt",
+        "text": "If the client becomes hard to wake, or the respiratory rate rises after oxygen is started, call the rapid response team and stay at the bedside.",
+        "rationale": "This names the change that triggers the call and says the nurse stays. It is not a vague plan to watch the client from the desk."
       },
       {
-        "id": "tv",
-        "text": "Change the television to the channel the client requested.",
-        "rationale": "A channel change is a comfort request. It can be done after the client is stable."
+        "id": "skin",
+        "text": "Complete a full skin and pressure-injury assessment as part of the admission.",
+        "rationale": "A skin assessment belongs in the admission and does not outrank the breathing change. A new graduate may feel it must be finished first because it is on the admission list."
       },
       {
-        "id": "menu",
-        "text": "Collect the breakfast menu for tomorrow.",
-        "rationale": "Tomorrow's menu does not change what the nurse does about the respiratory rate tonight."
+        "id": "labs",
+        "text": "Draw the routine admission blood count and chemistry panel that are ordered for every admission, not because of this breathing change.",
+        "rationale": "Those labs are part of a standard admission. They are not the tests that explain a respiratory rate of 32, so they can follow the gas and the call."
       },
       {
-        "id": "clinic",
-        "text": "Schedule a routine clinic visit for four weeks from now.",
-        "rationale": "A visit a month away is planning. It is not part of stabilizing this admission."
+        "id": "recon",
+        "text": "Reconcile the home medication list with the pharmacy.",
+        "rationale": "Medication reconciliation is required and can be started after the client is breathing more safely. It is not the first treatment of tachypnea."
       },
       {
-        "id": "photos",
-        "text": "Arrange the family's photographs on the bedside table.",
-        "rationale": "Straightening photographs is a kindness. It is not a clinical priority during restless tachypnea."
+        "id": "teach",
+        "text": "Begin discharge-planning teaching about who will drive the client home.",
+        "rationale": "Planning the ride home is real discharge work. It waits until the acute breathing change is being treated."
       }
     ],
     "correct": {
       "vitals": "high",
       "oxygen": "high",
-      "stay": "high",
-      "allergy": "high",
-      "rapid": "high",
-      "packet": "low",
-      "tv": "low",
-      "menu": "low",
-      "clinic": "low",
-      "photos": "low"
+      "abg": "high",
+      "iv": "high",
+      "hold": "high",
+      "rrt": "high",
+      "skin": "low",
+      "labs": "low",
+      "recon": "low",
+      "teach": "low"
     }
   },
   {
@@ -2425,7 +2425,7 @@
       "priority"
     ],
     "stem": "The nurse is admitting a client with lung cancer. The face and arms are swollen, the neck veins stand out, and shortness of breath is worse when the client lies flat. For each admission order, choose high priority or low priority.",
-    "rationale": "Face and arm swelling, standing neck veins, and breathlessness that is worse when flat can be superior vena cava syndrome. Sitting up, oxygen when needed, a call that includes the cancer history, a repeat breathing check, and staying until the plan starts are high priority. A routine lab already set for next month, appearance teaching for next week, a newspaper, tomorrow's breakfast card, and an afternoon volunteer visit can wait. Takeaway: Sit the client up, support oxygen, and call now. Appearance, meals, and later appointments are low priority.",
+    "rationale": "Facial and arm swelling, standing neck veins, and breathlessness that is worse when flat can be blockage of the large vein that drains the head and arms. Keeping the head of the bed up, telling the provider, a stat chest film, intravenous access that does not force a catheter into a swollen arm, and a rapid response if speech becomes only a word or two are high priority. A full skin assessment, a routine lipid panel and glycated hemoglobin, home-medication reconciliation, a dietitian consult for long-standing poor appetite, and a scheduled vitamin are real admission tasks that can follow. Takeaway: Sit the client up, get the chest film and access, and call. Routine admission labs, reconciliation, a dietitian consult, and a vitamin are low priority tonight.",
     "columns": [
       {
         "id": "high",
@@ -2439,66 +2439,66 @@
     "rows": [
       {
         "id": "upright",
-        "text": "Keep the head of the bed up rather than leaving the client flat.",
-        "rationale": "Breathlessness is worse when this client is flat. An upright position is part of the immediate plan, not a later comfort choice."
-      },
-      {
-        "id": "oxygen",
-        "text": "Give oxygen if the saturation is low or oxygen is ordered.",
-        "rationale": "Oxygen, when the saturation is low or an order is already written, supports breathing while the cause is being addressed."
+        "text": "Keep the head of the bed raised, and hold the order to lie flat for the admission exam.",
+        "rationale": "Lying flat makes this breathlessness worse. Holding that position is an urgent change to an order, not a comfort preference."
       },
       {
         "id": "call",
-        "text": "Notify the provider now and include the lung cancer history, the new swelling, and the breathing.",
-        "rationale": "The provider needs the cancer history with the new swelling and the breathing change in the same call. A later message misses the emergency."
+        "text": "Notify the provider now and include the lung cancer history, the facial and arm swelling, the neck veins, and the breathing.",
+        "rationale": "The provider needs the cancer history and the new swelling in the same report. Waiting until the admission database is complete delays treatment."
       },
       {
-        "id": "recheck",
-        "text": "Reassess work of breathing and the neck veins after the client is sitting up.",
-        "rationale": "The reassessment shows whether sitting up is enough or the client is still worsening. It is part of the same response, not a next-day task."
+        "id": "film",
+        "text": "Obtain a stat chest x-ray.",
+        "rationale": "The film is tied to a possible chest mass blocking venous return. A new graduate may rank it with other routine films and leave it until morning."
       },
       {
-        "id": "stay",
-        "text": "Stay with the client until the provider's plan is underway.",
-        "rationale": "This picture can worsen quickly. The nurse does not leave to finish low-priority admission tasks first."
+        "id": "iv",
+        "text": "Obtain intravenous access now, and ask the provider where to place it instead of forcing a catheter into a swollen arm.",
+        "rationale": "Access is needed for urgent treatment, and a swollen arm is a poor first site. Asking where to place it is part of getting the line, not a reason to postpone access."
+      },
+      {
+        "id": "rrt",
+        "text": "If the client can speak only one or two words at a time, or the work of breathing increases after sitting up, call the rapid response team and stay at the bedside.",
+        "rationale": "Few words or worsening effort after sitting up is the concrete trigger. The nurse stays rather than only overhead-paging and walking away."
+      },
+      {
+        "id": "skin",
+        "text": "Complete a full skin and pressure-injury assessment for the admission.",
+        "rationale": "Skin assessment is part of admission and does not explain or treat the swelling and breathlessness. It can be done after the client is upright and the provider has been called."
       },
       {
         "id": "labs",
-        "text": "Leave the routine lab draw that is already scheduled for next month on that date.",
-        "rationale": "Next month's routine draw does not evaluate today's swelling and breathing. It stays on its date."
+        "text": "Draw the routine lipid panel and glycated hemoglobin ordered for this admission, not because of today's swelling.",
+        "rationale": "Those labs describe longer-term risk. They do not sort out acute facial swelling and breathlessness, so they are not the first blood to draw."
       },
       {
-        "id": "hair",
-        "text": "Offer teaching about hair and appearance changes for a session next week.",
-        "rationale": "Appearance teaching matters to the client and can be scheduled. It does not come before oxygenation and the call."
+        "id": "recon",
+        "text": "Reconcile the home medication list with the pharmacy.",
+        "rationale": "The home list matters before later doses, and it can be gathered while the stat film and the provider call are already underway. It is not the treatment of this breathing change."
       },
       {
-        "id": "paper",
-        "text": "Bring the newspaper the client asked for.",
-        "rationale": "A newspaper is a comfort request. It waits until breathing and the provider call are underway."
+        "id": "diet",
+        "text": "Request a routine dietitian consult for a poor appetite that has been present for weeks.",
+        "rationale": "A dietitian can help with long-standing poor intake. That consult does not change the swelling or the need to sit up tonight."
       },
       {
-        "id": "card",
-        "text": "Update the breakfast preference card for tomorrow.",
-        "rationale": "Tomorrow's meal card is admission paperwork. It does not change the breathing plan tonight."
-      },
-      {
-        "id": "visit",
-        "text": "Arrange an afternoon volunteer visit for company.",
-        "rationale": "Company later in the day can be kind. It is not the response to swelling and breathlessness now."
+        "id": "vitamin",
+        "text": "Give the scheduled oral vitamin D that is due this evening.",
+        "rationale": "The vitamin is a scheduled non-urgent dose. A new graduate may give it first because it is due, ahead of the breathing plan."
       }
     ],
     "correct": {
       "upright": "high",
-      "oxygen": "high",
       "call": "high",
-      "recheck": "high",
-      "stay": "high",
+      "film": "high",
+      "iv": "high",
+      "rrt": "high",
+      "skin": "low",
       "labs": "low",
-      "hair": "low",
-      "paper": "low",
-      "card": "low",
-      "visit": "low"
+      "recon": "low",
+      "diet": "low",
+      "vitamin": "low"
     }
   },
   {
