@@ -1,0 +1,120 @@
+[
+  {
+    "id": "b7-bcc-01",
+    "type": "numeric-entry",
+    "category": "physiological",
+    "subcategory": "basic-care",
+    "difficulty": 3,
+    "specialty": "fundamentals",
+    "tags": ["intake", "calculation"],
+    "stem": "The nurse is calculating intake for a client. The IV ran at 50 mL/hr for 6 hours. The client also drank 8 ounces of water. Use 30 mL for each ounce. How many mL is the total intake? Round the final answer to a whole number.",
+    "rationale": "Fifty milliliters per hour for 6 hours is 300 mL. Eight ounces times 30 mL is 240 mL. The total is 540 mL. The oral amount is converted to milliliters before it is added to the IV.",
+    "sources": [
+      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
+      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+    ],
+    "unit": "mL",
+    "answer": 540,
+    "tolerance": 0,
+    "rounding": "whole number",
+    "work": "50 mL/hr times 6 hours is 300 mL. 8 ounces times 30 mL is 240 mL. 300 plus 240 is 540 mL."
+  },
+  {
+    "id": "b7-bcc-02",
+    "type": "numeric-entry",
+    "category": "physiological",
+    "subcategory": "basic-care",
+    "difficulty": 4,
+    "specialty": "med-surg",
+    "tags": ["urine-output", "calculation"],
+    "stem": "The nurse is caring for a client who weighs 40 kg. The urine collection for 8 hours is 160 mL. How many mL/kg/hr is the output? Round the final answer to 1 decimal place.",
+    "rationale": "One hundred sixty milliliters in 8 hours is 20 mL per hour. Twenty divided by 40 kg is 0.5 mL/kg/hr. The hourly amount is found before it is divided by weight.",
+    "sources": [
+      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
+      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+    ],
+    "unit": "mL/kg/hr",
+    "answer": 0.5,
+    "tolerance": 0,
+    "rounding": "1 decimal place",
+    "work": "160 mL divided by 8 hours is 20 mL/hr. 20 divided by 40 kg is 0.5 mL/kg/hr."
+  },
+  {
+    "id": "b7-bcc-03",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "basic-care",
+    "difficulty": 3,
+    "specialty": "med-surg",
+    "tags": ["mobility", "spine"],
+    "stem": "The nurse is caring for a client who is one day after lumbar spine surgery. Which statement by the client indicates understanding of how to turn in bed?",
+    "rationale": "The shoulders and hips turn together so the spine does not twist. The client does not twist at the waist or sit up by pulling on the side rail with a twisted trunk.",
+    "sources": [
+      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
+      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+    ],
+    "correct": "log",
+    "options": [
+      {"id": "log", "text": "I will roll my shoulders and hips as one piece, with a pillow between my knees.", "rationale": "Moving the trunk as one piece avoids twisting the surgical spine."},
+      {"id": "twist", "text": "I will twist at the waist and then pull my hips over.", "rationale": "Twisting the waist strains the lumbar incision."},
+      {"id": "sit", "text": "I will sit straight up by grabbing the rail and jerking my trunk.", "rationale": "A jerking sit-up is not the turning method taught after this surgery."},
+      {"id": "prone", "text": "I will lie on my stomach and arch my back to stretch the incision.", "rationale": "Arching the back is not the protected way to move."}
+    ]
+  },
+  {
+    "id": "b7-bcc-04",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "basic-care",
+    "difficulty": 4,
+    "specialty": "med-surg",
+    "step": "recognize-cues",
+    "tags": ["elimination", "retention"],
+    "stem": "The nurse is caring for a client who had pelvic surgery this morning. The bladder is firm above the pubic bone and the client cannot void. Which action should the nurse take first?",
+    "rationale": "The record shows much less urine than the IV intake, and the bladder is full. The nurse follows the order to scan or catheterize for retention. Waiting through the night leaves the bladder distended.",
+    "sources": [
+      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
+      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+    ],
+    "exhibit": {
+      "title": "Intake and output this shift",
+      "columns": ["Measure", "Amount"],
+      "rows": [
+        ["IV intake", "800 mL"],
+        ["Urine output", "40 mL"],
+        ["Bladder", "Firm bulge above the pubic bone"]
+      ]
+    },
+    "correct": "scan",
+    "options": [
+      {"id": "scan", "text": "Follow the order to assess the bladder and empty it if retention is confirmed.", "rationale": "A full bladder and almost no urine after surgery is retention until it is relieved."},
+      {"id": "wait", "text": "Wait until morning because 40 mL is enough for the shift.", "rationale": "Forty milliliters against 800 mL of IV fluid, with a firm bladder, is not enough output."},
+      {"id": "fluid", "text": "Speed the IV so the client will feel more pressure to void.", "rationale": "More fluid into a bladder that is not emptying increases the distention."},
+      {"id": "ignore", "text": "Tell the client the bulge is ordinary swelling and turn off the light.", "rationale": "A firm suprapubic bulge with almost no urine is not dismissed as ordinary swelling."}
+    ]
+  },
+  {
+    "id": "b7-bcc-05",
+    "type": "sata",
+    "selectCount": 3,
+    "category": "physiological",
+    "subcategory": "basic-care",
+    "difficulty": 3,
+    "specialty": "med-surg",
+    "tags": ["end-of-life", "comfort"],
+    "stem": "The nurse is caring for a client near the end of life who is short of breath and has a dry mouth. Which three comfort measures should the nurse use?",
+    "rationale": "Mouth care, a position the client finds easier, and family presence are comfort measures. Repeated deep suctioning that makes the client grimace, and forcing IV fluids, are not the comfort plan when they are not ordered for a reversible problem.",
+    "sources": [
+      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
+      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+    ],
+    "correct": ["mouth", "position", "family"],
+    "options": [
+      {"id": "mouth", "text": "Moisten the mouth and lips on a regular schedule.", "rationale": "A dry mouth is a common discomfort. Moisture is a direct comfort measure."},
+      {"id": "position", "text": "Help the client into the position that makes breathing feel easier.", "rationale": "Position can ease the work of breathing without a new procedure."},
+      {"id": "family", "text": "Let the family stay at the bedside if the client wants them there.", "rationale": "Presence of chosen people is part of comfort at the end of life."},
+      {"id": "suction", "text": "Deep-suction every 10 minutes even though the client grimaces and pulls away.", "rationale": "Repeated deep suctioning that distresses a dying client is not a comfort measure."},
+      {"id": "bolus", "text": "Start a large IV fluid bolus so the client will make more secretions.", "rationale": "Extra fluid can increase secretions. It is not forced for comfort in this situation."}
+    ]
+  }
+]
