@@ -1,0 +1,2279 @@
+[
+  {
+    "id": "b10-moc-01",
+    "type": "multiple-choice",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 3,
+    "specialty": "med-surg",
+    "tags": ["priority"],
+    "stem": "The nurse has just received report. Which client should the nurse see first?",
+    "rationale": "A respiratory rate of 32 with new restlessness is an early warning even when the blood pressure is still acceptable. That client is seen before a due oral analgesic, a discharge packet, or a television request.",
+    "options": [
+      {
+        "id": "a",
+        "text": "A client with a respiratory rate of 32, new restlessness, and a blood pressure of 122/78.",
+        "rationale": "The rate and the new restlessness are the unstable change. A still-acceptable pressure does not make this client wait."
+      },
+      {
+        "id": "b",
+        "text": "A stable client with pain rated 4 out of 10 whose oral analgesic is due now.",
+        "rationale": "The analgesic is due and should be given. The client is stable, so this is not the first visit."
+      },
+      {
+        "id": "c",
+        "text": "A client who leaves tomorrow afternoon and wants the discharge packet reviewed.",
+        "rationale": "Discharge teaching is real work and can follow the client whose breathing has changed."
+      },
+      {
+        "id": "d",
+        "text": "A client who is asking for the television channel to be changed.",
+        "rationale": "A comfort request can be met. It does not outrank a new change in breathing."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b10-moc-02",
+    "type": "multiple-choice",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 3,
+    "specialty": "med-surg",
+    "tags": ["code-status", "pain"],
+    "stem": "The nurse is caring for a client with a do-not-resuscitate order. The client is awake, the respiratory rate is 16, and a scheduled opioid for pain is due. What should the nurse do?",
+    "rationale": "A do-not-resuscitate order means compressions, shocks, and artificial breathing are not started if arrest occurs. It does not cancel pain medicine, turning, or ordinary care. The due opioid is given when the breathing check is acceptable.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Give the scheduled opioid and keep turning and mouth care on the plan.",
+        "rationale": "Comfort measures and the ordered analgesic continue. The code order does not erase them."
+      },
+      {
+        "id": "b",
+        "text": "Hold the opioid so a later dose cannot be blamed if the client dies.",
+        "rationale": "Fear of blame is a reason people withhold comfort drugs. It is not a reason to skip a due dose when breathing is adequate."
+      },
+      {
+        "id": "c",
+        "text": "Skip turning for the shift because the client is not a full code.",
+        "rationale": "Turning is ordinary care. Code status does not stop it."
+      },
+      {
+        "id": "d",
+        "text": "Document that all comfort care has ended because the order is do not resuscitate.",
+        "rationale": "The order limits resuscitation. It does not end comfort care or the due analgesic."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b10-moc-03",
+    "type": "multiple-choice",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 3,
+    "specialty": "med-surg",
+    "tags": ["consent"],
+    "stem": "The nurse is caring for an alert client who is scheduled for surgery. The client signed the hospital admission form yesterday and now asks what operation is planned. The procedure consent is not signed. What should the nurse do first?",
+    "rationale": "An admission form does not authorize a later operation. The provider who will do the procedure explains it. The nurse stops the rush to the operating room and has that provider return while the client is still asking what will be done.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Hold transport and ask the provider who will do the surgery to explain it before any consent is signed.",
+        "rationale": "The client does not know the operation. The explaining provider has to return. Admission paperwork is not that consent."
+      },
+      {
+        "id": "b",
+        "text": "Send the client, because the admission form already covers procedures during the stay.",
+        "rationale": "Admission authorizes coming into the hospital. It does not replace consent for an operation."
+      },
+      {
+        "id": "c",
+        "text": "Explain the operation yourself and then witness the signature so the schedule stays on time.",
+        "rationale": "Witnessing a signature is a nursing role. Explaining the surgery, the risks, and the alternatives belongs to the provider who will perform it."
+      },
+      {
+        "id": "d",
+        "text": "Have the adult child sign the procedure consent while the client is still asking what will happen.",
+        "rationale": "A capacitated client who is asking questions is the person who must understand the procedure. A relative's signature does not answer that question."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b10-moc-04",
+    "type": "sata",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 3,
+    "specialty": "med-surg",
+    "tags": ["code-status"],
+    "stem": "The nurse is reviewing the plan for a client whose only code order is do not resuscitate. Which actions should stay in the plan? Select all that apply.",
+    "rationale": "Do not resuscitate tells the team not to start compressions, shocks, or artificial breathing if arrest occurs. Antibiotics, food the client can eat, and ordinary comfort care stay. The order is not a reason to stop treatment of infection or to stop offering meals.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Give the ordered antibiotic for the current infection.",
+        "rationale": "Treating an infection continues. The code order does not stop antibiotics."
+      },
+      {
+        "id": "b",
+        "text": "Offer meals if the client can eat safely.",
+        "rationale": "Food is ordinary care when the client can eat. A do-not-resuscitate order does not make the client nothing by mouth."
+      },
+      {
+        "id": "c",
+        "text": "Turn the client and give mouth care on the usual schedule.",
+        "rationale": "Turning and mouth care are comfort and skin care. They stay in the plan."
+      },
+      {
+        "id": "d",
+        "text": "Start chest compressions if breathing stops, because the family is in the room.",
+        "rationale": "A clear do-not-resuscitate order means compressions are not started. Family presence does not cancel the order."
+      },
+      {
+        "id": "e",
+        "text": "Stop all scheduled medicines because the client is no longer a full code.",
+        "rationale": "Scheduled treatment is not cancelled by a resuscitation limit. The order is about arrest, not about every drug."
+      }
+    ],
+    "correct": ["a", "b", "c"]
+  },
+  {
+    "id": "b10-moc-05",
+    "type": "ordered-response",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 3,
+    "specialty": "med-surg",
+    "tags": ["refusal", "ethics"],
+    "stem": "The nurse is caring for a capacitated adult who refuses a transfusion after the bleeding risk has been explained. A relative demands that the transfusion be given. Place the nurse's actions in order.",
+    "rationale": "The capacitated client's choice stands. The nurse confirms what the client understood, documents the refusal, tells the relative, and keeps giving allowed care such as pain control. Forcing the transfusion because a relative is upset overrides the client.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Confirm what the client understood about the bleeding risk and what the client chose.",
+        "rationale": "The refusal is documented from the client's own understanding, not from the relative's demand."
+      },
+      {
+        "id": "b",
+        "text": "Document that understanding and the refusal.",
+        "rationale": "The record needs the facts of the choice after the risk was explained."
+      },
+      {
+        "id": "c",
+        "text": "Tell the relative that the client's decision stands.",
+        "rationale": "The relative is answered honestly. The relative's wish does not replace the client's."
+      },
+      {
+        "id": "d",
+        "text": "Continue pain control and other care the client has accepted.",
+        "rationale": "Refusing one treatment is not a refusal of every comfort measure."
+      }
+    ],
+    "correct": ["a", "b", "c", "d"]
+  },
+  {
+    "id": "b10-moc-06",
+    "type": "matrix-mc",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 4,
+    "specialty": "fundamentals",
+    "tags": ["ethics"],
+    "stem": "The nurse is naming the duty that is most directly involved. For each situation, choose the best match.",
+    "rationale": "Autonomy is the client's own choice. Veracity is telling the truth. Justice is a fair use of a scarce resource. Beneficence is acting for the client's good after a refusal, without forcing the refused treatment. The principle has to match the person in the situation.",
+    "columns": [
+      {"id": "auto", "text": "Autonomy"},
+      {"id": "ver", "text": "Veracity"},
+      {"id": "just", "text": "Justice"},
+      {"id": "ben", "text": "Beneficence"}
+    ],
+    "rows": [
+      {
+        "id": "refuse",
+        "text": "A capacitated adult refuses a transfusion after understanding the bleeding risk.",
+        "rationale": "Honoring that refusal is autonomy. Believing the transfusion would help does not override the choice."
+      },
+      {
+        "id": "truth",
+        "text": "The nurse is tempted to say a new test was normal so the client stays calm. The test was not normal.",
+        "rationale": "A calming lie fails veracity. The client needs the truth in words they can use."
+      },
+      {
+        "id": "bed",
+        "text": "One ICU bed is open. Two clients need it. The nurse likes one family better.",
+        "rationale": "Justice uses clinical need, not preference, when a resource is scarce."
+      },
+      {
+        "id": "pain",
+        "text": "After a capacitated refusal of surgery, the nurse still treats pain and offers the alternatives that are allowed.",
+        "rationale": "That is beneficence without forcing the refused operation. It is not abandonment."
+      }
+    ],
+    "correct": {
+      "refuse": "auto",
+      "truth": "ver",
+      "bed": "just",
+      "pain": "ben"
+    }
+  },
+  {
+    "id": "b10-moc-07",
+    "type": "bowtie",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 4,
+    "specialty": "med-surg",
+    "tags": ["consent", "capacity"],
+    "stem": "The nurse is caring for a client who signed a procedure consent yesterday while alert. This morning the client is sedated, not oriented, and cannot say what procedure is planned. Transport to the procedure room is waiting. Which actions, condition, and parameters should the nurse choose?",
+    "rationale": "Capacity can change with sedation. A signature from yesterday does not prove the client can decide this morning. The nurse holds transport and calls the provider. A scheduled case is not turned into emergency consent just because the clock is moving, and a sedated nod is not a new consent.",
+    "actions": [
+      {
+        "id": "a1",
+        "text": "Hold transport to the procedure room.",
+        "rationale": "The client cannot currently say what is planned. Transport waits until that is resolved."
+      },
+      {
+        "id": "a2",
+        "text": "Call the provider and report the change in orientation.",
+        "rationale": "The provider has to know the client is sedated and not oriented before the procedure goes ahead."
+      },
+      {
+        "id": "a3",
+        "text": "Send the client because yesterday's form is still signed.",
+        "rationale": "Yesterday's signature does not prove capacity this morning."
+      },
+      {
+        "id": "a4",
+        "text": "Ask a relative to sign a new consent while the client is sedated.",
+        "rationale": "A relative's signature is not the fix when the question is the client's current capacity and the procedure is not an emergency with no decision-maker available."
+      },
+      {
+        "id": "a5",
+        "text": "Coach the client to nod so the schedule can stay on time.",
+        "rationale": "A coached nod from a sedated client is not an informed choice."
+      }
+    ],
+    "conditions": [
+      {
+        "id": "c1",
+        "text": "The client lacks capacity this morning, so yesterday's signature is not enough to proceed.",
+        "rationale": "Sedation and disorientation mean the client cannot understand and choose right now."
+      },
+      {
+        "id": "c2",
+        "text": "The hospital admission form from yesterday covers this procedure.",
+        "rationale": "Admission does not authorize a later procedure."
+      },
+      {
+        "id": "c3",
+        "text": "A tight schedule makes this an emergency consent.",
+        "rationale": "Emergency consent is for serious harm if treatment waits and no authorized person is available. A clock is not that emergency."
+      },
+      {
+        "id": "c4",
+        "text": "Any signed form remains valid for the whole stay no matter the client's condition.",
+        "rationale": "Capacity can come and go. The morning assessment matters."
+      }
+    ],
+    "parameters": [
+      {
+        "id": "p1",
+        "text": "Whether the client is oriented and can name the procedure.",
+        "rationale": "Orientation and understanding are the capacity checks that changed overnight."
+      },
+      {
+        "id": "p2",
+        "text": "Whether a legal decision-maker is available if the client cannot decide.",
+        "rationale": "If the client cannot decide, the team looks for the authorized person before using emergency consent."
+      },
+      {
+        "id": "p3",
+        "text": "How many cases are still on the procedure board.",
+        "rationale": "The board shows workload. It does not show this client's capacity."
+      },
+      {
+        "id": "p4",
+        "text": "The time the admission form was signed.",
+        "rationale": "The admission time is not the parameter for this morning's procedure consent."
+      },
+      {
+        "id": "p5",
+        "text": "Whether the transporter has already arrived.",
+        "rationale": "Transport being ready does not restore capacity."
+      }
+    ],
+    "correct": {
+      "actions": ["a1", "a2"],
+      "condition": "c1",
+      "parameters": ["p1", "p2"]
+    }
+  },
+  {
+    "id": "b10-moc-08",
+    "type": "dropdown-rationale",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 3,
+    "specialty": "med-surg",
+    "tags": ["float", "scope"],
+    "stem": "The nurse has been floated to a unit and is asked to perform a peritoneal dialysis exchange. The nurse has never been trained to do one. Which action and reason should the nurse choose?",
+    "rationale": "A task can sit inside an RN license and still be unsafe if the nurse was never trained for that equipment. The nurse says so and asks for a different assignment or a trained partner. Guessing at the exchange is not the brave choice.",
+    "pairs": [
+      {
+        "id": "p1",
+        "prompt": "The nurse should",
+        "actionId": "act",
+        "reasonId": "why",
+        "bridge": "because",
+        "actions": [
+          {
+            "id": "ask",
+            "text": "tell the charge nurse and ask for a different assignment or a trained partner",
+            "rationale": "Naming the gap and getting a trained person protects the client."
+          },
+          {
+            "id": "try",
+            "text": "do the exchange alone and read the manual if fluid will not drain",
+            "rationale": "A manual after a problem starts is late. The exchange needs training before it begins."
+          },
+          {
+            "id": "ap",
+            "text": "ask the assistive person to perform the exchange while the nurse watches from the doorway",
+            "rationale": "Watching from the door does not make an untrained exchange safe, and this is not an assistive-person task."
+          }
+        ],
+        "reasons": [
+          {
+            "id": "train",
+            "text": "the nurse has never been trained to manage that exchange",
+            "rationale": "Lack of training is the reason to decline this particular task."
+          },
+          {
+            "id": "brave",
+            "text": "trying an unfamiliar device shows commitment on a short-staffed day",
+            "rationale": "Short staffing does not turn an untrained exchange into a safe one."
+          },
+          {
+            "id": "license",
+            "text": "any task an RN license allows is safe for every RN on every unit",
+            "rationale": "The license is not the same as facility training for a specific device."
+          }
+        ]
+      }
+    ],
+    "correct": {
+      "act": "ask",
+      "why": "train"
+    }
+  },
+  {
+    "id": "b10-moc-09",
+    "type": "multiple-choice",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 4,
+    "specialty": "med-surg",
+    "tags": ["code-status"],
+    "stem": "The nurse finds a client with no pulse and no normal breathing. The order says do not intubate. It does not say do not resuscitate. What should the nurse do?",
+    "rationale": "A do-not-intubate order is narrower than a full do-not-resuscitate order. The nurse reads the order that is actually written. Compressions and the code team still proceed. Intubation is not added.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Call the code team and start compressions. Do not intubate.",
+        "rationale": "No pulse is a code. The written limit is intubation, not all resuscitation."
+      },
+      {
+        "id": "b",
+        "text": "Withhold compressions, because an intubation limit is treated as a full resuscitation limit.",
+        "rationale": "The two orders are not the same. This chart does not contain a do-not-resuscitate order."
+      },
+      {
+        "id": "c",
+        "text": "Intubate first, because no pulse always requires a breathing tube before compressions.",
+        "rationale": "Compressions start for no pulse. This client's order specifically says not to intubate."
+      },
+      {
+        "id": "d",
+        "text": "Give the scheduled oral medicines and recheck the pulse at the next routine time.",
+        "rationale": "Routine medicines and a later pulse check are for a client who has a pulse. This client does not."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b10-moc-10",
+    "type": "highlight-text",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 3,
+    "specialty": "fundamentals",
+    "tags": ["handoff"],
+    "stem": "The nurse is reviewing how a shift handoff was done. Select the part that is unsafe.",
+    "rationale": "A handoff needs allergies, code status, what is due, and plain directions for the assistive person. Doing that report in an open hallway, with the client's name and diagnosis, lets visitors hear identifiers they should not. The content of the report can still be the right content.",
+    "segments": [
+      {"text": "Shift handoff. "},
+      {
+        "id": "hall",
+        "text": "The report was given in the open hallway, including the client's name and diagnosis, while visitors stood nearby. ",
+        "selectable": true,
+        "rationale": "Visitors should not hear identifiers and the diagnosis. The handoff moves to a quiet place."
+      },
+      {
+        "id": "facts",
+        "text": "Allergies, code status, and the next antibiotic time were included. ",
+        "selectable": true,
+        "rationale": "Those facts belong in a handoff. This sentence is not the unsafe part."
+      },
+      {
+        "id": "walk",
+        "text": "The assistive person was told the client may walk to the bathroom and must stop and call if dizzy. ",
+        "selectable": true,
+        "rationale": "A plain direction and a stop point are appropriate delegation. This sentence is not the unsafe part."
+      },
+      {"text": "The receiver repeated the heart rate."}
+    ],
+    "correct": ["hall"]
+  },
+  {
+    "id": "b10-moc-11",
+    "type": "multiple-choice",
+    "category": "safe-effective-care",
+    "subcategory": "management-of-care",
+    "difficulty": 3,
+    "specialty": "med-surg",
+    "tags": ["ethics", "veracity"],
+    "stem": "The nurse knows a new test result is abnormal. A colleague says to tell the client the result was normal so the client stays calm. What should the nurse do?",
+    "rationale": "Veracity means telling the truth. A calming lie fails that duty and usually fails autonomy too. The nurse tells the truth in words the client can use and stays for questions. Waiting for a favorite family member before any truth, or charting the real result while saying the opposite, splits the record from the client.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Tell the client the result in plain words and stay to answer questions.",
+        "rationale": "The client hears the truth and is not left alone with it. Calm is not a reason to invent a normal result."
+      },
+      {
+        "id": "b",
+        "text": "Say the result was normal, because keeping the client calm is the higher duty.",
+        "rationale": "A lie can feel kind. It is not the way this result is handled."
+      },
+      {
+        "id": "c",
+        "text": "Chart the abnormal result and tell the client it was normal until the family arrives.",
+        "rationale": "The chart and the client then disagree. The family arrival does not justify the lie."
+      },
+      {
+        "id": "d",
+        "text": "Post the result on the board in the hallway so the client can read it later.",
+        "rationale": "The client does need the information. A hallway board exposes it to other people."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b10-saf-01",
+    "type": "multiple-choice",
+    "category": "safe-effective-care",
+    "subcategory": "safety-infection",
+    "difficulty": 4,
+    "specialty": "med-surg",
+    "tags": ["sterile", "central-line"],
+    "stem": "The nurse is changing a central-line dressing. A glove that touched the outer wrapper then touches the catheter hub. What should the nurse do?",
+    "rationale": "If sterile technique breaks, the dressing change starts over with new supplies. Tape does not restore a hub that was touched. Finishing because the family is watching, or putting the old dressing back on, leaves the site unprotected or contaminated.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Stop and redo the dressing with new sterile supplies.",
+        "rationale": "The touched hub is treated as contaminated. A new sterile setup is the restart."
+      },
+      {
+        "id": "b",
+        "text": "Tape the touched spot and finish with the supplies already open.",
+        "rationale": "Tape can hold a dressing that is still sterile. It does not clean a hub that was already touched."
+      },
+      {
+        "id": "c",
+        "text": "Finish with the open kit so the family does not have to wait.",
+        "rationale": "A waiting family is a real pressure. It does not repair the broken field."
+      },
+      {
+        "id": "d",
+        "text": "Replace the old dressing and wait until the next scheduled change.",
+        "rationale": "The old dressing is not a new sterile cover. Waiting leaves the problem in place."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b10-saf-02",
+    "type": "sata",
+    "category": "safe-effective-care",
+    "subcategory": "safety-infection",
+    "difficulty": 3,
+    "specialty": "med-surg",
+    "tags": ["catheter"],
+    "stem": "The nurse is caring for a client with an indwelling urinary catheter that is still needed for retention. Which actions should the nurse use? Select all that apply.",
+    "rationale": "A catheter stays in only while there is a reason. The system stays closed, and the bag stays below the bladder and off the floor. Leaving it until discharge for convenience, or opening the system so the client can walk more easily, raises infection risk.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Keep the drainage bag below the bladder and off the floor.",
+        "rationale": "That position lets urine drain and keeps the bag from sitting on the floor."
+      },
+      {
+        "id": "b",
+        "text": "Keep the system closed.",
+        "rationale": "A closed system is part of preventing a catheter infection."
+      },
+      {
+        "id": "c",
+        "text": "Plan to remove the catheter when the reason for it is gone.",
+        "rationale": "The catheter comes out when it is no longer needed. The reason is rechecked."
+      },
+      {
+        "id": "d",
+        "text": "Leave the catheter in until discharge so the client does not have to use a urinal.",
+        "rationale": "Convenience is not a reason to keep a catheter."
+      },
+      {
+        "id": "e",
+        "text": "Disconnect the tubing during walks so the bag is easier to carry.",
+        "rationale": "Opening the system for a walk breaks the closed drainage that protects the client."
+      }
+    ],
+    "correct": ["a", "b", "c"]
+  },
+  {
+    "id": "b10-saf-03",
+    "type": "ordered-response",
+    "category": "safe-effective-care",
+    "subcategory": "safety-infection",
+    "difficulty": 3,
+    "specialty": "med-surg",
+    "tags": ["hazardous-drug"],
+    "stem": "The nurse is about to give an intravenous hazardous drug and has not given this drug before. Place the actions in order.",
+    "rationale": "Training is confirmed before the bag is touched. The policy's gown and gloves go on before handling. The client, drug, and dose are checked. The spill kit is in the room before the infusion starts. Bare-hand carrying and fetching the kit after a spill reverse that order.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Confirm this nurse has been trained to give the drug, and decline the assignment if that training is missing.",
+        "rationale": "An untrained nurse does not start a hazardous infusion in order to learn it on the client."
+      },
+      {
+        "id": "b",
+        "text": "Put on the gown and gloves the policy names before touching the bag.",
+        "rationale": "The bag is not moved with bare hands, even to the next counter."
+      },
+      {
+        "id": "c",
+        "text": "Check the client, the drug, and the dose against the medication record.",
+        "rationale": "The usual medication check still happens before the drug runs."
+      },
+      {
+        "id": "d",
+        "text": "Start the infusion only after the spill kit is in the room.",
+        "rationale": "The kit is ready before the drug is running, not after a spill has spread."
+      }
+    ],
+    "correct": ["a", "b", "c", "d"]
+  },
+  {
+    "id": "b10-saf-04",
+    "type": "highlight-text",
+    "category": "safe-effective-care",
+    "subcategory": "safety-infection",
+    "difficulty": 3,
+    "specialty": "med-surg",
+    "tags": ["hazardous-drug"],
+    "stem": "The nurse is reviewing a note about an intravenous hazardous drug. Select the part that is unsafe.",
+    "rationale": "A hazardous-drug bag is not carried with bare hands. Having the spill kit in the room, wearing the policy gown and gloves during the infusion, and checking identity are appropriate.",
+    "segments": [
+      {"text": "Hazardous-drug note. "},
+      {
+        "id": "bare",
+        "text": "The bag was carried to the next counter with bare hands. ",
+        "selectable": true,
+        "rationale": "Bare hands are not how this bag is moved, even for a short distance."
+      },
+      {
+        "id": "kit",
+        "text": "The spill kit was in the room before the infusion started. ",
+        "selectable": true,
+        "rationale": "The kit belongs in the room before the drug runs. This sentence is not the unsafe part."
+      },
+      {
+        "id": "ppe",
+        "text": "The nurse wore the policy gown and gloves while the infusion ran, and identity was checked. ",
+        "selectable": true,
+        "rationale": "The specified equipment and the identity check are appropriate. This sentence is not the unsafe part."
+      },
+      {"text": "The rate matched the order."}
+    ],
+    "correct": ["bare"]
+  },
+  {
+    "id": "b10-saf-05",
+    "type": "matrix-mc",
+    "category": "safe-effective-care",
+    "subcategory": "safety-infection",
+    "difficulty": 3,
+    "specialty": "med-surg",
+    "tags": ["rapid-response", "code"],
+    "stem": "The nurse is choosing the call. For each client, choose the best response.",
+    "rationale": "A rapid response is for a client who is getting worse and still has a pulse. A code is for no pulse or no breathing. A stable client who needs a due oral analgesic stays on the current plan. Waiting for an arrest because the blood pressure still looks acceptable misses the early call.",
+    "columns": [
+      {"id": "rr", "text": "Rapid response"},
+      {"id": "code", "text": "Code for no pulse"},
+      {"id": "stay", "text": "Continue the current plan"}
+    ],
+    "rows": [
+      {
+        "id": "pulse",
+        "text": "No pulse and no normal breathing.",
+        "rationale": "No pulse is a code. Compressions and the defibrillator are the call, not a rapid response alone."
+      },
+      {
+        "id": "worse",
+        "text": "A pulse is present. The respiratory rate has climbed to 32 and the client is newly confused. Blood pressure is 118/70.",
+        "rationale": "The client is worse and still has a pulse. A rapid response is the call. A normal-range pressure does not cancel it."
+      },
+      {
+        "id": "pain",
+        "text": "Pain is 3 out of 10, vital signs match the last set, and an oral analgesic is due.",
+        "rationale": "This client needs the due analgesic and routine care. The situation is not a rapid response or a code."
+      }
+    ],
+    "correct": {
+      "pulse": "code",
+      "worse": "rr",
+      "pain": "stay"
+    }
+  },
+  {
+    "id": "b10-saf-06",
+    "type": "multiple-choice",
+    "category": "safe-effective-care",
+    "subcategory": "safety-infection",
+    "difficulty": 2,
+    "specialty": "med-surg",
+    "tags": ["fire", "oxygen", "easy"],
+    "stem": "The nurse sees a small flame in a trash can in a room where a client is using oxygen. The client can walk. What should the nurse do first?",
+    "rationale": "Oxygen and a flame do not mix. The client is moved away from the flame first. The zone shutoff is not thrown for the whole hospital without knowing who else depends on that oxygen. Turning the oxygen up feeds the fire.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Move the client away from the flame and keep the oxygen flow from pointing at the fire.",
+        "rationale": "The person in immediate danger comes out first. Oxygen is not left flowing toward the flame."
+      },
+      {
+        "id": "b",
+        "text": "Shut off the oxygen for the entire hospital zone before moving the client.",
+        "rationale": "A zone shutoff can be right when the nurse knows who depends on that oxygen. It is not the first move, and it is not done blindly for the whole zone."
+      },
+      {
+        "id": "c",
+        "text": "Activate the alarm and leave the client in the room until the fire team arrives.",
+        "rationale": "The alarm is part of the response. Leaving the client beside the flame until a team arrives skips the rescue."
+      },
+      {
+        "id": "d",
+        "text": "Turn the oxygen up so the client can breathe while the trash can keeps burning.",
+        "rationale": "More oxygen feeds a flame. It is not the way to protect breathing in a fire."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b10-saf-07",
+    "type": "multiple-choice",
+    "category": "safe-effective-care",
+    "subcategory": "safety-infection",
+    "difficulty": 3,
+    "specialty": "med-surg",
+    "tags": ["hazardous-drug", "pregnancy"],
+    "stem": "The nurse who is pregnant is assigned to administer intravenous chemotherapy. What should the nurse do?",
+    "rationale": "Pregnant staff follow the occupational rule for hazardous drugs. The nurse asks before accepting that assignment. Refusing every client for the rest of the pregnancy is broader than the question. Giving the drug first and asking later skips the rule that applies before the bag is handled.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ask about the occupational rule for pregnant staff before accepting this assignment.",
+        "rationale": "The question is settled before the hazardous drug is handled, not after the infusion has started."
+      },
+      {
+        "id": "b",
+        "text": "Accept the assignment, because pregnancy does not change handling of any drug.",
+        "rationale": "Many drugs are given in pregnancy. Hazardous drugs have a separate occupational rule that has to be checked."
+      },
+      {
+        "id": "c",
+        "text": "Give this infusion with the usual gloves, then ask occupational health afterward.",
+        "rationale": "Asking afterward leaves the exposure already done. The ask comes first."
+      },
+      {
+        "id": "d",
+        "text": "Refuse all client care until after delivery.",
+        "rationale": "The limit is the hazardous assignment, not every client on the unit."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b10-hpm-01",
+    "type": "multiple-choice",
+    "category": "health-promotion",
+    "subcategory": "health-promotion",
+    "difficulty": 3,
+    "specialty": "maternity",
+    "tags": ["newborn", "priority"],
+    "stem": "The nurse is checking four newborns. Which baby should the nurse see first?",
+    "rationale": "A blue trunk is not the normal early color change. Blue hands and feet with a pink body can be ordinary at first. A feeding question and a parent asking about vitamin K are real and can follow.",
+    "options": [
+      {
+        "id": "a",
+        "text": "A baby with a blue trunk who is grunting.",
+        "rationale": "A blue trunk plus grunting is a breathing and color emergency. This baby is first."
+      },
+      {
+        "id": "b",
+        "text": "A baby with blue hands and feet, a pink body, and a strong cry.",
+        "rationale": "Blue hands and feet with a pink body can be normal early. The cry and the pink trunk are reassuring next to a blue trunk."
+      },
+      {
+        "id": "c",
+        "text": "A baby who is skin to skin and whose parent has a question about the next feeding.",
+        "rationale": "Feeding teaching matters. It does not outrank a blue trunk and grunting."
+      },
+      {
+        "id": "d",
+        "text": "A baby who is pink and whose parent wants the reason for the vitamin K injection explained.",
+        "rationale": "The explanation should happen. It can wait behind the baby who is grunting with a blue trunk."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b10-hpm-02",
+    "type": "dropdown-cloze",
+    "category": "health-promotion",
+    "subcategory": "health-promotion",
+    "difficulty": 3,
+    "specialty": "maternity",
+    "tags": ["newborn", "identification"],
+    "stem": "The nurse is teaching a new colleague about newborn identification bands. Complete the statement.",
+    "rationale": "Bands go on before the baby and the birth parent are separated. They are checked every time the pair is reunited. A band placed only at discharge, or checked only if someone asks, misses the point of the bands.",
+    "parts": [
+      {
+        "kind": "text",
+        "text": "Identification bands are placed "
+      },
+      {
+        "kind": "blank",
+        "id": "when",
+        "aria": "when bands are placed",
+        "options": [
+          {
+            "id": "before",
+            "text": "before the baby and the birth parent are separated",
+            "rationale": "The bands are on before the first separation."
+          },
+          {
+            "id": "discharge",
+            "text": "only at discharge, after all separations are finished",
+            "rationale": "Waiting until discharge leaves the earlier separations unchecked."
+          },
+          {
+            "id": "optional",
+            "text": "only if the parent asks for them",
+            "rationale": "Bands are routine identification, not an optional extra."
+          }
+        ]
+      },
+      {
+        "kind": "text",
+        "text": ", and the nurse checks them "
+      },
+      {
+        "kind": "blank",
+        "id": "check",
+        "aria": "when bands are checked",
+        "options": [
+          {
+            "id": "every",
+            "text": "every time the baby and the birth parent are reunited",
+            "rationale": "Each reunion is a check, not only the first one."
+          },
+          {
+            "id": "once",
+            "text": "once, at the first bath, and then never again",
+            "rationale": "One check does not cover later reunions."
+          },
+          {
+            "id": "visitor",
+            "text": "only when a visitor requests a photo",
+            "rationale": "A photo request is not the identification schedule."
+          }
+        ]
+      },
+      {"kind": "text", "text": "."}
+    ],
+    "correct": {"when": "before", "check": "every"}
+  },
+  {
+    "id": "b10-hpm-03",
+    "type": "multiple-choice",
+    "category": "health-promotion",
+    "subcategory": "health-promotion",
+    "difficulty": 3,
+    "specialty": "maternity",
+    "tags": ["newborn", "temperature"],
+    "stem": "The nurse is caring for a newborn who is cold, jittery, and too sleepy to feed. What should the nurse do first?",
+    "rationale": "A cold baby can become hypoglycemic and can look septic. The nurse warms the baby first, feeds early as the protocol allows, and reports a baby who is jittery, cold, or too sleepy to feed. This site does not use one glucose number for every nursery.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Warm the baby, then feed early if the protocol allows, and report the cold, jittery, sleepy picture.",
+        "rationale": "Warmth comes first. The report and an early feed follow the nursery protocol rather than a single memorized glucose cutoff."
+      },
+      {
+        "id": "b",
+        "text": "Give a bottle of plain water and keep the baby in a wet blanket so cooling continues.",
+        "rationale": "A wet baby loses heat. Plain water is not the feed, and more cooling is the wrong direction."
+      },
+      {
+        "id": "c",
+        "text": "Wait until the next routine vital signs because a quiet baby is a content baby.",
+        "rationale": "Quiet can be exhaustion. A cold, jittery, sleepy baby is not left until the next round."
+      },
+      {
+        "id": "d",
+        "text": "Give the parent a car-seat pamphlet and reassess the temperature at the next feeding.",
+        "rationale": "Car-seat teaching can happen later. It does not warm a cold, jittery, sleepy baby now."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b10-hpm-04",
+    "type": "multiple-choice",
+    "category": "health-promotion",
+    "subcategory": "health-promotion",
+    "difficulty": 3,
+    "specialty": "maternity",
+    "tags": ["safe-sleep"],
+    "stem": "The nurse walks in and finds a parent asleep on the couch with the newborn on the parent's chest. What should the nurse do?",
+    "rationale": "Safe sleep is on the back, in the baby's own bare space, in the parent's room. A parent asleep with the baby on a couch is a situation to redesign. Scolding and walking away leaves the same risk in place.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Help move the baby to a bare bassinet on the back, in the parent's room, and stay until that is done.",
+        "rationale": "The setup changes now. The parent is helped, not lectured and left."
+      },
+      {
+        "id": "b",
+        "text": "Leave them on the couch so the parent is not disturbed.",
+        "rationale": "Uninterrupted sleep on a couch with a newborn is the risk. The nurse does not walk away from it."
+      },
+      {
+        "id": "c",
+        "text": "Add a pillow and a loose blanket so the baby looks warmer on the couch.",
+        "rationale": "Pillows and loose blankets are not part of safe sleep, on a couch or in a crib."
+      },
+      {
+        "id": "d",
+        "text": "Scold the parent and leave the room without moving the baby.",
+        "rationale": "Shame does not move the baby to a safe surface. The nurse redesigns the moment."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b10-hpm-05",
+    "type": "multiple-choice",
+    "category": "health-promotion",
+    "subcategory": "health-promotion",
+    "difficulty": 3,
+    "specialty": "maternity",
+    "tags": ["newborn"],
+    "stem": "The nurse is caring for a newborn who was crying and is now limp, will not feed, and has had no wet diaper. What should the nurse do?",
+    "rationale": "A baby who was crying and is now limp needs the nurse. Poor feeding and fewer wet diapers than expected for the age in hours are reported. A content, pink, feeding baby is a different picture.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Stay with the baby, support warmth and breathing, and report the limpness, the missed feed, and the dry diaper now.",
+        "rationale": "The change from crying to limp, plus no feed and no wet diaper, is reported now."
+      },
+      {
+        "id": "b",
+        "text": "Let the baby sleep, because quiet after crying means the baby is content.",
+        "rationale": "Quiet after crying can be exhaustion. Limp and not feeding is not contentment."
+      },
+      {
+        "id": "c",
+        "text": "Offer a pacifier and recheck the diaper at the next shift.",
+        "rationale": "A pacifier does not replace a feed or a report. The next shift is too late for this change."
+      },
+      {
+        "id": "d",
+        "text": "Start a teaching session about car seats and finish the assessment afterward.",
+        "rationale": "Car-seat teaching is discharge work. It waits until this baby has been seen."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b10-hpm-06",
+    "type": "multiple-choice",
+    "category": "health-promotion",
+    "subcategory": "health-promotion",
+    "difficulty": 2,
+    "specialty": "maternity",
+    "tags": ["newborn", "easy"],
+    "stem": "The nurse is teaching a new parent about a newborn's color in the first hour. Which statement should the nurse use?",
+    "rationale": "Blue hands and feet with a pink body can be normal early. A blue trunk is reported. Starting compressions for blue hands in a crying pink baby, or ignoring all blue color, misses that difference.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Blue hands and feet with a pink body can be normal early. A blue trunk should be reported.",
+        "rationale": "That is the color distinction used in the first hours."
+      },
+      {
+        "id": "b",
+        "text": "A blue trunk with pink hands is the expected pattern until the first feeding.",
+        "rationale": "The pattern is the other way around. A blue trunk is not the expected early finding."
+      },
+      {
+        "id": "c",
+        "text": "Any blue color can wait until the next day's visit.",
+        "rationale": "Waiting a day is not the plan for a blue trunk. Blue hands with a pink body are the finding that can be ordinary."
+      },
+      {
+        "id": "d",
+        "text": "Blue hands in a crying baby with a pink body mean chest compressions should start.",
+        "rationale": "Compressions are for no pulse. Blue hands with a pink body and a cry are not that emergency."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b10-psi-01",
+    "type": "multiple-choice",
+    "category": "psychosocial",
+    "subcategory": "psychosocial",
+    "difficulty": 3,
+    "specialty": "psych",
+    "tags": ["communication", "psychosis"],
+    "stem": "The nurse is caring for a client who says the television is giving orders to hurt people. What should the nurse say?",
+    "rationale": "The nurse does not agree that the television is talking and does not mock the belief. The nurse names the fear and orients to what is shared: the nurse does not hear an order, and the client is safe here.",
+    "options": [
+      {
+        "id": "a",
+        "text": "\"That frightens you. I do not hear an order. You are safe here with me.\"",
+        "rationale": "The fear is acknowledged. The nurse does not join the belief or ridicule it."
+      },
+      {
+        "id": "b",
+        "text": "\"I agree that the television is speaking, so you will feel believed.\"",
+        "rationale": "Joining the belief is not orientation. The nurse can name the fear without agreeing that an order was given."
+      },
+      {
+        "id": "c",
+        "text": "\"That is a silly thing for a television to say.\"",
+        "rationale": "Mocking the belief shuts the client down and does not address the fear."
+      },
+      {
+        "id": "d",
+        "text": "\"Tell me why you think a television can talk, and then we will list your mistakes.\"",
+        "rationale": "A why question plus a list of mistakes feels like an interrogation. It does not orient the client."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b10-psi-02",
+    "type": "sata",
+    "category": "psychosocial",
+    "subcategory": "psychosocial",
+    "difficulty": 3,
+    "specialty": "med-surg",
+    "tags": ["end-of-life", "hospice"],
+    "stem": "The nurse is caring for a client who has a do-not-resuscitate order and is receiving hospice care. The client is short of breath and an opioid is ordered for air hunger. Which actions should the nurse take? Select all that apply.",
+    "rationale": "Opioids for air hunger are given when ordered. A do-not-resuscitate order still includes mouth care and turning. The client can revoke the hospice choice. The opioid is not held because someone might blame a last dose, and comfort care is not cancelled by the code order.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Give the ordered opioid for air hunger.",
+        "rationale": "The ordered drug treats breathlessness. Fear that a last dose will be blamed is not a reason to withhold it."
+      },
+      {
+        "id": "b",
+        "text": "Continue mouth care and turning.",
+        "rationale": "Those are part of care even when resuscitation will not be started."
+      },
+      {
+        "id": "c",
+        "text": "Remind the team that the client can revoke the hospice choice.",
+        "rationale": "The client can change the goal of care. Hospice is not a locked decision."
+      },
+      {
+        "id": "d",
+        "text": "Hold the opioid so the last dose cannot be questioned.",
+        "rationale": "Withholding the ordered opioid leaves the air hunger untreated."
+      },
+      {
+        "id": "e",
+        "text": "Stop mouth care because the client is not a full code.",
+        "rationale": "Mouth care continues. Code status does not end comfort care."
+      }
+    ],
+    "correct": ["a", "b", "c"]
+  },
+  {
+    "id": "b10-psi-03",
+    "type": "multiple-choice",
+    "category": "psychosocial",
+    "subcategory": "psychosocial",
+    "difficulty": 4,
+    "specialty": "peds",
+    "tags": ["abuse"],
+    "stem": "The nurse suspects a child is being hurt. The parent who is the suspected person is at the sink in the room. What should the nurse do?",
+    "rationale": "The nurse reports the suspicion. Proof is not required, and the nurse does not investigate like a detective. The suspected person is not confronted in the room. The child is not questioned about the injuries with that person standing there.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Make the report the law requires for this suspicion, and do not confront the parent in the room.",
+        "rationale": "Suspicion is enough to report. Confrontation in the room is not the nurse's investigation."
+      },
+      {
+        "id": "b",
+        "text": "Wait to report until there is proof that would hold up in court.",
+        "rationale": "The nurse does not need to prove the suspicion before reporting it."
+      },
+      {
+        "id": "c",
+        "text": "Ask the child to describe the injuries while the parent listens at the sink.",
+        "rationale": "Questions about harm are not asked with the suspected person in the room."
+      },
+      {
+        "id": "d",
+        "text": "Tell the parent the nurse's suspicion and ask the parent to explain it now.",
+        "rationale": "Confronting the suspected person in the room is not the reporting step."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b10-psi-04",
+    "type": "ordered-response",
+    "category": "psychosocial",
+    "subcategory": "psychosocial",
+    "difficulty": 3,
+    "specialty": "med-surg",
+    "tags": ["abuse"],
+    "stem": "The nurse is caring for a capacitated adult who may be hurt by a partner. The partner is in the room. Place the actions in order.",
+    "rationale": "The nurse speaks with the client in private, documents injuries in factual words, and offers a plan and a number. The partner is not confronted in the room. A promise of safety the nurse cannot deliver is not the last step.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ask the partner to step out so the nurse can speak with the client alone.",
+        "rationale": "The question about harm is asked in private, not at the sink with the partner present."
+      },
+      {
+        "id": "b",
+        "text": "Ask what happened and listen without confronting the partner.",
+        "rationale": "The client is believed enough to be offered help. The partner is not brought back in for a confrontation."
+      },
+      {
+        "id": "c",
+        "text": "Document the injuries in factual words.",
+        "rationale": "The record describes what is seen. It does not editorialize."
+      },
+      {
+        "id": "d",
+        "text": "Offer a safety plan and a contact number, and follow the reporting rule where you practice.",
+        "rationale": "Help is offered. What may be reported without the client's consent follows the local rule for a capacitated adult."
+      }
+    ],
+    "correct": ["a", "b", "c", "d"]
+  },
+  {
+    "id": "b10-psi-05",
+    "type": "multiple-choice",
+    "category": "psychosocial",
+    "subcategory": "psychosocial",
+    "difficulty": 3,
+    "specialty": "psych",
+    "tags": ["grief"],
+    "stem": "The nurse is caring for a client two weeks after a spouse's death. The client says, \"I keep expecting them to walk in.\" What should the nurse do?",
+    "rationale": "Two weeks after a death, expecting the person to walk in can be ordinary grief. The nurse sits, uses the spouse's name, and asks what would help today. The nurse does not tell the client to move on, and does not treat one sad sentence as a diagnosis of complicated grief.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sit with the client, use the spouse's name, and ask what would help today.",
+        "rationale": "Presence and a practical question match ordinary grief at two weeks."
+      },
+      {
+        "id": "b",
+        "text": "Tell the client that two weeks is long enough and it is time to move on.",
+        "rationale": "Grief is not a schedule the nurse assigns. Moving on is not the response."
+      },
+      {
+        "id": "c",
+        "text": "Arrange a psychiatric admission today because expecting the spouse is always a psychosis.",
+        "rationale": "Expecting the person to walk in can be ordinary at two weeks. One sentence is not a psychosis diagnosis."
+      },
+      {
+        "id": "d",
+        "text": "Change the subject to weekend plans so the client stops thinking about the death.",
+        "rationale": "Changing the subject is about the nurse's discomfort. The client just named the loss."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b10-psi-06",
+    "type": "multiple-choice",
+    "category": "psychosocial",
+    "subcategory": "psychosocial",
+    "difficulty": 2,
+    "specialty": "psych",
+    "tags": ["communication", "easy"],
+    "stem": "The nurse is caring for a client who says, \"I will never get better.\" Which response should the nurse use?",
+    "rationale": "The nurse stays with the sentence and asks what that is like today. A long story about the nurse's own life makes the client take care of the nurse. False reassurance and a string of closed questions do not explore the feeling.",
+    "options": [
+      {
+        "id": "a",
+        "text": "\"You feel hopeless right now. What is that like today?\"",
+        "rationale": "The feeling is named and one open question follows. The nurse then waits."
+      },
+      {
+        "id": "b",
+        "text": "\"Everything will be fine by next week.\"",
+        "rationale": "That reassurance closes the feeling instead of hearing it."
+      },
+      {
+        "id": "c",
+        "text": "Ask a series of yes-or-no questions about sleep, meals, and visitors without pausing.",
+        "rationale": "Closed questions in a string feel like an interrogation. One open question is the better start."
+      },
+      {
+        "id": "d",
+        "text": "Tell a long story about the nurse's own divorce so the client feels less alone.",
+        "rationale": "The nurse's story makes the client care for the nurse. It is not the response."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b10-bcc-01",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "basic-care",
+    "difficulty": 3,
+    "specialty": "med-surg",
+    "tags": ["hip"],
+    "stem": "The nurse is caring for a client the first day after a posterior hip replacement. The surgeon's order lists the usual posterior limits. Which action should the nurse use?",
+    "rationale": "Until the surgeon lifts them, the usual posterior limits are no bending the hip past a right angle, no crossing the legs, and no turning the toes inward. A low chair that bends the hip past a right angle, crossed ankles, and toes turned in break those limits. The nurse still checks the actual order.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Use a chair that keeps the hip from bending past a right angle, keep the legs uncrossed, and keep the toes from turning inward.",
+        "rationale": "Those are the usual posterior limits while the order is in place."
+      },
+      {
+        "id": "b",
+        "text": "Have the client sit in a low soft chair that bends the hip past a right angle, because it is more comfortable.",
+        "rationale": "Comfort matters. A low chair that breaks the right-angle limit is the position this order avoids."
+      },
+      {
+        "id": "c",
+        "text": "Cross the ankles to keep the new hip from rotating outward.",
+        "rationale": "Crossing the legs is one of the limits. It is not a way to protect the hip."
+      },
+      {
+        "id": "d",
+        "text": "Turn the toes inward when the client stands so the hip stays stable.",
+        "rationale": "Toes turned inward are one of the motions the usual order avoids."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b10-bcc-02",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "basic-care",
+    "difficulty": 3,
+    "specialty": "med-surg",
+    "tags": ["pressure-injury"],
+    "stem": "The nurse finds intact skin over the sacrum that is red and does not blanch. What should the nurse do?",
+    "rationale": "Intact red skin that does not blanch is a stage 1 pressure injury. The nurse offloads it and does not massage the spot. Color alone does not stage a deeper wound, and a barrier cream does not replace taking the pressure off.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Offload the area and do not massage the reddened spot.",
+        "rationale": "Pressure comes off a nonblanchable area. Massage of that spot is not the treatment."
+      },
+      {
+        "id": "b",
+        "text": "Massage the red spot to bring blood back into it.",
+        "rationale": "Massage is sometimes used on well skin. It is not used on a reddened bony spot that does not blanch."
+      },
+      {
+        "id": "c",
+        "text": "Stage the wound as full thickness because the red color is dark.",
+        "rationale": "Stage follows tissue loss, not how dark a bruise looks. This skin is still intact."
+      },
+      {
+        "id": "d",
+        "text": "Leave the client on the sacrum and recheck the color tomorrow.",
+        "rationale": "Tomorrow leaves the pressure in place. Offloading happens now."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b10-bcc-03",
+    "type": "numeric-entry",
+    "category": "physiological",
+    "subcategory": "basic-care",
+    "difficulty": 2,
+    "specialty": "fundamentals",
+    "tags": ["intake", "calculation"],
+    "stem": "The nurse is totaling intake. The client drank 5 oz of broth and 6 oz of water. An intravenous infusion of 150 mL ran in during the same period. Use 30 mL for each ounce. How many milliliters should the nurse record as intake? Round the final answer to a whole number.",
+    "rationale": "Ounces are converted before they are added to the intravenous volume. Five ounces is 150 mL and six ounces is 180 mL. Added to 150 mL, the intake is 480 mL.",
+    "unit": "mL",
+    "answer": 480,
+    "tolerance": 0,
+    "rounding": "nearest whole number",
+    "work": "5 oz times 30 mL equals 150 mL. 6 oz times 30 mL equals 180 mL. 150 plus 180 plus 150 mL of intravenous fluid equals 480 mL."
+  },
+  {
+    "id": "b10-bcc-04",
+    "type": "ordered-response",
+    "category": "physiological",
+    "subcategory": "basic-care",
+    "difficulty": 3,
+    "specialty": "med-surg",
+    "tags": ["pressure-injury", "mobility"],
+    "stem": "The nurse is repositioning a client who cannot turn alone and has a red nonblanchable spot on one heel. Place the actions in order.",
+    "rationale": "The move uses a second person or a lift so skin is not dragged. Heels are kept off the bed. The red spot is offloaded and is not massaged. Dragging and then massaging the spot reverse the protection.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Get a second person or a lift before the turn.",
+        "rationale": "Help or a device comes before the body is moved."
+      },
+      {
+        "id": "b",
+        "text": "Turn the client without dragging the skin across the sheet.",
+        "rationale": "The turn itself avoids a shear injury."
+      },
+      {
+        "id": "c",
+        "text": "Keep both heels off the bed.",
+        "rationale": "Heels are a common pressure site and are floated after the turn."
+      },
+      {
+        "id": "d",
+        "text": "Offload the red heel and leave it unmassaged.",
+        "rationale": "The nonblanchable spot is relieved of pressure. Massage is not added."
+      }
+    ],
+    "correct": ["a", "b", "c", "d"]
+  },
+  {
+    "id": "b10-bcc-05",
+    "type": "highlight-table",
+    "category": "physiological",
+    "subcategory": "basic-care",
+    "difficulty": 3,
+    "specialty": "med-surg",
+    "tags": ["pressure-injury"],
+    "stem": "The nurse is reviewing skin findings. Select the finding that is a stage 1 pressure injury.",
+    "rationale": "Stage 1 is intact skin that is red and does not blanch. Redness that blanches, and intact moist skin without redness, are not that stage. A dark bruise color alone does not set the stage.",
+    "columns": ["Site", "Finding"],
+    "rows": [
+      {
+        "cells": [
+          {"text": "Sacrum"},
+          {
+            "id": "stage1",
+            "text": "Intact skin, red, does not blanch when pressed",
+            "selectable": true,
+            "rationale": "Intact nonblanchable redness is a stage 1 pressure injury."
+          }
+        ]
+      },
+      {
+        "cells": [
+          {"text": "Shoulder"},
+          {
+            "id": "blanch",
+            "text": "Intact skin, red, color returns after the pressure of a finger",
+            "selectable": true,
+            "rationale": "Blanchable redness is not staged as a stage 1 pressure injury."
+          }
+        ]
+      },
+      {
+        "cells": [
+          {"text": "Perineum"},
+          {
+            "id": "moist",
+            "text": "Intact skin, moist from incontinence, no redness",
+            "selectable": true,
+            "rationale": "Moisture needs barrier care. Without nonblanchable redness it is not a stage 1 injury."
+          }
+        ]
+      }
+    ],
+    "correct": ["stage1"]
+  },
+  {
+    "id": "b10-bcc-06",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "basic-care",
+    "difficulty": 2,
+    "specialty": "med-surg",
+    "tags": ["pain", "easy"],
+    "stem": "The nurse is caring for a client who rates pain at 7 out of 10 and asks for the ordered analgesic, which is due. The incision looks neat. The bladder is not full and the sheet is smooth. Respirations are 16. What should the nurse do?",
+    "rationale": "Pain is what the client says it is. A neat incision does not lower the rating. The dose is due and breathing is acceptable, so the analgesic is given. A full bladder or a wrinkled sheet would be fixed too, and neither is present.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Accept the rating of 7 and give the due analgesic.",
+        "rationale": "The client's number stands. The safety check is acceptable and the dose is due."
+      },
+      {
+        "id": "b",
+        "text": "Reassess in two hours, because a neat incision means the pain can wait.",
+        "rationale": "The look of the incision is not a pain score. Delaying a due dose the client requested is less complete."
+      },
+      {
+        "id": "c",
+        "text": "Offer a position change only, and hold the analgesic until the next day.",
+        "rationale": "Position can be added. Holding the due dose until the next day does not treat the report of 7."
+      },
+      {
+        "id": "d",
+        "text": "Chart the pain as mild because the incision looks neat.",
+        "rationale": "A neat incision is not a reason to replace the client's rating with a milder number."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b10-pharm-01",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "pharmacology",
+    "difficulty": 4,
+    "specialty": "med-surg",
+    "tags": ["vancomycin"],
+    "stem": "The nurse is caring for a client on vancomycin for a serious MRSA infection. The protocol uses an AUC/MIC target of 400 to 600, not a trough alone. A colleague wants to hold the next dose because one trough result looks lower than an old trough target. What should the nurse do?",
+    "rationale": "Current guidance monitors vancomycin with the AUC/MIC, target 400 to 600 for serious MRSA infections, rather than a trough alone. The nurse follows the protocol and does not hold or change the dose from a trough rule the protocol does not use.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Follow the AUC/MIC protocol and do not change the dose from the trough alone.",
+        "rationale": "The protocol in use is the AUC target. A single trough is not the hold rule."
+      },
+      {
+        "id": "b",
+        "text": "Hold the dose until the trough reaches an older target of 15 to 20.",
+        "rationale": "A trough range of 15 to 20 is not the teaching used here. The protocol names the AUC target."
+      },
+      {
+        "id": "c",
+        "text": "Give an extra dose now so the trough looks higher on the next draw.",
+        "rationale": "An extra dose is a prescriber decision. It is not how the nurse answers one trough."
+      },
+      {
+        "id": "d",
+        "text": "Skip further levels because the client says they feel better today.",
+        "rationale": "Feeling better does not replace the monitoring the protocol requires."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b10-pharm-02",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "pharmacology",
+    "difficulty": 3,
+    "specialty": "med-surg",
+    "tags": ["antibiotic", "allergy"],
+    "stem": "The nurse is caring for a client who says penicillin has caused nausea in the past. After today's dose the client has hives and wheezing. What should the nurse do first?",
+    "rationale": "Nausea is not the same story as a rash. Hives with wheezing after a dose are treated as a serious reaction. The nurse stops further doses of that drug and gets help for the airway. The next dose is not given because the old complaint was only nausea.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Stop further doses of that drug, support breathing, and get help now.",
+        "rationale": "Hives and wheezing are an emergency. The old nausea history does not make this reaction mild."
+      },
+      {
+        "id": "b",
+        "text": "Give the next dose, because the recorded problem with penicillin was nausea.",
+        "rationale": "Nausea was the old story. The new story is hives and wheezing, which is a different reaction."
+      },
+      {
+        "id": "c",
+        "text": "Offer an antiemetic and recheck the rash at the next medication pass.",
+        "rationale": "An antiemetic treats nausea. It does not treat wheezing and hives, and the next pass is too late."
+      },
+      {
+        "id": "d",
+        "text": "Finish the day's antibiotic course so the organism is fully treated, then report the hives.",
+        "rationale": "Finishing the course matters for an ordinary side effect. It does not come before help for wheezing."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b10-pharm-03",
+    "type": "sata",
+    "category": "physiological",
+    "subcategory": "pharmacology",
+    "difficulty": 3,
+    "specialty": "med-surg",
+    "tags": ["transfusion"],
+    "stem": "The nurse is preparing a red-cell transfusion. Which actions should the nurse take? Select all that apply.",
+    "rationale": "Two qualified people match the blood to the client. The nurse stays for the first minutes. Back pain, fever, and a falling pressure mean the blood stops, the vein is kept open with normal saline through new tubing, and the provider and blood bank are told. That unit is not restarted. Blood is not warmed in a microwave, and a drug is not added into the blood tubing.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Match the blood to the client with another qualified person, using the band and the bag.",
+        "rationale": "The two-person check of the identifiers is required before the blood runs."
+      },
+      {
+        "id": "b",
+        "text": "Stay with the client for the first minutes of the transfusion.",
+        "rationale": "The early minutes are when a serious reaction is watched for in person."
+      },
+      {
+        "id": "c",
+        "text": "If back pain, fever, and a falling pressure occur, stop the blood and keep the vein open with normal saline through new tubing.",
+        "rationale": "That picture can be a hemolytic reaction. The unit stops and saline uses new tubing."
+      },
+      {
+        "id": "d",
+        "text": "Warm the unit in a microwave so it is comfortable.",
+        "rationale": "A microwave is not how blood is warmed."
+      },
+      {
+        "id": "e",
+        "text": "Add the client's scheduled antibiotic into the blood tubing so both finish together.",
+        "rationale": "A drug is not added into the blood line."
+      }
+    ],
+    "correct": ["a", "b", "c"]
+  },
+  {
+    "id": "b10-pharm-04",
+    "type": "numeric-entry",
+    "category": "physiological",
+    "subcategory": "pharmacology",
+    "difficulty": 2,
+    "specialty": "fundamentals",
+    "tags": ["calculation"],
+    "stem": "The nurse is preparing a liquid dose. The order is 250 mg. The label reads 200 mg per mL. How many milliliters should the nurse give? Round the final answer to 2 decimal places.",
+    "rationale": "The ordered dose is divided by the concentration on the label. Two hundred fifty divided by 200 is 1.25 mL. The answer stays in milliliters.",
+    "unit": "mL",
+    "answer": 1.25,
+    "tolerance": 0,
+    "rounding": "nearest hundredth",
+    "work": "250 mg divided by 200 mg per mL equals 1.25 mL."
+  },
+  {
+    "id": "b10-pharm-05",
+    "type": "highlight-text",
+    "category": "physiological",
+    "subcategory": "pharmacology",
+    "difficulty": 3,
+    "specialty": "med-surg",
+    "tags": ["gentamicin"],
+    "stem": "The nurse is reviewing a gentamicin note. Select the part that is unsafe.",
+    "rationale": "New ringing in the ears and less urine on gentamicin are reported before the next dose is given. A trough drawn at the time the lab named is the correct timing and is not the unsafe part. Checking two identifiers is expected.",
+    "segments": [
+      {"text": "Gentamicin note. "},
+      {
+        "id": "ring",
+        "text": "The client reported new ringing in the ears and less urine, and the dose was given anyway. ",
+        "selectable": true,
+        "rationale": "Hearing change and less urine are reported. The dose is not given as if those findings were routine."
+      },
+      {
+        "id": "level",
+        "text": "The trough was drawn at the time the lab named. ",
+        "selectable": true,
+        "rationale": "The lab's time is the correct draw. This sentence is not the unsafe part."
+      },
+      {
+        "id": "id",
+        "text": "The client stated a name and date of birth before the dose. ",
+        "selectable": true,
+        "rationale": "Two identifiers are expected. This sentence is not the unsafe part."
+      },
+      {"text": "The rate was recorded."}
+    ],
+    "correct": ["ring"]
+  },
+  {
+    "id": "b10-pharm-06",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "pharmacology",
+    "difficulty": 3,
+    "specialty": "med-surg",
+    "tags": ["antibiotic"],
+    "stem": "The nurse is teaching a client who wants to stop an antibiotic on day 3 because they feel better and save the remaining pills for the next cold. What should the nurse teach?",
+    "rationale": "The course is finished unless the prescriber stops it. Leftover pills are not a remedy for a future cold. Feeling better is a good sign and is not the signal to stop or to stockpile the rest.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Finish the course unless the prescriber stops it, and do not save pills for a later cold.",
+        "rationale": "The organism and the course are the prescriber's plan. Leftover pills are not the next treatment."
+      },
+      {
+        "id": "b",
+        "text": "Stop today, because feeling better means the infection is gone.",
+        "rationale": "Feeling better can happen before the course is finished. The client does not stop alone."
+      },
+      {
+        "id": "c",
+        "text": "Save the remaining pills and start them at the first sneeze of the next cold.",
+        "rationale": "A saved antibiotic is not a remedy for a future cold."
+      },
+      {
+        "id": "d",
+        "text": "Double today's dose so the rest of the course can be skipped.",
+        "rationale": "Doubling a dose is not how a course is shortened."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b10-pharm-07",
+    "type": "drag-cloze",
+    "category": "physiological",
+    "subcategory": "pharmacology",
+    "difficulty": 3,
+    "specialty": "med-surg",
+    "tags": ["antibiotic"],
+    "stem": "The nurse is teaching a client who is taking an antibiotic. Complete the teaching.",
+    "rationale": "A new rash with trouble breathing is reported at once and further doses of that drug stop. Leftover pills are not kept for a future cold. Nausea by itself is a different story from a rash with wheezing.",
+    "sentence": [
+      {"kind": "text", "text": "The nurse teaches that a new rash with trouble breathing means the client should "},
+      {"kind": "blank", "id": "rash", "aria": "what to do for a rash with wheezing"},
+      {"kind": "text", "text": ", and that leftover pills "},
+      {"kind": "blank", "id": "pills", "aria": "what to do with leftover pills"},
+      {"kind": "text", "text": "."}
+    ],
+    "options": [
+      {
+        "id": "stop",
+        "text": "stop the drug and get help now",
+        "rationale": "A rash with trouble breathing is an emergency, not a side effect to finish the bottle through."
+      },
+      {
+        "id": "save",
+        "text": "are not a treatment for a future cold",
+        "rationale": "The course is finished or returned as directed. It is not a home supply for the next illness."
+      },
+      {
+        "id": "double",
+        "text": "take a double dose and continue",
+        "rationale": "A double dose is not the response to wheezing."
+      },
+      {
+        "id": "later",
+        "text": "should be saved for the next fever",
+        "rationale": "Saving pills for a later fever is the habit the teaching corrects."
+      },
+      {
+        "id": "nausea",
+        "text": "treat the wheezing as ordinary nausea",
+        "rationale": "Nausea is not the same as a rash with trouble breathing."
+      }
+    ],
+    "correct": {"rash": "stop", "pills": "save"}
+  },
+  {
+    "id": "b10-pharm-08",
+    "type": "matrix-mr",
+    "category": "physiological",
+    "subcategory": "pharmacology",
+    "difficulty": 4,
+    "specialty": "med-surg",
+    "tags": ["antibiotic"],
+    "stem": "The nurse is reviewing teaching. For each instruction, select every drug it applies to.",
+    "rationale": "Gentamicin is watched for hearing change and less urine. Metronidazole means no alcohol during treatment and for at least three days after the last dose. A new rash with trouble breathing is a reason to stop and get help with either drug. The client does not use one drug's warning for the other and ignore the shared emergency.",
+    "columns": [
+      {"id": "gent", "text": "Gentamicin"},
+      {"id": "metro", "text": "Metronidazole"}
+    ],
+    "rows": [
+      {
+        "id": "ears",
+        "text": "Report ringing in the ears and a drop in urine output.",
+        "rationale": "Those are the kidney and hearing warnings for an aminoglycoside such as gentamicin."
+      },
+      {
+        "id": "alcohol",
+        "text": "Avoid alcohol during treatment and for at least three days after the last dose.",
+        "rationale": "That washout is the metronidazole teaching. It is not the gentamicin warning."
+      },
+      {
+        "id": "rash",
+        "text": "Stop the drug and get help for a new rash with trouble breathing.",
+        "rationale": "That emergency applies to both drugs. It is not limited to one class."
+      }
+    ],
+    "correct": {
+      "ears": ["gent"],
+      "alcohol": ["metro"],
+      "rash": ["gent", "metro"]
+    }
+  },
+  {
+    "id": "b10-pharm-09",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "pharmacology",
+    "difficulty": 2,
+    "specialty": "fundamentals",
+    "tags": ["medication-safety", "easy"],
+    "stem": "The nurse is about to give a scheduled oral medication on hospital day 3. Which action should the nurse take?",
+    "rationale": "The client, the drug, the dose, the route, and the allergies are checked before the dose leaves the nurse's hand. Being in the hospital for three days does not retire the allergy check. Charting the dose before it is given records a fiction.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Check the client, the drug, the dose, the route, and the allergies, then give the dose.",
+        "rationale": "Those checks happen every time, including on day 3."
+      },
+      {
+        "id": "b",
+        "text": "Skip the allergy check because the client has been here for three days.",
+        "rationale": "Allergies can be newly recognized. Day 3 is not a reason to skip the check."
+      },
+      {
+        "id": "c",
+        "text": "Give the dose that was already pulled, then confirm the name if the client questions it.",
+        "rationale": "A pulled dose is still checked against the person before it is given."
+      },
+      {
+        "id": "d",
+        "text": "Chart the dose as given, then decide later whether to open the package.",
+        "rationale": "The record follows the dose. Charting first documents a drug that may never be given."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b10-risk-01",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "reduction-of-risk",
+    "difficulty": 3,
+    "specialty": "med-surg",
+    "tags": ["lumbar-puncture"],
+    "stem": "The nurse is caring for a client who had a lumbar puncture this morning. The client now has a severe headache that is worse when sitting up. The order does not name a number of hours to lie flat. What should the nurse do?",
+    "rationale": "A severe headache that is worse when sitting up is reported. This site does not teach one number of hours to lie flat after a lumbar puncture, because practices differ. The nurse follows the order and does not invent a flat-time rule or ignore the headache.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Report the headache and follow the position order that was actually written.",
+        "rationale": "The headache is the finding to report. The position follows the order, not a memorized number of hours."
+      },
+      {
+        "id": "b",
+        "text": "Keep the client flat for 24 hours even though no such order was written, and do not report the headache.",
+        "rationale": "A fixed 24-hour rule is not the teaching here. The headache still needs a report."
+      },
+      {
+        "id": "c",
+        "text": "Have the client sit upright and walk so the headache is worked off.",
+        "rationale": "Walking can help other kinds of discomfort. This headache is worse when sitting up and is reported."
+      },
+      {
+        "id": "d",
+        "text": "Give the client a full meal and recheck the headache the next morning.",
+        "rationale": "A meal can be appropriate later. The next morning is too late to first mention this headache."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b10-risk-02",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "reduction-of-risk",
+    "difficulty": 3,
+    "specialty": "med-surg",
+    "tags": ["laboratory"],
+    "stem": "The nurse is caring for a client who needs a peak and a trough that the lab has timed. The phlebotomist arrives an hour early and offers to draw both now. What should the nurse do?",
+    "rationale": "When a peak and a trough are ordered, they are drawn at the times the lab names, not whenever the phlebotomist arrives. An early convenient draw does not answer the question the level was meant to answer.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ask the phlebotomist to draw at the times the lab named.",
+        "rationale": "The timed draw is the one that matches the dose. Convenience does not move it."
+      },
+      {
+        "id": "b",
+        "text": "Let both levels be drawn now so the phlebotomist does not have to return.",
+        "rationale": "One early visit is easier. It does not produce a peak and a trough."
+      },
+      {
+        "id": "c",
+        "text": "Skip the levels because the client feels well.",
+        "rationale": "Feeling well does not replace a level the prescriber ordered."
+      },
+      {
+        "id": "d",
+        "text": "Draw the trough at the peak time and label it as the trough.",
+        "rationale": "The label has to match the real time. Swapping the names makes the result unreadable."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b10-risk-03",
+    "type": "sata",
+    "category": "physiological",
+    "subcategory": "reduction-of-risk",
+    "difficulty": 4,
+    "specialty": "med-surg",
+    "tags": ["shock"],
+    "stem": "The nurse is caring for a client whose blood pressure is still 118/76. Which findings should the nurse treat as possible early shock? Select all that apply.",
+    "rationale": "Shock is poor tissue oxygen, not a low blood pressure alone. A fast heart rate, a fast respiratory rate, restlessness, and falling urine can appear while the pressure still looks acceptable. A calm client with a heart rate of 76 and stable urine is not that picture.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Heart rate 128.",
+        "rationale": "A fast heart rate can be compensation before the pressure falls."
+      },
+      {
+        "id": "b",
+        "text": "Respiratory rate 30.",
+        "rationale": "A fast respiratory rate is an early warning and is included with the other changes."
+      },
+      {
+        "id": "c",
+        "text": "New restlessness.",
+        "rationale": "Restlessness can mean the brain is not getting enough oxygen."
+      },
+      {
+        "id": "d",
+        "text": "Urine output of 15 mL in the last hour.",
+        "rationale": "Falling urine is a sign that perfusion is dropping."
+      },
+      {
+        "id": "e",
+        "text": "Easy conversation, heart rate 76, and about 50 mL of urine in the last hour.",
+        "rationale": "That set is closer to stable. It is not the early-shock picture."
+      }
+    ],
+    "correct": ["a", "b", "c", "d"]
+  },
+  {
+    "id": "b10-risk-04",
+    "type": "bowtie",
+    "category": "physiological",
+    "subcategory": "reduction-of-risk",
+    "difficulty": 5,
+    "specialty": "critical-care",
+    "tags": ["shock", "spinal"],
+    "stem": "The nurse is caring for a client with a new high spinal injury. The blood pressure is 86/48, the heart rate is 48, and the skin is warm and dry. Which actions, condition, and parameters should the nurse choose?",
+    "rationale": "Low pressure with a slow heart rate and warm dry skin after a high spinal injury is the neurogenic pattern. The nurse gives oxygen, calls for help, and does not treat it as ordinary volume loss by hanging a large fluid bolus and leaving. Cool clammy skin with a fast heart rate would be a different shock.",
+    "actions": [
+      {
+        "id": "a1",
+        "text": "Give oxygen and stay with the client.",
+        "rationale": "Oxygen and a nurse who stays come first while help is coming."
+      },
+      {
+        "id": "a2",
+        "text": "Call for help and report the pressure, the slow heart rate, and the warm dry skin.",
+        "rationale": "The call names the odd pattern so the treatment matches neurogenic shock."
+      },
+      {
+        "id": "a3",
+        "text": "Hang a large plain fluid bolus as the only action and leave for the next client.",
+        "rationale": "Fluid can be part of a plan. It is not the only action, and the nurse does not leave."
+      },
+      {
+        "id": "a4",
+        "text": "Send the client to radiology with a transporter and no nurse.",
+        "rationale": "An unstable client is not sent alone. The provider comes to the bedside."
+      },
+      {
+        "id": "a5",
+        "text": "Have the client walk so the heart rate rises.",
+        "rationale": "Walking a hypotensive client is not the way to treat this pressure."
+      }
+    ],
+    "conditions": [
+      {
+        "id": "c1",
+        "text": "Neurogenic shock",
+        "rationale": "Low pressure, a slow heart rate, and warm dry skin after a high spinal injury are the neurogenic picture."
+      },
+      {
+        "id": "c2",
+        "text": "Hypovolemic shock from bleeding",
+        "rationale": "Bleeding shock is usually cool and fast, not warm, dry, and slow."
+      },
+      {
+        "id": "c3",
+        "text": "Early septic shock",
+        "rationale": "Early sepsis can be warm, and the heart rate is fast rather than slow."
+      },
+      {
+        "id": "c4",
+        "text": "Ordinary fainting",
+        "rationale": "A faint is brief. This pattern is tied to a new high spinal injury and a pressure of 86/48."
+      }
+    ],
+    "parameters": [
+      {
+        "id": "p1",
+        "text": "Blood pressure and heart rate",
+        "rationale": "Those two numbers define the pattern and show whether it is changing."
+      },
+      {
+        "id": "p2",
+        "text": "Skin temperature and urine output",
+        "rationale": "Warm dry skin and urine output show perfusion, not only the blood pressure."
+      },
+      {
+        "id": "p3",
+        "text": "The Braden score",
+        "rationale": "Pressure-injury risk matters later. It is not the parameter for this shock."
+      },
+      {
+        "id": "p4",
+        "text": "Tomorrow's physical therapy time",
+        "rationale": "The therapy schedule does not show whether the pressure is recovering."
+      },
+      {
+        "id": "p5",
+        "text": "A fasting lipid panel",
+        "rationale": "Lipids are a long-term risk tool. They are not the shock parameter."
+      }
+    ],
+    "correct": {
+      "actions": ["a1", "a2"],
+      "condition": "c1",
+      "parameters": ["p1", "p2"]
+    }
+  },
+  {
+    "id": "b10-risk-05",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "reduction-of-risk",
+    "difficulty": 3,
+    "specialty": "med-surg",
+    "tags": ["shock", "transport"],
+    "stem": "The nurse is caring for a client with blood pressure 84/50, heart rate 130, and new confusion. Radiology calls for the client to come for a scan. What should the nurse do?",
+    "rationale": "An unstable client is not sent to radiology alone. The nurse stays and gets the provider to the bedside. A transporter can move a stable client. This client is not stable.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Stay with the client and ask the provider to come to the bedside before any transport.",
+        "rationale": "Help comes to the client. The scan can be planned once the client is safer."
+      },
+      {
+        "id": "b",
+        "text": "Send the client with a transporter so the scan stays on schedule.",
+        "rationale": "The schedule matters for a stable client. This blood pressure and confusion make the client unsafe to send alone."
+      },
+      {
+        "id": "c",
+        "text": "Have the client walk to the scanner to save a stretcher.",
+        "rationale": "Walking is useful for a stable client. It is unsafe at this pressure."
+      },
+      {
+        "id": "d",
+        "text": "Delay the call to the provider until the scan result is posted.",
+        "rationale": "A result that is not back yet is not a reason to wait. The provider is needed now."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b10-risk-06",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "reduction-of-risk",
+    "difficulty": 3,
+    "specialty": "med-surg",
+    "tags": ["liver-biopsy"],
+    "stem": "The nurse is caring for a client who just had a liver biopsy. The client has new severe pain at the site and the blood pressure has fallen from 128/74 to 90/58. What should the nurse do first?",
+    "rationale": "A liver biopsy is a bleeding watch. New severe pain and a falling pressure are a call, not a note for later. The nurse stays, supports the client, and notifies the provider. A full meal and a walk are for a stable recovery.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Stay with the client, support circulation, and notify the provider now.",
+        "rationale": "Pain plus a falling pressure after a liver biopsy is treated as bleeding until the provider says otherwise."
+      },
+      {
+        "id": "b",
+        "text": "Give the full meal that was ordered for later today so the client regains strength.",
+        "rationale": "A meal is right when the client is stable and allowed to eat. It is not the first action for falling pressure."
+      },
+      {
+        "id": "c",
+        "text": "Help the client walk in the hall to ease the discomfort.",
+        "rationale": "Walking helps some procedure aches. It is unsafe while the pressure is falling."
+      },
+      {
+        "id": "d",
+        "text": "Document the pain for the next shift and recheck the pressure in four hours.",
+        "rationale": "A later note misses the hour when the pressure is already down."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b10-risk-07",
+    "type": "highlight-table",
+    "category": "physiological",
+    "subcategory": "reduction-of-risk",
+    "difficulty": 3,
+    "specialty": "med-surg",
+    "tags": ["shock", "trend"],
+    "stem": "The nurse is comparing two hours for the same client. Select the hour that shows possible early shock even though the blood pressure has not crashed.",
+    "rationale": "A faster heart rate, a faster respiratory rate, restlessness, and low urine can be early shock while the pressure still looks acceptable. The earlier hour, with a slower rate and more urine, is the comparison.",
+    "columns": ["Time", "Assessment"],
+    "rows": [
+      {
+        "cells": [
+          {"text": "0800"},
+          {
+            "id": "am",
+            "text": "Blood pressure 124/76, heart rate 78, respiratory rate 16, urine 45 mL that hour, calm",
+            "selectable": true,
+            "rationale": "This hour is the more stable set. It is not the early-shock hour."
+          }
+        ]
+      },
+      {
+        "cells": [
+          {"text": "1100"},
+          {
+            "id": "late",
+            "text": "Blood pressure 118/74, heart rate 126, respiratory rate 30, urine 15 mL that hour, newly restless",
+            "selectable": true,
+            "rationale": "The pressure is still similar, and the heart rate, breathing, urine, and restlessness have worsened."
+          }
+        ]
+      }
+    ],
+    "correct": ["late"]
+  },
+  {
+    "id": "b10-adapt-01",
+    "type": "dropdown-table",
+    "category": "physiological",
+    "subcategory": "physiological-adaptation",
+    "difficulty": 4,
+    "specialty": "med-surg",
+    "tags": ["endocrine"],
+    "stem": "The nurse is reviewing three clients. For each picture, choose the pattern that is most likely. Do not guess a drug dose.",
+    "rationale": "Thyroid storm looks hot, fast, and agitated, sometimes with fever. Myxedema looks cold, slow, and puffy, and can include a low temperature and a low respiratory rate. Diabetic ketoacidosis is a high glucose with deep rapid breathing and a fruity breath. The treatments are airway support and the ordered drugs, not a dose the nurse invents.",
+    "columns": ["Picture", "Pattern"],
+    "rows": [
+      {
+        "cells": [
+          {"text": "Hot, agitated, heart rate 140, temperature 39.2 C"},
+          {
+            "id": "storm",
+            "options": [
+              {"id": "hyper", "text": "Thyroid storm", "rationale": "Hot, fast, and agitated with fever fits too much thyroid hormone, including storm."},
+              {"id": "hypo", "text": "Myxedema", "rationale": "Myxedema is cold and slow, not hot and fast."},
+              {"id": "dka", "text": "Diabetic ketoacidosis", "rationale": "Ketoacidosis is a glucose and breathing problem. This picture is heat and a racing heart."}
+            ]
+          }
+        ]
+      },
+      {
+        "cells": [
+          {"text": "Cold, puffy, respiratory rate 8, temperature 35.2 C"},
+          {
+            "id": "myx",
+            "options": [
+              {"id": "hypo", "text": "Myxedema", "rationale": "Cold, slow, puffy, with a low temperature and a low respiratory rate fits too little thyroid hormone."},
+              {"id": "hyper", "text": "Thyroid storm", "rationale": "Storm is hot and fast. This client is cold and slow."},
+              {"id": "dka", "text": "Diabetic ketoacidosis", "rationale": "Ketoacidosis breathing is deep and rapid, not a rate of 8 with a low temperature."}
+            ]
+          }
+        ]
+      },
+      {
+        "cells": [
+          {"text": "Glucose 480 mg/dL (reference about 70 to 99 mg/dL fasting), deep rapid breathing, fruity breath"},
+          {
+            "id": "acid",
+            "options": [
+              {"id": "dka", "text": "Diabetic ketoacidosis", "rationale": "High glucose, deep rapid breathing, and fruity breath are the ketoacidosis picture."},
+              {"id": "hyper", "text": "Thyroid storm", "rationale": "Storm does not feature fruity breath and this glucose pattern."},
+              {"id": "hypo", "text": "Myxedema", "rationale": "Myxedema is slow breathing and a low temperature, not deep rapid breathing."}
+            ]
+          }
+        ]
+      }
+    ],
+    "correct": {"storm": "hyper", "myx": "hypo", "acid": "dka"}
+  },
+  {
+    "id": "b10-adapt-02",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "physiological-adaptation",
+    "difficulty": 4,
+    "specialty": "med-surg",
+    "tags": ["oncology"],
+    "stem": "The nurse is caring for a client with lung cancer. The face and arms are swollen, the neck veins stand out, and shortness of breath is worse when the client lies flat. What should the nurse do first?",
+    "rationale": "Swelling of the face and arms, standing neck veins, and breathlessness worse when flat can be superior vena cava syndrome from a chest mass. The nurse sits the client up, gives oxygen as needed, and gets help. This is not ordinary arm swelling from a peripheral IV, and flat bedrest makes the breathing worse.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sit the client up, give oxygen if the saturation is low or oxygen is ordered, and notify the provider.",
+        "rationale": "Upright position and oxygen, plus a call that includes the cancer history, match this emergency."
+      },
+      {
+        "id": "b",
+        "text": "Lay the client flat to reduce swelling in the face.",
+        "rationale": "Flat makes this breathlessness worse. The client sits up."
+      },
+      {
+        "id": "c",
+        "text": "Treat the arm swelling as a peripheral IV infiltration and restart the IV in the other arm only.",
+        "rationale": "An infiltrated IV can swell one arm. Face swelling, neck veins, and worse breathing when flat are a different problem."
+      },
+      {
+        "id": "d",
+        "text": "Schedule the swelling to be rechecked at the next clinic visit.",
+        "rationale": "A later clinic visit misses an emergency that is happening now."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b10-adapt-03",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "physiological-adaptation",
+    "difficulty": 4,
+    "specialty": "med-surg",
+    "tags": ["oncology"],
+    "stem": "The nurse is caring for a client with cancer who has new back pain, new leg weakness, and new incontinence. What should the nurse do first?",
+    "rationale": "New back pain, weakness, and incontinence in a client with cancer can be spinal cord compression. The nurse notifies the provider now. A heating pad and a physical therapy visit tomorrow, or a laxative as the only action, do not treat cord compression.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Notify the provider now and include the cancer history, the new weakness, and the incontinence.",
+        "rationale": "Those three findings together are an emergency. The call includes the cancer history."
+      },
+      {
+        "id": "b",
+        "text": "Apply a heating pad and arrange physical therapy for tomorrow.",
+        "rationale": "Heat and later therapy can help ordinary back pain. They delay cord compression."
+      },
+      {
+        "id": "c",
+        "text": "Give a laxative as the only action for the incontinence.",
+        "rationale": "A bowel plan is for constipation. New incontinence with weakness and back pain is not treated with a laxative alone."
+      },
+      {
+        "id": "d",
+        "text": "Tell the client that back pain is expected with cancer and recheck next week.",
+        "rationale": "Some pain is expected. New weakness and incontinence are not a next-week finding."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b10-adapt-04",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "physiological-adaptation",
+    "difficulty": 3,
+    "specialty": "med-surg",
+    "tags": ["dialysis"],
+    "stem": "The nurse is caring for a client on peritoneal dialysis. The drained fluid is newly cloudy. The client has abdominal pain. What should the nurse do?",
+    "rationale": "Cloudy peritoneal fluid can be peritonitis. The nurse reports it now and does not wait for the next day's exchange. Tap water is not added to the bag. A missing finding is not ignored because the client had a normal exchange yesterday.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Report the cloudy fluid and the pain now as possible peritonitis.",
+        "rationale": "Cloudy fluid plus pain is the peritonitis picture. It is a same-day call."
+      },
+      {
+        "id": "b",
+        "text": "Wait for tomorrow's exchange to see if the fluid clears on its own.",
+        "rationale": "A later exchange can be the plan for a stable finding. Cloudy fluid with pain does not wait a day."
+      },
+      {
+        "id": "c",
+        "text": "Add tap water to the drainage bag so the fluid looks clearer.",
+        "rationale": "Diluting the bag hides the finding and contaminates the system."
+      },
+      {
+        "id": "d",
+        "text": "Increase the dwell time without telling the dialysis nurse.",
+        "rationale": "Changing the prescription is not the response to cloudy fluid. The dialysis team is told."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b10-adapt-05",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "physiological-adaptation",
+    "difficulty": 3,
+    "specialty": "med-surg",
+    "tags": ["liver"],
+    "stem": "The nurse is caring for a client with cirrhosis and confusion who is receiving lactulose. Which finding shows the lactulose is helping?",
+    "rationale": "Lactulose is working when the confusion eases and the client has several soft stools. Endless watery stools with dizziness are too much. No stools and worsening confusion mean it is not working. A sedative is not added so the client sleeps through the confusion.",
+    "options": [
+      {
+        "id": "a",
+        "text": "The client is clearer and has had several soft stools.",
+        "rationale": "Clearer thinking plus several soft stools is the desired effect."
+      },
+      {
+        "id": "b",
+        "text": "The client has had no stool and is harder to wake.",
+        "rationale": "No stool and more confusion mean the problem is not improving."
+      },
+      {
+        "id": "c",
+        "text": "The client has watery stool every hour and is dizzy when sitting up.",
+        "rationale": "That is excess loss and dehydration, not the goal of several soft stools."
+      },
+      {
+        "id": "d",
+        "text": "The client was given a sedative and is now sleeping through the confusion.",
+        "rationale": "A sedative in liver failure lasts and hides the mental status. It is not proof the lactulose worked."
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "b10-adapt-06",
+    "type": "sata",
+    "category": "physiological",
+    "subcategory": "physiological-adaptation",
+    "difficulty": 3,
+    "specialty": "med-surg",
+    "tags": ["steroid"],
+    "stem": "The nurse is teaching a client who has been on a long-term steroid and has a rounder face, thin skin, and a high glucose. Which points should the nurse include? Select all that apply.",
+    "rationale": "Long-term steroids can cause a Cushing picture. They are not stopped abruptly. Infection can hide because fever is blunted, so a small temperature change is still reported. A round face by itself is not an emergency that means the drug is stopped today.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Do not stop the steroid abruptly.",
+        "rationale": "Stopping a long-term steroid suddenly can cause crisis. The prescriber tapers it."
+      },
+      {
+        "id": "b",
+        "text": "Report a fever or feeling ill even if the temperature rise is small.",
+        "rationale": "Steroids can blunt fever. Illness is still reported."
+      },
+      {
+        "id": "c",
+        "text": "A high glucose can be part of this steroid effect and is reported as the plan says.",
+        "rationale": "Glucose often rises. The plan for reporting it is followed."
+      },
+      {
+        "id": "d",
+        "text": "Stop the steroid today because the face is round.",
+        "rationale": "A round face can be a known body change. It is not a reason to stop the drug today."
+      },
+      {
+        "id": "e",
+        "text": "Skip illness reports because steroids prevent every infection.",
+        "rationale": "Steroids raise infection risk and can hide fever. They do not prevent every infection."
+      }
+    ],
+    "correct": ["a", "b", "c"]
+  },
+  {
+    "id": "b10-adapt-07",
+    "type": "highlight-table",
+    "category": "physiological",
+    "subcategory": "physiological-adaptation",
+    "difficulty": 3,
+    "specialty": "med-surg",
+    "tags": ["heart-failure"],
+    "stem": "The nurse is comparing two mornings for a client with heart failure. The plan says to report new trouble breathing and a rapid weight gain. Select the morning that should be reported.",
+    "rationale": "New crackles, breathlessness at rest, and a higher weight are the morning to report. The earlier morning, with clear lungs and easier breathing, is the comparison.",
+    "columns": ["Morning", "Findings"],
+    "rows": [
+      {
+        "cells": [
+          {"text": "Yesterday"},
+          {
+            "id": "yest",
+            "text": "Weight 70 kg, clear lungs, speaking in full sentences",
+            "selectable": true,
+            "rationale": "This morning is the more stable set. It is not the one the plan says to report."
+          }
+        ]
+      },
+      {
+        "cells": [
+          {"text": "Today"},
+          {
+            "id": "today",
+            "text": "Weight 73 kg, new crackles, short of breath at rest",
+            "selectable": true,
+            "rationale": "The weight is up and breathing is worse at rest. This is the morning to report."
+          }
+        ]
+      }
+    ],
+    "correct": ["today"]
+  },
+  {
+    "id": "b10-adapt-08",
+    "type": "multiple-choice",
+    "category": "physiological",
+    "subcategory": "physiological-adaptation",
+    "difficulty": 2,
+    "specialty": "med-surg",
+    "tags": ["heart-failure", "easy"],
+    "stem": "The nurse is caring for a client with heart failure who has new pink frothy sputum, crackles, and shortness of breath at rest. What should the nurse do first?",
+    "rationale": "Pink frothy sputum and crackles are left-sided backup into the lungs. The nurse sits the client up, gives oxygen as needed, and notifies the provider. Walking laps and a large fluid bolus make the wet lungs worse. Tomorrow's weight is too late.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sit the client up, support oxygenation, and notify the provider.",
+        "rationale": "Upright position, oxygen, and a call come first for breathlessness at rest with frothy sputum."
+      },
+      {
+        "id": "b",
+        "text": "Give the ordered diuretic and keep the client flat until the next weight.",
+        "rationale": "The ordered diuretic can be part of the plan. Flat bedrest waits too long and works against wet lungs."
+      },
+      {
+        "id": "c",
+        "text": "Hang a large plain fluid bolus to replace the fluid in the sputum.",
+        "rationale": "More plain fluid can worsen wet lungs. The sputum is not a loss that is replaced that way."
+      },
+      {
+        "id": "d",
+        "text": "Have the client walk laps so the sputum clears.",
+        "rationale": "Walking is for a stable client. It is not the first action for pink frothy sputum and breathlessness at rest."
+      }
+    ],
+    "correct": "a"
+  }
+]
