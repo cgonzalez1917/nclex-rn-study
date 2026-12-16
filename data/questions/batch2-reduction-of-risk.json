@@ -6,7 +6,7 @@
     "subcategory": "reduction-of-risk",
     "difficulty": 3,
     "specialty": "med-surg",
-    "stem": "A client is scheduled for a CT scan with intravenous iodinated contrast. Which action is the priority before the scan?",
+    "stem": "The nurse is caring for a client who is scheduled for a CT scan with intravenous iodinated contrast. Which action is the priority before the scan?",
     "rationale": "A prior reaction to contrast and the client's kidney function are the safety checks. Whether to hold metformin around iodinated contrast depends on kidney function and the order. The drug label and radiology guidance do not use the same cutoff, so there is no single rule for every adult. If the drug is held, kidney function is rechecked before it is restarted. The concern is lactic acidosis if the kidneys are injured. A shellfish allergy is not, by itself, the same thing as a contrast allergy.",
     "options": [
       {
@@ -39,7 +39,7 @@
     "subcategory": "reduction-of-risk",
     "difficulty": 2,
     "specialty": "med-surg",
-    "stem": "A client with kidney disease has been taking large amounts of a magnesium laxative. Which finding fits hypermagnesemia?",
+    "stem": "The nurse is caring for a client with kidney disease has been taking large amounts of a magnesium laxative. Which finding requires follow-up for hypermagnesemia?",
     "rationale": "High magnesium slows reflexes and muscles, lowers blood pressure, and can slow breathing. Hyperactive reflexes fit low magnesium or low calcium, not high magnesium.",
     "options": [
       {
@@ -72,7 +72,7 @@
     "subcategory": "reduction-of-risk",
     "difficulty": 3,
     "specialty": "med-surg",
-    "stem": "A client with a calcium of 13.2 mg/dL is lethargic and making little urine. Which order should the nurse expect to carry out first?",
+    "stem": "The nurse is caring for a client who is lethargic and making little urine. Which order should the nurse expect to carry out first?",
     "rationale": "High calcium is treated first with isotonic intravenous fluids if the client can tolerate volume, to restore filtration and help the kidneys excrete calcium. More calcium, a thiazide, or strict bed rest would work against that. Other drugs, such as a bisphosphonate or calcitonin, are provider decisions after fluids are addressed.",
     "options": [
       {
@@ -96,7 +96,20 @@
         "rationale": "Thiazides tend to raise calcium, not lower it. They are not the treatment."
       }
     ],
-    "correct": "c"
+    "correct": "c",
+    "exhibit": {
+      "title": "Laboratory results",
+      "columns": [
+        "Test",
+        "Result"
+      ],
+      "rows": [
+        [
+          "Calcium",
+          "13.2 mg/dL (adult reference about 8.5 to 10.5 mg/dL)"
+        ]
+      ]
+    }
   },
   {
     "id": "b2-risk-04",
@@ -105,7 +118,7 @@
     "subcategory": "reduction-of-risk",
     "difficulty": 5,
     "specialty": "med-surg",
-    "stem": "A client's potassium is 6.8 mEq/L with peaked T waves, and the only written order is sodium polystyrene sulfonate. What should the nurse do about that plan?",
+    "stem": "The nurse is reviewing a client's potassium result. Peaked T waves are present, and the only written order is sodium polystyrene sulfonate. Which action should the nurse take?",
     "rationale": "Sodium polystyrene sulfonate exchanges sodium for potassium in the gut and removes potassium slowly in the stool. It does not protect the heart now. Peaked T waves need the provider's emergency plan, which usually includes intravenous calcium for the heart and a shift of potassium into cells. The resin is not the only treatment, and it is dangerous if the bowel is not moving.",
     "options": [
       {
@@ -129,7 +142,20 @@
         "rationale": "Cardiac protection and a shift of potassium are the emergency. The resin may be part of a later plan if the bowel is safe."
       }
     ],
-    "correct": "d"
+    "correct": "d",
+    "exhibit": {
+      "title": "Laboratory results",
+      "columns": [
+        "Test",
+        "Result"
+      ],
+      "rows": [
+        [
+          "Potassium",
+          "6.8 mEq/L (adult reference 3.5 to 5.0 mEq/L)"
+        ]
+      ]
+    }
   },
   {
     "id": "b2-risk-05",
@@ -180,7 +206,7 @@
     "subcategory": "reduction-of-risk",
     "difficulty": 4,
     "specialty": "med-surg",
-    "stem": "A client with Guillain-Barré syndrome has shallow breathing. pH is 7.28, PaCO2 is 58 mm Hg, and bicarbonate is 25 mEq/L. How should the nurse interpret the gas?",
+    "stem": "The nurse is caring for a client with Guillain-Barré syndrome and shallow breathing. How should the nurse interpret the gas?",
     "rationale": "A low pH with a high carbon dioxide and a bicarbonate that has not yet risen is acute respiratory acidosis. Weak respiratory muscles are not moving carbon dioxide out. This is not metabolic alkalosis.",
     "options": [
       {
@@ -204,7 +230,28 @@
         "rationale": "A pH of 7.28 is not normal. One normal value does not cancel the others."
       }
     ],
-    "correct": "a"
+    "correct": "a",
+    "exhibit": {
+      "title": "Laboratory results",
+      "columns": [
+        "Test",
+        "Result"
+      ],
+      "rows": [
+        [
+          "pH",
+          "7.28 (adult reference 7.35 to 7.45)"
+        ],
+        [
+          "PaCO2",
+          "58 mm Hg (adult reference 35 to 45 mm Hg)"
+        ],
+        [
+          "Bicarbonate",
+          "25 mEq/L (adult reference 22 to 26 mEq/L)"
+        ]
+      ]
+    }
   },
   {
     "id": "b2-risk-07",
@@ -213,7 +260,7 @@
     "subcategory": "reduction-of-risk",
     "difficulty": 5,
     "specialty": "med-surg",
-    "stem": "A client took a large amount of aspirin. The gas is pH 7.30, PaCO2 22 mm Hg, bicarbonate 14 mEq/L. Complete the interpretation.",
+    "stem": "The nurse is caring for a client who took a large amount of aspirin. The gas is pH 7.30 (adult reference 7.35 to 7.45), PaCO2 22 mm Hg (adult reference 35 to 45 mm Hg), bicarbonate 14 mEq/L (adult reference 22 to 26 mEq/L). Which interpretation is correct?",
     "rationale": "Later salicylate poisoning causes a metabolic acidosis and also stimulates breathing, so the carbon dioxide falls. A low pH, a low bicarbonate, and a very low carbon dioxide fit that pattern. It is not respiratory acidosis, which would show a high carbon dioxide.",
     "parts": [
       {
@@ -285,7 +332,7 @@
     "subcategory": "reduction-of-risk",
     "difficulty": 4,
     "specialty": "critical-care",
-    "stem": "A client was found lying on the floor for hours. The urine is tea-colored, the muscles are tender, and the creatine kinase is many times the upper limit on the report. What is the priority?",
+    "stem": "The nurse is caring for a client who was found lying on the floor for hours. The urine is tea-colored, the muscles are tender, and the creatine kinase is many times the upper limit on the report. What is the priority?",
     "rationale": "Tea-colored urine and a very high creatine kinase after prolonged immobility fit rhabdomyolysis. Myoglobin can injure the kidney tubules. The priority is intravenous fluid as ordered to keep urine flowing, plus stopping further muscle injury. A diuretic is not the first instinct when the client is dry.",
     "options": [
       {
@@ -318,7 +365,7 @@
     "subcategory": "reduction-of-risk",
     "difficulty": 5,
     "specialty": "critical-care",
-    "stem": "A dehydrated client arrived with a hematocrit of 58 percent, blood pressure 86/50, and almost no urine. After isotonic fluids the hematocrit is 44 percent, blood pressure is 112/70, and urine output has started. What does the hematocrit change most likely mean?",
+    "stem": "The nurse is caring for a dehydrated client. After isotonic fluids, urine output has started. What does the hematocrit change most likely mean?",
     "rationale": "A high hematocrit from dehydration falls toward normal when the volume is replaced, if the client is improving. That fall is dilution, not proof of bleeding. Bleeding would be suspected if the client were getting worse, the abdomen were expanding, or the hematocrit kept falling after the volume was restored.",
     "options": [
       {
@@ -342,7 +389,27 @@
         "rationale": "44 percent is not polycythemia. Phlebotomy would remove the volume that was just restored."
       }
     ],
-    "correct": "b"
+    "correct": "b",
+    "exhibit": {
+      "title": "Trend",
+      "columns": [
+        "Measure",
+        "On arrival",
+        "After fluids"
+      ],
+      "rows": [
+        [
+          "Hematocrit",
+          "58 percent (adult reference about 36 to 46 percent for women and 41 to 50 percent for men)",
+          "44 percent"
+        ],
+        [
+          "Blood pressure",
+          "86/50 mm Hg",
+          "112/70 mm Hg"
+        ]
+      ]
+    }
   },
   {
     "id": "b2-risk-10",
@@ -351,7 +418,7 @@
     "subcategory": "reduction-of-risk",
     "difficulty": 2,
     "specialty": "med-surg",
-    "stem": "A client has pain at the point one-third of the way from the right anterior superior iliac spine to the umbilicus, plus a low fever and pain that worsened after a bumpy ride. Which problem does that location suggest?",
+    "stem": "The nurse is caring for a client who has pain at the point one-third of the way from the right anterior superior iliac spine to the umbilicus, plus a low fever and pain that worsened after a bumpy ride. Which problem does that location suggest?",
     "rationale": "That spot is McBurney's point. Pain there, with fever and peritoneal irritation, suggests appendicitis until proven otherwise. The client stays nothing by mouth. A laxative or a heating pad can rupture an inflamed appendix.",
     "options": [
       {
@@ -469,7 +536,7 @@
     "subcategory": "reduction-of-risk",
     "difficulty": 4,
     "specialty": "med-surg",
-    "stem": "A client with a femur fracture from this morning suddenly becomes confused and short of breath, and a fine rash is seen on the chest. Which actions should the nurse take? Select all that apply.",
+    "stem": "The nurse is caring for a client with a femur fracture from this morning suddenly becomes confused and short of breath, and a fine rash is seen on the chest. Which actions should the nurse take? Select all that apply.",
     "rationale": "Confusion, hypoxia, and a petechial rash after a long-bone fracture fit fat embolism. The nurse gives oxygen, stays with the client, and notifies the provider. The leg is immobilized, not exercised. This is not treated as anxiety.",
     "options": [
       {
@@ -555,7 +622,7 @@
     "subcategory": "reduction-of-risk",
     "difficulty": 5,
     "specialty": "maternity",
-    "stem": "A client in labor has a repetitive late deceleration pattern while oxytocin is running. Complete the immediate actions.",
+    "stem": "The nurse is caring for a client who in labor has a repetitive late deceleration pattern while oxytocin is running. Complete the immediate actions.",
     "rationale": "Late decelerations suggest the placenta is not delivering enough oxygen during contractions. Oxytocin is stopped, the client is turned to the side, oxygen is applied, and the provider is notified. More oxytocin would make the contractions, and the decelerations, worse.",
     "sentence": [
       {
@@ -620,7 +687,7 @@
     "subcategory": "reduction-of-risk",
     "difficulty": 4,
     "specialty": "peds",
-    "stem": "A 7-month-old has had vomiting and diarrhea for two days. The fontanelle is sunken, there are no tears, the mouth is dry, and there has been no wet diaper for 8 hours. Complete the bowtie.",
+    "stem": "A 7-month-old has had vomiting and diarrhea for two days. The fontanelle is sunken, there are no tears, the mouth is dry, and there has been no wet diaper for 8 hours. Which actions, condition, and parameters should the nurse choose?",
     "rationale": "A sunken fontanelle, no tears, and a long dry diaper are dehydration. The nurse gets help, starts the ordered fluid, and checks glucose because infants use glucose stores quickly. A bulging fontanelle would suggest pressure, which is not this finding. Plain water in a bottle is not the rehydration plan.",
     "actions": [
       {
@@ -712,7 +779,7 @@
     "subcategory": "reduction-of-risk",
     "difficulty": 4,
     "specialty": "med-surg",
-    "stem": "For each electrolyte problem, select every finding that fits. More than one may apply.",
+    "stem": "For each electrolyte problem, select every finding that applies. More than one may apply.",
     "rationale": "Low calcium irritates nerves: Chvostek's sign and tingling. Low sodium can cause headache and seizures. High potassium affects the heart muscle and the ECG more than the cheek. The columns are findings, and a problem can have more than one.",
     "columns": [
       {
@@ -807,7 +874,7 @@
     "subcategory": "reduction-of-risk",
     "difficulty": 3,
     "specialty": "med-surg",
-    "stem": "Complete the choice of oxygen device for these two clinical needs.",
+    "stem": "Which oxygen device should the nurse anticipate for each clinical need?",
     "rationale": "A nasal cannula is for small increases in oxygen. A Venturi mask gives a more precise concentration and is useful when a client with chronic carbon dioxide retention needs a controlled dose. A nonrebreather is for a high concentration and the reservoir bag must stay inflated. The device follows the saturation goal on the order.",
     "parts": [
       {
@@ -1042,7 +1109,7 @@
     "subcategory": "reduction-of-risk",
     "difficulty": 2,
     "specialty": "med-surg",
-    "stem": "A client's Glasgow Coma Scale score was 14 an hour ago and is now 10. The eyes open to speech, the only sounds are moans, and the client localizes pain. What should the nurse do?",
+    "stem": "The nurse is reviewing a client's Glasgow Coma Scale score was 14 an hour ago and is now 10. The eyes open to speech, the only sounds are moans, and the client localizes pain. What should the nurse do?",
     "rationale": "A drop of this size means the brain is less responsive. The nurse assesses airway and breathing and notifies the provider. The score is not rounded back up to make the chart look stable. A coma scale runs from 3 to 15.",
     "options": [
       {
@@ -1075,7 +1142,7 @@
     "subcategory": "reduction-of-risk",
     "difficulty": 3,
     "specialty": "med-surg",
-    "stem": "A client has just had a liver biopsy. Place the nursing actions in order, first to last.",
+    "stem": "The nurse is caring for a client who has just had a liver biopsy. Place the nursing actions in order, first to last.",
     "rationale": "Pressure and right-side positioning as ordered limit bleeding from the liver. The nurse checks vital signs and the site on a frequent schedule at first, watches for shoulder pain or a rigid abdomen, and tells the provider about bleeding. A walk to the cafeteria is not first.",
     "options": [
       {

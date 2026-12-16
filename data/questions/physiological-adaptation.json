@@ -8,7 +8,7 @@
     "tags": [
       "heart-failure"
     ],
-    "stem": "A client with left-sided heart failure is short of breath, has crackles halfway up both lungs, and is coughing up pink frothy sputum. What should the nurse do first?",
+    "stem": "The nurse is caring for a client with left-sided heart failure is short of breath, has crackles halfway up both lungs, and is coughing up pink frothy sputum. What should the nurse do first?",
     "options": [
       {
         "id": "a",
@@ -32,9 +32,9 @@
       }
     ],
     "correct": "a",
-    "rationale": "Left-sided failure backs fluid into the lungs. Sit the client up, apply oxygen, and get orders for a diuretic. Right-sided failure more often causes edema, jugular vein distention, and liver congestion. Daily weights and a call for a gain of about 2 to 3 pounds in a day are part of home teaching."
-  ,
-    "specialty": "critical-care"},
+    "rationale": "Left-sided failure backs fluid into the lungs. Sit the client up, apply oxygen, and get orders for a diuretic. Right-sided failure more often causes edema, jugular vein distention, and liver congestion. Daily weights and a call for a gain of about 2 to 3 pounds in a day are part of home teaching.",
+    "specialty": "critical-care"
+  },
   {
     "id": "phys-02",
     "type": "multiple-choice",
@@ -44,7 +44,7 @@
     "tags": [
       "dka"
     ],
-    "stem": "A client with type 1 diabetes has glucose 420 mg/dL, deep rapid breathing, and a potassium of 3.0 mEq/L. Insulin is ordered. What should the nurse do?",
+    "stem": "The nurse is caring for a client with type 1 diabetes and deep, rapid breathing. Insulin is ordered. Which action should the nurse take?",
     "options": [
       {
         "id": "a",
@@ -68,9 +68,26 @@
       }
     ],
     "correct": "a",
-    "rationale": "In diabetic ketoacidosis, fluids and intravenous regular insulin are core treatment, but insulin is delayed when potassium is low until potassium is replaced and urine output is adequate. Potassium is watched because it falls as acidosis is corrected."
-  ,
-    "specialty": "critical-care"},
+    "rationale": "In diabetic ketoacidosis, fluids and intravenous regular insulin are core treatment, but insulin is delayed when potassium is low until potassium is replaced and urine output is adequate. Potassium is watched because it falls as acidosis is corrected.",
+    "specialty": "critical-care",
+    "exhibit": {
+      "title": "Laboratory results",
+      "columns": [
+        "Test",
+        "Result"
+      ],
+      "rows": [
+        [
+          "Glucose",
+          "420 mg/dL (adult fasting reference about 70 to 99 mg/dL)"
+        ],
+        [
+          "Potassium",
+          "3.0 mEq/L (adult reference 3.5 to 5.0 mEq/L)"
+        ]
+      ]
+    }
+  },
   {
     "id": "phys-03",
     "type": "multiple-choice",
@@ -80,7 +97,7 @@
     "tags": [
       "copd"
     ],
-    "stem": "A client with chronic carbon dioxide retention and COPD has an order to keep oxygen saturation 88 to 92 percent. The saturation is 90 percent on 2 liters. The client asks for the flow to be turned to the maximum. What should the nurse do?",
+    "stem": "The nurse is caring for a client with chronic carbon dioxide retention and COPD has an order to keep oxygen saturation 88 to 92 percent. The saturation is 90 percent on 2 liters. The client asks for the flow to be turned to the maximum. What should the nurse do?",
     "options": [
       {
         "id": "a",
@@ -104,9 +121,9 @@
       }
     ],
     "correct": "a",
-    "rationale": "Give oxygen to the ordered saturation. For many clients with chronic retention, that target is about 88 to 92 percent. Teach pursed-lip breathing and a tripoding position for dyspnea. Do not withhold oxygen from a hypoxic client."
-  ,
-    "specialty": "med-surg"},
+    "rationale": "Give oxygen to the ordered saturation. For many clients with chronic retention, that target is about 88 to 92 percent. Teach pursed-lip breathing and a tripoding position for dyspnea. Do not withhold oxygen from a hypoxic client.",
+    "specialty": "med-surg"
+  },
   {
     "id": "phys-04",
     "type": "multiple-choice",
@@ -116,7 +133,7 @@
     "tags": [
       "stroke"
     ],
-    "stem": "A client has sudden right-arm weakness and trouble speaking. The last known well time was 40 minutes ago. What should the nurse do first?",
+    "stem": "The nurse is caring for a client who has sudden right-arm weakness and trouble speaking. The last known well time was 40 minutes ago. What should the nurse do first?",
     "options": [
       {
         "id": "a",
@@ -140,15 +157,15 @@
       }
     ],
     "correct": "a",
-    "rationale": "Sudden focal deficits are treated as stroke until proven otherwise. Note the last known well time, check glucose, keep the client nothing by mouth, and get emergency imaging. Intravenous alteplase is considered for eligible clients within 3 hours of last known well, and up to 4.5 hours for selected clients. Stroke-system goals include brain imaging within 20 minutes of arrival and a door-to-needle time within 60 minutes."
-  ,
+    "rationale": "Sudden focal deficits are treated as stroke until proven otherwise. Note the last known well time, check glucose, keep the client nothing by mouth, and get emergency imaging. Intravenous alteplase is considered for eligible clients within 3 hours of last known well, and up to 4.5 hours for selected clients. Stroke-system goals include brain imaging within 20 minutes of arrival and a door-to-needle time within 60 minutes.",
     "specialty": "critical-care",
     "sources": [
       {
         "label": "AHA/ASA 2019 acute ischemic stroke guideline slides",
         "url": "https://www.heart.org/-/media/Files/Professional/Quality-Improvement/Get-With-the-Guidelines/Get-With-The-Guidelines-Stroke/2019UpdateAHAASAAISGuidelineSlideDeckrevisedADL12919.pdf"
       }
-    ]},
+    ]
+  },
   {
     "id": "phys-05",
     "type": "multiple-choice",
@@ -158,7 +175,7 @@
     "tags": [
       "icp"
     ],
-    "stem": "A client with a head injury has a blood pressure of 180/60, a pulse of 48, and irregular breathing. What does the nurse recognize?",
+    "stem": "The nurse is caring for a client with a head injury has a blood pressure of 180/60, a pulse of 48, and irregular breathing. What does the nurse recognize?",
     "options": [
       {
         "id": "a",
@@ -182,9 +199,9 @@
       }
     ],
     "correct": "a",
-    "rationale": "Cushing triad is late increased intracranial pressure. Keep the head of the bed about 30 degrees, the neck midline, and avoid hip flexion and clustered care. Notify the provider. Mannitol or hypertonic saline is given only when ordered."
-  ,
-    "specialty": "critical-care"},
+    "rationale": "Cushing triad is late increased intracranial pressure. Keep the head of the bed about 30 degrees, the neck midline, and avoid hip flexion and clustered care. Notify the provider. Mannitol or hypertonic saline is given only when ordered.",
+    "specialty": "critical-care"
+  },
   {
     "id": "phys-06",
     "type": "multiple-choice",
@@ -194,7 +211,7 @@
     "tags": [
       "addison"
     ],
-    "stem": "A client with Addison disease is vomiting and has blood pressure 78/50. What should the nurse expect?",
+    "stem": "The nurse is caring for a client with Addison disease is vomiting and has blood pressure 78/50. What should the nurse expect?",
     "options": [
       {
         "id": "a",
@@ -218,9 +235,9 @@
       }
     ],
     "correct": "a",
-    "rationale": "Addison disease can present with low blood pressure, low sodium, high potassium, and, in primary disease, darker skin. Crisis after illness needs fluids and intravenous hydrocortisone. The client wears identification and does not stop steroids."
-  ,
-    "specialty": "critical-care"},
+    "rationale": "Addison disease can present with low blood pressure, low sodium, high potassium, and, in primary disease, darker skin. Crisis after illness needs fluids and intravenous hydrocortisone. The client wears identification and does not stop steroids.",
+    "specialty": "critical-care"
+  },
   {
     "id": "phys-07",
     "type": "multiple-choice",
@@ -230,7 +247,7 @@
     "tags": [
       "siadh"
     ],
-    "stem": "A client with lung cancer has sodium 122 mEq/L, low serum osmolality, and concentrated urine. The client is confused. Which plan fits?",
+    "stem": "The nurse is caring for a client with lung cancer who is confused, with low serum osmolality and concentrated urine. Which plan should the nurse anticipate?",
     "options": [
       {
         "id": "a",
@@ -254,9 +271,22 @@
       }
     ],
     "correct": "a",
-    "rationale": "SIADH causes low sodium, low serum osmolality, and concentrated urine. Restrict fluids and protect the client from seizures if the sodium is very low. For long-standing hyponatremia, keep the rise to no more than 8 mEq/L in 24 hours. Some guidance allows up to 10 mEq/L in the first day when the risk of osmotic demyelination is lower. Diabetes insipidus is the opposite: large amounts of dilute urine and rising sodium."
-  ,
-    "specialty": "med-surg"},
+    "rationale": "SIADH causes low sodium, low serum osmolality, and concentrated urine. Restrict fluids and protect the client from seizures if the sodium is very low. For long-standing hyponatremia, keep the rise to no more than 8 mEq/L in 24 hours. Some guidance allows up to 10 mEq/L in the first day when the risk of osmotic demyelination is lower. Diabetes insipidus is the opposite: large amounts of dilute urine and rising sodium.",
+    "specialty": "med-surg",
+    "exhibit": {
+      "title": "Laboratory results",
+      "columns": [
+        "Test",
+        "Result"
+      ],
+      "rows": [
+        [
+          "Sodium",
+          "122 mEq/L (adult reference 135 to 145 mEq/L)"
+        ]
+      ]
+    }
+  },
   {
     "id": "phys-08",
     "type": "multiple-choice",
@@ -266,7 +296,7 @@
     "tags": [
       "ckd"
     ],
-    "stem": "A client has an arteriovenous fistula in the left arm for hemodialysis. Which action is correct?",
+    "stem": "The nurse is caring for a client who has an arteriovenous fistula in the left arm for hemodialysis. Which action is correct?",
     "options": [
       {
         "id": "a",
@@ -290,9 +320,9 @@
       }
     ],
     "correct": "a",
-    "rationale": "Protect the fistula arm: no blood pressure, no sticks, no tight clothes. A thrill is felt and a bruit is heard. Report if either disappears. Diet limits, often potassium, phosphorus, and fluid, follow the renal plan."
-  ,
-    "specialty": "med-surg"},
+    "rationale": "Protect the fistula arm: no blood pressure, no sticks, no tight clothes. A thrill is felt and a bruit is heard. Report if either disappears. Diet limits, often potassium, phosphorus, and fluid, follow the renal plan.",
+    "specialty": "med-surg"
+  },
   {
     "id": "phys-09",
     "type": "multiple-choice",
@@ -302,7 +332,7 @@
     "tags": [
       "shock"
     ],
-    "stem": "A client with pneumonia has blood pressure 82/46, pulse 124, warm flushed skin, and lactate 4.1 mmol/L. Which shock pattern fits best?",
+    "stem": "The nurse is caring for a client with pneumonia and warm, flushed skin. Which shock pattern is most likely?",
     "options": [
       {
         "id": "a",
@@ -326,9 +356,30 @@
       }
     ],
     "correct": "a",
-    "rationale": "Septic shock is distributive: low pressure, often warm skin early, and high lactate. Treatment includes oxygen, fluids as ordered, cultures if they do not delay antibiotics, and prompt antibiotics. Cardiogenic shock is cool with pulmonary congestion. Neurogenic shock often includes bradycardia."
-  ,
-    "specialty": "critical-care"},
+    "rationale": "Septic shock is distributive: low pressure, often warm skin early, and high lactate. Treatment includes oxygen, fluids as ordered, cultures if they do not delay antibiotics, and prompt antibiotics. Cardiogenic shock is cool with pulmonary congestion. Neurogenic shock often includes bradycardia.",
+    "specialty": "critical-care",
+    "exhibit": {
+      "title": "Current record",
+      "columns": [
+        "Measure",
+        "Result"
+      ],
+      "rows": [
+        [
+          "Blood pressure",
+          "82/46 mm Hg"
+        ],
+        [
+          "Pulse",
+          "124 beats per minute"
+        ],
+        [
+          "Lactate",
+          "4.1 mmol/L (often under 2 mmol/L)"
+        ]
+      ]
+    }
+  },
   {
     "id": "phys-10",
     "type": "multiple-choice",
@@ -338,7 +389,7 @@
     "tags": [
       "burns"
     ],
-    "stem": "A client is pulled from a closed-room fire. The eyebrows are singed and the voice is hoarse. What is the priority?",
+    "stem": "The nurse is caring for a client who is pulled from a closed-room fire. The eyebrows are singed and the voice is hoarse. What is the priority?",
     "options": [
       {
         "id": "a",
@@ -362,9 +413,9 @@
       }
     ],
     "correct": "a",
-    "rationale": "Inhalation injury threatens the airway before the skin does. Give oxygen and prepare for a difficult airway. Fluid formulas are only an estimate and are adjusted to urine output. Remove jewelry and do not put ice on large burns."
-  ,
-    "specialty": "critical-care"},
+    "rationale": "Inhalation injury threatens the airway before the skin does. Give oxygen and prepare for a difficult airway. Fluid formulas are only an estimate and are adjusted to urine output. Remove jewelry and do not put ice on large burns.",
+    "specialty": "critical-care"
+  },
   {
     "id": "phys-11",
     "type": "sata",
@@ -374,7 +425,7 @@
     "tags": [
       "asthma"
     ],
-    "stem": "A client with asthma can say only one word at a time, is sweating, and has a quiet chest with almost no wheeze. Which actions should the nurse take? Select all that apply.",
+    "stem": "The nurse is caring for a client with asthma can say only one word at a time, is sweating, and has a quiet chest with almost no wheeze. Which actions should the nurse take? Select all that apply.",
     "options": [
       {
         "id": "a",
@@ -407,9 +458,9 @@
       "b",
       "c"
     ],
-    "rationale": "A silent chest, few words, and sweating are a severe asthma attack. Sit the client up, give rescue medicine and oxygen, and get help. Do not delay for teaching."
-  ,
-    "specialty": "critical-care"},
+    "rationale": "A silent chest, few words, and sweating are a severe asthma attack. Sit the client up, give rescue medicine and oxygen, and get help. Do not delay for teaching.",
+    "specialty": "critical-care"
+  },
   {
     "id": "phys-12",
     "type": "sata",
@@ -419,7 +470,7 @@
     "tags": [
       "cirrhosis"
     ],
-    "stem": "A client with cirrhosis and confusion is receiving lactulose. Which findings show the treatment is helping? Select all that apply.",
+    "stem": "The nurse is caring for a client with cirrhosis and confusion is receiving lactulose. Which findings show the treatment is helping? Select all that apply.",
     "options": [
       {
         "id": "a",
@@ -451,9 +502,9 @@
       "a",
       "b"
     ],
-    "rationale": "Lactulose helps hepatic encephalopathy by producing a few soft stools and improving thinking. Constant diarrhea causes dehydration. Watch for bleeding, low sodium intake if there is ascites, and no alcohol."
-  ,
-    "specialty": "med-surg"},
+    "rationale": "Lactulose helps hepatic encephalopathy by producing a few soft stools and improving thinking. Constant diarrhea causes dehydration. Watch for bleeding, low sodium intake if there is ascites, and no alcohol.",
+    "specialty": "med-surg"
+  },
   {
     "id": "phys-13",
     "type": "sata",
@@ -463,7 +514,7 @@
     "tags": [
       "pancreatitis"
     ],
-    "stem": "A client with acute pancreatitis has severe epigastric pain going to the back. Which actions should the nurse expect? Select all that apply.",
+    "stem": "The nurse is caring for a client with acute pancreatitis has severe epigastric pain going to the back. Which actions should the nurse expect? Select all that apply.",
     "options": [
       {
         "id": "a",
@@ -497,9 +548,9 @@
       "c",
       "e"
     ],
-    "rationale": "Acute pancreatitis care includes gut rest at first, fluids, pain control, and watching calcium, glucose, and breathing. Do not feed a high-fat meal during the acute phase. Gray-blue flanks or a bruised umbilicus are late bleeding signs."
-  ,
-    "specialty": "med-surg"},
+    "rationale": "Acute pancreatitis care includes gut rest at first, fluids, pain control, and watching calcium, glucose, and breathing. Do not feed a high-fat meal during the acute phase. Gray-blue flanks or a bruised umbilicus are late bleeding signs.",
+    "specialty": "med-surg"
+  },
   {
     "id": "phys-14",
     "type": "matrix-mc",
@@ -509,7 +560,7 @@
     "tags": [
       "shock"
     ],
-    "stem": "For each client, choose the shock type that fits best.",
+    "stem": "For each client, choose the shock type that is most likely.",
     "columns": [
       {
         "id": "hypo",
@@ -546,9 +597,9 @@
       "pump": "card",
       "bee": "ana"
     },
-    "rationale": "Hypovolemic shock loses volume. Cardiogenic shock is pump failure. Anaphylaxis is distributive and is treated with epinephrine first, plus airway support. Antihistamines are extra, not the first drug."
-  ,
-    "specialty": "critical-care"},
+    "rationale": "Hypovolemic shock loses volume. Cardiogenic shock is pump failure. Anaphylaxis is distributive and is treated with epinephrine first, plus airway support. Antihistamines are extra, not the first drug.",
+    "specialty": "critical-care"
+  },
   {
     "id": "phys-15",
     "type": "matrix-mr",
@@ -602,9 +653,9 @@
         "circ"
       ]
     },
-    "rationale": "A possible pulmonary embolus threatens both breathing and circulation. A sudden speech and arm change is a brain emergency. A soaked dressing with low blood pressure is bleeding until proven otherwise. Name every system that is failing, then treat airway and breathing while stopping the bleed or calling the stroke team."
-  ,
-    "specialty": "med-surg"},
+    "rationale": "A possible pulmonary embolus threatens both breathing and circulation. A sudden speech and arm change is a brain emergency. A soaked dressing with low blood pressure is bleeding until proven otherwise. Name every system that is failing, then treat airway and breathing while stopping the bleed or calling the stroke team.",
+    "specialty": "med-surg"
+  },
   {
     "id": "phys-16",
     "type": "bowtie",
@@ -614,7 +665,7 @@
     "tags": [
       "anaphylaxis"
     ],
-    "stem": "A client receiving an intravenous antibiotic suddenly has hives, wheezing, and blood pressure 80/40. Complete the bowtie.",
+    "stem": "The nurse is caring for a client who receiving an intravenous antibiotic suddenly has hives, wheezing, and blood pressure 80/40. Which actions, condition, and parameters should the nurse choose?",
     "actions": [
       {
         "id": "a1",
@@ -702,9 +753,9 @@
         "p2"
       ]
     },
-    "rationale": "Stop the trigger, call for help, and give intramuscular epinephrine in the mid-outer thigh. Watch the airway and blood pressure. Antihistamines and steroids are extras. They do not replace epinephrine."
-  ,
-    "specialty": "critical-care"},
+    "rationale": "Stop the trigger, call for help, and give intramuscular epinephrine in the mid-outer thigh. Watch the airway and blood pressure. Antihistamines and steroids are extras. They do not replace epinephrine.",
+    "specialty": "critical-care"
+  },
   {
     "id": "phys-17",
     "type": "dropdown-cloze",
@@ -777,9 +828,9 @@
       "b1": "protect",
       "b2": "status"
     },
-    "rationale": "Protect, time, and do not restrain or insert objects. Afterward, place the client on the side if it is safe. A seizure lasting more than about 5 minutes, or repeated seizures without recovery, is status epilepticus."
-  ,
-    "specialty": "med-surg"},
+    "rationale": "Protect, time, and do not restrain or insert objects. Afterward, place the client on the side if it is safe. A seizure lasting more than about 5 minutes, or repeated seizures without recovery, is status epilepticus.",
+    "specialty": "med-surg"
+  },
   {
     "id": "phys-18",
     "type": "drag-cloze",
@@ -845,9 +896,9 @@
       "b1": "o1",
       "b2": "o2"
     },
-    "rationale": "Ketoacidosis has ketones, acidosis, and often Kussmaul breathing. The hyperosmolar state is more often an older adult with type 2 diabetes, extremely high glucose, and dehydration without major ketones. Both need fluids and insulin, with potassium watched."
-  ,
-    "specialty": "med-surg"},
+    "rationale": "Ketoacidosis has ketones, acidosis, and often Kussmaul breathing. The hyperosmolar state is more often an older adult with type 2 diabetes, extremely high glucose, and dehydration without major ketones. Both need fluids and insulin, with potassium watched.",
+    "specialty": "med-surg"
+  },
   {
     "id": "phys-19",
     "type": "highlight-text",
@@ -889,9 +940,9 @@
       "s2",
       "s4"
     ],
-    "rationale": "Report a rapid weight gain, new rest dyspnea, and nighttime gasping. Usual activity without symptoms is reassuring. Weigh at the same time each morning."
-  ,
-    "specialty": "community"},
+    "rationale": "Report a rapid weight gain, new rest dyspnea, and nighttime gasping. Usual activity without symptoms is reassuring. Weigh at the same time each morning.",
+    "specialty": "community"
+  },
   {
     "id": "phys-20",
     "type": "highlight-table",
@@ -967,9 +1018,9 @@
       "hr",
       "uo"
     ],
-    "rationale": "Falling pressure, a faster pulse, and falling urine output mean the client is worse. The earlier set was closer to stable. Call for more help and reassess fluids, oxygen, and antibiotics."
-  ,
-    "specialty": "critical-care"},
+    "rationale": "Falling pressure, a faster pulse, and falling urine output mean the client is worse. The earlier set was closer to stable. Call for more help and reassess fluids, oxygen, and antibiotics.",
+    "specialty": "critical-care"
+  },
   {
     "id": "phys-21",
     "type": "ordered-response",
@@ -979,7 +1030,7 @@
     "tags": [
       "airway"
     ],
-    "stem": "A client with a tracheostomy needs suctioning for visible secretions and a falling saturation. Place the steps in order.",
+    "stem": "The nurse is caring for a client with a tracheostomy needs suctioning for visible secretions and a falling saturation. Place the steps in order.",
     "options": [
       {
         "id": "a",
@@ -1008,9 +1059,9 @@
       "c",
       "d"
     ],
-    "rationale": "Oxygenate, insert without suction, suction briefly on the way out, and let the client recover. Use sterile technique for an open tracheostomy suction. Do not suction for long stretches."
-  ,
-    "specialty": "med-surg"},
+    "rationale": "Oxygenate, insert without suction, suction briefly on the way out, and let the client recover. Use sterile technique for an open tracheostomy suction. Do not suction for long stretches.",
+    "specialty": "med-surg"
+  },
   {
     "id": "phys-22",
     "type": "multiple-choice",
@@ -1057,7 +1108,7 @@
     "tags": [
       "stroke"
     ],
-    "stem": "A client with sudden one-sided weakness was last known well 2 hours ago and has just arrived. Which statement about alteplase timing is accurate?",
+    "stem": "The nurse is caring for a client with sudden one-sided weakness was last known well 2 hours ago and has just arrived. Which statement about alteplase timing is accurate?",
     "options": [
       {
         "id": "a",
@@ -1081,12 +1132,12 @@
       }
     ],
     "correct": "a",
-    "rationale": "Intravenous alteplase is for eligible clients within 3 hours of last known well, and up to 4.5 hours for selected clients. Stroke-system goals include brain imaging within 20 minutes of arrival and a door-to-needle time within 60 minutes. Glucose is still checked, and swallowing is not tested with a drink before a screen."
-  ,
+    "rationale": "Intravenous alteplase is for eligible clients within 3 hours of last known well, and up to 4.5 hours for selected clients. Stroke-system goals include brain imaging within 20 minutes of arrival and a door-to-needle time within 60 minutes. Glucose is still checked, and swallowing is not tested with a drink before a screen.",
     "sources": [
       {
         "label": "AHA/ASA 2019 acute ischemic stroke guideline slides",
         "url": "https://www.heart.org/-/media/Files/Professional/Quality-Improvement/Get-With-the-Guidelines/Get-With-The-Guidelines-Stroke/2019UpdateAHAASAAISGuidelineSlideDeckrevisedADL12919.pdf"
       }
-    ]}
+    ]
+  }
 ]

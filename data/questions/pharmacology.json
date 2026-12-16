@@ -32,8 +32,7 @@
       }
     ],
     "correct": "b",
-    "rationale": "Check the apical pulse for a full minute. Hold the dose and notify the provider if it is under 60 bpm in an adult, unless a different parameter is written. Low potassium raises the risk of toxicity. The therapeutic serum level is 0.5 to 2.0 ng/mL. When digoxin is used for heart failure, the target is often kept at the lower end of that range."
-  ,
+    "rationale": "Check the apical pulse for a full minute. Hold the dose and notify the provider if it is under 60 bpm in an adult, unless a different parameter is written. Low potassium raises the risk of toxicity. The therapeutic serum level is 0.5 to 2.0 ng/mL. When digoxin is used for heart failure, the target is often kept at the lower end of that range.",
     "specialty": "med-surg",
     "sources": [
       {
@@ -44,7 +43,8 @@
         "label": "Saunders Q&A Review for the NCLEX-RN Examination, 9th ed. (ISBN 978-0323932530)",
         "isbn": "978-0323932530"
       }
-    ]},
+    ]
+  },
   {
     "id": "pharm-02",
     "type": "multiple-choice",
@@ -78,9 +78,9 @@
       }
     ],
     "correct": "a",
-    "rationale": "Never give potassium chloride by intravenous push. Infuse a diluted dose on a pump, check the potassium level and urine output, and follow the ordered rate. A common peripheral limit is 10 mEq per hour. Faster rates need closer monitoring and a provider order."
-  ,
-    "specialty": "fundamentals"},
+    "rationale": "Never give potassium chloride by intravenous push. Infuse a diluted dose on a pump, check the potassium level and urine output, and follow the ordered rate. A common peripheral limit is 10 mEq per hour. Faster rates need closer monitoring and a provider order.",
+    "specialty": "fundamentals"
+  },
   {
     "id": "pharm-03",
     "type": "multiple-choice",
@@ -90,7 +90,7 @@
     "tags": [
       "insulin"
     ],
-    "stem": "A client is about to eat and is due for insulin lispro and insulin glargine. Which action is correct?",
+    "stem": "The nurse is caring for a client who is about to eat and is due for insulin lispro and insulin glargine. Which action is correct?",
     "options": [
       {
         "id": "a",
@@ -114,9 +114,9 @@
       }
     ],
     "correct": "b",
-    "rationale": "Give mealtime lispro when food is available. Do not mix glargine or detemir with other insulins. NPH is cloudy and is rolled, not shaken."
-  ,
-    "specialty": "med-surg"},
+    "rationale": "Give mealtime lispro when food is available. Do not mix glargine or detemir with other insulins. NPH is cloudy and is rolled, not shaken.",
+    "specialty": "med-surg"
+  },
   {
     "id": "pharm-04",
     "type": "multiple-choice",
@@ -126,7 +126,7 @@
     "tags": [
       "warfarin"
     ],
-    "stem": "A client on warfarin asks if all green vegetables must be stopped. What should the nurse say?",
+    "stem": "The nurse is caring for a client who on warfarin asks if all green vegetables must be stopped. What should the nurse say?",
     "options": [
       {
         "id": "a",
@@ -150,9 +150,9 @@
       }
     ],
     "correct": "a",
-    "rationale": "Warfarin teaching is a steady vitamin K intake, bleeding precautions, and INR checks. Many common targets are an INR of 2 to 3. Some mechanical valves use a higher target set by the provider. The antidote for serious bleeding is vitamin K, given as ordered."
-  ,
-    "specialty": "med-surg"},
+    "rationale": "Warfarin teaching is a steady vitamin K intake, bleeding precautions, and INR checks. Many common targets are an INR of 2 to 3. Some mechanical valves use a higher target set by the provider. The antidote for serious bleeding is vitamin K, given as ordered.",
+    "specialty": "med-surg"
+  },
   {
     "id": "pharm-05",
     "type": "multiple-choice",
@@ -162,7 +162,7 @@
     "tags": [
       "heparin"
     ],
-    "stem": "A client on a heparin infusion has bleeding from the gums and a large new bruise. Which drug should the nurse have available if the provider orders reversal?",
+    "stem": "The nurse is caring for a client who on a heparin infusion has bleeding from the gums and a large new bruise. Which drug should the nurse have available if the provider orders reversal?",
     "options": [
       {
         "id": "a",
@@ -186,15 +186,15 @@
       }
     ],
     "correct": "a",
-    "rationale": "Heparin reversal is protamine. Warfarin reversal is vitamin K. On unfractionated heparin, a therapeutic aPTT is about 1.5 to 2.5 times the control, often around 60 to 80 seconds depending on the lab. Watch for bleeding and for a falling platelet count that could be heparin-induced thrombocytopenia."
-  ,
+    "rationale": "Heparin reversal is protamine. Warfarin reversal is vitamin K. On unfractionated heparin, a therapeutic aPTT is about 1.5 to 2.5 times the control, often around 60 to 80 seconds depending on the lab. Watch for bleeding and for a falling platelet count that could be heparin-induced thrombocytopenia.",
     "specialty": "med-surg",
     "sources": [
       {
         "label": "Saunders Q&A Review for the NCLEX-RN Examination, 9th ed. (ISBN 978-0323932530)",
         "isbn": "978-0323932530"
       }
-    ]},
+    ]
+  },
   {
     "id": "pharm-06",
     "type": "multiple-choice",
@@ -204,7 +204,7 @@
     "tags": [
       "ace"
     ],
-    "stem": "A client starts lisinopril. Which finding should the nurse treat as an emergency?",
+    "stem": "The nurse is caring for a client who starts lisinopril. Which finding should the nurse treat as an emergency?",
     "options": [
       {
         "id": "a",
@@ -228,9 +228,9 @@
       }
     ],
     "correct": "a",
-    "rationale": "ACE inhibitors can cause cough, high potassium, a rise in creatinine, low blood pressure, and, rarely, angioedema. Angioedema is an emergency. These drugs harm a fetus and are not used in pregnancy."
-  ,
-    "specialty": "med-surg"},
+    "rationale": "ACE inhibitors can cause cough, high potassium, a rise in creatinine, low blood pressure, and, rarely, angioedema. Angioedema is an emergency. These drugs harm a fetus and are not used in pregnancy.",
+    "specialty": "med-surg"
+  },
   {
     "id": "pharm-07",
     "type": "multiple-choice",
@@ -240,7 +240,7 @@
     "tags": [
       "nitroglycerin"
     ],
-    "stem": "A client with chest pain used sildenafil last night. The provider orders sublingual nitroglycerin now. What should the nurse do?",
+    "stem": "The nurse is caring for a client with chest pain used sildenafil last night. The provider orders sublingual nitroglycerin now. What should the nurse do?",
     "options": [
       {
         "id": "a",
@@ -264,9 +264,9 @@
       }
     ],
     "correct": "b",
-    "rationale": "Do not combine nitroglycerin with recent sildenafil or similar drugs. If nitroglycerin is appropriate, the client sits, and up to 3 doses may be used about 5 minutes apart while emergency help is obtained if pain continues. Headache and flushing are common."
-  ,
-    "specialty": "med-surg"},
+    "rationale": "Do not combine nitroglycerin with recent sildenafil or similar drugs. If nitroglycerin is appropriate, the client sits, and up to 3 doses may be used about 5 minutes apart while emergency help is obtained if pain continues. Headache and flushing are common.",
+    "specialty": "med-surg"
+  },
   {
     "id": "pharm-08",
     "type": "multiple-choice",
@@ -276,7 +276,7 @@
     "tags": [
       "opioid"
     ],
-    "stem": "A client who received morphine has a respiratory rate of 8 and is hard to arouse. What should the nurse do first?",
+    "stem": "The nurse is caring for a client who received morphine has a respiratory rate of 8 and is hard to arouse. What should the nurse do first?",
     "options": [
       {
         "id": "a",
@@ -300,9 +300,9 @@
       }
     ],
     "correct": "b",
-    "rationale": "Opioid overdose causes slow breathing and sedation. Support the airway and give naloxone as ordered or by protocol. Keep watching because naloxone can wear off. Ordinary opioid side effects also include constipation and falls."
-  ,
-    "specialty": "med-surg"},
+    "rationale": "Opioid overdose causes slow breathing and sedation. Support the airway and give naloxone as ordered or by protocol. Keep watching because naloxone can wear off. Ordinary opioid side effects also include constipation and falls.",
+    "specialty": "med-surg"
+  },
   {
     "id": "pharm-09",
     "type": "multiple-choice",
@@ -336,9 +336,9 @@
       }
     ],
     "correct": "a",
-    "rationale": "A vancomycin infusion reaction causes flushing and itching and is managed by slowing the rate. Anaphylaxis, with wheeze or hypotension, is different and needs emergency treatment. Vancomycin can also harm kidneys and hearing. Levels, when used, follow pharmacy guidance. Oral vancomycin stays in the gut and is used for C. difficile, not for a systemic infection."
-  ,
-    "specialty": "med-surg"},
+    "rationale": "A vancomycin infusion reaction causes flushing and itching and is managed by slowing the rate. Anaphylaxis, with wheeze or hypotension, is different and needs emergency treatment. Vancomycin can also harm kidneys and hearing. Levels, when used, follow pharmacy guidance. Oral vancomycin stays in the gut and is used for C. difficile, not for a systemic infection.",
+    "specialty": "med-surg"
+  },
   {
     "id": "pharm-10",
     "type": "multiple-choice",
@@ -348,7 +348,7 @@
     "tags": [
       "lithium"
     ],
-    "stem": "A client on lithium has been vomiting for two days and now has coarse tremor and confusion. Which action is the priority?",
+    "stem": "The nurse is caring for a client who on lithium has been vomiting for two days and now has coarse tremor and confusion. Which action is the priority?",
     "options": [
       {
         "id": "a",
@@ -372,15 +372,15 @@
       }
     ],
     "correct": "a",
-    "rationale": "The maintenance therapeutic level is 0.6 to 1.2 mEq/L. Vomiting, diarrhea, coarse tremor, confusion, and unsteady gait suggest toxicity. Hold the drug, hydrate as ordered, and check a level drawn about 12 hours after a dose. Steady salt and fluid intake prevent swings. Thiazides and NSAIDs can raise the level."
-  ,
+    "rationale": "The maintenance therapeutic level is 0.6 to 1.2 mEq/L. Vomiting, diarrhea, coarse tremor, confusion, and unsteady gait suggest toxicity. Hold the drug, hydrate as ordered, and check a level drawn about 12 hours after a dose. Steady salt and fluid intake prevent swings. Thiazides and NSAIDs can raise the level.",
     "specialty": "psych",
     "sources": [
       {
         "label": "Saunders Q&A Review for the NCLEX-RN Examination, 9th ed. (ISBN 978-0323932530)",
         "isbn": "978-0323932530"
       }
-    ]},
+    ]
+  },
   {
     "id": "pharm-11",
     "type": "sata",
@@ -390,7 +390,7 @@
     "tags": [
       "loop"
     ],
-    "stem": "A client is started on furosemide twice a day. Which teaching should the nurse include? Select all that apply.",
+    "stem": "The nurse is caring for a client who is started on furosemide twice a day. Which teaching should the nurse include? Select all that apply.",
     "options": [
       {
         "id": "a",
@@ -423,9 +423,9 @@
       "b",
       "c"
     ],
-    "rationale": "Loop diuretics cause fluid loss and low potassium. Time the doses early, watch weight and potassium, and report hearing changes. Do not give intravenous furosemide as a fast push."
-  ,
-    "specialty": "med-surg"},
+    "rationale": "Loop diuretics cause fluid loss and low potassium. Time the doses early, watch weight and potassium, and report hearing changes. Do not give intravenous furosemide as a fast push.",
+    "specialty": "med-surg"
+  },
   {
     "id": "pharm-12",
     "type": "sata",
@@ -435,7 +435,7 @@
     "tags": [
       "steroid"
     ],
-    "stem": "A client has taken prednisone 40 mg daily for 6 weeks. Which teaching is correct? Select all that apply.",
+    "stem": "The nurse is caring for a client who has taken prednisone 40 mg daily for 6 weeks. Which teaching is correct? Select all that apply.",
     "options": [
       {
         "id": "a",
@@ -469,9 +469,9 @@
       "c",
       "e"
     ],
-    "rationale": "After weeks of prednisone, taper rather than stop suddenly, take doses with food, and watch for high glucose, hidden infection, mood changes, weak bones, and bleeding. Live vaccines are generally avoided while the client is significantly immunosuppressed."
-  ,
-    "specialty": "med-surg"},
+    "rationale": "After weeks of prednisone, taper rather than stop suddenly, take doses with food, and watch for high glucose, hidden infection, mood changes, weak bones, and bleeding. Live vaccines are generally avoided while the client is significantly immunosuppressed.",
+    "specialty": "med-surg"
+  },
   {
     "id": "pharm-13",
     "type": "sata",
@@ -481,7 +481,7 @@
     "tags": [
       "inhaler"
     ],
-    "stem": "A client uses albuterol and an inhaled fluticasone. Which teaching is correct? Select all that apply.",
+    "stem": "The nurse is caring for a client who uses albuterol and an inhaled fluticasone. Which teaching is correct? Select all that apply.",
     "options": [
       {
         "id": "a",
@@ -515,9 +515,9 @@
       "c",
       "e"
     ],
-    "rationale": "Albuterol is rescue and can cause tremor and tachycardia. Inhaled steroid is prevention. Use the bronchodilator first and rinse after the steroid. A client who can speak only single words or has a silent chest needs emergency care, not a teaching session."
-  ,
-    "specialty": "med-surg"},
+    "rationale": "Albuterol is rescue and can cause tremor and tachycardia. Inhaled steroid is prevention. Use the bronchodilator first and rinse after the steroid. A client who can speak only single words or has a silent chest needs emergency care, not a teaching session.",
+    "specialty": "med-surg"
+  },
   {
     "id": "pharm-14",
     "type": "sata",
@@ -527,7 +527,7 @@
     "tags": [
       "ssri"
     ],
-    "stem": "A client starts sertraline. Which teaching should the nurse include? Select all that apply.",
+    "stem": "The nurse is caring for a client who starts sertraline. Which teaching should the nurse include? Select all that apply.",
     "options": [
       {
         "id": "a",
@@ -561,8 +561,7 @@
       "c",
       "e"
     ],
-    "rationale": "Sertraline takes weeks, needs suicide watch early, and is separated from an MAOI by at least 14 days in either direction. Fluoxetine needs a longer wait, at least 5 weeks, after it is stopped before an MAOI starts. Stopping suddenly can cause discomfort. Serotonin syndrome is an emergency. Bleeding risk rises if the client also uses NSAIDs or anticoagulants."
-  ,
+    "rationale": "Sertraline takes weeks, needs suicide watch early, and is separated from an MAOI by at least 14 days in either direction. Fluoxetine needs a longer wait, at least 5 weeks, after it is stopped before an MAOI starts. Stopping suddenly can cause discomfort. Serotonin syndrome is an emergency. Bleeding risk rises if the client also uses NSAIDs or anticoagulants.",
     "specialty": "psych",
     "sources": [
       {
@@ -573,7 +572,8 @@
         "label": "DailyMed fluoxetine label",
         "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dcebc7cf-6f95-4f7a-a22b-c7d2e0f04d74"
       }
-    ]},
+    ]
+  },
   {
     "id": "pharm-15",
     "type": "matrix-mr",
@@ -627,9 +627,9 @@
         "cough"
       ]
     },
-    "rationale": "Furosemide lowers potassium. Spironolactone raises it. Lisinopril can raise potassium and cause a dry cough. Clients on spironolactone or an ACE inhibitor should not add potassium salt substitutes unless the provider says to."
-  ,
-    "specialty": "med-surg"},
+    "rationale": "Furosemide lowers potassium. Spironolactone raises it. Lisinopril can raise potassium and cause a dry cough. Clients on spironolactone or an ACE inhibitor should not add potassium salt substitutes unless the provider says to.",
+    "specialty": "med-surg"
+  },
   {
     "id": "pharm-16",
     "type": "matrix-mc",
@@ -676,9 +676,9 @@
       "war": "vitk",
       "mag": "cal"
     },
-    "rationale": "Match the reversal agent to the drug: naloxone for opioids, vitamin K for warfarin, and calcium gluconate for severe magnesium toxicity. Stopping the cause and supporting breathing still come first."
-  ,
-    "specialty": "fundamentals"},
+    "rationale": "Match the reversal agent to the drug: naloxone for opioids, vitamin K for warfarin, and calcium gluconate for severe magnesium toxicity. Stopping the cause and supporting breathing still come first.",
+    "specialty": "fundamentals"
+  },
   {
     "id": "pharm-17",
     "type": "matrix-mc",
@@ -725,9 +725,9 @@
       "gla": "basal",
       "nph": "mix"
     },
-    "rationale": "Rapid insulin is timed with food. Glargine is basal and unmixed. NPH is the cloudy insulin in the clear-before-cloudy mix. Regular insulin can also be given intravenously for diabetic ketoacidosis. The others are not."
-  ,
-    "specialty": "med-surg"},
+    "rationale": "Rapid insulin is timed with food. Glargine is basal and unmixed. NPH is the cloudy insulin in the clear-before-cloudy mix. Regular insulin can also be given intravenously for diabetic ketoacidosis. The others are not.",
+    "specialty": "med-surg"
+  },
   {
     "id": "pharm-18",
     "type": "bowtie",
@@ -737,7 +737,7 @@
     "tags": [
       "hypoglycemia"
     ],
-    "stem": "A client who took insulin lispro is sweaty, shaky, and confused. A fingerstick glucose is 48 mg/dL. The client can swallow. Complete the bowtie.",
+    "stem": "The nurse is caring for a client who took insulin lispro and is sweaty, shaky, and confused. The client can swallow. Which actions, condition, and parameters should the nurse choose?",
     "actions": [
       {
         "id": "a1",
@@ -825,9 +825,22 @@
         "p2"
       ]
     },
-    "rationale": "This is hypoglycemia. If the client can swallow, give about 15 grams of fast carbohydrate and recheck in 15 minutes. If the client cannot swallow, do not pour liquid into the mouth. Use intravenous dextrose or glucagon and place the client on the side because glucagon can cause vomiting."
-  ,
-    "specialty": "med-surg"},
+    "rationale": "This is hypoglycemia. If the client can swallow, give about 15 grams of fast carbohydrate and recheck in 15 minutes. If the client cannot swallow, do not pour liquid into the mouth. Use intravenous dextrose or glucagon and place the client on the side because glucagon can cause vomiting.",
+    "specialty": "med-surg",
+    "exhibit": {
+      "title": "Bedside result",
+      "columns": [
+        "Test",
+        "Result"
+      ],
+      "rows": [
+        [
+          "Fingerstick glucose",
+          "48 mg/dL (adult fasting reference about 70 to 99 mg/dL)"
+        ]
+      ]
+    }
+  },
   {
     "id": "pharm-19",
     "type": "dropdown-cloze",
@@ -837,7 +850,7 @@
     "tags": [
       "levothyroxine"
     ],
-    "stem": "Complete the teaching about levothyroxine.",
+    "stem": "Which statement by the client indicates understanding of the teaching about levothyroxine?",
     "parts": [
       {
         "kind": "text",
@@ -900,9 +913,9 @@
       "b1": "am",
       "b2": "fast"
     },
-    "rationale": "Levothyroxine is taken in the morning on an empty stomach and is separated from calcium and iron. Chest pain, palpitations, heat intolerance, and unexpected weight loss can mean the dose is too high."
-  ,
-    "specialty": "med-surg"},
+    "rationale": "Levothyroxine is taken in the morning on an empty stomach and is separated from calcium and iron. Chest pain, palpitations, heat intolerance, and unexpected weight loss can mean the dose is too high.",
+    "specialty": "med-surg"
+  },
   {
     "id": "pharm-20",
     "type": "dropdown-cloze",
@@ -912,7 +925,7 @@
     "tags": [
       "oxytocin"
     ],
-    "stem": "A client is receiving oxytocin for labor. Complete the safety statements.",
+    "stem": "The nurse is caring for a client who is receiving oxytocin for labor. Complete the safety statements.",
     "parts": [
       {
         "kind": "text",
@@ -975,9 +988,9 @@
       "b1": "side",
       "b2": "five"
     },
-    "rationale": "Oxytocin is infused on a pump. Stop or decrease it for tachysystole or a nonreassuring fetal heart rate, turn the client, and call the provider. Tachysystole is more than 5 contractions in 10 minutes, averaged over a 30-minute window."
-  ,
-    "specialty": "maternity"},
+    "rationale": "Oxytocin is infused on a pump. Stop or decrease it for tachysystole or a nonreassuring fetal heart rate, turn the client, and call the provider. Tachysystole is more than 5 contractions in 10 minutes, averaged over a 30-minute window.",
+    "specialty": "maternity"
+  },
   {
     "id": "pharm-21",
     "type": "drag-cloze",
@@ -987,7 +1000,7 @@
     "tags": [
       "phenytoin"
     ],
-    "stem": "Complete the teaching a nurse gives before sending a client home on phenytoin.",
+    "stem": "Which teaching should the nurse include before sending a client home on phenytoin?",
     "sentence": [
       {
         "kind": "text",
@@ -1043,15 +1056,15 @@
       "b1": "o1",
       "b2": "o2"
     },
-    "rationale": "The therapeutic phenytoin level is 10 to 20 mcg/mL. Report imbalance, severe drowsiness, or rash. Do not stop the drug abruptly. Tube feedings can interfere with absorption, so the feed is paused around the dose per pharmacy guidance. Good mouth care helps with gum overgrowth."
-  ,
+    "rationale": "The therapeutic phenytoin level is 10 to 20 mcg/mL. Report imbalance, severe drowsiness, or rash. Do not stop the drug abruptly. Tube feedings can interfere with absorption, so the feed is paused around the dose per pharmacy guidance. Good mouth care helps with gum overgrowth.",
     "specialty": "med-surg",
     "sources": [
       {
         "label": "Saunders Q&A Review for the NCLEX-RN Examination, 9th ed. (ISBN 978-0323932530)",
         "isbn": "978-0323932530"
       }
-    ]},
+    ]
+  },
   {
     "id": "pharm-22",
     "type": "highlight-table",
@@ -1129,9 +1142,9 @@
       "c2",
       "c4"
     ],
-    "rationale": "Question digoxin when the apical rate is under the hold point, any potassium push, and an ACE inhibitor in pregnancy. Mealtime insulin given as the food arrives is appropriate."
-  ,
-    "specialty": "fundamentals"},
+    "rationale": "Question digoxin when the apical rate is under the hold point, any potassium push, and an ACE inhibitor in pregnancy. Mealtime insulin given as the food arrives is appropriate.",
+    "specialty": "fundamentals"
+  },
   {
     "id": "pharm-23",
     "type": "highlight-text",
@@ -1173,9 +1186,9 @@
       "s2",
       "s4"
     ],
-    "rationale": "Metformin can upset the stomach and seldom causes hypoglycemia by itself. Hold it when the client is dehydrated, very ill, or has worsening kidneys. Around iodinated contrast there is no single kidney cutoff for every adult, so the order decides, and kidney function is rechecked before a held dose is restarted. Lactic acidosis is rare but serious."
-  ,
-    "specialty": "med-surg"},
+    "rationale": "Metformin can upset the stomach and seldom causes hypoglycemia by itself. Hold it when the client is dehydrated, very ill, or has worsening kidneys. Around iodinated contrast there is no single kidney cutoff for every adult, so the order decides, and kidney function is rechecked before a held dose is restarted. Lactic acidosis is rare but serious.",
+    "specialty": "med-surg"
+  },
   {
     "id": "pharm-24",
     "type": "ordered-response",
@@ -1214,9 +1227,9 @@
       "c",
       "d"
     ],
-    "rationale": "Roll NPH, put air in NPH, put air in regular, draw regular, then draw NPH. Do not push a mixed dose back into either vial. Do not use this method for glargine or detemir."
-  ,
-    "specialty": "fundamentals"},
+    "rationale": "Roll NPH, put air in NPH, put air in regular, draw regular, then draw NPH. Do not push a mixed dose back into either vial. Do not use this method for glargine or detemir.",
+    "specialty": "fundamentals"
+  },
   {
     "id": "pharm-25",
     "type": "multiple-choice",
@@ -1228,7 +1241,7 @@
       "ssri",
       "maoi"
     ],
-    "stem": "A client took the last dose of fluoxetine yesterday and asks when an MAOI can be started. Which teaching is correct?",
+    "stem": "The nurse is caring for a client who took the last dose of fluoxetine yesterday and asks when an MAOI can be started. Which teaching is correct?",
     "options": [
       {
         "id": "a",
@@ -1252,12 +1265,12 @@
       }
     ],
     "correct": "a",
-    "rationale": "After fluoxetine is stopped, wait at least 5 weeks before an MAOI. After an MAOI is stopped, wait at least 14 days before fluoxetine. Sertraline and several other SSRIs use 14 days in both directions. The risk of starting too soon is serotonin syndrome."
-  ,
+    "rationale": "After fluoxetine is stopped, wait at least 5 weeks before an MAOI. After an MAOI is stopped, wait at least 14 days before fluoxetine. Sertraline and several other SSRIs use 14 days in both directions. The risk of starting too soon is serotonin syndrome.",
     "sources": [
       {
         "label": "DailyMed fluoxetine label",
         "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dcebc7cf-6f95-4f7a-a22b-c7d2e0f04d74"
       }
-    ]}
+    ]
+  }
 ]

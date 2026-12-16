@@ -39,7 +39,7 @@
     "subcategory": "safety-infection",
     "difficulty": 2,
     "specialty": "med-surg",
-    "stem": "A client has suspected meningococcal meningitis. Which precaution does the nurse add to standard precautions?",
+    "stem": "The nurse is caring for a client who has suspected meningococcal meningitis. Which precaution does the nurse add to standard precautions?",
     "rationale": "Neisseria meningitidis spreads by large respiratory droplets. Droplet precautions, including a mask for close care, are used until the client has been on effective antibiotics long enough to follow the protocol. A negative-pressure room is not the main plan.",
     "options": [
       {
@@ -120,7 +120,7 @@
     "subcategory": "safety-infection",
     "difficulty": 3,
     "specialty": "med-surg",
-    "stem": "A client is on protective precautions because the neutrophil count is below the facility threshold after a stem-cell transplant. Which actions should the nurse use? Select all that apply.",
+    "stem": "The nurse is caring for a client who is on protective precautions because the neutrophil count is below the facility threshold after a stem-cell transplant. Which actions should the nurse use? Select all that apply.",
     "rationale": "Protective precautions keep germs away from the client. Hand hygiene, no sick visitors, no standing water or fresh flowers, and a mask outside the room are typical. When the reason is an allogeneic stem-cell transplant, the protective environment uses positive pressure so air flows from the room toward the corridor. That is the opposite of a negative-pressure airborne room. The goal is not to isolate the client from all human contact.",
     "options": [
       {
@@ -284,7 +284,7 @@
     "subcategory": "safety-infection",
     "difficulty": 2,
     "specialty": "critical-care",
-    "stem": "A client is intubated and on a ventilator. Which nursing action belongs in the plan to lower the risk of ventilator-associated pneumonia?",
+    "stem": "The nurse is caring for a client who is intubated and on a ventilator. Which nursing action belongs in the plan to lower the risk of ventilator-associated pneumonia?",
     "rationale": "Keeping the head of the bed elevated, unless a condition forbids it, and doing the ordered oral care reduce aspiration of secretions. Routine changes of a clean circuit are not helpful.",
     "options": [
       {
@@ -497,7 +497,7 @@
     "subcategory": "safety-infection",
     "difficulty": 2,
     "specialty": "fundamentals",
-    "stem": "A client says, 'Bananas and avocados make my mouth itch, and I wheeze around party balloons.' Which plan is safest?",
+    "stem": "The nurse is caring for a client who says, 'Bananas and avocados make my mouth itch, and I wheeze around party balloons.' Which plan is safest?",
     "rationale": "Itching with banana or avocado and wheezing around latex balloons suggest a latex allergy. The nurse uses latex-free supplies and tells the team. The allergy is not tested by blowing up a latex balloon.",
     "options": [
       {
@@ -778,7 +778,7 @@
     "subcategory": "safety-infection",
     "difficulty": 5,
     "specialty": "med-surg",
-    "stem": "A client on protective precautions after a stem-cell transplant has a new temperature of 38.6 C and is shivering. The neutrophil count was already below the facility threshold. Complete the bowtie.",
+    "stem": "The nurse is caring for a client who on protective precautions after a stem-cell transplant has a new temperature of 38.6 C and is shivering. The neutrophil count was already below the facility threshold. Which actions, condition, and parameters should the nurse choose?",
     "rationale": "Fever with very few neutrophils can be a life-threatening infection with few local signs. The nurse assesses, gets help, and does not wait for the client to look septic. Cultures and antibiotics follow the fever protocol. Vital signs and the next temperature are the measures to watch.",
     "actions": [
       {
@@ -870,7 +870,7 @@
     "subcategory": "safety-infection",
     "difficulty": 3,
     "specialty": "peds",
-    "stem": "A toddler is found with a small toy part missing and is coughing weakly, with dusky lips, and cannot cry. Complete the sentence.",
+    "stem": "A toddler is found with a small toy part missing and is coughing weakly, with dusky lips, and cannot cry. Which words complete the statements?",
     "rationale": "A weak cough, dusky color, and no cry mean a severe airway obstruction. The nurse starts the emergency steps for choking and calls for help. A calm child who is coughing loudly is watched, but this child is not that child.",
     "sentence": [
       {
@@ -1183,7 +1183,7 @@
     "tags": [
       "isolation"
     ],
-    "stem": "A client is admitted for an allogeneic hematopoietic stem-cell transplant and needs a protective environment. Which room plan is correct?",
+    "stem": "The nurse is caring for a client who is admitted for an allogeneic hematopoietic stem-cell transplant and needs a protective environment. Which room plan is correct?",
     "options": [
       {
         "id": "a",
@@ -1207,12 +1207,12 @@
       }
     ],
     "correct": "a",
-    "rationale": "CDC protective environment is for allogeneic hematopoietic stem-cell transplant. The room is positive pressure relative to the corridor, with filtered air, and plants are not brought in. Airborne infection isolation is negative pressure. A client who needs both uses a plan that keeps the air balances separate, often with an anteroom."
-  ,
+    "rationale": "CDC protective environment is for allogeneic hematopoietic stem-cell transplant. The room is positive pressure relative to the corridor, with filtered air, and plants are not brought in. Airborne infection isolation is negative pressure. A client who needs both uses a plan that keeps the air balances separate, often with an anteroom.",
     "sources": [
       {
         "label": "CDC isolation precautions: protective environment",
         "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/precautions.html"
       }
-    ]}
+    ]
+  }
 ]

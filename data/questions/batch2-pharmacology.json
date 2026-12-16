@@ -6,7 +6,7 @@
     "subcategory": "pharmacology",
     "difficulty": 5,
     "specialty": "med-surg",
-    "stem": "A client on heparin for 6 days has a platelet count that fell from 240,000 to 88,000 and a newly cool, painful foot. What should the nurse do?",
+    "stem": "The nurse is caring for a client who on heparin for 6 days has a platelet count that fell from 240,000 to 88,000 and a newly cool, painful foot. What should the nurse do?",
     "rationale": "A sharp platelet drop plus a new clot while on heparin fits heparin-induced thrombocytopenia. All heparin products stop, including low-molecular-weight heparin, because they can cross-react. The provider chooses a non-heparin anticoagulant. Platelet counts this low are also a bleeding risk, so the nurse does not give an extra heparin bolus.",
     "options": [
       {
@@ -39,7 +39,7 @@
     "subcategory": "pharmacology",
     "difficulty": 3,
     "specialty": "med-surg",
-    "stem": "A client with a fentanyl patch is hard to arouse, breathing 8 times a minute, and has a heating pad over the patch. What should the nurse do first?",
+    "stem": "The nurse is caring for a client with a fentanyl patch is hard to arouse, breathing 8 times a minute, and has a heating pad over the patch. What should the nurse do first?",
     "rationale": "Heat increases fentanyl absorption from the patch and can cause overdose. The nurse removes the heat and the patch, supports breathing, and has naloxone available according to the emergency plan. The patch is not left in place.",
     "options": [
       {
@@ -72,7 +72,7 @@
     "subcategory": "pharmacology",
     "difficulty": 2,
     "specialty": "med-surg",
-    "stem": "A client is starting metronidazole and asks about a wedding toast this weekend. What should the nurse teach?",
+    "stem": "The nurse is caring for a client who is starting metronidazole and asks about a wedding toast this weekend. What should the nurse teach?",
     "rationale": "Metronidazole with alcohol can cause flushing, vomiting, headache, and a fast heart rate. Alcohol and products that contain propylene glycol are avoided during the course and for at least 3 days after the last dose.",
     "options": [
       {
@@ -96,14 +96,14 @@
         "rationale": "Stopping early can leave the infection undertreated. The alcohol is what should be skipped."
       }
     ],
-    "correct": "c"
-  ,
+    "correct": "c",
     "sources": [
       {
         "label": "DailyMed metronidazole label",
         "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a2883ca1-5a9a-4259-9d80-46ab67274384"
       }
-    ]},
+    ]
+  },
   {
     "id": "b2-pharm-04",
     "type": "multiple-choice",
@@ -111,7 +111,7 @@
     "subcategory": "pharmacology",
     "difficulty": 3,
     "specialty": "med-surg",
-    "stem": "A client who has taken levofloxacin for 4 days reports a new painful, swollen Achilles tendon and cannot bear weight. What should the nurse do?",
+    "stem": "The nurse is caring for a client who has taken levofloxacin for 4 days reports a new painful, swollen Achilles tendon and cannot bear weight. What should the nurse do?",
     "rationale": "Fluoroquinolones are associated with tendon injury, including rupture. The nurse has the client stop bearing weight, hold the next dose until the provider is told, and not 'walk it off.'",
     "options": [
       {
@@ -144,7 +144,7 @@
     "subcategory": "pharmacology",
     "difficulty": 4,
     "specialty": "psych",
-    "stem": "A client on clozapine reports a fever and a severe sore throat. What should the nurse do?",
+    "stem": "The nurse is caring for a client who on clozapine reports a fever and a severe sore throat. What should the nurse do?",
     "rationale": "Clozapine can cause a dangerous drop in neutrophils. Fever and a sore throat are treated as possible agranulocytosis until the blood count says otherwise. The dose is not given while that is unknown.",
     "options": [
       {
@@ -177,7 +177,7 @@
     "subcategory": "pharmacology",
     "difficulty": 3,
     "specialty": "maternity",
-    "stem": "A client who is 14 weeks pregnant asks for tetracycline for acne. What should the nurse explain?",
+    "stem": "The nurse is caring for a client who is 14 weeks pregnant asks for tetracycline for acne. What should the nurse explain?",
     "rationale": "Tetracycline is avoided in pregnancy because it can affect the fetus's teeth and bones. The nurse does not start a leftover bottle. The provider can choose an acne treatment that fits pregnancy.",
     "options": [
       {
@@ -210,7 +210,7 @@
     "subcategory": "pharmacology",
     "difficulty": 2,
     "specialty": "fundamentals",
-    "stem": "A client takes a prescribed opioid tablet that already contains acetaminophen and also takes two extra-strength acetaminophen tablets for a headache. What should the nurse teach?",
+    "stem": "The nurse is caring for a client who takes a prescribed opioid tablet that already contains acetaminophen and also takes two extra-strength acetaminophen tablets for a headache. What should the nurse teach?",
     "rationale": "Acetaminophen hides in combination tablets. Adding more can injure the liver. The client should count every source and stay within the daily maximum on their plan. The nurse does not quote one maximum for every person, because liver disease and the product label change it.",
     "options": [
       {
@@ -276,7 +276,7 @@
     "subcategory": "pharmacology",
     "difficulty": 3,
     "specialty": "maternity",
-    "stem": "A client on terbutaline for preterm contractions has an order to hold the drug if the pulse is above 120 or if chest pain or shortness of breath appears. The pulse is 136 and the client is short of breath. What should the nurse do?",
+    "stem": "The nurse is caring for a client who on terbutaline for preterm contractions has an order to hold the drug if the pulse is above 120 or if chest pain or shortness of breath appears. The pulse is 136 and the client is short of breath. What should the nurse do?",
     "rationale": "The order already gives the hold point. A pulse of 136 plus shortness of breath means the dose is held and the provider is told. A commonly taught maternal hold point is a pulse above 120. Terbutaline is not used for prolonged tocolysis beyond 48 to 72 hours, and it is not used as outpatient maintenance tocolysis. The nurse does not speed the infusion to stop contractions faster.",
     "options": [
       {
@@ -300,14 +300,14 @@
         "rationale": "Exercise will not make this drug safer, and shortness of breath is a reason to stop."
       }
     ],
-    "correct": "b"
-  ,
+    "correct": "b",
     "sources": [
       {
         "label": "FDA response on terbutaline tocolysis",
         "url": "https://www.fda.gov/files/drugs/published/FDA-Response-to-Citizen-Petition-on-Terbutaline.pdf"
       }
-    ]},
+    ]
+  },
   {
     "id": "b2-pharm-10",
     "type": "multiple-choice",
@@ -315,7 +315,7 @@
     "subcategory": "pharmacology",
     "difficulty": 5,
     "specialty": "psych",
-    "stem": "A client on haloperidol has a temperature of 39.8 C, lead-pipe muscle stiffness, confusion, and a blood pressure that swings from 180/110 to 90/60. What should the nurse recognize?",
+    "stem": "The nurse is caring for a client who on haloperidol has a temperature of 39.8 C, lead-pipe muscle stiffness, confusion, and a blood pressure that swings from 180/110 to 90/60. What should the nurse recognize?",
     "rationale": "High fever, rigid muscles, confusion, and unstable vital signs after an antipsychotic fit neuroleptic malignant syndrome. The drug is stopped, the body is cooled, and the provider is called. It is not treated by giving more of the antipsychotic or by adding blankets.",
     "options": [
       {
@@ -348,7 +348,7 @@
     "subcategory": "pharmacology",
     "difficulty": 5,
     "specialty": "maternity",
-    "stem": "A client with asthma is bleeding after birth. Carboprost is ordered. What should the nurse do?",
+    "stem": "The nurse is caring for a client with asthma is bleeding after birth. Carboprost is ordered. What should the nurse do?",
     "rationale": "Carboprost can cause bronchospasm and is avoided in asthma. The nurse does not give it just because it is a uterotonic. The provider is told so another drug can be chosen. Oxytocin does not have this asthma warning.",
     "options": [
       {
@@ -414,7 +414,7 @@
     "subcategory": "pharmacology",
     "difficulty": 2,
     "specialty": "psych",
-    "stem": "A client is taking phenelzine, an MAOI. Which teaching should the nurse include? Select all that apply.",
+    "stem": "The nurse is caring for a client who is taking phenelzine, an MAOI. Which teaching should the nurse include? Select all that apply.",
     "rationale": "MAOIs plus tyramine can cause a hypertensive crisis. Aged cheeses, cured meats, and tap beer are classic sources. A sudden severe headache is a reason for emergency care. The drug is not stopped the day another antidepressant is started. After most SSRIs, wait at least 14 days before an MAOI. After fluoxetine, wait at least 5 weeks. After an MAOI, wait at least 14 days before an SSRI.",
     "options": [
       {
@@ -456,7 +456,7 @@
     "subcategory": "pharmacology",
     "difficulty": 3,
     "specialty": "med-surg",
-    "stem": "A client is starting rifampin for tuberculosis. Which teaching should the nurse include? Select all that apply.",
+    "stem": "The nurse is caring for a client who is starting rifampin for tuberculosis. Which teaching should the nurse include? Select all that apply.",
     "rationale": "Rifampin turns body fluids orange and stains contacts and clothes. It induces liver enzymes, so hormonal contraception can fail and other drug levels can fall. The course is not stopped when the cough improves. Liver symptoms are reported.",
     "options": [
       {
@@ -498,7 +498,7 @@
     "subcategory": "pharmacology",
     "difficulty": 3,
     "specialty": "med-surg",
-    "stem": "A client is starting isoniazid. Which teaching should the nurse include? Select all that apply.",
+    "stem": "The nurse is caring for a client who is starting isoniazid. Which teaching should the nurse include? Select all that apply.",
     "rationale": "Isoniazid can injure the liver and can cause nerve irritation that pyridoxine is often given to prevent. Alcohol is avoided. Numbness, tingling, and jaundice are reported. The drug is not stopped because the cough improved on day 3.",
     "options": [
       {
@@ -540,7 +540,7 @@
     "subcategory": "pharmacology",
     "difficulty": 2,
     "specialty": "med-surg",
-    "stem": "A client is taking metoprolol. Which teaching should the nurse include? Select all that apply.",
+    "stem": "The nurse is caring for a client who is taking metoprolol. Which teaching should the nurse include? Select all that apply.",
     "rationale": "The pulse and blood pressure are checked. The drug is not stopped suddenly. It can mask a fast heartbeat during low blood sugar, so people with diabetes watch other symptoms. Wheezing on a nonselective beta blocker is a reason to call. A missed dose is not doubled.",
     "options": [
       {
@@ -818,7 +818,7 @@
     "subcategory": "pharmacology",
     "difficulty": 5,
     "specialty": "psych",
-    "stem": "A client who takes sertraline was just given a dose of an MAOI by mistake. An hour later the client is agitated, febrile at 39.4 C, shivering, and has bilateral ankle clonus. Complete the bowtie.",
+    "stem": "The nurse is caring for a client who takes sertraline was just given a dose of an MAOI by mistake. An hour later the client is agitated, febrile at 39.4 C, shivering, and has bilateral ankle clonus. Which actions, condition, and parameters should the nurse choose?",
     "rationale": "Agitation, high fever, shivering, and clonus after an SSRI plus an MAOI fit serotonin syndrome. The drugs are stopped, the provider is called, and cooling and support start. More sertraline is not the treatment. Lead-pipe rigidity without clonus would suggest a different emergency, and that is not this picture.",
     "actions": [
       {
@@ -910,7 +910,7 @@
     "subcategory": "pharmacology",
     "difficulty": 4,
     "specialty": "critical-care",
-    "stem": "A dopamine infusion has infiltrated. The forearm is pale, cold, and swollen, and the client reports burning. Complete the bowtie.",
+    "stem": "A dopamine infusion has infiltrated. The forearm is pale, cold, and swollen, and the client reports burning. Which actions, condition, and parameters should the nurse choose?",
     "rationale": "A vasopressor leaking into tissue is extravasation. The infusion stops. The catheter is left in place so an antidote can be given into the site if the provider orders it. The nurse does not flush more dopamine through the swollen site.",
     "actions": [
       {
@@ -1002,7 +1002,7 @@
     "subcategory": "pharmacology",
     "difficulty": 4,
     "specialty": "med-surg",
-    "stem": "A client who already takes warfarin is starting levothyroxine. Complete the teaching about how the two drugs interact.",
+    "stem": "The nurse is caring for a client who already takes warfarin is starting levothyroxine. Which statement by the client indicates understanding of the teaching about how the two drugs interact?",
     "rationale": "Starting or raising levothyroxine increases the effect of warfarin, so the INR can climb. The INR is checked more often. The client does not change either dose alone, and vitamin K foods are not suddenly banned or suddenly doubled.",
     "parts": [
       {
@@ -1074,7 +1074,7 @@
     "subcategory": "pharmacology",
     "difficulty": 3,
     "specialty": "med-surg",
-    "stem": "Complete the plan for giving phenytoin through a feeding tube.",
+    "stem": "The nurse is caring for giving phenytoin through a feeding tube. Which actions should the nurse take?",
     "rationale": "Continuous formula binds phenytoin and lowers the absorbed dose. The feeding is paused before and after the dose for the interval on the protocol. The dose is not stirred into the formula bag. The tube is flushed.",
     "parts": [
       {
@@ -1146,7 +1146,7 @@
     "subcategory": "pharmacology",
     "difficulty": 3,
     "specialty": "med-surg",
-    "stem": "Complete the teaching a nurse gives a family about glucagon.",
+    "stem": "Which teaching should the nurse include a family about glucagon?",
     "rationale": "Glucagon is for a low-blood-sugar emergency when the person cannot safely swallow. It uses liver stores, so it may fail if those stores are gone. Vomiting is common, so the person is turned on the side. A carbohydrate is given when they can swallow. It is not a daily substitute for insulin.",
     "parts": [
       {
@@ -1393,7 +1393,7 @@
     "subcategory": "pharmacology",
     "difficulty": 2,
     "specialty": "psych",
-    "stem": "A client on an MAOI is choosing lunch. Select the foods that are high in tyramine and should be avoided.",
+    "stem": "The nurse is caring for a client who on an MAOI is choosing lunch. Select the foods that are high in tyramine and should be avoided.",
     "rationale": "Aged cheese, cured meats, and tap beer are high in tyramine. Fresh grilled chicken, a plain roll, and milk are ordinary choices. The list is about aged and fermented foods, not about all protein.",
     "segments": [
       {
@@ -1638,7 +1638,7 @@
     "tags": [
       "tocolysis"
     ],
-    "stem": "A client at 34 weeks' gestation has preterm contractions, and indomethacin is suggested for tocolysis. What should the nurse recognize?",
+    "stem": "The nurse is caring for a client who at 34 weeks' gestation has preterm contractions, and indomethacin is suggested for tocolysis. What should the nurse recognize?",
     "options": [
       {
         "id": "a",
@@ -1662,12 +1662,12 @@
       }
     ],
     "correct": "a",
-    "rationale": "Indomethacin tocolysis is generally limited to pregnancies before 32 weeks and to a short course, often no longer than 48 hours, because of fetal ductus closure and less amniotic fluid. It also irritates the stomach and affects kidneys and platelets. The nurse gives it with food when it is ordered and does not extend the course on her own."
-  ,
+    "rationale": "Indomethacin tocolysis is generally limited to pregnancies before 32 weeks and to a short course, often no longer than 48 hours, because of fetal ductus closure and less amniotic fluid. It also irritates the stomach and affects kidneys and platelets. The nurse gives it with food when it is ordered and does not extend the course on her own.",
     "sources": [
       {
         "label": "StatPearls: Tocolysis",
         "url": "https://www.ncbi.nlm.nih.gov/books/NBK562212/"
       }
-    ]}
+    ]
+  }
 ]
