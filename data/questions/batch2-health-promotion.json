@@ -6,7 +6,7 @@
     "subcategory": "health-promotion",
     "difficulty": 2,
     "specialty": "maternity",
-    "stem": "The nurse is reviewing a client's last menstrual period started on August 10. Using Naegele's rule, which estimated due date should the nurse calculate?",
+    "stem": "The nurse is reviewing the record of a client whose last menstrual period began on August 10. Using Naegele's rule, which estimated date of birth should the nurse calculate?",
     "rationale": "Naegele's rule adds 7 days to the first day of the last menstrual period, subtracts 3 months, and moves the year forward when needed. August 10 plus 7 days is August 17, minus 3 months is May 17 of the next year. It is an estimate, and ultrasound can revise it.",
     "options": [
       {
@@ -144,7 +144,7 @@
     "subcategory": "health-promotion",
     "difficulty": 2,
     "specialty": "maternity",
-    "stem": "The nurse is caring for a client who at 38 weeks asks how to tell true labor from practice contractions. Which statements should the nurse include? Select all that apply.",
+    "stem": "The nurse is caring for a client at 38 weeks who asks how to tell true labor from practice contractions. Which statements should the nurse include? Select all that apply.",
     "rationale": "True labor contractions become regular, longer, and stronger, and they change the cervix. Practice contractions often ease with rest, fluids, or a change in activity and do not change the cervix.",
     "options": [
       {
@@ -722,6 +722,11 @@
         "id": "c3",
         "text": "A need for a larger nursery",
         "rationale": "Room size is not the condition."
+      },
+      {
+        "id": "cnear",
+        "text": "A long-standing problem that does not explain today's sudden change",
+        "rationale": "A chronic diagnosis does not, by itself, account for the new emergency."
       }
     ],
     "parameters": [
@@ -737,8 +742,8 @@
       },
       {
         "id": "p3",
-        "text": "The color of the photo backdrop",
-        "rationale": "A backdrop is not a clinical parameter."
+        "text": "Which blanket the photographer prefers",
+        "rationale": "A photographer's preference is not a newborn safety finding."
       },
       {
         "id": "p4",
@@ -747,8 +752,8 @@
       },
       {
         "id": "p5",
-        "text": "The brand of the hat",
-        "rationale": "Any appropriate hat can work. The brand is not the outcome."
+        "text": "Which hat style the photographer prefers",
+        "rationale": "A hat preference is not a sign the newborn is stable."
       }
     ],
     "correct": {

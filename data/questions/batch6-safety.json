@@ -309,7 +309,7 @@
       "precautions"
     ],
     "stem": "The nurse is caring for a client who is on droplet precautions. Select the parts of this setup that are unsafe.",
-    "rationale": "The door stays closed, the mask covers the nose and mouth, and visitors need a mask for close contact. Hand hygiene on the way out and equipment that stays in the room are appropriate.",
+    "rationale": "A droplet room does not need negative pressure, and the door may stay open. Staff wear a mask for close contact, and the client wears a mask outside the room. A mask under the chin and an unmasked visitor are unsafe. Hand hygiene and equipment that stays in the room are appropriate.",
     "sources": [
       {
         "label": "CDC isolation precautions",
@@ -328,9 +328,9 @@
     "segments": [
       {
         "id": "door",
-        "text": "The door is propped open with a linen hamper. ",
+        "text": "The client is taken to radiology with no mask. ",
         "selectable": true,
-        "rationale": "A propped door defeats droplet precautions. The door stays closed."
+        "rationale": "The client wears a surgical mask outside a droplet room. An open door is not itself the error."
       },
       {
         "id": "chin",

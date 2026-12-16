@@ -41,7 +41,7 @@
       "tags": [
         "potassium"
       ],
-      "stem": "Which findings matter? Select all that apply.",
+      "stem": "Which findings require immediate follow-up? Select all that apply.",
       "rationale": "The potassium, the low urine, the weakness, and the ACE inhibitor are the cues.",
       "type": "sata",
       "options": [
@@ -88,7 +88,7 @@
       "tags": [
         "potassium"
       ],
-      "stem": "What is the danger of this potassium? Use the record in front of you.",
+      "stem": "What is the danger of this potassium? Base the answer on the client record.",
       "rationale": "High potassium threatens the heart. Do not give potassium. Call and follow the ordered treatment.",
       "type": "multiple-choice",
       "options": [
@@ -125,7 +125,7 @@
       "tags": [
         "priority"
       ],
-      "stem": "What is the priority action? Use the record in front of you.",
+      "stem": "Which action should the nurse take first?",
       "rationale": "Monitor, hold the ACE inhibitor, and call. Do not give more of the drug and do not wait a day.",
       "type": "multiple-choice",
       "options": [
@@ -246,7 +246,7 @@
         "potassium"
       ],
       "stem": "After treatment her weakness is less and the monitor shows no peaked T waves. A repeat potassium is lower. What is the evaluation?",
-      "rationale": "She is safer and still monitored Stay with the client and recheck.",
+      "rationale": "She is safer, but she still needs cardiac monitoring and a repeat potassium. Keep watching her urine output.",
       "type": "multiple-choice",
       "options": [
         {

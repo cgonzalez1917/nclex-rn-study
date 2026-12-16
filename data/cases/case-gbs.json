@@ -45,7 +45,7 @@
       "tags": [
         "gbs"
       ],
-      "stem": "Which findings matter? Select all that apply.",
+      "stem": "Which findings require immediate follow-up? Select all that apply.",
       "rationale": "Ascending weakness, a weaker cough, and the recent illness are the cues.",
       "type": "sata",
       "options": [
@@ -67,12 +67,12 @@
         {
           "id": "d",
           "text": "A stomach illness two weeks ago.",
-          "rationale": "A recent illness often comes before Guillain-Barré."
+          "rationale": "A recent illness often comes before Guillain-Barr\u00e9."
         },
         {
           "id": "e",
-          "text": "His shoe size.",
-          "rationale": "Shoe size is not a cue."
+          "text": "The date of his next well-child visit.",
+          "rationale": "A future well-child visit is not the parameter for this breathing emergency."
         }
       ],
       "correct": [
@@ -91,13 +91,13 @@
       "tags": [
         "gbs"
       ],
-      "stem": "What is the most likely meaning? Use the record in front of you.",
-      "rationale": "This pattern fits Guillain-Barré. The danger is respiratory failure, not a one-sided stroke.",
+      "stem": "The client is most likely experiencing which problem?",
+      "rationale": "This pattern fits Guillain-Barr\u00e9. The danger is respiratory failure, not a one-sided stroke.",
       "type": "multiple-choice",
       "options": [
         {
           "id": "a",
-          "text": "Guillain-Barré syndrome, which can reach the muscles of breathing.",
+          "text": "Guillain-Barr\u00e9 syndrome, which can reach the muscles of breathing.",
           "rationale": "The ascent after an illness is the picture. Airway failure is the risk."
         },
         {
@@ -121,14 +121,14 @@
     },
     {
       "id": "case-gbs-3",
-      "category": "safe-effective-care",
-      "subcategory": "management-of-care",
+      "category": "physiological",
+      "subcategory": "physiological-adaptation",
       "difficulty": 4,
       "specialty": "med-surg",
       "tags": [
         "priority"
       ],
-      "stem": "What is the priority? Use the record in front of you.",
+      "stem": "Which action should the nurse take first?",
       "rationale": "Priority is breathing. A weak cough is reported now.",
       "type": "multiple-choice",
       "options": [
@@ -159,7 +159,7 @@
     {
       "id": "case-gbs-4",
       "category": "physiological",
-      "subcategory": "pharmacology",
+      "subcategory": "physiological-adaptation",
       "difficulty": 3,
       "specialty": "med-surg",
       "tags": [
@@ -204,8 +204,8 @@
     },
     {
       "id": "case-gbs-5",
-      "category": "safe-effective-care",
-      "subcategory": "safety-infection",
+      "category": "physiological",
+      "subcategory": "physiological-adaptation",
       "difficulty": 4,
       "specialty": "med-surg",
       "tags": [
@@ -249,7 +249,7 @@
         "airway"
       ],
       "stem": "After the team arrives he is on oxygen and can clear a small cough with help. What is the best evaluation?",
-      "rationale": "He is a little safer and still watched Stay with the client and recheck.",
+      "rationale": "He is a little safer but still needs close watching. Stay with him and recheck his cough, voice, and breathing often.",
       "type": "multiple-choice",
       "options": [
         {

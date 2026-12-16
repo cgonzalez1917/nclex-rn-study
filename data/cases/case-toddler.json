@@ -45,8 +45,8 @@
       "tags": [
         "dehydration"
       ],
-      "stem": "Which findings matter? Select all that apply.",
-      "rationale": "Urine, mouth, tears, the ability to sip, and a change to quiet are the cues. Shirt color is not.",
+      "stem": "Which findings require follow-up? Select all that apply.",
+      "rationale": "No urine for hours, a dry mouth with no tears, and a change from irritable to quiet require follow-up. Taking small sips and recognizing a parent are strengths, not problems.",
       "type": "sata",
       "options": [
         {
@@ -62,12 +62,12 @@
         {
           "id": "c",
           "text": "He will take small sips.",
-          "rationale": "The ability to drink changes the plan toward oral rehydration."
+          "rationale": "Taking small sips is a strength. It does not require follow-up the way absent urine and a dry mouth do."
         },
         {
           "id": "d",
-          "text": "His shirt color.",
-          "rationale": "Clothing color is not a cue."
+          "text": "He recognizes his father and reaches for him.",
+          "rationale": "Recognizing a parent is a strength, not a finding that requires follow-up for dehydration."
         },
         {
           "id": "e",
@@ -78,7 +78,6 @@
       "correct": [
         "a",
         "b",
-        "c",
         "e"
       ],
       "step": "recognize-cues"
@@ -92,7 +91,7 @@
       "tags": [
         "dehydration"
       ],
-      "stem": "What do the dry mouth, absent tears, and hours without urine mean?",
+      "stem": "What do the dry mouth, absent tears, and hours without urine mean together?",
       "rationale": "This is dehydration. Replace fluid. Do not use juice as the only drink and do not withhold fluid from a child who will sip.",
       "type": "multiple-choice",
       "options": [
@@ -122,8 +121,8 @@
     },
     {
       "id": "case-toddler-3",
-      "category": "safe-effective-care",
-      "subcategory": "management-of-care",
+      "category": "physiological",
+      "subcategory": "basic-care",
       "difficulty": 3,
       "specialty": "peds",
       "tags": [
@@ -204,8 +203,8 @@
     },
     {
       "id": "case-toddler-5",
-      "category": "health-promotion",
-      "subcategory": "health-promotion",
+      "category": "physiological",
+      "subcategory": "basic-care",
       "difficulty": 3,
       "specialty": "peds",
       "tags": [
@@ -241,8 +240,8 @@
     },
     {
       "id": "case-toddler-6",
-      "category": "safe-effective-care",
-      "subcategory": "safety-infection",
+      "category": "physiological",
+      "subcategory": "basic-care",
       "difficulty": 3,
       "specialty": "peds",
       "tags": [

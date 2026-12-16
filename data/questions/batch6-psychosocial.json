@@ -104,7 +104,7 @@
       "suicide",
       "safety"
     ],
-    "stem": "The nurse is caring for a client who has been hopeless for weeks suddenly seems calm and says, 'I gave my dog to my neighbor so he will be loved.' What is the nurse's priority?",
+    "stem": "The nurse is caring for a client who has been hopeless for weeks and now suddenly seems calm. The client says, 'I gave my dog to my neighbor so he will be loved.' What is the nurse's priority?",
     "rationale": "Giving away something precious, plus a sudden calm after despair, can mean a suicide plan. The nurse asks directly and stays with the client. The calm is not treated as recovery.",
     "sources": [
       {
@@ -151,7 +151,7 @@
       "alcohol",
       "withdrawal"
     ],
-    "stem": "The nurse is caring for a client who in alcohol withdrawal is tremulous. A family member arrives with a beer and says, 'One drink will stop the shakes.' What should the nurse do?",
+    "stem": "The nurse is caring for a client in alcohol withdrawal who is tremulous. A family member arrives with a beer and says, 'One drink will stop the shakes.' What should the nurse do?",
     "rationale": "Alcohol is not the treatment on the unit. The nurse refuses the drink without shaming the client, and uses the ordered withdrawal plan.",
     "sources": [
       {
@@ -359,7 +359,7 @@
       "anorexia",
       "eating"
     ],
-    "stem": "The nurse is caring for a client who in a structured program for anorexia nervosa finishes the meal and starts doing sit-ups on the floor. The plan limits exercise after meals. What should the nurse do?",
+    "stem": "The nurse is caring for a client in a structured program for anorexia nervosa who finishes the meal and starts doing sit-ups on the floor. The plan limits exercise after meals. What should the nurse do?",
     "rationale": "Hidden or extra exercise works against the meal plan. The nurse stops the sit-ups kindly and stays for the observation period. Bargaining the meal away is not the plan.",
     "sources": [
       {
@@ -405,7 +405,7 @@
     "tags": [
       "psychosis"
     ],
-    "stem": "The nurse is caring for a client with a psychotic disorder sits mute, stares at the wall, and has not eaten. What is the best nursing approach right now?",
+    "stem": "The nurse is caring for a client with a psychotic disorder who sits mute, stares at the wall, and has not eaten. What is the best nursing approach right now?",
     "rationale": "A quiet presence and a simple choice are enough. A demand for insight or a long interview is too much when the client cannot engage.",
     "sources": [
       {
@@ -452,7 +452,7 @@
       "lithium",
       "mood"
     ],
-    "stem": "The nurse is caring for a client with bipolar disorder stopped lithium last week, saying, 'I feel too normal and boring.' The client is not in clinic for a level today. Which teaching should the nurse include?",
+    "stem": "The nurse is caring for a client with bipolar disorder who stopped taking lithium last week and says, 'I feel too normal and boring.' The client is not in clinic for a level today. What teaching should the nurse include?",
     "rationale": "Stopping a mood stabilizer because life feels ordinary can let the episode return. The client calls the prescriber rather than staying off the drug alone. This visit is not about guessing a serum level.",
     "sources": [
       {
@@ -498,7 +498,7 @@
     "tags": [
       "restraint"
     ],
-    "stem": "The nurse is caring for a client who on a mental-health unit is shouting but stops when the nurse offers a walk and a snack. The client is not hitting anyone or threatening harm. A coworker wants wrist restraints so the unit is quieter. What should the nurse say?",
+    "stem": "The nurse is caring for a client on a mental-health unit who is shouting but stops when the nurse offers a walk and a snack. The client is not hitting anyone or threatening harm. A coworker wants wrist restraints so the unit is quieter. What should the nurse say?",
     "rationale": "Restraints are for imminent danger when less restrictive steps fail. Noise that stops with redirection is not a reason. Staff convenience is never the indication.",
     "sources": [
       {
@@ -600,7 +600,7 @@
       "ptsd",
       "grounding"
     ],
-    "stem": "The nurse is caring for a client with post-traumatic stress is awake after a nightmare, oriented, and sweating. Complete the nurse's response.",
+    "stem": "The nurse is caring for a client with post-traumatic stress who is awake after a nightmare, oriented, and sweating. Complete the nurse's response.",
     "rationale": "Grounding uses the room the client can see right now. The nurse stays. The client is not forced to retell the trauma in this moment, and the nightmare is not dismissed.",
     "sources": [
       {
@@ -733,6 +733,11 @@
         "id": "hunger",
         "text": "Hunger from skipping lunch",
         "rationale": "Hunger does not explain a suicide plan."
+      },
+      {
+        "id": "cnear",
+        "text": "A long-standing problem that does not explain today's sudden change",
+        "rationale": "A chronic diagnosis does not, by itself, account for the new emergency."
       }
     ],
     "parameters": [
@@ -755,6 +760,11 @@
         "id": "snack",
         "text": "What snack she wants tomorrow",
         "rationale": "A snack preference does not show that the crisis is resolving."
+      },
+      {
+        "id": "plater",
+        "text": "The date of the next routine clinic visit",
+        "rationale": "A future routine visit does not show whether this acute problem is easing."
       }
     ],
     "correct": {

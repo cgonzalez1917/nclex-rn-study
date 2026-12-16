@@ -53,7 +53,7 @@
       "difficulty": 4,
       "specialty": "critical-care",
       "stem": "Select the findings that show her oxygenation is failing despite support.",
-      "rationale": "A low saturation and a low PaO2 on a high oxygen setting, plus new bilateral infiltrates, are the failure. A normal heart size argues against fluid from heart failure as the whole story. The favorite color of the gown is not a cue.",
+      "rationale": "A low saturation and a low PaO2 on a high oxygen setting, plus new bilateral infiltrates, are the failure. A normal heart size argues against fluid from heart failure as the whole story. A wish to review meal preferences is not a cue.",
       "segments": [
         {
           "id": "s1",
@@ -138,8 +138,8 @@
         },
         {
           "id": "b",
-          "text": "A need to discuss her favorite meals.",
-          "rationale": "Diet teaching is not the priority on 80 percent oxygen."
+          "text": "A wish to review meal preferences before any breathing treatment.",
+          "rationale": "Meal planning waits. Oxygenation is the problem in front of the nurse."
         },
         {
           "id": "c",

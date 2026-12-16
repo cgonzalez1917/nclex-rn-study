@@ -6,7 +6,7 @@
     "subcategory": "physiological-adaptation",
     "difficulty": 5,
     "specialty": "critical-care",
-    "stem": "The nurse is caring for a client with a chest wound is suddenly short of breath. The trachea is shifted to the left, the right side of the chest has no breath sounds, and the blood pressure is 74/48. What should the nurse do?",
+    "stem": "The nurse is caring for a client with a chest wound who is suddenly short of breath. The trachea is shifted to the left, the right side of the chest has no breath sounds, and the blood pressure is 74/48. What should the nurse do?",
     "rationale": "Tracheal shift, absent sounds on one side, and shock after a chest wound fit tension pneumothorax. The nurse gives oxygen, stays with the client, and gets the provider for needle decompression or a chest tube. The nurse does not leave to find a paper chart and does not add a tight dressing that seals the only exit of air if a sucking wound is fluttering, without a plan.",
     "options": [
       {
@@ -72,7 +72,7 @@
     "subcategory": "physiological-adaptation",
     "difficulty": 1,
     "specialty": "med-surg",
-    "stem": "The nurse is caring for a client with emphysema is short of breath and asks which positions to avoid. Which teaching is best?",
+    "stem": "The nurse is caring for a client with emphysema who is short of breath and asks which positions to avoid. Which teaching is best?",
     "rationale": "Sitting up, leaning forward on the forearms, lets the diaphragm move. A flat supine position and a tight band around the chest make breathing harder. Pursed-lip breathing can help. Oxygen still follows the ordered saturation goal.",
     "options": [
       {
@@ -171,7 +171,7 @@
     "subcategory": "physiological-adaptation",
     "difficulty": 5,
     "specialty": "maternity",
-    "stem": "The nurse is caring for a client who at 34 weeks has sudden painless bright-red vaginal bleeding. The placenta location is not yet known. What should the nurse do?",
+    "stem": "The nurse is caring for a client at 34 weeks who has sudden painless bright-red vaginal bleeding. The placenta location is not yet known. What should the nurse do?",
     "rationale": "Painless bright bleeding late in pregnancy is placenta previa until proven otherwise. The nurse does not do a digital vaginal exam, which can tear a placenta that covers the cervix. Pad counts, intravenous access, and the provider come first.",
     "options": [
       {
@@ -303,7 +303,7 @@
     "subcategory": "physiological-adaptation",
     "difficulty": 5,
     "specialty": "med-surg",
-    "stem": "The nurse is caring for a client with Graves disease has a fever of 40 C, a heart rate of 156, and is agitated and vomiting after an infection. What should the nurse recognize?",
+    "stem": "The nurse is caring for a client with Graves disease who has a fever of 40 C, a heart rate of 156, and is agitated and vomiting after an infection. What should the nurse recognize?",
     "rationale": "High fever, marked tachycardia, agitation, and vomiting in Graves disease fit thyroid storm. The nurse gives oxygen, cools the client, and gets the provider. Aspirin is avoided for the fever because it can raise free thyroid hormone. Acetaminophen is the antipyretic if one is ordered.",
     "options": [
       {
@@ -420,7 +420,7 @@
     "subcategory": "physiological-adaptation",
     "difficulty": 5,
     "specialty": "med-surg",
-    "stem": "The nurse is caring for a client with cirrhosis is vomiting bright red blood. Which actions should the nurse take? Select all that apply.",
+    "stem": "The nurse is caring for a client with cirrhosis who is vomiting bright red blood. Which actions should the nurse take? Select all that apply.",
     "rationale": "Airway and two large-bore intravenous lines come first. Blood is prepared. Octreotide may be ordered to lower portal pressure. A nasogastric tube is not placed blindly into a client who may have varices. The client is not left to drink water.",
     "options": [
       {
@@ -624,7 +624,7 @@
     "subcategory": "physiological-adaptation",
     "difficulty": 5,
     "specialty": "maternity",
-    "stem": "The nurse is caring for a client who at 36 weeks has sudden severe abdominal pain, a firm tender uterus, dark vaginal bleeding, and a falling fetal heart rate. Which actions, condition, and parameters should the nurse choose?",
+    "stem": "The nurse is caring for a client at 36 weeks who has sudden severe abdominal pain, a firm tender uterus, dark vaginal bleeding, and a falling fetal heart rate. Which actions, condition, and parameters should the nurse choose?",
     "rationale": "Pain, a board-like uterus, and bleeding with fetal distress fit placental abruption. The nurse gives oxygen, places the client on the side, opens intravenous access, and calls the provider for emergency birth. A digital exam waits until previa is excluded. This is not painless previa and it is not labor that can walk.",
     "actions": [
       {
@@ -668,6 +668,11 @@
         "id": "c3",
         "text": "Ordinary labor with a show",
         "rationale": "A bloody show is a small amount of blood-tinged mucus, not a hard uterus and a falling fetal heart rate."
+      },
+      {
+        "id": "cnear",
+        "text": "A long-standing problem that does not explain today's sudden change",
+        "rationale": "A chronic diagnosis does not, by itself, account for the new emergency."
       }
     ],
     "parameters": [
@@ -693,8 +698,8 @@
       },
       {
         "id": "p5",
-        "text": "The brand of the monitor paper",
-        "rationale": "Paper brand does not measure the fetus."
+        "text": "The time of tomorrow's routine chest film",
+        "rationale": "Tomorrow's film does not show whether this emergency is resolving."
       }
     ],
     "correct": {
@@ -990,7 +995,7 @@
     "subcategory": "physiological-adaptation",
     "difficulty": 2,
     "specialty": "med-surg",
-    "stem": "The nurse is caring for a client who had a right-hemisphere stroke. Select the findings that fit that side.",
+    "stem": "The nurse is caring for a client who had a right-hemisphere stroke. Select the findings that are consistent with that side.",
     "rationale": "The right hemisphere often causes left-sided weakness and neglect, impulsiveness, and poor judgment about safety. Trouble finding words is more often a left-hemisphere finding. The nurse approaches from the unaffected side and cues the client to look toward the left.",
     "segments": [
       {
@@ -1080,8 +1085,8 @@
     "subcategory": "physiological-adaptation",
     "difficulty": 5,
     "specialty": "critical-care",
-    "stem": "Select the findings that suggest a known abdominal aortic aneurysm is rupturing.",
-    "rationale": "Sudden severe back or abdominal pain, a falling blood pressure, and a new mottled appearance are rupture until proven otherwise. The abdomen is not deeply palpated. A stable measurement at a scheduled visit, with normal vital signs, is not the rupture picture.",
+    "stem": "Select the findings and plans that require immediate action for a client with a known abdominal aortic aneurysm.",
+    "rationale": "Sudden severe back or abdominal pain, a falling blood pressure, and a new expanding flank bruise are rupture until proven otherwise. The abdomen is not deeply palpated. A stable measurement at a scheduled visit, with normal vital signs, is not the rupture picture.",
     "columns": [
       "Moment",
       "Finding"

@@ -39,7 +39,7 @@
     "subcategory": "basic-care",
     "difficulty": 2,
     "specialty": "fundamentals",
-    "stem": "The nurse is caring for a client who using crutches has a weak left leg and a strong right leg. How should the nurse teach stair climbing?",
+    "stem": "The nurse is caring for a client who uses crutches and has a weak left leg and a strong right leg. How should the nurse teach stair climbing?",
     "rationale": "The stronger leg leads going up. The crutches and the weaker leg lead going down. Weight stays on the hands, not in the armpits.",
     "options": [
       {
@@ -274,7 +274,7 @@
     "subcategory": "basic-care",
     "difficulty": 2,
     "specialty": "med-surg",
-    "stem": "Which statement by the client indicates understanding of the teaching about a diabetic exchange plan?",
+    "stem": "The nurse is teaching a client about a diabetic exchange plan. Complete the teaching.",
     "rationale": "An exchange is a measured portion. One starch exchange can replace another starch on the plan. It does not freely replace a concentrated sweet or a large serving of fat. The plan's portions still count.",
     "parts": [
       {
@@ -453,7 +453,7 @@
     "subcategory": "basic-care",
     "difficulty": 2,
     "specialty": "med-surg",
-    "stem": "The nurse is caring for a client who was taught a low-fat eating pattern. Select the foods on this tray that do not fit that teaching.",
+    "stem": "The nurse is caring for a client who was taught a low-fat eating pattern. Select the foods on this tray that are not part of that teaching.",
     "rationale": "Frying, cream, and pastry add a large amount of fat. Grilled fish, plain rice, and steamed vegetables fit a low-fat plate. The teaching is about the pattern, not about removing every gram of fat from the diet.",
     "segments": [
       {
@@ -624,6 +624,11 @@
         "id": "c3",
         "text": "A need for a larger tube-feeding can",
         "rationale": "The can size is not the condition causing respiratory distress."
+      },
+      {
+        "id": "cnear",
+        "text": "A long-standing problem that does not explain today's sudden change",
+        "rationale": "A chronic diagnosis does not, by itself, account for the new emergency."
       }
     ],
     "parameters": [
@@ -649,8 +654,8 @@
       },
       {
         "id": "p5",
-        "text": "The color of the pump",
-        "rationale": "The pump's color is unrelated."
+        "text": "The brand name printed on the feeding pump",
+        "rationale": "The pump's brand is not a sign that the feeding is safe."
       }
     ],
     "correct": {
@@ -796,7 +801,7 @@
     "subcategory": "basic-care",
     "difficulty": 3,
     "specialty": "med-surg",
-    "stem": "The nurse is caring for a client with right-sided facial weakness has passed a swallow screen and is ready to eat. Which setup should the nurse use?",
+    "stem": "The nurse is caring for a client with right-sided facial weakness who has passed a swallow screen and is ready to eat. Which setup should the nurse use?",
     "rationale": "The client sits upright, the head is slightly flexed, and food is offered from the stronger side. A straw can send fluid to the back of the throat before the client is ready. The weak side is not the side to place the food.",
     "options": [
       {

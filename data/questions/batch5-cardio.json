@@ -97,8 +97,8 @@
       "calculation",
       "iv-rate"
     ],
-    "stem": "After cardiac surgery, 1000 mL of maintenance fluid is ordered to infuse over 8 hours on a pump. How many mL/hr should the nurse set? Round the final answer to a whole number.",
-    "rationale": "Pump rate is volume divided by hours. One thousand milliliters over eight hours is 125 mL/hr. A drop factor is not used when a pump is running.",
+    "stem": "After cardiac surgery, 1000 mL of maintenance fluid is ordered to infuse over 12 hours on a pump. How many mL/hr should the nurse set? Round the final answer to a whole number.",
+    "rationale": "Pump rate is volume divided by hours. One thousand milliliters over 12 hours is 83.33, which rounds to 83 mL/hr. A drop factor is not used when a pump is running.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -110,10 +110,10 @@
       }
     ],
     "unit": "mL/hr",
-    "answer": 125,
+    "answer": 83,
     "tolerance": 0,
     "rounding": "nearest whole number",
-    "work": "1000 mL divided by 8 hours is 125 mL/hr."
+    "work": "1000 mL divided by 12 hours is 83.33, which rounds to 83 mL/hr."
   },
   {
     "id": "b5-num-abx",
@@ -155,8 +155,8 @@
       "calculation",
       "gravity"
     ],
-    "stem": "No pump is free. The order is 500 mL of fluid over 5 hours. The tubing is labeled 15 gtt/mL. How many drops per minute should the nurse set? Round the final answer to a whole number.",
-    "rationale": "Five hundred milliliters over five hours is 100 mL/hr. Drops per minute equal the hourly rate times the drop factor, divided by 60. One hundred times 15 is 1500, and 1500 divided by 60 is 25 gtt/min.",
+    "stem": "No pump is free. The order is 500 mL of fluid over 4 hours. The tubing is labeled 20 gtt/mL. How many drops per minute should the nurse set? Round the final answer to a whole number.",
+    "rationale": "Five hundred milliliters over 4 hours is 125 mL per hour. Times 20 drops per mL, divided by 60, is 41.67, which rounds to 42 drops per minute.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -168,10 +168,10 @@
       }
     ],
     "unit": "gtt/min",
-    "answer": 25,
+    "answer": 42,
     "tolerance": 0,
     "rounding": "nearest whole number",
-    "work": "500 mL over 5 hours is 100 mL/hr. (100 times 15) divided by 60 is 25 gtt/min."
+    "work": "500 mL over 4 hours is 125 mL/hr. 125 times 20 divided by 60 is 41.67, which rounds to 42 gtt/min."
   },
   {
     "id": "b5-icd-settings",
@@ -632,8 +632,8 @@
   {
     "id": "b5-sternum",
     "type": "multiple-choice",
-    "category": "safe-effective-care",
-    "subcategory": "safety-infection",
+    "category": "physiological",
+    "subcategory": "reduction-of-risk",
     "difficulty": 3,
     "specialty": "med-surg",
     "tags": [
@@ -679,8 +679,8 @@
   {
     "id": "b5-stockings",
     "type": "multiple-choice",
-    "category": "safe-effective-care",
-    "subcategory": "safety-infection",
+    "category": "physiological",
+    "subcategory": "reduction-of-risk",
     "difficulty": 2,
     "specialty": "med-surg",
     "tags": [
@@ -892,7 +892,7 @@
     "tags": [
       "angina"
     ],
-    "stem": "The nurse is caring for a client with known angina has chest pressure while walking back from the bathroom. The oxygen saturation is 97% on room air. What should the nurse do first?",
+    "stem": "The nurse is caring for a client with known angina who has chest pressure while walking back from the bathroom. The oxygen saturation is 97% on room air. What should the nurse do first?",
     "rationale": "The client stops, sits, and uses nitroglycerin if it is ordered and available. Oxygen is not started for a normal saturation. If the pain continues or the client becomes unstable, help is called.",
     "sources": [
       {
@@ -1107,7 +1107,7 @@
     "tags": [
       "dvt"
     ],
-    "stem": "The nurse is caring for a client with a new calf deep-vein thrombosis has just started anticoagulation. Which plan should the nurse anticipate? Select all that apply.",
+    "stem": "The nurse is caring for a client with a new calf deep-vein thrombosis who has just started anticoagulation. Which plan should the nurse anticipate? Select all that apply.",
     "rationale": "The leg is raised rather than left hanging, warmth is preferred to ice, and walking often starts once anticoagulation has begun if the order allows it. Prolonged bed rest is not automatic. Warfarin teaching is a steady vitamin K intake, not a ban on every green vegetable. Sudden chest pain or shortness of breath is treated as possible pulmonary embolism.",
     "sources": [
       {
@@ -1163,7 +1163,7 @@
     "tags": [
       "heart-failure"
     ],
-    "stem": "The nurse is caring for a client with heart failure calls with a change. For each change, select every response that applies.",
+    "stem": "The nurse is caring for a client with heart failure who calls with a change. For each change, select every response that applies.",
     "rationale": "Infection, a new rhythm, anemia, and a salty binge can tip heart failure. A sudden weight gain with breathlessness is reported, and the prescribed diuretic is not stopped. A tolerated short walk is not itself a reason to add salt or extra fluid.",
     "sources": [
       {
@@ -1196,7 +1196,7 @@
     "rows": [
       {
         "id": "gain",
-        "text": "Gained the amount of weight the plan calls urgent, and is newly short of breath",
+        "text": "Weight is up more than the amount the heart-failure plan says to report, and the client is newly short of breath when lying down.",
         "rationale": "That pair is a heart-failure flare. The provider is told and the diuretic continues unless the provider says otherwise."
       },
       {
@@ -1279,6 +1279,11 @@
         "id": "c3",
         "text": "Dehydration that needs a rapid fluid bolus",
         "rationale": "The lungs are wet, not dry."
+      },
+      {
+        "id": "cnear",
+        "text": "A long-standing problem that does not explain today's sudden change",
+        "rationale": "A chronic diagnosis does not, by itself, account for the new emergency."
       }
     ],
     "parameters": [
@@ -1301,6 +1306,11 @@
         "id": "p4",
         "text": "How many visitors are in the hall",
         "rationale": "Crowd size is not the outcome measure."
+      },
+      {
+        "id": "plater",
+        "text": "The date of the next routine clinic visit",
+        "rationale": "A future routine visit does not show whether this acute problem is easing."
       }
     ],
     "correct": {
@@ -1384,7 +1394,7 @@
     "tags": [
       "tamponade"
     ],
-    "stem": "The nurse is caring for a client with tamponade just had fluid removed from the pericardial sac. Which finding shows the procedure helped?",
+    "stem": "The nurse is caring for a client with tamponade who just had fluid removed from the pericardial sac. Which finding shows the procedure helped?",
     "rationale": "Removing the fluid lets the heart fill again, so blood pressure rises and the signs of tamponade ease. A lower pressure and more distant heart sounds would mean the problem remains.",
     "sources": [
       {
@@ -1477,7 +1487,7 @@
     "tags": [
       "raynaud"
     ],
-    "stem": "The nurse is caring for a client with Raynaud phenomenon is learning finger protection. For each instruction, select every judgment that applies.",
+    "stem": "The nurse is caring for a client with Raynaud phenomenon who is learning finger protection. For each instruction, select every judgment that applies.",
     "rationale": "Cold and nicotine trigger the spasm. Gloves and stopping smoking are taught. A high heating pad on numb fingers can burn. A sore or a color change that does not recover is reported. The attack starts pale or blue, not warm and red.",
     "sources": [
       {
@@ -1687,7 +1697,7 @@
     "tags": [
       "valve"
     ],
-    "stem": "For each valve problem, choose the description that applies.",
+    "stem": "For each structural heart problem, choose the description that applies.",
     "rationale": "Mitral stenosis is a tight valve between the left atrium and the left ventricle. Aortic regurgitation lets blood leak back into the left ventricle after it has been ejected. Neither description is a hole between the ventricles.",
     "sources": [
       {

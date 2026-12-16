@@ -35,13 +35,13 @@
     {
       "id": "case-dementia-1",
       "category": "safe-effective-care",
-      "subcategory": "management-of-care",
+      "subcategory": "safety-infection",
       "difficulty": 3,
       "specialty": "community",
       "tags": [
         "falls"
       ],
-      "stem": "Which findings matter on this visit? Select all that apply.",
+      "stem": "Which findings require follow-up on this visit? Select all that apply.",
       "rationale": "The fall, the rugs, the medicines, and the caregiver are the cues.",
       "type": "sata",
       "options": [
@@ -62,8 +62,8 @@
         },
         {
           "id": "d",
-          "text": "The color of the couch.",
-          "rationale": "The couch color is not a cue."
+          "text": "Which afternoon programs he usually watches",
+          "rationale": "Television habits are not the safety finding on this visit."
         },
         {
           "id": "e",
@@ -125,7 +125,7 @@
       "tags": [
         "reconciliation"
       ],
-      "stem": "What is the priority problem? Use the record in front of you.",
+      "stem": "Which problem should the nurse treat first?",
       "rationale": "The priority is the next fall: medicines and the path.",
       "type": "multiple-choice",
       "options": [

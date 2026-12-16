@@ -49,7 +49,7 @@
       "tags": [
         "priority"
       ],
-      "stem": "Which client does the RN see first? Use the record in front of you.",
+      "stem": "Which client does the RN see first? Base the answer on the client record.",
       "rationale": "The RN sees the chest pain first. The other needs are real and not immediate.",
       "type": "multiple-choice",
       "options": [
@@ -153,8 +153,8 @@
     },
     {
       "id": "case-assignment-4",
-      "category": "physiological",
-      "subcategory": "pharmacology",
+      "category": "safe-effective-care",
+      "subcategory": "management-of-care",
       "difficulty": 3,
       "specialty": "fundamentals",
       "tags": [
@@ -271,6 +271,11 @@
           "id": "a4",
           "text": "Ask Client E to triage the board.",
           "rationale": "The client does not assign the unit."
+        },
+        {
+          "id": "adelay",
+          "text": "Finish the rest of the medication round before returning to this client.",
+          "rationale": "This situation cannot wait until the rest of the round is finished."
         }
       ],
       "conditions": [
@@ -288,6 +293,11 @@
           "id": "c3",
           "text": "No clients remain.",
           "rationale": "Four other needs were on the board."
+        },
+        {
+          "id": "cnear",
+          "text": "A long-standing problem that does not explain today's sudden change",
+          "rationale": "A chronic diagnosis does not, by itself, account for the new emergency."
         }
       ],
       "parameters": [
@@ -303,13 +313,18 @@
         },
         {
           "id": "p3",
-          "text": "The television channel.",
-          "rationale": "The channel is not a safety parameter."
+          "text": "Whether the waiting-room television is on.",
+          "rationale": "A television does not show which client the nurse should see first."
         },
         {
           "id": "p4",
           "text": "Whether anyone was assigned a task outside the rules in the staff tab.",
           "rationale": "Scope is still monitored."
+        },
+        {
+          "id": "plater",
+          "text": "The date of the next routine clinic visit",
+          "rationale": "A future routine visit does not show whether this acute problem is easing."
         }
       ],
       "correct": {

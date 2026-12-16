@@ -196,6 +196,11 @@
           "id": "c3",
           "text": "Lithium toxicity",
           "rationale": "She stopped the drug. Toxicity would be vomiting, coarse tremor, and confusion, which are not described."
+        },
+        {
+          "id": "cnear",
+          "text": "A long-standing problem that does not explain today's sudden change",
+          "rationale": "A chronic diagnosis does not, by itself, account for the new emergency."
         }
       ],
       "parameters": [
@@ -216,13 +221,13 @@
         },
         {
           "id": "p4",
-          "text": "The color of her shoes",
-          "rationale": "Shoes are unrelated."
+          "text": "Whether her routine clinic visit is next month",
+          "rationale": "A later clinic date does not show that the acute problem is easing."
         },
         {
           "id": "p5",
-          "text": "The roommate's mail",
-          "rationale": "Mail is not the outcome."
+          "text": "Whether yesterday's mail was delivered",
+          "rationale": "Mail delivery does not show that the client and others are safe."
         }
       ],
       "correct": {

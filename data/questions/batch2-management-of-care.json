@@ -165,7 +165,7 @@
     "subcategory": "management-of-care",
     "difficulty": 4,
     "specialty": "psych",
-    "stem": "The nurse is caring for a client who on a psychiatric unit says, 'When I leave tomorrow I am going to shoot my neighbor, Dana Ruiz. The gun is in my closet.' What should the nurse do?",
+    "stem": "The nurse is caring for a client on a psychiatric unit who says, 'When I leave tomorrow I am going to shoot my neighbor, Dana Ruiz. The gun is in my closet.' What should the nurse do?",
     "rationale": "A credible threat against an identifiable person is an exception to confidentiality. The nurse reports it at once so the team can follow the law and the facility policy. The nurse does not promise secrecy and does not post the story publicly.",
     "options": [
       {
@@ -311,7 +311,7 @@
     "subcategory": "management-of-care",
     "difficulty": 3,
     "specialty": "community",
-    "stem": "The nurse is caring for a client with advanced cancer has stopped curative treatment and wants care aimed at comfort. The provider documents that the expected course of the illness is limited. Which service should the nurse anticipate for this goal?",
+    "stem": "The nurse is caring for a client with advanced cancer who has stopped curative treatment and wants care aimed at comfort. The provider documents that the expected course of the illness is limited. Which service should the nurse anticipate for this goal?",
     "rationale": "Hospice is comfort-focused care when curative treatment is no longer the plan and the expected course is limited. Home health is aimed at treatment and recovery. The exact prognosis rule follows the payer and the program.",
     "options": [
       {
@@ -344,7 +344,7 @@
     "subcategory": "management-of-care",
     "difficulty": 2,
     "specialty": "fundamentals",
-    "stem": "Which statement by the client indicates understanding of the teaching about advance directives?",
+    "stem": "The nurse is teaching a client about advance directives. Complete the statement the nurse should include.",
     "rationale": "A living will records treatment wishes. A health care proxy is a person who decides only when the client cannot decide. A capacitated client's current decision still leads.",
     "parts": [
       {
@@ -695,6 +695,11 @@
         "id": "c3",
         "text": "A request for a quieter waiting room",
         "rationale": "Comfort in the lobby is not the condition of a pulseless person."
+      },
+      {
+        "id": "cnear",
+        "text": "A long-standing problem that does not explain today's sudden change",
+        "rationale": "A chronic diagnosis does not, by itself, account for the new emergency."
       }
     ],
     "parameters": [
@@ -715,8 +720,8 @@
       },
       {
         "id": "p4",
-        "text": "The brand of the person's shoes",
-        "rationale": "Shoes do not measure the response to resuscitation."
+        "text": "Whether a routine clinic visit is already booked for next month",
+        "rationale": "A future appointment does not show whether this emergency is resolving."
       },
       {
         "id": "p5",
@@ -1279,6 +1284,11 @@
         "id": "c3",
         "text": "A need for a louder television",
         "rationale": "Entertainment does not fit these findings."
+      },
+      {
+        "id": "cnear",
+        "text": "A long-standing problem that does not explain today's sudden change",
+        "rationale": "A chronic diagnosis does not, by itself, account for the new emergency."
       }
     ],
     "parameters": [
@@ -1294,8 +1304,8 @@
       },
       {
         "id": "p3",
-        "text": "The child's favorite cartoon",
-        "rationale": "A cartoon preference is not a safety parameter."
+        "text": "Which cartoon is playing in the waiting room",
+        "rationale": "A waiting-room cartoon does not show whether the child is safe."
       },
       {
         "id": "p4",
@@ -1304,8 +1314,8 @@
       },
       {
         "id": "p5",
-        "text": "The brand of the parent's coffee",
-        "rationale": "Coffee brand is unrelated."
+        "text": "Which drink the parent prefers from the cafeteria",
+        "rationale": "A drink preference does not show that the newborn problem is improving."
       }
     ],
     "correct": {
@@ -1530,7 +1540,7 @@
     "subcategory": "management-of-care",
     "difficulty": 2,
     "specialty": "maternity",
-    "stem": "The nurse is caring for a client who on the maternity unit wants family included in care. Which actions fit family-centered care? Select all that apply.",
+    "stem": "The nurse is caring for a client on the maternity unit who wants family included in care. Which actions should the nurse include for family-centered care? Select all that apply.",
     "rationale": "Family-centered care follows the client's wishes about who is family. The support person can be taught. The client who is awake is still the decision-maker.",
     "options": [
       {
@@ -1649,6 +1659,11 @@
         "id": "c3",
         "text": "A paperwork problem with the home-health order",
         "rationale": "The order may need attention later. It is not the condition causing the crooked leg."
+      },
+      {
+        "id": "cnear",
+        "text": "A long-standing problem that does not explain today's sudden change",
+        "rationale": "A chronic diagnosis does not, by itself, account for the new emergency."
       }
     ],
     "parameters": [
@@ -1674,8 +1689,8 @@
       },
       {
         "id": "p5",
-        "text": "The color of the mailbox",
-        "rationale": "The mailbox does not measure the client's condition."
+        "text": "Whether the porch light was on at the last visit",
+        "rationale": "A porch light does not show whether the client is safe today."
       }
     ],
     "correct": {

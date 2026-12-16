@@ -8,8 +8,8 @@
     "tags": [
       "calculation"
     ],
-    "stem": "An adult has an order for 1000 mL of intravenous fluid over 8 hours on a pump. How many mL/hr should the nurse set? Round the final answer to a whole number.",
-    "rationale": "A pump is set in milliliters per hour. One thousand divided by eight is 125. No drop factor is used.",
+    "stem": "An adult has an order for 1000 mL of intravenous fluid over 6 hours on a pump. How many mL/hr should the nurse set? Round the final answer to a whole number.",
+    "rationale": "Pump rate is volume divided by hours. One thousand milliliters over six hours is 166.67, which rounds to 167 mL/hr.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -18,10 +18,10 @@
     ],
     "type": "numeric-entry",
     "unit": "mL/hr",
-    "answer": 125,
+    "answer": 167,
     "tolerance": 0,
     "rounding": "nearest whole number",
-    "work": "1000 mL divided by 8 hours is 125 mL/hr."
+    "work": "1000 mL divided by 6 hours is 166.67, which rounds to 167 mL/hr."
   },
   {
     "id": "b3-pharm-02",
@@ -32,8 +32,8 @@
     "tags": [
       "calculation"
     ],
-    "stem": "An antibiotic is ordered as 250 mL to infuse over 2 hours on a pump. How many mL/hr should the nurse program? Round the final answer to a whole number.",
-    "rationale": "Volume divided by hours is the pump rate. Two hundred fifty divided by two is 125.",
+    "stem": "An antibiotic is ordered as 300 mL to infuse over 2 hours on a pump. How many mL/hr should the nurse program? Round the final answer to a whole number.",
+    "rationale": "Pump rate is volume divided by hours. Three hundred milliliters over two hours is 150 mL/hr.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -42,10 +42,10 @@
     ],
     "type": "numeric-entry",
     "unit": "mL/hr",
-    "answer": 125,
+    "answer": 150,
     "tolerance": 0,
     "rounding": "nearest whole number",
-    "work": "250 mL divided by 2 hours is 125 mL/hr."
+    "work": "300 mL divided by 2 hours is 150 mL/hr."
   },
   {
     "id": "b3-pharm-03",
@@ -152,8 +152,8 @@
     "tags": [
       "calculation"
     ],
-    "stem": "The order is 0.25 mg. Tablets on hand are 0.125 mg each. How many tablets should the nurse give? Round the final answer to a whole number.",
-    "rationale": "The dose divided by the tablet strength is two. Do not give one tablet and call it close.",
+    "stem": "The order is 0.375 mg. Tablets on hand are 0.125 mg each. How many tablets should the nurse give? Round the final answer to a whole number.",
+    "rationale": "The ordered dose divided by the tablet strength is the number of tablets. 0.375 divided by 0.125 is 3.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -162,10 +162,10 @@
     ],
     "type": "numeric-entry",
     "unit": "tablets",
-    "answer": 2,
+    "answer": 3,
     "tolerance": 0,
     "rounding": "nearest whole number",
-    "work": "0.25 divided by 0.125 is 2 tablets."
+    "work": "0.375 divided by 0.125 is 3 tablets."
   },
   {
     "id": "b3-pharm-08",
@@ -176,8 +176,8 @@
     "tags": [
       "calculation"
     ],
-    "stem": "The order is 1 L of fluid over 10 hours on a pump. One liter is 1000 mL. How many mL/hr? Round the final answer to a whole number.",
-    "rationale": "Convert liters to milliliters first. One thousand divided by ten hours is 100 mL/hr.",
+    "stem": "The order is 480 mL of fluid over 4 hours on a pump. How many mL/hr? Round the final answer to a whole number.",
+    "rationale": "Four hundred eighty milliliters divided by four hours is 120 mL/hr.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -186,10 +186,10 @@
     ],
     "type": "numeric-entry",
     "unit": "mL/hr",
-    "answer": 100,
+    "answer": 120,
     "tolerance": 0,
     "rounding": "nearest whole number",
-    "work": "1000 mL divided by 10 hours is 100 mL/hr."
+    "work": "480 mL divided by 4 hours is 120 mL/hr."
   },
   {
     "id": "b3-pharm-09",
@@ -224,8 +224,8 @@
     "tags": [
       "calculation"
     ],
-    "stem": "An order reads 750 mL over 6 hours on a pump. How many mL/hr? Round the final answer to a whole number.",
-    "rationale": "Seven hundred fifty divided by six hours is 125 mL/hr.",
+    "stem": "An order reads 900 mL over 5 hours on a pump. How many mL/hr? Round the final answer to a whole number.",
+    "rationale": "Nine hundred milliliters divided by five hours is 180 mL/hr.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -234,10 +234,10 @@
     ],
     "type": "numeric-entry",
     "unit": "mL/hr",
-    "answer": 125,
+    "answer": 180,
     "tolerance": 0,
     "rounding": "nearest whole number",
-    "work": "750 divided by 6 is 125 mL/hr."
+    "work": "900 divided by 5 is 180 mL/hr."
   },
   {
     "id": "b3-pharm-11",
@@ -296,7 +296,7 @@
     "tags": [
       "amoxicillin"
     ],
-    "stem": "The nurse is caring for a client who prescribed amoxicillin asks whether to save the last pills for a future cold. What should the nurse say?",
+    "stem": "The nurse is caring for a client who was prescribed amoxicillin and asks whether to save the last pills for a future cold. What should the nurse say?",
     "rationale": "Finish the ordered course. Do not save, share, or double amoxicillin. A rash is reported. Nausea alone is not the same as anaphylaxis.",
     "type": "multiple-choice",
     "options": [
@@ -332,7 +332,7 @@
     "tags": [
       "ciprofloxacin"
     ],
-    "stem": "The nurse is caring for a client who on ciprofloxacin calls to report new pain in the back of the ankle. What should the nurse teach?",
+    "stem": "The nurse is caring for a client on ciprofloxacin who calls to report new pain in the back of the ankle. What should the nurse teach?",
     "rationale": "New tendon pain means unload the limb and call. Do not exercise through it, and separate antacids from the dose.",
     "type": "multiple-choice",
     "options": [
@@ -404,7 +404,7 @@
     "tags": [
       "maoi"
     ],
-    "stem": "The nurse is caring for a client who starting tranylcypromine asks what to eat. Which teaching is correct?",
+    "stem": "The nurse is caring for a client who is starting tranylcypromine and asks what to eat. What should the nurse teach?",
     "rationale": "Tyramine foods and a sudden severe headache are the teaching. Do not overlap an SSRI. The prescriber sets any switch.",
     "type": "multiple-choice",
     "options": [
@@ -440,7 +440,7 @@
     "tags": [
       "stjohns"
     ],
-    "stem": "The nurse is caring for a client who on sertraline wants to add St. John's wort for mood. What should the nurse say?",
+    "stem": "The nurse is caring for a client on sertraline who wants to add St. John's wort for mood. What should the nurse say?",
     "rationale": "St. John's wort plus an SSRI can cause serotonin toxicity and changes other drug levels. Do not combine them on your own.",
     "type": "multiple-choice",
     "options": [
@@ -476,7 +476,7 @@
     "tags": [
       "opioid"
     ],
-    "stem": "The nurse is caring for a client who received hydromorphone is hard to wake and breathing 7 times a minute. What should the nurse do first?",
+    "stem": "The nurse is caring for a client who received hydromorphone and is now hard to wake, with a respiratory rate of 7. What should the nurse do first?",
     "rationale": "Unresponsive and breathing very slowly after an opioid is a reversal-and-airway emergency. Do not give more drug and do not leave.",
     "type": "multiple-choice",
     "options": [
@@ -512,7 +512,7 @@
     "tags": [
       "sglt2"
     ],
-    "stem": "The nurse is caring for a client who on empagliflozin is vomiting and not eating. What should the nurse expect?",
+    "stem": "The nurse is caring for a client on empagliflozin who is vomiting and not eating. What should the nurse expect?",
     "rationale": "Hold SGLT2 inhibitors when the client is acutely ill or not eating, and tell the prescriber. Ketoacidosis can occur without a very high glucose.",
     "type": "multiple-choice",
     "options": [
@@ -656,7 +656,7 @@
     "tags": [
       "lamotrigine"
     ],
-    "stem": "The nurse is caring for a client who just had a lamotrigine dose increase reports a new rash. What should the nurse do?",
+    "stem": "The nurse is caring for a client who had a lamotrigine dose increase last week and now reports a new rash. What should the nurse do?",
     "rationale": "A new rash is a hold and a same-day call. Do not give the next dose while you wait.",
     "type": "multiple-choice",
     "options": [
@@ -773,7 +773,7 @@
     "tags": [
       "olanzapine"
     ],
-    "stem": "The nurse is caring for a client who starting olanzapine asks what to watch at home. Which teaching is best?",
+    "stem": "The nurse is caring for a client who is starting olanzapine and asks what to watch for at home. What should the nurse teach?",
     "rationale": "Teach weight and glucose, and report fever with stiffness. Do not stop it abruptly and do not share it.",
     "type": "multiple-choice",
     "options": [

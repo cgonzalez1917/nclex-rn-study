@@ -152,31 +152,31 @@
     "tags": [
       "documentation"
     ],
-    "stem": "The nurse is caring for a client who falls in the bathroom. After the client is assessed and the provider is notified, which documentation is appropriate?",
+    "stem": "A client refuses a scheduled oral medication after the nurse explains its purpose. Which documentation is appropriate?",
     "options": [
       {
         "id": "a",
-        "text": "In the clinical note, record the facts of the fall, the assessment, and what was done, and complete a separate incident report per policy.",
-        "rationale": "The record needs the clinical facts. The incident report is a quality tool and is completed in addition to the note."
+        "text": "In the clinical note, record the refusal, the teaching, the client's words, and the provider notice if policy requires it.",
+        "rationale": "The facts belong in the clinical note. A separate report does not replace them."
       },
       {
         "id": "b",
-        "text": "Write 'incident report filed' in the clinical note and leave out the fall so the report is the only record.",
-        "rationale": "The clinical note must describe the fall and the care. It should not say that an incident report was filed, and the fall cannot be omitted."
+        "text": "Write that a report was filed and leave the refusal out of the clinical note.",
+        "rationale": "The clinical note still has to say what happened."
       },
       {
         "id": "c",
-        "text": "Do not mention the fall if the client was not injured.",
-        "rationale": "A fall is documented even when no injury is obvious, because delayed injury is possible and the event must be known."
+        "text": "Do not mention the refusal if the client was not harmed.",
+        "rationale": "A refusal is documented even when no harm followed."
       },
       {
         "id": "d",
-        "text": "Ask the assistive person to complete both the clinical note and the provider notification.",
-        "rationale": "Nursing assessment and provider notification stay with the nurse. An assistive person can report what they saw to the nurse."
+        "text": "Ask the assistive person to write the clinical note and notify the provider.",
+        "rationale": "The nurse who assessed the refusal documents it."
       }
     ],
     "correct": "a",
-    "rationale": "Assess the client first, notify the provider, document the facts in the record, and file the incident report through the facility system. Do not hide the fall.",
+    "rationale": "The clinical note records the refusal, what was taught, the client's words, and any provider notice the policy requires. Writing only that a report was filed, or leaving the refusal out, is not the record.",
     "specialty": "fundamentals"
   },
   {
@@ -305,31 +305,31 @@
     "tags": [
       "assignment"
     ],
-    "stem": "A medical-surgical nurse is floated to a cardiac unit and is assigned a client on a device the nurse has never been trained to manage. What is the best action?",
+    "stem": "A nurse is asked to give a chemotherapy infusion the nurse has never been trained to administer. What is the best action?",
     "options": [
       {
         "id": "a",
-        "text": "Accept the assignment and read the device manual after the shift starts.",
-        "rationale": "A manual at the bedside is not a substitute for competency with an unfamiliar critical device."
+        "text": "Accept the infusion and read the package insert after it starts.",
+        "rationale": "Reading during the infusion does not create competence."
       },
       {
         "id": "b",
-        "text": "Tell the charge nurse the device is outside the nurse's competence and ask for a different assignment or a trained nurse to take that client.",
-        "rationale": "The nurse must not accept care they cannot perform safely. Speaking up and asking for a safe assignment protects the client and is not abandonment."
+        "text": "Tell the charge nurse this drug is outside the nurse's training and ask for a different assignment or a trained nurse.",
+        "rationale": "The nurse states the limit and does not abandon the client without a handoff."
       },
       {
         "id": "c",
-        "text": "Leave the unit immediately without speaking to the charge nurse.",
-        "rationale": "Walking off without a handoff can abandon clients. The nurse stays, states the limit, and helps with clients they can safely take."
+        "text": "Leave the hospital without telling anyone.",
+        "rationale": "The client still needs a trained nurse. The nurse does not disappear."
       },
       {
         "id": "d",
-        "text": "Ask the unlicensed assistive person to watch the device alarms.",
-        "rationale": "Device management and alarm interpretation are not tasks for an assistive person."
+        "text": "Ask an assistive person to watch the infusion.",
+        "rationale": "An assistive person does not give chemotherapy."
       }
     ],
     "correct": "b",
-    "rationale": "Nurses accept assignments they are competent to perform. The safe step is to tell the charge nurse and rearrange care, while remaining available for clients within their skill.",
+    "rationale": "The nurse does not give a high-alert infusion outside personal training. The charge nurse is told, and the assignment changes or a trained nurse gives the drug. Leaving without a report, or handing it to an assistive person, is not the action.",
     "specialty": "fundamentals"
   },
   {
@@ -341,31 +341,31 @@
     "tags": [
       "confidentiality"
     ],
-    "stem": "A capacitated adult client tells the nurse not to share test results with a spouse. The spouse calls the desk and asks for the results. What should the nurse say?",
+    "stem": "A 16-year-old client asks the nurse not to tell a parent the result of a pregnancy test. Which action should the nurse take?",
     "options": [
       {
         "id": "a",
-        "text": "Share the results because spouses are always allowed to receive them.",
-        "rationale": "Marriage alone does not give access when a capacitated client has said not to share."
+        "text": "Tell the parent immediately because parents are always entitled to every result.",
+        "rationale": "A blanket rule that parents always hear every result is not what the nurse promises."
       },
       {
         "id": "b",
-        "text": "Say that the information cannot be discussed without the client's permission.",
-        "rationale": "The nurse protects the client's choice and does not confirm clinical details."
+        "text": "Follow the facility policy on adolescent confidentiality before any disclosure, and do not tell the parent on the spot.",
+        "rationale": "Confidentiality for an adolescent depends on the service and the policy. The nurse checks that policy first."
       },
       {
         "id": "c",
-        "text": "Give a partial result so the spouse feels included.",
-        "rationale": "Partial information is still a disclosure the client refused."
+        "text": "Give the parent a partial result so they feel included.",
+        "rationale": "A partial result is still a disclosure."
       },
       {
         "id": "d",
-        "text": "Ask the spouse to guess the diagnosis and then confirm it.",
-        "rationale": "Confirming a guess is the same as disclosing the information."
+        "text": "Ask the parent to guess and then confirm the guess.",
+        "rationale": "Confirming a guess discloses the result."
       }
     ],
     "correct": "b",
-    "rationale": "A capacitated client controls who hears their health information. The nurse declines politely and does not hint at the result.",
+    "rationale": "The nurse does not promise a rule that varies by place. The nurse follows the facility policy on adolescent confidentiality and does not tell the parent before that policy is checked.",
     "specialty": "fundamentals"
   },
   {
@@ -377,31 +377,31 @@
     "tags": [
       "safety"
     ],
-    "stem": "A nurse smells alcohol on a coworker who is slurring words and preparing medications. What is the best action?",
+    "stem": "The charge nurse smells of alcohol, is slurring words, and is about to give medications. What should the staff nurse do?",
     "options": [
       {
         "id": "a",
-        "text": "Ignore it if the coworker promises to drink coffee.",
-        "rationale": "A promise does not make impaired medication administration safe."
+        "text": "Ignore it if the charge nurse drinks coffee.",
+        "rationale": "Coffee does not make an impaired nurse safe to give medications."
       },
       {
         "id": "b",
-        "text": "Take the coworker off medication duty by telling the supervisor now, and do not let the impaired coworker give the medications.",
-        "rationale": "Client safety comes first. The nurse stops the unsafe act and reports to the supervisor rather than covering the assignment quietly."
+        "text": "Stop the charge nurse from giving medications and report it to the next person in the chain, such as the house supervisor.",
+        "rationale": "Clients are protected first, and the report goes above the impaired person."
       },
       {
         "id": "c",
-        "text": "Post about the coworker on a group chat so the unit knows.",
-        "rationale": "Gossip does not protect the clients and spreads private employment information."
+        "text": "Post about the charge nurse on a group chat so the unit knows.",
+        "rationale": "A group chat is not the reporting chain and spreads private information."
       },
       {
         "id": "d",
-        "text": "Finish giving the coworker's medications and say nothing.",
-        "rationale": "Quietly covering hides an ongoing risk and leaves the impairment unaddressed."
+        "text": "Give the charge nurse's medications and say nothing.",
+        "rationale": "Covering the assignment in silence leaves the impairment unreported."
       }
     ],
     "correct": "b",
-    "rationale": "Suspected impairment is a client-safety issue. Stop the unsafe medication pass and notify the supervisor. Do not gossip and do not ignore it.",
+    "rationale": "The staff nurse stops the impaired charge nurse from giving medications and reports it up the chain, such as to the house supervisor. A group chat, coffee, or silence does not protect clients.",
     "specialty": "fundamentals"
   },
   {
@@ -626,81 +626,81 @@
     "tags": [
       "priority"
     ],
-    "stem": "A nurse on a step-down unit walks in and finds a client clutching the throat, unable to speak, with dusky lips. The roommate is asking for a blanket. Which actions, condition, and parameters should the nurse choose?",
+    "stem": "The nurse is caring for a client who, minutes after a new intravenous antibiotic, has hives, wheezing, and a blood pressure of 80/40. Which actions, condition, and parameters should the nurse choose?",
     "actions": [
       {
         "id": "a1",
-        "text": "Stay with the client and call for the rapid response or emergency team.",
-        "rationale": "An obstructed airway needs the nurse present and more help immediately."
+        "text": "Stop the antibiotic and call for help.",
+        "rationale": "The suspected drug stops, and help is called at once."
       },
       {
         "id": "a2",
-        "text": "Open the airway and begin choking maneuvers appropriate to consciousness.",
-        "rationale": "The immediate action for a conscious client who cannot speak and is clutching the throat is to relieve the obstruction while help is coming."
+        "text": "Support the airway and give epinephrine if it is ordered.",
+        "rationale": "Airway support and the ordered epinephrine treat anaphylaxis."
       },
       {
         "id": "a3",
-        "text": "Finish the roommate's blanket request first so both clients feel heard.",
-        "rationale": "Comfort for a stable roommate waits. It does not come before an obstructed airway."
+        "text": "Offer a blanket and finish the rest of the medication round first.",
+        "rationale": "Comfort measures wait. This client cannot wait for the rest of the round."
       },
       {
         "id": "a4",
-        "text": "Leave to update the care plan and then return.",
-        "rationale": "Documentation waits until the airway emergency is being treated."
+        "text": "Start another antibiotic from the same class immediately.",
+        "rationale": "A drug from the same class can cause the same reaction."
       },
       {
         "id": "a5",
-        "text": "Ask the client to fill out a satisfaction survey about call-light response.",
-        "rationale": "A survey is irrelevant during an airway emergency."
+        "text": "Lower the head of the bed flat and leave the client to find a snack.",
+        "rationale": "The nurse does not leave a client who is wheezing with a low blood pressure."
       }
     ],
     "conditions": [
       {
         "id": "c1",
-        "text": "Airway obstruction",
-        "rationale": "Inability to speak, clutching the throat, and dusky lips point to a blocked airway."
+        "text": "Anaphylaxis",
+        "rationale": "Hives, wheezing, and shock right after a new drug are anaphylaxis."
       },
       {
         "id": "c2",
-        "text": "Mild anxiety only",
-        "rationale": "Anxiety alone does not cause an inability to speak and dusky lips."
+        "text": "An asthma flare with no new drug and no hives",
+        "rationale": "Asthma alone does not explain hives and shock after a new antibiotic."
       },
       {
         "id": "c3",
-        "text": "Hunger",
-        "rationale": "Hunger does not produce these findings."
+        "text": "A vasovagal faint",
+        "rationale": "A faint is usually a slow pulse and no rash or wheezing."
       },
       {
         "id": "c4",
-        "text": "Need for a linen change",
-        "rationale": "Linens are unrelated to dusky lips and inability to speak."
+        "text": "A panic attack",
+        "rationale": "Panic does not drop the blood pressure to 80/40 or cause hives."
       }
     ],
     "parameters": [
       {
         "id": "p1",
-        "text": "Ability to speak or cough",
-        "rationale": "Return of voice or an effective cough shows whether the obstruction is clearing."
+        "text": "Blood pressure and oxygen saturation",
+        "rationale": "These show whether circulation and oxygenation are recovering."
       },
       {
         "id": "p2",
-        "text": "Skin color and oxygen saturation",
-        "rationale": "Color and saturation show whether oxygenation is recovering."
+        "text": "Breathing effort and any new swelling of the airway",
+        "rationale": "Airway swelling is the parameter that can change in minutes."
       },
       {
         "id": "p3",
-        "text": "Roommate's blanket preference",
-        "rationale": "The roommate's comfort is not a parameter for this emergency."
+        "text": "The date of the next routine clinic visit",
+        "rationale": "A future visit does not show whether this reaction is easing."
       },
       {
         "id": "p4",
-        "text": "Time of the last linen change",
-        "rationale": "Linen time does not measure the airway."
+        "text": "The time of tomorrow's laboratory draw",
+        "rationale": "Tomorrow's draw is not the parameter for anaphylaxis."
       },
       {
         "id": "p5",
-        "text": "Television channel",
-        "rationale": "Entertainment is not a monitoring parameter here."
+        "text": "Whether the roommate wants another blanket",
+        "rationale": "A roommate's comfort is not the client's airway status."
       }
     ],
     "correct": {
@@ -714,7 +714,7 @@
         "p2"
       ]
     },
-    "rationale": "The condition is airway obstruction. The nurse stays, calls for help, and acts to clear the airway. The useful checks are voice or cough, color, and oxygenation. Comfort tasks for another client wait.",
+    "rationale": "A new drug plus hives, wheezing, and low blood pressure is anaphylaxis. The nurse stops the drug, calls for help, and supports the airway, including epinephrine if it is ordered. Asthma alone, a faint, and panic do not include this combination. The parameters are blood pressure, oxygen, breathing, and swelling, not tomorrow's clinic date.",
     "specialty": "fundamentals"
   },
   {
@@ -912,31 +912,31 @@
     "tags": [
       "quality"
     ],
-    "stem": "A nurse almost gives a medication to the wrong client but catches the error while scanning the wristband. No dose was given. What should the nurse do?",
+    "stem": "A nurse notices the medication record lists a dose about ten times the usual amount for that drug. The dose has not been given. What should the nurse do?",
     "options": [
       {
         "id": "a",
         "text": "Say nothing because the client was not harmed.",
-        "rationale": "A near miss is still a chance to fix the system. Silence hides the risk."
+        "rationale": "A caught unsafe order is still reported so the system can be fixed."
       },
       {
         "id": "b",
-        "text": "Report the near miss through the facility safety process.",
-        "rationale": "Near misses are reported so the workflow can change before a client is harmed."
+        "text": "Do not give the dose. Clarify it with the provider and report it through the facility safety process.",
+        "rationale": "The client is protected, and the near miss is reported."
       },
       {
         "id": "c",
         "text": "Ask a colleague to keep it a secret between friends.",
-        "rationale": "Hiding a near miss does not protect future clients."
+        "rationale": "A secret is not a safety report."
       },
       {
         "id": "d",
-        "text": "Document that an incident report was filed inside the client's clinical note, and include no other facts.",
-        "rationale": "No medication was given, so the note should not be built around the report. The safety report is filed in the safety system. The clinical note is not where the report is advertised."
+        "text": "Document only that a report was filed, with no facts about the order.",
+        "rationale": "The note needs the facts. Naming a report is not a substitute."
       }
     ],
     "correct": "b",
-    "rationale": "A caught error is a near miss. Report it so the cause can be fixed. The client was not harmed, but the risk was real.",
+    "rationale": "An unsafe order is not given. It is clarified with the provider and reported through the facility safety process even though no dose reached the client. The clinical note is not limited to the words that a report was filed.",
     "specialty": "fundamentals"
   },
   {
@@ -948,31 +948,31 @@
     "tags": [
       "advocacy"
     ],
-    "stem": "The nurse is caring for a client who has died, and the facility policy says the organ-procurement organization is notified for eligible deaths. The family is grieving at the bedside. What should the bedside nurse do?",
+    "stem": "After a death, the organ-procurement organization has been notified per policy. A family member asks the bedside nurse, 'Just tell us what you would do.' What should the nurse say?",
     "options": [
       {
         "id": "a",
-        "text": "Pressure the family to agree to donation before they leave the room.",
-        "rationale": "The bedside nurse does not pressure a grieving family. A trained requestor usually holds that conversation."
+        "text": "You should donate. It is the right choice, and you need to decide before you leave.",
+        "rationale": "The nurse does not pressure the family."
       },
       {
         "id": "b",
-        "text": "Notify the organization per policy and keep caring for the family without pushing a decision.",
-        "rationale": "The nurse completes the required notification and continues supportive care. Donation discussion is handled by the designated team."
+        "text": "I will stay with you and answer questions about your family member's care. The donation team explains donation. I will not push a decision.",
+        "rationale": "Presence without pressure is the bedside role after the required notification."
       },
       {
         "id": "c",
-        "text": "Skip the notification because the family looks tired.",
-        "rationale": "Skipping a required notification breaks policy and removes the family's chance to be offered information by the right team."
+        "text": "I will tell the donation team to leave because you look tired.",
+        "rationale": "The nurse does not cancel the process the policy already started."
       },
       {
         "id": "d",
-        "text": "Tell the family that donation is required by law in every death.",
-        "rationale": "Donation is not something the nurse should present as automatic. The designated team explains the actual choices."
+        "text": "Donation is required by law in every death, so there is no decision.",
+        "rationale": "Donation is not required in every death."
       }
     ],
     "correct": "b",
-    "rationale": "Follow the notification policy. Do not pressure the family. Support them while the designated requestor handles donation conversations.",
+    "rationale": "The bedside nurse stays with the family and does not pressure a donation decision. The donation team explains donation. The nurse does not say donation is required, and does not send the team away.",
     "specialty": "fundamentals"
   },
   {
@@ -984,32 +984,32 @@
     "tags": [
       "delegation"
     ],
-    "stem": "An RN delegates ambulation of a stable client to an assistive person. Which directions make the handoff complete? Select all that apply.",
+    "stem": "An assistive person reports that a client became dizzy and short of breath during a walk. Which actions should the RN take? Select all that apply.",
     "options": [
       {
         "id": "a",
-        "text": "Walk with the client to the end of the hall and back once, using the gait belt.",
-        "rationale": "The task is specific: where, how far, and what equipment."
+        "text": "Assess the client now, including breathing, pulse, and how the client feels.",
+        "rationale": "A new symptom during activity is an RN assessment."
       },
       {
         "id": "b",
-        "text": "Stop and tell me if the client is short of breath, dizzy, or chest pain starts.",
-        "rationale": "Clear limits tell the assistive person what to report immediately."
+        "text": "Have the assistive person stay with the client until the nurse arrives.",
+        "rationale": "The client is not left alone while dizzy and short of breath."
       },
       {
         "id": "c",
-        "text": "Decide whether the client is ready for discharge based on the walk.",
-        "rationale": "Discharge readiness is a nursing judgment and cannot be delegated."
+        "text": "Ask the assistive person to decide whether the client is ready for discharge.",
+        "rationale": "Discharge decisions are not delegated."
       },
       {
         "id": "d",
-        "text": "Come back and tell me when the walk is finished and how the client tolerated it.",
-        "rationale": "The RN stays accountable and asks for a report so the outcome is supervised."
+        "text": "Notify the provider if the assessment shows a change that the order says to report.",
+        "rationale": "The RN reports findings the provider needs. The assistive person does not make that call alone."
       },
       {
         "id": "e",
-        "text": "Change the activity order if you think the client did well.",
-        "rationale": "Changing an order is not within the assistive person's role."
+        "text": "Tell the assistive person to change the activity order.",
+        "rationale": "An assistive person does not change orders."
       }
     ],
     "correct": [
@@ -1017,7 +1017,7 @@
       "b",
       "d"
     ],
-    "rationale": "A complete delegation names the task, the circumstances, what to report, and how the RN will follow up. It does not hand over nursing judgment or order changes.",
+    "rationale": "The RN assesses the client, has someone stay until the nurse arrives, and notifies the provider if the assessment warrants it. The assistive person does not decide discharge or change the activity order.",
     "specialty": "fundamentals"
   },
   {
@@ -1101,27 +1101,27 @@
     "tags": [
       "orders"
     ],
-    "stem": "A provider gives a telephone order for a one-time dose of acetaminophen. Place the nurse's steps in order from first to last.",
+    "stem": "During a resuscitation, a provider gives a verbal order for a one-time emergency dose. Place the nurse's steps in order from first to last.",
     "options": [
       {
         "id": "a",
         "text": "Write down the drug, dose, route, and time as the provider says them.",
-        "rationale": "The order is recorded as it is heard so nothing is carried only in memory."
+        "rationale": "The order is captured while it is being said."
       },
       {
         "id": "b",
-        "text": "Read the order back to the provider, including the client name and the numbers.",
-        "rationale": "Read-back catches wrong doses and wrong clients before the call ends."
+        "text": "Read the order back, including the client and the numbers.",
+        "rationale": "Read-back catches a wrong drug or a wrong number."
       },
       {
         "id": "c",
         "text": "Confirm the provider agrees that the read-back is correct.",
-        "rationale": "The provider's confirmation closes the loop."
+        "rationale": "The provider's agreement closes the read-back."
       },
       {
         "id": "d",
-        "text": "Document the telephone order per facility policy, including the read-back.",
-        "rationale": "The chart then shows who gave the order and that it was read back."
+        "text": "Document the verbal order per facility policy, including the read-back.",
+        "rationale": "The record shows what was ordered and that it was read back."
       }
     ],
     "correct": [
@@ -1130,7 +1130,7 @@
       "c",
       "d"
     ],
-    "rationale": "Telephone orders are written, read back, confirmed, and then documented. Read-back is what makes the verbal order safer.",
+    "rationale": "A verbal order in a code is written as it is heard, read back, confirmed, and then documented per policy. The dose is not given from memory with no read-back.",
     "specialty": "fundamentals"
   },
   {
@@ -1200,31 +1200,31 @@
     "tags": [
       "triage"
     ],
-    "stem": "A mass-casualty drill is using the START system. Which tag color applies to a person who can walk and has only a small scrape?",
+    "stem": "During a mass-casualty drill, which assignment should the charge nurse give a medical-surgical nurse who has never worked in the emergency department?",
     "options": [
       {
         "id": "a",
-        "text": "Green, the minor group.",
-        "rationale": "In START, people who can walk with minor injuries are green. They are not the first group treated."
+        "text": "Pair the nurse with an emergency nurse to care for delayed clients who are stable and can wait.",
+        "rationale": "The assignment stays inside the nurse's training, with support nearby."
       },
       {
         "id": "b",
-        "text": "Red, the immediate group.",
-        "rationale": "Red is for life-threatening problems that can still be helped, such as very fast breathing or no radial pulse. A walking person with a scrape is not red."
+        "text": "Send the nurse alone to intubate clients in the immediate group.",
+        "rationale": "Intubation is not assigned to a nurse who has never done it."
       },
       {
         "id": "c",
-        "text": "Yellow, the delayed group.",
-        "rationale": "Yellow is for serious injuries that can wait. Walking wounded are sorted to green first."
+        "text": "Ask the nurse to declare which people have died.",
+        "rationale": "Declaring death is not this nurse's drill assignment."
       },
       {
         "id": "d",
-        "text": "Black, the expectant group.",
-        "rationale": "Black is for people who are dead or not breathing after the airway is opened. A person who is walking is not black."
+        "text": "Send the nurse home until the drill ends.",
+        "rationale": "The nurse can still help within a safe assignment."
       }
     ],
     "correct": "a",
-    "rationale": "START uses four colors: red for immediate, yellow for delayed, green for minor, and black for expectant or dead. Someone who can walk is green. A person who is not breathing after the airway is opened is black. Other triage systems use their own rules.",
+    "rationale": "The nurse is paired with someone who knows the setting and is given delayed, stable clients. The nurse is not sent alone to manage immediate airway procedures, to declare deaths, or home.",
     "specialty": "community"
   },
   {
@@ -1237,31 +1237,31 @@
     "tags": [
       "hospice"
     ],
-    "stem": "The nurse is caring for a client who asks what a physician must certify before Medicare hospice care can start. Which answer is correct?",
+    "stem": "A client enrolled in hospice is still living 8 months later and asks whether the benefit has to stop. Which statement is correct?",
     "options": [
       {
         "id": "a",
-        "text": "The prognosis is a life expectancy of 6 months or less if the illness runs its normal course.",
-        "rationale": "That is the certification. It is a medical prognosis, not a promise of the exact day of death."
+        "text": "Living past the initial prognosis does not by itself end hospice if the illness still meets the criteria and the certification is renewed as required.",
+        "rationale": "Eligibility can be recertified. The calendar alone does not discharge the client."
       },
       {
         "id": "b",
-        "text": "The prognosis must be 2 weeks or less, or hospice is refused.",
-        "rationale": "The standard is 6 months or less if the illness runs its normal course, not a 2-week limit."
+        "text": "Hospice must stop on day 180 no matter how the illness is progressing.",
+        "rationale": "A fixed day-180 cutoff is not the rule when criteria are still met."
       },
       {
         "id": "c",
         "text": "Any chronic illness qualifies, even when the prognosis is many years.",
-        "rationale": "A long expected survival does not meet the hospice prognosis standard."
+        "rationale": "Hospice is for a limited prognosis, not every chronic illness."
       },
       {
         "id": "d",
-        "text": "A nurse's note is enough, and no physician certification is required.",
-        "rationale": "The prognosis is certified by a physician. A nursing note does not replace that certification."
+        "text": "A nurse's note alone renews the benefit.",
+        "rationale": "Physician certification is still required."
       }
     ],
     "correct": "a",
-    "rationale": "Medicare hospice requires physician certification that the prognosis is a life expectancy of 6 months or less if the terminal illness runs its normal course. Living longer than expected does not, by itself, end the benefit. The client still chooses hospice and can revoke that choice.",
+    "rationale": "Living past the first prognosis does not by itself end hospice if the illness still meets the criteria and the certification is renewed as required. A nurse's note alone does not renew it, and a prognosis of many years was never the entry rule.",
     "sources": [
       {
         "label": "CMS Medicare hospice benefit",

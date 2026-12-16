@@ -45,8 +45,8 @@
       "tags": [
         "postpartum"
       ],
-      "stem": "Which findings matter? Select all that apply.",
-      "rationale": "Fever, tenderness, and foul lochia are the infection cues. Her feeding goal matters. A quiet incision tells you where the infection is not.",
+      "stem": "Which findings require follow-up? Select all that apply.",
+      "rationale": "Fever and uterine tenderness with foul lochia require follow-up. A wish to keep breastfeeding is a preference, not an abnormal finding. A firm fundus and a closed incision are not the infection cues.",
       "type": "sata",
       "options": [
         {
@@ -67,7 +67,7 @@
         {
           "id": "d",
           "text": "A wish to keep breastfeeding.",
-          "rationale": "Feeding support is part of the plan and is a cue about her goal."
+          "rationale": "Wanting to keep breastfeeding is a preference. It is not an abnormal finding that requires follow-up."
         },
         {
           "id": "e",
@@ -77,8 +77,7 @@
       ],
       "correct": [
         "a",
-        "b",
-        "d"
+        "b"
       ],
       "step": "recognize-cues"
     },
@@ -128,7 +127,7 @@
       "tags": [
         "infection"
       ],
-      "stem": "What is the priority? Use the record in front of you.",
+      "stem": "Which action should the nurse take first?",
       "rationale": "Treat the uterine infection. Support feeding. Do not ignore the fever because the skin incision is quiet.",
       "type": "multiple-choice",
       "options": [
@@ -195,8 +194,8 @@
     },
     {
       "id": "case-endometritis-5",
-      "category": "safe-effective-care",
-      "subcategory": "management-of-care",
+      "category": "health-promotion",
+      "subcategory": "health-promotion",
       "difficulty": 3,
       "specialty": "maternity",
       "tags": [

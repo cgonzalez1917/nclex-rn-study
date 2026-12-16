@@ -80,7 +80,7 @@
     "tags": [
       "collaboration"
     ],
-    "stem": "The nurse is caring for a client with a new stroke needs swallowing advice, a walker plan, and a medication review before discharge. What should the RN do?",
+    "stem": "The nurse is caring for a client with a new stroke who needs swallowing advice, a walker plan, and a medication review before discharge. What should the RN do?",
     "rationale": "Collaboration means the right disciplines share one plan. The RN does not hand off the assessment or try to be every therapist.",
     "type": "multiple-choice",
     "options": [
@@ -429,8 +429,8 @@
       },
       {
         "id": "b",
-        "text": "A client who wants the television channel changed.",
-        "rationale": "Comfort waits behind an airway."
+        "text": "A client who is comfortable and asking for a fresh water pitcher.",
+        "rationale": "A stable request for water waits. It is not the first client to see."
       },
       {
         "id": "c",
@@ -892,68 +892,83 @@
     "tags": [
       "priority"
     ],
-    "stem": "A nurse walks in and finds a client clutching the throat, unable to speak, with dusky lips. The roommate is asking for a blanket. Which actions, condition, and parameters should the nurse choose?",
-    "rationale": "A client who cannot speak and is dusky has an airway obstruction. Stay, clear it, and call for help. Watch for air movement and a returning voice. The blanket can wait.",
+    "stem": "The nurse is caring for a client a few hours after thyroid surgery who develops stridor, neck swelling, and trouble breathing. Which actions, condition, and parameters should the nurse choose?",
+    "rationale": "Stridor and neck swelling after thyroid surgery are airway obstruction until proven otherwise. The nurse stays, sits the client up, and calls the provider. Ice chips, a walk, and finishing the medication round do not open the airway. Voice, saturation, neck size, and breathing rate are the parameters.",
     "type": "bowtie",
     "actions": [
       {
         "id": "a1",
-        "text": "Stay and open the airway with abdominal thrusts if the client is choking and cannot speak.",
-        "rationale": "A silent choke is an airway emergency. Act."
+        "text": "Stay with the client, raise the head of the bed, and call the provider now.",
+        "rationale": "The nurse does not leave a client with stridor."
       },
       {
         "id": "a2",
-        "text": "Call for help while you start the airway maneuver.",
-        "rationale": "Help is called without leaving the client alone."
+        "text": "Prepare airway equipment and oxygen as the team directs.",
+        "rationale": "The team may need to open the airway. The nurse has oxygen and the equipment ready."
       },
       {
         "id": "a3",
-        "text": "Finish the roommate's blanket request first.",
-        "rationale": "A blanket does not come before a blocked airway."
+        "text": "Offer ice chips and reassess in an hour.",
+        "rationale": "Ice chips do not treat swelling that is closing the airway."
       },
       {
         "id": "a4",
-        "text": "Go to the medication room to look up choking in a book.",
-        "rationale": "Leaving the client to read is a delay."
+        "text": "Have the client walk to the bathroom to see if the noise stops.",
+        "rationale": "Walking a client in respiratory distress is unsafe."
+      },
+      {
+        "id": "a5",
+        "text": "Finish the medication round before returning to this client.",
+        "rationale": "Stridor cannot wait for the rest of the round."
       }
     ],
     "conditions": [
       {
         "id": "c1",
-        "text": "Airway obstruction",
-        "rationale": "The client cannot speak and is dusky. The airway is the problem."
+        "text": "Airway obstruction from swelling after neck surgery",
+        "rationale": "Stridor plus new neck swelling after thyroid surgery is this emergency."
       },
       {
         "id": "c2",
-        "text": "Hunger",
-        "rationale": "Hunger does not cause an inability to speak and dusky lips."
+        "text": "A mild sore throat that is expected and stable",
+        "rationale": "Expected soreness does not include stridor or swelling."
       },
       {
         "id": "c3",
-        "text": "Loneliness",
-        "rationale": "Loneliness is not this picture."
+        "text": "Hunger after being without food",
+        "rationale": "Hunger does not cause stridor."
+      },
+      {
+        "id": "c4",
+        "text": "A panic attack in a client with a clear voice",
+        "rationale": "A clear voice and no swelling would be a different picture."
       }
     ],
     "parameters": [
       {
         "id": "p1",
-        "text": "Whether air moves and the color improves",
-        "rationale": "You watch whether the obstruction clears."
+        "text": "Voice quality, stridor, and oxygen saturation",
+        "rationale": "These show whether the airway is opening."
       },
       {
         "id": "p2",
-        "text": "The roommate's satisfaction with the blanket",
-        "rationale": "The roommate is not the parameter for this emergency."
+        "text": "Neck swelling and the breathing rate",
+        "rationale": "More swelling or faster breathing means the obstruction is worsening."
       },
       {
         "id": "p3",
-        "text": "Ability to speak or cough after the maneuver",
-        "rationale": "A voice or a strong cough means air is moving."
+        "text": "The date of a routine follow-up next month",
+        "rationale": "Next month's visit is not the parameter for today's airway."
       },
       {
         "id": "p4",
-        "text": "The time of the next meal",
-        "rationale": "The meal time does not measure the airway."
+        "text": "The time of tomorrow's laboratory draw",
+        "rationale": "A routine draw does not measure the airway."
+      },
+      {
+        "id": "p5",
+        "text": "Whether the water pitcher was refilled this morning",
+        "rationale": "A water pitcher does not show that the airway is open."
       }
     ],
     "correct": {
@@ -964,7 +979,7 @@
       "condition": "c1",
       "parameters": [
         "p1",
-        "p3"
+        "p2"
       ]
     }
   }
