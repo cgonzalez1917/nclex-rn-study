@@ -1,0 +1,182 @@
+{
+  "title": "Cheat sheet",
+  "intro": "Short reminders of the ranges and rules this site already teaches. A printed report wins when it disagrees. This page is a study aid, not a protocol.",
+  "sourcesNote": "The official and open sources behind these lines are listed on the Sources page.",
+  "sections": [
+    {
+      "id": "labs",
+      "title": "Lab values (adult)",
+      "entries": [
+        {"topic": "labs", "label": "Sodium", "value": "135 to 145 mEq/L. The report's range wins if it differs."},
+        {"topic": "labs", "label": "Potassium", "value": "3.5 to 5.0 mEq/L on this site. Follow the printed range if it differs."},
+        {"topic": "labs", "label": "Blood urea nitrogen", "value": "10 to 20 mg/dL. The report's range wins if it differs."},
+        {"topic": "labs", "label": "Creatinine", "value": "About 0.6 to 1.2 mg/dL. People with less muscle often run lower."},
+        {"topic": "labs", "label": "Fasting glucose", "value": "About 70 to 99 mg/dL when fasting. Under about 70 is treated as low, especially if the client is shaky or confused."},
+        {"topic": "labs", "label": "Total calcium", "value": "9 to 10.5 mg/dL. The report's range and unit win if they differ."},
+        {"topic": "labs", "label": "Magnesium", "value": "1.8 to 2.6 mEq/L. Some labs report mg/dL. Follow the printed unit."},
+        {"topic": "labs", "label": "Phosphate", "value": "3.0 to 4.5 mg/dL. Follow the report."},
+        {"topic": "labs", "label": "White blood cells", "value": "5,000 to 10,000 per mm3."},
+        {"topic": "labs", "label": "Hemoglobin", "value": "14 to 18 g/dL for adult men and 12 to 16 g/dL for adult women. The report wins."},
+        {"topic": "labs", "label": "Hematocrit", "value": "42 to 52 percent for adult men and 37 to 47 percent for adult women."},
+        {"topic": "labs", "label": "Platelets", "value": "About 150,000 to 400,000 per mm3."},
+        {"topic": "labs", "label": "INR", "value": "About 0.8 to 1.2 when not on warfarin. On warfarin, use the goal the prescriber set. A common target is 2 to 3. Some valves use a higher target."},
+        {"topic": "labs", "label": "aPTT", "value": "Read an untreated result against the lab's range. On unfractionated heparin, a therapeutic aPTT is about 1.5 to 2.5 times the control. The seconds depend on the lab."},
+        {"topic": "labs", "label": "Glycated hemoglobin", "value": "Under 5.7 percent is the usual nondiabetic range. 5.7 to 6.4 percent is the prediabetes range. 6.5 percent or higher supports diabetes."},
+        {"topic": "labs", "label": "Oxygen saturation", "value": "Most healthy adults are at or above 95 percent on room air. A person who chronically retains carbon dioxide may have a different ordered target."},
+        {"topic": "labs", "label": "Serum osmolality", "value": "About 275 to 295 mOsm/kg. Follow the report."},
+        {"topic": "labs", "label": "Lipids", "value": "Total cholesterol under 200 mg/dL is the usual desirable figure. A commonly used triglyceride reference is 40 to 160 mg/dL for men and 35 to 135 mg/dL for women. LDL goals depend on risk."},
+        {"topic": "labs", "label": "Total bilirubin", "value": "0.3 to 1.0 mg/dL for adults. Newborn ranges are not the same."},
+        {"topic": "labs", "label": "Troponin", "value": "The cutoff is assay-specific. Do not memorize one number for every hospital."},
+        {"topic": "labs", "label": "BNP", "value": "A BNP under 100 pg/mL makes heart failure unlikely. A higher BNP supports heart failure when the clinical picture supports it. Cutoffs differ by assay, age, and kidney function, so use the report. NT-proBNP uses different cutoffs."}
+      ]
+    },
+    {
+      "id": "abg",
+      "title": "ABGs",
+      "entries": [
+        {"topic": "abg", "label": "pH", "value": "7.35 to 7.45. Use the report if it differs."},
+        {"topic": "abg", "label": "PaCO2", "value": "35 to 45 mm Hg. Use the report if it differs."},
+        {"topic": "abg", "label": "Bicarbonate", "value": "21 to 28 mEq/L on this site. Use the report if it differs."},
+        {"topic": "abg", "label": "PaO2", "value": "80 to 100 mm Hg."},
+        {"topic": "abg", "label": "How to read one", "value": "Look at the pH first. A low pH is acidosis and a high pH is alkalosis. If the carbon dioxide explains the pH, the problem is respiratory. If the bicarbonate explains it, the problem is metabolic. You do not need a perfect label to act on a client who is tiring."}
+      ]
+    },
+    {
+      "id": "electrolytes",
+      "title": "Electrolytes",
+      "entries": [
+        {"topic": "electrolytes", "label": "Sodium correction", "value": "Raise sodium slowly, generally by no more than 8 to 10 mEq/L in 24 hours, and by about 8 mEq/L or less when the risk of osmotic demyelination is high. Follow the ordered rate. A faster rise can injure the brain."},
+        {"topic": "electrolytes", "label": "Intravenous potassium", "value": "Never give potassium by intravenous push. On a peripheral line, the rate is usually no more than 10 mEq per hour and never more than 20 mEq per hour. A rate above 10 mEq per hour needs a cardiac monitor."},
+        {"topic": "electrolytes", "label": "High or low potassium", "value": "Both affect the heart. Peaked T waves suggest a high level. A very low level also needs a call, especially if the client takes digoxin."},
+        {"topic": "electrolytes", "label": "Magnesium and potassium", "value": "Low magnesium makes a low potassium harder to correct and can irritate the heart. Replace as ordered and recheck both."},
+        {"topic": "electrolytes", "label": "Low calcium", "value": "Tingling, cramps, and a positive Chvostek or Trousseau sign are the usual clues. Risk is higher after thyroid or parathyroid surgery and in pancreatitis."},
+        {"topic": "electrolytes", "label": "Phosphate", "value": "It often falls during refeeding and rises in kidney failure. Binders, when ordered, are given with meals."}
+      ]
+    },
+    {
+      "id": "drugs",
+      "title": "Key med facts and antidotes",
+      "entries": [
+        {"topic": "drugs", "label": "Digoxin", "value": "Therapeutic serum level 0.5 to 2.0 ng/mL. For heart failure the target is often kept at the lower end. Count the apical pulse for a full minute. Hold and call if it is under 60 in an adult, unless the order sets another number. Low potassium raises toxicity."},
+        {"topic": "drugs", "label": "Lithium", "value": "Maintenance level 0.6 to 1.2 mEq/L. Draw it about 12 hours after a dose. Coarse tremor, vomiting, and confusion suggest toxicity."},
+        {"topic": "drugs", "label": "Phenytoin", "value": "Therapeutic level 10 to 20 mcg/mL. A rash is reported at once. Low albumin changes how a total level is read."},
+        {"topic": "drugs", "label": "Theophylline", "value": "A commonly taught range is 10 to 20 mcg/mL. Serious effects are more likely above 20. Follow the report."},
+        {"topic": "drugs", "label": "Heparin", "value": "Therapeutic aPTT is about 1.5 to 2.5 times the control. The seconds depend on the lab. Protamine is the reversal, given only when ordered. Watch for bleeding and a sharp platelet drop."},
+        {"topic": "drugs", "label": "Warfarin", "value": "Use the INR goal on the order. Many targets are 2 to 3. Keep vitamin K foods steady. Vitamin K is the reversal for serious bleeding, given as ordered."},
+        {"topic": "drugs", "label": "Vancomycin monitoring", "value": "Current guidance uses the AUC/MIC, with a target of 400 to 600 for serious MRSA infections, rather than a trough alone. Follow the protocol."},
+        {"topic": "drugs", "label": "Opioids", "value": "Support breathing and give naloxone if that is the emergency plan. Stay, because naloxone can wear off. A respiratory rate under 12 in an adult who is hard to wake is a hold, not another dose."},
+        {"topic": "drugs", "label": "Acetaminophen", "value": "Healthy adults usually stay at or under 4 grams in 24 hours. Many older adults and people with liver disease use a lower cap. The antidote is acetylcysteine."},
+        {"topic": "drugs", "label": "Benzodiazepines", "value": "Flumazenil reverses them but can trigger seizures in a person who depends on them. It is given only when ordered."},
+        {"topic": "drugs", "label": "Magnesium sulfate", "value": "Stop the infusion for absent reflexes, slow breathing, or very low urine output. Calcium gluconate is the antidote for severe toxicity."},
+        {"topic": "drugs", "label": "Dopamine extravasation", "value": "Stop the infusion. Do not flush. Aspirate any drug left in the catheter if possible, then follow the protocol. If an antidote is ordered, phentolamine is injected into the affected tissue, not through the catheter."},
+        {"topic": "drugs", "label": "Serious digoxin toxicity", "value": "Digoxin immune fab is the specific treatment when it is ordered. Support the client and call. Do not wait on a level if the client is unstable."},
+        {"topic": "drugs", "label": "Nitroglycerin and PDE-5 inhibitors", "value": "Sit before a sublingual dose. Up to 3 doses about 5 minutes apart, then get emergency help if the pain continues. Do not give a nitrate to anyone who has taken sildenafil or vardenafil in the last 24 hours, or tadalafil in the last 48 hours."},
+        {"topic": "drugs", "label": "Regular insulin", "value": "Subcutaneous onset is about 30 to 60 minutes, and the peak is about 1 to 5 hours. Only regular insulin is given intravenously. Draw it before NPH when the two are mixed."},
+        {"topic": "drugs", "label": "Insulin lispro", "value": "Give it when food is there. Onset is about 15 minutes. Do not mix it with glargine."},
+        {"topic": "drugs", "label": "NPH insulin", "value": "Starts in about 1 to 2 hours, peaks at about 6 to 14 hours, and lasts about 16 to 24 hours. It is cloudy. Roll it. Do not shake it."},
+        {"topic": "drugs", "label": "Insulin glargine", "value": "Long-acting background insulin with no sharp peak. Do not mix it with other insulins. It does not replace mealtime insulin when that is also ordered."},
+        {"topic": "drugs", "label": "Insulin detemir", "value": "Long-acting background insulin, usually once or twice a day. Do not mix it with other insulins. Do not treat it as mealtime coverage."},
+        {"topic": "drugs", "label": "Hypoglycemia", "value": "If the client can swallow, give about 15 grams of fast carbohydrate and recheck in about 15 minutes. If they cannot swallow, do not pour liquid into the mouth. Use intravenous dextrose or glucagon as ordered, and turn them on the side because glucagon can cause vomiting."},
+        {"topic": "drugs", "label": "Glipizide", "value": "Take immediate-release doses about 30 minutes before breakfast. Skip the dose if the client is not eating, and tell the provider."},
+        {"topic": "drugs", "label": "Glimepiride", "value": "Taken with breakfast or the first main meal of the day. Do not double a missed dose."},
+        {"topic": "drugs", "label": "SSRI and MAOI", "value": "Do not combine them. After sertraline, wait at least 14 days in either direction before an MAOI. After fluoxetine is stopped, wait at least 5 weeks before an MAOI. After an MAOI is stopped, wait at least 14 days before fluoxetine."},
+        {"topic": "drugs", "label": "Statins in pregnancy", "value": "Generally stopped or avoided in pregnancy. Do not tell a pregnant client to keep taking one on their own."},
+        {"topic": "drugs", "label": "Doxycycline", "value": "Separate it from antacids and from iron, calcium, and magnesium supplements. Food and milk affect it much less than they affect tetracycline."},
+        {"topic": "drugs", "label": "Nifedipine immediate release", "value": "Immediate-release capsules are not used to rapidly lower blood pressure."},
+        {"topic": "drugs", "label": "Metronidazole", "value": "Avoid alcohol and propylene glycol during treatment and for at least 3 days after the last dose."},
+        {"topic": "drugs", "label": "Terbutaline", "value": "A boxed warning says injectable terbutaline should not be used for tocolysis beyond 48 to 72 hours, and oral terbutaline should not be used for tocolysis at all. Neither is used for maintenance tocolysis at home. Hold a dose only for the pulse limit written on that order, or for chest pain or shortness of breath."},
+        {"topic": "drugs", "label": "Stroke thrombolysis", "value": "Intravenous alteplase or tenecteplase is considered for eligible clients within 4.5 hours of last known well. Before it, blood pressure is brought to 185/110 mm Hg or lower. After it, blood pressure is kept at 180/105 mm Hg or lower. Follow the protocol in front of you."},
+        {"topic": "drugs", "label": "Intravenous furosemide", "value": "Give an intravenous dose slowly, over about 1 to 2 minutes. Do not push it as a bolus."}
+      ]
+    },
+    {
+      "id": "vitals",
+      "title": "Vital signs by age",
+      "entries": [
+        {"topic": "vitals", "label": "Adult opioid hold", "value": "Hold and get help when the respiratory rate is under 12 and the adult is hard to wake. Do not give another opioid dose first."},
+        {"topic": "vitals", "label": "Adult digoxin pulse", "value": "Count the apical pulse for a full minute. Hold and notify the provider if it is under 60, unless the order sets another number."},
+        {"topic": "vitals", "label": "Trend, not one number", "value": "A respiratory rate that keeps climbing is an early warning even when the oxygen saturation still looks acceptable. A rising heart rate with a slowly falling pressure is compensation. Do not call the client stable only because the pressure has not hit a low cutoff."},
+        {"topic": "vitals", "label": "Where not to measure", "value": "Do not use a limb with a fistula, a mastectomy side, or a running infusion for the blood pressure. Move the cuff, then believe the client in front of you."}
+      ]
+    },
+    {
+      "id": "iv",
+      "title": "IV, fluid, and calculation formulas",
+      "entries": [
+        {"topic": "iv", "label": "Pump rate", "value": "Milliliters per hour equals the volume in milliliters divided by the hours. A pump does not use a drop factor."},
+        {"topic": "iv", "label": "Gravity drops", "value": "Drops per minute equal the hourly rate times the drop factor on the tubing, divided by 60. A partial drop cannot fall, so round to a whole number the way the question or the policy says."},
+        {"topic": "iv", "label": "Tablets", "value": "Tablets equal the ordered dose divided by the strength of one tablet. Use the same unit on both sides before you divide."},
+        {"topic": "iv", "label": "Parkland estimate", "value": "4 mL of lactated Ringer's times weight in kilograms times percent burned. Half of that volume is given in the first 8 hours counted from the time of the burn, and the rest over the next 16 hours. Infuse the rate that was ordered. A lower starting rate is a newer approach, not a rename of this estimate."},
+        {"topic": "iv", "label": "Peripheral potassium", "value": "Never by intravenous push. Usually no more than 10 mEq per hour, and never more than 20 mEq per hour. A rate above 10 mEq per hour needs a cardiac monitor."},
+        {"topic": "iv", "label": "Intravenous furosemide", "value": "Give it slowly, over about 1 to 2 minutes."}
+      ]
+    },
+    {
+      "id": "isolation",
+      "title": "Isolation and PPE",
+      "entries": [
+        {"topic": "isolation", "label": "Standard precautions", "value": "Used for every client. Clean the hands, and add gloves, gown, mask, or eye protection when you expect blood or body fluid."},
+        {"topic": "isolation", "label": "Contact precautions", "value": "Gown and gloves for germs spread by touch, including many drug-resistant bacteria and Clostridioides difficile."},
+        {"topic": "isolation", "label": "C. difficile", "value": "Soap and water after glove removal. Alcohol gel does not kill the spores. High-touch surfaces need a sporicidal product the facility lists for that organism."},
+        {"topic": "isolation", "label": "Droplet precautions", "value": "A surgical mask for close contact. The room does not need negative pressure, and the door may stay open. The client wears a surgical mask outside the room."},
+        {"topic": "isolation", "label": "Airborne precautions", "value": "A respirator and a negative-pressure room, as for tuberculosis, measles, and varicella. The door stays closed. Take the respirator off after you leave the room and shut the door."},
+        {"topic": "isolation", "label": "Putting equipment on", "value": "Gown, then mask or respirator, then eye protection, then gloves over the gown cuffs."},
+        {"topic": "isolation", "label": "Taking equipment off", "value": "Gloves first, then eye protection by the clean band, then the gown turned inward, then the mask without touching the front, then hand hygiene. A respirator comes off after you leave an airborne room."},
+        {"topic": "isolation", "label": "Protective environment", "value": "Filtered air pushed out of the room, used for a severely immunocompromised client such as after a stem-cell transplant. It is not a tuberculosis room. Fresh flowers and potted plants stay out."}
+      ]
+    },
+    {
+      "id": "delegation",
+      "title": "Delegation and priority rules",
+      "entries": [
+        {"topic": "delegation", "label": "What makes a handoff complete", "value": "The client is stable enough, the person has been trained for that skill, you say what to do and when to stop and call, and you stay available to check the result."},
+        {"topic": "delegation", "label": "Assistive person and medications", "value": "Assistive persons do not give medications. A predictable oral medication for a stable client may fit a licensed practical nurse in many settings. The registered nurse stays accountable."},
+        {"topic": "delegation", "label": "Feeding", "value": "An assistive person may feed a stable client who has no swallow risk. Do not delegate feeding when the client has dysphagia and that person has not been trained in those techniques. A new stroke client who has not passed a swallow screen gets nothing by mouth."},
+        {"topic": "delegation", "label": "Urine specimens", "value": "Inserting a catheter stays with the nurse. A trained assistive person may collect a urine specimen, including from a catheter that is already in place, per facility policy."},
+        {"topic": "delegation", "label": "Outside your training", "value": "Do not accept a device or a high-alert infusion you have never been trained to manage. Tell the charge nurse and ask for a different assignment or a trained nurse."},
+        {"topic": "delegation", "label": "Disaster triage", "value": "An experienced registered nurse leads triage and reassesses people whose condition changes. Everyone else works under the facility disaster plan and the directions they are given."}
+      ]
+    },
+    {
+      "id": "priority",
+      "title": "Prioritization frameworks",
+      "entries": [
+        {"topic": "priority", "label": "One client", "value": "Airway, then breathing, then circulation, unless the client is in cardiac arrest. Assessment comes before a treatment you have not checked, except when the client is choking or has no pulse."},
+        {"topic": "priority", "label": "Cardiac arrest", "value": "Check responsiveness. Shout for help and have someone bring the AED or defibrillator. Check breathing and the pulse at the same time for no more than 10 seconds. If there is no pulse or no normal breathing, start chest compressions."},
+        {"topic": "priority", "label": "Who to see first", "value": "An unstable client before a stable one. A sudden change before a chronic finding the client has lived with. An actual problem before a possible one. Acute pain is treated, and it does not outrank a failing airway."},
+        {"topic": "priority", "label": "What not to rank by", "value": "Do not pick the person who has waited longest or the loudest request when someone else is unstable."},
+        {"topic": "priority", "label": "Mass-casualty tags", "value": "On the legend this site uses, red is immediate, yellow is delayed, green is minor, and black is expectant. Change the tag when the person's condition changes."}
+      ]
+    },
+    {
+      "id": "ob-peds",
+      "title": "OB and pediatric milestones",
+      "entries": [
+        {"topic": "ob-peds", "label": "Fundal height", "value": "Between about 18 and 30 weeks, fundal height in centimeters is usually close to the weeks of gestation, give or take about 2 cm. A much larger gap needs follow-up."},
+        {"topic": "ob-peds", "label": "Fontanelles", "value": "The posterior fontanelle closes by about 2 to 3 months. The anterior fontanelle usually closes between about 12 and 18 months. Quiet bulging, or a sunken fontanelle with poor intake, is reported. Exact timing varies."},
+        {"topic": "ob-peds", "label": "Head control", "value": "Steady head control is expected by about 4 months. Walking is not expected at 6 months. Poor head control at 6 months needs evaluation."},
+        {"topic": "ob-peds", "label": "Nine months", "value": "Most infants sit without support, babble, and look when their name is called. Not looking up for their name needs a closer look, including hearing."},
+        {"topic": "ob-peds", "label": "Early feeding", "value": "Early feeds are frequent, often about 8 to 12 times in 24 hours. A wide latch and audible swallows show milk transfer."},
+        {"topic": "ob-peds", "label": "Car seat", "value": "A child stays rear-facing until they outgrow that seat's rear-facing height and weight limits. A first birthday is not an automatic turn."},
+        {"topic": "ob-peds", "label": "Safe sleep", "value": "On the back, on a firm mattress, in the parents' room and not in the adult bed. No bumper pads, pillows, or weighted products. Stop swaddling for sleep once the baby shows signs of rolling."},
+        {"topic": "ob-peds", "label": "Folic acid", "value": "People who could become pregnant are usually taught 400 micrograms daily before conception, unless a higher dose was prescribed after a prior neural tube defect."},
+        {"topic": "ob-peds", "label": "Rh immune globulin", "value": "Given around 28 weeks, and again within 72 hours after birth if the newborn is Rh-positive, when the client is a candidate. It is not a treatment for someone who is already sensitized."},
+        {"topic": "ob-peds", "label": "Tachysystole", "value": "More than 5 contractions in 10 minutes, averaged over 30 minutes. Stop or decrease oxytocin, turn the client, and call the provider."},
+        {"topic": "ob-peds", "label": "Combined contraceptives", "value": "The clot risk is higher in smokers aged 35 or older. That history is a reason to choose a different method."},
+        {"topic": "ob-peds", "label": "Lost skills", "value": "A skill the child already had and then lost is more worrying than a skill that is a little late."}
+      ]
+    },
+    {
+      "id": "infection",
+      "title": "Infection control",
+      "entries": [
+        {"topic": "infection", "label": "Chain of infection", "value": "The chain this site uses is the agent, the reservoir, the way out, the way it travels, the way in, and a susceptible host. The action has to break the link it actually touches. Hand hygiene breaks travel. A dressing covers a way out or a way in. A vaccine changes the host."},
+        {"topic": "infection", "label": "Hands", "value": "Clean the hands before and after client contact, and before and after putting on or taking off protective equipment. After C. difficile, use soap and water."},
+        {"topic": "infection", "label": "HIV exposure at work", "value": "Wash the site and report it at once. Start the post-exposure course as soon as possible. Do not wait for the source client's test. A routine exposure is not started later than 72 hours. The usual course is 28 days and can be stopped if the source does not have HIV."},
+        {"topic": "infection", "label": "Hair before surgery", "value": "If hair must be removed, use clippers rather than a razor. Give the ordered antibiotic at the time the protocol names."},
+        {"topic": "infection", "label": "Ventilator bundle", "value": "Head of the bed up, mouth care, and a daily wake-up and breathing trial when the team orders it. Do not silence a ventilator alarm and walk away."},
+        {"topic": "infection", "label": "Disseminated shingles", "value": "Airborne and contact precautions while lesions are present. A regular open room is not the plan."}
+      ]
+    }
+  ]
+}
