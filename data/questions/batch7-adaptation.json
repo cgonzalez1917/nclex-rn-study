@@ -12,7 +12,7 @@
       "varices"
     ],
     "stem": "The nurse is caring for a client with cirrhosis who suddenly vomits a large amount of bright red blood and is frightened. The blood pressure is 88/50 and the heart rate is 124. Which actions, condition, and parameters should the nurse choose?",
-    "rationale": "Bright red vomiting in a client with cirrhosis is treated as acute bleeding until proven otherwise. The airway is protected, the client takes nothing by mouth, large-bore access is obtained, and the provider is called. Water by mouth and leaving the client are unsafe.",
+    "rationale": "Sudden bright-red vomiting in a client with cirrhosis, a blood pressure of 88/50, and a heart rate of 124 is treated as acute bleeding until another source is shown. Protecting the airway and staying with the client keeps blood from blocking breathing. Keeping the client from eating or drinking, starting large-bore IV access, and notifying the provider supports circulation. Offering ice chips and an oral antacid while rechecking vital signs in 30 minutes does not stop hemorrhage. Raising the head of the bed and giving scheduled oral medicines with a sip of water puts fluid and pills into a client who is vomiting blood. Sitting at the bedside to rinse the mouth delays airway protection and access. Gastritis that can be treated with an antacid and a later call is for mild pain without bleeding, not this pressure and heart rate. A Mallory-Weiss tear in a client whose pressure is stable can be evaluated without emergency resuscitation. Peptic ulcer pain without vomiting or a vital-sign change stays on the usual plan. Bowel sounds answer an ileus or feeding question, not whether this bleeding is slowing. A pain score after an antacid checks simple gastritis. A hemoglobin from the last clinic visit is background, not the change happening now. The parameters that show this emergency are a clear airway and the current blood pressure and heart rate. Takeaway: Treat sudden bright-red vomiting with shock signs in cirrhosis as bleeding, and protect the airway while access and a call happen.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -27,27 +27,27 @@
       {
         "id": "air",
         "text": "Protect the airway and stay with the client.",
-        "rationale": "Vomiting blood can obstruct the airway. The nurse stays."
+        "rationale": "Vomiting blood can obstruct the airway, so the nurse stays with the client instead of leaving to gather supplies. Staying is the airway action while access and the provider call happen at the same time."
       },
       {
         "id": "iv",
         "text": "Keep the client from eating or drinking, start large-bore IV access, and notify the provider.",
-        "rationale": "Nothing by mouth, access, and a call are the circulation steps."
+        "rationale": "Nothing by mouth, large-bore access, and a call are the circulation steps for active bleeding with a pressure of 88/50. Oral intake waits until the provider says swallowing is safe."
       },
       {
         "id": "water",
-        "text": "Give a full glass of water to wash the blood down.",
-        "rationale": "Oral fluid during active vomiting of blood risks aspiration and is not treatment."
+        "text": "Offer ice chips and an oral antacid while vital signs are rechecked in 30 minutes.",
+        "rationale": "Ice chips and an antacid do not treat active bleeding with a pressure of 88/50. Mouth care is reasonable only after the airway is protected and the provider has set a plan."
       },
       {
         "id": "leave",
-        "text": "Lower the head of the bed flat and leave to finish the medication round.",
-        "rationale": "Leaving, and a flat position during vomiting, are unsafe."
+        "text": "Raise the head of the bed and give the scheduled oral medicines with a sip of water.",
+        "rationale": "Oral medicines and water are held while the client is vomiting blood. Sitting up is reasonable once nothing-by-mouth status is clear and the airway is being watched."
       },
       {
         "id": "walk",
-        "text": "Walk the client to the bathroom to rinse the mouth.",
-        "rationale": "Walking with this blood pressure can cause a fall and delays care."
+        "text": "Have the client sit at the bedside and rinse the mouth before the next vital-sign check.",
+        "rationale": "Rinsing the mouth does not replace airway protection, IV access, and a call. Mouth care is reasonable after bleeding is controlled and swallowing is safe."
       }
     ],
     "conditions": [
@@ -58,45 +58,45 @@
       },
       {
         "id": "gastritis",
-        "text": "Mild stomach upset that can wait until morning",
-        "rationale": "A large amount of bright red blood with a low pressure cannot wait."
+        "text": "Gastritis that can be treated with an antacid and a later call",
+        "rationale": "An antacid and a later call are reasonable for mild upper-abdominal pain without bleeding. This client is vomiting bright red blood and the pressure is 88/50."
       },
       {
         "id": "hunger",
-        "text": "Hunger",
-        "rationale": "Hunger does not cause vomiting of bright red blood."
+        "text": "A Mallory-Weiss tear in a client whose pressure is stable",
+        "rationale": "A stable tear can be evaluated without emergency resuscitation. This heart rate and blood pressure are not a stable picture."
       },
       {
         "id": "cnear",
-        "text": "A chronic ulcer that has not bled",
-        "rationale": "A long-standing ulcer without bleeding does not explain sudden bright-red vomiting."
+        "text": "Peptic ulcer pain without vomiting or a change in vital signs",
+        "rationale": "Ulcer pain alone can stay on the usual plan. Sudden bright-red vomiting with a fast heart rate is bleeding until another source is shown."
       }
     ],
     "parameters": [
       {
         "id": "airway",
         "text": "Whether the airway stays clear",
-        "rationale": "Airway patency is rechecked continuously."
+        "rationale": "Airway patency is rechecked continuously because vomited blood can block breathing again. A one-time look does not show whether the airway is staying clear."
       },
       {
         "id": "bp",
         "text": "Blood pressure and heart rate",
-        "rationale": "These show whether the circulation is worsening."
+        "rationale": "Blood pressure and heart rate show whether the circulation is worsening or recovering after access and fluids. A single reading does not replace the trend."
       },
       {
         "id": "meal",
-        "text": "The date of the next routine clinic visit",
-        "rationale": "That detail does not show whether this problem is resolving."
+        "text": "Whether bowel sounds are present in all four quadrants",
+        "rationale": "Bowel sounds matter for an ileus or a feeding question. They do not show whether this bleeding is slowing."
       },
       {
         "id": "shoes",
-        "text": "Whether the lunch tray was delivered on time",
-        "rationale": "That detail does not show whether this problem is resolving."
+        "text": "The pain score after an oral antacid",
+        "rationale": "Pain relief after an antacid is a reasonable check for simple gastritis. It does not show whether the circulation is recovering."
       },
       {
         "id": "proutine",
-        "text": "The date of the next routine clinic visit",
-        "rationale": "A later routine visit does not show whether the problem in front of the nurse is resolving."
+        "text": "The hemoglobin from the last routine clinic visit",
+        "rationale": "An older hemoglobin is useful background. The parameters that show this emergency changing are the airway and the current pressure and heart rate."
       }
     ],
     "correct": {
@@ -123,7 +123,7 @@
       "abg"
     ],
     "stem": "The nurse is caring for a client with pneumonia and shallow breathing. How should the nurse interpret the gas?",
-    "rationale": "The pH is below 7.35, the PaCO2 is above 45 mm Hg, and the bicarbonate is inside 21 to 28 mEq/L. That is respiratory acidosis that is not compensated. It is not metabolic alkalosis and it is not a normal gas.",
+    "rationale": "The pH of 7.28 is below 7.35, the PaCO2 of 58 mm Hg is above 45 mm Hg, and the bicarbonate of 25 mEq/L is inside 21 to 28 mEq/L, so this is respiratory acidosis that is not compensated. Shallow breathing from pneumonia explains the retained carbon dioxide. Metabolic alkalosis that is fully compensated would raise the pH and the bicarbonate, and this pH is low. A normal arterial blood gas is not the reading when both the pH and the PaCO2 sit outside the reference ranges. Respiratory alkalosis from breathing too fast would show a high pH and a low PaCO2, the opposite of this gas. Takeaway: A low pH with a high carbon dioxide and a bicarbonate still in range is uncompensated respiratory acidosis.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -165,12 +165,12 @@
       {
         "id": "met",
         "text": "Metabolic alkalosis that is fully compensated.",
-        "rationale": "Metabolic alkalosis would raise the pH and the bicarbonate. This pH is low."
+        "rationale": "Metabolic alkalosis would raise the pH and the bicarbonate. This pH is low, so that label does not fit. A high pH with a high bicarbonate is the picture where metabolic alkalosis is the right reading."
       },
       {
         "id": "normal",
         "text": "A normal arterial blood gas.",
-        "rationale": "The pH and the PaCO2 are outside the reference ranges."
+        "rationale": "The pH of 7.28 and the PaCO2 of 58 mm Hg are outside the reference ranges, so this is not a normal gas. A normal bicarbonate does not cancel those two abnormal values."
       },
       {
         "id": "hyper",
@@ -191,7 +191,7 @@
       "chest-tube"
     ],
     "stem": "The nurse is caring for a client with a chest tube that was accidentally clamped. The client is now short of breath. Which action and reason should the nurse choose?",
-    "rationale": "A clamp can let air build up in the chest. The nurse unclamps the tube, stays with the client, and notifies the provider. Walking the client or turning the suction to the maximum does not remove the clamp.",
+    "rationale": "An accidental clamp on a chest tube can trap air while the client is short of breath, so the nurse unclamps the tube and stays with the client. Sitting the client upright and encouraging deep breaths while the clamp stays on does not vent the trapped air. Increasing suction to the ordered maximum and calling before the clamp comes off leaves the tube closed, so suction cannot pull air through it. Upright position and coughing do not move air past a closed clamp. A higher suction setting does not pull air past a closed clamp either. A provider call is appropriate while the tube is being opened, and upright positioning is useful after the tube is patent. Takeaway: If a chest tube was clamped by accident and the client is short of breath, unclamp it first so trapped air can escape.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -217,30 +217,30 @@
           },
           {
             "id": "walk",
-            "text": "leave the clamp on and start the client walking",
-            "rationale": "Walking does not fix a clamped tube, and shortness of breath makes walking unsafe."
+            "text": "sit the client upright and encourage deep breaths while the clamp stays on",
+            "rationale": "Position and deep breaths do not vent air trapped behind a clamp. Upright positioning is reasonable after the tube is open and breathing has eased."
           },
           {
             "id": "max",
-            "text": "turn the suction to the maximum and keep the clamp",
-            "rationale": "Suction cannot work through a clamp. The clamp is the problem."
+            "text": "increase the suction to the ordered maximum and call before removing the clamp",
+            "rationale": "Suction cannot pull air through a closed clamp, and waiting leaves the client short of breath. A provider call is reasonable while the nurse unclamps the tube."
           }
         ],
         "reasons": [
           {
             "id": "air",
             "text": "a clamp can let air build up when the client is short of breath",
-            "rationale": "That is why the clamp comes off first."
+            "rationale": "A clamp can let air build up when the client is short of breath, which is why the clamp comes off first. Calling the provider happens while the tube is being opened, not before the air can escape."
           },
           {
             "id": "walks",
-            "text": "walking clears a clamp",
-            "rationale": "Activity does not open a clamp."
+            "text": "upright position and coughing will move the trapped air out",
+            "rationale": "Coughing does not open a clamp. Coughing is useful when the tube is patent and the client needs to clear secretions."
           },
           {
             "id": "maxok",
-            "text": "maximum suction is the first treatment for a clamp",
-            "rationale": "Suction does not bypass a closed clamp."
+            "text": "a higher suction setting pulls air past a closed clamp",
+            "rationale": "Suction does not bypass a clamp. A higher setting is reasonable only after the tube is open and the order allows that setting."
           }
         ]
       }
@@ -261,7 +261,7 @@
       "heart-failure"
     ],
     "stem": "The nurse is caring for clients with heart failure. A diuretic is already ordered for weight gain. For each change, select every response that applies.",
-    "rationale": "Pink froth and a saturation of 86 percent are reported now. They are not handled by continuing the usual plan alone. A 2-pound gain with baseline breathing gets the ordered diuretic, and the plan continues. Stable lungs and a walk that therapy already cleared stay on the current plan.",
+    "rationale": "New pink froth with an oxygen saturation of 86 percent and fright is acute worsening, so the provider is notified now. Giving only the ordered diuretic or continuing the usual plan alone misses that emergency. A 2-pound gain since yesterday, with breathing at baseline and a diuretic already ordered for weight gain, gets that diuretic, and the current plan continues. An immediate provider call is not required for a gain the order already covers when breathing has not changed. Stable weight, clear lungs, and a walk that physical therapy already cleared stay on the current plan. That client does not need a new call or an extra diuretic. Takeaway: Call now for new pulmonary edema, give the ordered diuretic for a baseline weight gain, and continue the plan when nothing has worsened.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -300,7 +300,7 @@
       {
         "id": "walk",
         "text": "Weight stable, lungs clear, asking for the walk that physical therapy already cleared",
-        "rationale": "There is no new worsening. The cleared walk stays in the plan."
+        "rationale": "Weight is stable, the lungs are clear, and physical therapy already cleared the walk, so there is no new worsening. An immediate call or an extra diuretic is for a gain or for new breathing trouble, not for this stable row."
       }
     ],
     "correct": {
@@ -329,7 +329,7 @@
       "calcium"
     ],
     "stem": "The nurse is caring for a client 8 hours after a thyroidectomy who has new tingling around the mouth and a hand spasm. Which action should the nurse take first?",
-    "rationale": "Tingling and a new spasm after thyroidectomy can be low calcium. The level in the record is below the adult reference. The nurse notifies the provider and keeps airway equipment close. Tingling is not dismissed as ordinary, and the client is not sent to walk it off.",
+    "rationale": "New tingling around the mouth and a hand spasm 8 hours after thyroidectomy, with calcium 7.1 mg/dL below the adult reference of 9 to 10.5 mg/dL, can progress to airway spasm. The nurse notifies the provider now and keeps airway equipment at the bedside. Reassuring the client that tingling is expected after any neck incision treats ordinary incisional soreness, not a low calcium with a new spasm. Asking the client to open and close the hand and rechecking in 30 minutes delays the call and does not replace calcium. Giving the next scheduled oral calcium and waiting until the end of the shift to call is too slow for tingling and a new spasm. Reassurance, hand exercise, and a routine oral dose fit a stable calcium without spasm. Takeaway: After thyroidectomy, tingling plus a new spasm and a low calcium is an airway risk that is reported now.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -363,17 +363,17 @@
       {
         "id": "reassure",
         "text": "Reassure the client that tingling is expected after any neck incision.",
-        "rationale": "Tingling with a spasm and a low calcium is not ordinary incisional pain."
+        "rationale": "Tingling with a new spasm and a low calcium is not ordinary soreness from the incision. Reassurance is reasonable for mild incisional soreness when the calcium is in the reference range and there is no spasm."
       },
       {
         "id": "walk",
-        "text": "Walk the client in the hall to stretch the hand.",
-        "rationale": "Walking does not treat low calcium and takes the client away from help."
+        "text": "Ask the client to open and close the hand and recheck the spasm in 30 minutes.",
+        "rationale": "Hand exercises do not treat low calcium, and a 30-minute wait delays the call. Exercise is reasonable for an ordinary cramp when the calcium is normal."
       },
       {
         "id": "home",
-        "text": "Give the calcium tablets the client brought from home, without an order.",
-        "rationale": "The nurse does not give an unordered medicine. The provider is notified."
+        "text": "Give the next scheduled oral calcium and notify the provider at the end of the shift.",
+        "rationale": "Scheduled oral calcium is too slow for tingling and a new spasm, and the call should not wait until the end of the shift. That dose is reasonable when the level is stable and there is no spasm."
       }
     ]
   },
@@ -389,7 +389,7 @@
       "dka"
     ],
     "stem": "The nurse is caring for a client with type 1 diabetes who has deep, rapid breathing. IV fluid and insulin are both ordered. Which action should the nurse take first?",
-    "rationale": "The glucose is high and the potassium is still above the bottom of the reference range. Intravenous fluid is started first. Routine bicarbonate is not the first act, and a walk after a large subcutaneous dose is not the initial treatment of this picture.",
+    "rationale": "A client with type 1 diabetes, deep rapid breathing, glucose 450 mg/dL, and potassium 5.4 mEq/L needs the ordered IV fluid first because this picture is dehydration with acidosis. The potassium is above 3.5 mEq/L, so it is not a reason to withhold the fluid. Intravenous bicarbonate is not the opening step. Bicarbonate is a provider decision for a different acid-base problem. Starting the ordered insulin before the IV fluid can worsen low volume. Insulin is added after fluid is running, and the glucose is used later to titrate it. Delaying the IV fluid until a new anion gap returns holds treatment for a calculation. Repeating the anion gap is useful after treatment has started, when the response is being judged. Takeaway: In this dehydrated, acidotic picture, start the ordered IV fluid before insulin or bicarbonate.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -427,17 +427,17 @@
       {
         "id": "bicarb",
         "text": "Give intravenous bicarbonate as the first action.",
-        "rationale": "Bicarbonate is not the first treatment. Fluid comes first."
+        "rationale": "Bicarbonate is not the first treatment. Fluid comes first. Bicarbonate is a provider decision for a different acid-base problem, not the opening step in this picture."
       },
       {
         "id": "walk",
-        "text": "Give a large subcutaneous insulin dose and send the client to walk.",
-        "rationale": "A walk is unsafe, and the initial insulin in this setting is not a subcutaneous dose followed by exercise."
+        "text": "Start the ordered insulin before the IV fluid.",
+        "rationale": "Insulin before fluid can worsen low volume in this dehydrated client. Insulin is added after fluid is running, and the glucose is used for later titration."
       },
       {
         "id": "hold",
-        "text": "Hold all fluids until the nurse calculates an anion gap.",
-        "rationale": "The nurse does not delay ordered fluid for a calculation the provider can review."
+        "text": "Delay the IV fluid until a new anion gap is back.",
+        "rationale": "The ordered fluid is not held for a calculation. Repeating the anion gap is reasonable after treatment has started, when the provider is judging the response."
       }
     ]
   },
@@ -453,7 +453,7 @@
       "oxygen"
     ],
     "stem": "The nurse is caring for a client with COPD. The order says to keep the oxygen saturation between 88 and 92 percent. The client is on 2 L/min and asks for the flow to be turned up because of a feeling of needing more air. The saturation is 91 percent. Which action should the nurse take?",
-    "rationale": "The saturation is inside the range written on this order. The nurse does not increase the oxygen for comfort alone. The work of breathing is assessed, and the ordered rate stays unless the provider changes it. Removing the oxygen is also not the response.",
+    "rationale": "The order is to keep the saturation between 88 and 92 percent, and 91 percent on 2 L/min is inside that range, so the nurse keeps the ordered rate and assesses the work of breathing. Increasing the flow until the saturation is above 95 percent ignores the written range. A higher target is used for clients who do not have this ordered window. Removing the oxygen because the client is above 88 percent treats the range as a stop signal. Oxygen is weaned when the provider changes the order or the reason for it has ended. Switching to a nonrebreather to erase the feeling of needing air delivers a high concentration and is used for severe hypoxemia, not for a saturation already inside the ordered range. Takeaway: When the saturation is inside the ordered COPD range, assess breathing and do not raise the oxygen target on feeling alone.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -473,18 +473,18 @@
       },
       {
         "id": "up",
-        "text": "Turn the oxygen up to 10 L/min so the client feels safer.",
-        "rationale": "Ten liters ignores the ordered range."
+        "text": "Increase the flow until the saturation is above 95 percent.",
+        "rationale": "The written range is 88 to 92 percent. A target above 95 percent ignores that order. A higher target is used for clients who do not have this ordered range."
       },
       {
         "id": "off",
         "text": "Remove the oxygen because the client is above 88 percent.",
-        "rationale": "The order is a range to maintain, not a signal to stop the oxygen."
+        "rationale": "The order is a range to maintain, not a signal to stop the oxygen. Oxygen can be weaned when the provider changes the order or the reason for it has ended."
       },
       {
         "id": "always",
-        "text": "Tell the client that any feeling of needing air means more oxygen is always safer.",
-        "rationale": "More oxygen is not always safer when an ordered range is already met."
+        "text": "Switch the client to a nonrebreather mask so the feeling of needing air goes away.",
+        "rationale": "A nonrebreather delivers a high oxygen concentration and ignores the ordered range. It is used for severe hypoxemia, not for a saturation of 91 percent inside the written range."
       }
     ]
   },
@@ -499,7 +499,7 @@
       "shock"
     ],
     "stem": "The nurse is reviewing three clients. For each set of findings, choose the shock pattern that is most likely.",
-    "rationale": "Low pressure, a fast pulse, cool clammy skin, and a history of vomiting point to low volume. Warm flushed skin with a known infection points to distributive shock. A client with chest pain, a new murmur, and pulmonary edema points to cardiogenic shock. The patterns are not interchangeable.",
+    "rationale": "Two days of vomiting with blood pressure 82/48, pulse 128, and cool clammy skin is low volume until another cause is shown. Cardiogenic shock would add chest pain, a murmur, or pulmonary edema, which this row does not have. Distributive shock from infection usually shows warm flushed skin, not cool skin after fluid loss. Pneumonia with blood pressure 84/46, pulse 122, and warm flushed skin is the distributive pattern. Low volume from bleeding needs a bleeding history and cool skin. Cardiogenic shock is a failing pump with edema, not this pneumonia story. Chest pain, a new murmur, crackles halfway up both lungs, and blood pressure 80/50 is cardiogenic shock. Low volume does not add a new murmur and pulmonary edema. Distributive shock from infection is the warm-skin infection picture, not this heart story. Takeaway: Match the shock pattern to the story and the skin: cool after fluid loss is low volume, warm with infection is distributive, and edema with a new murmur is cardiogenic.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -531,12 +531,12 @@
               {
                 "id": "cardio",
                 "text": "Cardiogenic",
-                "rationale": "There is no chest pain, murmur, or pulmonary edema in this row."
+                "rationale": "Cardiogenic shock adds chest pain, a murmur, or pulmonary edema, and this row has none of those. Cool skin after vomiting is low volume until another cause is shown."
               },
               {
                 "id": "dist",
                 "text": "Distributive from infection",
-                "rationale": "Cool clammy skin after vomiting is not the warm flushed picture of early septic shock."
+                "rationale": "Cool clammy skin after vomiting is not the warm flushed picture of early septic shock. Distributive shock is the right label when infection and warm flushed skin are both present."
               }
             ]
           }
@@ -553,17 +553,17 @@
               {
                 "id": "dist",
                 "text": "Distributive from infection",
-                "rationale": "Infection plus warm flushed skin and low pressure is the distributive pattern."
+                "rationale": "Infection plus warm flushed skin and low pressure is the distributive pattern. Low volume would show cool skin after fluid loss, which is a different row."
               },
               {
                 "id": "hypo",
                 "text": "Low volume from bleeding",
-                "rationale": "There is no bleeding history, and the skin is warm rather than cool."
+                "rationale": "Low volume from bleeding needs a bleeding history and cool skin. This row is pneumonia with warm flushed skin, which is the distributive pattern."
               },
               {
                 "id": "cardio",
                 "text": "Cardiogenic",
-                "rationale": "The story is pneumonia, not a failing pump with edema."
+                "rationale": "Cardiogenic shock is a failing pump with edema, and this story is pneumonia with warm skin. Pump failure is the pattern when pain, a new murmur, and crackles are present."
               }
             ]
           }
@@ -580,17 +580,17 @@
               {
                 "id": "cardio",
                 "text": "Cardiogenic",
-                "rationale": "Pump failure with edema, pain, and a new murmur is cardiogenic shock."
+                "rationale": "Chest pain, a new murmur, and crackles with a pressure of 80/50 are pump failure, which is cardiogenic shock. That pattern is not low volume from fluid loss and not warm flushed infection."
               },
               {
                 "id": "hypo",
                 "text": "Low volume",
-                "rationale": "Low volume does not add a new murmur and pulmonary edema."
+                "rationale": "Low volume after fluid loss shows cool skin without a new murmur or pulmonary edema. Those heart findings point to cardiogenic shock, not to bleeding or dehydration."
               },
               {
                 "id": "dist",
                 "text": "Distributive from infection",
-                "rationale": "The leading story is the heart, not an infection with warm skin."
+                "rationale": "Distributive shock from infection is the warm flushed picture. This row is chest pain, a new murmur, and crackles, so the leading story is the heart."
               }
             ]
           }
@@ -615,7 +615,7 @@
       "head-injury"
     ],
     "stem": "The nurse is caring for a client 6 hours after a head injury. Which action should the nurse take first?",
-    "rationale": "The client has gone from waking and oriented to opening the eyes only to pain, with confused words. That decline is reported now. A stable morning exam does not cancel the afternoon change.",
+    "rationale": "Six hours after a head injury the client has gone from opening the eyes spontaneously, oriented speech, and obeying commands to opening the eyes only to pain, confused words, and localizing pain. That decline is reported to the provider now. Documenting the afternoon exam for the end-of-shift report is too late. A routine report is reasonable when the neurologic exam is unchanged. Repeating the check in 30 minutes and calling only if the client stops localizing pain waits past a decline that is already clear. A 30-minute recheck is for an exam that matches the client's baseline. Raising the head of the bed to 30 degrees and continuing the current observation schedule can be part of care, but it does not replace the call. The usual schedule is for a stable neurologic exam. Takeaway: A clear drop in responsiveness after a head injury is reported immediately.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -658,18 +658,18 @@
       },
       {
         "id": "wait",
-        "text": "Recheck at the next shift because the morning exam was normal.",
-        "rationale": "The morning exam does not erase the afternoon decline."
+        "text": "Document the afternoon exam and include it in the end-of-shift report to the provider.",
+        "rationale": "An end-of-shift report is too late for this drop in responsiveness. A routine report is reasonable when the neurologic exam is stable."
       },
       {
         "id": "dark",
-        "text": "Turn off the lights and let the client sleep it off.",
-        "rationale": "Sleep is not the treatment of a worsening neurologic exam."
+        "text": "Repeat the neurologic check in 30 minutes and call if the client stops localizing pain.",
+        "rationale": "The decline is already clear, so a further wait misses it. A 30-minute recheck is reasonable when the exam is unchanged from the client's baseline."
       },
       {
         "id": "fluids",
-        "text": "Encourage a large water intake and send the client to walk.",
-        "rationale": "Walking and extra oral fluid do not address a declining exam."
+        "text": "Raise the head of the bed to 30 degrees and continue the current observation schedule.",
+        "rationale": "Head elevation can be part of care, but it does not replace reporting this drop. The usual schedule is reasonable when the neurologic exam is stable."
       }
     ]
   },
@@ -684,8 +684,8 @@
     "tags": [
       "electrical-burn"
     ],
-    "stem": "The nurse is caring for a client who was thrown by an electrical shock and has a small burn on the hand. Which two actions should the nurse take?",
-    "rationale": "An electrical injury can affect the heart, and a throw can injure the spine. The nurse places the client on a cardiac monitor and keeps the spine protected until it is cleared. Ointment on the small burn, and a walk to the bathroom, are not the first actions.",
+    "stem": "The nurse is caring for a client who was thrown by an electrical shock and has a small burn on the hand. Which two actions should the nurse take first?",
+    "rationale": "An electrical shock can disturb the heart rhythm even when the hand burn is small, and being thrown can injure the spine, so the first two actions are a cardiac monitor and spine protection until the spine is cleared. Cleaning the hand and applying antibiotic ointment before the monitor puts wound care ahead of the heart. Ointment can follow once the rhythm and the spine are addressed. Letting the client walk to the bathroom because the neck is nontender does not clear the spine after a throw and delays monitoring. Walking is reasonable after the spine is cleared and the rhythm has been watched. Cooling the burn with an ice pack for 20 minutes can injure tissue and delays the monitor. A cool clean dressing, not ice, is reasonable after the heart and the spine are addressed. Takeaway: After an electrical injury with a throw, monitor the heart and protect the spine before wound care.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -713,18 +713,18 @@
       },
       {
         "id": "ointment",
-        "text": "Cover the burn with ointment and send the client home.",
-        "rationale": "The skin mark is not the whole injury. Home is not the next step."
+        "text": "Clean the hand and apply antibiotic ointment before placing the cardiac monitor.",
+        "rationale": "Wound care can follow once the heart and the spine are addressed. Ointment is not the first action after an electrical injury, even when the skin mark is small."
       },
       {
         "id": "walk",
-        "text": "Walk the client to the bathroom to wash the hand.",
-        "rationale": "Walking before the spine and the heart are addressed is unsafe."
+        "text": "If the neck is nontender, let the client walk to the bathroom to wash the hand.",
+        "rationale": "A nontender neck does not clear the spine after a throw, and walking delays monitoring. Walking is reasonable after the spine is cleared and the rhythm has been watched."
       },
       {
         "id": "ice",
-        "text": "Pack the hand in ice for an hour as the only treatment.",
-        "rationale": "Ice is not the priority, and it is not the only care."
+        "text": "Cool the burn with an ice pack for 20 minutes, then reassess the skin.",
+        "rationale": "Ice can injure tissue and it delays the cardiac monitor. A cool clean dressing, not ice, is reasonable after the heart and the spine are addressed."
       }
     ]
   }

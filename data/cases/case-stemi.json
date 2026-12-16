@@ -49,7 +49,7 @@
       "difficulty": 3,
       "specialty": "critical-care",
       "stem": "The nurse is reviewing the client record. Select the findings that are consistent with an acute coronary syndrome even without sharp chest pain.",
-      "rationale": "Nausea, shortness of breath, sweating, ST elevation, and a troponin above the report range are the picture, especially in a person with diabetes. The saturation of 96 percent does not cancel the ECG.",
+      "rationale": "Nausea with sudden shortness of breath and sweating, ST-segment elevation on the ECG, and a troponin above the reference range on this report are consistent with an acute coronary syndrome even without sharp chest pain. A large meal an hour before the nausea started can cause nausea and is a fair gastrointestinal clue. It does not explain ST elevation or a troponin above the report range. It would matter more if the ECG and the troponin were normal. Takeaway: Nausea, breathlessness, sweating, ST elevation, and a troponin above this report's range are the coronary syndrome; a recent large meal does not cancel the ECG.",
       "segments": [
         {
           "id": "s1",
@@ -65,9 +65,9 @@
         },
         {
           "id": "s3",
-          "text": "Oxygen saturation 96 percent on room air. ",
+          "text": "She ate a large meal an hour before the nausea started. ",
           "selectable": true,
-          "rationale": "A reassuring saturation does not rule out a coronary occlusion."
+          "rationale": "A recent large meal can cause nausea and is a fair gastrointestinal clue. It does not explain ST elevation or a troponin above the report range. It would matter more if the ECG and the troponin were normal."
         },
         {
           "id": "s4",
@@ -91,7 +91,7 @@
       "difficulty": 4,
       "specialty": "critical-care",
       "stem": "The nurse is reviewing the client record. Which interpretation of these symptoms is correct?",
-      "rationale": "Absence of sharp pain does not exclude a coronary occlusion when the ECG and the troponin are abnormal. Women and people with diabetes often present with nausea and breathlessness.",
+      "rationale": "The lack of sharp chest pain does not rule out a coronary occlusion, and the next destination the nurse expects is the catheterization lab without an elective delay. Rechecking the ST elevation with a later ECG before the lab is called is reasonable when the first tracing is nondiagnostic and the client is stable. ST elevation with this story is not deferred. Pain quality does not cancel the ECG. Explaining the picture as a gastrointestinal illness and waiting for an antiemetic to work before reperfusion treats nausea after a meal. An antiemetic is reasonable comfort once the cardiac plan is moving. It does not explain ST elevation or a high troponin. A telemetry bed for observation and a stress test if the nausea stays away is a lower-risk path when the ECG is nondiagnostic. ST elevation is treated by opening the artery. Waiting for a stress test loses muscle. Walking to the bathroom with a staff member to see if walking eases the nausea can help ordinary nausea in a stable client. She should not leave the monitor to test the symptom. The next destination is the catheterization lab. Takeaway: No sharp pain does not rule out a coronary occlusion when the ECG shows ST elevation; the next destination is the catheterization lab, not a later ECG, an antiemetic delay, a stress test, or a walk.",
       "parts": [
         {
           "kind": "text",
@@ -109,13 +109,13 @@
             },
             {
               "id": "yes",
-              "text": "proves the ECG must be a mistake",
-              "rationale": "An ECG with ST elevation is not cancelled because the pain is not classic."
+              "text": "means the ST elevation should be rechecked with a later ECG before the lab is called",
+              "rationale": "A repeat ECG is reasonable when the first tracing is nondiagnostic and the client is stable. ST elevation with this story is not deferred for a later tracing. The lab is already the plan. Pain quality does not cancel the ECG."
             },
             {
               "id": "hunger",
-              "text": "means she only needs a snack",
-              "rationale": "A snack does not treat ST elevation."
+              "text": "is best explained by a gastrointestinal illness, so reperfusion can wait until an antiemetic works",
+              "rationale": "Nausea after a meal can be gastrointestinal, and an antiemetic is reasonable comfort once the cardiac plan is moving. It does not explain ST elevation or a high troponin. Reperfusion is not delayed for the nausea to settle."
             }
           ]
         },
@@ -135,13 +135,13 @@
             },
             {
               "id": "home",
-              "text": "home with a clinic visit next week",
-              "rationale": "Next week is how heart muscle is lost."
+              "text": "a telemetry bed for observation and a stress test if the nausea stays away",
+              "rationale": "Telemetry and a later stress test are reasonable for a lower-risk pain syndrome with a nondiagnostic ECG. ST elevation is treated by opening the artery. Observation until next week, or even until a stress test later today, loses muscle."
             },
             {
               "id": "walk",
-              "text": "a walk outside to see if the nausea passes",
-              "rationale": "Walking is not the test, and she should not leave the monitor."
+              "text": "the bathroom with a staff member, to see if walking eases the nausea",
+              "rationale": "A accompanied walk can help ordinary nausea when the client is stable and monitored for a different reason. She should not leave the monitor to test the symptom. The next destination is the catheterization lab."
             }
           ]
         },
@@ -164,17 +164,17 @@
       "difficulty": 4,
       "specialty": "critical-care",
       "stem": "The nurse is caring for this client. Grace has ST elevation, a high troponin on this report, and the lab is ready. What is the priority?",
-      "rationale": "Opening the artery is the priority. Glucose of 210 matters and is not ignored, but it does not come before reperfusion. A long diabetes class waits.",
+      "rationale": "The priority is rapid reperfusion in the catheterization lab while she stays monitored. The lab is ready, the ECG shows ST elevation, and the troponin is above this report's range. Correcting the glucose of 210 mg/dL before she leaves for the lab follows a value above the fasting reference. It will be followed, and insulin may be ordered. It does not delay the lab. Teaching about diabetes waits until after reperfusion. Discharge home with next-day clinic follow-up because she has no sharp chest pain is follow-up after a ruled-out, low-risk evaluation. The ECG defines this emergency. She stays monitored and goes to the lab. An antiemetic and a clear liquid tray so she is comfortable for the procedure may include an antiemetic if it is ordered and will not delay the lab. A tray is not given. She stays nothing by mouth because the procedure is imminent and she may vomit. Takeaway: Open the artery and keep her monitored; do not delay for the glucose of 210 mg/dL, send her home because the pain is not sharp, or feed her before the procedure.",
       "options": [
         {
           "id": "a",
-          "text": "A two-hour diabetes class before she moves.",
-          "rationale": "Teaching waits. The artery does not."
+          "text": "Correcting the glucose of 210 mg/dL before she leaves for the catheterization lab.",
+          "rationale": "A glucose of 210 mg/dL is above the fasting reference and will be followed. It is not the emergency that is losing heart muscle. Insulin may be ordered. It does not delay the lab. Teaching about diabetes waits until after reperfusion."
         },
         {
           "id": "b",
-          "text": "Sending her home because she has no sharp pain.",
-          "rationale": "The ECG defines the emergency. Pain quality does not."
+          "text": "Discharge home with next-day clinic follow-up, because she has no sharp chest pain.",
+          "rationale": "Clinic follow-up is reasonable after a ruled-out, low-risk evaluation. The ECG defines this emergency. The quality of the pain does not. She stays monitored and goes to the lab."
         },
         {
           "id": "c",
@@ -183,8 +183,8 @@
         },
         {
           "id": "d",
-          "text": "A large meal so the nausea stops.",
-          "rationale": "She may vomit. A meal is not the treatment, and she is likely nothing by mouth for the procedure."
+          "text": "An antiemetic and a clear liquid tray so she is comfortable for the procedure.",
+          "rationale": "An antiemetic can be reasonable if it is ordered and will not delay the lab. A tray is not. She is kept nothing by mouth because the procedure is imminent and she may vomit. Comfort measures that do not fill the stomach can continue."
         }
       ],
       "correct": "c",
@@ -198,7 +198,7 @@
       "difficulty": 3,
       "specialty": "critical-care",
       "stem": "The nurse is reviewing the client record. Which actions are appropriate while she waits for the lab? Select all that apply.",
-      "rationale": "Aspirin if ordered and not contraindicated, monitoring, and nitroglycerin only because her pressure is adequate and she has not used a nitrate-interacting drug. Oxygen is not added to a saturation of 96 percent just as a habit. She is not walked.",
+      "rationale": "While she waits for the lab, she stays on the monitor and receives the ordered aspirin if she has no contraindication, receives the ordered nitroglycerin because her pressure is 132/78 and she has not used a drug like sildenafil, and stays nothing by mouth and ready to leave. A nitrate is not given after sildenafil or vardenafil within 24 hours, or tadalafil within 48 hours. Starting oxygen at 10 liters by mask because every client with ST elevation receives it, even at 96 percent, treats a habit as an indication. Oxygen is given for hypoxia or respiratory distress. A saturation of 96 percent on room air does not need that flow. Giving the nitroglycerin and then walking her to the bathroom so the nausea can pass before the lab calls uses a drug that is reasonable at this pressure and then takes her off the monitor. Walking off the monitor can end in a fall. She stays on the monitor, nothing by mouth, and ready for the lab. Takeaway: Monitor, give ordered aspirin and nitroglycerin when the pressure and the drug history allow, and keep her nothing by mouth; do not add high-flow oxygen at 96 percent or walk her off the monitor.",
       "options": [
         {
           "id": "a",
@@ -212,18 +212,18 @@
         },
         {
           "id": "c",
-          "text": "Start oxygen at 10 liters because every heart attack gets it, even at 96 percent.",
-          "rationale": "Oxygen is for hypoxia or distress. 96 percent on room air does not need a high-flow habit."
+          "text": "Start oxygen at 10 liters by mask because every client with ST elevation receives it, even at 96 percent.",
+          "rationale": "Oxygen is given for hypoxia or respiratory distress. A saturation of 96 percent on room air does not need a high-flow habit. Adding it would be reasonable if the saturation fell or she were in distress."
         },
         {
           "id": "d",
           "text": "Keep her nothing by mouth and ready to leave for the lab.",
-          "rationale": "The procedure is imminent. Food waits."
+          "rationale": "The procedure is imminent, so she stays nothing by mouth and ready to leave for the lab. Food waits until after reperfusion."
         },
         {
           "id": "e",
-          "text": "Ask her to walk to the bathroom alone to reduce anxiety.",
-          "rationale": "She can arrest or fall. She stays monitored."
+          "text": "Give the nitroglycerin, then walk her to the bathroom so the nausea can pass before the lab calls.",
+          "rationale": "Nitroglycerin is reasonable here because the pressure is 132/78 and she has not used a nitrate-interacting drug. Walking off the monitor to treat nausea can end in a fall or an arrest. She stays on the monitor, nothing by mouth, and ready for the lab."
         }
       ],
       "correct": [
@@ -240,28 +240,28 @@
       "subcategory": "physiological-adaptation",
       "difficulty": 4,
       "specialty": "critical-care",
-      "stem": "After the first nitroglycerin tablet her blood pressure is 84/52 and she feels faint. What should the nurse do?",
-      "rationale": "Nitroglycerin dilated her vessels too much. The nurse holds the next tablet, lays her flat or raises her legs if breathing allows, and tells the provider. Another tablet would drop the pressure further.",
+      "stem": "After the first nitroglycerin tablet her blood pressure is 84/52 and she feels faint. What should the nurse do first?",
+      "rationale": "After the first nitroglycerin tablet the blood pressure is 84/52 and she feels faint, so the next nitroglycerin is held, the blood pressure is supported as ordered, and the provider is notified. Giving the next tablet in five minutes because the nausea is still present and up to three doses are allowed follows the usual teaching when pain continues and the pressure stays adequate. A pressure of 84/52 has crossed the hold point. Another tablet will drop it further. Having her sit on the side of the bed and then stand so the pressure can recover before the next tablet uses sitting, which is reasonable before a dose when the pressure is adequate, and then standing while she is faint. Standing causes a fall. The next tablet is held. Legs may be raised if breathing allows. Continuing the transfer to the lab and reporting the pressure of 84/52 when the team is free keeps the reperfusion plan and delays the report. The pressure is reported now. Transfer continues only with the receiving team aware, and the next nitroglycerin stays held. Takeaway: A pressure of 84/52 after nitroglycerin means hold the next tablet, support the pressure as ordered, and call now; do not give the next dose, stand her up, or save the report for later.",
       "options": [
         {
           "id": "a",
           "text": "Hold the next nitroglycerin, support the blood pressure as ordered, and notify the provider.",
-          "rationale": "The hold point has been crossed. More nitrate is unsafe."
+          "rationale": "The hold point has been crossed at 84/52. More nitroglycerin is unsafe. The pressure is supported as ordered and the provider is told."
         },
         {
           "id": "b",
-          "text": "Give two more tablets quickly so the nausea resolves.",
-          "rationale": "More nitrate will deepen the hypotension."
+          "text": "Give the next tablet in five minutes, because the nausea is still present and up to three doses are allowed.",
+          "rationale": "The three-dose pattern is the usual teaching when the pain continues and the pressure stays adequate. A pressure of 84/52 has crossed the hold point. Another tablet will drop it further. The provider is told, and the lab plan is updated."
         },
         {
           "id": "c",
-          "text": "Have her stand and walk so the pressure rises.",
-          "rationale": "Standing while faint causes a fall."
+          "text": "Have her sit on the side of the bed and then stand, so the pressure can recover before the next tablet.",
+          "rationale": "Sitting is reasonable before a nitroglycerin dose when the pressure is adequate. Standing while faint causes a fall. The next tablet is held. Legs may be raised if breathing allows, which is the opposite of standing."
         },
         {
           "id": "d",
-          "text": "Ignore the pressure because nitroglycerin always does this and the lab can wait an hour.",
-          "rationale": "84/52 is acted on. The lab plan is updated, not forgotten."
+          "text": "Continue the transfer to the lab and report the pressure of 84/52 when the team is free.",
+          "rationale": "The lab is still the reperfusion plan and should not be forgotten. A pressure of 84/52 is reported now, not when someone is free. The next nitroglycerin is held while that call is made. Transfer continues only with the receiving team aware."
         }
       ],
       "correct": "a",
@@ -307,13 +307,13 @@
       "difficulty": 3,
       "specialty": "critical-care",
       "stem": "The nurse is reviewing the client record. Select the findings that show the immediate coronary emergency has eased.",
-      "rationale": "A restored pressure, an open artery, resolved symptoms, and a soft access site are the good direction. A plan to stop the antiplatelet tomorrow is not success.",
+      "rationale": "A blood pressure of 118/70 with resolved nausea and breathlessness, an opened artery with a soft access site, and being able to explain why the antiplatelet drug continues show the immediate coronary emergency has eased. Feeling well and asking if the antiplatelet can be stopped next week if the access site stays soft pairs a good recovery with a plan that risks stent closure. The drug continues for the time the prescriber set. A question about side effects, with a plan to keep taking it, would be different. Takeaway: Easing is a restored pressure, resolved symptoms, an opened artery with a soft access site, and understanding why the antiplatelet continues; asking to stop that drug next week is not success.",
       "segments": [
         {
           "id": "s1",
           "text": "Blood pressure 118/70 and the nausea and breathlessness have resolved. ",
           "selectable": true,
-          "rationale": "Pressure and symptoms have recovered."
+          "rationale": "Blood pressure of 118/70 with resolved nausea and breathlessness means the pressure and the symptoms have recovered from the faintness and the coronary symptoms."
         },
         {
           "id": "s2",
@@ -325,13 +325,13 @@
           "id": "s3",
           "text": "She can explain why the antiplatelet drug continues. ",
           "selectable": true,
-          "rationale": "Understanding the drug prevents a clot in the fresh stent."
+          "rationale": "Being able to explain why the antiplatelet continues is the teaching that helps prevent a clot in the fresh stent. Feeling well is not a reason to stop it."
         },
         {
           "id": "s4",
-          "text": "She plans to skip the antiplatelet tomorrow because she feels better.",
+          "text": "She feels well and asks if the antiplatelet can be stopped next week if the access site stays soft.",
           "selectable": true,
-          "rationale": "Stopping that drug early can close the stent. Feeling better is not a reason."
+          "rationale": "Feeling well and a soft site are good. Asking to stop the antiplatelet early is the risk of stent closure, not proof the emergency has eased. The drug continues for the time the prescriber set. A question about side effects, with a plan to keep taking it, would be different."
         }
       ],
       "correct": [

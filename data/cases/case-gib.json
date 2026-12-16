@@ -74,13 +74,13 @@
       "difficulty": 3,
       "specialty": "med-surg",
       "stem": "The nurse is reviewing the client record. Select the findings that matter for this visit.",
-      "rationale": "Black stool, dizziness on standing, a fast heart rate, and a low blood pressure suggest bleeding and low volume. Daily ibuprofen can cause an ulcer. A favorite sport and a normal temperature are not the emergency.",
+      "rationale": "Black stools for two days with dizziness when standing, a blood pressure of 92/58 with a heart rate of 122, and ibuprofen several times a day are the findings that matter for this visit. Preferring soup for lunch when his stomach feels fine is a usual meal preference. It would matter for a diet question after he is stable and allowed to eat, not as the bleeding cue. Takeaway: Black stool, dizziness, a low pressure with a fast rate, and daily ibuprofen point to bleeding and low volume; a lunch preference does not.",
       "segments": [
         {
           "id": "s1",
           "text": "Black stools for two days and dizziness when standing. ",
           "selectable": true,
-          "rationale": "Black stool is digested blood. Dizziness on standing fits a low volume."
+          "rationale": "Black stool is digested blood. Dizziness on standing goes with a low volume."
         },
         {
           "id": "s2",
@@ -90,9 +90,9 @@
         },
         {
           "id": "s3",
-          "text": "He likes basketball on television. ",
+          "text": "He prefers soup for lunch when his stomach feels fine. ",
           "selectable": true,
-          "rationale": "A television preference is not a clinical cue."
+          "rationale": "A usual lunch preference is not a bleeding cue. It would matter for a diet question after he is stable and allowed to eat. Food is not the finding that brought him in."
         },
         {
           "id": "s4",
@@ -120,7 +120,7 @@
       "difficulty": 3,
       "specialty": "med-surg",
       "stem": "The nurse is reviewing the client record. For each finding, decide whether it supports acute upper gastrointestinal bleeding with low volume.",
-      "rationale": "Melena, tachycardia, hypotension, and a hemoglobin below this report's range support bleeding and low volume. A normal platelet count does not explain the stool, and a sports preference does not support the diagnosis.",
+      "rationale": "Black stools for two days, a heart rate of 122 with a blood pressure of 92/58, and a hemoglobin of 7.4 g/dL on a report whose range starts at 14 support acute upper gastrointestinal bleeding with low volume. A platelet count inside the reference range on this report does not explain the stool or the vital signs. Platelets are checked because a very low count would change the bleeding plan. A count inside the range does not support acute blood loss. Takeaway: Black stool, shock-range vital signs, and a hemoglobin far below this report support bleeding with low volume; a normal platelet count does not.",
       "columns": [
         {
           "id": "yes",
@@ -135,22 +135,22 @@
         {
           "id": "r1",
           "text": "Black stools for two days",
-          "rationale": "Black, tarry stool is a classic sign of blood that has passed through the stomach."
+          "rationale": "Black stools for two days are digested blood that has passed through the stomach. That finding supports upper gastrointestinal bleeding."
         },
         {
           "id": "r2",
           "text": "Heart rate 122 and blood pressure 92/58",
-          "rationale": "The heart is fast and the pressure is low because volume is down."
+          "rationale": "A heart rate of 122 and a blood pressure of 92/58 mean volume is down. The heart is fast because the circulation is not keeping up."
         },
         {
           "id": "r3",
           "text": "Hemoglobin 7.4 g/dL on a report whose range starts at 14",
-          "rationale": "This hemoglobin is far below the range printed on the report."
+          "rationale": "Hemoglobin of 7.4 g/dL is far below the range printed on this report, which starts at 14 for this client. That drop supports blood loss."
         },
         {
           "id": "r4",
-          "text": "He likes basketball on television",
-          "rationale": "Entertainment does not support a bleeding diagnosis."
+          "text": "Platelet count inside the reference range on this report",
+          "rationale": "Platelets are checked because a very low count changes the bleeding plan. A count inside the range does not support acute blood loss or low volume. It would argue against a platelet problem, which is a different question."
         }
       ],
       "correct": {
@@ -169,7 +169,7 @@
       "difficulty": 4,
       "specialty": "med-surg",
       "stem": "The nurse is caring for this client. Luis is dizzy, hypotensive, and passing black stool. What is the priority problem right now?",
-      "rationale": "Circulation comes before the chronic back pain. The black stool and the vital signs make bleeding with low volume the problem to treat first.",
+      "rationale": "The priority right now is upper gastrointestinal bleeding with low circulating volume: he is dizzy, hypotensive, and passing black stool, with a low hemoglobin. Chronic back pain that led him to take ibuprofen daily explains the drug and will need a safer pain plan later. It is not what is making him dizzy, hypotensive, and tachycardic. Portal hypertension because black stool means cirrhosis is a workup when liver disease is known. He has no liver history. Daily ibuprofen is the more direct explanation, and cirrhosis is not assumed from the stool alone. An ulcer treated tonight with an acid reducer and a meal is a later step once bleeding has stopped and he is cleared to eat. Dizziness and a low pressure are not treated with dinner, and he stays nothing by mouth while the source is evaluated. Takeaway: Treat bleeding and low volume first; back pain, assumed cirrhosis, and an acid reducer with a meal do not come before circulation.",
       "options": [
         {
           "id": "a",
@@ -178,18 +178,18 @@
         },
         {
           "id": "b",
-          "text": "Chronic back pain as the only problem.",
-          "rationale": "The back pain is why he took ibuprofen. It is not the problem making him dizzy and tachycardic."
+          "text": "Chronic back pain that led him to take ibuprofen daily.",
+          "rationale": "The back pain explains the ibuprofen and will need a safer pain plan later. It is not what is making him dizzy, hypotensive, and tachycardic. Pain care follows volume and bleeding control."
         },
         {
           "id": "c",
-          "text": "Liver failure, because every black stool means cirrhosis.",
-          "rationale": "He has no liver history. Ibuprofen is a more direct explanation, and cirrhosis is not assumed."
+          "text": "Portal hypertension, because black stool means cirrhosis.",
+          "rationale": "Portal hypertension can cause dark blood, and that workup is reasonable when liver disease is known. He has no liver history. Daily ibuprofen is the more direct explanation, and cirrhosis is not assumed from the stool alone."
         },
         {
           "id": "d",
-          "text": "A need for a larger dinner so the dizziness passes.",
-          "rationale": "Food does not replace blood volume, and he should be nothing by mouth while bleeding is evaluated."
+          "text": "An ulcer treated tonight with an acid reducer and a meal.",
+          "rationale": "An acid reducer and a later diet are reasonable once bleeding has stopped and he is cleared to eat. They do not replace volume, and he stays nothing by mouth while the source is evaluated. Dizziness and a low pressure are not treated with dinner."
         }
       ],
       "correct": "a",
@@ -203,22 +203,22 @@
       "difficulty": 3,
       "specialty": "med-surg",
       "stem": "Which actions should the nurse expect in the plan? Select all that apply.",
-      "rationale": "Two large intravenous lines, a type and screen, nothing by mouth, and holding ibuprofen are appropriate. A heating pad and a regular meal are not.",
+      "rationale": "The plan includes two large-bore intravenous lines and a type and screen, nothing by mouth while the source is being evaluated, and holding the ibuprofen while telling the provider it was a daily drug. A clear liquid diet so he keeps his strength for a possible endoscopy is reasonable after the team says he may drink. Until then the stomach stays empty, and strength is supported with intravenous fluid. Dangling at the bedside and walking to the bathroom to prevent leg clots helps a stable client who can stand without dizziness. A dizzy, hypotensive client stays in bed. Takeaway: Expect large-bore access, blood readiness, nothing by mouth, and a hold on ibuprofen; do not feed him or walk him while he is dizzy and hypotensive.",
       "options": [
         {
           "id": "a",
           "text": "Two large-bore intravenous lines and a type and screen.",
-          "rationale": "Bleeding needs access and blood readiness."
+          "rationale": "Bleeding with a low pressure needs two large-bore lines and a type and screen so fluid and blood can be given without delay."
         },
         {
           "id": "b",
-          "text": "A heating pad on the abdomen and a full meal.",
-          "rationale": "Heat and a meal do not treat bleeding and can worsen vomiting."
+          "text": "Start a clear liquid diet so he keeps his strength for a possible endoscopy.",
+          "rationale": "Clear liquids are reasonable after the endoscopy plan is done and the team says he may drink. Until then the stomach stays empty. Strength is supported with intravenous fluid, not a meal."
         },
         {
           "id": "c",
           "text": "Nothing by mouth while the source is being evaluated.",
-          "rationale": "The stomach may need endoscopy. Food waits."
+          "rationale": "Nothing by mouth is expected while the source is evaluated, because the stomach may need endoscopy. Food waits until the team clears it."
         },
         {
           "id": "d",
@@ -227,8 +227,8 @@
         },
         {
           "id": "e",
-          "text": "Ambulate the client in the hall to raise the blood pressure.",
-          "rationale": "Walking a dizzy, hypotensive client can cause a fall. He stays in bed."
+          "text": "Dangle him at the bedside, then walk him to the bathroom to prevent leg clots.",
+          "rationale": "Dangling and walking help clot prevention in a stable client who can stand without dizziness. A dizzy, hypotensive client stays in bed. Getting up can cause a fall and does not raise the pressure safely."
         }
       ],
       "correct": [
@@ -246,27 +246,27 @@
       "difficulty": 4,
       "specialty": "med-surg",
       "stem": "The nurse is caring for this client. The client vomits a cup of bright red blood. Place the actions in order, first to last.",
-      "rationale": "Airway and position come before the paperwork. The provider is called while access is running. A stool sample is not the first task while he is vomiting blood.",
+      "rationale": "After a cup of bright red blood, he is turned on his side with suction ready so blood does not enter the airway. The intravenous fluid is confirmed running and the blood bank has the type and screen next, while the airway is protected. The provider is notified of the bright-red vomit and the vital signs. The amount and the response are documented after he is supported. A stool sample, or a note written first, does not come before the turn, the fluids, and the call. Takeaway: Protect the airway, keep volume moving, call the provider, and document after he is supported.",
       "options": [
         {
           "id": "pos",
           "text": "Turn him on his side and keep suction ready so blood does not enter the airway.",
-          "rationale": "Vomited blood is an airway threat. Side-lying and suction come first."
+          "rationale": "Vomited blood is an airway threat. Side-lying with suction ready comes before fluids, the call, and the note."
         },
         {
           "id": "fluids",
           "text": "Make sure the intravenous fluid is running and the blood bank has the type and screen.",
-          "rationale": "Volume has to move while the airway is protected."
+          "rationale": "Intravenous fluid is confirmed running and the type and screen is with the blood bank while the airway is protected. Volume does not wait for the documentation."
         },
         {
           "id": "call",
           "text": "Notify the provider of the bright-red vomit and the vital signs.",
-          "rationale": "The bleeding is active. The provider needs the change now."
+          "rationale": "The provider is told about the bright-red vomit and the vital signs now. Active bleeding is not left for the next round."
         },
         {
           "id": "doc",
           "text": "Document the amount and the response after he is supported.",
-          "rationale": "The note records what was already done. It does not delay the turn or the call."
+          "rationale": "The amount and the response are documented after he is supported. The note does not delay the turn or the call."
         }
       ],
       "correct": [
@@ -317,7 +317,7 @@
       "difficulty": 3,
       "specialty": "med-surg",
       "stem": "The nurse is reviewing the client record. Select the findings that show he is more stable than at arrival.",
-      "rationale": "A higher blood pressure, a slower heart rate, and no further vomiting show the volume is responding. Asking for a spicy meal is not proof of stability, and a new drop in pressure would be worse.",
+      "rationale": "A blood pressure of 108/70, up from 92/58, a heart rate of 98, down from 122, and no further vomiting since side-lying and the transfusion started show he is more stable than at arrival. Feeling less dizzy while resting in bed and asking for ice chips is comfort. Ice chips are sometimes allowed later, when the team says he may have them. Neither finding shows that the bleeding has stopped or that the pressure will hold when he sits up. Takeaway: A higher pressure, a slower rate, and no further vomiting are the stability findings; less dizziness and a request for ice chips are not proof the bleeding has stopped.",
       "columns": [
         "Finding",
         "Now"
@@ -347,7 +347,7 @@
               "id": "c2",
               "text": "98, down from 122",
               "selectable": true,
-              "rationale": "A slower rate fits a better volume, as long as he is not becoming sedated from shock."
+              "rationale": "A slower rate goes with a better volume, as long as he is not becoming sedated from shock."
             }
           ]
         },
@@ -373,9 +373,9 @@
             },
             {
               "id": "c4",
-              "text": "He is asking for a spicy meal right now",
+              "text": "He feels less dizzy while resting in bed and asks for ice chips",
               "selectable": true,
-              "rationale": "Hunger is not the measure of a stopped bleed. He remains nothing by mouth."
+              "rationale": "Less dizziness at rest is encouraging and ice chips are sometimes allowed later, when the team says he may have them. Neither one shows that the bleeding has stopped or that the pressure will hold when he sits up. He remains nothing by mouth until that plan changes."
             }
           ]
         }

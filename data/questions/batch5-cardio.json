@@ -11,7 +11,7 @@
       "nitroglycerin"
     ],
     "stem": "A nitroglycerin infusion is mixed as 50 mg in 250 mL. The order is 15 mcg/min. How many mL/hr should the nurse set on the pump? Round the final answer to 1 decimal place.",
-    "rationale": "Fifty milligrams in 250 mL is 0.2 mg/mL, which is 200 mcg/mL. Fifteen micrograms per minute divided by 200 micrograms per milliliter is 0.075 mL/min, and 0.075 times 60 is 4.5 mL/hr.",
+    "rationale": "Fifty milligrams in 250 mL is 0.2 mg/mL, which is 200 mcg/mL. Fifteen micrograms per minute divided by 200 mcg/mL is 0.075 mL/min, and 0.075 times 60 is 4.5 mL/hr. Treating the bag as 50 mcg/mL, forgetting to multiply by 60, or dividing the hourly volume by a drop factor does not produce the pump rate. A pump is set in mL/hr and does not use drops. Takeaway: Convert the bag to micrograms per milliliter, divide the ordered micrograms per minute by that concentration, and multiply by 60.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -40,7 +40,7 @@
       "dobutamine"
     ],
     "stem": "The nurse is caring for this client. Dobutamine is mixed as 250 mg in 250 mL. An adult who weighs 80 kg has an order for 5 mcg/kg/min. How many mL/hr should the pump deliver? Round the final answer to a whole number.",
-    "rationale": "Two hundred fifty milligrams in 250 mL is 1000 mcg/mL. Five micrograms per kilogram per minute times 80 kg is 400 mcg/min. Four hundred divided by 1000 is 0.4 mL/min, which is 24 mL/hr.",
+    "rationale": "Two hundred fifty milligrams in 250 mL is 1000 mcg/mL. Five micrograms per kilogram per minute times 80 kg is 400 mcg/min. Four hundred divided by 1000 is 0.4 mL/min, which is 24 mL/hr. Leaving out the weight, using milligrams instead of micrograms, or forgetting to multiply by 60 gives a different rate. The pump is set in mL/hr. Takeaway: Multiply the mcg/kg/min dose by the weight, divide by the bag's mcg/mL, and multiply by 60 to get mL/hr.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -69,7 +69,7 @@
       "heparin"
     ],
     "stem": "An adult who weighs 75 kg has a heparin infusion order of 18 units/kg/hr. The bag is 25,000 units in 250 mL. How many mL/hr should the nurse program? Round the final answer to 1 decimal place.",
-    "rationale": "Eighteen units per kilogram per hour times 75 kg is 1350 units/hr. The bag has 100 units in each milliliter. One thousand three hundred fifty divided by 100 is 13.5 mL/hr. The nurse still checks the protocol and the recent clotting result before changing a rate.",
+    "rationale": "Eighteen units per kilogram per hour times 75 kg is 1350 units/hr. The bag of 25,000 units in 250 mL is 100 units/mL, and 1350 divided by 100 is 13.5 mL/hr. Skipping the weight, using the wrong bag concentration, or rounding to a whole number changes the rate the order asks for. The nurse still checks the protocol and the recent clotting result before changing a rate. Takeaway: Multiply units/kg/hr by the weight, then divide by the units in each milliliter of the bag.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -98,7 +98,7 @@
       "iv-rate"
     ],
     "stem": "After cardiac surgery, 1000 mL of maintenance fluid is ordered to infuse over 12 hours on a pump. How many mL/hr should the nurse set? Round the final answer to a whole number.",
-    "rationale": "Pump rate is volume divided by hours. One thousand milliliters over 12 hours is 83.33, which rounds to 83 mL/hr. A drop factor is not used when a pump is running.",
+    "rationale": "One thousand milliliters over 12 hours is 83.33 mL/hr, which rounds to 83 mL/hr. A drop factor is not used when a pump is running. Dividing the hours by the volume, or leaving the answer as 83.33 when a whole number is required, does not match the order. Takeaway: On a pump, milliliters per hour equal the volume divided by the hours, rounded as the order states.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -127,7 +127,7 @@
       "iv-rate"
     ],
     "stem": "An antibiotic piggyback of 150 mL is ordered to infuse over 45 minutes on a pump. How many mL/hr should the nurse program? Round the final answer to a whole number.",
-    "rationale": "Forty-five minutes is three quarters of an hour. One hundred fifty divided by 0.75 is 200 mL/hr. The nurse still checks the drug, the rate, and the site.",
+    "rationale": "Forty-five minutes is 0.75 hour. One hundred fifty milliliters divided by 0.75 is 200 mL/hr. Dividing 150 by 45 and calling that mL/hr gives a per-minute figure, not the hourly pump rate. A drop factor is not part of a pump setting. The nurse still checks the drug, the rate, and the site. Takeaway: Convert the minutes to hours, then divide the volume by the hours to set mL/hr.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -156,7 +156,7 @@
       "gravity"
     ],
     "stem": "No pump is free. The order is 500 mL of fluid over 4 hours. The tubing is labeled 20 gtt/mL. How many drops per minute should the nurse set? Round the final answer to a whole number.",
-    "rationale": "Five hundred milliliters over 4 hours is 125 mL per hour. Times 20 drops per mL, divided by 60, is 41.67, which rounds to 42 drops per minute.",
+    "rationale": "Five hundred milliliters over 4 hours is 125 mL/hr. Times 20 drops per mL, divided by 60, is 41.67, which rounds to 42 drops per minute. Forgetting to divide by 60, using a drop factor that is not on this tubing, or setting the pump formula without drops does not give the gravity rate. A partial drop cannot fall, so the answer is a whole number. Takeaway: Hourly volume times the tubing's drop factor, divided by 60, is the gravity rate in drops per minute.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -184,7 +184,7 @@
       "icd"
     ],
     "stem": "The nurse is caring for a client who returns from placement of a new implantable cardioverter-defibrillator. The monitor shows a paced rhythm and the insertion site is dry. What is the priority before the client leaves the procedure area?",
-    "rationale": "A new defibrillator has to be confirmed on, with the rate and shock settings the cardiologist ordered, before the client is left. A dry site and a stable rhythm do not prove the device will treat a dangerous rhythm.",
+    "rationale": "Before the client leaves the procedure area, the nurse confirms the new defibrillator is active and that the ordered rate and therapy settings are in place. A dry dressing and a paced rhythm do not prove the device will treat a dangerous rhythm, so documenting those and transferring without the settings check is incomplete. Raising the arm on the procedure side overhead can pull a new lead. A blanket statement that every magnetic scan is forbidden is not the priority check before transfer. Takeaway: Confirm a new defibrillator is on, with the ordered settings, before the client leaves the procedure area.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -203,18 +203,18 @@
       },
       {
         "id": "b",
-        "text": "Remove the dressing so the site can air dry.",
-        "rationale": "The dressing stays as ordered. Air drying is not the priority."
+        "text": "Document the dry dressing and the paced rhythm, then transfer the client without checking the device settings.",
+        "rationale": "A dry site and a paced rhythm do not prove the device will treat a dangerous rhythm. Charting the site and the rhythm is reasonable after the ordered settings have already been confirmed."
       },
       {
         "id": "c",
         "text": "Ask the client to raise the arm on the procedure side over the head ten times.",
-        "rationale": "That arm is limited at first so the lead can settle. Exercise is not the first check."
+        "rationale": "Raising that arm overhead can pull a new lead. Shoulder exercise is reasonable later, after the surgeon has allowed that motion."
       },
       {
         "id": "d",
         "text": "Tell the client that every defibrillator means magnetic scans are never allowed.",
-        "rationale": "Many newer devices can be scanned under stated conditions. The card and cardiology decide. A blanket ban is not the priority check."
+        "rationale": "A blanket ban on every magnetic scan is not the priority check, and many devices can be scanned under stated conditions. Restricting a scan is reasonable when the device card or cardiology says the magnet is unsafe."
       }
     ],
     "correct": "a"
@@ -230,7 +230,7 @@
       "icd"
     ],
     "stem": "The nurse is caring for a client who is going home with an implantable cardioverter-defibrillator. Which teaching should the nurse include? Select all that apply.",
-    "rationale": "Home teaching covers medicines, what to do if a shock is felt, and avoiding strong magnets. Driving limits follow the cardiologist and local rules, not a number the nurse invents. Magnetic scanning follows the device card.",
+    "rationale": "Home teaching includes continuing antidysrhythmic medicines unless the prescriber changes them, sitting and calling as directed after one shock if the client feels well, and calling emergency services for faintness or another shock, plus staying away from strong magnets and industrial equipment the device card flags. A blanket refusal of every magnetic scan, even when the card says the device is conditional, is outdated. A promise that driving may resume 48 hours after discharge is not this client's clearance. Takeaway: Teach medicines, what to do after a shock, and the device card's magnet rules, and leave driving limits to the cardiologist and local rules.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -260,12 +260,12 @@
       {
         "id": "d",
         "text": "Never have any magnetic scan, even if the card says the device is conditional.",
-        "rationale": "A blanket refusal is outdated. The card and cardiology say whether a scan is allowed and under what conditions."
+        "rationale": "A blanket refusal is outdated when the card says the device is conditional. Skipping or delaying a scan is reasonable when cardiology or the card says the magnet is unsafe for that device."
       },
       {
         "id": "e",
-        "text": "The nurse can promise a date when driving may resume.",
-        "rationale": "Driving limits are individual. The nurse does not invent a clearance date."
+        "text": "Driving may resume 48 hours after discharge if the client has not felt a shock.",
+        "rationale": "A fixed 48-hour date is not this client's clearance. Driving limits are reasonable when the cardiologist and local rules set them for that person."
       }
     ],
     "correct": [
@@ -285,7 +285,7 @@
       "pacemaker"
     ],
     "stem": "The nurse is caring for this client. A permanent pacemaker was placed today through the left upper chest. Which activity instruction is appropriate for the first days?",
-    "rationale": "The arm on the insertion side is not used for reaching high or for lifting while the lead settles. The exact weight limit differs by surgeon, so the nurse uses the written order and does not invent a pound number.",
+    "rationale": "In the first days after a pacemaker is placed through the upper chest, the nurse limits reaching and lifting with the arm on the insertion side and follows the written limit. Lifting groceries with that arm the same day can pull a new lead. Immobilizing the wrist and fingers for a month is more restriction than the lead needs. Overhead pulley exercises this evening can pull the lead before the surgeon has allowed that motion. Takeaway: Limit reaching and lifting on the insertion side to the written order while a new pacemaker lead settles.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -304,18 +304,18 @@
       },
       {
         "id": "b",
-        "text": "Lift groceries with that arm the same day so the shoulder does not freeze.",
-        "rationale": "Early heavy use of that arm can pull a new lead."
+        "text": "Lift groceries with that arm the same day so the shoulder does not become stiff.",
+        "rationale": "Lifting with the insertion arm on the day of placement can pull a new lead. Using the arm for ordinary tasks is reasonable after the written limit has ended."
       },
       {
         "id": "c",
-        "text": "Do not move the arm at all, including the hand, for a month.",
-        "rationale": "The hand and gentle motion are not frozen for a month. The restriction is on reaching and lifting as ordered."
+        "text": "Do not move the wrist or fingers on that side for one month, so the new lead cannot shift.",
+        "rationale": "The hand is not immobilized for a month. The limit is reaching and lifting as ordered. Full immobilization would be reasonable only if the surgeon wrote that specific order."
       },
       {
         "id": "d",
-        "text": "Sleep only on the insertion side to hold the device in place.",
-        "rationale": "Lying on a fresh pocket is uncomfortable and is not how the device stays put."
+        "text": "Start overhead pulley exercises this evening so the shoulder does not become stiff.",
+        "rationale": "Overhead work on the insertion side can pull a new lead. Pulley exercises are reasonable later, after the surgeon has allowed that motion."
       }
     ],
     "correct": "a"
@@ -331,7 +331,7 @@
       "pacemaker"
     ],
     "stem": "The nurse is caring for this client. A ventricular demand pacemaker is set to pace when the heart's own rate falls below the set rate. Which monitor pattern shows it is working that way?",
-    "rationale": "Demand pacing fires only when an intrinsic beat does not arrive in time. A spike before every beat, including beats the heart already started, is not demand behavior. A rate that stays under the set rate with no spikes means the device is not pacing when it should.",
+    "rationale": "A ventricular demand pacemaker fires only when the heart's own beat does not arrive in time, so a spike appears just before a QRS only on those late beats. A spike before every QRS, including beats the heart already started, is not demand behavior. A rate that stays slower than the set rate with no spikes means the device is not pacing when it should. Spikes that march through without a relation to the QRS are failure to capture, not proof the mode is working. Takeaway: Demand pacing waits, then fires only if the client's own beat does not come in time.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -351,17 +351,17 @@
       {
         "id": "b",
         "text": "A spike appears before every QRS, including beats that already started on their own.",
-        "rationale": "Pacing over intrinsic beats is not a ventricular demand pattern."
+        "rationale": "Pacing over beats the heart already started is not a ventricular demand pattern. A spike before every QRS can be appropriate for a fixed-rate mode, which is a different setting."
       },
       {
         "id": "c",
         "text": "The rate stays slower than the set rate and no spikes appear.",
-        "rationale": "If the rate is below the set rate, a working demand pacemaker should fire."
+        "rationale": "If the rate stays below the set rate, a working demand pacemaker should fire. Watching without spikes is reasonable only when the client's own rate stays at or above the set rate."
       },
       {
         "id": "d",
         "text": "Spikes march through without any relation to the QRS.",
-        "rationale": "Spikes that never capture are a problem, not proof the mode is working."
+        "rationale": "Spikes that never capture are a problem, not proof the mode is working. Unrelated spikes are the finding to report when capture is lost, not the picture of successful demand pacing."
       }
     ],
     "correct": "a"
@@ -377,7 +377,7 @@
       "pacemaker"
     ],
     "stem": "The nurse is caring for this client. Before discharge after a pacemaker, which pulse teaching is sound?",
-    "rationale": "The client checks a pulse and reports a rate that stays below the rate the device was set to. Household microwaves are not a routine ban. Strong magnets are a different issue and follow the card.",
+    "rationale": "A pulse that stays below the pacemaker's set rate is a reason to call, because that is how failure to pace shows up. Ordinary microwave use is not forbidden unless the device card says so. Teaching that any pulse under 100 means the device failed uses the wrong cutoff. Standing several feet from a household microwave is not routine teaching. Calling emergency services for any pulse above the set rate treats the client's own beats as failure. Takeaway: Call for a pulse that stays below the set rate, and follow the device card for magnets rather than banning household microwaves.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -396,18 +396,18 @@
       },
       {
         "id": "b",
-        "text": "Any pulse under 100 means the pacemaker failed.",
-        "rationale": "The set rate is often near a resting rate, not 100. A rate above the set rate can be the client's own rhythm."
+        "text": "Teach that any pulse under 100 means the pacemaker failed and emergency services should be called.",
+        "rationale": "The set rate is often near a resting rate, not 100, and a faster pulse can be the client's own rhythm. Treating a rate under 100 as failure is reasonable only if this device was set at 100 and the pulse stays below it."
       },
       {
         "id": "c",
-        "text": "Throw away every microwave in the house.",
-        "rationale": "That blanket rule is not current teaching for a household microwave."
+        "text": "Teach the client to stand several feet away whenever a household microwave is running.",
+        "rationale": "Ordinary microwave use is not a routine ban. Extra distance is reasonable for industrial equipment the device card flags, not for a home microwave."
       },
       {
         "id": "d",
-        "text": "Stop checking the pulse once the incision looks dry.",
-        "rationale": "The pulse check is how the client notices a failure to pace. Wound checks are separate."
+        "text": "Call emergency services for any pulse above the set rate, because the client's own beats mean the device failed.",
+        "rationale": "A rate above the set rate is often the client's own rhythm, not failure to pace. Emergency services are reasonable when the pulse stays below the set rate or the client has symptoms the card lists."
       }
     ],
     "correct": "a"
@@ -423,7 +423,7 @@
       "cath"
     ],
     "stem": "The nurse is caring for a client who just returned from a cardiac catheterization through the femoral artery. Place the checks in the order the nurse uses.",
-    "rationale": "After an arterial puncture, the nurse looks at the site and the limb, keeps the limb still as ordered, and calls at once for an expanding hematoma or new chest pain. Charting does not come before those checks.",
+    "rationale": "After a femoral arterial catheterization, the nurse first looks at the puncture site for bleeding or a growing swelling, then feels the pulse farther down that leg and compares color and warmth. The limb stays still for as long as the order says. The provider is called now if the swelling grows, the pulse fades, or the client has new chest pain. Checking the foot before the puncture site, letting the client move before the ordered time, or saving the call for the next routine round misses bleeding or a blocked artery. Takeaway: After an arterial puncture, inspect the site and the limb first, keep the limb still as ordered, and call at once for an expanding swelling, a fading pulse, or new chest pain.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -438,22 +438,22 @@
       {
         "id": "a",
         "text": "Look at the puncture site for bleeding or a growing swelling.",
-        "rationale": "The artery can bleed into the tissue. The site is inspected on arrival and often."
+        "rationale": "The artery can bleed into the tissue, so the site is inspected on arrival, before later charting. A later look is reasonable only after this first check is done."
       },
       {
         "id": "b",
         "text": "Feel the pulse farther down that leg and compare color and warmth.",
-        "rationale": "A lost distal pulse can mean the artery is blocked or compressed."
+        "rationale": "A lost distal pulse can mean the artery is blocked or compressed. Comparing the pulse, color, and warmth comes right after the site is seen."
       },
       {
         "id": "c",
         "text": "Keep the limb still for as long as the order says.",
-        "rationale": "Movement too soon can open the puncture. The time comes from the order, not a memorized hour."
+        "rationale": "Movement too soon can open the puncture. The still time comes from the order. Ambulation is reasonable after that ordered time has passed and the site is stable."
       },
       {
         "id": "d",
         "text": "Call the provider now if the swelling grows, the pulse fades, or the client has new chest pain.",
-        "rationale": "Those findings are not watched until the next routine round."
+        "rationale": "A growing swelling, a fading pulse, or new chest pain is called now. Those findings are not saved for the next routine round. A routine call is reasonable when the site, pulse, and pain are unchanged."
       }
     ],
     "correct": [
@@ -473,8 +473,8 @@
     "tags": [
       "cath"
     ],
-    "stem": "During a cardiac catheterization the client says the chest hurts. What should the nurse do?",
-    "rationale": "Chest pain during a catheterization can mean the artery is irritated, in spasm, or closing. It is reported immediately. It is not brushed off as table discomfort.",
+    "stem": "The nurse is with a client during a cardiac catheterization when the client says the chest hurts. What should the nurse do first?",
+    "rationale": "Chest pain during a cardiac catheterization can mean the artery is irritated, in spasm, or closing, so the nurse tells the operator at once and stays with the client. Waiting until the pictures are finished, telling the client the pressure is expected, or rechecking in ten minutes delays that report. Table discomfort without chest pain is a different finding and can be explained without stopping the operator. Takeaway: Report chest pain during a catheterization immediately and stay with the client.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -494,17 +494,17 @@
       {
         "id": "b",
         "text": "Wait until the pictures are finished so the team is not interrupted.",
-        "rationale": "Delay can miss a closing artery."
+        "rationale": "Waiting until the pictures are done can miss a closing artery. Finishing a nonurgent step is reasonable when the client has table discomfort only and no chest pain."
       },
       {
         "id": "c",
-        "text": "Reassure the client that chest pain is required for a useful picture.",
-        "rationale": "Pain is not a normal goal of the test."
+        "text": "Tell the client chest pressure is expected and let the team continue.",
+        "rationale": "Chest pain is not a goal of the test and can mean the artery is irritated or closing. Reassurance alone is reasonable for a brief warm feeling from contrast when the client has no chest pain."
       },
       {
         "id": "d",
-        "text": "Give the client a drink of water to distract them.",
-        "rationale": "The client is usually fasting and lying flat. A drink does not treat ischemia."
+        "text": "Recheck the pain in ten minutes before telling the operator.",
+        "rationale": "Ten minutes can hide a closing artery. A short recheck is reasonable for a mild backache from lying on the table when there is no chest pain."
       }
     ],
     "correct": "a"
@@ -520,7 +520,7 @@
       "cath"
     ],
     "stem": "The nurse is caring for a client who asks what a cardiac catheterization will feel like. Which description is accurate?",
-    "rationale": "Teaching covers a local anesthetic, a firm table, and tiredness afterward. The exact length of the test varies, so the nurse does not promise a number of hours.",
+    "rationale": "A cardiac catheterization is usually done with the skin numbed, on a firm table, and many people feel tired afterward. The client should speak up for chest pain. General anesthesia for the whole test is not the usual plan, so the client can still speak. The length varies, so the nurse does not promise the team will be done in one hour. The pictures are taken while the client is lying on the table, not while walking on a treadmill. Takeaway: Teach local anesthetic, a firm table, tiredness afterward, and to speak up for chest pain, without promising a fixed duration.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -540,17 +540,17 @@
       {
         "id": "b",
         "text": "You will be under general anesthesia for the whole test, so you cannot speak.",
-        "rationale": "Most diagnostic catheterizations use local anesthetic and moderate sedation, not a general anesthetic that prevents speech."
+        "rationale": "Most diagnostic catheterizations use local anesthetic and moderate sedation, not a general anesthetic that prevents speech. General anesthesia is reasonable for a different operation when the anesthesia team has planned it."
       },
       {
         "id": "c",
-        "text": "The test always lasts exactly one hour.",
-        "rationale": "Length varies. A fixed hour is not a promise."
+        "text": "Plan on the pictures taking one hour, and tell the client the team will be done by then.",
+        "rationale": "Length varies, so a promise that the team will be done in one hour is not accurate. Giving a typical range is reasonable when the nurse also says the time can change and chest pain must be reported."
       },
       {
         "id": "d",
-        "text": "Chest pressure during the test should be ignored until you are back in the room.",
-        "rationale": "Chest pain is reported in the room where it happens."
+        "text": "You will walk on a treadmill while the pictures of the heart are taken.",
+        "rationale": "A catheterization is done lying on a table, not on a treadmill. Walking on a treadmill is the setup for an exercise stress test, which is a different exam."
       }
     ],
     "correct": "a"
@@ -566,7 +566,7 @@
       "cabg"
     ],
     "stem": "The nurse is reviewing the client record. For each early action after open-heart surgery through the breastbone, select every description that applies. More than one may apply.",
-    "rationale": "Early after a sternotomy the client splints the incision to cough, gets pain medicine before walking, and does not park a pillow under the knees or lift heavy objects. The written lifting limit is followed because sources do not share one pound number.",
+    "rationale": "Early after a sternotomy, hugging a pillow when coughing supports the incision and is done now. Ordered pain medicine is given before the first walk so the client can breathe and move. A pillow under the knees for the whole day slows venous return and is avoided. Lifting a heavy box from the floor waits for a heavier activity order from the surgeon. Splinting and the pre-walk analgesic are not postponed, and the knee pillow and the heavy lift are not started on day one. Takeaway: After a sternotomy, splint to cough and medicate before walking, and avoid a pillow under the knees and heavy lifting until the surgeon allows it.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -595,22 +595,22 @@
       {
         "id": "cough",
         "text": "Hug a pillow to the incision when coughing",
-        "rationale": "Splinting makes the cough hurt less and supports the incision. It is encouraged."
+        "rationale": "Hugging a pillow when coughing supports the incision and is encouraged now. It is not avoided, and it does not wait for a later activity order."
       },
       {
         "id": "walk",
         "text": "Give the ordered pain medicine before the first walk",
-        "rationale": "Pain control comes before the walk so the client can breathe and move."
+        "rationale": "Ordered pain medicine before the first walk helps the client breathe and move. Skipping that dose, or waiting for a heavier activity order before any walk, is not the plan."
       },
       {
         "id": "knees",
         "text": "Keep a pillow under the knees for the whole day",
-        "rationale": "A pillow under the knees slows venous return after heart surgery and is avoided."
+        "rationale": "A pillow under the knees for the whole day slows venous return after heart surgery and is avoided. It is not a comfort step to start, and it is not saved for a later order."
       },
       {
         "id": "box",
         "text": "Lift a heavy box from the floor with both arms",
-        "rationale": "Heavy lifting waits for the surgeon's order. The nurse does not invent the pound limit."
+        "rationale": "Heavy lifting waits for the surgeon's written activity order. It is not done in the early days, and the nurse does not invent the pound limit."
       }
     ],
     "correct": {
@@ -641,7 +641,7 @@
       "wound"
     ],
     "stem": "On the second day after a sternotomy, the incision is slightly puffy, closed, and without redness or drainage. The client has no fever. What should the nurse conclude?",
-    "rationale": "Mild early swelling without redness, drainage, or fever can be expected. Spreading redness, drainage, or fever is a different finding and is reported.",
+    "rationale": "On the second day after a sternotomy, mild puffiness with a closed incision, no redness, no drainage, and no fever can be expected, and the nurse keeps watching. Starting antibiotics for puffiness alone treats a finding that is not an infection. A warm compress with a recheck next shift is not the treatment for this early swelling. Charting a later fever as expected because the incision was slightly puffy today ignores a new finding. Takeaway: Mild early sternotomy swelling without redness, drainage, or fever is watched, and redness, drainage, or fever is reported.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -660,18 +660,18 @@
       },
       {
         "id": "b",
-        "text": "Any puffiness means the wound is infected and antibiotics start now.",
-        "rationale": "Infection adds redness, drainage, separation, or fever. Puffiness alone does not start antibiotics."
+        "text": "Treat the puffiness as a wound infection and ask the provider to start antibiotics now.",
+        "rationale": "Puffiness alone, with a closed dry incision and no fever, is not an infection. Antibiotics are reasonable when redness, drainage, separation, or fever is also present."
       },
       {
         "id": "c",
-        "text": "Open the incision at the bedside to let the swelling out.",
-        "rationale": "The nurse does not open a sternotomy."
+        "text": "Apply a warm compress and recheck the incision for drainage on the next shift.",
+        "rationale": "Heat is not the treatment for early sternotomy swelling, and the next shift is not a substitute for ongoing watches. A warm compress is reasonable for some other superficial problems when the policy allows it."
       },
       {
         "id": "d",
-        "text": "Ignore a later fever because puffiness was already accepted.",
-        "rationale": "A new fever is reassessed. Earlier mild swelling does not cancel it."
+        "text": "If a fever starts tomorrow, chart it as expected because the incision was slightly puffy today.",
+        "rationale": "Earlier puffiness without redness does not make a new fever expected. Charting a finding as expected is reasonable for the mild swelling itself when redness, drainage, and fever are absent."
       }
     ],
     "correct": "a"
@@ -687,7 +687,7 @@
       "stockings"
     ],
     "stem": "The nurse is caring for a client who has antiembolism stockings ordered after heart surgery. Which action is correct?",
-    "rationale": "Stockings go on before the client gets up, lie smooth, and have seams straight. Bunching creates a tourniquet. They do not replace walking.",
+    "rationale": "Antiembolism stockings go on before the client gets out of bed, with wrinkles smoothed and seams straight, so they support flow without acting as a band. Rolling the tops into a cuff can impede venous return. Leaving them off all day and putting them on only at bedtime misses the hours the client is up. Using the stockings instead of walking leaves out ambulation, which is still part of preventing clots unless it is contraindicated. Takeaway: Put antiembolism stockings on before the client is up, keep them smooth, and do not let them replace walking.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -706,18 +706,18 @@
       },
       {
         "id": "b",
-        "text": "Roll the tops down so they stay up better.",
-        "rationale": "A rolled top acts like a band and can impede venous return."
+        "text": "Roll the tops down into a cuff so the stockings stay up better during the day.",
+        "rationale": "A rolled top acts like a band and can impede venous return. Smoothing the top so the stocking stays up is reasonable. Folding it into a cuff is not."
       },
       {
         "id": "c",
         "text": "Leave them off all day if the client prefers bare legs, then put them on at bedtime.",
-        "rationale": "They are for when the client is up. Waiting until bedtime misses the point."
+        "rationale": "Stockings are worn when the client is up. Waiting until bedtime misses that. Taking them off for a skin check or a bath, then putting them back on before the client gets up, is reasonable."
       },
       {
         "id": "d",
-        "text": "Use them instead of any walking.",
-        "rationale": "Walking is still part of preventing clots unless it is contraindicated."
+        "text": "Use the stockings instead of walking, because the stockings alone prevent clots.",
+        "rationale": "Walking is still part of preventing clots unless it is contraindicated. Stockings alone are reasonable only when walking is not allowed and the rest of the clot-prevention plan is still in place."
       }
     ],
     "correct": "a"
@@ -733,7 +733,7 @@
       "ecg"
     ],
     "stem": "The nurse is caring for this client. The drawing is a study sketch, not a real tracing. The client has a fever and says the heart feels fast. The blood pressure is unchanged. Which reading is correct for the sketch?",
-    "rationale": "A regular fast sinus rhythm with a wave before each narrow complex, in a client with a fever, is sinus tachycardia. The cause is treated. The sketch is not shocked.",
+    "rationale": "A regular fast rhythm with a P wave before each QRS, in a client with a fever and an unchanged blood pressure, is sinus tachycardia. The nurse treats the fever and keeps watching. Supraventricular tachycardia is usually faster and lacks a clear P wave before each QRS, so a vagal maneuver is the wrong next step. Atrial flutter has a sawtooth pattern, not a P wave before every QRS, so a rate-slowing medicine for flutter is not this plan. A resting sinus rate would not be fast, so no change in care would miss the fever. Takeaway: A fast sinus rhythm with a fever is sinus tachycardia, so treat the fever and keep watching.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -756,18 +756,18 @@
       },
       {
         "id": "b",
-        "text": "Ventricular fibrillation. Defibrillate.",
-        "rationale": "Fibrillation is chaotic and the client would not have a pulse or a normal pressure."
+        "text": "Supraventricular tachycardia. Have the client perform a vagal maneuver.",
+        "rationale": "Supraventricular tachycardia is usually faster and lacks a clear P wave before each QRS. A vagal maneuver is reasonable for that stable rhythm, not for sinus tachycardia from a fever."
       },
       {
         "id": "c",
-        "text": "A demand pacemaker that is failing to capture.",
-        "rationale": "The sketch is a fast sinus rhythm, not pacing spikes without capture."
+        "text": "Atrial flutter. Prepare a medicine to slow the ventricular rate.",
+        "rationale": "Flutter has a sawtooth pattern, not a P wave before every QRS. Rate control is reasonable for stable flutter, not for sinus tachycardia caused by fever."
       },
       {
         "id": "d",
-        "text": "A heart rate of 40 that needs atropine.",
-        "rationale": "The sketch used here is a fast rate, not a slow one."
+        "text": "Normal sinus rhythm. No change in care is needed.",
+        "rationale": "Sinus rhythm is the same pattern at a resting rate. Watching a stable sinus rhythm is reasonable. A fast rate with a fever is sinus tachycardia, and the fever is treated."
       }
     ],
     "correct": "a"
@@ -784,7 +784,7 @@
       "afib"
     ],
     "stem": "The drawing is a study sketch, not a real tracing. The client is dizzy and the blood pressure is 86/50. Which action should the nurse take for this rhythm and this client?",
-    "rationale": "An irregular rhythm without organized P waves, plus dizziness and a low pressure, is unstable atrial fibrillation until proven otherwise. The nurse stays, supports pressure as ordered, and calls. A comfortable client with a stable pressure is a different plan.",
+    "rationale": "An irregular rhythm without organized P waves, with dizziness and a blood pressure of 86/50, is unstable atrial fibrillation until proven otherwise. The nurse stays, supports blood pressure as ordered, and notifies the provider now. Giving the next scheduled rate-control medicine and rechecking in an hour leaves a hypotensive client waiting. Bearing down can worsen a low pressure and is not the treatment for unstable atrial fibrillation. Defibrillation is for a pulseless chaotic rhythm, not for a client who still has a pulse and a measurable pressure. Takeaway: Stay, support the pressure as ordered, and call now when dizziness and a low blood pressure make atrial fibrillation unstable.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -807,18 +807,18 @@
       },
       {
         "id": "b",
-        "text": "Because the saturation is not stated, start oxygen at a high flow and leave the room.",
-        "rationale": "Oxygen is not automatic, and an unstable client is not left."
+        "text": "Give the next scheduled rate-control medicine and recheck the blood pressure in one hour.",
+        "rationale": "A dizzy client with a pressure of 86/50 cannot wait an hour for a routine dose. Giving the scheduled medicine on time is reasonable when the client is comfortable and the pressure is stable."
       },
       {
         "id": "c",
-        "text": "Have the client walk the hall to slow the rate.",
-        "rationale": "A dizzy hypotensive client does not walk."
+        "text": "Have the client bear down, as a vagal maneuver, to slow the irregular rate.",
+        "rationale": "Vagal maneuvers are not the treatment for unstable atrial fibrillation and can worsen a low pressure. They are reasonable for some stable narrow-complex tachycardias when the provider directs that step."
       },
       {
         "id": "d",
-        "text": "Massage the neck to stimulate the vagus nerve.",
-        "rationale": "Carotid sinus massage is not a bedside trick here. It can dislodge plaque and is not the action."
+        "text": "Call for defibrillation, because a fast irregular rhythm is treated as ventricular fibrillation.",
+        "rationale": "Defibrillation is for a pulseless chaotic rhythm, not for atrial fibrillation when the client still has a pulse and a measurable pressure. It is the right call for ventricular fibrillation."
       }
     ],
     "correct": "a"
@@ -834,7 +834,7 @@
       "ecg"
     ],
     "stem": "The nurse is caring for this client. Match each description to the rhythm name. Rates use the usual adult resting ranges.",
-    "rationale": "Sinus rhythm has a P wave before every QRS. A rate of 60 to 100 that varies slightly with breathing is sinus arrhythmia. A rate above 100 with the same sinus pattern is sinus tachycardia. Atrial fibrillation has no organized P waves and is irregular.",
+    "rationale": "A P wave before every QRS, a rate of 60 to 100, and a slight speed-up and slow-down with breathing in a client who feels well is sinus arrhythmia. The same sinus pattern, regular and above 100, with a fever, is sinus tachycardia, and the fever is treated. No organized P waves and an irregularly irregular rhythm are atrial fibrillation. Calling the breathing variation atrial fibrillation, the febrile fast rhythm a normal variation, or the irregular rhythm sinus tachycardia mixes the names. Takeaway: A P wave before every QRS marks a sinus beat, and the rate and regularity then separate sinus arrhythmia, sinus tachycardia, and atrial fibrillation.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -863,17 +863,17 @@
       {
         "id": "breath",
         "text": "P wave before every QRS, rate 60 to 100, slight speed-up and slow-down with breathing, client feels well",
-        "rationale": "That variation with breathing is sinus arrhythmia. A well client is monitored, not shocked."
+        "rationale": "A P wave before every QRS, a rate of 60 to 100, and a slight change with breathing is sinus arrhythmia. It is not a fast sinus rhythm and it is not atrial fibrillation. A well client is monitored, not shocked."
       },
       {
         "id": "fever",
         "text": "P wave before every QRS, regular, rate above 100, client has a fever",
-        "rationale": "A fast sinus rhythm is sinus tachycardia. The fever is treated."
+        "rationale": "A regular rhythm with a P wave before every QRS and a rate above 100 is sinus tachycardia. The fever is treated. It is not the breathing variation of sinus arrhythmia and it is not atrial fibrillation."
       },
       {
         "id": "irreg",
         "text": "No organized P waves, irregularly irregular rhythm",
-        "rationale": "No organized P waves and an irregular rhythm describe atrial fibrillation."
+        "rationale": "No organized P waves and an irregularly irregular rhythm are atrial fibrillation. A P wave before every QRS would make this a sinus rhythm instead."
       }
     ],
     "correct": {
@@ -893,7 +893,7 @@
       "angina"
     ],
     "stem": "The nurse is caring for a client with known angina who has chest pressure while walking back from the bathroom. The oxygen saturation is 97% on room air. What should the nurse do first?",
-    "rationale": "The client stops, sits, and uses nitroglycerin if it is ordered and available. Oxygen is not started for a normal saturation. If the pain continues or the client becomes unstable, help is called.",
+    "rationale": "For known angina that starts while walking, with an oxygen saturation of 97 percent on room air, the nurse has the client sit and gives ordered nitroglycerin if the client has it. Oxygen is not started while the saturation stays normal. High-flow oxygen first, finishing the walk, or waiting 30 minutes for an antacid delays rest and nitroglycerin. If the pain continues or the client becomes unstable, help is called. Takeaway: Stop, sit, and use ordered nitroglycerin for exertional angina, and do not start oxygen for a normal saturation.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -912,18 +912,18 @@
       },
       {
         "id": "b",
-        "text": "Start high-flow oxygen first because every chest pressure needs it.",
-        "rationale": "Routine oxygen with a normal saturation is no longer the default."
+        "text": "Start high-flow oxygen first, because every chest pressure needs it even when the saturation is normal.",
+        "rationale": "Routine high-flow oxygen is not the first step when the saturation is normal. Oxygen is reasonable when the saturation is low or the client is in respiratory distress."
       },
       {
         "id": "c",
-        "text": "Tell the client to keep walking so the heart gets used to the pain.",
-        "rationale": "Activity continues only after the pain has eased. Pushing through pain is not the plan."
+        "text": "Have the client finish walking back to the room, then sit and reassess the pain.",
+        "rationale": "Continuing the walk can prolong the ischemia. Finishing the distance is reasonable only after the pain has eased."
       },
       {
         "id": "d",
-        "text": "Wait an hour before doing anything, to see if it was heartburn.",
-        "rationale": "Angina is treated when it starts. An hour of waiting is not first aid."
+        "text": "Offer an antacid and recheck the pain in 30 minutes before giving nitroglycerin.",
+        "rationale": "Known angina is treated with rest and nitroglycerin, not a delay for an antacid. An antacid trial is reasonable for burning pain that follows meals and never comes on with walking."
       }
     ],
     "correct": "a"
@@ -940,7 +940,7 @@
       "angina"
     ],
     "stem": "The nurse is reviewing the client record. Which chest-pain pattern indicates a myocardial infarction more than typical angina?",
-    "rationale": "Typical angina eases with rest and nitroglycerin. Pain that continues anyway is treated as possible infarction until it is ruled out. The nurse does not send that client back to the hallway.",
+    "rationale": "Pressure that continues after rest and the ordered nitroglycerin indicates a myocardial infarction more than typical angina. Pressure that starts on a hill, lasts about two minutes, and leaves after sitting is the usual exertional pattern. Sharp pain only with a deep breath, with a normal electrocardiogram and no risk story, points away from typical cardiac pain. Burning after a large meal that eases with an antacid and does not occur with walking suggests esophageal pain. Takeaway: Pain that continues after rest and nitroglycerin is treated as possible infarction until it is ruled out.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -960,17 +960,17 @@
       {
         "id": "b",
         "text": "Pressure that starts with a hill, lasts two minutes, and leaves after sitting.",
-        "rationale": "A brief pain that leaves with rest fits angina more than infarction."
+        "rationale": "A brief pain that leaves with rest is typical angina more than infarction. Pain that continues after rest and nitroglycerin is the pattern that needs to be treated as possible infarction."
       },
       {
         "id": "c",
         "text": "A sharp pain only when taking a deep breath, with a normal electrocardiogram and no risk story.",
-        "rationale": "Pain that is only pleuritic points away from a typical cardiac pain. It is still assessed, but it is not the infarction pattern in this question."
+        "rationale": "Pain that is only pleuritic points away from a typical cardiac pain. It is still assessed, but it is not the infarction pattern in this question. Pleuritic pain is the pattern to consider when the pain is tied to breathing and the cardiac workup does not support ischemia."
       },
       {
         "id": "d",
-        "text": "Pain that the client can fully ignore while jogging.",
-        "rationale": "Exertional pain that is ignored is not proof of safety, but the pattern that defines infarction here is pain that does not ease."
+        "text": "Burning pain after a large meal that eases with an antacid and does not occur with walking.",
+        "rationale": "Meal-related burning that eases with an antacid suggests esophageal pain more than infarction. That pattern is reasonable to discuss when exertion never brings the pain on."
       }
     ],
     "correct": "a"
@@ -986,7 +986,7 @@
       "angina"
     ],
     "stem": "The nurse is reviewing the client record. For each angina pattern, choose the description that applies.",
-    "rationale": "Stable angina has a familiar exertional trigger and eases with rest or nitroglycerin. Unstable angina is new, worse, or present at rest. Variant angina is often from spasm and is treated with calcium-channel blockers rather than as simple exertional pain.",
+    "rationale": "The same chest pressure on the same hill, gone after sitting and one nitroglycerin tablet, is familiar exertional pain that eases with rest or nitroglycerin. New pain at rest that woke the client and is worse than last month is unstable and needs urgent care. Pain at rest with transient ST elevation that returns to baseline, when the plan names a calcium-channel blocker, is the spasm pattern rather than a fixed exertional plaque. Sending the hill pain to the emergency track, treating rest pain as stable, or calling the spasm pattern ordinary exertional pain mixes the three. Takeaway: Stable angina is predictable and eases with rest or nitroglycerin, new or rest pain is urgent, and variant angina is often spasm treated with a calcium-channel blocker.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -1015,17 +1015,17 @@
       {
         "id": "hill",
         "text": "The same chest pressure on the same hill, gone after sitting and one nitroglycerin tablet",
-        "rationale": "A predictable trigger that eases is stable angina."
+        "rationale": "A predictable hill pain that eases with sitting and one nitroglycerin tablet is stable angina. It is not new rest pain, and it is not the spasm pattern treated with a calcium-channel blocker."
       },
       {
         "id": "rest",
         "text": "New pain at rest that woke the client, worse than any pain last month",
-        "rationale": "New or rest pain is unstable and is not sent home to wait."
+        "rationale": "New pain at rest that is worse than last month is unstable and needs urgent care. It is not familiar hill pain, and the column for spasm is not the match when the story is worsening rest pain."
       },
       {
         "id": "night",
         "text": "Pain at rest with transient ST elevation that returns to baseline, and the plan names a calcium-channel blocker",
-        "rationale": "That picture fits variant angina from spasm more than a fixed exertional plaque."
+        "rationale": "Rest pain with transient ST elevation that returns to baseline, on a plan that names a calcium-channel blocker, is variant angina from spasm. It is not stable exertional pain and it is not labeled only as unstable plaque pain."
       }
     ],
     "correct": {
@@ -1046,7 +1046,7 @@
       "venous"
     ],
     "stem": "The nurse is reviewing the client record. For each leg problem, select every action that applies. More than one may apply.",
-    "rationale": "Arterial disease wants the limb down enough for blood to reach it, daily walking as ordered, and no heating pad. Venous disease wants the legs raised and skin protection. The two plans are not swapped.",
+    "rationale": "A pale cool foot, a weak pulse, and a toe ulcer are arterial. The limb is not raised above the heart for long periods, a heating pad is not put on the foot, and the client walks daily if the order and the pain allow it. Brown staining at the ankle, edema, and a shallow ulcer are venous, so the legs are raised when resting. A heating pad is not the treatment for either ulcer. Swapping the elevation plans, or heating either foot, sends the care the wrong way. Takeaway: Keep an arterial foot dependent enough for blood to reach it and walk as ordered, raise a venous leg at rest, and do not heat either foot.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -1079,12 +1079,12 @@
       {
         "id": "art",
         "text": "Pale cool foot, weak pulse, ulcer on a toe",
-        "rationale": "Arterial ulcers need blood to reach the foot. Elevation for long periods and heating pads are avoided. Walking is usually part of the plan."
+        "rationale": "A pale cool foot with a weak pulse and a toe ulcer needs blood to reach the foot, so long elevation and a heating pad are avoided, and walking is usually part of the plan. Raising this limb for long periods is the venous plan, not this one."
       },
       {
         "id": "ven",
         "text": "Brown staining at the ankle, edema, and a shallow ulcer",
-        "rationale": "Venous disease is helped by elevation. A heating pad is not the treatment."
+        "rationale": "Brown staining, ankle edema, and a shallow ulcer are helped by raising the legs when resting. Keeping the limb down for long periods is the arterial caution, a heating pad is not the treatment, and daily walking is not the action selected for this venous picture."
       }
     ],
     "correct": {
@@ -1108,7 +1108,7 @@
       "dvt"
     ],
     "stem": "The nurse is caring for a client with a new calf deep-vein thrombosis who has just started anticoagulation. Which plan should the nurse anticipate? Select all that apply.",
-    "rationale": "The leg is raised rather than left hanging, warmth is preferred to ice, and walking often starts once anticoagulation has begun if the order allows it. Prolonged bed rest is not automatic. Warfarin teaching is a steady vitamin K intake, not a ban on every green vegetable. Sudden chest pain or shortness of breath is treated as possible pulmonary embolism.",
+    "rationale": "For a new calf deep-vein thrombosis once anticoagulation has started, the nurse raises the leg rather than leaving it hanging, uses warmth as ordered instead of cold packs, walks when the order allows it rather than assuming a week of bed rest, and teaches a client on warfarin to keep vitamin K foods steady. Massaging the calf, even gently, can move clot and is not part of this plan. Sudden chest pain or shortness of breath is treated as possible pulmonary embolism. Takeaway: Raise the leg, use ordered warmth, walk when allowed, and keep vitamin K intake steady, and do not massage a new deep-vein thrombosis.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -1142,8 +1142,8 @@
       },
       {
         "id": "e",
-        "text": "Massage the calf to break up the clot.",
-        "rationale": "Massage can move the clot. It is never the plan."
+        "text": "Massage the calf gently for several minutes to ease the soreness.",
+        "rationale": "Massage can move clot from a deep vein, so it is not part of this plan. Massage is reasonable for an ordinary muscle ache after a clot has been ruled out."
       }
     ],
     "correct": [
@@ -1164,7 +1164,7 @@
       "heart-failure"
     ],
     "stem": "The nurse is caring for a client with heart failure who calls with a change. For each change, select every response that applies.",
-    "rationale": "Infection, a new rhythm, anemia, and a salty binge can tip heart failure. A sudden weight gain with breathlessness is reported, and the prescribed diuretic is not stopped. A tolerated short walk is not itself a reason to add salt or extra fluid.",
+    "rationale": "A weight gain above the amount the heart-failure plan says to report, plus new shortness of breath when lying down, is reported today, and the prescribed diuretic is continued unless the provider says otherwise. Extra fluid and free salt would add to the overload. A short planned walk with an unchanged weight and the same breathing is not reported as a flare and is not treated with extra fluid or salt. The diuretic is still kept. Takeaway: Report a sudden weight gain with new breathlessness and keep the prescribed diuretic, and do not add fluid or salt for a tolerated walk.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -1186,23 +1186,23 @@
       },
       {
         "id": "fluid",
-        "text": "Drink a large extra amount of fluid"
+        "text": "Encourage extra fluids today in case the client is dry."
       },
       {
         "id": "salt",
-        "text": "Add salt so the pressure rises"
+        "text": "Have the client salt meals freely until the next weight check."
       }
     ],
     "rows": [
       {
         "id": "gain",
         "text": "Weight is up more than the amount the heart-failure plan says to report, and the client is newly short of breath when lying down.",
-        "rationale": "That pair is a heart-failure flare. The provider is told and the diuretic continues unless the provider says otherwise."
+        "rationale": "Weight up past the report threshold, with new shortness of breath when lying down, is called today, and the diuretic continues. Extra fluid and free salt worsen the flare. Those additions are not the response."
       },
       {
         "id": "walk",
         "text": "Took a short planned walk, weight unchanged, breathing the same as yesterday",
-        "rationale": "A tolerated walk is part of many plans. It is not treated with salt or a fluid load."
+        "rationale": "A tolerated short walk with a stable weight and unchanged breathing is not a flare to report today. The prescribed diuretic is kept. Extra fluid and salt are not added for a walk the client already handled."
       }
     ],
     "correct": {
@@ -1226,7 +1226,7 @@
       "pulmonary-edema"
     ],
     "stem": "The nurse is caring for a client with heart failure who is suddenly gasping, coughing up pink froth, and frightened. Which actions, condition, and parameters should the nurse choose?",
-    "rationale": "Pink froth, hypoxia, and panic are acute pulmonary edema. The client sits up, receives oxygen, and the provider is called. A fluid bolus and a flat position make the backup worse. Anxiety is real and is not dismissed, but the airway and breathing come first.",
+    "rationale": "Sudden gasping, pink frothy sputum, an oxygen saturation of 86 percent on room air, and fear in a client with heart failure are acute pulmonary edema. The nurse sits the client upright and stays, applies oxygen, and notifies the provider now. Laying the client flat and opening the intravenous fluid wide worsens the backup. Resting 30 minutes before deciding on oxygen delays help while the client is already gasping. A nebulizer does not clear fluid from the alveoli and is the plan for bronchospasm, not pink froth. Panic without low oxygen, dehydration, and unchanged chronic heart failure do not explain this picture. Oxygen saturation, work of breathing, blood pressure, and level of consciousness show whether the episode is easing. Yesterday's weight, the pedal edema grade, and the time of the next oral diuretic do not show whether air is moving better right now. Takeaway: Sit the client up, give oxygen, and call now for pink froth and gasping, and do not lay the client flat or pour in fluid.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -1246,22 +1246,22 @@
       {
         "id": "a2",
         "text": "Apply oxygen and notify the provider now.",
-        "rationale": "The saturation is low and the picture is acute. Oxygen and a call both happen."
+        "rationale": "The oxygen saturation is 86 percent on room air, and the client is gasping with pink froth. Oxygen and a call both happen now."
       },
       {
         "id": "a3",
         "text": "Lay the client flat and open the intravenous fluid wide.",
-        "rationale": "Flat position and a fluid load worsen pulmonary edema."
+        "rationale": "A flat position and a wide-open fluid line worsen pulmonary edema. Those steps are reasonable for hypotension from fluid loss, when the lungs are clear."
       },
       {
         "id": "a4",
-        "text": "Tell the client the fear is silly and walk away.",
-        "rationale": "The fear is part of air hunger. Leaving is unsafe."
+        "text": "Have the client rest 30 minutes before deciding if oxygen is needed.",
+        "rationale": "The client is already gasping and coughing pink froth, so oxygen and help happen now. A rest before oxygen is reasonable for mild shortness of breath with a normal saturation and clear lungs."
       },
       {
         "id": "a5",
-        "text": "Wait to see if the froth stops before telling anyone.",
-        "rationale": "Pink froth is not watched from the hallway."
+        "text": "Start a nebulizer and recheck the cough after the treatment.",
+        "rationale": "A nebulizer does not clear fluid from the alveoli, and waiting through it delays help. A nebulized bronchodilator is reasonable for bronchospasm when the sputum is not pink and frothy."
       }
     ],
     "conditions": [
@@ -1272,18 +1272,18 @@
       },
       {
         "id": "c2",
-        "text": "A calm need for a sleeping pill only",
-        "rationale": "A sleeping pill does not clear the lungs and can slow breathing."
+        "text": "A panic attack that should settle without oxygen.",
+        "rationale": "Panic can look frightening, but pink froth and a low saturation are fluid in the lungs. A quiet room without oxygen is reasonable for anxiety when the saturation and the breath sounds are normal."
       },
       {
         "id": "c3",
         "text": "Dehydration that needs a rapid fluid bolus",
-        "rationale": "The lungs are wet, not dry."
+        "rationale": "The lungs are wet, not dry. A fluid bolus is reasonable for dehydration when the lungs are clear and the blood pressure is low."
       },
       {
         "id": "cnear",
-        "text": "A long-standing problem that does not explain today's sudden change",
-        "rationale": "A chronic diagnosis does not, by itself, account for the new emergency."
+        "text": "Chronic heart failure unchanged from the usual baseline.",
+        "rationale": "Chronic heart failure is the background, not the cause of sudden pink froth. Routine heart-failure care is reasonable when breathing matches the client's baseline."
       }
     ],
     "parameters": [
@@ -1299,18 +1299,18 @@
       },
       {
         "id": "p3",
-        "text": "The television volume",
-        "rationale": "Volume is not a clinical measure."
+        "text": "Body weight compared with yesterday morning.",
+        "rationale": "Daily weight tracks fluid over a day, but it does not show whether this episode is easing right now. Weight is a useful check once the client is stable."
       },
       {
         "id": "p4",
-        "text": "Whether the bassinet card was filled out at admission",
-        "rationale": "That detail does not show whether this problem is resolving."
+        "text": "Pedal edema grade compared with the admission exam.",
+        "rationale": "Ankle swelling does not show whether air is moving better during acute pulmonary edema. Edema grading is reasonable for chronic fluid overload when the client is not gasping."
       },
       {
         "id": "plater",
-        "text": "The date of the next routine clinic visit",
-        "rationale": "A future routine visit does not show whether this acute problem is easing."
+        "text": "The time the next oral diuretic is scheduled.",
+        "rationale": "The next oral diuretic time does not show whether breathing is improving now. It matters for the routine plan after the acute episode is controlled."
       }
     ],
     "correct": {
@@ -1349,7 +1349,7 @@
       "graft"
     ],
     "stem": "The nurse is caring for this client. After an arterial bypass to the leg, the foot is warm, pink, and slightly swollen, and the pedal pulse matches the pulse felt in the procedure room. What does this most likely mean?",
-    "rationale": "A warmer, pinker foot with a pulse that is still there is the expected result of restored flow. A newly cold, pale, painful foot or a lost pulse is the finding that is reported at once.",
+    "rationale": "A warm, pink, slightly swollen foot with a pedal pulse that matches the pulse felt in the procedure room means flow through the graft is reaching the foot, and the nurse keeps checking the pulse and the site. Slight swelling does not mean the graft is too narrow. Bed rest until the swelling is gone is not required. Spacing pulse checks out to the next shift, because the foot is warm now, misses a later loss of the pulse. Takeaway: A warm pink foot with a stable pulse means the graft is reaching the foot, and the pulse checks continue.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -1368,18 +1368,18 @@
       },
       {
         "id": "b",
-        "text": "The graft has clotted because the foot is no longer pale.",
-        "rationale": "Clotting makes the foot cold, pale, and pulseless, not warm and pink."
+        "text": "The slight swelling means the graft is too narrow, so prepare a return to the procedure room.",
+        "rationale": "Slight swelling with a warm pink foot and a stable pulse is expected new flow, not graft failure. A return to the procedure room is reasonable when the foot becomes cold, pale, or pulseless."
       },
       {
         "id": "c",
-        "text": "Swelling of any amount means the client must not walk for a month.",
-        "rationale": "A month of no walking is not the conclusion from slight swelling with a good pulse."
+        "text": "Keep the client on bed rest until the slight swelling is completely gone.",
+        "rationale": "Slight swelling with a good pulse is not a reason for bed rest. Bed rest is reasonable if the pulse is lost or the surgeon orders it for a different graft problem."
       },
       {
         "id": "d",
-        "text": "Stop all pulse checks because one warm foot ends the watch.",
-        "rationale": "Pulses are still compared. A later loss is an emergency."
+        "text": "Check the pedal pulse once on the next shift, because a warm foot now means later checks can be daily.",
+        "rationale": "A later loss of the pulse is an emergency, so checks continue at the ordered frequency. Wider spacing is reasonable only after the surgeon writes that plan for a stable graft."
       }
     ],
     "correct": "a"
@@ -1395,7 +1395,7 @@
       "tamponade"
     ],
     "stem": "The nurse is caring for a client with tamponade who just had fluid removed from the pericardial sac. Which finding shows the procedure helped?",
-    "rationale": "Removing the fluid lets the heart fill again, so blood pressure rises and the signs of tamponade ease. A lower pressure and more distant heart sounds would mean the problem remains.",
+    "rationale": "After fluid is removed from the pericardial sac, a rising blood pressure and less shortness of breath show the heart can fill again. A further fall in blood pressure with neck veins that stand out more means tamponade is continuing. Heart sounds that are harder to hear are a tamponade finding, not relief. Low voltage on the monitor is seen with fluid around the heart, not proof the fluid is gone. Takeaway: A successful pericardial tap shows up as a higher blood pressure and easier breathing, not as more signs of tamponade.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -1415,17 +1415,17 @@
       {
         "id": "b",
         "text": "Blood pressure falls further and neck veins stand out more.",
-        "rationale": "That is ongoing tamponade, not relief."
+        "rationale": "A lower pressure and more distended neck veins mean the tamponade is continuing, not that the tap worked. Those signs are the reason to call, not the signs of relief."
       },
       {
         "id": "c",
         "text": "Heart sounds become harder to hear than before the procedure.",
-        "rationale": "Muffled sounds are a tamponade finding, not a sign of success."
+        "rationale": "Harder-to-hear heart sounds are a tamponade finding, not a sign the procedure helped. Muffled sounds are the concern before the fluid is removed."
       },
       {
         "id": "d",
-        "text": "The procedure worked only if the client can jog that afternoon.",
-        "rationale": "Success is hemodynamic. A jog is not the test."
+        "text": "Low voltage on the monitor is the sign that the fluid around the heart was removed.",
+        "rationale": "Low voltage is a finding seen with fluid around the heart, not proof the fluid is gone. Success here is a rising blood pressure and easier breathing. Voltage is read with the rest of the picture, not used alone."
       }
     ],
     "correct": "a"
@@ -1441,8 +1441,8 @@
       "metformin",
       "contrast"
     ],
-    "stem": "The nurse is caring for a client who takes metformin is scheduled for a contrast procedure. Which plan is sound?",
-    "rationale": "Whether to hold metformin depends on kidney function and the prescriber's plan for that procedure. A single rule of holding it a day before and two days after for every person is not used.",
+    "stem": "The nurse is caring for a client who takes metformin and is scheduled for a contrast procedure. Which plan is best?",
+    "rationale": "For a client who takes metformin and is scheduled for a contrast procedure, the nurse follows the order based on kidney function and does not apply one hold window to every client. Holding the drug for 24 hours before and 48 hours after in every adult, regardless of kidney function, is the outdated rule. Extra water does not replace that kidney-based decision. An older normal creatinine does not let the nurse give the morning dose and skip telling the team that contrast was given. Takeaway: Hold or give metformin around contrast according to kidney function and the prescriber's plan for that client, not a single clock for everyone.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -1462,17 +1462,17 @@
       {
         "id": "b",
         "text": "Hold it for 24 hours before and 48 hours after in every adult, regardless of kidney function.",
-        "rationale": "That blanket window is the outdated rule."
+        "rationale": "One hold window for every adult, regardless of kidney function, is the outdated rule. Holding around a contrast study is reasonable when the prescriber's plan for that client's kidneys says to hold it."
       },
       {
         "id": "c",
-        "text": "Double the metformin dose the morning of the scan so the glucose stays low.",
-        "rationale": "A double dose is not preparation for contrast."
+        "text": "Give the usual morning dose with extra water, because hydration alone makes the contrast safe.",
+        "rationale": "Hydration does not replace the kidney-based decision about holding metformin. Extra water is reasonable when the prescriber has ordered it as part of that client's contrast plan."
       },
       {
         "id": "d",
-        "text": "Contrast and kidney history do not matter for this drug.",
-        "rationale": "The kidneys clear the drug, and contrast is a kidney stress. The history matters."
+        "text": "Give the morning dose if an older creatinine was normal, and do not report that contrast was given.",
+        "rationale": "A normal older creatinine does not let the nurse skip the prescriber's plan, and the procedure still has to be communicated. Continuing the drug is reasonable only when the kidney-based order says to give it."
       }
     ],
     "correct": "a"
@@ -1488,7 +1488,7 @@
       "raynaud"
     ],
     "stem": "The nurse is caring for a client with Raynaud phenomenon who is learning finger protection. For each instruction, select every judgment that applies.",
-    "rationale": "Cold and nicotine trigger the spasm. Gloves and stopping smoking are taught. A high heating pad on numb fingers can burn. A sore or a color change that does not recover is reported. The attack starts pale or blue, not warm and red.",
+    "rationale": "Stopping smoking and wearing gloves in the cold are taught, because nicotine and cold trigger the spasm. A fingertip sore or a pale finger that does not recover is taught as a reason to report, because tissue may be injured. A heating pad on high on numb fingers is the wrong instruction, because numb skin burns. Reporting the glove teaching as an error, or teaching high heat as protection, reverses the plan. Takeaway: Teach gloves and stopping smoking, have the client report a sore or a color change that does not recover, and do not put high heat on numb fingers.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -1517,17 +1517,17 @@
       {
         "id": "gloves",
         "text": "Stop smoking and wear gloves in the cold",
-        "rationale": "Both nicotine and cold trigger attacks. Both actions are taught."
+        "rationale": "Stopping smoking and wearing gloves in the cold are both taught. They are not errors, and they are not only a reportable injury. The report column is for a sore or a color change that does not recover."
       },
       {
         "id": "sore",
         "text": "A fingertip sore or a pale finger that does not recover",
-        "rationale": "A lasting color change or a sore can mean tissue injury and is reported."
+        "rationale": "A fingertip sore or a pale finger that does not recover can mean tissue injury, so it is taught and reported. It is not dismissed as ordinary teaching with no call, and high heat is not the response."
       },
       {
         "id": "heat",
         "text": "Put a heating pad on high on numb fingers",
-        "rationale": "Numb skin burns. High heat is the wrong instruction."
+        "rationale": "A heating pad on high on numb fingers can burn skin the client cannot feel, so the instruction is wrong. Gloves and a report of a nonhealing sore are the actions that belong in the plan."
       }
     ],
     "correct": {
@@ -1555,7 +1555,7 @@
       "vagal"
     ],
     "stem": "The nurse is caring for a client who strains hard on the bedpan two days after a myocardial infarction, then feels lightheaded and the heart rate slows. What happened?",
-    "rationale": "Bearing down stimulates the vagus nerve and can slow the heart. After an infarction the nurse helps the client avoid hard straining, with the bowel plan and positioning already ordered. The slow rate is assessed, not ignored.",
+    "rationale": "Hard straining on the bedpan raised vagal tone and slowed the heart. The nurse assesses the client and helps prevent another hard strain. Blaming the pain medicine and skipping a check ignores the timing with the strain. Bearing down again can slow the rate further. Documenting the slowdown and keeping the same bowel plan leaves the strain in place. Takeaway: Bearing down can slow the heart through the vagus nerve, so assess the client and make another hard strain less likely.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -1574,18 +1574,18 @@
       },
       {
         "id": "b",
-        "text": "Straining always speeds the heart, so a slow rate means the monitor is wrong without looking.",
-        "rationale": "Vagal straining slows the rate. The client is still looked at."
+        "text": "The slower rate is from the pain medicine, so no further check of the client is needed.",
+        "rationale": "Pain medicine does not explain a slowdown that starts as the client bears down. Linking a rate change to a recent dose is reasonable when the client did not just strain and the timing matches the dose."
       },
       {
         "id": "c",
-        "text": "A slow rate after straining is treated by having the client strain harder.",
-        "rationale": "More straining can slow the rate further."
+        "text": "Have the client bear down again to bring the heart rate back up.",
+        "rationale": "More straining can increase vagal tone and slow the rate further. Bearing down is sometimes used for a fast stable rhythm, which is the opposite problem."
       },
       {
         "id": "d",
-        "text": "This response means the infarction has fully healed.",
-        "rationale": "A vagal slowdown is not proof of healing."
+        "text": "Document the slowdown and keep the same bowel plan, with no change in positioning.",
+        "rationale": "The rate is assessed, and hard straining should be made less likely, not left as it is. An unchanged bowel plan is reasonable when the client is not straining and the rate is at baseline."
       }
     ],
     "correct": "a"
@@ -1601,7 +1601,7 @@
       "cardioversion"
     ],
     "stem": "The nurse is caring for a client who is being prepared for a synchronized cardioversion of a fast rhythm, and is still awake with a pulse. Which preparation is correct?",
-    "rationale": "Synchronized mode must be on so the shock avoids the vulnerable part of the cycle. Oxygen is moved away from the pads at the moment of the shock because of fire risk. The starting energy depends on the device and the rhythm, so no single joule number is taught. Holding digoxin for a fixed number of hours is not a universal rule.",
+    "rationale": "For synchronized cardioversion of a fast rhythm in a client who is awake with a pulse, sync stays on, oxygen is moved away from the chest for the shock, and medicines follow the order. The nurse does not memorize one energy number. Turning sync off is defibrillation, used for a pulseless chaotic rhythm. Leaving the oxygen mask on the chest during the shock is a fire risk. Holding digoxin for 48 hours before every cardioversion is not a universal rule. Takeaway: Keep sync on, move oxygen away from the pads for the shock, and follow the order for energy and medicines.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -1620,18 +1620,18 @@
       },
       {
         "id": "b",
-        "text": "Turn sync off so the shock lands at a random time.",
-        "rationale": "Sync off is defibrillation, not synchronized cardioversion of a perfusing rhythm."
+        "text": "Turn sync off, because an awake client with a pulse is shocked the same way as a client in ventricular fibrillation.",
+        "rationale": "Sync off is defibrillation, which is for a pulseless chaotic rhythm. Synchronized mode stays on for a client who still has a pulse."
       },
       {
         "id": "c",
-        "text": "Leave a high-flow oxygen mask lying on the chest during the shock.",
-        "rationale": "Oxygen near a spark is a fire risk."
+        "text": "Leave the oxygen mask on the chest during the shock so the client does not desaturate.",
+        "rationale": "Oxygen near the pads can ignite during the shock. Keeping oxygen available is reasonable before and after the shock, once it has been moved away from the chest for the shock itself."
       },
       {
         "id": "d",
-        "text": "Always hold digoxin for 48 hours, even if the prescriber did not order that.",
-        "rationale": "A 48-hour hold is not a universal rule. The prescriber decides."
+        "text": "Hold the morning digoxin for 48 hours before the shock, because every cardioversion requires that hold.",
+        "rationale": "A fixed 48-hour digoxin hold is not a universal rule. Holding a dose is reasonable when the prescriber writes that hold for this client."
       }
     ],
     "correct": "a"
@@ -1647,7 +1647,7 @@
       "cardioversion"
     ],
     "stem": "A synchronized cardioversion just delivered its shock. The client is still being monitored. Place the nurse's next actions in order.",
-    "rationale": "After a shock, the airway and breathing are checked first, then the rhythm and the pulse, then the skin where the pads were. A stable-looking screen does not replace looking at the client.",
+    "rationale": "Right after a synchronized shock, the nurse looks at chest rise and listens for breathing, then feels a pulse and looks at the monitor, then checks the blood pressure, and only then looks at the pad sites for burns and documents. Checking the skin or the record before breathing and a pulse leaves an airway problem unseen. A stable-looking screen does not replace looking at the client. Takeaway: After a shock, confirm breathing first, then pulse and rhythm, then blood pressure, and check the pad sites after the client is stable.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -1662,22 +1662,22 @@
       {
         "id": "a",
         "text": "Look at the chest rise and listen for breathing.",
-        "rationale": "Airway and breathing are the first check after a shock and sedation."
+        "rationale": "Airway and breathing are the first check after a shock and sedation. Skin and paperwork wait until the client is breathing."
       },
       {
         "id": "b",
         "text": "Feel a pulse and look at the monitor.",
-        "rationale": "The rhythm and a pulse tell whether the shock worked and whether output returned."
+        "rationale": "The rhythm and a pulse tell whether the shock worked and whether output returned. They are checked once breathing is confirmed, not before the chest is seen."
       },
       {
         "id": "c",
         "text": "Check the blood pressure.",
-        "rationale": "Pressure shows whether the new rhythm is perfusing."
+        "rationale": "Blood pressure shows whether the new rhythm is perfusing. It follows the pulse and the monitor, and it comes before the skin check."
       },
       {
         "id": "d",
         "text": "Look at the pad sites for burns, then document.",
-        "rationale": "Skin is checked after the client is breathing and has a pulse. Paperwork is last."
+        "rationale": "Pad sites are checked for burns after the client is breathing and has a pulse and a pressure. Documenting first would delay those checks."
       }
     ],
     "correct": [
@@ -1698,7 +1698,7 @@
       "valve"
     ],
     "stem": "The nurse is reviewing the client record. For each structural heart problem, choose the description that applies.",
-    "rationale": "Mitral stenosis is a tight valve between the left atrium and the left ventricle. Aortic regurgitation lets blood leak back into the left ventricle after it has been ejected. Neither description is a hole between the ventricles.",
+    "rationale": "Mitral stenosis is a narrowed opening between the left atrium and the left ventricle. Aortic regurgitation means the aortic valve does not close, so blood leaks back into the left ventricle. A ventricular septal defect is a hole between the two ventricles, not a tight or leaky valve. Calling mitral stenosis a leak, aortic regurgitation a hole, or the septal defect a valve problem mixes the structures. Takeaway: Mitral stenosis is a tight left-sided opening, aortic regurgitation is a leak back into the left ventricle, and a ventricular septal defect is a hole between the ventricles.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -1727,17 +1727,17 @@
       {
         "id": "mitral",
         "text": "Mitral stenosis",
-        "rationale": "The mitral valve sits between the left atrium and the left ventricle. Stenosis means that opening is tight."
+        "rationale": "The mitral valve sits between the left atrium and the left ventricle, and stenosis means that opening is tight. It is not a leaky aortic valve and it is not a hole between the ventricles."
       },
       {
         "id": "aortic",
         "text": "Aortic regurgitation",
-        "rationale": "If the aortic valve fails to close, ejected blood returns to the left ventricle."
+        "rationale": "If the aortic valve fails to close, ejected blood returns to the left ventricle. That is not a narrowed mitral opening and it is not a hole between the ventricles."
       },
       {
         "id": "septal",
         "text": "Ventricular septal defect",
-        "rationale": "This is a hole in the wall between the ventricles, not a valve that is tight or leaky."
+        "rationale": "A ventricular septal defect is a hole in the wall between the ventricles. It is not a tight mitral valve and it is not an aortic valve that fails to close."
       }
     ],
     "correct": {

@@ -11,7 +11,7 @@
       "urine-output"
     ],
     "stem": "Four adult clients need the nurse. Who should be seen first?",
-    "rationale": "Twenty milliliters of urine in four hours after surgery, without a full bladder, is a perfusion problem until proven otherwise. The other needs are real but not immediate.",
+    "rationale": "The nurse sees first the client 8 hours after abdominal surgery who has 20 mL of urine in 4 hours and no bladder distention, because that output is far too low and is a perfusion problem until proven otherwise. A client who is walking, joking, and waiting for a discharge signature can wait. Incisional pain at 5 out of 10 with an oral analgesic due is treated after the low output is assessed. A stable dressing due in about two hours is not the first stop. Takeaway: Very low urine output after surgery, without a full bladder, is seen before discharge paperwork, due oral pain medicine, or a later dressing.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -32,17 +32,17 @@
       {
         "id": "paper",
         "text": "A client who is walking, joking, and waiting for a routine discharge signature.",
-        "rationale": "Discharge paperwork can wait behind a client who is not making urine."
+        "rationale": "Discharge paperwork for a client who is walking and joking can wait. That signature is the right task after the client with almost no urine is safe."
       },
       {
         "id": "magazine",
-        "text": "A client who asked an hour ago for a magazine.",
-        "rationale": "A magazine is comfort, not a first assessment."
+        "text": "A client with incisional pain rated 5 out of 10 whose oral analgesic is due now.",
+        "rationale": "Pain at 5 out of 10 should be treated, but very low urine output after surgery is assessed first. The analgesic is given once the client who is not making urine has been seen."
       },
       {
         "id": "dress",
-        "text": "A stable client whose dressing change is due in two hours.",
-        "rationale": "A later dressing on a stable client is not the priority."
+        "text": "A stable client whose scheduled dressing change is due in about two hours.",
+        "rationale": "A dressing due in about two hours on a stable client is not the first stop. It is reasonable once the immediate perfusion problem is being handled."
       }
     ]
   },
@@ -58,7 +58,7 @@
       "heparin"
     ],
     "stem": "The charge nurse is assigning clients. A new graduate has not completed the check-off for managing a heparin infusion. Which assignment is appropriate?",
-    "rationale": "The heparin infusion goes to a nurse who has been checked off to manage it. The new graduate can take a stable client within the skills already verified. Interest is not the same as competence.",
+    "rationale": "A heparin infusion goes to a nurse who is checked off to manage it. The new graduate who has not completed that check-off takes a stable client. Staying nearby does not replace the check-off. An assistive person reading the lab so the new graduate can change the rate still puts the rate change with someone who is not checked off. Holding the infusion for the shift because no checked-off nurse is free stops an ordered anticoagulant for staffing. Takeaway: Assign a heparin infusion only to a nurse who is checked off to manage it.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -78,18 +78,18 @@
       },
       {
         "id": "new",
-        "text": "Give the heparin infusion to the new graduate because they said it looks interesting.",
-        "rationale": "Interest does not replace the check-off."
+        "text": "Assign the heparin infusion to the new graduate and stay nearby in case the lab calls.",
+        "rationale": "Staying nearby does not replace the check-off for managing the infusion. Being nearby is reasonable when the new graduate is doing a skill they are already checked off to perform."
       },
       {
         "id": "uap",
-        "text": "Ask an assistive person to adjust the heparin rate when the lab calls.",
-        "rationale": "Titration is not delegated to assistive personnel."
+        "text": "Have an assistive person read the new lab result aloud so the new graduate can change the heparin rate.",
+        "rationale": "The new graduate is not checked off to change the rate, and the assistive person does not take that role. Reading a number aloud is reasonable when a checked-off nurse decides the rate change."
       },
       {
         "id": "skip",
-        "text": "Turn the infusion off for the shift so nobody has to manage it.",
-        "rationale": "Stopping an ordered infusion to make the assignment easier is not safe."
+        "text": "Hold the heparin infusion for the shift because no checked-off nurse is free, and restart it tonight.",
+        "rationale": "Stopping an ordered anticoagulant to make the assignment easier leaves the client unprotected. Holding the infusion is reasonable when the prescriber orders a hold for bleeding or another clinical reason."
       }
     ]
   },
@@ -105,7 +105,7 @@
       "consent"
     ],
     "stem": "An 8-year-old offers to interpret a surgical consent for a parent who does not speak the nurse's language. Which actions should the nurse take?",
-    "rationale": "Consent needs a qualified interpreter. A child does not interpret the risks and alternatives. The provider still explains the procedure before anyone signs. The child may stay for comfort if the parent wants that.",
+    "rationale": "An 8-year-old does not interpret a surgical consent. The nurse calls a qualified interpreter, and the provider explains the procedure, alternatives, and risks before the parent signs. Letting the child interpret because of earlier clinic visits, using a general phone translation app, having the parent sign now and hear alternatives after the operation, or asking the nurse to list the risks and obtain the signature all skip informed consent. The child may stay for comfort if the parent wants that. Takeaway: Use a qualified interpreter, and have the provider explain risks and alternatives before anyone signs.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -133,13 +133,13 @@
           },
           {
             "id": "child",
-            "text": "lets the child interpret the risks so the schedule stays on time",
-            "rationale": "Speed does not make a child an appropriate interpreter for consent."
+            "text": "lets the child interpret because the child has translated at earlier clinic visits",
+            "rationale": "Earlier visits do not make a child a qualified interpreter for surgical consent. A child may help with simple comfort requests when the parent agrees, not with risks and alternatives."
           },
           {
             "id": "skip",
-            "text": "skips the explanation and points to the signature line",
-            "rationale": "A signature without understanding is not informed consent."
+            "text": "uses a general phone translation app instead of a qualified interpreter",
+            "rationale": "A general phone app is not a qualified interpreter for consent. An approved interpreter service is reasonable when the facility has designated it for consent conversations."
           }
         ]
       },
@@ -159,13 +159,13 @@
           },
           {
             "id": "later",
-            "text": "waits until after surgery to mention the alternatives",
-            "rationale": "Alternatives are discussed before the procedure, not after."
+            "text": "asks the parent to sign now and discusses alternatives after the operation",
+            "rationale": "Alternatives have to be understood before the signature. A talk after surgery is reasonable for recovery questions once consent is already informed."
           },
           {
             "id": "nurse",
-            "text": "asks the nurse to invent the risk list and sign for the parent",
-            "rationale": "The nurse does not invent the consent discussion or sign in the parent's place."
+            "text": "asks the nurse to list the risks in the nurse's own words and obtain the signature",
+            "rationale": "The nurse does not create the risk list or take the parent's place. The nurse may support the conversation after the provider has explained it through a qualified interpreter."
           }
         ]
       },
@@ -191,7 +191,7 @@
       "confidentiality"
     ],
     "stem": "In a crowded elevator, two staff members say a client's full name and a new test result. What should the nurse who hears them do?",
-    "rationale": "The conversation stops. Details wait for a private place. Adding more information in the elevator makes the breach worse.",
+    "rationale": "Names and test results spoken in a crowded elevator are stopped, and the nurse says the details belong in a private place. Lowering the voice and finishing the results, waiting until the elevator is moving, or letting the talk continue because both people work for the hospital still discloses information where others can hear it. Takeaway: Stop a conversation that names a client and a result in a public place, and move it to a private setting.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -211,18 +211,18 @@
       },
       {
         "id": "add",
-        "text": "Add the room number and the rest of the results so the story is complete.",
-        "rationale": "More detail in a crowd increases the breach."
+        "text": "Lower your voice and finish the results, because the information is clinically important.",
+        "rationale": "A quieter voice in a crowded elevator is still a public disclosure. A lowered voice is reasonable in a private work room with only the care team present."
       },
       {
         "id": "laugh",
-        "text": "Laugh and repeat the name so everyone on the elevator can hear the joke.",
-        "rationale": "Turning a client's result into a joke is a privacy violation."
+        "text": "Wait until the elevator is moving, then continue, because visitors rarely listen.",
+        "rationale": "Visitors and other staff can still hear names and results. Continuing the discussion is reasonable in a closed room used for report."
       },
       {
         "id": "ignore",
-        "text": "Ignore it because elevators are not really public.",
-        "rationale": "A crowded elevator is a public place. The talk stops."
+        "text": "Let the conversation continue, because both staff members work for the hospital.",
+        "rationale": "Employment alone is not a need to know, and the elevator is not private. Sharing is reasonable when both people are assigned to the client and the setting is private."
       }
     ]
   },
@@ -237,7 +237,7 @@
       "consent"
     ],
     "stem": "A capacitated client is about to sign a consent the provider explained yesterday. The client now asks, 'What happens to me if I refuse?' The nurse does not know the clinical answer. What should the nurse do?",
-    "rationale": "A new question about refusing must be answered by the provider before the signature. The nurse does not guess and does not push the pen.",
+    "rationale": "When a capacitated client asks what happens if they refuse, and the nurse does not know the clinical answer, signing stops and the provider answers that question. Answering from general knowledge so the transporter is not delayed, having the client sign now and discuss refusal after the procedure, or asking a family member to decide and sign if the client is unsure all skip the client's question. Takeaway: A question about refusing is answered by the provider before a capacitated client signs.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -257,18 +257,18 @@
       },
       {
         "id": "guess",
-        "text": "Guess at the outcome of refusing so the schedule stays on time.",
-        "rationale": "A guessed risk is not informed consent."
+        "text": "Answer from general knowledge of the procedure so the client can sign before the transporter arrives.",
+        "rationale": "A general answer is not the informed explanation of what happens if the client refuses. Teaching from general knowledge is reasonable after the provider has answered that question."
       },
       {
         "id": "sign",
-        "text": "Say, 'Just sign, and we can talk about refusing after the procedure.'",
-        "rationale": "The question has to be answered before the signature, not after the procedure."
+        "text": "Have the client sign now, and ask the provider to discuss refusal if questions remain after the procedure.",
+        "rationale": "A question about refusing has to be answered before the signature. A later talk is reasonable for recovery questions after informed consent is complete."
       },
       {
         "id": "family",
-        "text": "Have a relative sign while the client is still asking the question.",
-        "rationale": "A capacitated client's question is not solved by someone else's signature."
+        "text": "Ask a family member to help decide, and have that person sign if the client is still unsure.",
+        "rationale": "A capacitated client decides and signs. Family support is reasonable when the client wants them present and the client is the one who signs."
       }
     ]
   },
@@ -284,7 +284,7 @@
       "dnr"
     ],
     "stem": "A capacitated client has an old do-not-resuscitate paper and now says, 'I changed my mind. If I stop breathing, I want resuscitation.' What should the nurse do?",
-    "rationale": "A capacitated client can change an earlier decision. The nurse documents the current wish and notifies the provider. The old paper does not override what the client is saying now.",
+    "rationale": "A capacitated client can revoke an old do-not-resuscitate paper. The nurse documents the current wish to be resuscitated and notifies the provider so the plan matches it. Following the old paper, asking a relative to decide, or leaving the old order until the next care conference ignores what the client is saying now. Takeaway: Document a capacitated client's current wish and notify the provider, because an old paper does not override it.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -305,17 +305,17 @@
       {
         "id": "old",
         "text": "Follow the old paper and ignore what the client just said.",
-        "rationale": "An old document does not beat a current decision by a capacitated client."
+        "rationale": "An old document does not override what a capacitated client is saying now. Following the existing order is reasonable when the client still agrees with it."
       },
       {
         "id": "family",
-        "text": "Ask a relative to decide because papers cannot be changed.",
-        "rationale": "The client is capacitated. A relative does not overrule them, and papers can be changed."
+        "text": "Ask a relative to decide which paper to follow, because a bedside comment should not change the chart.",
+        "rationale": "A capacitated client's current decision changes the plan, and a relative does not choose for them. Asking family is reasonable when the client lacks capacity and no current decision can be obtained."
       },
       {
         "id": "secret",
-        "text": "Keep the new wish unspoken so the old order stays convenient.",
-        "rationale": "Hiding a change in wishes is not advocacy."
+        "text": "Leave the old order in place for this shift and mention the comment at the next care conference.",
+        "rationale": "A wish to be resuscitated cannot wait for a later conference. A care conference is reasonable for goals that are not an immediate code-status change."
       }
     ]
   },
@@ -332,7 +332,7 @@
       "advocacy"
     ],
     "stem": "The nurse is caring for a client who needs daily insulin, is ready for discharge, and says, 'I cannot pay for any insulin, so I will skip it.' Which actions, condition, and parameters should the nurse choose?",
-    "rationale": "Leaving with no way to get insulin is an unsafe discharge. The nurse involves the access or social-work team and teaches when to seek care. Samples with a plan to skip doses are not a discharge plan.",
+    "rationale": "A client who needs daily insulin and cannot pay for it has no access to a needed medicine at discharge. The nurse contacts social work or the medication-access team before discharge and teaches signs of high and low glucose and when to seek care. Agreeing that skipping insulin is reasonable, handing over two sample pens and saying to stop when they run out, or discharging now and telling the client to call if the pharmacy cannot fill the insulin all leave the client without a continuing supply. Diet alone, plate-method teaching as the first step, and long-standing diabetes with no new problem do not describe today's barrier. A source of insulin identified before discharge, and the client stating when to seek care, are the outcomes that matter. Yesterday's glucose, naming the hospital label, and a routine visit already booked do not put insulin in the home tonight. Takeaway: Do not discharge a client who needs insulin until there is a real way to get the next doses, and teach when to seek care.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -357,17 +357,17 @@
       {
         "id": "skip",
         "text": "Agree that skipping insulin is reasonable if money is tight.",
-        "rationale": "Skipping a needed insulin is not a safe plan the nurse endorses."
+        "rationale": "The nurse does not endorse skipping a needed insulin. Supporting a client's preference is reasonable when the preference is safe and another plan is not required."
       },
       {
         "id": "samples",
         "text": "Hand over two sample pens and say to stop when they run out.",
-        "rationale": "A couple of samples without a next source leaves the same gap."
+        "rationale": "A couple of sample pens without a next source leaves the same gap when they run out. Samples are reasonable as a bridge when a continuing source is already identified."
       },
       {
         "id": "bed",
-        "text": "Discharge immediately because the bed is needed.",
-        "rationale": "Bed pressure does not erase an unsafe medication plan."
+        "text": "Discharge now and tell the client to call if the pharmacy cannot fill the insulin.",
+        "rationale": "A callback after discharge leaves the client without insulin in the meantime. A clinic call is reasonable once a real supply of insulin is already arranged."
       }
     ],
     "conditions": [
@@ -378,18 +378,18 @@
       },
       {
         "id": "cure",
-        "text": "Diabetes that is already cured",
-        "rationale": "Needing daily insulin means the condition is not cured."
+        "text": "Diabetes that diet alone will control after discharge.",
+        "rationale": "The client needs daily insulin, so diet alone is not the discharge plan. Diet teaching is reasonable together with a way to obtain the insulin, not instead of it."
       },
       {
         "id": "diet",
-        "text": "A request to review tomorrow's menu",
-        "rationale": "Menu planning waits. It is not the parameter for this emergency."
+        "text": "Plate-method teaching that must come before every other step.",
+        "rationale": "Meal teaching does not solve the inability to obtain insulin. It is reasonable once access to the medicine is being arranged."
       },
       {
         "id": "cnear",
-        "text": "A long-standing problem that does not explain today's sudden change",
-        "rationale": "A chronic diagnosis does not, by itself, account for the new emergency."
+        "text": "Long-standing diabetes with no new problem to solve today.",
+        "rationale": "The diagnosis is chronic, but the new barrier is having no insulin at home. Routine follow-up is reasonable when the client already has a supply."
       }
     ],
     "parameters": [
@@ -405,18 +405,18 @@
       },
       {
         "id": "shoe",
-        "text": "The time of tomorrow's routine laboratory draw",
-        "rationale": "A routine draw tomorrow does not show that today's problem is solved."
+        "text": "The fasting glucose recorded on yesterday's flow sheet.",
+        "rationale": "Yesterday's glucose does not show that the client can obtain insulin after discharge. A recent glucose is useful once the supply problem is solved."
       },
       {
         "id": "tv",
-        "text": "Whether the television in the room turns on",
-        "rationale": "The television does not show that the plan is safe."
+        "text": "Whether the client can name the insulin brand on the hospital label.",
+        "rationale": "Naming the hospital label does not mean the client can obtain the next doses. Identifying the medicine is one teaching point after a supply source is in place."
       },
       {
         "id": "plater",
-        "text": "The date of the next routine clinic visit",
-        "rationale": "A future routine visit does not show whether this acute problem is easing."
+        "text": "Whether a routine clinic visit is already booked within the month.",
+        "rationale": "A future visit does not provide insulin for tonight. Booking follow-up is reasonable after a source of insulin is identified."
       }
     ],
     "correct": {
@@ -443,7 +443,7 @@
       "float"
     ],
     "stem": "An experienced newborn-nursery nurse is floated to the medical-surgical unit. Which client is the best assignment?",
-    "rationale": "The float nurse gets the most stable client and a resource person. A new tracheostomy the nurse has never managed stays with an experienced medical-surgical nurse.",
+    "rationale": "An experienced newborn-nursery nurse floated to medical-surgical care gets a stable client whose care is familiar to any RN, with a medical-surgical nurse named as a resource. A tracheostomy placed two hours ago is not a match for school exposure to chronic airways. A low-dose nitroglycerin infusion is not made safe by a posted titration chart the float nurse has not been checked off to use. A client who is dizzy after a new blood pressure medicine and needs discharge teaching today is not a stable discharge assignment. Takeaway: Give the float nurse the most stable familiar client and a named resource, and keep a fresh airway or an unfamiliar titration with a nurse who is competent in them.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -463,18 +463,18 @@
       },
       {
         "id": "trach",
-        "text": "A client with a tracheostomy placed two hours ago, because the float nurse wants a challenge.",
-        "rationale": "A fresh airway the nurse has not managed is not the float assignment."
+        "text": "A client with a tracheostomy placed two hours ago, because the float nurse saw chronic tracheostomies in school.",
+        "rationale": "School exposure to a chronic airway is not preparation for a tracheostomy placed two hours ago. That assignment is reasonable for a nurse who is competent with a fresh airway."
       },
       {
         "id": "drip",
-        "text": "A client on a titrated vasoactive drip the float nurse has never used.",
-        "rationale": "An unfamiliar high-risk drip is not assigned for exposure."
+        "text": "A client on a low-dose nitroglycerin infusion, because the float nurse can follow the posted titration chart.",
+        "rationale": "A posted chart does not make an unfamiliar titration safe. Following a titration plan is reasonable for a nurse who has been checked off on that infusion."
       },
       {
         "id": "all",
-        "text": "Every unstable admission, so the regular staff can rest.",
-        "rationale": "The float is not given the whole unstable group."
+        "text": "The client who is dizzy after a new blood pressure medicine and needs discharge teaching today.",
+        "rationale": "Dizziness after a new blood pressure medicine is not a stable discharge assignment for a float from the nursery. Discharge teaching is reasonable for a stable client when a resource nurse is named."
       }
     ]
   },
@@ -491,7 +491,7 @@
       "records"
     ],
     "stem": "The nurse is reviewing the client record. For each request, select every response that applies. More than one may apply.",
-    "rationale": "A spouse and a curious coworker do not get details the client did not allow. The client can receive their own results and help getting a copy. A required public-health report goes through the official path, not through gossip and not by refusing the report.",
+    "rationale": "A spouse does not receive today's labs when the capacitated client said not to share information with the spouse. The client may hear their own results, and a copy of the record goes through the official records process. A disease the facility is required to report to the health department goes through that official path, not a casual conversation, and it is not refused. A coworker who is not on the team does not get details because the client is a neighbor. Takeaway: Follow the client's limit on sharing, give the client their own results through the records process, and send required public-health reports through the official path.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -520,22 +520,22 @@
       {
         "id": "spouse",
         "text": "A spouse asks for today's labs. The capacitated client said not to share information with the spouse.",
-        "rationale": "The client's limit stands. The spouse does not get the labs in this call."
+        "rationale": "The client's limit stands, so the spouse does not get the labs in this call. Sharing would be appropriate if the client had allowed it or if the spouse were the legal decision maker and the client could not decide."
       },
       {
         "id": "self",
         "text": "The client asks to hear today's results and how to get a copy of the record.",
-        "rationale": "The client may hear their own results, and the copy goes through the records process."
+        "rationale": "The client may hear their own results, and the copy goes through the records process. Handing over the chart in the hallway is not that process. Refusing the client their own results is not the response."
       },
       {
         "id": "health",
         "text": "The health department requests a disease the facility is required to report.",
-        "rationale": "The report follows the official path. It is not a casual conversation and it is not refused."
+        "rationale": "A required health-department report follows the official path. It is not a casual conversation and it is not refused. It is also not an excuse to discuss the client with uninvolved staff."
       },
       {
         "id": "coworker",
         "text": "A coworker who is not on the team wants details because the client is a neighbor.",
-        "rationale": "Curiosity and being a neighbor are not reasons to open the record."
+        "rationale": "Curiosity and being a neighbor are not reasons to open the record. Sharing is appropriate when the coworker is on the team and needs the detail for care."
       }
     ],
     "correct": {
@@ -566,7 +566,7 @@
       "vision"
     ],
     "stem": "The nurse is caring for a client who has a new diagnosis of severe vision loss, can no longer read print, and is going home. Which action should the nurse take before discharge?",
-    "rationale": "A pamphlet the client cannot read is not the plan. The nurse starts the low-vision or occupational-therapy referral the facility uses and teaches safety in a way the client can take in by listening.",
+    "rationale": "Before discharge, a client with new severe vision loss who can no longer read print needs a low-vision or therapy referral started, and safety teaching given out loud rather than by a print pamphlet alone. A small-print pamphlet the client must read at home is not teaching. Reviewing home safety only at the first clinic visit, with no referral before discharge, leaves the client without a plan. Skipping the vision discussion and sending a pamphlet home does not create a safe home setup. Takeaway: Start the low-vision referral and teach safety in a way the client can hear before discharge.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -587,17 +587,17 @@
       {
         "id": "pamphlet",
         "text": "Hand over a small-print pamphlet and ask the client to read it at home.",
-        "rationale": "The client cannot read the print. That is not teaching."
+        "rationale": "The client cannot read the print, so a pamphlet alone is not teaching. Written material is reasonable as a backup when the client can read it or someone reliable will read it with them."
       },
       {
         "id": "later",
-        "text": "Tell the client to figure out home safety after a fall happens.",
-        "rationale": "Waiting for an injury is not a discharge plan."
+        "text": "Review home safety at the first clinic visit, and do not start a referral before discharge.",
+        "rationale": "Waiting for a clinic visit leaves discharge without a plan the client can use. A clinic review is reasonable as follow-up after a referral and spoken teaching are already in place."
       },
       {
         "id": "secret",
-        "text": "Avoid mentioning the vision loss so the client does not feel sad.",
-        "rationale": "Silence does not get the client a referral or a safe home setup."
+        "text": "Skip the vision discussion today so the client can focus on medicines, and send a pamphlet home.",
+        "rationale": "Avoiding the vision loss does not create a safe home plan, and a pamphlet the client cannot read is not teaching. Medicine teaching is reasonable in addition to spoken safety teaching, not instead of it."
       }
     ]
   }

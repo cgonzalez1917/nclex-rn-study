@@ -6,12 +6,21 @@
     "subcategory": "basic-care",
     "difficulty": 3,
     "specialty": "fundamentals",
-    "tags": ["intake", "calculation"],
+    "tags": [
+      "intake",
+      "calculation"
+    ],
     "stem": "The nurse is calculating intake for a client. The IV ran at 50 mL/hr for 6 hours. The client also drank 8 ounces of water. Use 30 mL for each ounce. How many mL is the total intake? Round the final answer to a whole number.",
-    "rationale": "Fifty milliliters per hour for 6 hours is 300 mL. Eight ounces times 30 mL is 240 mL. The total is 540 mL. The oral amount is converted to milliliters before it is added to the IV.",
+    "rationale": "The IV at 50 mL/hr for 6 hours is 300 mL. Eight ounces times the stated 30 mL per ounce is 240 mL. Adding those volumes gives 540 mL. Leaving the oral intake in ounces and adding 8 to 300 misses the conversion the stem requires. Using a drop factor or an hourly pump rate answers a different question than total intake. The oral amount is converted to milliliters before it is added to the IV. Takeaway: Convert every oral volume to milliliters, then add it to the IV volume for the same period.",
     "sources": [
-      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
-      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      },
+      {
+        "label": "NCSBN public examination outline (2026)",
+        "url": "https://www.nclex.com/test-plans"
+      }
     ],
     "unit": "mL",
     "answer": 540,
@@ -26,12 +35,21 @@
     "subcategory": "basic-care",
     "difficulty": 4,
     "specialty": "med-surg",
-    "tags": ["urine-output", "calculation"],
+    "tags": [
+      "urine-output",
+      "calculation"
+    ],
     "stem": "The nurse is caring for a client who weighs 40 kg. The urine collection for 8 hours is 160 mL. How many mL/kg/hr is the output? Round the final answer to 1 decimal place.",
-    "rationale": "One hundred sixty milliliters in 8 hours is 20 mL per hour. Twenty divided by 40 kg is 0.5 mL/kg/hr. The hourly amount is found before it is divided by weight.",
+    "rationale": "One hundred sixty milliliters in 8 hours is 20 mL per hour. Twenty divided by 40 kg is 0.5 mL/kg/hr. Reporting 20 mL/hr skips the weight. Dividing 160 mL by 40 kg without first finding the hourly amount does not give an hourly rate per kilogram. The hourly amount is found before it is divided by weight. Takeaway: Urine in mL/kg/hr is the total volume divided by the hours, then divided by the weight in kilograms.",
     "sources": [
-      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
-      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      },
+      {
+        "label": "NCSBN public examination outline (2026)",
+        "url": "https://www.nclex.com/test-plans"
+      }
     ],
     "unit": "mL/kg/hr",
     "answer": 0.5,
@@ -46,19 +64,44 @@
     "subcategory": "basic-care",
     "difficulty": 3,
     "specialty": "med-surg",
-    "tags": ["mobility", "spine"],
+    "tags": [
+      "mobility",
+      "spine"
+    ],
     "stem": "The nurse is caring for a client who is one day after lumbar spine surgery. Which statement by the client indicates understanding of how to turn in bed?",
-    "rationale": "The shoulders and hips turn together so the spine does not twist. The client does not twist at the waist or sit up by pulling on the side rail with a twisted trunk.",
+    "rationale": "Rolling the shoulders and hips as one piece, with a pillow between the knees, turns the trunk without twisting the lumbar incision. Twisting at the waist and then pulling the hips over strains that incision. Sitting straight up by grabbing the rail and jerking the trunk is not the turning method taught after lumbar surgery. Lying on the stomach and arching the back to stretch the incision loads the surgical spine. A log roll is the protected turn. Twisting, a jerking sit-up, and back-arching are later mobility errors, not the method for the day after this surgery. Takeaway: After lumbar surgery, the shoulders and hips turn together so the spine does not twist.",
     "sources": [
-      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
-      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      },
+      {
+        "label": "NCSBN public examination outline (2026)",
+        "url": "https://www.nclex.com/test-plans"
+      }
     ],
     "correct": "log",
     "options": [
-      {"id": "log", "text": "I will roll my shoulders and hips as one piece, with a pillow between my knees.", "rationale": "Moving the trunk as one piece avoids twisting the surgical spine."},
-      {"id": "twist", "text": "I will twist at the waist and then pull my hips over.", "rationale": "Twisting the waist strains the lumbar incision."},
-      {"id": "sit", "text": "I will sit straight up by grabbing the rail and jerking my trunk.", "rationale": "A jerking sit-up is not the turning method taught after this surgery."},
-      {"id": "prone", "text": "I will lie on my stomach and arch my back to stretch the incision.", "rationale": "Arching the back is not the protected way to move."}
+      {
+        "id": "log",
+        "text": "I will roll my shoulders and hips as one piece, with a pillow between my knees.",
+        "rationale": "Moving the shoulders and hips as one piece, with a pillow between the knees, avoids twisting the lumbar incision. That log roll is the turn taught the day after this surgery."
+      },
+      {
+        "id": "twist",
+        "text": "I will twist at the waist and then pull my hips over.",
+        "rationale": "Twisting at the waist and then pulling the hips over strains the lumbar incision. A twist might be how the client turned before surgery. It is not the protected method now."
+      },
+      {
+        "id": "sit",
+        "text": "I will sit straight up by grabbing the rail and jerking my trunk.",
+        "rationale": "Grabbing the rail and jerking the trunk into a sit-up loads the surgical spine. Sitting up is done by rolling as one piece first, then pushing up without a twist, when the client is ready."
+      },
+      {
+        "id": "prone",
+        "text": "I will lie on my stomach and arch my back to stretch the incision.",
+        "rationale": "Lying prone and arching the back to stretch the incision loads the surgical spine. Stretching that way may be a later therapy goal. It is not how the client turns the day after surgery."
+      }
     ]
   },
   {
@@ -69,28 +112,65 @@
     "difficulty": 4,
     "specialty": "med-surg",
     "step": "recognize-cues",
-    "tags": ["elimination", "retention"],
+    "tags": [
+      "elimination",
+      "retention"
+    ],
     "stem": "The nurse is caring for a client who had pelvic surgery this morning. The bladder is firm above the pubic bone and the client cannot void. Which action should the nurse take first?",
-    "rationale": "The record shows much less urine than the IV intake, and the bladder is full. The nurse follows the order to scan or catheterize for retention. Waiting through the night leaves the bladder distended.",
+    "rationale": "After pelvic surgery the bladder is firm above the pubic bone, urine output is 40 mL against 800 mL of IV intake, and the client cannot void, so this is retention until it is relieved. The nurse follows the order to assess the bladder and empty it if retention is confirmed. Helping the client to the toilet again in 2 hours and scanning only if there is still no urge leaves a firm bladder distended. A later toileting trial is for a bladder that is not distended and an output that is keeping up. Raising the IV rate for one hour so the urge becomes stronger adds fluid to a bladder that is not emptying. A higher rate is reasonable when the bladder is emptying and the client is dry. A warm pack with a one-hour wait does not empty a firm bladder after pelvic surgery. Warmth may be tried later if a scan shows only a small amount left. Takeaway: A firm bladder and almost no urine after pelvic surgery is retention that is assessed and emptied, not watched for another hour.",
     "sources": [
-      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
-      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      },
+      {
+        "label": "NCSBN public examination outline (2026)",
+        "url": "https://www.nclex.com/test-plans"
+      }
     ],
     "exhibit": {
       "title": "Intake and output this shift",
-      "columns": ["Measure", "Amount"],
+      "columns": [
+        "Measure",
+        "Amount"
+      ],
       "rows": [
-        ["IV intake", "800 mL"],
-        ["Urine output", "40 mL"],
-        ["Bladder", "Firm bulge above the pubic bone"]
+        [
+          "IV intake",
+          "800 mL"
+        ],
+        [
+          "Urine output",
+          "40 mL"
+        ],
+        [
+          "Bladder",
+          "Firm bulge above the pubic bone"
+        ]
       ]
     },
     "correct": "scan",
     "options": [
-      {"id": "scan", "text": "Follow the order to assess the bladder and empty it if retention is confirmed.", "rationale": "A full bladder and almost no urine after surgery is retention until it is relieved."},
-      {"id": "wait", "text": "Wait until morning because 40 mL is enough for the shift.", "rationale": "Forty milliliters against 800 mL of IV fluid, with a firm bladder, is not enough output."},
-      {"id": "fluid", "text": "Speed the IV so the client will feel more pressure to void.", "rationale": "More fluid into a bladder that is not emptying increases the distention."},
-      {"id": "ignore", "text": "Tell the client the bulge is ordinary swelling and turn off the light.", "rationale": "A firm suprapubic bulge with almost no urine is not dismissed as ordinary swelling."}
+      {
+        "id": "scan",
+        "text": "Follow the order to assess the bladder and empty it if retention is confirmed.",
+        "rationale": "A full bladder and almost no urine after surgery is retention until it is relieved."
+      },
+      {
+        "id": "wait",
+        "text": "Help the client to the toilet again in 2 hours and scan only if there is still no urge.",
+        "rationale": "Two more hours is too long with a firm bladder and only 40 mL of urine. A later toileting trial is reasonable when the bladder is not distended and output is keeping up."
+      },
+      {
+        "id": "fluid",
+        "text": "Raise the IV rate for one hour so the urge to void becomes stronger.",
+        "rationale": "More fluid into a bladder that is not emptying increases the distention. A higher rate is reasonable when the bladder is emptying and the client is dry."
+      },
+      {
+        "id": "ignore",
+        "text": "Apply a warm pack over the lower abdomen and reassess the urge to void in one hour.",
+        "rationale": "A warm pack does not empty a firm bladder after pelvic surgery, and an hour is a long wait. Warmth may be tried later if a scan shows only a small amount left."
+      }
     ]
   },
   {
@@ -101,20 +181,53 @@
     "subcategory": "basic-care",
     "difficulty": 3,
     "specialty": "med-surg",
-    "tags": ["end-of-life", "comfort"],
-    "stem": "The nurse is caring for a client near the end of life who is short of breath and has a dry mouth. Which three comfort measures should the nurse use?",
-    "rationale": "Mouth care, a position the client finds easier, and family presence are comfort measures. Repeated deep suctioning that makes the client grimace, and forcing IV fluids, are not the comfort plan when they are not ordered for a reversible problem.",
-    "sources": [
-      {"label": "OpenStax Clinical Nursing Skills", "url": "https://openstax.org/details/books/clinical-nursing-skills"},
-      {"label": "NCSBN public examination outline (2026)", "url": "https://www.nclex.com/test-plans"}
+    "tags": [
+      "end-of-life",
+      "comfort"
     ],
-    "correct": ["mouth", "position", "family"],
+    "stem": "The nurse is caring for a client near the end of life who is short of breath and has a dry mouth. Which three comfort measures should the nurse use?",
+    "rationale": "Moistening the mouth and lips, helping the client into the position that makes breathing feel easier, and letting chosen family stay are comfort measures for a client near the end of life who is short of breath and has a dry mouth. Suctioning the mouth and throat on a set schedule so secretions do not collect can become deep suctioning a dying client fights. Gentle suction of visible secretions is reasonable when the client is bothered by them and it is part of the plan. Starting maintenance IV fluid so the client stays hydrated through the night can increase secretions when the goal is comfort and the problem is not reversible. IV fluid is reasonable when the team is still treating a reversible cause. Takeaway: Near the end of life, comfort is mouth care, an easier position, and chosen people, not routine deep suction or fluid started only to hydrate.",
+    "sources": [
+      {
+        "label": "OpenStax Clinical Nursing Skills",
+        "url": "https://openstax.org/details/books/clinical-nursing-skills"
+      },
+      {
+        "label": "NCSBN public examination outline (2026)",
+        "url": "https://www.nclex.com/test-plans"
+      }
+    ],
+    "correct": [
+      "mouth",
+      "position",
+      "family"
+    ],
     "options": [
-      {"id": "mouth", "text": "Moisten the mouth and lips on a regular schedule.", "rationale": "A dry mouth is a common discomfort. Moisture is a direct comfort measure."},
-      {"id": "position", "text": "Help the client into the position that makes breathing feel easier.", "rationale": "Position can ease the work of breathing without a new procedure."},
-      {"id": "family", "text": "Let the family stay at the bedside if the client wants them there.", "rationale": "Presence of chosen people is part of comfort at the end of life."},
-      {"id": "suction", "text": "Deep-suction every 10 minutes even though the client grimaces and pulls away.", "rationale": "Repeated deep suctioning that distresses a dying client is not a comfort measure."},
-      {"id": "bolus", "text": "Start a large IV fluid bolus so the client will make more secretions.", "rationale": "Extra fluid can increase secretions. It is not forced for comfort in this situation."}
+      {
+        "id": "mouth",
+        "text": "Moisten the mouth and lips on a regular schedule.",
+        "rationale": "A dry mouth is a common discomfort. Moisture is a direct comfort measure."
+      },
+      {
+        "id": "position",
+        "text": "Help the client into the position that makes breathing feel easier.",
+        "rationale": "Helping the client into the position that makes breathing feel easier can ease the work of breathing without a new procedure. Position is a comfort measure when the goal is not a reversible treatment."
+      },
+      {
+        "id": "family",
+        "text": "Let the family stay at the bedside if the client wants them there.",
+        "rationale": "Letting chosen family stay is part of comfort at the end of life when the client wants them there. Presence is reasonable now. It does not replace mouth care or an easier position."
+      },
+      {
+        "id": "suction",
+        "text": "Suction the mouth and throat on a set schedule so secretions do not collect.",
+        "rationale": "Scheduled deep suctioning that a dying client fights is not a comfort measure. Gentle suction of visible secretions is reasonable when the client is bothered by them and it is part of the plan."
+      },
+      {
+        "id": "bolus",
+        "text": "Start maintenance IV fluid so the client stays hydrated through the night.",
+        "rationale": "Extra fluid can increase secretions when the goal is comfort and the problem is not reversible. IV fluid is reasonable when the team is still treating a reversible cause."
+      }
     ]
   }
 ]

@@ -49,7 +49,7 @@
       "difficulty": 3,
       "specialty": "critical-care",
       "stem": "The nurse is reviewing the client record. Select the findings that raise concern for a pulmonary embolus.",
-      "rationale": "Sudden chest pain, hypoxia, a fast heart rate, recent surgery, and a swollen calf are the pattern. Clear lungs do not rule it out. A wish for tea is not a cue.",
+      "rationale": "Sudden chest pain with a saturation of 88 percent, a heart rate of 124 and a respiratory rate of 30, and pelvic surgery 5 days ago with a newly swollen tender calf raise concern for a pulmonary embolus. Clear lung sounds on both sides are a real exam finding. A clot often leaves the sounds clear, so clear lungs do not raise the concern and do not remove it. Crackles or wheezes would point to a different lung problem. Takeaway: Sudden hypoxia, a fast heart and respiratory rate, recent surgery, and a one-sided swollen calf raise concern for a pulmonary embolus even when the lungs are clear.",
       "segments": [
         {
           "id": "s1",
@@ -61,13 +61,13 @@
           "id": "s2",
           "text": "Heart rate 124 and respiratory rate 30. ",
           "selectable": true,
-          "rationale": "The heart and the breathing are racing to compensate."
+          "rationale": "A heart rate of 124 and a respiratory rate of 30 mean the heart and the breathing are racing to compensate for a clot. Those rates, with sudden hypoxia, raise concern for a pulmonary embolus."
         },
         {
           "id": "s3",
-          "text": "She would like tea later. ",
+          "text": "Lung sounds are clear on both sides. ",
           "selectable": true,
-          "rationale": "Tea is not a clinical cue."
+          "rationale": "Clear lungs are a real exam finding. A clot often leaves the sounds clear, so clear lungs do not raise concern and do not remove it. Crackles or wheezes would be a different lung problem."
         },
         {
           "id": "s4",
@@ -91,27 +91,27 @@
       "difficulty": 4,
       "specialty": "critical-care",
       "stem": "The nurse is caring for this client. The lungs are clear. A colleague says that means it cannot be a clot. What is the best response?",
-      "rationale": "Pulmonary embolus often has clear lungs because the problem is blood flow, not fluid in the airways. Clear lungs plus sudden hypoxia and a swollen calf still fit a clot. The colleague's reassurance is not a reason to walk her to the bathroom.",
+      "rationale": "A clot in the lung often leaves the lung sounds clear because the blockage is in the blood flow, not fluid in the airways. The sudden hypoxia and the swollen calf still match a pulmonary embolus. Calling the hypoxia anxiety and taking the oxygen off once she is calm would match a fast rate with a reassuring saturation and exam. Anxiety does not swell one calf or drop the saturation to 88 percent. Calling this atelectasis and planning incentive spirometry today with a scan tomorrow is reasonable for stable postoperative atelectasis. Sudden hypoxia, chest pain, and a swollen calf are not left until tomorrow. Massaging the calf gently to improve venous return is sometimes used for an ordinary ache when no clot is suspected. Massaging a swollen tender calf can send more clot to the lung. Takeaway: Clear lungs do not rule out a pulmonary embolus; do not call it anxiety, delay the scan as atelectasis, or massage the calf.",
       "options": [
         {
           "id": "a",
           "text": "A clot in the lung often leaves the lung sounds clear. The sudden hypoxia and the calf still fit.",
-          "rationale": "The blockage is vascular. Wheezes or crackles are not required."
+          "rationale": "The blockage is in the blood vessels. Wheezes or crackles are not required. Sudden hypoxia and a swollen calf still match a clot when the lungs are clear."
         },
         {
           "id": "b",
-          "text": "Clear lungs prove she is anxious only, so the oxygen can come off.",
-          "rationale": "Anxiety does not swell one calf or drop the saturation to 88 percent."
+          "text": "Clear lungs mean the hypoxia is anxiety, so oxygen can come off once she is calm.",
+          "rationale": "Anxiety can speed breathing, and coaching helps when the saturation and the exam are reassuring. Anxiety does not swell one calf or drop the saturation to 88 percent. Oxygen stays on."
         },
         {
           "id": "c",
-          "text": "Clear lungs mean the scan can wait until tomorrow.",
-          "rationale": "Sudden hypoxia after surgery is evaluated now."
+          "text": "Clear lungs mean this is atelectasis, so incentive spirometry today and a scan tomorrow are enough.",
+          "rationale": "Atelectasis is common after surgery, and spirometry is reasonable for that problem when the client is stable. Sudden hypoxia, chest pain, and a swollen calf are not left until tomorrow for a scan."
         },
         {
           "id": "d",
-          "text": "Clear lungs mean the calf should be massaged to finish the clot.",
-          "rationale": "Massage can send more clot to the lung."
+          "text": "Massage the calf gently, now that the lungs are clear, to improve venous return.",
+          "rationale": "Massage and movement are sometimes used for ordinary aches when no clot is suspected. Massaging a swollen tender calf can send more clot to the lung. The calf is left alone and the provider is called."
         }
       ],
       "correct": "a",
@@ -125,12 +125,12 @@
       "difficulty": 4,
       "specialty": "critical-care",
       "stem": "The nurse is caring for this client. Anita is hypoxic with sudden chest pain after surgery. What is the priority problem?",
-      "rationale": "Oxygenation is failing because blood is not reaching part of the lung. That leads over a tea request and over massaging the calf.",
+      "rationale": "The priority is impaired gas exchange from a likely pulmonary embolus: she is hypoxic with sudden chest pain after surgery, a fast heart rate, and a swollen calf. Thirst because she has not had oral fluids since surgery is met when she is cleared to drink and is not in respiratory distress. A drink does not explain the hypoxia, the pain, or the calf. Breaking up a calf clot with massage before any other treatment treats the calf as the problem to rub. Massage can detach clot. The treatment is oxygen, bed rest, and the provider's anticoagulant plan. Chronic lung disease because a respiratory rate of 30 means a long-standing breathing problem would require that history and a gradual onset. She has no such history. The onset was sudden after surgery. Takeaway: Sudden hypoxia after surgery with a swollen calf is a likely pulmonary embolus; thirst, calf massage, and a chronic-lung label do not come first.",
       "options": [
         {
           "id": "a",
-          "text": "Thirst for tea.",
-          "rationale": "A drink can wait. It does not explain the hypoxia or the swollen calf."
+          "text": "Thirst, because she has not had oral fluids since the surgery.",
+          "rationale": "Fluids are reasonable when she is cleared to drink and is not in respiratory distress. Thirst does not explain the hypoxia, the sudden pain, or the swollen calf. A drink waits."
         },
         {
           "id": "b",
@@ -139,13 +139,13 @@
         },
         {
           "id": "c",
-          "text": "A need for vigorous calf massage.",
-          "rationale": "Massage is harmful."
+          "text": "A calf clot that should be broken up with massage before any other treatment.",
+          "rationale": "The calf is a likely source and is examined gently. Massage can detach clot. The treatment is oxygen, bed rest, and the provider's anticoagulant plan, not massage."
         },
         {
           "id": "d",
-          "text": "Chronic lung disease, because the rate is 30.",
-          "rationale": "She has no chronic lung story. The onset was sudden after surgery."
+          "text": "Chronic lung disease, because a respiratory rate of 30 means a long-standing breathing problem.",
+          "rationale": "A high rate can be chronic lung disease when that history exists and the onset was gradual. She has no such history. The onset was sudden after surgery, with a swollen calf."
         }
       ],
       "correct": "b",
@@ -159,17 +159,17 @@
       "difficulty": 3,
       "specialty": "critical-care",
       "stem": "Which actions should the nurse take now? Select all that apply.",
-      "rationale": "Oxygen, bed rest, a provider call, and not massaging the calf. Anticoagulation is given when it is ordered, after bleeding risk is considered. She is not sent to walk.",
+      "rationale": "The nurse applies oxygen and sits the head of the bed up, keeps her on bed rest and notifies the provider immediately, and asks about bleeding and recent surgery details before an anticoagulant is given. Massaging the calf for a few minutes so the swelling and tenderness decrease is local care for an ordinary muscle ache. A newly swollen tender calf after surgery is a possible clot, and massage can break more of it loose. Walking with an aide to imaging so the scan happens sooner aims at a prompt scan. A hypoxic client is not walked by an aide. She stays on oxygen and bed rest, and transport is monitored if she must leave the room. Takeaway: Give oxygen, keep her in bed, call the provider, and ask about bleeding before an anticoagulant; do not massage the calf or walk her to imaging.",
       "options": [
         {
           "id": "a",
           "text": "Apply oxygen and sit the head of the bed up.",
-          "rationale": "Hypoxia is treated while the workup happens."
+          "rationale": "Oxygen and an upright position treat the hypoxia while the workup happens. The saturation of 88 percent is not left on room air."
         },
         {
           "id": "b",
-          "text": "Massage the calf so the swelling goes down.",
-          "rationale": "Massage can break more clot loose."
+          "text": "Massage the calf for a few minutes so the swelling and the tenderness decrease.",
+          "rationale": "Local care of an ordinary muscle ache can include gentle massage. A newly swollen tender calf after surgery is a possible clot. Massage can break more of it loose. The leg is left still."
         },
         {
           "id": "c",
@@ -178,8 +178,8 @@
         },
         {
           "id": "d",
-          "text": "Send her to walk to nuclear medicine alone.",
-          "rationale": "A hypoxic client is not walked alone."
+          "text": "Have her walk with an aide to imaging so the scan happens sooner.",
+          "rationale": "A prompt scan is the goal, and an aide can help a stable client. A hypoxic client is not walked by an aide. She stays on oxygen and bed rest, and transport is monitored if she must leave the room."
         },
         {
           "id": "e",
@@ -201,18 +201,18 @@
       "subcategory": "physiological-adaptation",
       "difficulty": 4,
       "specialty": "critical-care",
-      "stem": "Heparin is infusing. She becomes more short of breath and the blood pressure falls to 78/50. What should the nurse do?",
-      "rationale": "A falling pressure means the clot load may be causing obstructive shock. The nurse stays, supports oxygen and blood pressure as ordered, and calls for help. The heparin is not stopped without an order unless there is bleeding, and she is not walked.",
+      "stem": "Heparin is infusing. She becomes more short of breath and the blood pressure falls to 78/50. What should the nurse do first?",
+      "rationale": "When heparin is infusing and she becomes more short of breath with a blood pressure of 78/50, the nurse stays, gives oxygen, calls for help, and prepares for the ordered support of blood pressure. This can be obstructive shock from a larger clot. Stopping the heparin now because hypotension after surgery is bleeding until proven otherwise treats one real cause and removes the anticoagulant without a call. Heparin is stopped when bleeding is found or the provider orders it stopped. Assess, support, and call. A fluid bolus if one is ordered, then a walk to the bathroom so more clot does not form, may include ordered volume and then puts a client in shock on her feet. Walking can move more clot. She stays in bed. Lowering the head of the bed flat, giving lorazepam for the breathlessness, and rechecking in 15 minutes uses a position that can support pressure when breathing allows it, and a sedative that can remove the drive to breathe. The cause is the clot and the pressure, not a feeling to medicate and recheck later. Takeaway: Worsening breathlessness and a pressure of 78/50 on heparin is a call for oxygen and pressure support; do not stop the heparin on assumption, walk her, or sedate the breathlessness.",
       "options": [
         {
           "id": "a",
-          "text": "Stop the heparin because any low pressure means bleeding, without looking at the client.",
-          "rationale": "Bleeding is one cause of low pressure. A bigger clot is another. The nurse assesses and calls rather than independently stopping the only anticoagulant."
+          "text": "Stop the heparin now, because hypotension after surgery is bleeding until proven otherwise.",
+          "rationale": "Bleeding is one cause of a low pressure, and heparin is stopped when bleeding is found or the provider orders it stopped. A larger clot is the other cause here. Stopping the only anticoagulant without looking, and without a call, removes treatment she may need. Assess, support, and call."
         },
         {
           "id": "b",
-          "text": "Have her walk to raise the pressure.",
-          "rationale": "Walking in shock is unsafe and can move more clot."
+          "text": "Give a fluid bolus if one is ordered, then walk her to the bathroom so more clot does not form.",
+          "rationale": "A fluid bolus may be part of pressure support when it is ordered. Walking in shock is unsafe and can move more clot. She stays in bed with oxygen while help arrives."
         },
         {
           "id": "c",
@@ -221,8 +221,8 @@
         },
         {
           "id": "d",
-          "text": "Lower the head flat and give a sedative so she stops feeling short of breath.",
-          "rationale": "A sedative can remove her drive to breathe. The cause is the clot, not a feeling to medicate away."
+          "text": "Lower the head of the bed flat, give lorazepam for the breathlessness, and recheck in 15 minutes.",
+          "rationale": "A flat position can support blood pressure when breathing allows it, and a sedative is sometimes ordered for a different procedure. Lorazepam can remove the drive to breathe. The cause is the clot and the pressure, not a feeling to medicate for 15 minutes."
         }
       ],
       "correct": "c",
@@ -268,31 +268,31 @@
       "difficulty": 3,
       "specialty": "critical-care",
       "stem": "The nurse is reviewing the client record. Select the findings that show she is safer than during the blood-pressure drop.",
-      "rationale": "Pressure restored, saturation up, less pain, and no surgical-site bleeding mean the immediate shock has eased and the anticoagulant is not obviously causing hemorrhage. A plan to massage the calf is not a safe outcome.",
+      "rationale": "A blood pressure of 104/68, up from 78/50, a saturation of 94 percent with less chest pain, and no bleeding at the surgical site while heparin runs show she is safer than during the blood-pressure drop. A calf that looks less swollen after she pointed and flexed the foot for several minutes can look like improvement. Active foot pumps when a clot is suspected can break more clot loose. Calf appearance after that exercise is not the outcome. Takeaway: Safer means a recovered pressure, better saturation with less pain, and no surgical bleeding on heparin; a smaller calf after foot pumps is not a safe sign.",
       "segments": [
         {
           "id": "s1",
           "text": "Blood pressure 104/68, up from 78/50. ",
           "selectable": true,
-          "rationale": "The pressure has recovered from the shock range."
+          "rationale": "Blood pressure of 104/68 has recovered from the shock range of 78/50. Circulation is the first comparison."
         },
         {
           "id": "s2",
           "text": "Saturation 94 percent and chest pain is less. ",
           "selectable": true,
-          "rationale": "Gas exchange and pain are moving the right way."
+          "rationale": "Saturation of 94 percent with less chest pain means gas exchange and pain are moving the right way from the earlier hypoxia."
         },
         {
           "id": "s3",
           "text": "No bleeding at the surgical site while heparin runs. ",
           "selectable": true,
-          "rationale": "Anticoagulation without hemorrhage is the balance being watched."
+          "rationale": "No bleeding at the surgical site while heparin runs is the balance being watched. Anticoagulation without hemorrhage is the outcome, not anticoagulation at any cost."
         },
         {
           "id": "s4",
-          "text": "She asks the nurse to massage the calf now that she feels better.",
+          "text": "The calf looks less swollen after she pointed and flexed the foot for several minutes.",
           "selectable": true,
-          "rationale": "Massage is still unsafe. Feeling better does not make it a goal."
+          "rationale": "Less swelling can look like improvement. Active foot pumps when a clot is suspected can break more clot loose. Calf appearance after exercise is not the outcome. Pressure, saturation, pain, and no surgical bleeding are."
         }
       ],
       "correct": [

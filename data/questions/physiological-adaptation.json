@@ -13,26 +13,26 @@
       {
         "id": "a",
         "text": "Sit the client upright, give oxygen, and notify the provider.",
-        "rationale": "Upright positioning and oxygen support breathing while help is obtained. A diuretic is given when ordered. Morphine is not routine."
+        "rationale": "Upright positioning and oxygen support breathing while the provider is notified. A diuretic follows when it is ordered. Morphine is not routine."
       },
       {
         "id": "b",
-        "text": "Lay the client flat and give a large water bolus.",
-        "rationale": "Flat positioning and extra fluid worsen pulmonary edema."
+        "text": "Lay the client flat and start a rapid intravenous fluid bolus to support perfusion.",
+        "rationale": "Flat positioning and a fluid bolus worsen pulmonary edema. A fluid bolus is reasonable for low blood pressure from bleeding or dehydration, when the lungs are clear."
       },
       {
         "id": "c",
-        "text": "Encourage a 2-mile walk to strengthen the heart.",
-        "rationale": "Exercise is not the treatment of acute pulmonary edema."
+        "text": "Have the client walk in the hall on oxygen to see whether the shortness of breath is from deconditioning.",
+        "rationale": "A walk is not the test for a client coughing up pink froth. Hallway ambulation is reasonable after the edema has cleared and the provider has cleared activity."
       },
       {
         "id": "d",
-        "text": "Withhold oxygen unless the saturation is below 80 percent for an hour.",
-        "rationale": "Pink frothy sputum and severe shortness of breath need oxygen now, not a delay."
+        "text": "Wait for a saturation reading and start 2 liters only if it is under 92 percent.",
+        "rationale": "Pink froth and severe shortness of breath need oxygen now, not a delay for a number copied from chronic carbon dioxide retention. A 2-liter start is reasonable when that is the ordered target for a stable client, not for flash pulmonary edema."
       }
     ],
     "correct": "a",
-    "rationale": "Left-sided failure backs fluid into the lungs. Sit the client up, apply oxygen, and get orders for a diuretic. Right-sided failure more often causes edema, jugular vein distention, and liver congestion. Daily weights and a call for a rapid weight gain, as the heart-failure plan defines it, are part of home teaching.",
+    "rationale": "Pink frothy sputum, crackles halfway up both lungs, and shortness of breath are acute pulmonary edema from left-sided heart failure. The nurse sits the client upright, gives oxygen, and notifies the provider. A diuretic is given when it is ordered. Laying the client flat and giving a rapid fluid bolus adds to the fluid in the lungs. A hallway walk, even on oxygen, is activity during respiratory failure. Waiting for a saturation and then using only 2 liters if it is under 92 percent delays oxygen and borrows a chronic-lung target that is not this emergency. Right-sided failure more often causes edema, jugular vein distention, and liver congestion. Takeaway: For pink frothy sputum and crackles, sit the client up, give oxygen, and call. Do not add a fluid bolus or send the client walking.",
     "specialty": "critical-care"
   },
   {
@@ -49,26 +49,26 @@
       {
         "id": "a",
         "text": "Hold the insulin and replace potassium as ordered before insulin is started.",
-        "rationale": "Insulin drives potassium into cells. Starting it when potassium is already 3.0 can cause a dangerous drop."
+        "rationale": "Potassium is 3.0 mEq/L. Insulin would push it lower. The nurse holds insulin and replaces potassium as ordered before insulin starts."
       },
       {
         "id": "b",
-        "text": "Give a large intravenous push of insulin and ignore the potassium.",
-        "rationale": "Insulin is infused, not pushed as a routine bolus, and potassium this low must be addressed first."
+        "text": "Start the ordered intravenous regular insulin now and recheck the potassium in 2 hours.",
+        "rationale": "Intravenous regular insulin is the right drug later, and starting it at a potassium of 3.0 is the wrong time. Rechecking in 2 hours is too late to prevent the drop. Starting insulin is reasonable after potassium is replaced and the order says to start."
       },
       {
         "id": "c",
         "text": "Give bicarbonate as the only treatment.",
-        "rationale": "Bicarbonate is not routine first treatment for diabetic ketoacidosis."
+        "rationale": "Bicarbonate is not routine first treatment for diabetic ketoacidosis. It is reasonable only in the narrow situations the provider orders, not as the only treatment."
       },
       {
         "id": "d",
-        "text": "Start a regular diet and subcutaneous correction only, with no fluids.",
-        "rationale": "This client is acidotic and volume depleted. Fluids and a carefully timed insulin infusion are the usual plan once potassium is safe."
+        "text": "Give intravenous fluids and subcutaneous correction insulin, and hold the insulin infusion because the potassium is low.",
+        "rationale": "Holding the infusion for a low potassium is only half right. Subcutaneous correction insulin still drives potassium into cells. Fluids without any insulin are reasonable while potassium is being replaced. Insulin, by any route, waits until that replacement is underway as ordered."
       }
     ],
     "correct": "a",
-    "rationale": "In diabetic ketoacidosis, fluids and intravenous regular insulin are core treatment, but insulin is delayed when potassium is low until potassium is replaced and urine output is adequate. Potassium is watched because it falls as acidosis is corrected.",
+    "rationale": "The glucose is 420 mg/dL and the potassium is 3.0 mEq/L in a client with deep, rapid breathing. Insulin drives potassium into cells. Starting it when potassium is already 3.0 can cause a dangerous drop, so the nurse holds the insulin and replaces potassium as ordered before insulin is started. Starting the intravenous regular insulin now and rechecking potassium in 2 hours gives the insulin too soon. Bicarbonate as the only treatment is not routine first care for diabetic ketoacidosis. A fluid bolus with subcutaneous insulin, while the infusion is held, still gives insulin before the potassium is safe and is not the usual infusion plan. Fluids and intravenous regular insulin are core treatment once potassium is safe, and urine output is watched. Takeaway: In diabetic ketoacidosis, do not start insulin while the potassium is already low. Replace potassium as ordered first.",
     "specialty": "critical-care",
     "exhibit": {
       "title": "Laboratory results",
@@ -102,26 +102,26 @@
       {
         "id": "a",
         "text": "Keep the ordered target and explain that more oxygen is not always better for this client.",
-        "rationale": "Many clients who chronically retain carbon dioxide are titrated to about 88 to 92 percent, not to the highest possible saturation."
+        "rationale": "The saturation is already in the ordered 88 to 92 percent range. More flow is not automatically safer for a client who chronically retains carbon dioxide."
       },
       {
         "id": "b",
         "text": "Turn the oxygen to 15 liters by nonrebreather because higher is always safer.",
-        "rationale": "High-flow oxygen without an order can reduce the drive to breathe in some retainers and is not the plan here."
+        "rationale": "Fifteen liters by nonrebreather is not the order and can be unsafe in some clients who retain carbon dioxide. A high-flow device is reasonable when the provider orders it for a client who is not in this chronic-retention plan."
       },
       {
         "id": "c",
         "text": "Remove all oxygen because any oxygen is harmful in COPD.",
-        "rationale": "Oxygen is used. It is titrated to the ordered target. Hypoxia is still treated."
+        "rationale": "Oxygen is not withheld because the diagnosis is COPD. Removing it is reasonable only when the provider discontinues it and the client is not hypoxic."
       },
       {
         "id": "d",
-        "text": "Have the client breathe into a paper bag.",
-        "rationale": "A paper bag is not treatment for COPD and can worsen hypoxia."
+        "text": "Turn the oxygen off during the day and use it only at night, because daytime low saturations are expected.",
+        "rationale": "Daytime hypoxia is still treated. Night-only oxygen is reasonable for a client whose ordered plan is nocturnal oxygen and whose daytime saturation meets the target without it. This client is on 2 liters now to hold 88 to 92 percent."
       }
     ],
     "correct": "a",
-    "rationale": "Give oxygen to the ordered saturation. For many clients with chronic retention, that target is about 88 to 92 percent. Teach pursed-lip breathing and a tripoding position for dyspnea. Do not withhold oxygen from a hypoxic client.",
+    "rationale": "The saturation is already 90 percent on 2 liters, inside the ordered target of 88 to 92 percent for this client with chronic carbon dioxide retention. The nurse keeps that target and explains that more oxygen is not always better. Turning the flow to 15 liters by nonrebreather because higher is always safer can reduce the drive to breathe in some retainers and is not the order. Removing all oxygen because any oxygen is harmful withholds treatment of hypoxia. Turning oxygen off during the day and using it only at night treats daytime hypoxia as acceptable. Oxygen is titrated to the ordered target. Pursed-lip breathing and a tripod position help dyspnea. Takeaway: For this client, keep oxygen at the ordered 88 to 92 percent. Do not max the flow and do not take the oxygen away.",
     "specialty": "med-surg"
   },
   {
@@ -138,26 +138,26 @@
       {
         "id": "a",
         "text": "Activate the stroke response, check glucose, and keep the client nothing by mouth until swallowing is cleared.",
-        "rationale": "Time matters. Hypoglycemia can mimic stroke. Nothing by mouth prevents aspiration before a swallow screen."
+        "rationale": "Time matters. Hypoglycemia can mimic stroke, and nothing by mouth prevents aspiration before a swallow screen. The stroke response is activated now."
       },
       {
         "id": "b",
         "text": "Give the client water and aspirin, then wait to see if the weakness fades.",
-        "rationale": "Oral intake is unsafe before a swallow screen, and waiting wastes time for imaging and possible treatment."
+        "rationale": "Oral water and aspirin are unsafe before a swallow screen, and waiting wastes imaging and possible treatment time. Aspirin is reasonable later only if the stroke team says the client is not a bleeding risk and can swallow."
       },
       {
         "id": "c",
         "text": "Lower the blood pressure to normal at once before any assessment.",
-        "rationale": "Blood pressure targets in stroke are specific. Aggressive lowering without an order can reduce brain blood flow."
+        "rationale": "Dropping the blood pressure to normal before assessment can cut brain blood flow. Lowering pressure is reasonable when the stroke protocol gives a target, such as 185/110 mm Hg or lower before thrombolysis."
       },
       {
         "id": "d",
-        "text": "Send the client for a long walk to test the arm.",
-        "rationale": "Exercise testing delays emergency care."
+        "text": "Give a few sips of water as a swallow test, and call the provider only if the client coughs.",
+        "rationale": "A sip test by the bedside nurse is not a swallow screen, and coughing is not the only sign of aspiration. A formal swallow screen is reasonable before any oral intake. The stroke call does not wait for that test."
       }
     ],
     "correct": "a",
-    "rationale": "Sudden focal deficits are treated as stroke until proven otherwise. Note the last known well time, check glucose, keep the client nothing by mouth, and get emergency imaging. Intravenous alteplase or tenecteplase is considered for eligible clients within 4.5 hours of last known well. Before thrombolysis, blood pressure is brought to 185/110 mm Hg or lower, and after it, it is kept at 180/105 mm Hg or lower. Stroke-system goals include brain imaging within 20 minutes of arrival and a door-to-needle time within 60 minutes.",
+    "rationale": "Sudden right-arm weakness and trouble speaking, with a last known well time 40 minutes ago, are treated as stroke until proven otherwise. The nurse activates the stroke response, checks glucose, and keeps the client nothing by mouth until swallowing is cleared. Water and aspirin, then waiting to see if the weakness fades, risk aspiration and waste the treatment window. Lowering the blood pressure to normal before any assessment can reduce brain blood flow. Aggressive targets are specific: before thrombolysis, blood pressure is brought to 185/110 mm Hg or lower, and after it, it is kept at 180/105 mm Hg or lower. Giving water as a swallow test and calling only if the client coughs uses an unsafe screen. Eligible clients may receive intravenous alteplase or tenecteplase within 4.5 hours of last known well. Takeaway: Activate stroke care, check glucose, and give nothing by mouth until a swallow screen is passed.",
     "specialty": "critical-care",
     "sources": [
       {
@@ -175,31 +175,31 @@
     "tags": [
       "icp"
     ],
-    "stem": "The nurse is caring for a client with a head injury who has a blood pressure of 180/60, a pulse of 48, and irregular breathing. What does the nurse recognize?",
+    "stem": "The nurse is caring for a client with a head injury who has a blood pressure of 180/60, a pulse of 48, and irregular breathing. What should the nurse recognize first?",
     "options": [
       {
         "id": "a",
         "text": "Cushing triad, a late sign of increased intracranial pressure.",
-        "rationale": "Widening pulse pressure, slow heart rate, and irregular breathing are the late triad."
+        "rationale": "The wide pulse pressure, pulse of 48, and irregular breathing are Cushing triad, a late sign of increased intracranial pressure."
       },
       {
         "id": "b",
-        "text": "A reassuring sign that the brain is recovering.",
-        "rationale": "This pattern is a warning, not recovery."
+        "text": "Neurogenic shock, because the heart rate is 48.",
+        "rationale": "Neurogenic shock pairs a slow heart rate with low blood pressure from lost sympathetic tone. This blood pressure is 180/60, not low. That label is reasonable when the client is hypotensive and bradycardic after a spinal cord injury."
       },
       {
         "id": "c",
-        "text": "Expected findings after a mild headache.",
-        "rationale": "These vital signs are not expected after a mild headache."
+        "text": "Hypovolemic shock, because the pulse pressure is wide.",
+        "rationale": "Hypovolemic shock tends toward a fast heart rate, a low blood pressure, and a narrow pulse pressure. A wide pulse pressure with hypertension is the opposite. Volume replacement is reasonable when the client is bleeding and hypotensive."
       },
       {
         "id": "d",
-        "text": "A reason to lower the head of the bed flat and cluster all care at once.",
-        "rationale": "The head is usually kept around 30 degrees and midline. Clustering care can raise intracranial pressure."
+        "text": "A reason to lay the bed flat, flex the neck on a pillow, and cluster all care at once.",
+        "rationale": "Flat bed, neck flexion, and clustered care can raise intracranial pressure. A flat position is reasonable for some spinal precautions or for hypotension from bleeding, not for this pressure sign. The head of the bed is usually kept around 30 degrees with the neck midline."
       }
     ],
     "correct": "a",
-    "rationale": "Cushing triad is late increased intracranial pressure. Keep the head of the bed about 30 degrees, the neck midline, and avoid hip flexion and clustered care. Notify the provider. Mannitol or hypertonic saline is given only when ordered.",
+    "rationale": "A widening pulse pressure, a slow heart rate, and irregular breathing are Cushing triad, a late sign of increased intracranial pressure. The provider is notified. Neurogenic shock is hypotension with a slow heart rate, and this systolic pressure is 180, not low. Hypovolemic shock is a low blood pressure, a fast heart rate, and a narrow pulse pressure, not this pattern. Laying the bed flat, flexing the neck on a pillow, and clustering care raise intracranial pressure. The head is usually kept around 30 degrees and midline, and care is spaced out. Mannitol or hypertonic saline is given only when ordered. Takeaway: Hypertension, bradycardia, and irregular breathing after a head injury are late increased intracranial pressure. Keep the head up and the neck midline, and call the provider.",
     "specialty": "critical-care"
   },
   {
@@ -216,26 +216,26 @@
       {
         "id": "a",
         "text": "Intravenous fluids and intravenous glucocorticoid as ordered.",
-        "rationale": "Adrenal crisis is treated with fluids and steroid replacement. The client cannot stop steroids abruptly."
+        "rationale": "Shock from adrenal crisis is treated with intravenous fluids and intravenous glucocorticoid as ordered. Oral steroid is not enough once the blood pressure is 78/50 and the client is vomiting."
       },
       {
         "id": "b",
-        "text": "A dose of insulin because the crisis is the same as diabetic ketoacidosis.",
-        "rationale": "Adrenal crisis is cortisol deficiency with shock, not primarily an insulin problem."
+        "text": "Intravenous fluids now, with the glucocorticoid delayed until the next morning dose.",
+        "rationale": "Fluids are needed, and the steroid cannot wait until morning. Delaying a dose is reasonable only when the client is stable and the prescriber times a taper, not during crisis."
       },
       {
         "id": "c",
-        "text": "Restricted fluids and a potassium supplement.",
-        "rationale": "The client is hypotensive and may already have high potassium. Fluids are given, and extra potassium is not routine."
+        "text": "Restricted fluids and a potassium supplement, because the blood pressure is low.",
+        "rationale": "Low blood pressure here needs volume, not restriction. Potassium may already be high in adrenal crisis, so a supplement can be dangerous. Fluid restriction is reasonable for fluid overload or for SIADH, which is a different picture."
       },
       {
         "id": "d",
-        "text": "Immediate discharge for rest at home.",
-        "rationale": "Shock is not sent home."
+        "text": "An extra dose of the home oral steroid, then discharge if the dizziness improves.",
+        "rationale": "Oral steroid and discharge do not treat a blood pressure of 78/50 with vomiting. An extra stress dose is reasonable for a stable client who can swallow, when the prescriber has given that sick-day plan, not for shock."
       }
     ],
     "correct": "a",
-    "rationale": "Addison disease can present with low blood pressure, low sodium, high potassium, and, in primary disease, darker skin. Crisis after illness needs fluids and intravenous hydrocortisone. The client wears identification and does not stop steroids.",
+    "rationale": "Vomiting and a blood pressure of 78/50 in Addison disease are adrenal crisis until proven otherwise. The nurse expects intravenous fluids and intravenous glucocorticoid as ordered. The client cannot stop steroids abruptly. Fluids without steroids leave out the missing cortisol. Restricted fluids and a potassium supplement move the wrong direction: the client is hypotensive and may already have high potassium. An extra oral steroid dose at home, after the dizziness eases, is too little and too late for shock. Crisis care is fluids and intravenous hydrocortisone. The client wears identification and does not stop steroids. Takeaway: Adrenal crisis needs intravenous fluids and intravenous steroid now. Do not send the client home on an extra oral dose.",
     "specialty": "critical-care"
   },
   {
@@ -252,26 +252,26 @@
       {
         "id": "a",
         "text": "Fluid restriction and seizure precautions, limiting a long-standing sodium rise to no more than 8 mEq/L in 24 hours.",
-        "rationale": "This picture fits SIADH. Free water is restricted. Sodium is raised slowly, generally by no more than 8 to 10 mEq/L in 24 hours, because faster correction can cause osmotic demyelination."
+        "rationale": "This is SIADH. Free water is restricted, seizures are prevented if the sodium is very low, and a long-standing deficit is corrected slowly, by no more than 8 mEq/L in 24 hours."
       },
       {
         "id": "b",
         "text": "Encourage 4 liters of free water today.",
-        "rationale": "More free water worsens dilutional hyponatremia."
+        "rationale": "Four liters of free water worsens dilutional hyponatremia. Extra free water is reasonable in diabetes insipidus, when the sodium is high and the urine is dilute."
       },
       {
         "id": "c",
         "text": "Give desmopressin as the first drug.",
-        "rationale": "Desmopressin is used for central diabetes insipidus, which causes the opposite water problem."
+        "rationale": "Desmopressin treats central diabetes insipidus, which loses water. It is the wrong direction for SIADH. It is reasonable when the urine is huge and dilute and the sodium is rising."
       },
       {
         "id": "d",
-        "text": "Start a high-protein shake every hour with no fluid limit.",
-        "rationale": "Unlimited fluid is the wrong direction for SIADH."
+        "text": "Give 3 percent saline as a rapid bolus so the sodium is normal by the end of the shift.",
+        "rationale": "Jumping from 122 mEq/L to the normal range in one shift is faster than the limit of about 8 mEq/L in 24 hours for a long-standing low sodium and can cause osmotic demyelination. Hypertonic saline is reasonable only at the rate the provider orders, with frequent sodium checks."
       }
     ],
     "correct": "a",
-    "rationale": "SIADH causes low sodium, low serum osmolality, and concentrated urine. Restrict fluids and protect the client from seizures if the sodium is very low. Raise sodium slowly, generally by no more than 8 to 10 mEq/L in 24 hours, and by about 8 mEq/L or less when the risk of osmotic demyelination is high. Diabetes insipidus is the opposite: large amounts of dilute urine and rising sodium.",
+    "rationale": "Lung cancer, confusion, a sodium of 122 mEq/L, low serum osmolality, and concentrated urine are SIADH. The plan is fluid restriction and seizure precautions, and a long-standing sodium rise is limited to no more than 8 mEq/L in 24 hours. Four liters of free water worsens the dilution. Desmopressin is for central diabetes insipidus, the opposite water problem. A rapid 3 percent saline bolus aimed at a normal sodium by the end of the shift corrects too fast and can cause osmotic demyelination. Diabetes insipidus causes large amounts of dilute urine and a rising sodium. Takeaway: Restrict free water in SIADH and raise a long-standing low sodium slowly, generally by no more than 8 mEq/L in 24 hours.",
     "specialty": "med-surg",
     "exhibit": {
       "title": "Laboratory results",
@@ -301,26 +301,26 @@
       {
         "id": "a",
         "text": "Feel for a thrill and listen for a bruit, and do not take blood pressure or draw blood on that arm.",
-        "rationale": "The thrill and bruit show the fistula is patent. Pressure and needles in that arm can clot or damage it."
+        "rationale": "A thrill and a bruit mean the fistula is open. Blood pressures and blood draws stay off that arm."
       },
       {
         "id": "b",
         "text": "Use the fistula arm for every blood pressure so the other arm can rest.",
-        "rationale": "The fistula arm is protected from blood pressures and venipunctures."
+        "rationale": "The fistula arm is not used for blood pressures so the other arm can rest. Using the opposite arm is the protection. A blood pressure on an arm is reasonable when that arm has no fistula and no other restriction."
       },
       {
         "id": "c",
         "text": "Apply a tight sleeve so the arm looks smaller.",
-        "rationale": "Tight clothing can obstruct the fistula."
+        "rationale": "A tight sleeve can slow or stop fistula flow. A loose sleeve is reasonable. Compression on that arm is not."
       },
       {
         "id": "d",
         "text": "Ignore the absence of a thrill until the next dialysis day.",
-        "rationale": "Loss of the thrill or bruit is reported immediately. The access may be clotted."
+        "rationale": "A missing thrill or bruit can mean the access has clotted and is reported immediately, not at the next dialysis day. Waiting is reasonable only for a routine appointment when the thrill and bruit are present."
       }
     ],
     "correct": "a",
-    "rationale": "Protect the fistula arm: no blood pressure, no sticks, no tight clothes. A thrill is felt and a bruit is heard. Report if either disappears. Diet limits, often potassium, phosphorus, and fluid, follow the renal plan.",
+    "rationale": "The nurse feels for a thrill and listens for a bruit, and does not take blood pressure or draw blood on the fistula arm. The thrill and bruit show the access is patent. Using that arm for every blood pressure so the other arm can rest can clot or damage the fistula. A tight sleeve can obstruct flow. Ignoring a missing thrill until the next dialysis day delays a report of possible clotting. Report a lost thrill or bruit immediately. Diet limits follow the renal plan. Takeaway: Protect the fistula arm from blood pressures, sticks, and tight clothes, and report a missing thrill or bruit now.",
     "specialty": "med-surg"
   },
   {
@@ -337,26 +337,26 @@
       {
         "id": "a",
         "text": "Distributive shock from sepsis.",
-        "rationale": "Infection plus low blood pressure, warm flushed skin, and a high lactate fits septic shock."
+        "rationale": "Pneumonia plus hypotension, warm flushed skin, tachycardia, and a lactate of 4.1 mmol/L is septic shock."
       },
       {
         "id": "b",
         "text": "Cardiogenic shock as the only possibility, because the skin is warm.",
-        "rationale": "Cardiogenic shock is usually cool and clammy from poor pump function, often with pulmonary edema."
+        "rationale": "Cardiogenic shock is usually cool and clammy from pump failure, often with crackles. Warm skin is not the clue for cardiogenic shock. That label is reasonable when a large myocardial infarction is followed by pulmonary edema and cool skin."
       },
       {
         "id": "c",
         "text": "Neurogenic shock, because the pulse is fast.",
-        "rationale": "Neurogenic shock typically has hypotension with a slow heart rate from lost sympathetic tone."
+        "rationale": "Neurogenic shock typically has hypotension and a slow heart rate. A pulse of 124 points away from it. Neurogenic shock is reasonable after a high spinal cord injury when the heart rate is slow and the skin is warm and dry."
       },
       {
         "id": "d",
-        "text": "A mild allergy that needs only observation.",
-        "rationale": "This blood pressure and lactate are not mild and are not only an allergy."
+        "text": "Anaphylactic shock, because the blood pressure is low and the skin is warm.",
+        "rationale": "Anaphylaxis can be warm and hypotensive, and it includes an allergen plus hives, wheeze, or sudden airway findings. Those are absent here. Anaphylaxis is reasonable minutes after a new drug or a sting when hives and wheezing are present."
       }
     ],
     "correct": "a",
-    "rationale": "Septic shock is distributive: low pressure, often warm skin early, and high lactate. Treatment includes oxygen, fluids as ordered, cultures if they do not delay antibiotics, and prompt antibiotics. Cardiogenic shock is cool with pulmonary congestion. Neurogenic shock often includes bradycardia.",
+    "rationale": "Pneumonia with a blood pressure of 82/46, a pulse of 124, warm flushed skin, and a lactate of 4.1 mmol/L is distributive shock from sepsis. Cardiogenic shock is usually cool and clammy, often with pulmonary edema, not warm skin as the reason to choose it. Neurogenic shock is hypotension with a slow heart rate, so a fast pulse argues against it. Anaphylaxis can be warm and hypotensive, and this story is pneumonia without a new allergen, with a high lactate. Treatment of septic shock includes oxygen, fluids as ordered, cultures if they do not delay antibiotics, and prompt antibiotics. Takeaway: Infection, low blood pressure, warm flushed skin, a fast pulse, and a high lactate are septic shock. Warm skin does not mean cardiogenic shock.",
     "specialty": "critical-care",
     "exhibit": {
       "title": "Current record",
@@ -394,26 +394,26 @@
       {
         "id": "a",
         "text": "Prepare for airway swelling and give high-flow oxygen while staying with the client.",
-        "rationale": "Soot, singed hair, and hoarseness suggest inhalation injury. The airway can close. Oxygen and readiness to intubate come before wound care."
+        "rationale": "Soot, singed eyebrows, and hoarseness suggest inhalation injury. Oxygen and readiness to secure the airway come before wound care."
       },
       {
         "id": "b",
-        "text": "Calculate burn percentage and start a long wound-care lecture first.",
-        "rationale": "Wound estimates matter, but the airway comes first."
+        "text": "Calculate the burned percentage and cover the wounds before managing the airway, so the fluid estimate is not delayed.",
+        "rationale": "The burn estimate matters for fluids, and it comes after the airway. Doing the percentage first is reasonable only when the airway is already secure and the client is oxygenating."
       },
       {
         "id": "c",
-        "text": "Apply ice to the entire burned surface for 30 minutes.",
-        "rationale": "Ice on a large burn worsens injury. Cool water is used briefly for small burns, then a clean cover."
+        "text": "Apply ice packs to the burned skin for 30 minutes to stop the burning.",
+        "rationale": "Ice on a burn worsens the injury. Brief cool water on a small burn, then a clean cover, is reasonable for a minor burn. It is not the priority, and it is not ice, when the airway is at risk."
       },
       {
         "id": "d",
-        "text": "Give a large oral meal to replace calories.",
-        "rationale": "A client with a possible inhalation injury is not fed a large meal first and may need to stay nothing by mouth."
+        "text": "Start oral fluids and a meal to replace losses before the airway is assessed.",
+        "rationale": "A client with possible inhalation injury may need to stay nothing by mouth. Oral fluids are reasonable later, after the airway is safe and swallowing is not a concern."
       }
     ],
     "correct": "a",
-    "rationale": "Inhalation injury threatens the airway before the skin does. Give oxygen and prepare for a difficult airway. Fluid formulas are only an estimate and are adjusted to urine output. Remove jewelry and do not put ice on large burns.",
+    "rationale": "Singed eyebrows and a hoarse voice after a closed-room fire suggest inhalation injury. The airway can swell shut. The priority is high-flow oxygen and staying with the client, ready for a difficult airway. Calculating the burn percentage and covering wounds before the airway delays the problem that can kill first. Ice on the burned skin worsens the injury. Oral fluids and a meal before the airway is assessed are unsafe when inhalation injury may require nothing by mouth. Fluid formulas are only an estimate and are adjusted to urine output. Remove jewelry. Takeaway: In a fire victim with a hoarse voice and singed facial hair, protect the airway and give oxygen before wound math, ice, or a meal.",
     "specialty": "critical-care"
   },
   {
@@ -425,32 +425,32 @@
     "tags": [
       "asthma"
     ],
-    "stem": "The nurse is caring for a client with asthma can say only one word at a time, who is sweating, and has a quiet chest with almost no wheeze. Which actions should the nurse take? Select all that apply.",
+    "stem": "The nurse is caring for a client with asthma who can say only one word at a time, is sweating, and has a quiet chest with almost no wheeze. Which actions should the nurse take? Select all that apply.",
     "options": [
       {
         "id": "a",
         "text": "Sit the client up and stay with them.",
-        "rationale": "Upright positioning and presence are immediate."
+        "rationale": "Upright positioning and staying with the client are immediate while rescue treatment is given."
       },
       {
         "id": "b",
         "text": "Give the ordered rescue bronchodilator and oxygen.",
-        "rationale": "A severe attack needs bronchodilator and oxygen now."
+        "rationale": "A severe attack needs the ordered rescue bronchodilator and oxygen now."
       },
       {
         "id": "c",
         "text": "Call for emergency help.",
-        "rationale": "A silent chest means air is barely moving. This is an emergency."
+        "rationale": "A silent chest with one-word speech is an emergency. Help is called while treatment starts."
       },
       {
         "id": "d",
         "text": "Teach peak-flow diary charting before any medication.",
-        "rationale": "Teaching waits. The client cannot learn during a severe attack."
+        "rationale": "Peak-flow teaching waits until the client can breathe and learn. That teaching is reasonable after the attack is over, not before the rescue drug."
       },
       {
         "id": "e",
         "text": "Tell the client that a quiet chest means the attack is over.",
-        "rationale": "Loss of wheeze with distress can mean the airways are too tight to move air."
+        "rationale": "Loss of wheeze with sweating and few words can mean the airways are too tight to move air. A quiet chest is reasonable to call recovery only when the client is speaking comfortably and the work of breathing has eased."
       }
     ],
     "correct": [
@@ -458,7 +458,7 @@
       "b",
       "c"
     ],
-    "rationale": "A silent chest, few words, and sweating are a severe asthma attack. Sit the client up, give rescue medicine and oxygen, and get help. Do not delay for teaching.",
+    "rationale": "One-word speech, sweating, and a quiet chest are a severe asthma attack. The nurse sits the client up and stays, gives the ordered rescue bronchodilator and oxygen, and calls for emergency help. A silent chest with distress can mean air is barely moving, not that the attack is over. Teaching a peak-flow diary before any medication delays rescue treatment the client cannot learn during. Takeaway: Sit the client up, give rescue medicine and oxygen, and get help. Do not teach, and do not read a quiet chest as recovery.",
     "specialty": "critical-care"
   },
   {
@@ -475,34 +475,34 @@
       {
         "id": "a",
         "text": "The client is more alert and can say where they are.",
-        "rationale": "Clearer thinking is the clinical goal."
+        "rationale": "Clearer thinking and knowing where they are is the clinical goal of lactulose."
       },
       {
         "id": "b",
         "text": "The client has about 2 to 3 soft stools a day, which is the usual titration goal.",
-        "rationale": "Lactulose is often adjusted to a few soft stools a day, not constant diarrhea."
+        "rationale": "About 2 to 3 soft stools a day is the usual titration goal. That pattern shows the dose is in the intended range."
       },
       {
         "id": "c",
         "text": "The client is sleeping and cannot be aroused.",
-        "rationale": "New unresponsiveness is worsening encephalopathy or another emergency, not success."
+        "rationale": "A client who cannot be aroused is worse, not better. Sleep is reasonable when the client wakes to voice and the thinking is clearer than before."
       },
       {
         "id": "d",
         "text": "The client has stopped all protein forever without a dietitian.",
-        "rationale": "Protein is adjusted with the dietitian. A total ban is not the automatic plan."
+        "rationale": "Protein is adjusted with the dietitian, not banned forever by the nurse. A protein change is reasonable when the dietitian and the provider set it for encephalopathy that is not improving."
       },
       {
         "id": "e",
         "text": "There is no new vomiting of blood.",
-        "rationale": "Absence of variceal bleeding is a reassuring safety finding, though it is not caused by lactulose alone."
+        "rationale": "No new vomiting of blood is good news and is not caused by lactulose. It is reasonable as a sign of bleeding control from treatments aimed at varices, not as proof the lactulose dose is right."
       }
     ],
     "correct": [
       "a",
       "b"
     ],
-    "rationale": "Lactulose helps hepatic encephalopathy by producing a few soft stools and improving thinking. Constant diarrhea causes dehydration. Watch for bleeding, low sodium intake if there is ascites, and no alcohol.",
+    "rationale": "Lactulose is helping when the client is more alert and can say where they are, and when there are about 2 to 3 soft stools a day, the usual titration goal. Sleeping and not able to be aroused is worsening encephalopathy or another emergency, not success. Stopping all protein forever without a dietitian is not the automatic plan. No new vomiting of blood is reassuring, and it is not evidence that lactulose is working, because lactulose does not treat variceal bleeding. Constant diarrhea causes dehydration. Watch bleeding, limit sodium if there is ascites, and avoid alcohol. Takeaway: Lactulose is working when thinking is clearer and stools are a few soft ones a day, not when the client cannot be awakened.",
     "specialty": "med-surg"
   },
   {
@@ -519,27 +519,27 @@
       {
         "id": "a",
         "text": "Keep the client nothing by mouth at first and give intravenous fluids.",
-        "rationale": "Resting the gut and replacing fluid are early care."
+        "rationale": "Nothing by mouth at first and intravenous fluids rest the gut and replace fluid."
       },
       {
         "id": "b",
         "text": "Give opioids as ordered for pain.",
-        "rationale": "Pain is treated. Morphine is acceptable when ordered. The old preference for meperidine is outdated."
+        "rationale": "Pain is treated with opioids as ordered. Morphine is acceptable when it is the ordered drug."
       },
       {
         "id": "c",
         "text": "Watch calcium and glucose.",
-        "rationale": "Calcium can fall and glucose can rise in severe pancreatitis."
+        "rationale": "Calcium can fall and glucose can rise in severe pancreatitis, so both are watched."
       },
       {
         "id": "d",
         "text": "Offer a high-fat meal to stimulate the pancreas.",
-        "rationale": "Fat and oral intake early increase pancreatic stimulation."
+        "rationale": "A high-fat meal stimulates the pancreas and worsens the acute phase. Eating is reasonable later, when the team advances the diet, and the meal is not a high-fat challenge."
       },
       {
         "id": "e",
         "text": "Help the client sit and lean forward if that eases pain.",
-        "rationale": "Leaning forward or a side-lying curled position often reduces pancreatic pain."
+        "rationale": "Sitting and leaning forward, or curling on the side, often reduces pancreatic pain. That position is part of comfort care."
       }
     ],
     "correct": [
@@ -548,7 +548,7 @@
       "c",
       "e"
     ],
-    "rationale": "Acute pancreatitis care includes gut rest at first, fluids, pain control, and watching calcium, glucose, and breathing. Do not feed a high-fat meal during the acute phase. Gray-blue flanks or a bruised umbilicus are late bleeding signs.",
+    "rationale": "Severe epigastric pain going to the back in acute pancreatitis is managed with nothing by mouth at first, intravenous fluids, opioids as ordered for pain, checks of calcium and glucose, and a position such as sitting and leaning forward if that eases pain. A high-fat meal stimulates the pancreas and is not offered in the acute phase. Morphine is acceptable when ordered. The old preference for meperidine is outdated. Gray-blue flanks or a bruised umbilicus are late bleeding signs. Takeaway: Rest the gut, give fluids and ordered pain medicine, watch calcium and glucose, and do not feed a high-fat meal during acute pancreatitis.",
     "specialty": "med-surg"
   },
   {
@@ -579,17 +579,17 @@
       {
         "id": "bleed",
         "text": "After a car crash, a client has a rigid abdomen, pulse 130, and blood pressure 80/50.",
-        "rationale": "Hidden bleeding causes low volume. Control bleeding and give fluids and blood as ordered."
+        "rationale": "Hidden bleeding after trauma causes hypovolemic shock. Cardiogenic shock is reasonable when the pump is failing and the lungs are wet. Anaphylaxis is reasonable minutes after an allergen with hives and wheeze. This crash client needs bleeding control and fluids or blood as ordered."
       },
       {
         "id": "pump",
         "text": "After a large myocardial infarction, a client has crackles, low blood pressure, and cool clammy skin.",
-        "rationale": "The pump is failing. Large fluid boluses can worsen pulmonary edema."
+        "rationale": "Crackles, cool clammy skin, and low blood pressure after a large myocardial infarction are cardiogenic shock. Volume replacement is reasonable for bleeding with clear lungs. Epinephrine is reasonable for anaphylaxis. Large fluid boluses can worsen this pulmonary edema."
       },
       {
         "id": "bee",
         "text": "Minutes after a bee sting, a client has hives, wheezing, and low blood pressure.",
-        "rationale": "This is anaphylaxis. Intramuscular epinephrine in the mid-outer thigh is the first drug."
+        "rationale": "Hives, wheezing, and low blood pressure minutes after a sting are anaphylaxis. Hypovolemic and cardiogenic labels are reasonable for bleeding and pump failure. Intramuscular epinephrine in the mid-outer thigh is the first drug here."
       }
     ],
     "correct": {
@@ -597,7 +597,7 @@
       "pump": "card",
       "bee": "ana"
     },
-    "rationale": "Hypovolemic shock loses volume. Cardiogenic shock is pump failure. Anaphylaxis is distributive and is treated with epinephrine first, plus airway support. Antihistamines are extra, not the first drug.",
+    "rationale": "A rigid abdomen, pulse 130, and blood pressure 80/50 after a crash is hypovolemic shock from bleeding. Crackles, low blood pressure, and cool clammy skin after a large myocardial infarction are cardiogenic shock from pump failure. Hives, wheezing, and low blood pressure minutes after a bee sting are anaphylaxis. Bleeding is not treated as pump failure, pulmonary edema is not treated with large fluid boluses, and a sting with hives and wheeze is not simple hypovolemia. Epinephrine in the mid-outer thigh is the first drug for anaphylaxis. Antihistamines do not replace it. Takeaway: Match the shock to the cause: lost volume, a failed pump, or anaphylaxis. Treat anaphylaxis with epinephrine first.",
     "specialty": "critical-care"
   },
   {
@@ -628,17 +628,17 @@
       {
         "id": "pe",
         "text": "Sudden dyspnea, oxygen saturation 86 percent, and pulse 130 after a swollen calf.",
-        "rationale": "Low oxygen is a breathing problem, and the fast pulse with a possible clot is a circulation problem. Both are immediate."
+        "rationale": "Low oxygen is breathing, and the fast pulse with a possible clot is circulation. Brain findings are not described. Adding the brain would be reasonable if there were new confusion, one-sided weakness, or trouble speaking."
       },
       {
         "id": "stroke",
         "text": "Sudden inability to speak and a weak right arm, with stable blood pressure and clear lungs.",
-        "rationale": "The new speech and arm findings are a brain emergency. Breathing and blood pressure are stable in this stem, so those systems are not the ones in trouble right now."
+        "rationale": "New loss of speech and a weak arm are a brain emergency. Clear lungs and a stable blood pressure mean breathing and circulation are not the systems in trouble in this stem. Those columns are reasonable if the oxygen is low or the blood pressure is falling."
       },
       {
         "id": "bleed",
         "text": "After surgery, the dressing is soaked and the blood pressure is 78/46, but the client is awake and speaking in full sentences.",
-        "rationale": "Soaked dressing and shock are circulation. The client is awake and speaking, so the brain and airway are not the failing systems in this snapshot."
+        "rationale": "A soaked dressing and a blood pressure of 78/46 are circulation. The client is awake and speaking full sentences, so the brain and the airway are not the failing systems right now. Airway or brain trouble would be reasonable if the client could not speak or protect the airway."
       }
     ],
     "correct": {
@@ -653,7 +653,7 @@
         "circ"
       ]
     },
-    "rationale": "A possible pulmonary embolus threatens both breathing and circulation. A sudden speech and arm change is a brain emergency. A soaked dressing with low blood pressure is bleeding until proven otherwise. Name every system that is failing, then treat airway and breathing while stopping the bleed or calling the stroke team.",
+    "rationale": "Sudden dyspnea, oxygen saturation 86 percent, and a pulse of 130 after a swollen calf threaten breathing and circulation together. A pulmonary embolus is not, by this description, a brain emergency. Sudden inability to speak and a weak right arm, with stable blood pressure and clear lungs, are a brain emergency. Breathing and circulation are not the failing systems in that snapshot. A soaked surgical dressing and a blood pressure of 78/46, in a client who is awake and speaking in full sentences, are circulation from bleeding. The airway and the brain are working in that moment. Name every system that is failing, then treat airway and breathing while stopping the bleed or calling the stroke team. Takeaway: A possible clot in the lung hits breathing and circulation. A sudden speech and arm change is the brain. A soaked dressing with low blood pressure is bleeding.",
     "specialty": "med-surg"
   },
   {
@@ -670,76 +670,76 @@
       {
         "id": "a1",
         "text": "Stop the antibiotic infusion.",
-        "rationale": "The trigger is stopped first so no more drug enters."
+        "rationale": "The antibiotic is the trigger and is stopped first so no more drug enters."
       },
       {
         "id": "a2",
         "text": "Give intramuscular epinephrine in the mid-outer thigh and support the airway.",
-        "rationale": "Epinephrine is the first drug for anaphylaxis. Oxygen and fluids follow. The client lies flat unless breathing is easier sitting."
+        "rationale": "Intramuscular epinephrine in the mid-outer thigh is the first drug for anaphylaxis. The airway is supported at the same time. The client lies flat unless breathing is easier sitting."
       },
       {
         "id": "a3",
         "text": "Speed the antibiotic so the dose finishes.",
-        "rationale": "More of the trigger worsens anaphylaxis."
+        "rationale": "Speeding the antibiotic gives more of the trigger. A faster rate is reasonable only for a drug the client is tolerating, never during anaphylaxis."
       },
       {
         "id": "a4",
         "text": "Give diphenhydramine and wait 30 minutes before epinephrine.",
-        "rationale": "An antihistamine is not the first drug and must not delay epinephrine."
+        "rationale": "Diphenhydramine does not replace epinephrine and must not delay it. An antihistamine is reasonable later, after epinephrine, for itching."
       },
       {
         "id": "a5",
-        "text": "Send the client to walk to the lobby.",
-        "rationale": "Walking can worsen shock. The client stays with the nurse."
+        "text": "Have the client sit in a chair and recheck the blood pressure in 30 minutes before giving epinephrine.",
+        "rationale": "A 30-minute wait in a chair delays epinephrine and can worsen shock. Rechecking the blood pressure is reasonable after epinephrine, not instead of it."
       }
     ],
     "conditions": [
       {
         "id": "c1",
         "text": "Anaphylaxis",
-        "rationale": "Hives, wheeze, and shock right after a drug are anaphylaxis."
+        "rationale": "Hives, wheeze, and a blood pressure of 80/40 right after a drug are anaphylaxis."
       },
       {
         "id": "c2",
-        "text": "Mild dry skin",
-        "rationale": "Dry skin does not cause wheezing and shock."
+        "text": "Sepsis from the infection being treated, without a drug rash.",
+        "rationale": "Sepsis can cause low blood pressure, and it does not suddenly add hives and wheezing minutes after a drug. Sepsis care is reasonable when infection, fever, and poor perfusion are the picture and there is no acute allergic airway finding."
       },
       {
         "id": "c3",
         "text": "Expected antibiotic flushing only",
-        "rationale": "Flushing without airway findings can be an infusion reaction. Wheezing and shock are anaphylaxis."
+        "rationale": "Flushing without wheeze or hypotension can be an infusion reaction, and slowing the rate is reasonable for that picture. Wheezing and a blood pressure of 80/40 are anaphylaxis, not expected flushing."
       },
       {
         "id": "c4",
-        "text": "Hunger",
-        "rationale": "Hunger does not cause this picture."
+        "text": "A panic attack set off by the infusion alarm.",
+        "rationale": "Panic does not cause hives or a blood pressure of 80/40. Calming the client is reasonable when the skin is clear, the lungs are clear, and the blood pressure is normal."
       }
     ],
     "parameters": [
       {
         "id": "p1",
         "text": "Airway, wheeze, and oxygen saturation",
-        "rationale": "The airway can close. Breathing and saturation are watched continuously."
+        "rationale": "The airway can close. Wheeze and oxygen saturation are watched continuously."
       },
       {
         "id": "p2",
         "text": "Blood pressure and the need for another epinephrine dose",
-        "rationale": "Pressure can fall again. Epinephrine may be repeated as ordered."
+        "rationale": "Blood pressure can fall again. Another epinephrine dose may be needed as ordered."
       },
       {
         "id": "p3",
-        "text": "Favorite snack",
-        "rationale": "Food preference is not the acute parameter."
+        "text": "How large the hives are an hour from now",
+        "rationale": "Hive size tracks the rash and does not show whether the airway is open. It is reasonable to note after the airway and blood pressure are stable."
       },
       {
         "id": "p4",
-        "text": "Hair length",
-        "rationale": "Hair length is irrelevant."
+        "text": "The time the next antibiotic dose is scheduled",
+        "rationale": "The next dose time does not measure this reaction. Checking it is reasonable later, when a different antibiotic is being planned."
       },
       {
         "id": "p5",
-        "text": "Room number preference",
-        "rationale": "Room preference is irrelevant."
+        "text": "Whether the client can stand without dizziness after the first epinephrine dose",
+        "rationale": "A standing trial can drop the blood pressure again and is not the immediate parameter. Standing is reasonable much later, after the blood pressure is stable and the provider agrees."
       }
     ],
     "correct": {
@@ -753,7 +753,7 @@
         "p2"
       ]
     },
-    "rationale": "Stop the trigger, call for help, and give intramuscular epinephrine in the mid-outer thigh. Watch the airway and blood pressure. Antihistamines and steroids are extras. They do not replace epinephrine.",
+    "rationale": "Hives, wheezing, and a blood pressure of 80/40 during an intravenous antibiotic are anaphylaxis. The nurse stops the antibiotic and gives intramuscular epinephrine in the mid-outer thigh while supporting the airway. Speeding the antibiotic delivers more of the trigger. Diphenhydramine before epinephrine delays the first drug. Sitting the client in a chair and waiting 30 minutes to recheck the blood pressure also delays epinephrine. Sepsis without a rash is a different shock. Flushing without airway findings can be an infusion reaction. A panic attack from an alarm does not cause hives and shock. The parameters are the airway, wheeze, oxygen saturation, blood pressure, and whether another epinephrine dose is needed. Hive size, the next antibiotic time, and a trial of standing do not show whether the airway and pressure are recovering. Antihistamines and steroids do not replace epinephrine. Takeaway: Stop the trigger and give intramuscular epinephrine in the mid-outer thigh. Watch the airway and the blood pressure.",
     "specialty": "critical-care"
   },
   {
@@ -784,12 +784,12 @@
           {
             "id": "stick",
             "text": "places a tongue blade between the teeth",
-            "rationale": "A tongue blade causes injury and is not used."
+            "rationale": "A tongue blade injures teeth and can block the airway. Nothing goes in the mouth. Airway support without an object is reasonable during the seizure. An oral airway is not."
           },
           {
             "id": "tie",
             "text": "ties the limbs to the bed",
-            "rationale": "Restraint injures joints and does not stop the seizure."
+            "rationale": "Tying the limbs causes injury and does not stop the seizure. Guiding the client away from hard objects is reasonable. Restraint is not."
           }
         ]
       },
@@ -809,13 +809,13 @@
           },
           {
             "id": "nap",
-            "text": "a normal nap",
-            "rationale": "A seizure is not sleep."
+            "text": "a postictal sleep that is watched on the unit without emergency medication",
+            "rationale": "Sleepiness after a brief seizure that has stopped can be postictal, and watching is reasonable then. A seizure still going past about 5 minutes, or seizures that repeat without recovery, needs emergency medication, not observation alone."
           },
           {
             "id": "hunger",
-            "text": "a sign the client needs a large meal first",
-            "rationale": "Feeding during a seizure is unsafe."
+            "text": "a focal seizure that already stopped and does not need a benzodiazepine",
+            "rationale": "A focal seizure that has stopped is not the description of a generalized seizure lasting more than about 5 minutes. Observation without a benzodiazepine is reasonable after a brief seizure that has ended and the client is recovering."
           }
         ]
       },
@@ -828,7 +828,7 @@
       "b1": "protect",
       "b2": "status"
     },
-    "rationale": "Protect, time, and do not restrain or insert objects. Afterward, place the client on the side if it is safe. A seizure lasting more than about 5 minutes, or repeated seizures without recovery, is status epilepticus.",
+    "rationale": "During a generalized seizure the nurse protects the head, does not restrain the body, and does not put anything in the mouth. A seizure that lasts longer than about 5 minutes, or repeats without recovery, is status epilepticus and needs emergency medication such as a benzodiazepine, with the airway supported. A tongue blade breaks teeth and blocks the airway. Tying the limbs injures joints and does not stop the seizure. Calling a long seizure a postictal period that only needs watching skips the emergency drug. Calling it a focal seizure that has already stopped is the wrong description of a seizure that is still going or restarting without recovery. Afterward, place the client on the side if it is safe. Takeaway: Protect the head, do not restrain or insert objects, time the seizure, and treat a seizure lasting more than about 5 minutes as status epilepticus.",
     "specialty": "med-surg"
   },
   {
@@ -869,34 +869,34 @@
       {
         "id": "o1",
         "text": "ketones in the urine",
-        "rationale": "Ketones and a low pH separate ketoacidosis from the hyperosmolar state."
+        "rationale": "Ketones in the urine, with acidosis, separate diabetic ketoacidosis from the hyperosmolar state."
       },
       {
         "id": "o2",
         "text": "little or no ketoacidosis",
-        "rationale": "The hyperosmolar state has extreme glucose and dehydration without significant ketoacidosis."
+        "rationale": "Little or no ketoacidosis, with very high glucose and profound dehydration, is the hyperosmolar state."
       },
       {
         "id": "o3",
         "text": "a glucose of 40 mg/dL",
-        "rationale": "A glucose of 40 is hypoglycemia, not either high-glucose emergency."
+        "rationale": "A glucose of 40 mg/dL is hypoglycemia. It does not describe either high-glucose emergency. That number is reasonable when the problem is a low glucose after insulin."
       },
       {
         "id": "o4",
         "text": "a need to restrict all fluids",
-        "rationale": "Both emergencies need careful fluid replacement, not fluid restriction."
+        "rationale": "Both emergencies need careful fluid replacement, not a fluid restriction. Restriction is reasonable for SIADH, when the sodium is low and the client is not volume-depleted from a hyperglycemic crisis."
       },
       {
         "id": "o5",
-        "text": "a plan to give insulin by mouth",
-        "rationale": "Insulin is not an oral drug."
+        "text": "a plan to delay fluids and insulin until the next morning",
+        "rationale": "Fluids and insulin are started under orders now, not the next morning. A delay until morning is reasonable only for a mild, stable glucose elevation the provider has chosen to treat at the next scheduled dose."
       }
     ],
     "correct": {
       "b1": "o1",
       "b2": "o2"
     },
-    "rationale": "Ketoacidosis has ketones, acidosis, and often Kussmaul breathing. The hyperosmolar state is more often an older adult with type 2 diabetes, extremely high glucose, and dehydration without major ketones. Both need fluids and insulin, with potassium watched.",
+    "rationale": "Diabetic ketoacidosis usually includes acidosis and ketones in the urine. Hyperosmolar hyperglycemic state usually has very high glucose, profound dehydration, and little or no ketoacidosis. A glucose of 40 mg/dL is hypoglycemia, not either high-glucose emergency. Restricting all fluids is the wrong direction for both, because both need careful fluid replacement. Delaying all fluids and insulin until the next morning withholds the treatment both emergencies need. Ketoacidosis often includes Kussmaul breathing. The hyperosmolar state is more often an older adult with type 2 diabetes. Potassium is watched with fluids and insulin. Insulin is not an oral drug, and only regular insulin is given intravenously. Takeaway: Ketones and acidosis point to diabetic ketoacidosis. Extreme glucose and dehydration without much ketoacidosis point to the hyperosmolar state. Both need fluids and insulin.",
     "specialty": "med-surg"
   },
   {
@@ -914,25 +914,25 @@
         "id": "s1",
         "text": "Weight up 3 pounds since yesterday morning",
         "selectable": true,
-        "rationale": "A rapid gain in a day suggests fluid retention."
+        "rationale": "Three pounds since yesterday morning is a rapid gain and suggests fluid retention. It should be reported."
       },
       {
         "id": "s2",
         "text": ". New shortness of breath while resting. ",
         "selectable": true,
-        "rationale": "New rest dyspnea can be worsening failure or pulmonary edema."
+        "rationale": "New shortness of breath while resting can be worsening failure or pulmonary edema. It should be reported."
       },
       {
         "id": "s3",
-        "text": "The client walked to the mailbox yesterday without symptoms, as usual.",
+        "text": "Weight is up 1 pound from last week, and the walk to the mailbox was the usual one, without symptoms.",
         "selectable": true,
-        "rationale": "Usual symptom-free activity is the baseline, not a warning."
+        "rationale": "One pound over a week with the usual symptom-free walk is not the rapid gain or the new dyspnea in this teaching. Mentioning it at a routine visit is reasonable. It is not a finding to select as a warning the client must report now."
       },
       {
         "id": "s4",
         "text": " Waking at night gasping and needing extra pillows.",
         "selectable": true,
-        "rationale": "Sudden nighttime dyspnea and needing more pillows are signs of worsening left-sided failure."
+        "rationale": "Waking at night gasping and needing extra pillows is worsening left-sided failure and should be reported."
       }
     ],
     "correct": [
@@ -940,7 +940,7 @@
       "s2",
       "s4"
     ],
-    "rationale": "Report a rapid weight gain, new rest dyspnea, and nighttime gasping. Usual activity without symptoms is reassuring. Weigh at the same time each morning.",
+    "rationale": "The client should report a weight up 3 pounds since yesterday morning, new shortness of breath while resting, and waking at night gasping and needing extra pillows. Those are fluid retention, rest dyspnea, and nighttime dyspnea from worsening left-sided failure. A weight up 1 pound from last week, with the usual symptom-free walk to the mailbox, is not that rapid change. Weigh at the same time each morning. Takeaway: Report a gain of several pounds in a day, new rest dyspnea, and waking up gasping. An unchanged walk and a 1-pound change over a week are not the urgent call.",
     "specialty": "community"
   },
   {
@@ -970,19 +970,19 @@
             "id": "bp",
             "text": "78/44",
             "selectable": true,
-            "rationale": "Pressure this low means shock is continuing."
+            "rationale": "A blood pressure of 78/44 means shock is continuing. It is a worsening value."
           },
           {
             "id": "hr",
             "text": "138",
             "selectable": true,
-            "rationale": "A rising or very fast pulse with low pressure is worsening perfusion."
+            "rationale": "A pulse of 138 with a low blood pressure is worsening perfusion. It is selected as a value that is worse."
           },
           {
             "id": "uo",
             "text": "10 mL in the past hour",
             "selectable": true,
-            "rationale": "Urine output under about 30 mL per hour in an adult suggests poor kidney perfusion."
+            "rationale": "Ten milliliters in the past hour is far under a usual adult hourly output and shows poor kidney perfusion. It is a worsening value."
           }
         ]
       },
@@ -996,19 +996,19 @@
             "id": "bp2",
             "text": "108/68",
             "selectable": true,
-            "rationale": "This earlier pressure was closer to acceptable and is the comparison, not the worsening value."
+            "rationale": "A blood pressure of 108/68 was the better, earlier reading. It is the comparison, not the value that shows decline. Treating the earlier pressure as the problem would be reasonable only if it were the lower of the two."
           },
           {
             "id": "hr2",
             "text": "96",
             "selectable": true,
-            "rationale": "A pulse of 96 was less alarming than 138."
+            "rationale": "A pulse of 96 was less alarming than 138. It is not the worsening value. Concern about a pulse of 96 is reasonable when it is new and much faster than that client's baseline, which is not the comparison here."
           },
           {
             "id": "uo2",
             "text": "40 mL in that hour",
             "selectable": true,
-            "rationale": "About 40 mL in an hour is nearer an acceptable adult output."
+            "rationale": "About 40 mL in that hour was the better output. It is not the sign of getting worse. An output near 40 mL in an hour is reasonable to read as closer to an acceptable adult amount."
           }
         ]
       }
@@ -1018,7 +1018,7 @@
       "hr",
       "uo"
     ],
-    "rationale": "Falling pressure, a faster pulse, and falling urine output mean the client is worse. The earlier set was closer to stable. Call for more help and reassess fluids, oxygen, and antibiotics.",
+    "rationale": "The current set shows the client is worse: blood pressure 78/44, pulse 138, and 10 mL of urine in the past hour. An hour ago the blood pressure was 108/68, the pulse was 96, and the urine was 40 mL. Falling pressure, a faster pulse, and falling urine output mean shock is continuing after fluids. The earlier numbers are the comparison, not the values to select as worsening. Urine output under about 30 mL per hour in an adult suggests poor kidney perfusion. Call for more help and reassess oxygen, fluids, and antibiotics. Takeaway: Compare the sets. The worsening values are the low pressure, the faster pulse, and the drop in urine output, not the better numbers from an hour ago.",
     "specialty": "critical-care"
   },
   {
@@ -1035,22 +1035,22 @@
       {
         "id": "a",
         "text": "Give extra oxygen as ordered before suctioning.",
-        "rationale": "Preoxygenation lowers the chance of a dangerous drop in oxygen during suctioning."
+        "rationale": "Extra oxygen as ordered comes first so the saturation does not fall as far during the pass."
       },
       {
         "id": "b",
         "text": "Insert the catheter without suction, using sterile technique.",
-        "rationale": "Suction on the way in damages the airway and pulls out oxygen."
+        "rationale": "The catheter goes in without suction. Suction on insertion harms the airway and removes oxygen before secretions are reached."
       },
       {
         "id": "c",
         "text": "Apply suction only while withdrawing the catheter, for no more than about 10 to 15 seconds.",
-        "rationale": "Short suction passes limit hypoxia. The catheter is rotated as it comes out."
+        "rationale": "Suction is applied only while the catheter comes out, for about 10 to 15 seconds, rotating as it is withdrawn."
       },
       {
         "id": "d",
         "text": "Let the client rest and recover oxygen between passes, and stop if the heart rate drops sharply.",
-        "rationale": "Rest between passes. A falling heart rate or saturation means stop and oxygenate."
+        "rationale": "The client rests and recovers oxygen between passes. A sharp drop in heart rate or saturation means stop and oxygenate rather than start another pass immediately."
       }
     ],
     "correct": [
@@ -1059,7 +1059,7 @@
       "c",
       "d"
     ],
-    "rationale": "Oxygenate, insert without suction, suction briefly on the way out, and let the client recover. Use sterile technique for an open tracheostomy suction. Do not suction for long stretches.",
+    "rationale": "For a tracheostomy with visible secretions and a falling saturation, the nurse gives extra oxygen as ordered before suctioning, inserts the catheter without suction using sterile technique, applies suction only while withdrawing for no more than about 10 to 15 seconds, then lets the client rest and stops if the heart rate drops sharply. Suction on the way in damages the lining and pulls oxygen out. Long passes worsen hypoxia. Open tracheostomy suction uses sterile technique. Takeaway: Oxygenate, insert without suction, suction briefly on the way out, and let the client recover before another pass.",
     "specialty": "med-surg"
   },
   {
@@ -1077,26 +1077,26 @@
       {
         "id": "a",
         "text": "4 mL of lactated Ringer's times weight in kilograms times percent burned, with half of that volume in the first 8 hours counted from the time of the burn.",
-        "rationale": "That is the Parkland estimate taught for exams. The clock starts at the burn, not at arrival, and the second half is given over the next 16 hours."
+        "rationale": "This is the exam form of Parkland: 4 mL of lactated Ringer's times kilograms times percent burned, half in the first 8 hours from the time of the burn, the rest over the next 16 hours."
       },
       {
         "id": "b",
         "text": "4 mL times weight in kilograms times percent burned, with half of that volume in the first 8 hours counted only from hospital arrival.",
-        "rationale": "The first 8 hours are counted from the time of the burn. Fluid given before arrival counts toward that half."
+        "rationale": "The first 8 hours are counted from the burn, not from arrival. Starting the clock at arrival is reasonable only if that is also the time of the burn. Pre-arrival fluid counts toward the first half."
       },
       {
         "id": "c",
         "text": "10 mL times weight in kilograms times percent burned, all of it in the first hour.",
-        "rationale": "That volume and that timing are not the Parkland estimate."
+        "rationale": "Ten milliliters times weight times percent, all in the first hour, is not Parkland. A different formula is reasonable only when the provider orders that different plan."
       },
       {
         "id": "d",
         "text": "The name Parkland means the current 2 mL starting rate, and the 4 mL figure is not used on exams.",
-        "rationale": "The formula called Parkland on exams is the 4 mL version. A lower starting rate is a newer resuscitation approach, not a rename of Parkland."
+        "rationale": "The 4 mL figure is the exam Parkland estimate. A start nearer 2 mL per kilogram per percent is reasonable as a newer ordered approach, and it is not a new name for the 4 mL formula. The nurse follows the ordered rate."
       }
     ],
     "correct": "a",
-    "rationale": "The Parkland estimate used on exams is 4 mL of lactated Ringer's times kilograms times percent of body surface burned, with half in the first 8 hours from the time of the burn and the rest over the next 16 hours. The American Burn Association now recommends starting adults nearer 2 mL per kilogram per percent, inside an older 2 to 4 mL range, and adjusting to urine output. The nurse infuses the ordered rate."
+    "rationale": "The Parkland estimate used on exams is 4 mL of lactated Ringer's times weight in kilograms times percent burned, with half of that volume in the first 8 hours counted from the time of the burn. The clock does not start at hospital arrival, and fluid given before arrival counts toward that half. Ten milliliters times weight times percent, all in the first hour, is not the estimate. The name Parkland on exams is the 4 mL version. A lower starting rate, nearer 2 mL per kilogram per percent, is a newer American Burn Association approach inside an older 2 to 4 mL range, not a rename of Parkland. The nurse infuses the ordered rate and adjusts to urine output. Takeaway: On exams, Parkland is 4 mL times kilograms times percent burned, half in the first 8 hours from the time of the burn."
   },
   {
     "id": "phys-23",
@@ -1113,26 +1113,26 @@
       {
         "id": "a",
         "text": "Eligible clients may receive intravenous alteplase or tenecteplase within 4.5 hours of last known well. Goals include brain imaging within 20 minutes of arrival and a door-to-needle time within 60 minutes.",
-        "rationale": "The clock is last known well. Eligible clients can be treated within 4.5 hours of last known well, with alteplase or tenecteplase. Imaging and treatment goals are 20 minutes and 60 minutes."
+        "rationale": "Eligible clients can be treated within 4.5 hours of last known well with alteplase or tenecteplase. Imaging within 20 minutes and door-to-needle within 60 minutes are the system goals."
       },
       {
         "id": "b",
         "text": "Alteplase is routine at 12 hours for every ischemic stroke, so imaging can wait until evening.",
-        "rationale": "Twelve hours is outside the alteplase window. Imaging is not delayed until evening."
+        "rationale": "Twelve hours is outside the standard alteplase window, and imaging is not delayed until evening. A later window is reasonable only for the specific endovascular situations the stroke team identifies, not as routine alteplase for every ischemic stroke."
       },
       {
         "id": "c",
         "text": "The clock starts when the family reaches the desk, not at last known well.",
-        "rationale": "Last known well is the time the client was last at baseline. Arrival time does not replace it."
+        "rationale": "Last known well is the time the client was last at baseline. Arrival time does not replace it. Using the arrival time is reasonable only when the client was last known well at the moment of arrival."
       },
       {
         "id": "d",
         "text": "Door-to-needle within 6 hours is the goal, and brain imaging is optional if the client is awake.",
-        "rationale": "The door-to-needle goal is within 60 minutes, and brain imaging is part of the emergency workup."
+        "rationale": "The door-to-needle goal is within 60 minutes, and brain imaging is part of the emergency workup even if the client is awake. A longer window is reasonable only for the endovascular cases the stroke team identifies, not as a 6-hour goal for alteplase."
       }
     ],
     "correct": "a",
-    "rationale": "Intravenous alteplase or tenecteplase is for eligible clients within 4.5 hours of last known well. Before thrombolysis, blood pressure is brought to 185/110 mm Hg or lower, and after it, it is kept at 180/105 mm Hg or lower. Stroke-system goals include brain imaging within 20 minutes of arrival and a door-to-needle time within 60 minutes. Glucose is still checked, and swallowing is not tested with a drink before a screen.",
+    "rationale": "Eligible clients may receive intravenous alteplase or tenecteplase within 4.5 hours of last known well. Goals include brain imaging within 20 minutes of arrival and a door-to-needle time within 60 minutes. Alteplase is not routine at 12 hours, and imaging does not wait until evening. The clock is last known well, not the moment the family reaches the desk. A door-to-needle goal of 6 hours, with imaging optional if the client is awake, is far outside the target. Before thrombolysis, blood pressure is brought to 185/110 mm Hg or lower, and after it, it is kept at 180/105 mm Hg or lower. Glucose is checked, and swallowing is not tested with a drink before a screen. Takeaway: The treatment window is 4.5 hours from last known well, with imaging aimed at 20 minutes and treatment aimed at 60 minutes from arrival.",
     "sources": [
       {
         "label": "AHA/ASA 2026 acute ischemic stroke guideline summary",

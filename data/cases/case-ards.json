@@ -53,7 +53,7 @@
       "difficulty": 4,
       "specialty": "critical-care",
       "stem": "The nurse is reviewing the client record. Select the findings that show her oxygenation is failing despite support.",
-      "rationale": "A low saturation and a low PaO2 on a high oxygen setting, plus new bilateral infiltrates, are the failure. A normal heart size argues against fluid from heart failure as the whole story. A wish to review meal preferences is not a cue.",
+      "rationale": "Saturation of 86 percent and a PaO2 of 55 mm Hg while oxygen is already set at 80 percent show that Elena is not oxygenating despite high support. New bilateral infiltrates show both lungs are newly involved, and restlessness while fighting the ventilator wastes the oxygen the ventilator is trying to deliver. A normal heart size and no heart-failure history make cardiogenic edema less likely, but that background is not itself a sign that oxygenation is failing. Takeaway: Refractory hypoxemia is a low oxygen level that persists on a high oxygen setting, read with the new lung findings and the work of breathing.",
       "segments": [
         {
           "id": "s1",
@@ -65,13 +65,13 @@
           "id": "s2",
           "text": "New bilateral infiltrates. ",
           "selectable": true,
-          "rationale": "Both lungs are newly wet or inflamed, which fits acute respiratory distress."
+          "rationale": "New infiltrates in both lungs mean the lung tissue itself is newly wet or inflamed, which is part of the picture of failing oxygenation."
         },
         {
           "id": "s3",
           "text": "She is restless and fighting the ventilator. ",
           "selectable": true,
-          "rationale": "Fighting the ventilator wastes oxygen and raises the work of breathing."
+          "rationale": "Restlessness and fighting the ventilator raise oxygen use and keep the set breaths from reaching her, so this is a failure cue, not just discomfort."
         },
         {
           "id": "s4",
@@ -95,12 +95,12 @@
       "difficulty": 4,
       "specialty": "critical-care",
       "stem": "The nurse is reviewing the client record. Which explanation of these findings is most likely?",
-      "rationale": "Refractory hypoxemia and bilateral infiltrates after pancreatitis, with a normal heart size, fit acute respiratory distress syndrome. It is not treated by flooding her with fluid or by removing the oxygen.",
+      "rationale": "Refractory hypoxemia, new bilateral infiltrates, and recent pancreatitis, with a normal heart size, are acute respiratory distress syndrome. Pneumonia can travel with this picture, but lowering the oxygen before more support removes the oxygen she is still failing on. Cardiogenic edema can cause bilateral infiltrates, yet her heart size is normal and this followed pancreatitis rather than a failure history. A pulmonary embolus can cause sudden low oxygen and a fast heart rate in an immobile client, and it does not produce new bilateral infiltrates after pancreatitis. Takeaway: Match the lung injury to the trigger, the gas, and the heart size before calling it pneumonia, heart failure, or a clot.",
       "options": [
         {
           "id": "a",
-          "text": "Ordinary pneumonia that should be treated by taking her off the ventilator to walk.",
-          "rationale": "She cannot oxygenate on high support. Walking off the ventilator is unsafe."
+          "text": "Pneumonia, treated by lowering the oxygen before more support.",
+          "rationale": "Infection can accompany this picture, and antibiotics with the ventilator still in place would be reasonable if pneumonia is confirmed. Taking oxygen away while the PaO2 is still low is not the treatment."
         },
         {
           "id": "b",
@@ -109,13 +109,13 @@
         },
         {
           "id": "c",
-          "text": "A pneumothorax, because both lungs have infiltrates.",
-          "rationale": "A pneumothorax is air and absent sounds on one side, not bilateral infiltrates."
+          "text": "Cardiogenic edema, because both lungs have new infiltrates.",
+          "rationale": "Bilateral infiltrates and a fast heart rate can be left-sided failure, and that reading would be reasonable with a large heart and a failure history. Her heart size is normal and this followed pancreatitis."
         },
         {
           "id": "d",
-          "text": "Opioid withdrawal, because the heart rate is 118.",
-          "rationale": "Nothing in the story points to opioid withdrawal. The gas and the film do."
+          "text": "A pulmonary embolus from immobility and a fast heart rate.",
+          "rationale": "A clot is a real cause of sudden low oxygen and a fast heart rate in an immobile client. It does not produce new bilateral infiltrates after pancreatitis, which is the pattern in this record."
         }
       ],
       "correct": "b",
@@ -129,27 +129,27 @@
       "difficulty": 4,
       "specialty": "critical-care",
       "stem": "The nurse is caring for this client. Elena's PaO2 remains low on high oxygen and she is fighting the ventilator. What is the priority problem?",
-      "rationale": "The priority is hypoxemia with poor ventilator synchrony. Family teaching about pancreatitis diet can wait until she is oxygenating.",
+      "rationale": "The priority is refractory hypoxemia and ventilator dyssynchrony, because the PaO2 stays low on high oxygen and she is fighting the ventilator. Reassurance first would fit a frightened client who is already oxygenating, and her gas is still poor. A large fluid bolus would fit shock from pancreatitis, which is not described, and extra fluid can worsen the infiltrates. Stopping sedation so she can cough would fit a client who is oxygenating and needs to clear secretions, and it makes synchrony worse while oxygenation is failing. Takeaway: When oxygenation and ventilator synchrony are both failing, those problems come before comfort, extra fluid, or less sedation.",
       "options": [
         {
           "id": "a",
           "text": "Refractory hypoxemia and ventilator dyssynchrony.",
-          "rationale": "The blood gas and the restless breathing name the immediate threat."
+          "rationale": "The low PaO2 on high oxygen and the restless fighting of the ventilator are the immediate threat. Anxiety, fluid, and infection are considered only after this is named."
         },
         {
           "id": "b",
-          "text": "A wish to review meal preferences before any breathing treatment.",
-          "rationale": "Meal planning waits. Oxygenation is the problem in front of the nurse."
+          "text": "Anxiety from the ventilator, treated with reassurance first.",
+          "rationale": "Reassurance helps a frightened client who is already oxygenating. Her gas is still poor, so anxiety is not the problem to treat first."
         },
         {
           "id": "c",
-          "text": "Dehydration as the only problem, so a large fluid bolus is the goal.",
-          "rationale": "Extra fluid can worsen the infiltrates. She is not described as in shock."
+          "text": "Volume loss from pancreatitis, treated with a large fluid bolus.",
+          "rationale": "A bolus is reasonable when pancreatitis has caused shock. She is not described as in shock, and extra fluid can worsen lung infiltrates."
         },
         {
           "id": "d",
-          "text": "A stable chronic lung disease that needs no change.",
-          "rationale": "This picture is new and severe. It is not her baseline."
+          "text": "Pneumonia, treated by stopping sedation so she can cough.",
+          "rationale": "New secretions and fever would make infection the lead problem, and less sedation can help a client who is oxygenating. Stopping sedation while she is failing to oxygenate and fighting the ventilator makes synchrony worse."
         }
       ],
       "correct": "a",
@@ -163,32 +163,32 @@
       "difficulty": 4,
       "specialty": "critical-care",
       "stem": "Which actions should the nurse expect? Select all that apply.",
-      "rationale": "The team may raise PEEP, sedate her so she can accept the ventilator, and avoid extra fluid. The nurse does not turn the oxygen off or lay her flat for a long bath.",
+      "rationale": "The nurse should expect an ordered increase in PEEP with blood-pressure checks, ordered sedation so she stops fighting the ventilator, and no extra fluid bolus unless she is in shock. Lowering the set oxygen toward 40 percent this hour would be reasonable after the PaO2 is acceptable on less oxygen, and it is unsafe while she still cannot oxygenate on a high setting. Giving an extra liter now so a higher PEEP will not drop the pressure would be reasonable if the pressure falls and she is in shock, and it floods injured lungs before that happens. Takeaway: In acute respiratory distress, raise support as ordered, keep her synchronous, and do not cut oxygen or add fluid while the gas is still poor.",
       "options": [
         {
           "id": "a",
           "text": "Prepare for an ordered increase in PEEP and watch the blood pressure when it rises.",
-          "rationale": "PEEP can improve oxygen and can also drop the blood pressure. Both are watched."
+          "rationale": "An ordered rise in PEEP can recruit flooded alveoli, and it can also drop the blood pressure, so both the oxygen and the pressure are watched when it changes."
         },
         {
           "id": "b",
-          "text": "Turn the oxygen to room air so she does not become dependent.",
-          "rationale": "Room air would worsen an already low PaO2."
+          "text": "Lower the set oxygen toward 40 percent this hour to limit oxygen toxicity.",
+          "rationale": "Weaning oxygen is reasonable once the PaO2 is acceptable on a lower setting. Cutting it now, while she still cannot oxygenate on a high setting, removes the support she is using."
         },
         {
           "id": "c",
           "text": "Give the ordered sedation so she stops fighting the ventilator.",
-          "rationale": "Synchrony lets the set breaths actually deliver oxygen."
+          "rationale": "Ordered sedation lets her accept the set breaths so the oxygen actually reaches the lungs. It is given for synchrony, not to replace the lung treatment."
         },
         {
           "id": "d",
           "text": "Avoid an extra fluid bolus unless she is in shock.",
-          "rationale": "More fluid can flood the injured lungs. Shock would be a separate problem."
+          "rationale": "Extra fluid floods injured lungs. A bolus is held unless she is in shock, which would be a separate problem with its own order."
         },
         {
           "id": "e",
-          "text": "Leave her supine and flat for the rest of the shift.",
-          "rationale": "Flat positioning worsens oxygenation. Prone positioning may be ordered later. Flat is not the plan."
+          "text": "Give an extra liter of intravenous fluid now so a higher PEEP will not drop the pressure.",
+          "rationale": "A fluid bolus is reasonable if the pressure falls and she is in shock. Adding fluid to injured lungs, before there is shock, worsens the infiltrates."
         }
       ],
       "correct": [
@@ -206,27 +206,27 @@
       "difficulty": 4,
       "specialty": "critical-care",
       "stem": "PEEP is increased and her blood pressure falls to 82/50. Place the nurse's actions in order.",
-      "rationale": "A pressure drop after more PEEP is a known effect. The nurse stays, supports the pressure as ordered, and tells the provider. The PEEP is not increased again, and the alarm is not silenced and ignored.",
+      "rationale": "A blood pressure of 82/50 right after a PEEP increase is confirmed at the bedside: the nurse stays and rechecks the blood pressure and the oxygen saturation. The provider is told about the pressure drop that followed the PEEP change before any new treatment is invented. The new order, which may be a fluid bolus or a PEEP adjustment, is carried out only after that report. Documenting the PEEP, the pressure, and the response comes after she is supported. Writing the note first, or changing the ventilator again without an order, leaves the hypotension untreated. Takeaway: A pressure drop after more PEEP is confirmed, reported, and treated as ordered before it is written down.",
       "options": [
         {
           "id": "stay",
           "text": "Stay with her and recheck the blood pressure and the oxygen saturation.",
-          "rationale": "The new pressure is confirmed and she is not left alone."
+          "rationale": "The new pressure of 82/50 is confirmed and the saturation is rechecked while the nurse stays. Leaving to call before that check can miss a bad reading or a client who is crashing."
         },
         {
           "id": "call",
           "text": "Tell the provider about the pressure drop that followed the PEEP change.",
-          "rationale": "The provider may lower PEEP, give volume, or add a pressure-supporting drug."
+          "rationale": "The provider needs the pressure drop that followed the PEEP change and may lower PEEP, give volume, or add a pressure-supporting drug. That call comes after the bedside recheck, not after a note."
         },
         {
           "id": "do",
           "text": "Carry out the new order, which may include a fluid bolus or a PEEP adjustment.",
-          "rationale": "The response is specific. The nurse does not invent a second PEEP increase."
+          "rationale": "The nurse carries out the new order, which may be a fluid bolus or a PEEP change. A second PEEP increase is not invented at the bedside."
         },
         {
           "id": "note",
           "text": "Document the PEEP, the pressure, and the response.",
-          "rationale": "The note comes after she is supported."
+          "rationale": "The PEEP, the pressure, and the response are documented after she is supported. Charting first leaves a pressure of 82/50 untreated."
         }
       ],
       "correct": [
@@ -281,32 +281,32 @@
       "difficulty": 3,
       "specialty": "critical-care",
       "stem": "The nurse is reviewing the client record. Which findings show the respiratory plan is helping? Select all that apply.",
-      "rationale": "A higher PaO2 on less oxygen, a safer blood pressure, and synchrony with the ventilator are improvement. A plan to remove all PEEP at once is not.",
+      "rationale": "A PaO2 of 78 mm Hg while the set oxygen is down to 50 percent, a blood pressure of 104/62, and breathing in sync with the ventilator show the plan is helping. Deep sedation with no respiratory effort can be ordered briefly so she accepts the ventilator, and no effort at all is not proof the lung injury is resolving. A saturation in the low 90s would count more if the oxygen setting had also come down. On the same high oxygen as at the start, it does not show that the lungs need less support. Takeaway: Improvement is better oxygenation on less oxygen, a safer blood pressure, and synchrony, not deeper sedation or an unchanged high oxygen setting.",
       "options": [
         {
           "id": "a",
           "text": "PaO2 78 mm Hg while the set oxygen is down to 50 percent.",
-          "rationale": "She is oxygenating on less oxygen than the 80 percent she needed before."
+          "rationale": "A PaO2 of 78 mm Hg on 50 percent oxygen is better gas exchange than the PaO2 of 55 mm Hg she had on 80 percent. The setting and the result are read together."
         },
         {
           "id": "b",
           "text": "Blood pressure 104/62 on the current support.",
-          "rationale": "The earlier drop to 82/50 has been corrected."
+          "rationale": "Blood pressure of 104/62 shows the earlier drop to 82/50 has been corrected on the current support. Pressure is part of whether the respiratory plan is tolerable."
         },
         {
           "id": "c",
-          "text": "The nurse plans to drop PEEP to zero in one step because the saturation looks better.",
-          "rationale": "PEEP is weaned gradually. A sudden drop can collapse alveoli again."
+          "text": "She is deeply sedated, makes no respiratory effort, and the set rate does all the breathing.",
+          "rationale": "Deep sedation is reasonable for a short time when the team orders it so she can accept the ventilator. No effort at all is not proof the lung injury is resolving. Synchrony, with some of her own breaths, is the better sign."
         },
         {
           "id": "d",
           "text": "She is breathing in sync with the ventilator.",
-          "rationale": "Synchrony means the set breaths are reaching her."
+          "rationale": "Breathing in sync with the ventilator means the set breaths are reaching her. Synchrony, not the absence of all effort, is the sign the support is working."
         },
         {
           "id": "e",
-          "text": "Saturation is 86 percent again and she is restless.",
-          "rationale": "That would be a return of the original problem, not improvement."
+          "text": "Saturation is in the low 90s while the set oxygen is still as high as it was at the start.",
+          "rationale": "A saturation in the 90s looks reassuring by itself. On the same high oxygen as before, it does not show that the lungs need less support. It would count more if the oxygen setting had also come down."
         }
       ],
       "correct": [

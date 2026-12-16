@@ -46,33 +46,33 @@
         "personality"
       ],
       "stem": "Which findings need the nurse's attention on this stable medical unit? Select all that apply.",
-      "rationale": "The self-harm statement, the splitting, and the fresh scratches are the cues. Stable vitals do not erase them.",
+      "rationale": "The statement about cutting again if left alone, opposite stories told to staff, and fresh superficial scratches need attention now. Sleeping for several hours and eating most of breakfast are worth charting, and they are not the safety cue when the client is talking about cutting. Asking for the door to stay open while talking with the nurse can be honored when it is safe, and it is not a cue of self-harm or of staff being split. Takeaway: On a medically stable unit, follow the stated plan to cut, the splitting, and the fresh scratches, not sleep, a meal, or an open-door preference.",
       "type": "sata",
       "options": [
         {
           "id": "a",
           "text": "The statement about cutting again if left alone.",
-          "rationale": "A stated plan to self-harm is a safety cue."
+          "rationale": "A stated plan to cut if left alone is a current safety cue. It is assessed and not treated as drama or as something that can wait for the next shift."
         },
         {
           "id": "b",
           "text": "Staff are being told opposite stories.",
-          "rationale": "Splitting is a cue for a consistent team plan."
+          "rationale": "Opposite stories to two nurses are splitting. That pattern needs one consistent team plan, not a debate about which nurse was kinder."
         },
         {
           "id": "c",
-          "text": "Vital signs are stable.",
-          "rationale": "Stable vitals matter as reassurance, but they are not the risk cue."
+          "text": "Jordan slept for several hours and ate most of breakfast.",
+          "rationale": "Sleep and intake are worth charting, and a client who stops eating needs a different follow-up. They are not the safety cue when the client is talking about cutting."
         },
         {
           "id": "d",
           "text": "Superficial scratches that are not bleeding.",
-          "rationale": "They show recent self-harm and are assessed, not ignored."
+          "rationale": "Superficial scratches that are not bleeding still show recent self-harm. They are assessed and treated, not ignored because they are not deep."
         },
         {
           "id": "e",
-          "text": "Jordan's age being over 18.",
-          "rationale": "Age alone is not a cue."
+          "text": "Jordan asks for the room door to stay open while talking with the nurse.",
+          "rationale": "An open door can be honored when it is safe, and the preference is reasonable. It is not a cue of self-harm or of staff being split. A request to be alone with a sharp object would be different."
         }
       ],
       "correct": [
@@ -92,28 +92,28 @@
         "personality"
       ],
       "stem": "The nurse is caring for this client. What do the opposite stories to two nurses most likely mean?",
-      "rationale": "The stories are splitting. The team keeps one message. The medical danger has passed. The safety danger has not.",
+      "rationale": "Opposite stories to two nurses most likely mean the client is splitting staff, which is a pattern in this disorder, not proof that one nurse was cruel. Setting one nurse's notes aside until a manager reviews them would fit a separate safety report about a clinician, and opposite stories alone are not that proof. A higher level of medical care before any limits would fit an unstable overdose, and this record says the medical plan is done and the vital signs are stable. Waiting until both nurses agree on which story is true before any limits are set leaves the self-harm risk uncovered while the stories differ. Takeaway: Treat opposite stories as splitting and keep one consistent plan; do not hide notes, reopen a finished medical crisis, or wait for perfect agreement.",
       "type": "multiple-choice",
       "options": [
         {
           "id": "a",
           "text": "The client is splitting staff, which is a pattern in this personality disorder, not a fact about one nurse's cruelty.",
-          "rationale": "Splitting divides the team. The response is one consistent plan."
+          "rationale": "Splitting divides the team by opposite stories. The useful response is one consistent plan, not a finding that one nurse was cruel."
         },
         {
           "id": "b",
-          "text": "One nurse must be fired before any care continues.",
-          "rationale": "Firing is not the clinical meaning of the stories."
+          "text": "The night nurse gave unsafe care, so that nurse's notes should be set aside until a manager reviews them.",
+          "rationale": "A separate safety report about a clinician is investigated, and notes are not hidden while that happens. Opposite stories, with no other evidence, are the splitting pattern, not proof that one nurse was cruel."
         },
         {
           "id": "c",
-          "text": "The overdose is still medically active.",
-          "rationale": "The case says the medical plan is complete and vitals are stable."
+          "text": "The overdose is still the active medical problem, so a higher level of medical care comes before any limits.",
+          "rationale": "An unstable overdose is a medical emergency, and limits can wait while the airway is secured. This record says the medical plan is done and the vital signs are stable."
         },
         {
           "id": "d",
-          "text": "The client should be ignored until the stories match.",
-          "rationale": "Ignoring a self-harm risk is unsafe."
+          "text": "Wait until both nurses agree on which story is true before any limits are set.",
+          "rationale": "Comparing notes helps the team see the split. Waiting for full agreement before limits leaves the self-harm risk uncovered. One consistent plan is set even while the stories differ."
         }
       ],
       "correct": "a",
@@ -129,7 +129,7 @@
         "suicide"
       ],
       "stem": "Which problem should the nurse treat first?",
-      "rationale": "The priority is self-harm risk. Staff disagreement is handled so that risk is not missed.",
+      "rationale": "The problem treated first is the risk of further self-harm, because the client has said cutting will happen if left alone. A different snack can be arranged once safety is settled, and it would lead only if the problem were a missed meal or a low glucose. A boring group activity can be problem-solved later in the day, and it does not outrank a stated plan to cut. Updating the admission form with a preferred name should happen, and it is paperwork rather than the first problem while someone is at immediate risk. Takeaway: A stated plan to cut comes before a snack, a complaint about group, and a form update.",
       "type": "multiple-choice",
       "options": [
         {
@@ -139,18 +139,18 @@
         },
         {
           "id": "b",
-          "text": "Hunger.",
-          "rationale": "No cue says hunger is the danger."
+          "text": "A request for a different snack from the kitchen.",
+          "rationale": "A snack can be arranged once safety is settled. It is not the danger in this record. Food would lead if the problem were a missed meal or a low glucose."
         },
         {
           "id": "c",
-          "text": "Boredom with the unit routine.",
-          "rationale": "Boredom is not the priority."
+          "text": "A complaint that the afternoon group activity is boring.",
+          "rationale": "Boredom can be problem-solved later in the day. It does not outrank a stated plan to cut. The activity would matter more if no one were at risk of self-harm."
         },
         {
           "id": "d",
-          "text": "A need for a new diagnosis today.",
-          "rationale": "The diagnosis is known. The risk is the action."
+          "text": "Updating the admission form with a preferred name.",
+          "rationale": "A preferred name should be used, and the form can be corrected. It is paperwork, not the first problem. It belongs in a routine admission when no one is at immediate risk."
         }
       ],
       "correct": "a",
@@ -166,33 +166,33 @@
         "personality"
       ],
       "stem": "The nurse is reviewing the client record. Which plans could help? Select all that apply.",
-      "rationale": "Consistent limits, presence, wound care, and fewer means. No private deals and no punishment.",
+      "rationale": "Helpful plans are one set of limits that every nurse repeats, a staff member present when cutting is discussed, and treating the scratches while removing sharp objects. Private exceptions from whichever nurse is preferred that shift are the split itself, even though a choice that every nurse can offer is reasonable. Looking at the scratches at the end of the shift and leaving meal utensils in the room delays wound care and leaves means in reach. Takeaway: Safety here is one consistent limit, presence when cutting is discussed, wound care, and fewer means; do not make a private deal or leave utensils for later.",
       "type": "sata",
       "options": [
         {
           "id": "a",
           "text": "One set of limits that every nurse repeats.",
-          "rationale": "Consistency is the treatment for splitting."
+          "rationale": "One set of limits repeated by every nurse is the treatment for splitting. The limit does not change with the nurse the client prefers."
         },
         {
           "id": "b",
           "text": "A staff member present when Jordan talks about cutting.",
-          "rationale": "Presence matches the stated risk."
+          "rationale": "A staff member present when the client talks about cutting matches the stated risk of cutting if left alone."
         },
         {
           "id": "c",
-          "text": "Private exceptions from whichever nurse Jordan prefers.",
-          "rationale": "Exceptions are the split."
+          "text": "Private exceptions from whichever nurse Jordan prefers that shift.",
+          "rationale": "A choice that every nurse can offer is reasonable. A private deal from the preferred nurse is the split, and it teaches that limits depend on who is working."
         },
         {
           "id": "d",
-          "text": "Withholding meals if Jordan criticizes a nurse.",
-          "rationale": "Punishment is not a limit."
+          "text": "Look at the scratches at the end of the shift and leave the meal utensils in the room.",
+          "rationale": "A later look is reasonable for old, dry scratches when no utensil is in reach. Fresh scratches with utensils left nearby miss the current risk. Wound care and removal of means happen now."
         },
         {
           "id": "e",
           "text": "Treating the scratches and removing sharp objects the client can use.",
-          "rationale": "Means and wound care are part of safety."
+          "rationale": "Treating the scratches and removing sharp objects addresses both the injury and the means. Wound care without removing means leaves the next attempt available."
         }
       ],
       "correct": [
@@ -211,29 +211,29 @@
       "tags": [
         "suicide"
       ],
-      "stem": "Jordan picks up a plastic knife from the lunch tray and says, 'I told you I would cut.' What should the nurse do?",
-      "rationale": "Stay and remove the object. Get help. Do not leave and do not substitute a more dangerous item.",
+      "stem": "Jordan picks up a plastic knife from the lunch tray and says, 'I told you I would cut.' What should the nurse do first?",
+      "rationale": "The first action is to stay, remove the knife, and call for help, without leaving to finish another task. Asking the client to set the knife on the tray and then stepping into the hall to call the provider leaves the knife in reach. The provider should hear about the attempt, and the call is made while the nurse stays present. Staying in the doorway and telling the client to put the knife down while finishing another client's medications splits attention while the knife is still in hand. Trading the knife for a plastic spoon and staying for the meal still leaves an object that can be used. A spoon may be allowed later under a checked plan, not during the threat. Takeaway: When a client picks up a knife and states the plan to cut, stay, remove the means, and call for help before any other task.",
       "type": "multiple-choice",
       "options": [
         {
           "id": "a",
           "text": "Stay, remove the knife, and call for help. Do not leave to finish another task.",
-          "rationale": "Means come out of the hand and the nurse stays."
+          "rationale": "The knife comes out of the hand and the nurse stays. Help is called from that spot so the client is not left with the means."
         },
         {
           "id": "b",
-          "text": "Step out to chart the sentence and return later.",
-          "rationale": "Leaving is how the cut happens."
+          "text": "Ask Jordan to set the knife on the tray, then step into the hall to call the provider.",
+          "rationale": "The provider should hear about a new attempt. Leaving, even for that call, leaves the knife in reach. Calling from the doorway while staying present would be reasonable."
         },
         {
           "id": "c",
-          "text": "Tell Jordan to stop being dramatic and walk away.",
-          "rationale": "The threat is acted on, not mocked."
+          "text": "Stay in the doorway and tell Jordan to put the knife down while finishing another client's medications.",
+          "rationale": "A clear direction to put the object down is part of the response. Divided attention, with the knife still in hand, is how the injury happens. Another client's medications can wait a few minutes."
         },
         {
           "id": "d",
-          "text": "Give Jordan a metal utensil so the plastic one is returned.",
-          "rationale": "A sharper object is the wrong trade."
+          "text": "Trade the knife for a plastic spoon and stay while Jordan finishes the meal.",
+          "rationale": "Staying is right, and a spoon may be allowed later under a checked plan. A trade during the threat still leaves an object that can be used. The first move is to remove means and get help."
         }
       ],
       "correct": "a",
@@ -280,28 +280,28 @@
         "personality"
       ],
       "stem": "The nurse is reviewing the client record. Which finding shows the immediate risk has eased?",
-      "rationale": "The outcome is a person who is accompanied and no longer holding a weapon. Splitting can continue and is a separate problem.",
+      "rationale": "The immediate risk has eased when a staff member is present, the knife is gone, and the client is talking without reaching for an object. Saying the night nurse is wonderful and the day nurse is terrible is more splitting, not safety. Being alone in the room, writing, and saying the urge to cut has passed can be a later goal, and an active plan is not cleared by a self-report with no staff present. A dressing and a lower pain rating are good wound care, and they do not show that the means and the urge are gone. Takeaway: The risk has eased when means are gone and a staff member is present, not when the story splits, the client is alone, or the scratches are covered.",
       "type": "multiple-choice",
       "options": [
         {
           "id": "a",
           "text": "Jordan is with a staff member, the knife is gone, and Jordan is talking without reaching for an object.",
-          "rationale": "Presence and no means are the improvement."
+          "rationale": "Presence, a removed knife, and talking without reaching for an object are the improvement. Those three are checked together, not one calm sentence alone."
         },
         {
           "id": "b",
           "text": "Jordan says the night nurse is wonderful and the day nurse is terrible.",
-          "rationale": "That is more splitting, not safety."
+          "rationale": "Praising one nurse and criticizing another is more splitting. It does not show that the knife is gone or that someone is staying."
         },
         {
           "id": "c",
-          "text": "Jordan refuses a meal.",
-          "rationale": "A refused meal is not the outcome being measured."
+          "text": "Jordan is alone in the room, writing, and says the urge to cut has passed.",
+          "rationale": "Talking about an urge is progress, and time alone is a later goal. An active plan is not cleared by a self-report while no staff member is present."
         },
         {
           "id": "d",
-          "text": "The scratches look the same.",
-          "rationale": "Unchanged scratches do not show the acute risk has eased."
+          "text": "The scratches are covered with a dressing and Jordan rates the pain as lower.",
+          "rationale": "A dressing and less pain are good wound care. They do not show that the means and the urge are gone. Pain control would be the outcome if the question were about the wounds only."
         }
       ],
       "correct": "a",

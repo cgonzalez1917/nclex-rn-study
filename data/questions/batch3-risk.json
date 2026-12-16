@@ -9,7 +9,7 @@
       "ecg"
     ],
     "stem": "The nurse is caring for a client who is awake, comfortable, and has a steady blood pressure. The monitor drawing matches a regular pattern in the usual resting range with a small wave before each narrow complex. The drawing is a study sketch. Which interpretation is correct?",
-    "rationale": "A stable regular rhythm with a P wave before each narrow QRS is the sinus picture in this sketch. Do not shock an awake comfortable client. The drawing is not a real tracing.",
+    "rationale": "An awake, comfortable client with a steady blood pressure and a regular pattern in the usual resting range, with a small wave before each narrow complex, is monitored as normal sinus rhythm in this study sketch. Atropine is for a slow rate that is causing poor perfusion, which this comfortable client does not have. A first-degree block needs a prolonged interval this stem does not describe, and a rapid response is for instability. Atrial fibrillation is irregular and has no organized wave before each complex, and cardioversion is not requested while the pressure is steady. Takeaway: A stable regular sinus sketch is monitored, not treated with atropine, a code team, or cardioversion.",
     "type": "rhythm-strip",
     "mode": "multiple-choice",
     "rhythm": {
@@ -19,22 +19,22 @@
       {
         "id": "a",
         "text": "Normal sinus rhythm; continue to monitor.",
-        "rationale": "A regular rhythm in the resting range, with a small wave before each narrow complex, is the sinus picture in this sketch. No shock is needed."
+        "rationale": "A regular rhythm in the resting range, with a small wave before each narrow complex, is the sinus picture in this sketch. The client is awake and comfortable, so monitoring continues."
       },
       {
         "id": "b",
-        "text": "Ventricular fibrillation. Defibrillate now.",
-        "rationale": "Fibrillation is chaotic and the client would have no pulse."
+        "text": "Sinus bradycardia. Prepare atropine because a resting rhythm needs a drug.",
+        "rationale": "Atropine is considered for a slow rate that is causing poor perfusion. This sketch is a regular rhythm in the usual resting range, and the client is comfortable. No drug is started from the sketch."
       },
       {
         "id": "c",
-        "text": "Asystole. Start compressions.",
-        "rationale": "The client is awake and the line is not flat."
+        "text": "First-degree atrioventricular block. Keep the client in bed and call a rapid response.",
+        "rationale": "A block call needs a prolonged interval before each QRS, which this stem does not describe. A rapid response is for instability. A comfortable client is monitored."
       },
       {
         "id": "d",
-        "text": "Atrial fibrillation. Prepare a cardioversion.",
-        "rationale": "Fibrillation is irregular and has no organized P wave."
+        "text": "Atrial fibrillation. Request cardioversion while the blood pressure is steady.",
+        "rationale": "Fibrillation is irregular and has no organized wave before each complex. Cardioversion is for selected unstable rhythms, not a stable regular pattern in an awake client."
       }
     ],
     "correct": "a"
@@ -48,8 +48,8 @@
     "tags": [
       "ecg"
     ],
-    "stem": "The nurse is caring for a client who feels dizzy. The blood pressure is 82/50. The study sketch shows a slow regular rhythm with a P wave before each narrow QRS. What should the nurse do?",
-    "rationale": "A slow regular sinus rhythm with symptoms and a low pressure is reported and supported. Do not walk or shock the client. The sketch is illustrative.",
+    "stem": "The nurse is caring for a client who feels dizzy. The blood pressure is 82/50. The study sketch shows a slow regular rhythm with a P wave before each narrow QRS. What should the nurse do first?",
+    "rationale": "A slow regular rhythm with a P wave before each narrow QRS, dizziness, and a blood pressure of 82/50 is supported now. The nurse stays, supports blood pressure as ordered, and notifies the provider. No drug dose is invented. A vagal maneuver can slow a rate that is already too slow and is used for some fast rhythms. Complete heart block has P waves that do not conduct to each QRS, so pacing is not prepared before the provider is notified. A routine blood-pressure check is enough for a slow rate in a comfortable athlete, not dizziness with a pressure of 82/50. Takeaway: Symptomatic slow sinus rhythm is stayed with, supported, and reported. The sketch is illustrative.",
     "type": "rhythm-strip",
     "mode": "multiple-choice",
     "rhythm": {
@@ -60,22 +60,22 @@
       {
         "id": "a",
         "text": "Stay with the client, support blood pressure as ordered, and notify the provider. Do not invent a drug dose.",
-        "rationale": "Symptomatic slow sinus rhythm is a call, not a casual observation."
+        "rationale": "Symptomatic slow sinus rhythm is a call. The nurse stays, supports blood pressure as ordered, and does not invent a drug dose."
       },
       {
         "id": "b",
-        "text": "Have the client walk the hall to raise the rate.",
-        "rationale": "A dizzy hypotensive client does not walk."
+        "text": "Have the client perform a vagal maneuver, then recheck the blood pressure in one hour.",
+        "rationale": "Vagal maneuvers are used for some fast rhythms. They can slow a rate that is already too slow. They are not the treatment for symptomatic bradycardia, and one hour is too long to wait."
       },
       {
         "id": "c",
-        "text": "Defibrillate because the rate is slow.",
-        "rationale": "Defibrillation is not the treatment for a slow rhythm with a pulse."
+        "text": "Treat this as complete heart block and prepare immediate pacing before notifying the provider.",
+        "rationale": "Complete heart block has P waves that do not conduct to each QRS. This sketch has a P wave before each QRS. Pacing, if needed, is provider-directed after help is called."
       },
       {
         "id": "d",
-        "text": "Ignore it because every slow rate is athletic and healthy.",
-        "rationale": "Dizziness and a low pressure mean this rate is not a fitness finding."
+        "text": "Document a stable slow rate and repeat the blood pressure at the next routine check.",
+        "rationale": "A slow rate in a comfortable athlete can be watched. Dizziness and a pressure of 82/50 are not that picture. The next routine check is too late."
       }
     ],
     "correct": "a"
@@ -90,7 +90,7 @@
       "ecg"
     ],
     "stem": "The nurse is caring for this client. A febrile child is crying and the study sketch shows a fast regular rhythm with a P wave before each narrow QRS. The child is alert and the blood pressure is normal for age. What is the best interpretation?",
-    "rationale": "Fever and crying can drive a fast sinus rhythm. Treat the cause. The sketch is not a diagnostic tracing.",
+    "rationale": "A febrile, crying, alert child with a normal blood pressure and a fast regular rhythm with a P wave before each narrow QRS has sinus tachycardia. The cause, such as fever, pain, or low volume, is sought. The child is not shocked. Adenosine is a provider order for a very fast rhythm that usually has no visible P wave. Ventricular tachycardia is wide, and synchronized cardioversion is for unstable tachycardia. Atrial flutter has a sawtooth baseline, and rate-control drugs are not started without an order while the cause is ignored. Takeaway: Fast sinus rhythm in a febrile, alert child is treated by finding the cause. The sketch is not a diagnostic tracing.",
     "type": "rhythm-strip",
     "mode": "multiple-choice",
     "rhythm": {
@@ -100,23 +100,23 @@
     "options": [
       {
         "id": "a",
-        "text": "This fits sinus tachycardia. Look for the cause, such as fever, pain, or low volume, rather than shocking the child.",
-        "rationale": "A fast sinus rhythm has a cause. The child is alert."
+        "text": "This is sinus tachycardia. Look for the cause, such as fever, pain, or low volume, rather than shocking the child.",
+        "rationale": "A fast sinus rhythm has a P wave and a cause. Fever, pain, or low volume is sought. An alert child with a normal pressure is not shocked."
       },
       {
         "id": "b",
-        "text": "This is ventricular fibrillation. Start compressions.",
-        "rationale": "The child is alert. Fibrillation has no pulse and no organized QRS."
+        "text": "This is supraventricular tachycardia. Ask the provider for adenosine now.",
+        "rationale": "Supraventricular tachycardia is very fast and usually has no visible P wave. Fever, crying, and a P wave before each narrow QRS point to sinus tachycardia. Adenosine is a provider order for a different fast rhythm."
       },
       {
         "id": "c",
-        "text": "This is asystole because the rate is fast.",
-        "rationale": "Asystole is a flat line."
+        "text": "This is ventricular tachycardia. Prepare synchronized cardioversion.",
+        "rationale": "Ventricular tachycardia is a wide rhythm and usually has no P wave. These complexes are narrow, a P wave is present, and the child is alert. Cardioversion is for unstable tachycardia."
       },
       {
         "id": "d",
-        "text": "Give a random adult heart dose from memory.",
-        "rationale": "No dose is invented, and the child does not need a shock."
+        "text": "This is atrial flutter. Start rate control and do not look for a cause.",
+        "rationale": "Flutter has a sawtooth baseline. A fast sinus rhythm in a febrile, crying child is treated by finding the cause. Rate-control drugs are not the first step and are not started without an order."
       }
     ],
     "correct": "a"
@@ -131,7 +131,7 @@
       "ecg"
     ],
     "stem": "The nurse is caring for a client who has new palpitations. The pulse is irregular. The study sketch has no P wave before the narrow complexes, and the spaces between complexes change. What should the nurse do?",
-    "rationale": "No P waves and an irregular rhythm are atrial fibrillation in this teaching sketch. Check the client and call. Do not shock a stable awake client.",
+    "rationale": "New palpitations, an irregular pulse, no P wave before the narrow complexes, and changing spaces between complexes are the atrial fibrillation picture in this sketch. Blood pressure and symptoms are assessed and the provider is notified. Premature atrial beats do not erase P waves for the whole tracing. Multifocal atrial tachycardia still has changing P waves, and the provider is told before chest pain is required. Atrial flutter is usually regular with a sawtooth baseline, and cardioversion is not arranged before the blood pressure is checked. Takeaway: Assess and report new atrial fibrillation. Do not cardiovert a sketch before the client is assessed.",
     "type": "rhythm-strip",
     "mode": "multiple-choice",
     "rhythm": {
@@ -142,22 +142,22 @@
       {
         "id": "a",
         "text": "Assess blood pressure and symptoms and notify the provider. This sketch is the picture of atrial fibrillation.",
-        "rationale": "Irregular and no organized P wave. The client is assessed, not shocked while stable."
+        "rationale": "Irregular and no organized P wave is the atrial fibrillation picture in this sketch. The client is assessed. A stable client is not shocked from the drawing."
       },
       {
         "id": "b",
-        "text": "Defibrillate an awake client with a normal blood pressure.",
-        "rationale": "An awake stable client is not defibrillated."
+        "text": "This is sinus rhythm with premature atrial beats. No provider call is needed if the pressure is normal.",
+        "rationale": "Premature beats can make a short strip look uneven, and they do not erase P waves for the whole tracing. New palpitations with no P wave and an irregular pulse are assessed and reported."
       },
       {
         "id": "c",
-        "text": "Call this sinus bradycardia.",
-        "rationale": "Bradycardia is slow and regular and keeps P waves."
+        "text": "This is multifocal atrial tachycardia. Continue to monitor unless chest pain starts.",
+        "rationale": "Both rhythms can be irregular. Multifocal atrial tachycardia still has changing P waves. No organized P wave is the atrial fibrillation picture here. The provider is told before pain is required."
       },
       {
         "id": "d",
-        "text": "Ignore the pulse because the sketch is only art.",
-        "rationale": "The sketch is art, and the irregular pulse is real. Both are acted on."
+        "text": "This is atrial flutter. Arrange cardioversion before the blood pressure is checked.",
+        "rationale": "Flutter is usually regular and has a sawtooth baseline. Cardioversion is not started from a sketch before the client is assessed. A stable client is not cardioverted by the nurse alone."
       }
     ],
     "correct": "a"
@@ -172,7 +172,7 @@
       "ecg"
     ],
     "stem": "The nurse is caring for this client. The study sketch shows a sawtooth baseline and a regular narrow rhythm. The client is comfortable and the blood pressure is usual. Which statement is correct?",
-    "rationale": "A sawtooth baseline with organized QRS complexes is the flutter sketch. Report it. The drawing is illustrative.",
+    "rationale": "A sawtooth baseline with a regular narrow rhythm in a comfortable client with a usual blood pressure is the teaching picture of atrial flutter. The client is assessed and the provider is told. Atrial fibrillation is irregular and has no sawtooth baseline, and a next-week clinic visit is appropriate for a stable rhythm the provider already knows. Sinus tachycardia keeps a P wave and does not have a sawtooth baseline. A vagal maneuver is sometimes ordered for supraventricular tachycardia, which lacks a sawtooth baseline, and tomorrow is too late to report a new rhythm. Takeaway: A comfortable client with a flutter sketch is assessed and reported, not cardioverted by the nurse and not delayed a week.",
     "type": "rhythm-strip",
     "mode": "multiple-choice",
     "rhythm": {
@@ -183,22 +183,22 @@
       {
         "id": "a",
         "text": "This is the teaching picture of atrial flutter. A comfortable client is assessed and the provider is told.",
-        "rationale": "Sawtooth waves are the flutter clue. Stability means no shock from the nurse alone."
+        "rationale": "Sawtooth waves are the flutter clue in this sketch. A comfortable client is assessed and the provider is told. Stability means no shock from the nurse alone."
       },
       {
         "id": "b",
-        "text": "This is ventricular fibrillation because the baseline is not flat.",
-        "rationale": "Fibrillation is chaotic and pulseless, not a sawtooth with a comfortable client."
+        "text": "This is atrial fibrillation. Rate control can wait for a clinic visit next week.",
+        "rationale": "Fibrillation is irregular and has no sawtooth baseline. A new flutter pattern is assessed and reported now. A next-week visit is appropriate for a stable rhythm the provider already knows about."
       },
       {
         "id": "c",
-        "text": "Have the client run in place to break the rhythm.",
-        "rationale": "Exercise is not the treatment."
+        "text": "This is sinus tachycardia. Look for fever or pain and do not notify the provider.",
+        "rationale": "Sinus tachycardia keeps a P wave before each QRS and does not have a sawtooth baseline. Fever is a useful search for that rhythm. This sketch is reported as flutter."
       },
       {
         "id": "d",
-        "text": "The sawtooth means the leads should be cut with scissors.",
-        "rationale": "Do not destroy the monitoring leads."
+        "text": "This is supraventricular tachycardia. Have the client bear down, then recheck tomorrow.",
+        "rationale": "A vagal maneuver is sometimes ordered for supraventricular tachycardia, which lacks a sawtooth baseline. It is not a home plan for flutter, and tomorrow is too late to report a new rhythm."
       }
     ],
     "correct": "a"
@@ -213,7 +213,7 @@
       "ecg"
     ],
     "stem": "A child suddenly says the heart is racing. The study sketch is a very fast regular narrow rhythm with no visible P wave. The child is alert and the blood pressure is normal. What should the nurse do?",
-    "rationale": "A very fast regular narrow rhythm is the SVT sketch. A stable alert child needs a provider plan, not a nurse-chosen dose and not a shock.",
+    "rationale": "A child who suddenly says the heart is racing, with a very fast regular narrow rhythm and no visible P wave, and who is alert with a normal blood pressure, needs the nurse to stay, obtain help, and follow the ordered plan for a stable fast narrow rhythm. No adenosine dose is invented. Fear can cause sinus tachycardia, which keeps a P wave, and an hour of rest is too long. Atrial flutter has a sawtooth baseline, and a later cardiology visit is appropriate for a known stable rhythm. Ventricular tachycardia is wide, and coughing until the next vital signs is not the treatment. Takeaway: Stable supraventricular tachycardia in this sketch gets a provider plan now, without an invented adenosine dose.",
     "type": "rhythm-strip",
     "mode": "multiple-choice",
     "rhythm": {
@@ -224,22 +224,22 @@
       {
         "id": "a",
         "text": "Stay, obtain help, and follow the ordered plan for a stable fast narrow rhythm. Do not invent an adenosine dose.",
-        "rationale": "Stable supraventricular tachycardia is a provider-directed plan. No dose from memory."
+        "rationale": "Stable supraventricular tachycardia is a provider-directed plan. The nurse stays and gets help. No adenosine dose is taken from memory."
       },
       {
         "id": "b",
-        "text": "Defibrillate the alert child.",
-        "rationale": "Defibrillation is for a pulseless chaotic rhythm, not an alert child."
+        "text": "This is sinus tachycardia from fear. Have the child rest and recheck the rate in an hour.",
+        "rationale": "Fear can cause sinus tachycardia, which keeps a P wave. This sketch is very fast, regular, and narrow with no visible P wave. A stable child still needs help now, not a one-hour wait."
       },
       {
         "id": "c",
-        "text": "Send the child to walk it off alone.",
-        "rationale": "A racing heart is not a solo walk."
+        "text": "This is atrial flutter. Schedule a cardiology visit later this week.",
+        "rationale": "Flutter has a sawtooth baseline and is often less sudden in the story. A later visit is appropriate for a known stable rhythm. This sudden very fast rhythm needs a provider plan now."
       },
       {
         "id": "d",
-        "text": "Give the child a large water bolus by mouth and leave.",
-        "rationale": "Leaving is wrong, and a gulp of water is not the treatment."
+        "text": "This is stable ventricular tachycardia. Ask the child to cough, then reassess after the next vital signs.",
+        "rationale": "Ventricular tachycardia is wide. Coughing is not the treatment, and the next vital-sign round is too late. A stable fast narrow rhythm follows the ordered plan."
       }
     ],
     "correct": "a"
@@ -254,7 +254,7 @@
       "ecg"
     ],
     "stem": "The nurse is caring for a client who is pale and dizzy with a blood pressure of 78/46 and a weak fast pulse. The study sketch is a regular run of wide complexes and no P waves. What should the nurse do?",
-    "rationale": "Unstable wide-complex tachycardia with a pulse needs emergency help and preparation for synchronized cardioversion. The sketch is not a measured tracing.",
+    "rationale": "A pale, dizzy client with a blood pressure of 78/46, a weak fast pulse, and a regular run of wide complexes with no P waves is treated as unstable ventricular tachycardia with a pulse. The nurse stays, calls for emergency help, and prepares for synchronized cardioversion as ordered. The next scheduled cardiac medicine and a recheck in an hour fit a stable client. A vagal maneuver is sometimes used for a stable narrow fast rhythm, not this wide hypotensive rhythm. Defibrillation is for a pulseless chaotic rhythm, and this client still has a pulse. Takeaway: Unstable wide-complex tachycardia with a pulse gets emergency help and preparation for synchronized cardioversion.",
     "type": "rhythm-strip",
     "mode": "multiple-choice",
     "rhythm": {
@@ -265,22 +265,22 @@
       {
         "id": "a",
         "text": "Treat this as unstable ventricular tachycardia with a pulse. Stay, call for emergency help, and prepare for synchronized cardioversion as ordered.",
-        "rationale": "Wide, fast, regular, and hypotensive. Cardioversion is provider-directed."
+        "rationale": "Wide, fast, regular, and hypotensive, with a pulse, is unstable ventricular tachycardia. The nurse stays, calls for emergency help, and prepares for synchronized cardioversion as ordered."
       },
       {
         "id": "b",
-        "text": "Send the client for a routine walk.",
-        "rationale": "A pressure of 78 is not a walk."
+        "text": "Treat this as stable wide-complex tachycardia. Give the next scheduled cardiac medicine and recheck in an hour.",
+        "rationale": "The next scheduled medicine might be continued in a stable client with a known plan. A pressure of 78/46 and dizziness make this unstable. An hour is too long."
       },
       {
         "id": "c",
-        "text": "Call this sinus bradycardia and offer a blanket only.",
-        "rationale": "The rate is fast and the complexes are wide."
+        "text": "This is supraventricular tachycardia with aberrancy. Have the client bear down and recheck the pressure.",
+        "rationale": "A vagal maneuver is sometimes used for a stable narrow fast rhythm. A regular wide rhythm with hypotension is not a bedside vagal trial."
       },
       {
         "id": "d",
-        "text": "Defibrillate without checking whether a pulse is present, then leave.",
-        "rationale": "A pulse changes the action to cardioversion rather than defibrillation, and the nurse does not leave."
+        "text": "Defibrillate now, because every wide fast rhythm is treated as if there is no pulse.",
+        "rationale": "A pulse check changes the action. This client has a weak fast pulse, so the preparation is synchronized cardioversion as ordered. Defibrillation is for a pulseless chaotic rhythm."
       }
     ],
     "correct": "a"
@@ -295,7 +295,7 @@
       "ecg"
     ],
     "stem": "The nurse is caring for a client who is unresponsive and pulseless. The study sketch is a chaotic wavy line with no organized complexes. What is the first action?",
-    "rationale": "Pulseless chaotic rhythm: compressions and defibrillation. Do not delay for a drink or a watch-and-wait. The drawing is illustrative.",
+    "rationale": "An unresponsive, pulseless client with a chaotic wavy line and no organized complexes is treated as ventricular fibrillation. Compressions start and the defibrillator is called. Synchronized cardioversion is for a fast rhythm that still has a pulse. Rescue breaths for two minutes before compressions delay circulation in a client with no pulse. A flat line is asystole and is not shocked. A chaotic line is not a reason to leave the defibrillator behind. Takeaway: Pulseless chaotic rhythm means compressions and the defibrillator now.",
     "type": "rhythm-strip",
     "mode": "multiple-choice",
     "rhythm": {
@@ -305,22 +305,22 @@
       {
         "id": "a",
         "text": "Start compressions and call for the defibrillator. This chaotic pulseless rhythm is treated as ventricular fibrillation.",
-        "rationale": "No pulse and chaos is a shockable arrest. Compressions start immediately."
+        "rationale": "No pulse and a chaotic line is a shockable arrest. Compressions start immediately, and the defibrillator is called."
       },
       {
         "id": "b",
-        "text": "Give a cup of water.",
-        "rationale": "A pulseless client cannot drink."
+        "text": "Begin synchronized cardioversion, because a wavy line means an organized rhythm is still present.",
+        "rationale": "Synchronized cardioversion is for a fast rhythm that still has a pulse. A chaotic pulseless line is treated as ventricular fibrillation. A wavy line here is not an organized rhythm."
       },
       {
         "id": "c",
-        "text": "Wait ten minutes to see if the line calms.",
-        "rationale": "An arrest is not observed for ten minutes."
+        "text": "Give rescue breaths for two minutes, and start compressions only if the line stays chaotic.",
+        "rationale": "A brief pulse check at the start is reasonable. Breaths alone for two minutes are not the sequence for a client with no pulse. Compressions start immediately."
       },
       {
         "id": "d",
-        "text": "Treat it as asystole and refuse the defibrillator.",
-        "rationale": "A chaotic line is not a flat line. Ventricular fibrillation is shocked."
+        "text": "Treat the line as asystole and do not bring the defibrillator.",
+        "rationale": "A flat line is asystole and is not shocked. A chaotic wavy line is ventricular fibrillation and is shocked. Confirming the line is reasonable. Refusing the defibrillator is not."
       }
     ],
     "correct": "a"
@@ -335,7 +335,7 @@
       "ecg"
     ],
     "stem": "The nurse is caring for a client who has no pulse. The study sketch is a flat line. Staff are about to deliver a shock because the line looks empty. What should the nurse say?",
-    "rationale": "No pulse and a flat line is asystole after leads are confirmed. Compressions yes. Defibrillation of asystole no. The sketch is a teaching drawing.",
+    "rationale": "A client with no pulse and a flat line is not shocked for asystole. Compressions start, the leads are confirmed, and the pulseless arrest plan is followed. One flat lead is not enough to call the rhythm ventricular fibrillation, which is chaotic rather than flat. Confirming a second lead is right, and stopping the code because a shock will not help is wrong. A brief pause to check the rhythm is part of the cycle, and a full minute of watching the line delays compressions. Takeaway: Confirm the leads, do not defibrillate asystole, and keep compressing.",
     "type": "rhythm-strip",
     "mode": "multiple-choice",
     "rhythm": {
@@ -345,22 +345,22 @@
       {
         "id": "a",
         "text": "Do not shock asystole. Start compressions, confirm the leads, and follow the pulseless arrest plan.",
-        "rationale": "Asystole is not a shockable rhythm. Compressions are."
+        "rationale": "Asystole is not a shockable rhythm. Compressions start, the leads are confirmed, and the pulseless arrest plan is followed."
       },
       {
         "id": "b",
-        "text": "Shock immediately because every flat line is ventricular fibrillation.",
-        "rationale": "A flat line is not fibrillation."
+        "text": "Shock now. A flat line in one lead is enough to call this ventricular fibrillation.",
+        "rationale": "Ventricular fibrillation is chaotic, not a flat line. One flat lead is confirmed in another lead, because a disconnected lead can look empty. Asystole is not defibrillated."
       },
       {
         "id": "c",
-        "text": "The client is fine if the line is quiet.",
-        "rationale": "No pulse is not fine."
+        "text": "Confirm a second lead, and if it is also flat, stop the code because a shock will not help.",
+        "rationale": "A second lead is the right check. Stopping the code because the rhythm is not shockable is wrong. Asystole is treated with compressions and the pulseless arrest plan."
       },
       {
         "id": "d",
-        "text": "Remove the pads and go to lunch.",
-        "rationale": "Leaving a pulseless client is abandonment."
+        "text": "Pause compressions for a full minute to see whether the line returns on its own.",
+        "rationale": "A brief pause to check the rhythm is part of the arrest cycle. A minute of watching a flat line delays compressions. The pads stay in place while the plan continues."
       }
     ],
     "correct": "a"
@@ -375,7 +375,7 @@
       "ecg"
     ],
     "stem": "The nurse is caring for a client on a mental health unit who has a monitor sketch that is mostly regular and narrow, with two early wide bizarre beats and a pause after each. The client feels well. What should the nurse do?",
-    "rationale": "Early wide beats in a sinus pattern are the PVC sketch. Assess and report. A psychiatric unit does not cancel cardiac findings. The drawing is illustrative.",
+    "rationale": "A mostly regular narrow rhythm with two early wide bizarre beats and a pause after each, in a client who feels well, is assessed and reported as new premature ventricular complexes. The sketch is not treated as a diagnosis by itself, and a well client is not shocked. A sustained wide fast rhythm in an unstable client is the picture prepared for cardioversion, not two early beats. Atrial fibrillation is irregular for the whole strip. Anxiety can raise a rate and does not explain new early wide beats, including on a mental health unit. Takeaway: Assess and notify the provider about new early wide beats. Do not cardiovert two beats in a client who feels well.",
     "type": "rhythm-strip",
     "mode": "multiple-choice",
     "rhythm": {
@@ -385,22 +385,22 @@
       {
         "id": "a",
         "text": "Assess the client and notify the provider about the new early wide beats. Do not treat the sketch as a diagnosis by itself.",
-        "rationale": "New premature ventricular complexes are reported. A well client is not shocked."
+        "rationale": "New premature ventricular complexes are reported. A client who feels well is assessed and is not shocked. The sketch is not a diagnosis by itself."
       },
       {
         "id": "b",
-        "text": "Defibrillate because two wide beats appeared.",
-        "rationale": "Two early beats in a well client are not an indication to defibrillate."
+        "text": "Treat the strip as a run of ventricular tachycardia and prepare synchronized cardioversion.",
+        "rationale": "A sustained wide fast rhythm in an unstable client is prepared for synchronized cardioversion. Two early wide beats in a client who feels well are reported. They are not cardioverted."
       },
       {
         "id": "c",
-        "text": "Call the whole strip asystole.",
-        "rationale": "There are many complexes."
+        "text": "Document atrial fibrillation and plan a routine discussion of rate control.",
+        "rationale": "Atrial fibrillation is irregular and has no organized P wave for the whole strip. This sketch is mostly regular and narrow, with two early wide beats. New beats are reported rather than folded into a later rate-control talk."
       },
       {
         "id": "d",
-        "text": "Ignore it forever because the client is on a psychiatric unit.",
-        "rationale": "The heart still counts on a psychiatric unit."
+        "text": "Chart the beats as anxiety and skip the provider call, because the client feels well on a mental health unit.",
+        "rationale": "Anxiety can raise a heart rate. It does not explain new early wide beats. Feeling well changes whether anyone shocks the client, not whether the provider is told. The unit type does not cancel the finding."
       }
     ],
     "correct": "a"
@@ -415,7 +415,7 @@
       "labs"
     ],
     "stem": "The nurse is caring for this client. A child's morning labs are shown. Select the values that should be reported before routine morning play.",
-    "rationale": "High potassium and low sodium are the values to report. A hemoglobin of 13 is not the emergency on this table. Printed ranges still win if the lab differs, but these two are clearly off the usual adult-style teaching ranges used for priority.",
+    "rationale": "The values to report before routine morning play are the potassium of 6.8 mEq/L and the sodium of 128 mEq/L. A hemoglobin of 13 g/dL is not the emergency on this slip. Pediatric reference ranges are not on the cheat sheet, so no pediatric cutoff is added and the numbers are left as printed. A printed laboratory range would win if it differed from a teaching comparison. Playing is not started while those two values are unreported. Takeaway: Report the high potassium and the low sodium before play, and do not treat the hemoglobin of 13 as the danger on this table.",
     "type": "highlight-table",
     "columns": [
       "Test",
@@ -431,7 +431,7 @@
             "id": "k",
             "text": "6.8 mEq/L",
             "selectable": true,
-            "rationale": "A potassium this high can change the heart and is reported now."
+            "rationale": "A potassium of 6.8 mEq/L can change the heart and is reported before routine morning play. The number is left as printed. No pediatric cutoff is added."
           }
         ]
       },
@@ -444,7 +444,7 @@
             "id": "na",
             "text": "128 mEq/L",
             "selectable": true,
-            "rationale": "A sodium of 128 is below the usual range and is reported with the child's mental status."
+            "rationale": "A sodium of 128 mEq/L is reported with the child's mental status before play. The number is left as printed. No pediatric reference interval is invented."
           }
         ]
       },
@@ -457,7 +457,7 @@
             "id": "hgb",
             "text": "13 g/dL",
             "selectable": true,
-            "rationale": "A hemoglobin of 13 is not the dangerous value on this slip."
+            "rationale": "A hemoglobin of 13 g/dL is not the value selected as the danger on this slip. No pediatric hemoglobin range is added, because none is on the cheat sheet."
           }
         ]
       }
@@ -477,7 +477,7 @@
       "vitals"
     ],
     "stem": "The nurse is caring for this client. These vital signs are from one child over three hours. Select the set that shows the child is getting worse.",
-    "rationale": "The 1000 set is the deterioration: faster breathing, faster heart, lower pressure. The earlier playing set is not the one to highlight as worse.",
+    "rationale": "The 1000 set is the one that shows the child getting worse: respiratory rate 36, heart rate 150, and blood pressure 82/40, compared with 20, 100, and 100/60 at 0800. All three 1000 values are selected. Playing, calm, and unchanged from baseline at 0800 was the earlier, better picture, not the deterioration. No separate pediatric vital-sign cutoff is added. The comparison is this child's own change over three hours. Takeaway: Select the later faster breathing, faster heart rate, and lower pressure, not the earlier playing note.",
     "type": "highlight-table",
     "columns": [
       "Time",
@@ -511,19 +511,19 @@
             "id": "rr",
             "text": "36",
             "selectable": true,
-            "rationale": "The respiratory rate has climbed sharply. That is an early warning."
+            "rationale": "The respiratory rate climbed from 20 to 36. That rise is part of the worsening set and is selected. The earlier rate was the better picture."
           },
           {
             "id": "hr",
             "text": "150",
             "selectable": true,
-            "rationale": "The heart rate rose with the breathing. Together they show deterioration."
+            "rationale": "The heart rate rose from 100 to 150 along with the breathing. Together they show deterioration, so the heart rate is selected."
           },
           {
             "id": "bp",
             "text": "82/40",
             "selectable": true,
-            "rationale": "The pressure fell. This set is the worsening set."
+            "rationale": "The pressure fell from 100/60 to 82/40. That drop is part of the worsening set. The earlier pressure was not the one that got worse."
           }
         ]
       },
@@ -536,7 +536,7 @@
             "id": "ok",
             "text": "playing",
             "selectable": true,
-            "rationale": "Playing at 0800 was the earlier, better picture, not the set that got worse."
+            "rationale": "Playing and calm at 0800, unchanged from baseline, was the earlier better picture. It is not selected as the set that shows the child getting worse."
           },
           {
             "text": "calm"
@@ -563,28 +563,28 @@
       "early-warning"
     ],
     "stem": "A child's respiratory rate has gone from 20 to 34 in two hours. The oxygen saturation is still 95 percent. What should the nurse do?",
-    "rationale": "A rising respiratory rate is an early warning. Act before the saturation crashes.",
+    "rationale": "A respiratory rate that has gone from 20 to 34 in two hours is treated as deterioration, and help is obtained even though the oxygen saturation is still 95 percent. Charting the child as stable because the saturation is in range ignores the climb. Coaching slower breaths and rechecking in four hours can calm a frightened child whose rate then settles, and a doubling over two hours is not left that long. Extra oral fluids on the next shift fit a child who is dry and breathing comfortably. Takeaway: Act on a rising respiratory rate before the saturation falls.",
     "type": "multiple-choice",
     "options": [
       {
         "id": "a",
         "text": "Treat the climb as deterioration and get help. Do not wait for the saturation to fall.",
-        "rationale": "Respiratory rate moves early. A normal saturation does not cancel it."
+        "rationale": "Respiratory rate moves early. A saturation of 95 percent does not cancel a climb from 20 to 34. Help is obtained now."
       },
       {
         "id": "b",
-        "text": "Document 'stable' because the saturation is acceptable.",
-        "rationale": "Stable ignores the trend."
+        "text": "Chart the child as stable because the oxygen saturation is still 95 percent.",
+        "rationale": "A saturation in range would support a stable note if the rate had not changed. The climb is the early warning. Help is obtained before the saturation falls."
       },
       {
         "id": "c",
-        "text": "Tell the child to breathe slower and leave.",
-        "rationale": "A command does not fix the cause."
+        "text": "Coach the child to take slower breaths and recheck the rate in four hours.",
+        "rationale": "Coaching can calm a frightened child whose rate matches the effort and then settles. A rise from 20 to 34 over two hours is not left for four hours."
       },
       {
         "id": "d",
-        "text": "Turn off the monitor so the rate is not seen.",
-        "rationale": "Hiding the number is not care."
+        "text": "Offer extra oral fluids and reassess the respiratory rate on the next shift.",
+        "rationale": "Fluids are reasonable for a child who is dry and breathing comfortably. They do not explain a rate that has climbed this fast. The next shift is too late."
       }
     ],
     "correct": "a"
@@ -598,29 +598,29 @@
     "tags": [
       "compartment"
     ],
-    "stem": "A child in a new leg cast has pain that is worse when the toes are moved, new numbness, and a pulse that is still present. What should the nurse do?",
-    "rationale": "Pain out of proportion, pain with passive motion, and numbness are reported immediately. A present pulse does not rule the problem out.",
+    "stem": "A child in a new leg cast has pain that is worse when the toes are moved, new numbness, and a pulse that is still present. What should the nurse do first?",
+    "rationale": "Pain that is worse when the toes are moved, plus new numbness, in a new leg cast is reported now even though a pulse is still present. The limb stays at the level ordered. An ordered analgesic and a four-hour recheck fit ordinary post-cast pain that eases. Raising the leg well above the heart and reassessing numbness on the next shift can worsen perfusion and waits too long. Loosening the cast edges and arranging a visit for the next day is a plan for a cast problem without neurovascular change, and the nurse does not improvise on the cast. Takeaway: Pain with passive motion and new numbness are reported now. A present pulse does not rule the problem out.",
     "type": "multiple-choice",
     "options": [
       {
         "id": "a",
         "text": "Notify the provider now and keep the limb at the level ordered. Do not wait for the pulse to disappear.",
-        "rationale": "Compartment syndrome is pain, pain with stretch, and numbness. The pulse is a late loss."
+        "rationale": "Compartment syndrome is pain, pain with stretch, and numbness. The provider is notified now, and the limb stays at the level ordered. The pulse is a late loss."
       },
       {
         "id": "b",
-        "text": "Tell the child pain is expected and give only a blanket.",
-        "rationale": "Escalating pain with passive movement is not ordinary."
+        "text": "Give the ordered analgesic and reassess the pain in four hours, because pain is expected in a new cast.",
+        "rationale": "An analgesic and a later check fit ordinary post-cast pain that eases. Pain with passive toe movement plus new numbness is reported now, not in four hours."
       },
       {
         "id": "c",
-        "text": "Raise the leg high above the heart and leave for the day.",
-        "rationale": "Extreme elevation can worsen perfusion. The provider is called."
+        "text": "Elevate the leg well above the heart and reassess the numbness on the next shift.",
+        "rationale": "Mild elevation is sometimes part of swelling care when the exam is otherwise reassuring. Extreme elevation can worsen perfusion, and the next shift is too late for numbness and pain with stretch."
       },
       {
         "id": "d",
-        "text": "Cut the cast off with a kitchen knife.",
-        "rationale": "The nurse does not improvise a cast removal. The provider does."
+        "text": "Loosen the cast edges and arrange an orthopedic visit for the next day.",
+        "rationale": "A next-day visit is reasonable for a cast problem without neurovascular change. The nurse does not loosen the cast. The provider is notified now, and the limb stays at the level ordered."
       }
     ],
     "correct": "a"
@@ -635,28 +635,28 @@
       "orthostatic"
     ],
     "stem": "A postpartum client is going to walk for the first time. She is dizzy sitting on the edge of the bed. What should the nurse do?",
-    "rationale": "If she is dizzy sitting, she does not stand. Check bleeding and vital signs. An orthostatic measurement is for a client who can safely stand.",
+    "rationale": "A postpartum client who is dizzy while sitting on the edge of the bed does not stand for the first walk. She sits back, bleeding and pulse are checked, and help is obtained if the dizziness stays. A gait belt is the right tool when a client is steady enough to stand. Orthostatic pressures that include a standing reading are not collected from someone who is already dizzy sitting. A wheelchair nearby is a backup for a client who has already stood safely, and dizziness on the edge is not written off as anxiety. Takeaway: If she is dizzy sitting, she does not stand. Check bleeding and the pulse first.",
     "type": "multiple-choice",
     "options": [
       {
         "id": "a",
         "text": "Do not proceed to standing. Sit her back, check the bleeding and the pulse, and get help if she stays dizzy.",
-        "rationale": "Dizziness on the edge means the stand is cancelled. Look for bleeding."
+        "rationale": "Dizziness on the edge means the stand is cancelled. She sits back, bleeding and pulse are checked, and help is obtained if she stays dizzy."
       },
       {
         "id": "b",
-        "text": "Pull her to a stand so the dizziness can be walked off.",
-        "rationale": "Pulling a dizzy client upright causes a fall."
+        "text": "Assist her to stand with a gait belt so the first walk stays on the planned schedule.",
+        "rationale": "A gait belt is the right tool when a client is steady enough to stand. Dizziness while sitting on the edge means the stand is cancelled. The schedule can wait."
       },
       {
         "id": "c",
-        "text": "Record an orthostatic blood pressure by having her stand anyway.",
-        "rationale": "The test is not done on someone who is already unsafe to stand."
+        "text": "Obtain orthostatic pressures now, including a standing reading, and then return her to bed.",
+        "rationale": "Orthostatic pressures are useful in a client who can safely stand. They are not collected from someone who is already dizzy sitting. She sits back, and bleeding and pulse are checked."
       },
       {
         "id": "d",
-        "text": "Tell her dizziness is only fear.",
-        "rationale": "Fear may be present. Bleeding and a low pressure still have to be checked."
+        "text": "Continue the walk with a wheelchair nearby, because dizziness on the edge of the bed is usually anxiety.",
+        "rationale": "A wheelchair nearby is a good backup for a client who has already stood safely. Anxiety may be present, and bleeding or a low pressure is still checked before any walk."
       }
     ],
     "correct": "a"
@@ -671,28 +671,28 @@
       "procedure"
     ],
     "stem": "An hour after a vaginal birth the pad is soaked and the fundus is firm and midline. What should the nurse consider besides a boggy uterus?",
-    "rationale": "If the fundus is firm and the bleeding continues, look for a laceration or hematoma and call. Massage is for a boggy uterus.",
+    "rationale": "An hour after a vaginal birth, a soaked pad with a firm midline fundus points to a laceration or a hematoma, not only to a boggy uterus. The nurse looks for that trauma. Massaging a firm fundus for thirty minutes does not close a tear. Helping her void and rechecking after rest is the step when the fundus is high or off to the side. Counting the blood as leftover from birth and repeating the pad check at the next routine time is enough for lighter expected flow, not ongoing soaking. Takeaway: A firm fundus with heavy bleeding shifts the search to a tear or a hematoma.",
     "type": "multiple-choice",
     "options": [
       {
         "id": "a",
         "text": "Look for unrepaired lacerations or a hematoma. A firm fundus means the bleeding may be from a tear, not only from atony.",
-        "rationale": "A firm uterus shifts the search to trauma."
+        "rationale": "A firm uterus shifts the search to trauma. Unrepaired lacerations or a hematoma are considered, and the provider is involved. Massage is for a boggy uterus."
       },
       {
         "id": "b",
         "text": "Massage a firm fundus for thirty minutes as the only action.",
-        "rationale": "Massaging a firm uterus does not close a laceration."
+        "rationale": "Massaging a firm uterus for thirty minutes does not close a laceration. Massage is the action when the fundus is boggy."
       },
       {
         "id": "c",
-        "text": "Send her to the shower to wash the blood away.",
-        "rationale": "A soaked pad is not a shower."
+        "text": "Help her to the bathroom to void, and recheck the pad after she has rested.",
+        "rationale": "Voiding is the right next step when the fundus is high or off to the side from a full bladder. A firm midline fundus with a soaked pad points to a tear or a hematoma, which resting does not close."
       },
       {
         "id": "d",
-        "text": "Assume the blood is leftover from birth and skip an exam.",
-        "rationale": "Ongoing soaking is reassessed."
+        "text": "Count this as leftover blood from birth, and repeat the pad check at the next routine time.",
+        "rationale": "A small amount of lochia can be leftover from birth and is rechecked on schedule. Ongoing soaking with a firm fundus is examined for a laceration or hematoma now."
       }
     ],
     "correct": "a"
@@ -706,29 +706,29 @@
     "tags": [
       "neuro"
     ],
-    "stem": "The nurse is caring for a client on a psychiatric unit who suddenly cannot speak clearly and has a weak right arm. The blood pressure is stable and the lungs are clear. What should the nurse do?",
-    "rationale": "Sudden speech trouble and arm weakness are a stroke pathway even on a psychiatric unit. Nothing by mouth, glucose, time last well, emergency help.",
+    "stem": "The nurse is caring for a client on a psychiatric unit who suddenly cannot speak clearly and has a weak right arm. The blood pressure is stable and the lungs are clear. What should the nurse do first?",
+    "rationale": "Sudden unclear speech and a weak right arm are treated as a possible stroke even on a psychiatric unit with a stable blood pressure and clear lungs. The nurse notes the last time the client was well, checks glucose, gives nothing by mouth, and gets emergency help. Finishing the current group session because the pressure is stable delays that pathway. A sip of water to test swallowing is not a bedside screen after a new stroke. Asking the client to finish the group activity and then repeat the speech check waits on a focal deficit. Takeaway: New speech trouble and arm weakness start the stroke pathway now, with nothing by mouth until a swallow screen is passed.",
     "type": "multiple-choice",
     "options": [
       {
         "id": "a",
         "text": "Treat it as a possible stroke. Note the last time the client was well, check glucose, keep the client from eating, and get emergency help.",
-        "rationale": "A psychiatric diagnosis does not explain a new focal deficit. Stroke care starts."
+        "rationale": "A psychiatric diagnosis does not explain a new focal deficit. The last time the client was well is noted, glucose is checked, nothing is given by mouth, and emergency help is obtained."
       },
       {
         "id": "b",
-        "text": "Schedule a routine therapy visit for next week.",
-        "rationale": "A new speech and arm change is not next week."
+        "text": "Complete a neuro check after the current group session, because the blood pressure is stable.",
+        "rationale": "A stable pressure does not make a new speech and arm change routine. Group can wait. The stroke actions happen now, not after the session."
       },
       {
         "id": "c",
-        "text": "Offer a sip of water to test the swallow.",
-        "rationale": "A new stroke does not get a water test before a screen."
+        "text": "Offer a sip of water to check swallowing before deciding whether the client stays for group.",
+        "rationale": "A sip of water is sometimes used in a formal swallow screen by a trained clinician. It is not a bedside test after a new stroke. Nothing is given by mouth until that screen is passed."
       },
       {
         "id": "d",
-        "text": "Attribute it to attention-seeking and finish the group session.",
-        "rationale": "Focal deficits are not a group-session delay."
+        "text": "Ask the client to finish the group activity, then repeat the speech check if the weakness is still there.",
+        "rationale": "A brief repeat exam is reasonable for a symptom that has a clear benign cause. Sudden unclear speech and a weak arm are a stroke pathway. Nothing is given by mouth, and group is not finished first."
       }
     ],
     "correct": "a"
@@ -743,28 +743,28 @@
       "transfusion"
     ],
     "stem": "The nurse is caring for a client who reports back pain and has a falling blood pressure during a red-cell transfusion. Place the actions in order.",
-    "rationale": "Stop the blood, keep access with saline through fresh tubing, get vital signs and help, and do not restart the unit.",
+    "rationale": "Back pain and a falling blood pressure during a red-cell transfusion are handled by stopping the blood first, then keeping the vein open with normal saline through new tubing, then checking vital signs and notifying the provider and the blood bank, then saving the unit and the tubing. The unit is not restarted. Saline through the blood tubing keeps the reaction going. Vital signs before the blood is stopped delay the first action. Discarding the unit loses the evidence the policy says to save. Takeaway: Stop the blood first, keep access with new saline tubing, get help with numbers, and do not restart that unit.",
     "type": "ordered-response",
     "options": [
       {
         "id": "stop",
         "text": "Stop the transfusion.",
-        "rationale": "The blood stops first."
+        "rationale": "The transfusion stops first. Nothing else, including saline or a call, comes before the blood is stopped."
       },
       {
         "id": "saline",
         "text": "Keep the vein open with normal saline through new tubing.",
-        "rationale": "The line stays, but not with the blood tubing."
+        "rationale": "The vein is kept open with normal saline through new tubing. The blood tubing is not used for that flush. This follows the stop and comes before the call is finished."
       },
       {
         "id": "vs",
         "text": "Check vital signs and notify the provider and the blood bank.",
-        "rationale": "The people who can treat the reaction are told, with numbers."
+        "rationale": "Vital signs are checked and the provider and the blood bank are notified, with numbers. This follows the stop and the new tubing."
       },
       {
         "id": "save",
         "text": "Save the unit and the tubing as the policy says. Do not restart that unit.",
-        "rationale": "The unit is evidence and is not hung again."
+        "rationale": "The unit and the tubing are saved as the policy says and are not restarted. Saving the evidence is the last of these steps, after help has the numbers."
       }
     ],
     "correct": [

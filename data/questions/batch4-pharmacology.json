@@ -10,7 +10,7 @@
       "injection"
     ],
     "stem": "The nurse is reviewing the client record. For each child, choose the preferred intramuscular site for a vaccine, using CDC age guidance.",
-    "rationale": "CDC gives the vastus lateralis for infants, prefers it for toddlers, and prefers the deltoid for school-age children when giving an intramuscular vaccine. The buttock is not the routine site in infants and children because of sciatic-nerve injury.",
+    "rationale": "For an intramuscular vaccine, a 4-month-old uses the vastus lateralis of the thigh. A 2-year-old with a well-developed thigh also uses the vastus lateralis as the preferred site. An 8-year-old uses the deltoid when the muscle is adequate. The buttock is not the usual site in infants and children because of the sciatic nerve. The deltoid is not the default over a well-developed toddler thigh, and the thigh is not the preferred site for the school-age child in this guidance. Takeaway: Vastus lateralis for the infant and the toddler, deltoid for the school-age child, and not the buttock as the usual site.",
     "sources": [
       {
         "label": "CDC vaccine administration: intramuscular sites by age",
@@ -40,17 +40,17 @@
       {
         "id": "inf",
         "text": "A 4-month-old",
-        "rationale": "Infants through 12 months use the vastus lateralis. The buttock is not the usual site because of the sciatic nerve."
+        "rationale": "Infants through 12 months use the vastus lateralis for an intramuscular vaccine. The buttock is not the usual site because of the sciatic nerve. The deltoid is not the infant site."
       },
       {
         "id": "tod",
         "text": "A 2-year-old with a well-developed thigh",
-        "rationale": "For toddlers the vastus lateralis is preferred. The deltoid may be used if the muscle mass is adequate. It is not the default over the thigh."
+        "rationale": "For a toddler the vastus lateralis is preferred. The deltoid may be used if the muscle mass is adequate. It is not the default over a well-developed thigh. The buttock is not the usual site."
       },
       {
         "id": "sch",
         "text": "An 8-year-old",
-        "rationale": "For children 3 to 10 years the deltoid is the preferred site. The thigh can also be used. The buttock is not the usual choice."
+        "rationale": "For children 3 to 10 years the deltoid is the preferred site when the muscle is adequate. The thigh can also be used. The buttock is not the usual choice."
       }
     ]
   },
@@ -65,7 +65,7 @@
       "pregnancy"
     ],
     "stem": "The nurse is reviewing the client record. Which drugs are avoided in pregnancy unless a specialist has already made a different plan? Select all that apply.",
-    "rationale": "Isotretinoin, lisinopril, and methotrexate are avoided in pregnancy. A folic-acid prenatal vitamin and an acetaminophen dose the obstetric clinician already approved are not in that group.",
+    "rationale": "Isotretinoin, lisinopril, and methotrexate are avoided in pregnancy unless a specialist has already made a different plan. Isotretinoin causes severe birth defects, ACE inhibitors are stopped when pregnancy is detected because of fetal harm, and methotrexate is contraindicated. Insulin is continued when the client needs it. Levothyroxine is continued and often adjusted. Neither insulin nor levothyroxine belongs in the avoid group with the first three drugs. Takeaway: Avoid isotretinoin, lisinopril, and methotrexate in pregnancy. Continue insulin and levothyroxine when they are needed.",
     "sources": [
       {
         "label": "MedlinePlus drug information: isotretinoin",
@@ -84,27 +84,27 @@
       {
         "id": "a",
         "text": "Isotretinoin",
-        "rationale": "Isotretinoin is contraindicated in pregnancy because it causes severe birth defects."
+        "rationale": "Isotretinoin is contraindicated in pregnancy because it causes severe birth defects. It is avoided unless a specialist has already made a different plan."
       },
       {
         "id": "b",
         "text": "Lisinopril",
-        "rationale": "ACE inhibitors are stopped when pregnancy is detected because of fetal harm."
+        "rationale": "ACE inhibitors such as lisinopril are stopped when pregnancy is detected because of fetal harm. They are in the avoid group."
       },
       {
         "id": "c",
         "text": "Methotrexate",
-        "rationale": "Methotrexate is contraindicated in pregnancy."
+        "rationale": "Methotrexate is contraindicated in pregnancy and is avoided unless a specialist has already made a different plan."
       },
       {
         "id": "d",
-        "text": "A prenatal vitamin that contains folic acid",
-        "rationale": "Folic acid is recommended for pregnancy. It is not one of the drugs to stop."
+        "text": "Insulin",
+        "rationale": "Insulin is continued in pregnancy when the client needs it. It is not in the avoid group with isotretinoin, lisinopril, and methotrexate."
       },
       {
         "id": "e",
-        "text": "Acetaminophen at the dose the obstetric clinician already approved",
-        "rationale": "An approved usual dose of acetaminophen is not in the same avoid group as isotretinoin, lisinopril, and methotrexate."
+        "text": "Levothyroxine",
+        "rationale": "Levothyroxine is continued and often adjusted in pregnancy. Stopping it is a different problem from the drugs that are avoided because of fetal harm."
       }
     ],
     "correct": [
@@ -124,7 +124,7 @@
       "photosensitivity"
     ],
     "stem": "The nurse is reviewing the client record. Which drugs call for sun-protection teaching because they can make the skin burn more easily? Select all that apply.",
-    "rationale": "Ciprofloxacin, sulfamethoxazole-trimethoprim, and isotretinoin need sun-protection teaching. Acetaminophen is not in that group. Brand names are not used.",
+    "rationale": "Ciprofloxacin, sulfamethoxazole-trimethoprim, and isotretinoin call for sun-protection teaching because they can make the skin burn more easily. Amoxicillin is not part of that photosensitivity group. Ordinary sun advice can still be given with amoxicillin, and it is not the specific warning taught with these three drugs. Takeaway: Teach sun protection with ciprofloxacin, sulfamethoxazole-trimethoprim, and isotretinoin, not as a special warning for amoxicillin.",
     "sources": [
       {
         "label": "MedlinePlus drug information: ciprofloxacin",
@@ -143,22 +143,22 @@
       {
         "id": "a",
         "text": "Ciprofloxacin",
-        "rationale": "Fluoroquinolones such as ciprofloxacin are linked with photosensitivity. Cover skin and use sunscreen."
+        "rationale": "Fluoroquinolones such as ciprofloxacin are linked with photosensitivity. Covering skin and using sunscreen is part of the teaching for this drug."
       },
       {
         "id": "b",
         "text": "Sulfamethoxazole-trimethoprim",
-        "rationale": "This sulfonamide can cause severe sunburn. Sun protection is part of teaching."
+        "rationale": "Sulfamethoxazole-trimethoprim can cause severe sunburn. Sun protection is part of teaching for this sulfonamide."
       },
       {
         "id": "c",
         "text": "Isotretinoin",
-        "rationale": "Isotretinoin increases sun sensitivity. Protective clothing and sunscreen are taught."
+        "rationale": "Isotretinoin increases sun sensitivity. Protective clothing and sunscreen are taught with this drug."
       },
       {
         "id": "d",
-        "text": "Acetaminophen, as if it were in the same sun-sensitivity group",
-        "rationale": "Acetaminophen is not taught in this photosensitivity group."
+        "text": "Amoxicillin",
+        "rationale": "Amoxicillin is not part of this photosensitivity group. Sun protection is still ordinary health advice. It is not the specific warning taught with ciprofloxacin, sulfamethoxazole-trimethoprim, and isotretinoin."
       }
     ],
     "correct": [
@@ -178,7 +178,7 @@
       "urine"
     ],
     "stem": "For each drug, choose the urine change the nurse explains as expected.",
-    "rationale": "Rifampin and phenazopyridine can turn urine orange or red. That color is explained in advance. Acetaminophen does not do this. The client does not stop a drug at home for every darker urine without a call, and true pain or clots are still reported.",
+    "rationale": "Rifampin and phenazopyridine can turn urine orange to reddish, and that color is explained as expected. Acetaminophen has no expected urine-color change from the drug. Orange urine is not a reason to stop rifampin or phenazopyridine and call next week. Pain, clots, or true bleeding are a different report. A sudden dark or bloody urine on acetaminophen is assessed rather than ignored. Takeaway: Explain orange urine in advance for rifampin and phenazopyridine, and do not expect a color change from acetaminophen.",
     "sources": [
       {
         "label": "MedlinePlus drug information: rifampin",
@@ -205,24 +205,24 @@
       },
       {
         "id": "stop",
-        "text": "Any darker urine means stop the drug at home with no call"
+        "text": "Orange urine means stop the drug and call next week"
       }
     ],
     "rows": [
       {
         "id": "rif",
         "text": "Rifampin",
-        "rationale": "Rifampin commonly turns urine, sweat, and tears orange-red. That color is expected. It still stains contact lenses. Pain or true bleeding is a different report."
+        "rationale": "Rifampin commonly turns urine, sweat, and tears orange-red. That color is expected and can stain contact lenses. Pain or true bleeding is a different report. The drug is not stopped for the expected color and deferred until next week."
       },
       {
         "id": "pz",
         "text": "Phenazopyridine",
-        "rationale": "Phenazopyridine turns urine orange or red and can stain fabric. That color is expected while the drug is used."
+        "rationale": "Phenazopyridine turns urine orange or red and can stain fabric. That color is expected while the drug is used. It is not a stop-and-call-next-week finding."
       },
       {
         "id": "apap",
         "text": "Acetaminophen",
-        "rationale": "Acetaminophen does not have an expected urine-color change. A sudden dark or bloody urine is assessed, not ignored."
+        "rationale": "Acetaminophen does not have an expected urine-color change. A sudden dark or bloody urine is assessed, not ignored, and it is not explained as an expected orange color."
       }
     ]
   },
@@ -237,7 +237,7 @@
       "tricyclic"
     ],
     "stem": "The nurse is caring for a client who starts amitriptyline. Which teaching is correct? Select all that apply.",
-    "rationale": "Amitriptyline can dry the mouth, slow the gut, and make urination harder. An overdose threatens the heart. Mood effect takes time. The client does not double or stop the drug alone.",
+    "rationale": "Amitriptyline can cause dry mouth, constipation, and trouble urinating. A large overdose is dangerous to the heart and is an emergency. Mood may take weeks to lift, so the drug is not a same-day cure. Dry mouth is an expected anticholinergic effect and is not a same-day stop without a call. Stopping it abruptly the day another antidepressant is started, with no prescriber plan, is not a safe home switch. Takeaway: Teach anticholinergic effects, overdose danger, and a delayed mood effect. Do not stop or switch the drug at home.",
     "sources": [
       {
         "label": "MedlinePlus drug information: amitriptyline",
@@ -248,27 +248,27 @@
       {
         "id": "a",
         "text": "Dry mouth, constipation, and trouble urinating can occur.",
-        "rationale": "Amitriptyline has anticholinergic effects."
+        "rationale": "Dry mouth, constipation, and trouble urinating are anticholinergic effects the client should expect and report if they are severe."
       },
       {
         "id": "b",
         "text": "A large overdose is dangerous to the heart and is an emergency.",
-        "rationale": "Tricyclic overdose can cause serious rhythm problems. Extra pills are not kept casual."
+        "rationale": "A large overdose of a tricyclic can cause serious rhythm problems and is an emergency. Extra pills are not kept casual."
       },
       {
         "id": "c",
         "text": "Mood may take weeks to lift. The drug is not a same-day cure.",
-        "rationale": "Antidepressant effect is delayed. The client is not told to expect a cure tonight."
+        "rationale": "Antidepressant effect is delayed. The client is not told to expect a mood cure the same day. Weeks are the usual frame."
       },
       {
         "id": "d",
-        "text": "The dose may be doubled at home on a sad evening.",
-        "rationale": "The client does not change the dose. Overdose is the cardiac risk."
+        "text": "Dry mouth means the drug has failed and should be stopped the same day, without a call.",
+        "rationale": "Dry mouth is an expected effect and is managed with the prescriber if it is severe. It is not proof the drug has failed, and the client does not stop a tricyclic the same day without a call."
       },
       {
         "id": "e",
         "text": "It is safe to stop it abruptly the day another antidepressant is started, with no prescriber plan.",
-        "rationale": "Stopping and overlapping antidepressants is the prescriber's plan, not a same-day home switch."
+        "rationale": "Stopping and overlapping antidepressants is the prescriber's plan. It is not safe to stop amitriptyline abruptly the day another antidepressant is started at home."
       }
     ],
     "correct": [
@@ -288,7 +288,7 @@
       "calcium"
     ],
     "stem": "The nurse is caring for a client with a high serum calcium who has an order for a drug that lowers calcium. Which drug matches that purpose?",
-    "rationale": "When a calcium-lowering drug is ordered for hypercalcemia, calcitonin is the match among these choices. Fluids and treating the cause still matter. Potassium binders, lactulose, and digoxin do not lower calcium.",
+    "rationale": "Calcitonin is the drug among these choices that can lower serum calcium. Fluids and the cause of the high calcium are still addressed. Sodium polystyrene sulfonate is a potassium binder in the gut and does not lower calcium. Lactulose is used to lower ammonia in liver disease. Digoxin is a cardiac glycoside. High calcium can make digoxin more dangerous, and digoxin does not lower calcium. Takeaway: For a drug ordered to lower calcium, calcitonin is the match. Binders, lactulose, and digoxin are for other problems.",
     "sources": [
       {
         "label": "MedlinePlus drug information: calcitonin salmon injection",
@@ -299,12 +299,12 @@
       {
         "id": "a",
         "text": "Calcitonin",
-        "rationale": "Calcitonin can lower serum calcium. Fluids and the cause of the high calcium are still addressed."
+        "rationale": "Calcitonin can lower serum calcium. Fluids and the cause of the high calcium are still addressed. It is the match for this order."
       },
       {
         "id": "b",
         "text": "Sodium polystyrene sulfonate",
-        "rationale": "That drug is a potassium binder in the gut. It is not the calcium-lowering drug in this question."
+        "rationale": "Sodium polystyrene sulfonate is a potassium binder in the gut. It is reasonable for a high potassium, not for a high calcium."
       },
       {
         "id": "c",
@@ -314,7 +314,7 @@
       {
         "id": "d",
         "text": "Digoxin",
-        "rationale": "Digoxin is a cardiac glycoside. High calcium can make it more dangerous. It does not lower calcium."
+        "rationale": "Digoxin is a cardiac glycoside. High calcium can make it more dangerous. It does not lower calcium, and the apical-pulse hold rule is a separate digoxin check."
       }
     ],
     "correct": "a"
@@ -330,7 +330,7 @@
       "b12"
     ],
     "stem": "The nurse is caring for a client with pernicious anemia who asks how long vitamin B12 replacement will be needed. Which answer is correct?",
-    "rationale": "Pernicious anemia needs ongoing B12 replacement because absorption is the problem. A short course of iron or folic acid alone does not treat it, and folic acid without B12 can hide the blood count while nerves stay at risk.",
+    "rationale": "Pernicious anemia needs long-term, often lifelong, vitamin B12 replacement because the stomach does not absorb B12 normally. One week of oral iron does not correct this anemia or the nerve risk. A hemoglobin back in range does not mean absorption has recovered. Folic acid alone can improve the blood count while nerve injury from low B12 continues. Takeaway: B12 replacement continues because intrinsic factor is missing. Iron, a normal count, or folic acid alone does not replace it.",
     "sources": [
       {
         "label": "MedlinePlus: pernicious anemia",
@@ -341,22 +341,22 @@
       {
         "id": "a",
         "text": "Replacement is long term, often lifelong, because the stomach does not absorb B12 normally.",
-        "rationale": "Pernicious anemia is a loss of intrinsic factor. B12 replacement continues. Oral iron for a week does not fix it."
+        "rationale": "Pernicious anemia is a loss of intrinsic factor. B12 replacement continues long term, often for life. Oral iron for a week does not fix it."
       },
       {
         "id": "b",
-        "text": "One week of oral iron replaces B12 forever.",
-        "rationale": "Iron does not correct B12 deficiency from pernicious anemia."
+        "text": "One week of oral iron corrects this anemia, so B12 replacement is not needed.",
+        "rationale": "A short iron course can treat iron deficiency. Iron does not correct B12 deficiency from pernicious anemia and does not restore intrinsic factor or protect the nerves."
       },
       {
         "id": "c",
-        "text": "Stop B12 as soon as the energy of one afternoon feels better.",
-        "rationale": "Feeling better for an afternoon is not proof the stores are restored or that absorption returned."
+        "text": "B12 can stop once the hemoglobin is back in range, because absorption has recovered.",
+        "rationale": "A better blood count does not restore intrinsic factor. Replacement continues. Stopping after the count recovers would fit a short, reversible deficiency, which this is not."
       },
       {
         "id": "d",
         "text": "Folic acid alone fixes the nerve risk, so B12 can be skipped.",
-        "rationale": "Folic acid can improve the blood count while nerve injury from low B12 continues. It does not replace B12."
+        "rationale": "Folic acid can improve the blood count while nerve injury from low B12 continues. It does not replace B12 and does not fix the nerve risk."
       }
     ],
     "correct": "a"
@@ -372,7 +372,7 @@
       "iron"
     ],
     "stem": "A pregnant client is started on oral iron. Which teaching should the nurse include? Select all that apply.",
-    "rationale": "Oral iron is absorbed better with vitamin C and worse with milk or calcium at the same time. Dark stools are expected. The client does not double the dose for nausea and does not stop the whole pregnancy course for a brief metallic taste.",
+    "rationale": "Oral iron in pregnancy is taught with a source of vitamin C, such as a small glass of orange juice, if the stomach allows it, because vitamin C improves absorption. The iron is not taken at the same time as milk or a calcium tablet. Dark stools are expected, constipation is reported, and the dose is not doubled for nausea without asking. Taking the iron with a full glass of milk does not help absorption. Separating the iron from orange juice treats vitamin C as if it blocked absorption. Takeaway: Take iron with vitamin C if the stomach allows it, separate it from milk and calcium, and do not double the dose.",
     "sources": [
       {
         "label": "MedlinePlus drug information: ferrous sulfate",
@@ -383,27 +383,27 @@
       {
         "id": "a",
         "text": "A source of vitamin C, such as a small glass of orange juice, can be taken with the iron if the stomach allows it.",
-        "rationale": "Vitamin C improves absorption of oral iron."
+        "rationale": "Vitamin C improves absorption of oral iron. A small glass of orange juice can be taken with the dose if the stomach allows it."
       },
       {
         "id": "b",
         "text": "Do not take the iron at the same time as milk or a calcium tablet.",
-        "rationale": "Calcium and milk reduce iron absorption. Separate them."
+        "rationale": "Calcium and milk reduce iron absorption. They are separated from the dose. That separation is the teaching, not a reason to skip the iron."
       },
       {
         "id": "c",
         "text": "Take the iron with a full glass of milk so it absorbs better.",
-        "rationale": "Milk is the drink to separate from the dose, not the one that helps."
+        "rationale": "Milk is the drink to separate from the dose, not the one that helps absorption. A full glass of milk with the iron works against the dose."
       },
       {
         "id": "d",
         "text": "Expect dark stools and report constipation. Do not double the dose for nausea without asking.",
-        "rationale": "Dark stools are expected. Doubling a nauseating dose is not."
+        "rationale": "Dark stools are expected, and constipation is reported. Doubling the dose for nausea is not done without asking. A smaller or different plan is the prescriber's decision."
       },
       {
         "id": "e",
-        "text": "Stop the iron for the rest of pregnancy if one tablet causes a brief metallic taste.",
-        "rationale": "A brief taste is not a reason to abandon treatment. The prescriber can change the form or timing."
+        "text": "Separate the iron from orange juice, because vitamin C blocks absorption.",
+        "rationale": "Vitamin C increases absorption and can be taken with the dose if the stomach allows it. Calcium and milk are the ones to separate. A client who cannot take juice uses another plan from the prescriber."
       }
     ],
     "correct": [
@@ -423,7 +423,7 @@
       "octreotide"
     ],
     "stem": "The nurse is caring for a client who starts octreotide. Which effect should the nurse include in teaching?",
-    "rationale": "Octreotide commonly causes nausea, cramps, or diarrhea. Severe symptoms are reported. The client does not double an injection, and glucose can still change on this drug.",
+    "rationale": "Octreotide teaching includes nausea, abdominal cramps, or loose stools, which are reported if they are severe. Loose stools are a common effect, not a sign to give the next injection early. A missed dose is handled the way the prescriber taught, and severe cramps are reported rather than watched only if they last into the next day. Glucose checks are not spaced out on the client's own, because this drug can still raise or lower glucose even though it is not insulin. Takeaway: Report severe gastrointestinal effects, do not advance the injection, and keep the glucose checks on the plan.",
     "sources": [
       {
         "label": "MedlinePlus drug information: octreotide",
@@ -434,22 +434,22 @@
       {
         "id": "a",
         "text": "Nausea, abdominal cramps, or loose stools can occur and should be reported if they are severe.",
-        "rationale": "Gastrointestinal effects are common with octreotide. Severe or ongoing symptoms are reported. The dose is not doubled to 'catch up.'"
+        "rationale": "Nausea, cramps, or loose stools can occur with octreotide. Severe or ongoing symptoms are reported. The dose is not changed by the client to catch up."
       },
       {
         "id": "b",
-        "text": "The drug has no stomach or bowel effects.",
-        "rationale": "That is incorrect. Gastrointestinal upset is a known effect."
+        "text": "Loose stools mean the dose is too low, so the next injection should be given early.",
+        "rationale": "Loose stools are a common effect, not a sign the dose is too low. An early injection is not the client's decision. Severe or ongoing symptoms are reported."
       },
       {
         "id": "c",
-        "text": "Double the next injection at home if a meal is missed.",
-        "rationale": "Missed-dose instructions come from the prescriber. A double injection is not the plan."
+        "text": "If a dose is missed, give the next injection at the usual time, and report severe cramps only if they last into the next day.",
+        "rationale": "A missed dose is handled the way the prescriber taught, not by improvising. Severe cramps are reported. Waiting a day is reasonable for a mild, expected cramp that is already improving."
       },
       {
         "id": "d",
-        "text": "Stop checking blood glucose because octreotide does not affect it.",
-        "rationale": "Octreotide can change glucose. Glucose is still watched when that is part of the plan."
+        "text": "Glucose checks can be spaced out, because this drug does not change blood sugar the way insulin does.",
+        "rationale": "Octreotide is not insulin, and it can still raise or lower glucose. Checks stay on the plan until the prescriber changes them. Wider spacing is reasonable only under that order."
       }
     ],
     "correct": "a"
@@ -465,7 +465,7 @@
       "carbamazepine"
     ],
     "stem": "A child on carbamazepine has a total level of 8 mcg/mL, no rash, and the same seizure control as last month. The label's usual range is 4 to 12 mcg/mL. What should the nurse expect?",
-    "rationale": "The carbamazepine label says usual therapeutic levels are 4 to 12 mcg/mL in adults and that the same range is accepted in children. A stable child at 8 mcg/mL continues the ordered dose. A new rash is still an emergency even when the level is in range.",
+    "rationale": "A child with a carbamazepine level of 8 mcg/mL, no rash, and the same seizure control as last month continues the current dose. The stem states the label's usual range as 4 to 12 mcg/mL, and 8 sits inside it. That range is printed in the stem and is not taken from the cheat sheet. Stopping today because any level above 4 is toxic treats the low end of the range as the toxic line. Raising the dose because control requires a level above 12 pushes past the usual range in a stable child. A new rash is still reported at once. This child has no rash, so the level supports continuing the dose. Takeaway: A stable child inside the printed 4 to 12 mcg/mL range continues the ordered dose, and a new rash is still reported immediately.",
     "sources": [
       {
         "label": "DailyMed carbamazepine label",
@@ -476,22 +476,22 @@
       {
         "id": "a",
         "text": "Continue the current dose. The level sits inside the usual range, and the child is stable.",
-        "rationale": "The label lists usual therapeutic levels of 4 to 12 mcg/mL for children and adults. Eight is inside that range."
+        "rationale": "The label's usual range printed in the stem is 4 to 12 mcg/mL. Eight is inside that range, the child is stable, and there is no rash, so the current dose continues."
       },
       {
         "id": "b",
         "text": "Stop the drug today because any level above 4 is toxic.",
-        "rationale": "Four is the low end of the usual range, not the toxic line."
+        "rationale": "Four is the low end of the usual range, not the toxic line. Stopping because the level is above 4 would stop a therapeutic level. Toxicity is a different picture from a stable child at 8."
       },
       {
         "id": "c",
-        "text": "Double the dose because only levels above 20 work.",
-        "rationale": "Levels that high are not the usual target. The label notes plasma levels can vary widely and toxicity is not defined by a single high number alone, but 8 is already in the usual range."
+        "text": "Ask the prescriber to raise the dose, because 8 is only the middle of the range and control requires a level above 12.",
+        "rationale": "Eight is already inside 4 to 12, and the child is stable. A level above 12 is not the usual target. A dose change is considered when seizures continue or toxicity appears."
       },
       {
         "id": "d",
-        "text": "Ignore a new rash because the level is normal.",
-        "rationale": "A rash on carbamazepine is reported at once. A normal level does not make a rash safe. This child does not have a rash."
+        "text": "Continue the dose, and tell the family a new rash can wait for the next lab because the level is in range.",
+        "rationale": "The level supports continuing the dose in this stable child. A new rash on carbamazepine is reported at once. This child has no rash. Waiting for a lab is reasonable for a mild effect that is not a rash."
       }
     ],
     "correct": "a"

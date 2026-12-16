@@ -10,7 +10,7 @@
       "priority"
     ],
     "stem": "The nurse has just received report on four adults. One client who had chest pressure at rest is now pale and sweating. Which actions, condition, and parameters should the nurse choose?",
-    "rationale": "New rest pain with pallor and sweat is seen first. The nurse stays, assesses circulation and breathing, and calls for help. A scheduled bath and a stack of papers wait.",
+    "rationale": "A client who had chest pressure at rest and is now pale and sweating is seen now for possible acute coronary syndrome. The nurse assesses breathing, pulse, and blood pressure, calls for help, and stays. Finishing another client's bath, asking a UAP to decide whether the pain is cardiac, or finishing report on the other three clients first leaves this client waiting. Usual walk-related angina that has already eased, chest-wall soreness after coughing, and chronic angina that matches recent months do not include new rest pain with pallor and sweat. Pain, blood pressure, heart rhythm, work of breathing, and oxygen saturation show whether the client is worsening. Whether morning medicines were signed off, the pain score four hours from now, and a future stress test do not show what is happening now. Takeaway: See new rest pain with pallor and sweating first, stay, and call for help, while routine work waits.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -35,17 +35,17 @@
       {
         "id": "a3",
         "text": "Finish bathing another client first so the schedule stays intact.",
-        "rationale": "A bath does not outrank a client who may be infarcting."
+        "rationale": "A bath does not outrank a client who may be having an acute coronary event. Finishing hygiene is reasonable after that client has been assessed and is stable."
       },
       {
         "id": "a4",
         "text": "Ask a UAP to decide whether the pain is cardiac.",
-        "rationale": "Assessment of new pain is not delegated."
+        "rationale": "Deciding whether new pain is cardiac is an assessment, and it is not delegated. A UAP may take vital signs on a stable client and report the numbers."
       },
       {
         "id": "a5",
-        "text": "Document the report and see the client after lunch.",
-        "rationale": "Delay for paperwork is not safe."
+        "text": "Finish receiving report on the other three clients, then assess this client.",
+        "rationale": "A pale, sweating client with rest pain is seen before report is finished on stable clients. Finishing report first is reasonable when every client in the report is stable."
       }
     ],
     "conditions": [
@@ -56,45 +56,45 @@
       },
       {
         "id": "c2",
-        "text": "A routine request for a blanket",
-        "rationale": "A blanket request is not this picture."
+        "text": "Usual walk-related angina that has already eased.",
+        "rationale": "Usual exertional pain that has eased can be seen in turn. This client has rest pain with pallor and sweat, which is not that pattern."
       },
       {
         "id": "c3",
-        "text": "A stable wound that needs a dressing at noon",
-        "rationale": "A noon dressing can wait while this client is seen."
+        "text": "Chest-wall soreness after coughing, with easy breathing.",
+        "rationale": "Chest-wall soreness after coughing can be assessed after an unstable client. It does not include pallor, sweat, and pressure at rest."
       },
       {
         "id": "cnear",
-        "text": "A long-standing problem that does not explain today's sudden change",
-        "rationale": "A chronic diagnosis does not, by itself, account for the new emergency."
+        "text": "Chronic angina unchanged from the pain of recent months.",
+        "rationale": "A long-standing pattern does not explain new rest pain with pallor and sweating. Chronic angina care is reasonable when today's pain matches the usual episodes and eases with rest."
       }
     ],
     "parameters": [
       {
         "id": "p1",
         "text": "Pain, blood pressure, and heart rhythm",
-        "rationale": "These show whether the client is worsening."
+        "rationale": "Pain, blood pressure, and heart rhythm show whether the client is worsening right now."
       },
       {
         "id": "p2",
         "text": "Work of breathing and oxygen saturation",
-        "rationale": "Breathing can fail if output falls or the lungs fill."
+        "rationale": "Work of breathing and oxygen saturation show whether breathing is failing if output falls or the lungs fill."
       },
       {
         "id": "p3",
-        "text": "How neatly the report sheet is written",
-        "rationale": "Handwriting is not an outcome."
+        "text": "Whether the morning medicines were already signed off.",
+        "rationale": "Medication sign-off does not show whether pain and circulation are worsening. The record check is reasonable after the client has been assessed and is stable."
       },
       {
         "id": "p4",
-        "text": "The time the cafeteria opens",
-        "rationale": "Mealtime is not the measure."
+        "text": "The pain score at the next four-hour assessment.",
+        "rationale": "Four hours is too late for a client who is pale and sweating now. That scheduled score is reasonable after the acute episode has been treated."
       },
       {
         "id": "plater",
-        "text": "The date of the next routine clinic visit",
-        "rationale": "A future routine visit does not show whether this acute problem is easing."
+        "text": "Whether a follow-up stress test is already booked.",
+        "rationale": "A future stress test does not show whether the client is ischemic right now. Scheduling it is reasonable after an acute coronary problem has been addressed."
       }
     ],
     "correct": {
@@ -120,7 +120,7 @@
       "delegation"
     ],
     "stem": "The nurse is reviewing the client record. For each task, select every statement that applies. More than one may apply.",
-    "rationale": "New assessment stays with the RN. A UAP may help a stable client with hygiene and walking. Teaching a new medicine is nursing work. Tasks for stable clients can wait until an unstable client is safe.",
+    "rationale": "Assessing a new report of chest pain stays with the RN, is not given to a UAP, and does not wait. Helping a stable client bathe and walk to the chair may be done by a UAP and can wait while an unstable client is treated. Teaching a first dose of a new heart medicine is the RN's work, not a UAP task, and it waits if a client is unstable. Giving the new pain assessment to a UAP, or teaching the new medicine during a crisis, puts judgment in the wrong hands. Takeaway: The RN keeps new assessment and first teaching, while a UAP may help a stable client with hygiene and walking that can wait if someone is unstable.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -149,17 +149,17 @@
       {
         "id": "pain",
         "text": "Assess a new report of chest pain",
-        "rationale": "New pain is an assessment. It is not delegated and it does not wait."
+        "rationale": "New chest pain is an RN assessment. It is not delegated to a UAP, and it does not wait while an unstable client is already the one being treated. This client is the unstable one."
       },
       {
         "id": "bath",
         "text": "Help a stable client bathe and walk to the chair",
-        "rationale": "Hygiene and ambulation of a stable client can be delegated and can wait if someone else is crashing."
+        "rationale": "Hygiene and ambulation of a stable client can be done by a UAP and can wait if someone else is crashing. It is not an RN-only assessment."
       },
       {
         "id": "teach",
         "text": "Teach a first dose of a new heart medicine",
-        "rationale": "Initial teaching is nursing. It is not a UAP task, and it waits if a client is unstable."
+        "rationale": "Initial teaching about a new heart medicine is nursing work. It is not a UAP task, and it waits if a client is unstable. It is not skipped forever, only until the unstable client is safe."
       }
     ],
     "correct": {
@@ -187,7 +187,7 @@
       "triage"
     ],
     "stem": "Four clients need the nurse at the same time. Who should the nurse see first?",
-    "rationale": "Chest pressure with sweating is assessed before a client who is talking comfortably on oxygen, a mild low potassium with a replacement already due, or a client waiting for a due oral pain dose.",
+    "rationale": "The nurse sees first the adult with chest pressure, sweating, and a pulse of 120, because those signs can be cardiac ischemia. A postoperative adult with an oxygen saturation of 93 percent on 2 L who is calm and speaking in full sentences needs attention but is talking comfortably. An adult with potassium 3.4 mEq/L who is due for an ordered oral dose and has no new symptoms is not the first assessment. Surgical pain at 6 out of 10 with an oral analgesic due is treated after the chest pressure is addressed. Takeaway: Chest pressure with sweating and a fast pulse is seen before a comfortable client on oxygen, a mild low potassium with a dose already due, or a client waiting for an oral pain dose.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -207,17 +207,17 @@
       {
         "id": "b",
         "text": "A postoperative adult with oxygen saturation 93 percent on 2 L who is calm and speaking in full sentences.",
-        "rationale": "This client needs attention, but is talking comfortably and is not first."
+        "rationale": "This client needs attention, but is talking comfortably and is not first. A saturation of 93 percent on 2 L becomes the first stop when the client is tiring, speaking in short phrases, or the saturation is falling."
       },
       {
         "id": "c",
         "text": "An adult with potassium 3.4 mEq/L (adult reference 3.5 to 5.0 mEq/L) who is due for an ordered oral potassium dose and has no new symptoms.",
-        "rationale": "The replacement is due and there are no new symptoms. This is not the first assessment."
+        "rationale": "The oral potassium is due and there are no new symptoms, so this is not the first assessment. A potassium this close to the reference range is still replaced as ordered after the client with chest pressure is seen. A symptomatic or much lower potassium would move up the list."
       },
       {
         "id": "d",
         "text": "An adult rating surgical pain at 6 out of 10 whose oral analgesic is due.",
-        "rationale": "Pain is treated, but chest pressure comes first."
+        "rationale": "Pain at 6 out of 10 is treated, but chest pressure with sweating comes first. The oral analgesic is given once that client has been assessed."
       }
     ],
     "correct": "a"
@@ -232,8 +232,8 @@
     "tags": [
       "assignment"
     ],
-    "stem": "Which assignment is safest for a nurse whose only cardiac experience is a student rotation years ago, on a day when an experienced cardiac nurse is also on duty?",
-    "rationale": "The unstable or fresh cardiac client goes to the nurse who can recognize trouble. The less experienced nurse can take a stable client whose needs match the nurse's current skill, with help nearby.",
+    "stem": "Which assignment is best for a nurse whose only cardiac experience is a student rotation years ago, on a day when an experienced cardiac nurse is also on duty?",
+    "rationale": "The fresh, unstable cardiac client goes to the experienced cardiac nurse. The nurse whose only cardiac experience is an old student rotation takes a stable client and a named resource person. Giving the fresh client to the least experienced nurse so that nurse can learn, splitting the medicines so neither nurse owns the assessment, or having the less experienced nurse take the fresh client and call only if the blood pressure drops all leave an unstable client without a prepared watcher. Takeaway: Assign the unstable cardiac client to the nurse who can recognize trouble, and give the less experienced nurse a stable client with help nearby.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -253,17 +253,17 @@
       {
         "id": "b",
         "text": "Give the fresh cardiac client to the least experienced nurse so that nurse can learn fast.",
-        "rationale": "Learning does not justify an unsafe first assignment."
+        "rationale": "Learning does not justify giving a fresh unstable client to the least experienced nurse. A learning assignment is reasonable for a stable client with a named resource person."
       },
       {
         "id": "c",
-        "text": "Split the fresh client's medicines between both nurses with no one responsible for assessment.",
-        "rationale": "Fragmented care hides deterioration."
+        "text": "Split the fresh client's medicines between both nurses so neither one owns the full assessment.",
+        "rationale": "Dividing the work without one nurse responsible for assessment hides deterioration. Sharing one task is reasonable when one nurse remains responsible for the client."
       },
       {
         "id": "d",
-        "text": "Send the fresh client to the unit clerk until the experienced nurse finishes lunch.",
-        "rationale": "A clerk does not monitor a fresh cardiac client."
+        "text": "Have the less experienced nurse take the fresh client and call the experienced nurse only if the blood pressure drops.",
+        "rationale": "A call after the pressure drops is too late for the first assignment. Checking with an experienced nurse is reasonable when that nurse is already assigned and the second nurse is helping with a stable task."
       }
     ],
     "correct": "a"
@@ -279,7 +279,7 @@
       "consent"
     ],
     "stem": "A capacitated adult signed a consent for catheterization yesterday and now says, 'I do not understand what they will do to my heart.' What should the nurse do?",
-    "rationale": "A new question means the client is not ready. The nurse pauses, does not coach a yes, and asks the operator to explain again. A family member does not sign for a capacitated adult.",
+    "rationale": "A capacitated adult who says they do not understand the catheterization is not ready, even if a form was signed yesterday. The nurse holds the trip and asks the practitioner to explain the procedure again. Yesterday's signature does not override that statement. An adult child does not sign for a capacitated adult. Answering from the consent form and sending the client so the schedule stays on time replaces the practitioner. Takeaway: Pause a procedure when a capacitated client says they do not understand, and have the practitioner explain it again.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -299,17 +299,17 @@
       {
         "id": "b",
         "text": "Say the signature yesterday is enough and wheel the client down.",
-        "rationale": "A signature does not override a current lack of understanding."
+        "rationale": "A signature from yesterday does not override a current statement that the client does not understand. Proceeding is reasonable after the practitioner explains again and the client agrees."
       },
       {
         "id": "c",
         "text": "Have the adult child sign a new form so the schedule stays on time.",
-        "rationale": "A capacitated adult signs for themself."
+        "rationale": "A capacitated adult signs for themself. A family signature is reasonable when the client lacks capacity and that family member has legal authority."
       },
       {
         "id": "d",
-        "text": "Tell the client to stop asking so the team is not annoyed.",
-        "rationale": "Questions are part of consent. Shutting them down is not advocacy."
+        "text": "Answer the questions from the consent form and send the client so the schedule stays on time.",
+        "rationale": "The nurse does not replace the practitioner when the client says they do not understand. Reviewing a form can support teaching after the practitioner has explained it and the client understands."
       }
     ],
     "correct": "a"
@@ -325,7 +325,7 @@
       "ethics"
     ],
     "stem": "A capacitated client with chest pain wants to leave before the workup is done. What should the nurse do?",
-    "rationale": "The nurse explains the risk in plain language, tells the provider, and does not restrain a capacitated adult. If the client still leaves, the departure is documented and any ordered instructions are offered.",
+    "rationale": "A capacitated client with chest pain who wants to leave is told the risks in plain language, the provider is notified, and the client may leave if they still choose to. Signing an against-medical-advice form without the risk talk is not an informed refusal. A note that says the client was advised to stay, without the specific risks, does not show understanding. Telling the client they must wait for a discharge order treats a refusal like a planned discharge. Takeaway: Explain the risks, notify the provider, and respect a capacitated client's decision to leave.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -344,18 +344,18 @@
       },
       {
         "id": "b",
-        "text": "Lock the door until the client signs a promise to stay.",
-        "rationale": "Locking a capacitated adult in is not lawful nursing."
+        "text": "Have the client sign the against-medical-advice form, and skip the risk talk if the form is signed.",
+        "rationale": "A signature without the risks is not an informed refusal. The form is reasonable after the risks are explained and the provider has been notified."
       },
       {
         "id": "c",
-        "text": "Say nothing and hope the client forgets.",
-        "rationale": "Silence hides the risk and skips the provider."
+        "text": "Document that the client was advised to stay, without naming the specific risks of leaving.",
+        "rationale": "A vague note does not show that the client understood the risks. Documentation is reasonable after the specific risks and the provider notification are included."
       },
       {
         "id": "d",
-        "text": "Tell the client the insurance will jail them if they leave.",
-        "rationale": "That threat is false and coercive."
+        "text": "Tell the client they must wait for a provider discharge order before they are allowed to leave.",
+        "rationale": "A capacitated client may leave after the risks are explained and the provider is told. Waiting for a discharge order is reasonable when the client is choosing a planned discharge, not a refusal."
       }
     ],
     "correct": "a"
@@ -371,7 +371,7 @@
       "privacy"
     ],
     "stem": "A coworker asks for details about a client the coworker is not caring for, 'just out of curiosity.' What should the nurse say?",
-    "rationale": "Information is shared with people who need it for care. Curiosity is not a need. The nurse refuses without posting the chart.",
+    "rationale": "The nurse declines to open a record for a coworker who is not caring for the client and asks only out of curiosity. A possible later assignment, working on the same unit, and a diagnosis that appears on the assignment sheet are not a current need to know. The diagnosis is still private. Takeaway: Share client information only with people who need it for care, and decline curiosity.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -386,22 +386,22 @@
       {
         "id": "a",
         "text": "Decline. Curiosity is not a reason to open the record.",
-        "rationale": "Access follows the care role, not interest."
+        "rationale": "Access follows the care role, not interest. The nurse declines a request that has no current need to know."
       },
       {
         "id": "b",
-        "text": "Read the whole note aloud in the hallway so the coworker can decide.",
-        "rationale": "A hallway reading broadcasts private information."
+        "text": "Share a brief update in case that coworker is assigned to the client later today.",
+        "rationale": "A possible later assignment is not a current need to know. Sharing is reasonable once that coworker is actually assigned and needs the information for care."
       },
       {
         "id": "c",
-        "text": "Print the chart and leave it at the desk.",
-        "rationale": "A printed chart left out is still a disclosure."
+        "text": "Share it, because any nurse working on the same unit may open the record.",
+        "rationale": "Working on the unit is not the same as caring for this client. Discussion is reasonable among staff who are assigned and need the detail for care."
       },
       {
         "id": "d",
-        "text": "Share the diagnosis only, because a diagnosis is never private.",
-        "rationale": "The diagnosis is private too."
+        "text": "Confirm the diagnosis only, because it already appears on the assignment sheet.",
+        "rationale": "The diagnosis is still private. Using the assignment sheet is reasonable for staff who are organizing care for clients they are assigned to, not for a curious coworker."
       }
     ],
     "correct": "a"
@@ -417,7 +417,7 @@
       "triage"
     ],
     "stem": "The nurse is caring for this client. Resources are overwhelmed after a bus crash. Using these rules, place the actions in order. Red means a life-threatening problem that treatment can still help. Green means the person is walking with minor injuries. Black means the person is not breathing after the airway is opened.",
-    "rationale": "When resources are overwhelmed, the nurse sorts so that people who can still be saved get the scarce time first. Walking wounded can wait. A person who does not breathe after the airway is opened is not the first use of the only team.",
+    "rationale": "When resources are overwhelmed, the nurse first opens the airway of the person who is not breathing, because that step separates someone who starts breathing from someone who does not. The immediate team then goes to the person who is not breathing well but still has signs of life, the one scarce treatment can still save. The walking wounded wait together in a safe area. The only team is not spent first on the person who remains breathless after the airway is opened, while others can still be saved. Reversing that order spends the only help on someone who cannot be saved or on minor injuries. Takeaway: In an overwhelmed response, open the airway, then send the scarce team to people who can still be saved, while the walking wounded wait.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -432,22 +432,22 @@
       {
         "id": "a",
         "text": "Open the airway of the person who is not breathing.",
-        "rationale": "That single step separates someone who starts breathing from someone who does not."
+        "rationale": "Opening the airway is first, because that single step separates someone who starts breathing from someone who does not. Treatment teams are directed after that sort."
       },
       {
         "id": "b",
         "text": "Direct the immediate team to the person who is not breathing well but still has signs of life.",
-        "rationale": "That person is the one scarce treatment can still save."
+        "rationale": "The person who is not breathing well but still has signs of life is the one scarce treatment can still save. That team goes there after the airway step, not to the walking wounded first."
       },
       {
         "id": "c",
         "text": "Ask the walking wounded to wait together in a safe area.",
-        "rationale": "They are hurt but can wait when help is overwhelmed."
+        "rationale": "People who are walking with minor injuries can wait together in a safe area when help is overwhelmed. They are not the first use of the only team."
       },
       {
         "id": "d",
         "text": "Do not spend the only team on the person who remains breathless after the airway is opened, while others can still be saved.",
-        "rationale": "With overwhelmed resources, that person is not the first call on the only team."
+        "rationale": "A person who remains breathless after the airway is opened is not the first call on the only team while others can still be saved. That decision comes after the airway is opened and the salvageable clients are identified."
       }
     ],
     "correct": [
@@ -468,7 +468,7 @@
       "assignment"
     ],
     "stem": "A nurse floated from the orthopedic unit is uncomfortable with a client on a new vasoactive drip. What is the best assignment response?",
-    "rationale": "The nurse speaks up, and the charge nurse swaps or partners the assignment. Staying silent with an unfamiliar drip is not bravery. Refusing every client on the unit is also not required if a match exists.",
+    "rationale": "A nurse floated from orthopedics who is uncomfortable with a new vasoactive drip tells the charge nurse and trades for a client whose care matches orthopedic skill, or stays only with an experienced partner. Titrating from the protocol card without telling the charge nurse, refusing every client until an orthopedic client arrives, or leaving the assignment in place while a UAP watches the drip numbers does not create a safe match. Takeaway: Name the skill limit, and trade the unfamiliar drip or stay with an experienced partner.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -487,18 +487,18 @@
       },
       {
         "id": "b",
-        "text": "Silence the worry and change the drip rate alone.",
-        "rationale": "An unfamiliar drip is not adjusted in secret."
+        "text": "Keep the client and titrate the drip from the protocol card without telling the charge nurse.",
+        "rationale": "An unfamiliar vasoactive drip is not titrated in silence. A protocol is reasonable for a nurse who is already competent with that drip and is the assigned caregiver."
       },
       {
         "id": "c",
-        "text": "Leave the unit without telling anyone.",
-        "rationale": "Abandoning the assignment without a handoff leaves clients uncovered."
+        "text": "Refuse every client on the unit until an orthopedic client is admitted and assigned.",
+        "rationale": "The nurse does not have to refuse a safe match. Refusing the unfamiliar drip is reasonable when a stable client within orthopedic skill is offered instead."
       },
       {
         "id": "d",
-        "text": "Ask a UAP to manage the drip.",
-        "rationale": "Titration is not delegated to a UAP."
+        "text": "Ask the charge nurse to leave the client assigned to you and have a UAP watch the drip numbers.",
+        "rationale": "A UAP does not manage a vasoactive drip. A UAP can help with hygiene for a stable client while a competent nurse manages the drip."
       }
     ],
     "correct": "a"
@@ -514,7 +514,7 @@
       "delegation"
     ],
     "stem": "Which tasks may the nurse assign to a UAP for a stable client? Select all that apply.",
-    "rationale": "UAPs can take routine vital signs, help with hygiene, and walk a stable client. They do not assess a new symptom, teach a new drug, or titrate a drip.",
+    "rationale": "A UAP may record a routine blood pressure on a stable client who is eating and feels well, and may help that client wash and walk to the chair. Asking the client to describe new chest pressure and report it only if the rating is over 3 is an assessment the nurse must own. Explaining which foods to keep steady with a first dose of warfarin is initial teaching. Comparing the pump with the order and changing the rate is not delegated. Takeaway: Delegate routine vital signs and hygiene for a stable client, and keep new assessment, new teaching, and infusion changes with the nurse.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -538,18 +538,18 @@
       },
       {
         "id": "c",
-        "text": "Decide whether a new chest pressure is angina.",
-        "rationale": "That judgment is an assessment."
+        "text": "Ask the client to describe new chest pressure and report it only if the rating is over 3 out of 10.",
+        "rationale": "Deciding which chest pain the nurse hears about is an assessment. Reporting a number the nurse asked for is reasonable when the nurse, not the UAP, decides what the number means."
       },
       {
         "id": "d",
-        "text": "Teach the first dose of warfarin.",
-        "rationale": "Initial teaching stays with the nurse."
+        "text": "Explain which foods to keep steady while the client is taking a first dose of warfarin.",
+        "rationale": "Initial teaching about a new anticoagulant stays with the nurse. A reminder of a point the nurse already taught can be reasonable when the nurse assigns that specific reminder and hears any questions."
       },
       {
         "id": "e",
-        "text": "Change the rate of a vasoactive infusion.",
-        "rationale": "Titration is not a UAP task."
+        "text": "Compare the infusion pump with the order and change the rate if the numbers do not match.",
+        "rationale": "Changing an infusion rate is not delegated. Reading a number and reporting it is reasonable when the nurse decides whether the rate should change."
       }
     ],
     "correct": [
@@ -568,7 +568,7 @@
       "assignment"
     ],
     "stem": "A charge nurse assigns one nurse both a client who is being resuscitated and a fresh postoperative client who needs constant watching, with no one else available to help. What should that nurse do?",
-    "rationale": "The nurse tells the charge nurse the assignment is unsafe and asks for help or a change. Walking off without a handoff, or quietly skipping one client, are both failures.",
+    "rationale": "One nurse cannot safely watch both a client who is being resuscitated and a fresh postoperative client who needs constant watching. The nurse states that before accepting both alone and asks for another nurse or a change. Accepting both and documenting later that the assignment was unfair does not create a second watcher. A UAP cannot provide that constant postoperative watch. Completing the postoperative checks after the resuscitation ends leaves the fresh client unwatched. Takeaway: Say the assignment is unsafe before accepting it, and ask for help or a change.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -587,18 +587,18 @@
       },
       {
         "id": "b",
-        "text": "Accept both and document later that it was unfair.",
-        "rationale": "A note after harm does not create a safe watch."
+        "text": "Accept both clients now and document later that the assignment was unfair.",
+        "rationale": "A note about an unfair assignment does not create a safe watch for both clients. Documenting a concern is reasonable after the charge nurse has changed the assignment or sent help."
       },
       {
         "id": "c",
-        "text": "Leave both clients and go home without telling the charge nurse.",
-        "rationale": "Leaving without a handoff abandons the clients."
+        "text": "Accept the resuscitation and ask a UAP to stay with the fresh postoperative client and call for any change.",
+        "rationale": "A UAP cannot provide the constant nursing watch a fresh postoperative client needs. A UAP may help with a bath for a stable client while the nurse remains responsible."
       },
       {
         "id": "d",
-        "text": "Ask the resuscitated client's family to watch the fresh postoperative client.",
-        "rationale": "Family are not the staffing plan."
+        "text": "Accept both clients and complete the postoperative checks after the resuscitation has ended.",
+        "rationale": "A fresh postoperative client who needs constant watching cannot wait until a resuscitation is over. Sequencing tasks is reasonable when both clients are stable enough to wait."
       }
     ],
     "correct": "a"
@@ -614,7 +614,7 @@
       "ethics"
     ],
     "stem": "The nurse is caring for a client who has a written advance directive refusing a ventilator. The client is now too short of breath to speak, and a relative demands intubation. What should the nurse do?",
-    "rationale": "The written refusal stands when it applies to this situation. The nurse tells the provider and does not hide the document. A relative's demand does not erase it.",
+    "rationale": "A written advance directive that refuses a ventilator is the client's decision when it applies. The nurse tells the provider and does not hide the document to satisfy a relative who demands intubation. Setting the directive aside so the relative stays calm, following the relative because the client is too short of breath to speak, or intubating now and taking the directive to an ethics meeting the next day all override a refusal that applies today. Takeaway: When a written refusal of a ventilator applies, tell the provider and do not hide it for a relative.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -633,18 +633,18 @@
       },
       {
         "id": "b",
-        "text": "Hide the directive so the relative stays calm.",
-        "rationale": "Hiding a directive is not advocacy."
+        "text": "Set the directive aside for now and prepare for intubation so the relative remains calm.",
+        "rationale": "Setting the directive aside to please a relative erases the client's decision. Waiting to discuss a document is reasonable only when it does not apply to the treatment being demanded."
       },
       {
         "id": "c",
-        "text": "Ask the relative to sign a new consent that cancels the directive.",
-        "rationale": "A relative does not cancel a valid directive this way."
+        "text": "Follow the relative's demand, because the client is too short of breath to reconfirm the directive.",
+        "rationale": "A relative does not override a written refusal that applies now. Family input is reasonable when no directive exists and the client cannot speak."
       },
       {
         "id": "d",
-        "text": "Ignore both the relative and the directive and choose alone.",
-        "rationale": "The nurse does not invent a plan that contradicts the directive."
+        "text": "Intubate now and bring the directive to the ethics meeting scheduled for the next day.",
+        "rationale": "An ethics meeting the next day does not replace a directive that applies now. Ethics consultation is reasonable when the directive is unclear about this decision."
       }
     ],
     "correct": "a"
@@ -660,7 +660,7 @@
       "communication"
     ],
     "stem": "The nurse is caring for a client whose blood pressure is well below the ordered hold parameter, and the client reports dizziness. Which communication is best?",
-    "rationale": "The nurse tells the provider about the dizziness and the pressure, using a clear report, and stays with the client. Writing the number without a call leaves the client untreated.",
+    "rationale": "A blood pressure well below the ordered hold parameter, with dizziness, is reported to the provider now, including the pressure, the dizziness, and what has already been done. Charting the number for the end of the shift, asking the charge nurse after the medication pass, or rechecking in an hour while the dizziness continues leaves the client untreated. Takeaway: Call the provider now when the pressure is below the ordered hold parameter and the client is dizzy.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -680,17 +680,17 @@
       {
         "id": "b",
         "text": "Chart the number and mention it at the end of the shift.",
-        "rationale": "End-of-shift news is too late for dizziness and a low pressure."
+        "rationale": "End-of-shift news is too late for dizziness and a pressure below the hold parameter. Charting the number is reasonable together with a prompt call, not instead of the call."
       },
       {
         "id": "c",
-        "text": "Ask a UAP to decide whether the provider should be called.",
-        "rationale": "The decision to notify is nursing judgment."
+        "text": "Ask the charge nurse at the end of the medication pass whether the provider should be called.",
+        "rationale": "Dizziness with a pressure below the hold parameter is reported now, not after the medication pass. Checking with the charge nurse is reasonable when the client is stable and the nurse is unsure of the next step."
       },
       {
         "id": "d",
-        "text": "Wait for the client to faint so the call is more convincing.",
-        "rationale": "Waiting for collapse is not communication."
+        "text": "Recheck the blood pressure in one hour and call only if the dizziness is still present.",
+        "rationale": "An hour is too long when the pressure is already below the ordered parameter and the client is dizzy. A later recheck is reasonable when the reading is inside the ordered range and there are no new symptoms."
       }
     ],
     "correct": "a"
@@ -706,7 +706,7 @@
       "assignment"
     ],
     "stem": "The nurse is caring for this client. Choose the most appropriate caregiver for each client on a medical unit.",
-    "rationale": "The RN keeps new or unstable assessments. A practical nurse can take a stable client whose needs are predictable, within that nurse's scope. A UAP does not take a client who needs assessment.",
+    "rationale": "New chest pain and a falling blood pressure stay with the RN. A stable client on oral medicines, walking, with a healed wound and no new complaints can be assigned to an LPN or LVN for predictable care within that nurse's scope. A request only to walk a steady client to the bathroom can go to a UAP and is not a full client assignment. Giving the new pain to a practical nurse or a UAP, or giving the stable predictable client only to the RN when a practical nurse is the right match, misuses the team. Takeaway: The RN keeps new or unstable assessments, a practical nurse can take stable predictable care, and a UAP can walk a steady client but does not take a client who needs assessment.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -735,17 +735,17 @@
       {
         "id": "newpain",
         "text": "New chest pain and a falling blood pressure",
-        "rationale": "Unstable new symptoms stay with the RN."
+        "rationale": "New chest pain and a falling blood pressure stay with the RN. This is not stable predictable care for an LPN, and it is not a task for a UAP alone."
       },
       {
         "id": "stable",
         "text": "Stable client on oral medicines, walking, with a healed wound and no new complaints",
-        "rationale": "Predictable care can sit with a practical nurse. Scope still follows the state and the facility."
+        "rationale": "A stable client on oral medicines, walking, with a healed wound and no new complaints can sit with a practical nurse for predictable care. Scope still follows the state and the facility. This is more than a single UAP task, and it does not require the RN if the practical nurse's scope covers it."
       },
       {
         "id": "hygiene",
         "text": "Only a request to walk a steady client to the bathroom",
-        "rationale": "That single task can go to a UAP. It is not a full client assignment."
+        "rationale": "Walking a steady client to the bathroom can go to a UAP. It is not a full client assignment for an LPN and it does not require the RN."
       }
     ],
     "correct": {
@@ -764,8 +764,8 @@
     "tags": [
       "priority"
     ],
-    "stem": "The charge nurse is about to start a scheduled dressing change when a nurse reports that another client has new chest pain. What should the charge nurse do?",
-    "rationale": "New chest pain outranks a scheduled dressing. The charge nurse goes to the pain, or sends a capable nurse and follows up, and the dressing waits.",
+    "stem": "The charge nurse is about to start a scheduled dressing change when a nurse reports that another client has new chest pain. What should the charge nurse do first?",
+    "rationale": "New chest pain outranks a scheduled dressing change, so the charge nurse leaves the dressing and addresses the pain first, or sends a capable nurse and follows up. Finishing the dressing because it was scheduled first, getting vital signs and then finishing the dressing before seeing the client, or giving a pain dose and rechecking after the dressing delays the assessment. A pain dose without seeing the client can hide ischemia. Takeaway: New chest pain comes before a scheduled dressing.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -785,17 +785,17 @@
       {
         "id": "b",
         "text": "Finish the dressing because it was scheduled first.",
-        "rationale": "The clock of the schedule does not beat a new pain."
+        "rationale": "The schedule does not outrank new chest pain. Finishing a dressing first is reasonable when the other client has a stable, expected need."
       },
       {
         "id": "c",
-        "text": "Ask the client with chest pain to wait until the dressing tray is put away.",
-        "rationale": "Putting a tray away is not an assessment."
+        "text": "Get vital signs first, then finish the dressing before seeing the client in pain.",
+        "rationale": "Collecting vital signs and finishing the dressing delays seeing a client with new chest pain. Vital signs are reasonable for a stable client, or after the nurse has already gone to the client in pain."
       },
       {
         "id": "d",
-        "text": "Tell the reporting nurse to give a sleeping pill and skip the assessment.",
-        "rationale": "A sleeping pill hides the symptom and skips the workup."
+        "text": "Give the pain dose now and recheck the chest pain after the dressing is finished.",
+        "rationale": "A pain dose without an assessment can hide ischemia, and the dressing can wait. An as-needed analgesic is reasonable after chest pain has been assessed and a cardiac cause is not the concern."
       }
     ],
     "correct": "a"

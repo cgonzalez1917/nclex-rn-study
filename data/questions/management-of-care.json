@@ -8,31 +8,31 @@
     "tags": [
       "delegation"
     ],
-    "stem": "A nurse is assigning tasks for a medical unit. Which client is the best assignment for an unlicensed assistive person?",
+    "stem": "A nurse is assigning tasks on a medical unit staffed with an RN, an LPN, and an unlicensed assistive person. Which client is the best assignment for the assistive person?",
     "options": [
       {
         "id": "a",
-        "text": "A client admitted 45 minutes ago with chest pressure who needs an admission assessment.",
-        "rationale": "An admission assessment is a nursing judgment and stays with the RN."
+        "text": "A client who failed a swallow screen this morning after a new stroke and is asking for help to eat breakfast.",
+        "rationale": "A failed swallow screen means nothing by mouth. Feeding that client is not a routine assistive task. That help is reasonable when a client has passed a swallow screen and has no dysphagia."
       },
       {
         "id": "b",
         "text": "A stable client with heart failure who walked in the hall yesterday and now needs help to the bathroom and a linen change.",
-        "rationale": "Hygiene and walking a stable client who has already ambulated are routine tasks an assistive person can do."
+        "rationale": "This client walked safely yesterday and now needs hygiene and a bathroom escort. Those are routine tasks an assistive person can do while the RN remains accountable."
       },
       {
         "id": "c",
-        "text": "A client who is going home today and needs the first teaching about a new warfarin prescription.",
-        "rationale": "Initial teaching is an RN responsibility. An assistive person does not teach medications."
+        "text": "A stable client who cannot void and needs a urine specimen collected by inserting a straight catheter.",
+        "rationale": "Inserting a catheter is a sterile nursing procedure, even when the purpose is a specimen. Collecting urine without inserting a catheter is reasonable when the client can void, or when a catheter is already in place and facility policy allows the assistive person to collect it."
       },
       {
         "id": "d",
-        "text": "A client with a new open sacral wound who needs the first dressing assessment.",
-        "rationale": "The first look at a new wound is an assessment, not a routine hygiene task."
+        "text": "A client going home today who can walk and needs the first teaching about a new warfarin prescription during the walk to the bathroom.",
+        "rationale": "The walk itself can be delegated, but the first teaching about warfarin cannot. Reinforcement is reasonable later, after the RN has taught the bleeding precautions and checked what the client understood."
       }
     ],
     "correct": "b",
-    "rationale": "Delegate stable, routine care. Keep new assessments, unstable clients, and first-time teaching with the RN.",
+    "rationale": "The best assistive-person assignment is the stable client with heart failure who already walked in the hall yesterday and now needs help to the bathroom and a linen change. Those are routine hygiene and ambulation tasks with a known, safe pattern. Feeding a client who failed a swallow screen this morning is not a routine meal, because that client stays nothing by mouth until swallowing is cleared. Inserting a straight catheter to collect urine is a sterile nursing procedure, not specimen pickup from a container. Walking a client while giving the first teaching about warfarin mixes a simple escort with initial medication teaching, which stays with the RN. Takeaway: Delegate the stable, repeatable task, and keep new assessments, sterile procedures, and first teaching with the nurse.",
     "specialty": "fundamentals"
   },
   {
@@ -49,26 +49,26 @@
       {
         "id": "a",
         "text": "A client with asthma whose spouse is upset about the breakfast tray.",
-        "rationale": "A family concern matters, but it is not an immediate threat to breathing."
+        "rationale": "A spouse upset about a breakfast tray needs a response, but it is not an immediate threat to breathing. That conversation is reasonable when no client has a failing airway."
       },
       {
         "id": "b",
         "text": "A client 2 hours after a thyroidectomy who is making a high-pitched sound with each breath.",
-        "rationale": "A high-pitched sound after neck surgery can mean airway swelling. Airway comes before comfort or paperwork."
+        "rationale": "A high-pitched sound with each breath 2 hours after thyroidectomy can mean the airway is swelling. The nurse goes there before comfort needs or discharge work."
       },
       {
         "id": "c",
         "text": "A client with chronic knee pain who rates the pain 4 out of 10 and is due for a scheduled oral analgesic.",
-        "rationale": "Expected moderate pain on a schedule is important, but it is not the first threat."
+        "rationale": "Pain at 4 out of 10 that is due for a scheduled oral dose matters, and it can be given on time after the airway is checked. Giving that dose first is reasonable when every other client is stable."
       },
       {
         "id": "d",
         "text": "A client who is dressed and waiting for discharge papers after an uncomplicated overnight stay.",
-        "rationale": "Discharge paperwork can wait while the nurse checks a threatened airway."
+        "rationale": "Discharge papers can wait. Completing them is reasonable when the unit has no client with a threatened airway."
       }
     ],
     "correct": "b",
-    "rationale": "See the client with a possible airway obstruction first. Stridor after thyroid surgery is an emergency until proven otherwise.",
+    "rationale": "The nurse sees first the client who is 2 hours after a thyroidectomy and making a high-pitched sound with each breath. That sound can be airway swelling, which outranks comfort and paperwork. An upset spouse and a breakfast tray are a family concern without a breathing threat. Knee pain at 4 out of 10 that is due for a scheduled oral analgesic is expected discomfort, not an airway emergency. A client who is dressed and waiting for discharge papers is stable. Takeaway: A new high-pitched breath sound after neck surgery is an airway emergency until it is ruled out.",
     "specialty": "fundamentals"
   },
   {
@@ -80,31 +80,31 @@
     "tags": [
       "consent"
     ],
-    "stem": "The nurse is caring for a client who is asked to sign a consent for a knee replacement. The client says, 'I still do not know which knee they are operating on.' What should the nurse do?",
+    "stem": "The nurse is caring for a client who is asked to sign a consent for a knee replacement. The client says, 'I still do not know which knee they are operating on.' What should the nurse do first?",
     "options": [
       {
         "id": "a",
         "text": "Explain the surgical risks in detail and then witness the signature.",
-        "rationale": "The surgeon, not the nurse, is responsible for explaining the procedure, risks, benefits, and alternatives."
+        "rationale": "The surgeon, not the nurse, explains the procedure, the side, the risks, the benefits, and the alternatives. A nurse's teaching is reasonable for postoperative care after informed consent is already complete."
       },
       {
         "id": "b",
-        "text": "Ask the client to sign now so the operating room is not delayed, and tell the surgeon later.",
-        "rationale": "A signature from a client who does not understand the procedure is not informed consent."
+        "text": "Ask the client to sign now so the operating room stays on schedule, and promise that the surgeon will answer which knee after the form is signed.",
+        "rationale": "A signature from a client who cannot name the procedure is not informed consent. Signing first is reasonable only after the client can describe the plan and is signing voluntarily."
       },
       {
         "id": "c",
         "text": "Hold the form and tell the surgeon that the client cannot describe the planned procedure.",
-        "rationale": "The nurse witnesses that the client is signing voluntarily and still has questions. Those questions go back to the surgeon before the form is signed."
+        "rationale": "The nurse pauses the signature and tells the surgeon that the client still cannot describe the planned procedure. Questions about the operation go back to the surgeon before the form is signed."
       },
       {
         "id": "d",
-        "text": "Have a family member sign because the client seems anxious.",
-        "rationale": "Anxiety alone does not remove the client's right to decide. A family member does not sign for a client who can decide."
+        "text": "Document the client's question in the record and witness the signature so the schedule is not delayed.",
+        "rationale": "Writing the question down does not fix the missing explanation. Documentation is reasonable after the surgeon has clarified the side and the client chooses to sign."
       }
     ],
     "correct": "c",
-    "rationale": "The nurse does not provide the main explanation of surgical risk. If the client cannot say what is planned, the nurse pauses the signature and calls the surgeon.",
+    "rationale": "The nurse holds the consent and tells the surgeon that the client cannot describe the planned procedure. The nurse may witness a signature, but the surgeon explains the procedure, the side, the risks, and the alternatives. Explaining those risks and then witnessing the signature takes over the surgeon's duty. Asking the client to sign now and promising that the surgeon will answer after the form is signed produces a signature without understanding. Documenting the question and witnessing the signature so the operating room stays on schedule records the problem and then ignores it. Takeaway: If the client cannot say what procedure is planned, the signature waits until the surgeon resolves that question.",
     "specialty": "fundamentals"
   },
   {
@@ -116,31 +116,31 @@
     "tags": [
       "ethics"
     ],
-    "stem": "A capacitated client with a living will that requests full treatment now refuses a blood transfusion after hearing the risks of refusing. The adult child says, 'Give the blood anyway.' What should the nurse do?",
+    "stem": "A capacitated client with a living will that requests full treatment now refuses a blood transfusion after hearing the risks of refusing. The adult child says, 'Give the blood anyway.' What is the best action for the nurse?",
     "options": [
       {
         "id": "a",
         "text": "Follow the child's request because a living will outweighs a spoken refusal.",
-        "rationale": "A capacitated client's current decision guides care. A living will is used when the client cannot decide."
+        "rationale": "A living will guides care when the client cannot decide. It does not outweigh a refusal the client is making now with capacity. Following the document is reasonable after the client loses the ability to choose."
       },
       {
         "id": "b",
         "text": "Support the client's refusal, tell the provider, and document the discussion.",
-        "rationale": "A client who can decide may refuse treatment, even if the family disagrees. The nurse documents and notifies the provider."
+        "rationale": "The nurse supports the refusal, notifies the provider, and documents what was explained and what the client decided. Family disagreement does not cancel a capacitated refusal."
       },
       {
         "id": "c",
-        "text": "Ask the child to sign consent so the transfusion can start.",
-        "rationale": "A family member does not override a capacitated client's refusal."
+        "text": "Give the transfusion while the ethics team is being called, because the adult child wants treatment and the meeting may take hours.",
+        "rationale": "Starting the blood during the wait overrides the refusal. An ethics consult is reasonable when the team is genuinely stuck after the client's capacity and decision are already clear, and it does not authorize treatment in the meantime."
       },
       {
         "id": "d",
-        "text": "Tell the client that refusing blood is not allowed in the hospital.",
-        "rationale": "A capacitated client may refuse treatment. The nurse does not coerce the client."
+        "text": "Tell the client that anxiety about bleeding shows a lack of capacity, so the adult child should sign the consent.",
+        "rationale": "Anxiety is not the same as lacking capacity. A surrogate signature is reasonable when the client cannot decide. A worried client who can still explain the choice keeps the right to refuse."
       }
     ],
     "correct": "b",
-    "rationale": "Autonomy means a capacitated client decides. The current informed refusal is followed, the provider is notified, and the conversation is documented.",
+    "rationale": "The nurse supports the capacitated client's refusal, tells the provider, and documents the discussion. The current informed decision guides care. A living will is used when the client cannot decide, so it does not cancel a spoken refusal made with capacity. Giving the blood while an ethics meeting is pending treats the family's wish as an order. Asking the child to consent because the client looks anxious confuses worry with a lack of capacity. Telling the client that the hospital does not allow refusal of blood is coercion. Takeaway: A capacitated client's informed refusal stands over a living will and over the family's request.",
     "specialty": "fundamentals"
   },
   {
@@ -152,31 +152,31 @@
     "tags": [
       "documentation"
     ],
-    "stem": "A client refuses a scheduled oral medication after the nurse explains its purpose. Which documentation is appropriate?",
+    "stem": "A client refuses a scheduled oral medication after the nurse explains its purpose. Which documentation is most appropriate?",
     "options": [
       {
         "id": "a",
         "text": "In the clinical note, record the refusal, the teaching, the client's words, and the provider notice if policy requires it.",
-        "rationale": "The facts belong in the clinical note. A separate report does not replace them."
+        "rationale": "The note needs the refusal, the teaching, the client's words, and any provider notice the policy requires. That record is what later clinicians use."
       },
       {
         "id": "b",
-        "text": "Write that a report was filed and leave the refusal out of the clinical note.",
-        "rationale": "The clinical note still has to say what happened."
+        "text": "Chart that an incident report was filed, and leave the refusal, the teaching, and the client's words out of the clinical note.",
+        "rationale": "Naming a report does not replace the clinical facts. An incident report can be filed in addition to the note. It is reasonable as a safety-system record, not as the only documentation."
       },
       {
         "id": "c",
-        "text": "Leave the refusal out of the note when the client was not injured.",
-        "rationale": "A refusal is documented even when no harm followed."
+        "text": "Document the teaching and the time the next dose is due, and omit the refusal because the client was not injured.",
+        "rationale": "Teaching without the refusal hides that the dose was not given. Omitting a harmless event is not the standard. A short note is reasonable when the dose was actually taken and there is nothing else to report."
       },
       {
         "id": "d",
-        "text": "Ask the assistive person to write the clinical note and notify the provider.",
-        "rationale": "The nurse who assessed the refusal documents it."
+        "text": "Ask the assistive person to enter the note and to notify the provider of the refusal.",
+        "rationale": "The nurse who heard the refusal documents it and makes the provider notification. An assistive person may report an observation to the nurse. That report is reasonable when the nurse then assesses and writes the note."
       }
     ],
     "correct": "a",
-    "rationale": "The clinical note records the refusal, what was taught, the client's words, and any provider notice the policy requires. Writing only that a report was filed, or leaving the refusal out, is not the record.",
+    "rationale": "The clinical note should record the refusal, the teaching, the client's words, and the provider notice if policy requires it. Writing only that a report was filed leaves the facts out of the record. Charting the teaching and the next scheduled time, without the refusal, makes it look as if the dose was addressed when it was not. Asking the assistive person to enter the note and call the provider hands off both the assessment and the notification. Takeaway: A refusal belongs in the clinical note with what the client understood, not only in a side report.",
     "specialty": "fundamentals"
   },
   {
@@ -193,26 +193,26 @@
       {
         "id": "a",
         "text": "A client who is walking, crying, and has a small forehead laceration that stopped bleeding.",
-        "rationale": "This client is moving and talking, with bleeding that has stopped. Those findings fit a lower, delayed priority."
+        "rationale": "Walking, talking, and bleeding that has already stopped are a lower priority in a mass-casualty scene. Care for that laceration is reasonable after immediate clients are treated."
       },
       {
         "id": "b",
         "text": "A client who is unresponsive, not breathing after a jaw thrust and repositioning, and has no pulse.",
-        "rationale": "In a mass-casualty scene, a client with no breathing and no pulse after an airway opening is expectant when many others can be saved. This is a hard triage choice, not ordinary one-client CPR."
+        "rationale": "No breathing and no pulse after the airway is opened is expectant when resources must go to people who can be saved. Full resuscitation is reasonable when this is the only client, not when many injured people are waiting."
       },
       {
         "id": "c",
         "text": "A client with breathing at 32 breaths per minute, a weak radial pulse, and confusion after the airway is opened.",
-        "rationale": "Rapid breathing, poor perfusion, and confusion after the airway is opened mark a client who needs immediate care."
+        "rationale": "Rapid breathing, a weak radial pulse, and confusion after the airway is opened mark an immediate client. That person needs treatment before stable injuries."
       },
       {
         "id": "d",
         "text": "A client with a closed forearm deformity who is talking and whose bleeding is controlled with a dressing.",
-        "rationale": "A stable fracture with controlled bleeding can wait behind clients who cannot oxygenate or perfuse."
+        "rationale": "A talking client with a closed fracture and bleeding already controlled can wait. Treating that fracture is reasonable once immediate breathing and circulation problems are covered."
       }
     ],
     "correct": "c",
-    "rationale": "Disaster triage puts limited help toward clients who have a chance of survival and unstable breathing or circulation. The confused, tachypneic client is immediate. The walking wounded and the controlled fracture can wait. A pulseless client who does not breathe after the airway is opened is expectant in this multi-victim setting.",
+    "rationale": "In this multi-victim parking-lot scene, the priority for immediate treatment is the client who is breathing 32 times a minute, has a weak radial pulse, and is confused after the airway is opened. That client has unstable breathing and circulation and still has a chance of survival. The walking client with a forehead laceration that has stopped bleeding is a lower, delayed priority. The client who is unresponsive, not breathing after a jaw thrust and repositioning, and pulseless is expectant when many others can be saved. This is disaster triage, not a one-client resuscitation. The client with a closed forearm deformity, who is talking and whose bleeding is controlled, can wait behind clients who cannot oxygenate or perfuse. Takeaway: Disaster triage sends the first treatment to salvageable clients with unstable breathing or circulation, not to the pulseless client who does not breathe after the airway is opened.",
     "specialty": "community"
   },
   {
@@ -229,27 +229,27 @@
       {
         "id": "a",
         "text": "The first assessment of a client who just arrived with shortness of breath.",
-        "rationale": "Initial assessment of an unstable symptom is an RN role."
+        "rationale": "The first assessment of new shortness of breath is nursing judgment and stays with the RN."
       },
       {
         "id": "b",
         "text": "Recording intake and output for a stable client who is drinking and using the urinal.",
-        "rationale": "Collecting intake and output on a stable client can be delegated. The RN still interprets the totals."
+        "rationale": "Collecting intake and output on a stable client can be delegated. That delegation is reasonable when the client is stable and the RN still interprets the totals."
       },
       {
         "id": "c",
         "text": "Teaching a client how to use a new insulin pen for the first time.",
-        "rationale": "First-time teaching is an RN responsibility. Others may reinforce it later."
+        "rationale": "Teaching a client to use a new insulin pen for the first time is an RN responsibility. Others may reinforce it after that teaching."
       },
       {
         "id": "d",
         "text": "Giving a scheduled oral vitamin to a stable client, where the LPN's practice rules allow oral medications.",
-        "rationale": "A predictable oral medication for a stable client may be given by an LPN when state and facility rules allow it."
+        "rationale": "A predictable oral vitamin for a stable client may be given by an LPN where the rules allow it. Keeping every oral vitamin with the RN is reasonable only when no qualified LPN is available or the rules forbid the delegation."
       },
       {
         "id": "e",
         "text": "Deciding that a client with new chest pain needs a rapid response call.",
-        "rationale": "Judging an unexpected change and activating an emergency response is nursing judgment for the RN."
+        "rationale": "Deciding that new chest pain needs a rapid response is an RN judgment. It is not delegated."
       }
     ],
     "correct": [
@@ -257,7 +257,7 @@
       "c",
       "e"
     ],
-    "rationale": "The RN keeps initial assessment, first teaching, and decisions about unexpected instability. Routine collection of intake and output, and a stable oral medication within the LPN role, can be delegated with clear directions.",
+    "rationale": "The RN keeps the first assessment of a client who just arrived with shortness of breath, the first teaching on a new insulin pen, and the decision that new chest pain needs a rapid response. Those are assessment, initial teaching, and judgment about an unexpected change. Recording intake and output for a stable client who is drinking and using a urinal can be delegated, with the RN still interpreting the totals. A scheduled oral vitamin for a stable client may be given by the LPN when state and facility rules allow oral medications. Takeaway: The RN keeps the first look, the first teaching, and the call about a new unstable change, and delegates stable collection and predictable oral doses the LPN is allowed to give.",
     "specialty": "fundamentals"
   },
   {
@@ -269,31 +269,31 @@
     "tags": [
       "rights"
     ],
-    "stem": "A capacitated client wants to leave the hospital before a recommended treatment. The provider has explained the risks. What should the nurse do?",
+    "stem": "A capacitated client wants to leave the hospital before a recommended treatment. The provider has explained the risks. What is the best action for the nurse?",
     "options": [
       {
         "id": "a",
-        "text": "Lock the unit door until the client agrees to stay.",
-        "rationale": "Detaining a capacitated client who wants to leave is not appropriate."
+        "text": "Tell the client they cannot dress or leave until they sign the against-advice form.",
+        "rationale": "The form is offered, not used as a lock on the door. Signing is reasonable when the client is willing. Leaving without a signature is still documented."
       },
       {
         "id": "b",
-        "text": "Let the client leave without telling anyone so the unit stays calm.",
-        "rationale": "The nurse notifies the provider, explores the reasons, and documents. Silent departure skips safety steps."
+        "text": "Call security to keep the client on the unit until the provider can convince the client to stay.",
+        "rationale": "Security is not used to detain a capacitated client who understands the risks. Security is reasonable when a client lacks capacity and is an immediate danger, under the facility's emergency process."
       },
       {
         "id": "c",
         "text": "Confirm the client can describe the risks, notify the provider, offer the against-advice form if the client will sign it, and document.",
-        "rationale": "A capacitated client may leave. The nurse checks understanding, notifies the provider, and documents. Signing the form is requested but cannot be forced."
+        "rationale": "The nurse checks that the client can describe the risks, notifies the provider, offers the form without forcing it, and documents. That respects the decision and completes the safety steps."
       },
       {
         "id": "d",
-        "text": "Tell the client that insurance will never pay if they leave.",
-        "rationale": "Threats about payment are coercive and may be inaccurate. The nurse focuses on the clinical risks."
+        "text": "Tell the client the insurer will refuse every future hospital admission if they leave now.",
+        "rationale": "Payment threats are coercive and may be wrong. Discussing cost is reasonable only when the information is accurate and the client asked, and it does not replace the clinical risks."
       }
     ],
     "correct": "c",
-    "rationale": "Capacity plus an informed refusal allows a client to leave against advice. The nurse does not detain the client, does not coerce, and does document the discussion and the provider notification.",
+    "rationale": "The nurse confirms that the client can describe the risks, notifies the provider, offers the against-advice form if the client will sign it, and documents. A capacitated client may leave. Refusing to let the client dress until the form is signed makes the form a condition of leaving, and the signature cannot be forced. Calling security to keep the client until the provider arrives detains a person who has capacity. Telling the client that the insurer will refuse every future admission is a threat and may be untrue. Takeaway: Capacity plus an informed refusal means the nurse explains, notifies, documents, and does not detain or coerce.",
     "specialty": "fundamentals"
   },
   {
@@ -309,27 +309,27 @@
     "options": [
       {
         "id": "a",
-        "text": "Accept the infusion and read the package insert after it starts.",
-        "rationale": "Reading during the infusion does not create competence."
+        "text": "Read the package insert, start the infusion, and have a trained nurse check the client after the first 15 minutes.",
+        "rationale": "A later check does not make the start of an unfamiliar chemotherapy infusion safe. A trained nurse checking in is reasonable when the giving nurse is already competent and wants a second look."
       },
       {
         "id": "b",
         "text": "Tell the charge nurse this drug is outside the nurse's training and ask for a different assignment or a trained nurse.",
-        "rationale": "The nurse states the limit and does not abandon the client without a handoff."
+        "rationale": "The nurse states the limit, does not abandon the client, and asks for a different assignment or a trained nurse to give the drug."
       },
       {
         "id": "c",
-        "text": "Leave the hospital without telling anyone.",
-        "rationale": "The client still needs a trained nurse. The nurse does not disappear."
+        "text": "Give the infusion while a trained nurse reads each step over the phone from another unit.",
+        "rationale": "Phone directions do not replace hands-on competence for chemotherapy. A phone consult is reasonable for a familiar task when a quick clarification is needed and a competent nurse is at the bedside."
       },
       {
         "id": "d",
-        "text": "Ask an assistive person to watch the infusion.",
-        "rationale": "An assistive person does not give chemotherapy."
+        "text": "Stay in the room and direct an assistive person to adjust the pump and watch the infusion.",
+        "rationale": "An assistive person does not manage a chemotherapy infusion, even with a nurse nearby who has not been trained on that drug. Directing hygiene or a routine walk is reasonable for an assistive person."
       }
     ],
     "correct": "b",
-    "rationale": "The nurse does not give a high-alert infusion outside personal training. The charge nurse is told, and the assignment changes or a trained nurse gives the drug. Leaving without a report, or handing it to an assistive person, is not the action.",
+    "rationale": "The nurse tells the charge nurse that this infusion is outside the nurse's training and asks for a different assignment or a trained nurse. Reading the package insert and starting the infusion does not create competence. Having another nurse read the steps over the phone while this nurse gives the drug still puts an untrained person at the bedside for a high-alert infusion. Staying to watch while an assistive person adjusts the pump asks the wrong role to manage chemotherapy. Takeaway: A high-alert infusion the nurse has never been trained to give is handed to a trained nurse, not learned during the dose.",
     "specialty": "fundamentals"
   },
   {
@@ -341,31 +341,31 @@
     "tags": [
       "confidentiality"
     ],
-    "stem": "A 16-year-old client asks the nurse not to tell a parent the result of a pregnancy test. Which action should the nurse take?",
+    "stem": "A 16-year-old client asks the nurse not to tell a parent the result of a pregnancy test. Which action should the nurse take first?",
     "options": [
       {
         "id": "a",
         "text": "Tell the parent immediately because parents are always entitled to every result.",
-        "rationale": "A blanket rule that parents always hear every result is not what the nurse promises."
+        "rationale": "Parents are not automatically entitled to every result. Telling a parent is reasonable when the policy, the law that applies, or a safety exception says to disclose, not because of a blanket rule."
       },
       {
         "id": "b",
         "text": "Follow the facility policy on adolescent confidentiality before any disclosure, and do not tell the parent on the spot.",
-        "rationale": "Confidentiality for an adolescent depends on the service and the policy. The nurse checks that policy first."
+        "rationale": "The nurse checks the facility policy before any disclosure and does not tell the parent on the spot. Confidentiality for this service is not a guess made at the bedside."
       },
       {
         "id": "c",
-        "text": "Give the parent a partial result so they feel included.",
-        "rationale": "A partial result is still a disclosure."
+        "text": "Ask the client to tell the parent now, and stay in the room so the result is shared with both of them.",
+        "rationale": "Staying while the result is said still discloses it. Being present for a conversation is reasonable when the client asks the nurse to help tell the parent."
       },
       {
         "id": "d",
-        "text": "Ask the parent to guess and then confirm the guess.",
-        "rationale": "Confirming a guess discloses the result."
+        "text": "Put the result in the packet the parent can pick up at the desk, and do not say the words out loud.",
+        "rationale": "A written result the parent can collect is still a disclosure. Written results are reasonable when the policy allows that person to receive them."
       }
     ],
     "correct": "b",
-    "rationale": "The nurse does not promise a rule that varies by place. The nurse follows the facility policy on adolescent confidentiality and does not tell the parent before that policy is checked.",
+    "rationale": "The nurse follows the facility policy on adolescent confidentiality and does not tell the parent on the spot. A blanket promise that parents always hear every result is not accurate, because the rule depends on the service and the setting. Asking the client to tell the parent now, with the nurse staying so the result is said aloud, is still a disclosure the client refused. Entering the result where a parent can pick it up at the desk, without saying it, is still a disclosure. Calling the parent because a minor's pregnancy test is never confidential skips the policy that actually applies. Takeaway: Do not disclose an adolescent's pregnancy-test result until the facility confidentiality policy is checked.",
     "specialty": "fundamentals"
   },
   {
@@ -377,31 +377,31 @@
     "tags": [
       "safety"
     ],
-    "stem": "The charge nurse smells of alcohol, is slurring words, and is about to give medications. What should the staff nurse do?",
+    "stem": "The charge nurse smells of alcohol, is slurring words, and is about to give medications. What should the staff nurse do first?",
     "options": [
       {
         "id": "a",
-        "text": "Ignore it if the charge nurse drinks coffee.",
-        "rationale": "Coffee does not make an impaired nurse safe to give medications."
+        "text": "Let the charge nurse finish this medication pass, then report the alcohol odor and slurred speech at the end of the shift.",
+        "rationale": "The doses about to be given are the immediate risk. A later report is reasonable only after someone safe has taken the medications and the supervisor already knows."
       },
       {
         "id": "b",
         "text": "Stop the charge nurse from giving medications and report it to the next person in the chain, such as the house supervisor.",
-        "rationale": "Clients are protected first, and the report goes above the impaired person."
+        "rationale": "The staff nurse stops the medication pass and reports to someone above the impaired charge nurse, such as the house supervisor. Clients are protected first."
       },
       {
         "id": "c",
-        "text": "Post about the charge nurse on a group chat so the unit knows.",
-        "rationale": "A group chat is not the reporting chain and spreads private information."
+        "text": "Ask the charge nurse to drink coffee and recheck the speech in an hour before telling a supervisor.",
+        "rationale": "Coffee does not clear alcohol, and an hour of waiting leaves clients exposed. A brief pause to eat is reasonable for a nurse who is tired but not impaired, after someone else covers the medications."
       },
       {
         "id": "d",
-        "text": "Give the charge nurse's medications and say nothing.",
-        "rationale": "Covering the assignment in silence leaves the impairment unreported."
+        "text": "Take over the medication cart and say nothing about the impairment so the unit is not left short.",
+        "rationale": "Covering the cart in silence leaves the impairment unreported. Taking over the medications is reasonable together with an immediate report up the chain."
       }
     ],
     "correct": "b",
-    "rationale": "The staff nurse stops the impaired charge nurse from giving medications and reports it up the chain, such as to the house supervisor. A group chat, coffee, or silence does not protect clients.",
+    "rationale": "The staff nurse stops the charge nurse from giving medications and reports the impairment to the next person in the chain, such as the house supervisor. Finishing the medication pass and reporting at the end of the shift leaves an impaired nurse giving drugs. Sending the charge nurse for coffee and rechecking in an hour treats intoxication as fatigue. Taking over the cart and leaving the impairment out of the report protects the current doses and hides the risk to the next client. Takeaway: Stop the impaired nurse from giving medications, then report up the chain rather than covering the assignment in silence.",
     "specialty": "fundamentals"
   },
   {
@@ -418,22 +418,22 @@
       {
         "id": "a",
         "text": "Assess the client who received the wrong dose, including pulse and blood pressure.",
-        "rationale": "The client is assessed first so treatment of any effect is not delayed by paperwork."
+        "rationale": "Pulse and blood pressure come first so treatment of the wrong metoprolol dose is not delayed by paperwork."
       },
       {
         "id": "b",
         "text": "Tell the provider about the error and the current assessment.",
-        "rationale": "After the assessment, the provider needs the facts so orders can change."
+        "rationale": "The provider needs the error and the current assessment before changing orders. The call follows the assessment, not the incident form."
       },
       {
         "id": "c",
         "text": "Keep monitoring the client as ordered and document the facts in the clinical record.",
-        "rationale": "Ongoing monitoring and a factual note follow the immediate notification."
+        "rationale": "Ongoing monitoring and a factual clinical note come after the provider is told. The note does not replace the incident report, and the report does not replace the note."
       },
       {
         "id": "d",
         "text": "Complete the facility incident report.",
-        "rationale": "The report is completed after the client is safe and the provider knows. It does not replace the note."
+        "rationale": "The incident report is completed after the client is assessed, the provider is notified, and monitoring is underway. The form is a safety record, not the first action."
       }
     ],
     "correct": [
@@ -442,7 +442,7 @@
       "c",
       "d"
     ],
-    "rationale": "After a medication error, assess the client, notify the provider, continue monitoring and document, then file the incident report. The form never comes before the client.",
+    "rationale": "After another client's metoprolol is given, the nurse first assesses the client who received it, including pulse and blood pressure. The provider is told next, with that assessment, so orders can change. Monitoring and a factual clinical note follow. The incident report comes after the client is safe and the provider knows. Assessing after the paperwork would delay treatment of a beta blocker given to the wrong person. Notifying before any assessment leaves the provider without a pulse or blood pressure. Filing the incident report before the provider call treats the form as the emergency. Takeaway: After a wrong dose, assess the client, notify the provider, document and keep monitoring, and file the incident report after the client is safe.",
     "specialty": "fundamentals"
   },
   {
@@ -454,31 +454,31 @@
     "tags": [
       "ethics"
     ],
-    "stem": "A capacitated client declines a recommended transfusion after the provider explains that bleeding risk is higher without it. Which principle is the nurse supporting by honoring the refusal?",
+    "stem": "A capacitated client declines a recommended transfusion after the provider explains that the bleeding risk is higher without it. Which principle is the nurse supporting most directly by honoring the refusal?",
     "options": [
       {
         "id": "a",
         "text": "Autonomy",
-        "rationale": "Autonomy is the client's right to make an informed decision about their own body."
+        "rationale": "Autonomy is the client's right to make an informed decision about their own body. Honoring this refusal is that principle."
       },
       {
         "id": "b",
         "text": "Justice",
-        "rationale": "Justice is about fair use of resources and fair treatment across clients, not this refusal."
+        "rationale": "Justice concerns fair treatment and fair use of resources among clients. Naming justice is reasonable when the question is allocation, not a single capacitated refusal."
       },
       {
         "id": "c",
-        "text": "Fidelity only, with no regard for the client's decision",
-        "rationale": "Fidelity is keeping commitments. It does not mean overriding the client."
+        "text": "Fidelity",
+        "rationale": "Fidelity means keeping commitments. Naming fidelity is reasonable when the issue is a broken promise, not when the client is refusing a treatment they understand."
       },
       {
         "id": "d",
-        "text": "Paternalism as the primary good",
-        "rationale": "Paternalism substitutes the professional's choice for the client's. That is the opposite of honoring a refusal."
+        "text": "Beneficence",
+        "rationale": "Beneficence is acting for the client's good. It guides a recommendation. Overriding a refusal in the name of beneficence is not reasonable when the client has capacity and understands the choice."
       }
     ],
     "correct": "a",
-    "rationale": "Honoring an informed refusal supports autonomy. The nurse still explains, documents, and keeps the client safe within that decision.",
+    "rationale": "Honoring this informed refusal supports autonomy, the client's right to decide about their own body. Justice is about fair treatment and fair use of resources across clients, which is not the conflict here. Fidelity is keeping promises to the client, and it does not mean overriding the refusal. Beneficence is doing good as the clinician sees it, and it does not replace a capacitated client's choice. The nurse still explains, documents, and keeps the client safe inside the decision. Takeaway: An informed refusal by a client with capacity is autonomy, even when the team believes transfusion would help.",
     "specialty": "fundamentals"
   },
   {
@@ -494,27 +494,27 @@
     "options": [
       {
         "id": "a",
-        "text": "A client on a high-risk infusion device the graduate has never seen, with the preceptor assigned to a different hallway.",
-        "rationale": "An unfamiliar high-risk device without the preceptor present is not a safe learning assignment."
+        "text": "A stable client on a heparin infusion the graduate has only watched once, with the preceptor available by phone from another unit.",
+        "rationale": "A high-alert infusion the graduate has not given, with the preceptor off the unit, is not a first-week assignment. Phone backup is reasonable for a skill the graduate has already performed safely with the preceptor present."
       },
       {
         "id": "b",
-        "text": "Four unstable clients, so the graduate learns priority setting alone.",
-        "rationale": "A full unstable load on day one, without direct support, is not a reasonable assignment."
+        "text": "Two postoperative clients, one with new confusion and a blood pressure of 86/50, while the preceptor covers a separate pair at the far end of the hall.",
+        "rationale": "New confusion and a blood pressure of 86/50 need the preceptor nearby, not down the hall. A pair of stable clients is reasonable when the preceptor can step into the room."
       },
       {
         "id": "c",
         "text": "A stable postoperative client whose care uses skills the graduate has performed, with the preceptor available in the room as needed.",
-        "rationale": "Orientation assignments should match current skill and keep an experienced nurse immediately available."
+        "rationale": "A stable postoperative client and skills the graduate has performed, with the preceptor available in the room, match a first-week assignment."
       },
       {
         "id": "d",
-        "text": "The charge role, because leadership should be learned first.",
-        "rationale": "Charge duties require experience with the unit's flow and are not a first-week assignment."
+        "text": "The graduate functions as charge nurse for the shift, and the preceptor takes a full client assignment.",
+        "rationale": "Charge duties need experience with the unit's flow. They are not first-week work. Leading a huddle with the preceptor beside the graduate is reasonable later in orientation."
       }
     ],
     "correct": "c",
-    "rationale": "New graduates need clients that match their skills and a preceptor who can step in. High-risk devices, a full unstable team, and the charge role are not first-week work.",
+    "rationale": "The most appropriate first-week assignment is a stable postoperative client whose care uses skills the graduate has performed, with the preceptor available in the room as needed. A heparin infusion the graduate has only watched, with the preceptor available by phone from another unit, leaves a high-alert drug without a preceptor who can step in. Two postoperative clients, one newly confused with a blood pressure of 86/50, are too unstable when the preceptor is at the far end of the hall. Making the graduate the charge nurse while the preceptor takes a full assignment reverses the support a new graduate needs. Takeaway: Orientation assignments match skills the graduate has already performed and keep an experienced nurse close enough to intervene.",
     "specialty": "fundamentals"
   },
   {
@@ -531,27 +531,27 @@
       {
         "id": "a",
         "text": "Assess what the client already understands about daily weights.",
-        "rationale": "Finding the starting point is part of the RN's teaching assessment."
+        "rationale": "Finding out what the client already understands about daily weights is part of the RN's teaching assessment."
       },
       {
         "id": "b",
         "text": "Teach the new plan for reporting a rapid weight gain, using the amount the heart-failure plan names.",
-        "rationale": "Initial teaching of a new warning sign is an RN action."
+        "rationale": "The first explanation of a new warning sign, using the amount the heart-failure plan names, is initial teaching and stays with the RN."
       },
       {
         "id": "c",
-        "text": "Ask an assistive person to create the discharge teaching plan.",
-        "rationale": "Planning teaching is nursing judgment and is not delegated to an assistive person."
+        "text": "Have the LPN give the first teaching about the weight plan while the RN finishes another admission.",
+        "rationale": "Initial teaching is not handed to the LPN, even when the RN is busy. An LPN giving the first lesson is not the plan. Reinforcement after the RN teaches is reasonable."
       },
       {
         "id": "d",
         "text": "Confirm the client can say when to call the clinic.",
-        "rationale": "Evaluating whether teaching worked is an RN responsibility."
+        "rationale": "Confirming that the client can say when to call the clinic is the RN's evaluation of the teaching."
       },
       {
         "id": "e",
         "text": "Have the LPN later reinforce the same weight teaching after the RN has taught it.",
-        "rationale": "Reinforcing teaching already given by the RN is an appropriate LPN role in many settings. It is not something the RN must withhold."
+        "rationale": "Reinforcing the same weight teaching after the RN has taught it is an appropriate LPN role. That handoff is reasonable once the initial teaching and the understanding check are done."
       }
     ],
     "correct": [
@@ -559,7 +559,7 @@
       "b",
       "d"
     ],
-    "rationale": "The RN assesses learning needs, gives the first teaching, and checks understanding. Creating the plan is not given to an assistive person. An LPN may reinforce teaching after the RN has done the initial teaching.",
+    "rationale": "The RN assesses what the client already understands about daily weights, teaches the new plan for reporting a rapid weight gain using the amount the heart-failure plan names, and confirms the client can say when to call the clinic. Those are the learning assessment, the initial teaching, and the evaluation. Having the LPN give that first teaching while the RN admits someone else moves initial teaching off the RN. Asking the LPN to reinforce the same teaching later, after the RN has taught it, is an appropriate LPN role and is not something the RN must keep. Takeaway: The RN does the first teaching and checks understanding. An LPN may reinforce that teaching afterward.",
     "specialty": "med-surg"
   },
   {
@@ -571,7 +571,7 @@
     "tags": [
       "delegation"
     ],
-    "stem": "The nurse is reviewing the client record. For each task, choose the most appropriate person to perform it on a medical unit. Assume the LPN may give oral medications to stable clients under state and facility rules.",
+    "stem": "The nurse is reviewing assignments on a medical unit. For each task, choose the most appropriate person to perform it. Assume the LPN may give oral medications to stable clients under state and facility rules.",
     "columns": [
       {
         "id": "rn",
@@ -589,23 +589,23 @@
     "rows": [
       {
         "id": "admit",
-        "text": "First assessment of a client admitted with new shortness of breath.",
-        "rationale": "The RN performs the initial assessment of an unstable symptom. An LPN may collect data later on stable clients, and an assistive person does not assess."
+        "text": "First assessment of a client admitted with new shortness of breath. An LPN is free and has collected vital signs on stable clients.",
+        "rationale": "The first assessment of new shortness of breath stays with the RN. An LPN collecting vital signs is reasonable later on a stable client, after the RN has assessed. An assistive person does not perform that assessment."
       },
       {
         "id": "vitamin",
-        "text": "Scheduled oral multivitamin for a stable client who is eating.",
-        "rationale": "A predictable oral medication for a stable client fits an LPN in many practice settings. It is not the best use of the RN when an LPN is available, and assistive persons do not give medications."
+        "text": "Scheduled oral multivitamin for a stable client who is eating. The RN is in another room with an unstable client.",
+        "rationale": "A predictable oral vitamin for a stable client is an appropriate LPN task where the rules allow it. The RN giving it is reasonable when no LPN is available. An assistive person does not give medications."
       },
       {
         "id": "bath",
-        "text": "Bath and linen change for a stable client who can follow directions.",
-        "rationale": "Hygiene for a stable client is appropriate for an assistive person. The RN and LPN remain responsible for the outcome but do not need to do this task themselves."
+        "text": "Bath and linen change for a stable client who can follow directions and who bathed safely with an assistive person yesterday.",
+        "rationale": "Hygiene for this stable client is appropriate for an assistive person. An RN or LPN bath is reasonable when the client is unstable or the bath is being used for a new skin assessment."
       },
       {
         "id": "teach",
-        "text": "First teaching about a new anticoagulant, including bleeding precautions.",
-        "rationale": "Initial medication teaching is an RN role. An LPN can reinforce it later. An assistive person does not teach."
+        "text": "First teaching about a new anticoagulant, including bleeding precautions. An LPN has reinforced anticoagulant teaching for other clients.",
+        "rationale": "Initial teaching about a new anticoagulant stays with the RN. An LPN reinforcing that teaching is reasonable after the RN has done the first teaching and checked understanding. An assistive person does not teach medications."
       }
     ],
     "correct": {
@@ -614,7 +614,7 @@
       "bath": "uap",
       "teach": "rn"
     },
-    "rationale": "Match the task to the role. The RN keeps new assessment and first teaching. The LPN can give a stable oral medication where rules allow. The assistive person can provide hygiene for a stable client.",
+    "rationale": "The RN does the first assessment of a client admitted with new shortness of breath, even if an LPN is free to collect vital signs. A scheduled oral multivitamin for a stable client who is eating is the best use of the LPN, not a reason to pull the RN away from an unstable client, and assistive persons do not give medications. A bath and linen change for a stable client who bathed safely with an assistive person yesterday stays with the assistive person. The first teaching about a new anticoagulant stays with the RN even when an LPN has reinforced that teaching for other clients. Takeaway: Match the task to the role: new assessment and first teaching to the RN, a stable oral dose to the LPN where the rules allow, and a routine bath to the assistive person.",
     "specialty": "fundamentals"
   },
   {
@@ -640,18 +640,18 @@
       },
       {
         "id": "a3",
-        "text": "Offer a blanket and finish the rest of the medication round first.",
-        "rationale": "Comfort measures wait. This client cannot wait for the rest of the round."
+        "text": "Give diphenhydramine and continue the antibiotic at a slower rate.",
+        "rationale": "An antihistamine and a slower rate do not treat wheezing and a blood pressure of 80/40, and the trigger is still running. That approach is reasonable for mild flushing or itching with stable breathing and a stable blood pressure."
       },
       {
         "id": "a4",
-        "text": "Start another antibiotic from the same class immediately.",
-        "rationale": "A drug from the same class can cause the same reaction."
+        "text": "Give a fluid bolus and recheck the blood pressure in 15 minutes before stopping the antibiotic.",
+        "rationale": "Fluids may be part of shock care, but waiting 15 minutes to stop the antibiotic lets more of the trigger infuse. A fluid bolus alone is reasonable for low blood pressure that is not from a drug reaction."
       },
       {
         "id": "a5",
-        "text": "Lower the head of the bed flat and leave the client to find a snack.",
-        "rationale": "The nurse does not leave a client who is wheezing with a low blood pressure."
+        "text": "Have the client sit up and walk to the bathroom to see if the dizziness passes.",
+        "rationale": "Walking a client with wheezing and a blood pressure of 80/40 can worsen shock. A short walk is reasonable for a stable client who is dizzy only on standing and has normal breathing."
       }
     ],
     "conditions": [
@@ -663,17 +663,17 @@
       {
         "id": "c2",
         "text": "An asthma flare with no new drug and no hives",
-        "rationale": "Asthma alone does not explain hives and shock after a new antibiotic."
+        "rationale": "An asthma flare does not add hives and shock right after a new antibiotic. Asthma care is reasonable when wheezing occurs with no new drug and no rash."
       },
       {
         "id": "c3",
         "text": "A vasovagal faint",
-        "rationale": "A faint is usually a slow pulse and no rash or wheezing."
+        "rationale": "A vasovagal faint is usually a slow pulse without hives or wheezing. That label is reasonable when the client is briefly limp, pale, and slow-pulsed, then recovers, with no rash."
       },
       {
         "id": "c4",
-        "text": "A panic attack",
-        "rationale": "Panic does not drop the blood pressure to 80/40 or cause hives."
+        "text": "A panic attack with no rash and a normal blood pressure.",
+        "rationale": "Panic does not cause hives or a blood pressure of 80/40. Anxiety care is reasonable when breathing is fast, the skin has no hives, and the blood pressure is not low."
       }
     ],
     "parameters": [
@@ -689,18 +689,18 @@
       },
       {
         "id": "p3",
-        "text": "The date of the next routine clinic visit",
-        "rationale": "A future visit does not show whether this reaction is easing."
+        "text": "Urine output over the next 4 hours",
+        "rationale": "Urine output is a later perfusion check, not the immediate sign that anaphylaxis is easing. It is reasonable to track once the airway and blood pressure are stabilizing."
       },
       {
         "id": "p4",
-        "text": "The time of tomorrow's laboratory draw",
-        "rationale": "Tomorrow's draw is not the parameter for anaphylaxis."
+        "text": "The time the next antibiotic dose is due",
+        "rationale": "The schedule does not show whether this reaction is improving. Checking the next dose time is reasonable when the prescriber is choosing a different drug after the client is stable."
       },
       {
         "id": "p5",
-        "text": "Whether the roommate wants another blanket",
-        "rationale": "A roommate's comfort is not the client's airway status."
+        "text": "Whether the itch score falls after an antihistamine",
+        "rationale": "Itch is comfort, not the airway or the blood pressure. An itch score is reasonable for a mild rash with stable breathing and a stable blood pressure."
       }
     ],
     "correct": {
@@ -714,7 +714,7 @@
         "p2"
       ]
     },
-    "rationale": "A new drug plus hives, wheezing, and low blood pressure is anaphylaxis. The nurse stops the drug, calls for help, and supports the airway, including epinephrine if it is ordered. Asthma alone, a faint, and panic do not include this combination. The parameters are blood pressure, oxygen, breathing, and swelling, not tomorrow's clinic date.",
+    "rationale": "Hives, wheezing, and a blood pressure of 80/40 minutes after a new intravenous antibiotic are anaphylaxis. The nurse stops the antibiotic and calls for help, and supports the airway, including epinephrine if it is ordered. Giving diphenhydramine and slowing the antibiotic treats itching while the trigger keeps infusing. A fluid bolus while the antibiotic continues delays stopping the cause. Having the client walk to see if the dizziness passes treats shock as a simple faint. An asthma flare without a new drug or hives, a vasovagal faint, and a panic attack do not combine this rash, wheeze, and shock. Blood pressure, oxygen saturation, breathing effort, and new airway swelling show whether the reaction is easing. Urine output over the next few hours, the time of the next antibiotic, and an itch score do not show whether the airway and circulation are recovering now. Takeaway: Stop the suspected drug, call for help, and treat the airway and blood pressure before antihistamines or the rest of the medication round.",
     "specialty": "fundamentals"
   },
   {
@@ -745,12 +745,12 @@
           {
             "id": "s2",
             "text": "the client had a colectomy 6 hours ago",
-            "rationale": "The surgery time is background, not the headline problem."
+            "rationale": "The surgery and the time since it are background. They belong after the headline problem. Background is reasonable once the listener knows the dressing is saturated."
           },
           {
             "id": "s3",
             "text": "please come see the client now",
-            "rationale": "Asking the provider to come is the recommendation, not the situation."
+            "rationale": "Asking the provider to come is the recommendation, not the situation. That request is reasonable at the end of the handoff, after the bleeding and the vital signs are stated."
           }
         ]
       },
@@ -770,13 +770,13 @@
           },
           {
             "id": "u2",
-            "text": "the client prefers the head of the bed low",
-            "rationale": "A comfort preference is not the urgent assessment."
+            "text": "the client prefers the head of the bed at 20 degrees",
+            "rationale": "A position preference is comfort, not the sign of instability. It is reasonable to mention after the blood pressure and heart rate if it affects how the client can lie."
           },
           {
             "id": "u3",
-            "text": "the family is in the cafeteria",
-            "rationale": "Family location is not a clinical assessment of bleeding."
+            "text": "the family is asking when the provider will round",
+            "rationale": "A family's question about rounds is not the assessment of bleeding. Updating the family is reasonable after the bleeding handoff is done."
           }
         ]
       },
@@ -789,7 +789,7 @@
       "b1": "s1",
       "b2": "u1"
     },
-    "rationale": "A useful handoff leads with the problem, then the background, then the assessment numbers, then a clear request. Saturated dressing is the situation. The blood pressure and heart rate are the assessment.",
+    "rationale": "In this handoff the situation is the immediate problem: the incision dressing is newly saturated with blood. The assessment that shows urgency is the blood pressure falling from 128/74 to 90/58 with a heart rate of 120. The colectomy 6 hours ago is background, not the headline. Asking the provider to come now is the recommendation, not the situation. A preference for a low head of the bed and the family's location are not the assessment of bleeding. Takeaway: Lead a bleeding handoff with the saturated dressing, then the blood pressure and heart rate, not with background or a comfort detail.",
     "specialty": "med-surg"
   },
   {
@@ -801,38 +801,38 @@
     "tags": [
       "priority"
     ],
-    "stem": "A charge nurse reads this note from an assistive person. Select the findings the charge nurse must follow up on now.",
+    "stem": "A charge nurse reads this note from an assistive person. Select the priority findings the charge nurse must follow up on now.",
     "segments": [
       {
         "id": "h1",
         "text": "Room 412 client said the chest feels tight",
         "selectable": true,
-        "rationale": "New chest tightness can be ischemia or another emergency. The RN must assess now."
+        "rationale": "New chest tightness reported by an assistive person can be ischemia or another emergency. The RN assesses it now."
       },
       {
         "id": "h2",
-        "text": " and asked for the television remote. ",
+        "text": " and rates a headache at 2 out of 10, the same as yesterday. ",
         "selectable": true,
-        "rationale": "A request for a remote is not an urgent clinical finding."
+        "rationale": "A mild headache that is unchanged from yesterday is not the urgent finding in this note. Follow-up on a headache is reasonable when it is sudden, severe, or paired with neurologic changes."
       },
       {
         "id": "h3",
         "text": "The same client is sweating and looks gray.",
         "selectable": true,
-        "rationale": "Sweating and gray color with chest tightness are unstable signs and need immediate RN assessment."
+        "rationale": "Sweating and a gray color in the client who reported chest tightness need an immediate RN assessment."
       },
       {
         "id": "h4",
-        "text": " Room 414 client finished breakfast and wants a newspaper.",
+        "text": " Room 414 has a blood pressure of 138/82, the same as this morning's reading.",
         "selectable": true,
-        "rationale": "A finished meal and a newspaper request do not need urgent follow-up."
+        "rationale": "A blood pressure that matches the morning reading is not an urgent change. Rechecking a blood pressure is reasonable when it is new, much higher or lower than the client's baseline, or paired with symptoms."
       }
     ],
     "correct": [
       "h1",
       "h3"
     ],
-    "rationale": "Assistive persons report observations. The RN interprets them. Chest tightness, sweating, and gray color are urgent. Comfort requests are not.",
+    "rationale": "The charge nurse follows up now on the report that the client in room 412 said the chest feels tight, and on the same client sweating and looking gray. Together those are unstable signs an assistive person cannot interpret. A headache rated 2 out of 10 that is the same as yesterday is not an urgent change. A blood pressure of 138/82 that matches the morning reading is not a new deterioration. Takeaway: Follow up now on new chest tightness with sweating and a gray color, and do not treat an unchanged mild headache or a baseline blood pressure as the emergency.",
     "specialty": "fundamentals"
   },
   {
@@ -844,7 +844,7 @@
     "tags": [
       "priority"
     ],
-    "stem": "Four clients call at the same time. Which client should the nurse see first?",
+    "stem": "The nurse is sorting requests from several clients after surgery. Complete the statement about which client the nurse should see first.",
     "sentence": [
       {
         "kind": "text",
@@ -873,34 +873,34 @@
       {
         "id": "o1",
         "text": "airway loss",
-        "rationale": "A threatened airway outranks pain, paperwork, and routine questions."
+        "rationale": "Airway loss is the risk that outranks pain and routine requests. The nurse sees that client first."
       },
       {
         "id": "o2",
         "text": "a hoarse voice and swelling at the neck incision",
-        "rationale": "Hoarseness and neck swelling after neck surgery are evidence of possible airway compression."
+        "rationale": "A hoarse voice and swelling at the neck incision are the evidence that the airway may be compressed."
       },
       {
         "id": "o3",
-        "text": "boredom",
-        "rationale": "Boredom is not a clinical risk that sets priority."
+        "text": "incisional pain",
+        "rationale": "Incisional pain matters and is not the greatest risk when another client may be losing the airway. Treating pain first is reasonable when breathing and circulation are stable."
       },
       {
         "id": "o4",
-        "text": "a request for a newspaper",
-        "rationale": "A newspaper request is not evidence of an emergency."
+        "text": "a pain rating of 5 out of 10 with a clear voice and no neck swelling",
+        "rationale": "That finding supports pain control, not airway loss. Using it as the first evidence is reasonable when no client has voice changes or neck swelling."
       },
       {
         "id": "o5",
-        "text": "mild thirst",
-        "rationale": "Thirst can matter for comfort but is not the first risk in this set."
+        "text": "a request to sign discharge papers before lunch",
+        "rationale": "Discharge paperwork is not evidence of an emergency. Completing it is reasonable after clients with airway or circulation threats are seen."
       }
     ],
     "correct": {
       "b1": "o1",
       "b2": "o2"
     },
-    "rationale": "Priority goes to the client whose airway may close. Hoarseness plus swelling at a neck incision is the evidence. Comfort requests wait.",
+    "rationale": "The nurse sees first the client at greatest risk for airway loss, shown by a hoarse voice and swelling at the neck incision. Incisional pain is real and is not the first risk. A pain rating of 5 out of 10 with a clear voice and no neck swelling is evidence of pain, not of airway compression. A request to sign discharge papers before lunch is a timing preference, not a clinical threat. Takeaway: After neck surgery, hoarseness plus swelling at the incision is an airway problem and comes before pain or paperwork.",
     "specialty": "fundamentals"
   },
   {
@@ -912,31 +912,31 @@
     "tags": [
       "quality"
     ],
-    "stem": "A nurse notices the medication record lists a dose about ten times the usual amount for that drug. The dose has not been given. What should the nurse do?",
+    "stem": "A nurse notices the medication record lists a dose about ten times the usual amount for that drug. The dose has not been given. What should the nurse do first?",
     "options": [
       {
         "id": "a",
-        "text": "Say nothing because the client was not harmed.",
-        "rationale": "A caught unsafe order is still reported so the system can be fixed."
+        "text": "Give the dose, and file a safety report only if the client becomes unstable afterward.",
+        "rationale": "The unsafe dose is not given to see what happens. Watching after a correct dose is reasonable. A tenfold dose is clarified before it is given."
       },
       {
         "id": "b",
         "text": "Do not give the dose. Clarify it with the provider and report it through the facility safety process.",
-        "rationale": "The client is protected, and the near miss is reported."
+        "rationale": "The nurse holds the dose, clarifies it with the provider, and reports the near miss through the facility safety process."
       },
       {
         "id": "c",
-        "text": "Ask a colleague to keep it a secret between friends.",
-        "rationale": "A secret is not a safety report."
+        "text": "Ask a colleague to watch the client after the dose and to keep the order between the two nurses.",
+        "rationale": "A private agreement is not a safety report, and the dose is still unsafe. A second nurse checking a high-alert dose is reasonable when the order itself is correct."
       },
       {
         "id": "d",
         "text": "Document only that a report was filed, with no facts about the order.",
-        "rationale": "The note needs the facts. Naming a report is not a substitute."
+        "rationale": "The clinical note needs the facts of the order, not only the words that a report was filed. A report is reasonable in addition to the note, not instead of the facts."
       }
     ],
     "correct": "b",
-    "rationale": "An unsafe order is not given. It is clarified with the provider and reported through the facility safety process even though no dose reached the client. The clinical note is not limited to the words that a report was filed.",
+    "rationale": "The nurse does not give the dose, clarifies it with the provider, and reports it through the facility safety process. A tenfold dose is not given just because it has not reached the client yet. Giving it and filing a report only if the client becomes unstable waits for harm. Asking a colleague to watch the client and keep the order off the safety report hides a near miss. Documenting only that a report was filed, with no facts about the order, leaves the record empty. Takeaway: A caught unsafe order is clarified and reported even when no dose was given.",
     "specialty": "fundamentals"
   },
   {
@@ -953,26 +953,26 @@
       {
         "id": "a",
         "text": "You should donate. It is the right choice, and you need to decide before you leave.",
-        "rationale": "The nurse does not pressure the family."
+        "rationale": "Urging the family to donate and to decide before they leave is pressure. Sharing what a team member would do is reasonable only if the family asks a personal question and the nurse still refuses to push."
       },
       {
         "id": "b",
         "text": "I will stay with you and answer questions about your family member's care. The donation team explains donation. I will not push a decision.",
-        "rationale": "Presence without pressure is the bedside role after the required notification."
+        "rationale": "Presence, answers about the client's care, and no pressure are the bedside role. The donation team explains donation."
       },
       {
         "id": "c",
         "text": "I will tell the donation team to leave because you look tired.",
-        "rationale": "The nurse does not cancel the process the policy already started."
+        "rationale": "The nurse does not send the donation team away because the family looks tired. A pause is reasonable when the family asks for a few minutes, without canceling the notification the policy requires."
       },
       {
         "id": "d",
         "text": "Donation is required by law in every death, so there is no decision.",
-        "rationale": "Donation is not required in every death."
+        "rationale": "Donation is not required in every death. Saying there is no decision is not accurate. Explaining that a choice remains is reasonable when the family asks what happens next."
       }
     ],
     "correct": "b",
-    "rationale": "The bedside nurse stays with the family and does not pressure a donation decision. The donation team explains donation. The nurse does not say donation is required, and does not send the team away.",
+    "rationale": "The bedside nurse stays with the family and answers questions about the client's care, and does not push a donation decision. The donation team explains donation after the required notification. Telling the family they should donate and must decide before they leave is pressure. Sending the donation team away because the family looks tired cancels a process the policy already started. Saying donation is required by law in every death is not true and removes a real decision. Takeaway: After the procurement team is notified, the bedside nurse offers presence without steering the donation decision.",
     "specialty": "fundamentals"
   },
   {
@@ -989,27 +989,27 @@
       {
         "id": "a",
         "text": "Assess the client now, including breathing, pulse, and how the client feels.",
-        "rationale": "A new symptom during activity is an RN assessment."
+        "rationale": "Dizziness and shortness of breath during a walk are a new change. The RN assesses breathing, pulse, and how the client feels."
       },
       {
         "id": "b",
         "text": "Have the assistive person stay with the client until the nurse arrives.",
-        "rationale": "The client is not left alone while dizzy and short of breath."
+        "rationale": "The client is not left alone while dizzy and short of breath. The assistive person stays until the nurse arrives."
       },
       {
         "id": "c",
-        "text": "Ask the assistive person to decide whether the client is ready for discharge.",
-        "rationale": "Discharge decisions are not delegated."
+        "text": "Have the assistive person recheck the blood pressure in 30 minutes and resume the walk if the dizziness has passed.",
+        "rationale": "A delayed vital-sign check and a decision to resume walking are not delegated after this symptom. A later blood pressure by an assistive person is reasonable after the RN has assessed and given that instruction."
       },
       {
         "id": "d",
         "text": "Notify the provider if the assessment shows a change that the order says to report.",
-        "rationale": "The RN reports findings the provider needs. The assistive person does not make that call alone."
+        "rationale": "The RN notifies the provider when the assessment shows a change the order says to report. The assistive person does not make that notification decision alone."
       },
       {
         "id": "e",
-        "text": "Tell the assistive person to change the activity order.",
-        "rationale": "An assistive person does not change orders."
+        "text": "Ask the assistive person to document that the client tolerated the walk, because the dizziness passed after the client sat down.",
+        "rationale": "Sitting down does not prove the walk was tolerated. The RN documents after assessing. An assistive person charting what they saw is reasonable when they record the observation and the nurse records the assessment."
       }
     ],
     "correct": [
@@ -1017,7 +1017,7 @@
       "b",
       "d"
     ],
-    "rationale": "The RN assesses the client, has someone stay until the nurse arrives, and notifies the provider if the assessment warrants it. The assistive person does not decide discharge or change the activity order.",
+    "rationale": "When an assistive person reports dizziness and shortness of breath during a walk, the RN assesses breathing, pulse, and how the client feels, has the assistive person stay until the nurse arrives, and notifies the provider if the assessment shows a change the order says to report. Asking the assistive person to recheck the blood pressure in 30 minutes and resume the walk if the dizziness passed leaves an unstable symptom without an RN assessment. Asking the assistive person to document that the walk was tolerated because the client felt better after sitting records a conclusion the RN has not made. Takeaway: A new report of dizziness and shortness of breath during activity is assessed by the RN now, with someone staying at the bedside until that assessment.",
     "specialty": "fundamentals"
   },
   {
@@ -1029,31 +1029,31 @@
     "tags": [
       "delegation"
     ],
-    "stem": "The nurse is reviewing the client record. Which client is appropriate for an LPN to monitor on a medical-surgical unit when the client is stable and the outcome is predictable?",
+    "stem": "The nurse is reviewing the client record. Which client is the best assignment for an LPN to monitor on a medical-surgical unit when the outcome is predictable?",
     "options": [
       {
         "id": "a",
-        "text": "A client admitted 20 minutes ago with crushing chest pain and a new oxygen requirement.",
-        "rationale": "This client is unstable and needs RN assessment and ongoing judgment."
+        "text": "A client admitted 3 hours ago with pneumonia, now saturating 91 percent on 2 liters after being 88 percent, and due for the first intravenous antibiotic.",
+        "rationale": "A new admission with recent hypoxia and a first intravenous antibiotic is not a predictable LPN assignment. An LPN collecting data is reasonable while the RN directs the care."
       },
       {
         "id": "b",
         "text": "A client on day 3 of oral antibiotics for pneumonia, afebrile today, walking in the hall, and due for a scheduled oral dose.",
-        "rationale": "A stable client with a predictable course and an oral medication fits LPN care in many settings, with the RN still accountable."
+        "rationale": "Day 3 of oral antibiotics, no fever, hallway walking, and a scheduled oral dose are a stable, predictable course an LPN can monitor where the rules allow it."
       },
       {
         "id": "c",
         "text": "A client who needs the first teaching about a new ileostomy.",
-        "rationale": "Initial teaching is an RN role."
+        "rationale": "The first teaching about a new ileostomy is an RN role. LPN reinforcement is reasonable after the RN has done the first teaching."
       },
       {
         "id": "d",
-        "text": "A client just returned from the recovery room with a new chest tube and unstable blood pressure.",
-        "rationale": "Immediate postoperative instability and a new chest tube need RN assessment."
+        "text": "A client 6 hours after chest-tube insertion who now reports new shortness of breath, with blood pressures staying between 100/60 and 108/64.",
+        "rationale": "New shortness of breath after a new chest tube is a change that needs the RN, even if the blood pressure has been acceptable. LPN monitoring is reasonable when the respiratory status is at baseline and the RN has a current assessment."
       }
     ],
     "correct": "b",
-    "rationale": "LPNs, where the rules allow, care for stable clients with expected courses and give many routine medications. New, unstable, or first-teaching situations stay with the RN. State and facility rules can narrow this further.",
+    "rationale": "The best LPN assignment is the client on day 3 of oral antibiotics for pneumonia who is afebrile, walking in the hall, and due for a scheduled oral dose. The course is stable and predictable, and the RN remains accountable. A client admitted 3 hours ago with pneumonia, whose saturation rose only from 88 percent to 91 percent on 2 liters and who is due for the first intravenous antibiotic, is still new and not predictable. The first teaching about a new ileostomy stays with the RN. New shortness of breath 6 hours after a chest tube insertion needs RN assessment even when the recent blood pressures have been around 100 systolic. Takeaway: LPNs, where the rules allow, monitor stable clients with expected courses. New, changing, or first-teaching situations stay with the RN.",
     "specialty": "fundamentals"
   },
   {
@@ -1065,31 +1065,31 @@
     "tags": [
       "documentation"
     ],
-    "stem": "A capacitated client refuses a morning dose of an antibiotic and can state that the medicine treats infection. What should the nurse document?",
+    "stem": "A capacitated client refuses a morning antibiotic dose and can state that the medicine treats infection. What should the nurse document?",
     "options": [
       {
         "id": "a",
         "text": "That the client refused, what the client understood, that the provider was notified, and the client's current status.",
-        "rationale": "The note should show the refusal, the client's understanding, the notification, and how the client is doing."
+        "rationale": "The note shows the refusal, what the client understood about the antibiotic, the provider notification, and the current status."
       },
       {
         "id": "b",
         "text": "Only the word 'refused,' with no other detail.",
-        "rationale": "A single word does not show understanding, notification, or the client's condition."
+        "rationale": "The single word refused does not show understanding, notification, or condition. A one-word entry is not enough for a refused dose. A brief note is reasonable when those facts are included."
       },
       {
         "id": "c",
-        "text": "That the dose was given, to avoid a conflict in the record.",
-        "rationale": "Documenting a dose that was not given is false documentation."
+        "text": "That the dose was held because the apical pulse was under 60, so the record shows a clinical reason.",
+        "rationale": "The client refused an antibiotic and could explain why. Charting a pulse hold that did not happen is false. Holding for a pulse under 60 is reasonable when that is the actual parameter and the actual finding, as with digoxin."
       },
       {
         "id": "d",
-        "text": "Nothing, because refusals are not recorded.",
-        "rationale": "Refusals are recorded. They affect the plan and later doses."
+        "text": "Nothing until the client agrees to take a later dose, so the refusal does not clutter the record.",
+        "rationale": "Refusals are recorded when they happen because they change the plan. Documenting a later dose is reasonable in addition to the refusal if the client then accepts it, not instead of the refusal."
       }
     ],
     "correct": "a",
-    "rationale": "Document the refusal, the teaching or understanding, the provider notification, and the assessment. Never chart a medicine as given if the client refused it.",
+    "rationale": "The note should say that the client refused, what the client understood, that the provider was notified, and the client's current status. Charting only the word refused leaves out understanding, notification, and how the client is doing. Charting the dose as held for a low pulse records a reason that did not happen. Waiting to document until the client later accepts a dose drops the refusal out of the record. Takeaway: Document a refusal with the client's understanding, the provider notification, and the current assessment, and never chart a dose as given or held for a reason that is not true.",
     "specialty": "fundamentals"
   },
   {
@@ -1106,22 +1106,22 @@
       {
         "id": "a",
         "text": "Write down the drug, dose, route, and time as the provider says them.",
-        "rationale": "The order is captured while it is being said."
+        "rationale": "The drug, dose, route, and time are written while the provider is saying them, before memory replaces the order."
       },
       {
         "id": "b",
         "text": "Read the order back, including the client and the numbers.",
-        "rationale": "Read-back catches a wrong drug or a wrong number."
+        "rationale": "The read-back includes the client and the numbers so a wrong drug or a wrong dose is caught. It follows the writing and comes before the drug is treated as confirmed."
       },
       {
         "id": "c",
         "text": "Confirm the provider agrees that the read-back is correct.",
-        "rationale": "The provider's agreement closes the read-back."
+        "rationale": "The provider's agreement closes the read-back. Giving the dose after a read-back the provider has not confirmed skips that check."
       },
       {
         "id": "d",
         "text": "Document the verbal order per facility policy, including the read-back.",
-        "rationale": "The record shows what was ordered and that it was read back."
+        "rationale": "The record of the verbal order, including the read-back, is completed per policy after the provider has confirmed it."
       }
     ],
     "correct": [
@@ -1130,7 +1130,7 @@
       "c",
       "d"
     ],
-    "rationale": "A verbal order in a code is written as it is heard, read back, confirmed, and then documented per policy. The dose is not given from memory with no read-back.",
+    "rationale": "During a resuscitation the nurse writes the drug, dose, route, and time as the provider says them, reads the order back including the client and the numbers, confirms that the provider agrees the read-back is correct, and then documents the verbal order per policy. Writing after the drug is given relies on memory. Reading back before anything is written misses the capture step. Documenting before the provider confirms the read-back can lock in a wrong number. Takeaway: A verbal emergency order is written as it is heard, read back, confirmed by the provider, and then documented.",
     "specialty": "fundamentals"
   },
   {
@@ -1161,17 +1161,17 @@
       {
         "id": "walk",
         "text": "Walk a stable client to the bathroom using a gait belt. The client walked safely yesterday.",
-        "rationale": "A stable, already-tested walk can be done by an assistive person, an LPN, or an RN. The RN is still accountable for the assignment."
+        "rationale": "A stable walk the client already did safely can be done by an assistive person, an LPN, or an RN. Limiting it to the RN is reasonable when the client is unsteady, this is the first walk, or the nurse has not assessed safety."
       },
       {
         "id": "reinforce",
         "text": "Reinforce insulin-pen steps the RN taught yesterday, for a stable client who already demonstrated the steps.",
-        "rationale": "Reinforcing teaching already done by the RN fits the LPN and the RN. It is not an assistive-person task."
+        "rationale": "Reinforcing insulin-pen steps the RN already taught, for a stable client who demonstrated them, can be done by the LPN or the RN. An assistive person does not teach medication steps. The RN doing the reinforcement alone is reasonable when no LPN is available."
       },
       {
         "id": "unstable",
         "text": "Assess a client with new chest pressure, sweating, and a blood pressure of 86/50.",
-        "rationale": "This unstable assessment is an RN responsibility. It is not delegated to an LPN as the primary assessment or to an assistive person."
+        "rationale": "New chest pressure, sweating, and a blood pressure of 86/50 are assessed by the RN. An LPN collecting data is reasonable while the RN directs care. An assistive person staying with the client is reasonable. Neither replaces the RN assessment."
       }
     ],
     "correct": {
@@ -1188,7 +1188,7 @@
         "rn"
       ]
     },
-    "rationale": "More than one role can perform a stable, routine task. Reinforcement of teaching already given belongs to licensed nurses. A new unstable assessment stays with the RN. Local rules can be stricter.",
+    "rationale": "A stable client who walked safely yesterday can be walked to the bathroom with a gait belt by an assistive person, an LPN, or an RN, and the RN stays accountable for the assignment. Reinforcing insulin-pen steps the RN taught yesterday, for a stable client who already demonstrated them, can be done by the LPN or the RN, not by an assistive person. Assessing new chest pressure, sweating, and a blood pressure of 86/50 is an RN responsibility and is not delegated as the primary assessment. Local rules can be stricter than this general guide. Takeaway: Stable routine care can belong to more than one role, reinforcement of teaching stays with licensed nurses, and a new unstable assessment stays with the RN.",
     "specialty": "fundamentals"
   },
   {
@@ -1200,31 +1200,31 @@
     "tags": [
       "triage"
     ],
-    "stem": "During a mass-casualty drill, which assignment should the charge nurse give a medical-surgical nurse who has never worked in the emergency department?",
+    "stem": "During a mass-casualty drill, which assignment is the best one for a medical-surgical nurse who has never worked in the emergency department?",
     "options": [
       {
         "id": "a",
         "text": "Pair the nurse with an emergency nurse to care for delayed clients who are stable and can wait.",
-        "rationale": "The assignment stays inside the nurse's training, with support nearby."
+        "rationale": "Pairing the nurse with an emergency nurse and assigning stable delayed clients keeps the work inside the nurse's training, with support nearby."
       },
       {
         "id": "b",
-        "text": "Send the nurse alone to intubate clients in the immediate group.",
-        "rationale": "Intubation is not assigned to a nurse who has never done it."
+        "text": "Send the nurse alone to the immediate area to start intravenous lines and give the first emergency drugs.",
+        "rationale": "Intravenous lines may be a familiar skill, but the immediate group and emergency drugs are not a solo assignment for a nurse who has never worked there. Helping with lines is reasonable when the nurse is paired with an emergency nurse."
       },
       {
         "id": "c",
-        "text": "Ask the nurse to declare which people have died.",
-        "rationale": "Declaring death is not this nurse's drill assignment."
+        "text": "Ask the nurse to re-triage the expectant group and decide which of those clients should now receive treatment.",
+        "rationale": "Changing an expectant decision is triage leadership, not a first assignment in an unfamiliar department. Reassessing a client whose condition changes is reasonable for the experienced nurse who is leading triage."
       },
       {
         "id": "d",
-        "text": "Send the nurse home until the drill ends.",
-        "rationale": "The nurse can still help within a safe assignment."
+        "text": "Have the nurse take four delayed clients with no partner, including one whose breathing has just become labored.",
+        "rationale": "Labored breathing is no longer a delayed, stable assignment, and four clients with no partner is too thin a support. Delayed clients who remain stable are reasonable when an experienced nurse is paired with this nurse."
       }
     ],
     "correct": "a",
-    "rationale": "The nurse is paired with someone who knows the setting and is given delayed, stable clients. The nurse is not sent alone to manage immediate airway procedures, to declare deaths, or home.",
+    "rationale": "The charge nurse pairs that nurse with an emergency nurse to care for delayed clients who are stable and can wait. The assignment stays inside the nurse's training and keeps help nearby. Sending the nurse alone to start intravenous lines and give the first emergency drugs in the immediate area puts an unfamiliar nurse in the highest-acuity group without a partner. Asking the nurse to re-triage the expectant group and decide who should now be treated is a triage decision for an experienced leader. Taking four delayed clients alone, including one whose breathing has just become labored, ignores both the lack of backup and the change in condition. Takeaway: In a disaster drill, a nurse new to that setting is paired with someone who knows it and is given stable, delayed clients.",
     "specialty": "community"
   },
   {
@@ -1237,31 +1237,31 @@
     "tags": [
       "hospice"
     ],
-    "stem": "The nurse is caring for a client enrolled in hospice is still living 8 months later and asks whether the benefit has to stop. Which statement is correct?",
+    "stem": "The nurse is caring for a client who enrolled in hospice and is still living 8 months later. The client asks whether the benefit has to stop. Which statement is the best response?",
     "options": [
       {
         "id": "a",
         "text": "Living past the initial prognosis does not by itself end hospice if the illness still meets the criteria and the certification is renewed as required.",
-        "rationale": "Eligibility can be recertified. The calendar alone does not discharge the client."
+        "rationale": "Eligibility can be recertified. The calendar alone does not discharge a client whose illness still meets the criteria."
       },
       {
         "id": "b",
         "text": "Hospice must stop on day 180 no matter how the illness is progressing.",
-        "rationale": "A fixed day-180 cutoff is not the rule when criteria are still met."
+        "rationale": "There is no automatic stop on day 180 when the criteria are still met and certification is renewed. Ending the benefit is reasonable when the illness no longer meets the criteria, not because a calendar day arrived."
       },
       {
         "id": "c",
-        "text": "Any chronic illness qualifies, even when the prognosis is many years.",
-        "rationale": "Hospice is for a limited prognosis, not every chronic illness."
+        "text": "The client must leave hospice for home health, because living past 6 months proves the illness is chronic rather than terminal.",
+        "rationale": "Length of stay alone does not cancel hospice when the illness still meets the criteria. Home health is reasonable when the prognosis no longer qualifies and the goals of care have changed."
       },
       {
         "id": "d",
-        "text": "A nurse's note alone renews the benefit.",
-        "rationale": "Physician certification is still required."
+        "text": "The hospice nurse recertifies the benefit alone if the note says the client is still declining.",
+        "rationale": "A nursing note does not replace physician certification. The nurse's assessment is reasonable as part of the record the certifying clinician uses."
       }
     ],
     "correct": "a",
-    "rationale": "Living past the first prognosis does not by itself end hospice if the illness still meets the criteria and the certification is renewed as required. A nurse's note alone does not renew it, and a prognosis of many years was never the entry rule.",
+    "rationale": "Living past the initial prognosis does not by itself end hospice if the illness still meets the criteria and the certification is renewed as required. A fixed stop on day 180, regardless of how the illness is progressing, is not the rule. Sending the client to home health because 8 months proves the illness is chronic, even when the criteria are still met, confuses length of stay with loss of eligibility. A hospice nurse's note that the client is declining does not recertify the benefit by itself. Physician certification is still required. Takeaway: Hospice can continue past the first prognosis when the illness still qualifies and the required certification is renewed.",
     "sources": [
       {
         "label": "CMS Medicare hospice benefit",

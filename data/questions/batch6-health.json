@@ -11,7 +11,7 @@
       "prenatal"
     ],
     "stem": "The nurse is caring for a client who at 34 weeks leaves this voicemail. Select the parts that mean she needs same-day evaluation rather than routine reassurance.",
-    "rationale": "A clear drop from her usual movement at 34 weeks is evaluated the same day. Offering to wait until next week's visit is the plan to correct. A longstanding mild backache and having eaten lunch are not the warning.",
+    "rationale": "At 34 weeks, feeling only two movements since breakfast when the baby moved all evening yesterday is a marked drop from her own pattern and needs same-day evaluation. Offering to wait until the regular visit next Thursday is the plan to correct, not to accept. A mild backache she has had for weeks, and eating lunch with a glass of water, do not cancel the decrease and are not themselves the warning. Takeaway: A clear drop from the baby's usual movement is evaluated the same day, not delayed until the next routine visit.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -31,25 +31,25 @@
         "id": "drop",
         "text": "Yesterday the baby moved all evening. Today I have felt only two movements since breakfast, and it is now 7 p.m. ",
         "selectable": true,
-        "rationale": "That is a marked decrease from her own pattern. It needs same-day evaluation."
+        "rationale": "Only two movements since breakfast, after an active evening yesterday, is a marked decrease from her own pattern and needs same-day evaluation."
       },
       {
         "id": "wait",
         "text": "I can wait for my regular visit next Thursday if you think that is soon enough. ",
         "selectable": true,
-        "rationale": "Waiting until next week is not soon enough after this change. The nurse should not agree to the delay."
+        "rationale": "Waiting until next week's visit is not soon enough after this change. The nurse should not agree to that delay. A routine visit is reasonable when movement has stayed at the client's usual pattern."
       },
       {
         "id": "back",
         "text": "I have the same mild backache I have had for weeks. ",
         "selectable": true,
-        "rationale": "A familiar mild backache, by itself, is not the part that triggers the same-day visit."
+        "rationale": "A familiar mild backache, by itself, is not the part that triggers the same-day visit. New severe pain, bleeding, or a change in movement would be a different message."
       },
       {
         "id": "lunch",
         "text": "I ate lunch and drank a glass of water.",
         "selectable": true,
-        "rationale": "Eating and drinking do not cancel the decrease in movement, and they are not the warning themselves."
+        "rationale": "Eating and drinking do not cancel the decrease in movement, and they are not the warning themselves. A snack is sometimes used during a kick count, which is a different step from ignoring the drop."
       }
     ]
   },
@@ -65,7 +65,7 @@
       "calf"
     ],
     "stem": "The nurse is caring for this client. Five days after a vaginal birth, a client says one calf is swollen, warm, and painful, and the other calf is not. What teaching is best?",
-    "rationale": "One swollen painful calf after birth can be a clot. The nurse tells her not to massage it and to be evaluated now. Walking it off is not the advice.",
+    "rationale": "Five days after a vaginal birth, one calf that is swollen, warm, and painful, with the other calf unaffected, can be a clot. The nurse teaches her not to massage the calf and to contact the provider or maternity triage today. Gentle massage with a home recheck tomorrow can move a clot and waits too long. Calling it ordinary postpartum swelling because she is walking misses a one-sided warm painful calf. A warm compress and a six-week visit are too slow. Takeaway: One warm, painful, swollen calf after birth is seen the same day, and it is not massaged.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -85,18 +85,18 @@
       },
       {
         "id": "rub",
-        "text": "Rub the calf hard for ten minutes and then walk it off.",
-        "rationale": "Massage and a plan to ignore it are unsafe if a clot is there."
+        "text": "Massage the calf gently and recheck the swelling at home tomorrow.",
+        "rationale": "Massage can move a clot, and tomorrow is too long to wait after birth for one warm painful calf. Gentle massage is reasonable for an ordinary muscle cramp when a clot is not suspected."
       },
       {
         "id": "normal",
-        "text": "Expect both calves to look like this. It is ordinary swelling.",
-        "rationale": "Ordinary swelling is not one hot painful calf."
+        "text": "Treat one warm painful calf as ordinary postpartum swelling if the client is walking.",
+        "rationale": "Ordinary swelling is usually in both legs and is not hot and painful on one side. Watching mild swelling in both legs is reasonable when the calves are not warm or painful."
       },
       {
         "id": "week",
-        "text": "Mention it at the six-week visit if it is still there.",
-        "rationale": "Six weeks is too long to wait with this finding."
+        "text": "Use a warm compress at home and mention the calf at the six-week visit if it still hurts.",
+        "rationale": "Six weeks is too long to wait with a unilateral warm painful calf. A later visit is reasonable for mild ache that a same-day evaluation has already addressed."
       }
     ]
   },
@@ -111,8 +111,8 @@
       "newborn",
       "glucose"
     ],
-    "stem": "A large newborn of a mother with diabetes is jittery at two hours of age and has not fed well. What should the nurse do?",
-    "rationale": "Jitteriness and a poor feed in this infant are treated as a glucose problem until the nursery protocol says otherwise. The nurse helps the infant feed and checks glucose by that protocol. A specific cutoff is not guessed here because labs set their own action lines.",
+    "stem": "The nurse is caring for a large newborn of a mother with diabetes. The infant is jittery at two hours of age and has not fed well. What should the nurse do first?",
+    "rationale": "A large newborn of a mother with diabetes who is jittery at two hours and has not fed well is helped to feed now, and glucose is checked by the nursery protocol. Waiting for the next scheduled feeding, giving sterile water without calories, or bathing first delays the feed and the check. A specific glucose cutoff is not guessed here, because nurseries set their own action lines. Takeaway: Feed this jittery infant now and check glucose by the nursery protocol rather than waiting for the next routine time.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -132,18 +132,18 @@
       },
       {
         "id": "wait",
-        "text": "Wait until the next shift because jitteriness is always normal.",
-        "rationale": "Jitteriness in this infant is not ignored until the next shift."
+        "text": "Offer a feeding at the next scheduled time and check the glucose only if the jitteriness continues.",
+        "rationale": "This infant is already jittery and feeding poorly, so the feed and the protocol glucose check happen now. The next scheduled feed is reasonable for a well infant who is feeding normally and is not jittery."
       },
       {
         "id": "water",
-        "text": "Give a bottle of plain water and skip the glucose check.",
-        "rationale": "Plain water is not the feed, and it does not replace the glucose check."
+        "text": "Give a bottle of sterile water so the infant has a feeding without extra calories.",
+        "rationale": "Plain water is not the feeding for a newborn at risk for low glucose, and it does not replace the protocol check. Breast milk or formula is the feeding. Water is sometimes used for a procedure, not as this feed."
       },
       {
         "id": "bath",
-        "text": "Give a long bath first so the infant wakes up later.",
-        "rationale": "A bath delays feeding and can cool the infant. It is not the first step."
+        "text": "Give a full bath first so the infant will be more awake for a later feeding.",
+        "rationale": "A bath delays feeding and can cool the infant. Bathing first is reasonable for a stable infant who has already fed and whose glucose plan is not a concern."
       }
     ]
   },
@@ -158,7 +158,7 @@
       "development"
     ],
     "stem": "The nurse is caring for this client. A parent of a 6-month-old asks which finding needs an evaluation. Which answer is best?",
-    "rationale": "Walking is not expected at 6 months. Steady head control is expected by about 4 months. A 6-month-old who cannot hold the head up needs evaluation. The nurse does not call normal walking delay a problem.",
+    "rationale": "A 6-month-old who cannot hold the head up when pulled to sit needs evaluation. Not walking yet is expected at this age. Not pulling to a stand yet is also expected, so therapy this week for that skill is not the finding that needs evaluation. Rechecking head control at the 9-month visit delays a problem that is already present. Waiting for a 12-month gross-motor screen misses head control that is expected well before the first birthday. Takeaway: Head lag at 6 months needs evaluation, while walking and pulling to a stand are later skills.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -178,18 +178,18 @@
       },
       {
         "id": "walk",
-        "text": "Not taking steps yet is delayed and needs therapy this week.",
-        "rationale": "Steps are not a 6-month skill. Calling that a delay is wrong."
+        "text": "The infant does not pull to a stand yet, so therapy should start this week.",
+        "rationale": "Pulling to a stand is a later skill, so its absence at 6 months is expected. Therapy for that skill is reasonable later if the child is not pulling to stand when that milestone is due."
       },
       {
         "id": "both",
-        "text": "Both not walking and poor head control can wait until the child is 3 years old.",
-        "rationale": "Poor head control should not wait for years."
+        "text": "Head control can be rechecked at the 9-month visit, because walking is not expected yet.",
+        "rationale": "Walking can wait. Head lag at 6 months should not wait until 9 months. A later recheck is reasonable for a skill that is not expected yet, such as walking."
       },
       {
         "id": "none",
-        "text": "No motor skill is checked before the first birthday.",
-        "rationale": "Head control is checked long before the first birthday."
+        "text": "Gross-motor screening starts at the 12-month visit, so head control does not need a referral today.",
+        "rationale": "Head control is expected well before the first birthday. A 12-month screen is reasonable for skills that emerge around walking, not for head lag at 6 months."
       }
     ]
   },
@@ -205,7 +205,7 @@
       "aneurysm"
     ],
     "stem": "The nurse is caring for this client. A 68-year-old man who smoked for 20 years and quit 5 years ago asks about abdominal aortic aneurysm screening. Which response matches the usual one-time recommendation?",
-    "rationale": "The preventive-services recommendation is a one-time ultrasound for men 65 to 75 who have ever smoked. It is not a yearly test for every adult, and this item does not extend it to people outside that group.",
+    "rationale": "A one-time abdominal ultrasound is the usual recommendation for a man 65 to 75 who has ever smoked, including this 68-year-old who quit 5 years ago. Quitting does not remove him from that group. Repeating the ultrasound every year after a normal one-time result is not the usual recommendation. A contrast CT is not the preferred one-time screen. Takeaway: Offer a one-time ultrasound for abdominal aortic aneurysm screening to a man 65 to 75 who has ever smoked.",
     "sources": [
       {
         "label": "USPSTF: abdominal aortic aneurysm screening",
@@ -226,17 +226,17 @@
       {
         "id": "never",
         "text": "Screening is useless once someone has quit smoking.",
-        "rationale": "Having quit does not remove him from the group who have ever smoked."
+        "rationale": "Quitting does not remove him from the group of men who have ever smoked. Skipping the screen would be reasonable if he were outside the age group or had never smoked."
       },
       {
         "id": "yearly",
-        "text": "Every adult needs this ultrasound every year, starting at age 30.",
-        "rationale": "That is not the recommendation. It is not yearly and not for every adult."
+        "text": "Repeat the ultrasound every year from age 65, even after a normal one-time result.",
+        "rationale": "The usual recommendation is one ultrasound, not a yearly test. Repeat imaging is reasonable if a previous study was abnormal and the provider orders follow-up."
       },
       {
         "id": "ct",
-        "text": "A full-body scan every month is the recommended test.",
-        "rationale": "The recommended test is a one-time ultrasound, not monthly full-body imaging."
+        "text": "A contrast CT of the abdomen is preferred to ultrasound for this one-time screen.",
+        "rationale": "The recommended screen is a one-time ultrasound, not a contrast CT. CT is reasonable when a provider is evaluating a known aneurysm or another abdominal problem."
       }
     ]
   },
@@ -251,7 +251,7 @@
       "immunization"
     ],
     "stem": "A parent wants to cancel a child's routine vaccine because of a mild runny nose and no fever. The child has no history of a severe allergic reaction to a vaccine. What should the nurse say?",
-    "rationale": "A mild illness without a serious problem is not a reason to delay a routine vaccine. A severe allergic reaction to a prior dose of that vaccine would be a reason to stop and reassess. This child has neither a feverish serious illness nor that history.",
+    "rationale": "A mild runny nose without fever, and with no history of a severe allergic reaction to a vaccine, is not a reason to cancel a routine vaccine. Deferring until 24 hours after the congestion stops, rescheduling the whole visit for a week, or waiting until the next routine well visit months away all delay a dose that can be given today. A severe allergic reaction to a prior dose of that vaccine, or a serious febrile illness, would be a reason to stop and reassess. This child has neither. Takeaway: Give a routine vaccine during a mild illness without a serious problem, unless there is a true contraindication such as a severe allergic reaction to a prior dose.",
     "sources": [
       {
         "label": "CDC vaccines",
@@ -267,22 +267,22 @@
       {
         "id": "give",
         "text": "A mild runny nose without a serious illness is not a reason to cancel the vaccine.",
-        "rationale": "Mild illness is not a contraindication. The visit can proceed."
+        "rationale": "Mild illness without a serious problem is not a contraindication. The visit can proceed. A severe allergic reaction to a prior dose of that vaccine would be a reason to stop."
       },
       {
         "id": "year",
-        "text": "Wait a full year after any runny nose before any vaccine.",
-        "rationale": "A year-long delay for a mild cold is not the guidance."
+        "text": "Defer this dose until the child has had no nasal drainage for 24 hours.",
+        "rationale": "A 24-hour wait after congestion is not required for a mild runny nose without fever. A delay is reasonable when the child has a serious febrile illness or a severe allergic reaction to a prior dose of that vaccine."
       },
       {
         "id": "all",
-        "text": "Skip all future vaccines because the child once had a cold.",
-        "rationale": "A past cold does not end the vaccine schedule."
+        "text": "Reschedule today's vaccines for a week from now so the cold can finish.",
+        "rationale": "A mild runny nose without fever is not a reason to move the whole visit out a week. Rescheduling is reasonable when the child has a serious illness or a severe reaction to a prior dose."
       },
       {
         "id": "double",
-        "text": "Give a double dose today to make up for the runny nose.",
-        "rationale": "Doses are not doubled because of a mild cold."
+        "text": "Give the vaccine only at the next routine well visit, even if that visit is months away.",
+        "rationale": "Months is too long to wait for a mild runny nose without fever. The next well visit is a reasonable time for a dose that was deferred for a serious illness, not for this cold."
       }
     ]
   },
@@ -298,7 +298,7 @@
       "newborn"
     ],
     "stem": "The nurse is caring for this client. A one-minute newborn assessment shows a heart rate of 96, slow irregular breathing, active motion of the arms and legs, a grimace when the foot is flicked, and a completely pink body. What is the Apgar score? Round the final answer to a whole number.",
-    "rationale": "Heart rate under 100 scores 1. Slow irregular breathing scores 1. Active motion scores 2. A grimace scores 1. Completely pink scores 2. The total is 7.",
+    "rationale": "Heart rate 96 scores 1, slow irregular breathing scores 1, active motion of the arms and legs scores 2, a grimace when the foot is flicked scores 1, and a completely pink body scores 2. The total is 7. Scoring the heart rate under 100 as 2, the grimace as a cry, or pink color as 1 changes the total. Takeaway: Add the five Apgar parts from the descriptors given: heart rate, breathing, tone, reflex, and color.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -327,7 +327,7 @@
       "newborn"
     ],
     "stem": "The nurse is reviewing the client record. Complete the teaching about swaddling a healthy newborn who is starting to show signs of rolling.",
-    "rationale": "Swaddling for sleep stops once the baby can roll, because a swaddled baby who rolls onto the stomach cannot get free. The baby still sleeps on the back, on a firm surface, without a weighted product.",
+    "rationale": "Once a healthy newborn shows signs of rolling, swaddling for sleep stops, because a swaddled baby who rolls onto the stomach cannot get free. The baby still sleeps on the back on a firm mattress with no weighted product. A tighter swaddle, stomach sleeping, side sleeping in an adult bed, and a soft couch with a pillow are not the teaching. Takeaway: Stop swaddling for sleep when rolling starts, and keep the baby on the back on a firm, bare surface.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -351,17 +351,17 @@
           {
             "id": "stop",
             "text": "stops swaddling for sleep",
-            "rationale": "A baby who can roll is not swaddled for sleep."
+            "rationale": "A baby who can roll is not swaddled for sleep. Swaddling on the back can be reasonable before signs of rolling, when the baby is placed on a firm surface."
           },
           {
             "id": "tighter",
             "text": "uses a tighter swaddle for every sleep",
-            "rationale": "A tighter swaddle is more dangerous once rolling starts."
+            "rationale": "A tighter swaddle is more dangerous once rolling starts, because the baby cannot free the arms if turned. A snug swaddle is sometimes used before rolling begins, with the baby on the back."
           },
           {
             "id": "stomach",
             "text": "swaddles the baby and places the baby on the stomach",
-            "rationale": "Stomach sleeping is not the safe-sleep position."
+            "rationale": "Stomach sleeping is not the safe-sleep position. Supervised tummy time while the baby is awake is a different activity, and it is not combined with a swaddle for sleep."
           }
         ]
       },
@@ -377,17 +377,17 @@
           {
             "id": "back",
             "text": "sleeps on the back on a firm mattress with no weighted product",
-            "rationale": "Back sleeping on a firm, bare surface continues after swaddling stops."
+            "rationale": "Back sleeping on a firm mattress with no weighted product continues after swaddling stops."
           },
           {
             "id": "side",
-            "text": "sleeps on the side in the adult bed",
-            "rationale": "Side sleeping in an adult bed is not the teaching."
+            "text": "sleeps on the side in the adult bed with a pillow",
+            "rationale": "Side sleeping in an adult bed with a pillow is not the teaching. Side or adult-bed sleep was an older habit. The current teaching is the back, on a separate firm surface."
           },
           {
             "id": "weighted",
-            "text": "wears a weighted swaddle all night on a soft couch",
-            "rationale": "Weighted products and a soft couch are not a safe sleep space."
+            "text": "sleeps propped on a pillow on a soft couch all night",
+            "rationale": "A soft couch and a pillow are not a safe sleep space. Extra softness is for awake, supervised holding, not for sleep."
           }
         ]
       },

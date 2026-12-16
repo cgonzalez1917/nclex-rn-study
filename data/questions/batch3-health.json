@@ -9,28 +9,28 @@
       "newborn"
     ],
     "stem": "The nurse is caring for this client. A parent asks why a newborn is given eye ointment and a vitamin K injection before going home. Which explanation is best?",
-    "rationale": "Eye prophylaxis and vitamin K are routine newborn medications given by order. Explain the purpose. A refusal needs counseling, not a silent skip.",
+    "rationale": "Eye ointment and vitamin K are routine ordered protections: the ointment against certain infections from the birth canal, and vitamin K because newborn clotting is not mature yet. They do not replace later checkups or other newborn vaccines. A preference for fewer medicines is heard, and skipping both without counseling leaves infection and bleeding risks unaddressed. Vitamin K does not protect the eyes, and the ointment does not replace the clotting factor. Takeaway: Explain each newborn medicine's own job, and do not treat a silent skip as informed refusal.",
     "type": "multiple-choice",
     "options": [
       {
         "id": "a",
         "text": "They are routine ordered protections: the ointment against certain infections from the birth canal, and vitamin K because the newborn's clotting is not mature yet.",
-        "rationale": "That is the purpose. The nurse does not invent a dose."
+        "rationale": "The ointment is for certain birth-canal eye infections, and vitamin K is for immature clotting. The nurse explains those purposes and does not invent a dose."
       },
       {
         "id": "b",
-        "text": "They replace the need for any later checkup.",
-        "rationale": "They are not a substitute for follow-up."
+        "text": "They replace later checkups and other newborn vaccines, so the family can skip the next visit once these two have been given.",
+        "rationale": "These two medicines do not replace newborn follow-up or later vaccines. Skipping a visit is reasonable only when the provider has already set a different plan."
       },
       {
         "id": "c",
-        "text": "They are optional cosmetics and can be skipped without a conversation.",
-        "rationale": "Skipping them without a counseled refusal leaves real risks."
+        "text": "They can be skipped if the parents want fewer medicines, even when nobody has explained the infection and bleeding risks.",
+        "rationale": "A counseled refusal is a real conversation. Skipping the medicines with no explanation of the infection and bleeding risks is not that conversation."
       },
       {
         "id": "d",
-        "text": "Vitamin K is an antibiotic, and the ointment is a vaccine.",
-        "rationale": "Those are the wrong jobs for each product."
+        "text": "Vitamin K protects the eyes from infection picked up in the birth canal, and the eye ointment replaces the clotting factor the newborn lacks.",
+        "rationale": "Vitamin K supports clotting, and the ointment is for certain eye infections. Each product is reasonable for its own job. Neither one does the other job."
       }
     ],
     "correct": "a"
@@ -45,28 +45,28 @@
       "cesarean"
     ],
     "stem": "The nurse is caring for a client who had a cesarean birth this morning. Which teaching is the best early plan?",
-    "rationale": "After a cesarean, early assisted walking, lung expansion, and watching the incision are the priorities. Prolonged stillness is not protection.",
+    "rationale": "The best early plan after a cesarean this morning is walking with help when it is safe, using the incentive spirometer, and reporting increasing incision redness, separation, or fever. One bathroom trip and skipping the spirometer because saturation is normal leaves clot and lung risk in place. Leaving a dressing until the ordered time can be right, and delaying all walking until incision pain is gone is too long. Some muscle soreness is expected, and new calf pain is assessed now rather than saved for the postpartum visit. Takeaway: After a cesarean, walk with help, expand the lungs, and report incision or calf changes rather than waiting them out.",
     "type": "multiple-choice",
     "options": [
       {
         "id": "a",
         "text": "Walk with help when it is safe, use the incentive spirometer, and report increasing incision redness, separation, or a fever.",
-        "rationale": "Early movement, breathing, and incision watch are the postoperative basics."
+        "rationale": "Early assisted walking, incentive spirometry, and watching the incision for redness, separation, or fever are the postoperative basics on the first day."
       },
       {
         "id": "b",
-        "text": "Stay flat and still for three days so the incision can seal.",
-        "rationale": "Stillness raises clot and lung risks. Walking with help is the plan when it is safe."
+        "text": "Limit walking to one bathroom trip on the first day, and skip the spirometer if the oxygen saturation is normal.",
+        "rationale": "Spacing walks when the client is dizzy is reasonable. A normal saturation does not replace lung-expansion practice, and one bathroom trip is not the whole mobility plan."
       },
       {
         "id": "c",
-        "text": "Remove the dressing in the first hour and leave the incision open to air even if it is draining.",
-        "rationale": "The dressing follows the order. An open draining incision is not a home remedy."
+        "text": "Leave the dressing untouched until the follow-up visit, and delay walking until the incision pain is gone.",
+        "rationale": "Leaving a dressing in place until the ordered time can be reasonable. Pain is treated so walking with help can happen when it is safe, not delayed until pain is gone."
       },
       {
         "id": "d",
-        "text": "Ignore calf pain because it is expected after every birth.",
-        "rationale": "New calf pain is reported. It is not dismissed."
+        "text": "Expect some calf soreness after birth, and review it at the postpartum visit if it is still present.",
+        "rationale": "A routine review is reasonable for aches that were already checked and are improving. New calf soreness after birth is assessed and reported, not saved for the postpartum visit."
       }
     ],
     "correct": "a"
@@ -80,29 +80,29 @@
     "tags": [
       "postpartum"
     ],
-    "stem": "On postpartum day 3 a client has a fever, uterine tenderness, and foul-smelling lochia. Which problem should the nurse suspect?",
-    "rationale": "Endometritis shows up as fever, uterine tenderness, and foul lochia. It is reported. Mastitis is a painful red breast, which is a different picture.",
+    "stem": "On postpartum day 3 a client has a fever, uterine tenderness, and foul-smelling lochia. Which problem should the nurse suspect as most likely?",
+    "rationale": "Fever, uterine tenderness, and foul-smelling lochia on postpartum day 3 are the picture of a uterine infection such as endometritis. Afterpains are cramps and do not bring fever, a tender uterus, and foul lochia. Breast fullness as milk comes in can ache on day 3 and does not make the lochia foul or the uterus tender with a fever. A urinary infection can coexist, and the uterine findings are not set aside because a urine infection is also possible. Takeaway: Fever, a tender uterus, and foul lochia point to endometritis and are reported.",
     "type": "multiple-choice",
     "options": [
       {
         "id": "a",
         "text": "A uterine infection such as endometritis.",
-        "rationale": "Fever plus a tender uterus and foul lochia is the picture of endometritis."
+        "rationale": "Fever plus a tender uterus and foul lochia is the picture of endometritis and is the problem to suspect."
       },
       {
         "id": "b",
-        "text": "Ordinary afterpains that need no report.",
-        "rationale": "Afterpains are cramps. They do not bring fever and foul lochia."
+        "text": "Afterpains, with the fever blamed on a long labor.",
+        "rationale": "Afterpains are cramps. An analgesic is reasonable for cramps when the fundus is firm and the lochia smells normal. Cramps do not explain fever, tenderness, and foul lochia."
       },
       {
         "id": "c",
-        "text": "A normal increase in breast milk only.",
-        "rationale": "Milk coming in does not make the lochia foul or the uterus tender with a fever."
+        "text": "Breast fullness as the milk comes in on day 3.",
+        "rationale": "Day 3 is when milk increases, and breast support is reasonable when the uterus and the lochia are normal. Full breasts do not make lochia foul or the uterus tender with a fever."
       },
       {
         "id": "d",
         "text": "A urinary tract infection only, so the uterus can be ignored.",
-        "rationale": "The uterine findings matter. A urine infection can coexist, but these signs point at the uterus."
+        "rationale": "A urine infection can coexist and is reasonable to consider. These signs point at the uterus, so the uterine findings are not ignored."
       }
     ],
     "correct": "a"
@@ -116,29 +116,29 @@
     "tags": [
       "mastitis"
     ],
-    "stem": "A breastfeeding client has a red, painful wedge of one breast and a fever. What should the nurse teach?",
-    "rationale": "Mastitis is a painful red area with fever. Keep emptying the breast and get care. Do not stop feeding on that side as the first move.",
+    "stem": "A breastfeeding client has a red, painful wedge of one breast and a fever. What is the best teaching for the nurse to give?",
+    "rationale": "A red, painful wedge of one breast with a fever is treated by continuing to empty that breast and being seen promptly. Stopping feeding on that side until it is soft in a week worsens engorgement and abscess risk. Antibiotics may be part of care after a provider visit, and pumping to discard the milk for 48 hours is not the usual plan. Warm compresses and gentle massage can help a blocked duct without fever, and a fever means this is not a two-day home wait. Takeaway: Mastitis means keep emptying the breast and be seen promptly.",
     "type": "multiple-choice",
     "options": [
       {
         "id": "a",
         "text": "Keep emptying that breast and be seen promptly. Stopping milk removal usually makes the problem worse.",
-        "rationale": "Emptying continues unless a provider says otherwise. Infection is assessed."
+        "rationale": "Emptying continues unless a provider says otherwise, and a red painful wedge with fever is assessed promptly. Stopping milk removal usually makes the problem worse."
       },
       {
         "id": "b",
         "text": "Stop feeding on that side until the breast is soft again in a week.",
-        "rationale": "Stopping removal worsens engorgement and abscess risk."
+        "rationale": "Stopping removal on the sore side until the breast is soft in a week worsens engorgement and raises abscess risk. A short position change is not the same as abandoning that side."
       },
       {
         "id": "c",
-        "text": "Bind the breast tightly and take no fluids.",
-        "rationale": "Tight binding and dehydration are not the plan."
+        "text": "Pump and discard the milk from the sore breast for 48 hours while antibiotics are started.",
+        "rationale": "Antibiotics may be part of care when a provider sees the client. Saving or feeding the milk is reasonable unless a specific drug warning says otherwise. Discarding for 48 hours is not the usual plan, and the breast still needs to be emptied."
       },
       {
         "id": "d",
-        "text": "Assume it is only a blocked duct and never call if there is a fever.",
-        "rationale": "A fever means this is more than a simple plug. She needs to be seen."
+        "text": "Use warm compresses and gentle massage, and be seen if the fever is still present after two days.",
+        "rationale": "Warmth and gentle emptying are reasonable for a blocked duct without fever that is improving. A fever means this should be seen promptly, not after two days."
       }
     ],
     "correct": "a"
@@ -153,28 +153,28 @@
       "amniocentesis"
     ],
     "stem": "The nurse is caring for a client at 18 weeks who asks what an amniocentesis does. Which explanation is best?",
-    "rationale": "Amniocentesis samples fluid for information. It is not a therapy. The client still needs the rest of prenatal care, and risks of the procedure are the provider's counseling.",
+    "rationale": "Amniocentesis takes a sample of fluid so tests can be done. It does not treat the fetus or correct genetic conditions in the womb. It is not the same test as a bedside ultrasound photo, which does not remove fluid. One procedure also does not replace the rest of prenatal care. Risks of the procedure are the provider's counseling. Takeaway: Amniocentesis gives information from a fluid sample and does not treat the fetus or end prenatal care.",
     "type": "multiple-choice",
     "options": [
       {
         "id": "a",
         "text": "It takes a sample of fluid so tests can be done. It does not treat the fetus.",
-        "rationale": "Amniocentesis is diagnostic. It is not a treatment."
+        "rationale": "Amniocentesis samples fluid for tests. It is diagnostic. It does not treat the fetus, and the nurse does not describe it as a repair."
       },
       {
         "id": "b",
         "text": "It is a treatment that corrects genetic conditions in the womb.",
-        "rationale": "The needle does not repair genes."
+        "rationale": "A treatment that changes a condition would be a different procedure. The needle does not repair genes in the womb."
       },
       {
         "id": "c",
         "text": "It is the same test as a bedside ultrasound photo.",
-        "rationale": "Ultrasound and amniocentesis are different."
+        "rationale": "Ultrasound and amniocentesis are different tests. A photo does not replace a fluid sample, and the two are not the same visit's result."
       },
       {
         "id": "d",
         "text": "It replaces all later prenatal visits.",
-        "rationale": "One procedure does not end prenatal care."
+        "rationale": "One procedure does not end prenatal care. Later visits still happen. A changed schedule is reasonable only when the provider has already set it."
       }
     ],
     "correct": "a"
@@ -189,28 +189,28 @@
       "nutrition"
     ],
     "stem": "The nurse is caring for a client in early pregnancy who asks about food. Which teaching is best?",
-    "rationale": "Folic acid and avoiding unpasteurized soft cheese and unheated deli meat are practical teaching. Do not invent one weight target or use old letter categories.",
+    "rationale": "Early pregnancy teaching includes folic acid and skipping unpasteurized soft cheeses and deli meat that has not been heated. Avoiding all fish, including cooked fish, and stopping all dairy removes useful food. Some fish is limited for mercury, and dairy the client can tolerate can stay. One weight-gain number for every client ignores the starting weight and the course of the pregnancy. Larger portions of protein and juice are a common myth, not the balanced plate plus folic acid. Takeaway: Folic acid and the unpasteurized-cheese and unheated-deli-meat cautions are the practical early-pregnancy food teaching.",
     "type": "multiple-choice",
     "options": [
       {
         "id": "a",
         "text": "Take folic acid, and skip unpasteurized soft cheeses and deli meat that has not been heated.",
-        "rationale": "Folic acid and those food cautions are standard early-pregnancy teaching."
+        "rationale": "Folic acid and avoiding unpasteurized soft cheeses and deli meat that has not been heated are standard early-pregnancy teaching."
       },
       {
         "id": "b",
-        "text": "Stop all dairy and all protein until delivery.",
-        "rationale": "Cutting out protein and dairy is not the plan."
+        "text": "Avoid all fish, including cooked fish, and stop dairy until the nausea of early pregnancy passes.",
+        "rationale": "Lower-mercury cooked fish and dairy the client can tolerate are reasonable. Cutting out all fish and all dairy because of nausea or mercury limits removes useful food."
       },
       {
         "id": "c",
-        "text": "A single required weight-gain number fits every body.",
-        "rationale": "Gain is individual. One number is not a rule for every client."
+        "text": "Use one weight-gain target for every client so the teaching stays simple.",
+        "rationale": "A target from the provider for this client is reasonable. One weight-gain number for every body ignores the starting weight and the course of the pregnancy."
       },
       {
         "id": "d",
-        "text": "Letter categories decide which foods are allowed.",
-        "rationale": "Letter pregnancy categories are outdated and are not a food system."
+        "text": "Eat larger portions of protein and juice so the fetus is sure to get enough.",
+        "rationale": "Protein foods matter. Juice adds sugar without much else, and larger portions are not the teaching. An extra protein snack is reasonable when a dietitian built it in."
       }
     ],
     "correct": "a"
@@ -225,33 +225,33 @@
       "prenatal"
     ],
     "stem": "The nurse is teaching a client at 32 weeks about fetal movement. Which statements should the nurse include? Select all that apply.",
-    "rationale": "A clear drop in the baby's usual movement is reported the same day. The nurse does not give a homemade kick-count cutoff. Bleeding or a gush of fluid is still a reason to call.",
+    "rationale": "A clear drop in the baby's usual movement at 32 weeks is reported the same day, and the client does not wait for the next routine visit. The nurse does not teach a homemade kick-count number that must be reached before a call. Less movement is still reported when there is no bleeding. A gush of fluid or vaginal bleeding is also a same-day call even if movement seems unchanged. Takeaway: A drop from the baby's own movement pattern is a same-day call, without a homemade kick-count cutoff.",
     "type": "sata",
     "options": [
       {
         "id": "a",
         "text": "Call the same day if the baby is moving much less than usual.",
-        "rationale": "A change from the baby's own pattern is reported. The nurse does not invent a kick number."
+        "rationale": "A change from the baby's own pattern is reported the same day. The nurse does not invent a kick number the client must hit first."
       },
       {
         "id": "b",
         "text": "Do not wait for the next routine visit if movement drops off.",
-        "rationale": "Less movement is not saved for a later appointment."
+        "rationale": "Less movement is not saved for a later appointment. A routine visit is reasonable when movement has stayed at the baby's usual pattern."
       },
       {
         "id": "c",
         "text": "Wait until you reach a specific kick-count number before you call, even if movement has clearly dropped.",
-        "rationale": "The nurse does not teach a fixed kick-count cutoff."
+        "rationale": "The nurse does not teach a fixed kick-count cutoff. Calling when movement has clearly dropped is the instruction, even if a counted number has not been reached."
       },
       {
         "id": "d",
         "text": "Less movement is still reported when there is no bleeding.",
-        "rationale": "Bleeding is not required before a movement change is reported."
+        "rationale": "Bleeding is not required before a movement change is reported. Less movement is still a same-day call when the bleeding check is negative."
       },
       {
         "id": "e",
         "text": "A gush of fluid or vaginal bleeding is also a reason to call the same day.",
-        "rationale": "Those findings are reported even when movement seems unchanged."
+        "rationale": "A gush of fluid or vaginal bleeding is reported the same day even when movement seems unchanged. Those findings are not saved because the baby is still moving."
       }
     ],
     "correct": [
@@ -271,28 +271,28 @@
       "vaccines"
     ],
     "stem": "The nurse is caring for a client on the first day after birth who is not immune to rubella. Which statement about vaccines should the nurse make?",
-    "rationale": "A live vaccine such as MMR can be given after birth to a non-immune client. It is not given during a later pregnancy, and pregnancy is avoided for the interval on the vaccine information. The dose is not doubled.",
+    "rationale": "MMR can be given on the first day after birth to a client who is not immune to rubella. A later pregnancy waits for the interval on the vaccine information. Giving live MMR during the next pregnancy, including the first trimester, is not the plan. Waiting to vaccinate until the client is pregnant again misses the safe window after this birth. Giving MMR today and advising conception next week ignores the interval printed for the product. Takeaway: MMR is a postpartum vaccine for a non-immune client, not a vaccine given during a later pregnancy.",
     "type": "multiple-choice",
     "options": [
       {
         "id": "a",
         "text": "MMR can be given after this birth. A later pregnancy should wait for the interval on the vaccine information.",
-        "rationale": "Postpartum is the time to protect a non-immune client. Pregnancy timing follows the product information."
+        "rationale": "Postpartum is the time to give MMR to a client who is not immune. A later pregnancy waits for the interval on the vaccine information."
       },
       {
         "id": "b",
-        "text": "MMR is given in the next pregnancy, during the first trimester.",
-        "rationale": "Live MMR is not given during pregnancy."
+        "text": "MMR is given during the next pregnancy, in the first trimester, so the fetus is covered.",
+        "rationale": "Live MMR is not given during pregnancy, including the first trimester. Protection for a later pregnancy comes from vaccine given before that pregnancy."
       },
       {
         "id": "c",
-        "text": "No vaccine is ever given after birth.",
-        "rationale": "Indicated vaccines, including MMR for a non-immune client, can be given after birth."
+        "text": "Wait to give MMR until the client is pregnant again so the fetus receives the antibodies.",
+        "rationale": "Antibodies from a vaccine given before pregnancy can protect a later pregnancy. Waiting until the client is pregnant again misses the safe window after this birth."
       },
       {
         "id": "d",
-        "text": "Take a double dose today and another double dose tomorrow.",
-        "rationale": "Doses are not doubled."
+        "text": "Give MMR today and tell the client she may try to conceive next week.",
+        "rationale": "Giving MMR after this birth is right for a client who is not immune. Conception timing follows the interval on the vaccine information, not next week."
       }
     ],
     "correct": "a"
@@ -307,28 +307,28 @@
       "obesity"
     ],
     "stem": "The nurse is caring for this client. A school-age child has a rising weight for height. The parent asks for a crash diet. Which teaching is best?",
-    "rationale": "Childhood weight work is activity, drinks, and family meals. Crash diets, skipped meals, shame, and adult pills are the wrong tools.",
+    "rationale": "A rising weight for height in a school-age child is addressed with family activity and swapping sugary drinks for water, not a crash diet. Skipping breakfast to lower the day's intake removes a meal the child needs. A family activity goal is useful, and discussing the child's weight at the dinner table shames the child. Changing only the child's plate, while the family keeps the usual drinks, is harder to keep than a household change. Takeaway: Childhood weight work is a family pattern of activity, drinks, and meals, not a crash diet.",
     "type": "multiple-choice",
     "options": [
       {
         "id": "a",
         "text": "Build family activity and swap sugary drinks for water. Do not put a child on a crash diet.",
-        "rationale": "The change is the household pattern, not starvation."
+        "rationale": "The useful change is household activity and drinks, not a crash diet. The child is not put on a starvation plan."
       },
       {
         "id": "b",
-        "text": "Skip breakfast and lunch so dinner can be larger.",
-        "rationale": "Skipping meals is not the plan."
+        "text": "Switch sugary drinks to water and skip breakfast so the day's intake is lower.",
+        "rationale": "Water instead of sugary drinks is part of the right plan. A regular breakfast is reasonable. Skipping breakfast to force the scale down is not."
       },
       {
         "id": "c",
-        "text": "Tell the child they are lazy in front of siblings.",
-        "rationale": "Shame does not change health and it harms the child."
+        "text": "Set a family activity goal and discuss the child's weight at dinner so everyone can help track the number.",
+        "rationale": "A family activity goal is useful. A private check-in with the parent is reasonable. Discussing the child's weight number at dinner shames the child."
       },
       {
         "id": "d",
-        "text": "Adult diet pills are safe if the dose is split.",
-        "rationale": "Adult pills are not a child's plan."
+        "text": "Keep the family's usual drinks and change only the child's plate.",
+        "rationale": "A different portion for a smaller child can be reasonable. The drink change works better as a household change than as a rule for the child's plate only."
       }
     ],
     "correct": "a"
@@ -342,29 +342,29 @@
     "tags": [
       "development"
     ],
-    "stem": "A 9-year-old asks how the intravenous line works before a medicine is given. Which response by the nurse is appropriate for this age?",
-    "rationale": "A school-age child understands concrete, step-by-step explanations and likes to see the equipment. A fantasy threat or a long abstract lecture does not match this age.",
+    "stem": "A 9-year-old asks how the intravenous line works before a medicine is given. Which response by the nurse is best for this age?",
+    "rationale": "A 9-year-old who asks how the intravenous line works gets a look at the tubing and a simple step-by-step explanation of where the medicine goes. Saying the medicine goes through the tube while hiding the equipment misses how a school-age child learns. A general science talk with no tubing is a better match for an older adolescent who asks for it, not this question. Answering leftover questions after the dose is reasonable, and silence before the medicine is not. Takeaway: School-age teaching is concrete, uses the real equipment, and happens before the medicine.",
     "type": "multiple-choice",
     "options": [
       {
         "id": "a",
         "text": "Show the tubing and explain, in simple steps, where the medicine goes.",
-        "rationale": "Concrete steps and real equipment match school-age thinking."
+        "rationale": "Showing the tubing and explaining in simple steps where the medicine goes matches school-age thinking. The child asked how the line works."
       },
       {
         "id": "b",
-        "text": "Say the line will make all the blood fall out if the child looks at it.",
-        "rationale": "A fantasy threat is not honest and is not age-appropriate."
+        "text": "Say the medicine goes through the tube and keep the equipment out of sight so the child stays calm.",
+        "rationale": "A simple statement of where the medicine goes is right. Saving a scary detail can be reasonable for a preschool child. A 9-year-old does better seeing the real equipment."
       },
       {
         "id": "c",
-        "text": "Give a long lecture on fluid dynamics.",
-        "rationale": "An abstract lecture does not match a 9-year-old."
+        "text": "Explain how the body uses the medicine in general terms, without the tubing, so the child gets the science.",
+        "rationale": "Some background can follow a concrete explanation. A general science talk with no equipment is a better fit for an older adolescent who asks for it."
       },
       {
         "id": "d",
-        "text": "Tell the child to be quiet and not ask questions.",
-        "rationale": "Shutting down questions does not teach."
+        "text": "Answer questions after the medicine is finished so the dose is not delayed by the conversation.",
+        "rationale": "The dose should be given safely and on time. Answering leftover questions afterward is reasonable. A short explanation before the medicine is part of that, not a delay to avoid."
       }
     ],
     "correct": "a"
@@ -379,28 +379,28 @@
       "safety"
     ],
     "stem": "The nurse is reviewing the client record. Which home teaching best matches a toddler?",
-    "rationale": "Toddler safety is poisons, falls, and never alone in water. Small batteries and magnets are not toys.",
+    "rationale": "Toddler home teaching is to lock up medicines and cleaners and to watch for climbs off furniture. A toddler is not left alone in the bath because a parent can hear the water. Child-resistant caps on a low shelf do not replace a lock. A proper car seat is used on every trip, including a short one. Takeaway: Toddler safety teaching covers locked poisons, climbs, constant supervision in water, and a car seat every trip.",
     "type": "multiple-choice",
     "options": [
       {
         "id": "a",
         "text": "Lock up medicines and cleaners, and watch for climbs off furniture.",
-        "rationale": "Toddlers poison themselves with pretty bottles and fall from furniture."
+        "rationale": "Locking medicines and cleaners, and watching for climbs off furniture, matches how toddlers are injured at home."
       },
       {
         "id": "b",
         "text": "The toddler can be left alone in the bath if the parent can hear the water.",
-        "rationale": "A toddler is never left alone in water."
+        "rationale": "Hearing a child matters when an adult is in the room. A toddler is not left alone in the bath because the parent can hear the water."
       },
       {
         "id": "c",
-        "text": "Small magnets and button batteries are safe toys.",
-        "rationale": "Those are surgical emergencies if swallowed."
+        "text": "Leave medicines in child-resistant bottles on a low shelf, because the cap is the protection.",
+        "rationale": "A child-resistant cap slows some children and is reasonable on a bottle that is stored up and locked. A low open shelf is still in reach, so the cap is not the protection by itself."
       },
       {
         "id": "d",
         "text": "A car seat is optional if the trip is short.",
-        "rationale": "A proper seat is every trip."
+        "rationale": "A proper car seat is used on every trip. A short distance is not a reason to skip it. The seat is optional only when the child has outgrown it under the law for that seat, which is not this teaching."
       }
     ],
     "correct": "a"
@@ -415,28 +415,28 @@
       "sleep"
     ],
     "stem": "The nurse is caring for this client. A parent asks how a new baby should sleep at home. Which answer is best?",
-    "rationale": "Safe sleep is on the back, in a bare crib, ideally in the parent's room. Stomach, soft bedding, and an adult bed are the risks.",
+    "rationale": "A new baby sleeps on the back, in a bare crib, in the parent's room, with no pillows or loose blankets. Stomach sleep because the baby likes it raises risk. An adult bed with a quilt is a soft surface with loose bedding. A car seat is for travel, not the surface for all overnight sleep. Takeaway: Safe sleep is on the back, on a bare firm surface, for every sleep.",
     "type": "multiple-choice",
     "options": [
       {
         "id": "a",
         "text": "On the back, in a bare crib, in the parent's room, with no pillows or loose blankets.",
-        "rationale": "Back, alone, bare surface. That is the safe-sleep teaching."
+        "rationale": "Back sleeping, a bare crib, and the parent's room, with no pillows or loose blankets, is the safe-sleep teaching."
       },
       {
         "id": "b",
         "text": "On the stomach, because babies like it.",
-        "rationale": "Stomach sleep raises the risk. Liking it is not the rule."
+        "rationale": "Stomach sleep raises the risk of sleep-related death. A baby who seems to prefer the stomach is still placed on the back for sleep."
       },
       {
         "id": "c",
         "text": "In the parents' bed with a quilt every night.",
-        "rationale": "A soft adult bed with loose bedding is not the safe place."
+        "rationale": "A soft adult bed with a quilt is not the safe sleep place. Room-sharing without bed-sharing is the teaching."
       },
       {
         "id": "d",
         "text": "In a car seat for all overnight sleep.",
-        "rationale": "A car seat is for travel, not the all-night sleep surface."
+        "rationale": "A car seat is for travel. It is not the surface for all overnight sleep. A short supervised ride is a different situation."
       }
     ],
     "correct": "a"
@@ -450,29 +450,29 @@
     "tags": [
       "inhaler"
     ],
-    "stem": "The nurse is caring for this client. A school-age child uses a reliever inhaler and an inhaled steroid. Which teaching is correct?",
-    "rationale": "Reliever first, steroid second, rinse after. Do not swap their jobs or stop the controller on a good day.",
+    "stem": "The nurse is caring for this client. A school-age child uses a reliever inhaler and an inhaled steroid. Which teaching is best?",
+    "rationale": "When the reliever and the inhaled steroid are both due, the reliever is used first, then the steroid, and the mouth is rinsed after the steroid. The steroid is not the drug for sudden wheezing. Using the steroid first and rinsing before it does not open the airway for the dose or clear steroid from the mouth. Stopping both inhalers on the first morning the child feels well drops the controller. Takeaway: Reliever first, steroid second, rinse after, and do not stop the controller on a good morning.",
     "type": "multiple-choice",
     "options": [
       {
         "id": "a",
         "text": "Use the reliever first when both are due, then the steroid, and rinse the mouth after the steroid.",
-        "rationale": "The airway opens, then the steroid lands, and the mouth is rinsed to limit thrush."
+        "rationale": "The reliever opens the airway so the steroid can land, and the mouth is rinsed after the steroid to limit thrush."
       },
       {
         "id": "b",
-        "text": "Use the steroid for sudden wheezing and skip the reliever.",
-        "rationale": "The steroid is not the rescue drug."
+        "text": "Use the steroid inhaler for sudden wheezing and skip the reliever inhaler.",
+        "rationale": "The steroid is the controller, not the rescue drug. The reliever is the inhaler for sudden wheezing. Skipping it leaves the tight airway untreated."
       },
       {
         "id": "c",
-        "text": "Share the inhaler with a sibling who coughs.",
-        "rationale": "Inhalers are not shared."
+        "text": "Use the steroid first to prevent wheezing, and rinse the mouth before the steroid instead of after.",
+        "rationale": "Rinsing before the steroid does not clear medicine from the mouth. The rinse that limits thrush comes after the steroid, and the reliever comes first when both are due."
       },
       {
         "id": "d",
-        "text": "Stop both drugs the first day the child feels well.",
-        "rationale": "Controller medicine is not stopped on a good morning."
+        "text": "Stop both the reliever and the steroid on the first morning the child feels well.",
+        "rationale": "Controller medicine is not stopped on the first morning the child feels well. A planned step-down is a prescriber decision after the child has been stable, not a good-morning stop."
       }
     ],
     "correct": "a"
@@ -487,33 +487,33 @@
       "development"
     ],
     "stem": "A 15-year-old is in clinic with a parent. Which actions should the nurse include for this age? Select all that apply.",
-    "rationale": "Talk to the adolescent, allow private time, and ask about real risks. Do not use preschool language or promise secrecy you cannot keep.",
+    "rationale": "A 15-year-old is spoken to directly, offered private time for questions that are hard to ask in front of a parent, and asked about mood, driving, and substances without a shutting-down speech. Directing the health questions only to the parent and letting the adolescent add something at the end makes the visit about the parent. A promise that nothing will ever be shared, including a plan to die, cannot be kept. Takeaway: Talk with the adolescent, allow private time, and do not promise secrecy about danger.",
     "type": "sata",
     "options": [
       {
         "id": "a",
         "text": "Speak to the adolescent, not only to the parent.",
-        "rationale": "Identity and privacy matter. The adolescent is the client too."
+        "rationale": "The adolescent is the client too. Speaking to the adolescent, not only to the parent, matches the privacy and identity of this age."
       },
       {
         "id": "b",
         "text": "Offer private time for questions the adolescent may not ask in front of a parent.",
-        "rationale": "Some topics need the parent to step out, within the law."
+        "rationale": "Some topics need the parent to step out, within the law. Private time is offered for questions the adolescent may not ask in front of a parent."
       },
       {
         "id": "c",
-        "text": "Use the same words you would use for a 4-year-old.",
-        "rationale": "The language has to match a teenager."
+        "text": "Direct the health questions to the parent and let the adolescent add anything at the end.",
+        "rationale": "The parent has a role, and a parent summary at the end is reasonable. Saving the adolescent for the end means the visit is about the parent."
       },
       {
         "id": "d",
         "text": "Promise that nothing they say will ever be shared, including a plan to die.",
-        "rationale": "You cannot promise secrecy about danger."
+        "rationale": "Confidentiality has limits. A promise that nothing will ever be shared, including a plan to die, cannot be kept. Privacy for ordinary questions is a different agreement."
       },
       {
         "id": "e",
         "text": "Ask about mood, driving, and substances without a speech that shuts them down.",
-        "rationale": "Those are the risks of this age, asked with respect."
+        "rationale": "Mood, driving, and substances are the risks of this age. They are asked with respect, not as a speech that shuts the adolescent down."
       }
     ],
     "correct": [
@@ -531,29 +531,29 @@
     "tags": [
       "play"
     ],
-    "stem": "A hospitalized toddler will not sit for a long explanation of an IV. Which approach should the nurse use?",
-    "rationale": "Toddlers learn in play and in short truths. They do not sign consents or absorb lectures.",
+    "stem": "A hospitalized toddler will not sit for a long explanation of an IV. Which approach is best for the nurse to use?",
+    "rationale": "A hospitalized toddler who will not sit for a long explanation gets a short truthful sentence and a similar safe object to handle in play. Holding the child still and finishing before the child can look at the tubing removes that preparation. Saying it will hurt for a second is honest, and a parent-level explanation is too long for the child to use. The parent can help explain, and placing the line with no warning still frightens the child. Takeaway: Toddlers get a short truth and a safe object to handle, not a parent-length talk or a surprise stick.",
     "type": "multiple-choice",
     "options": [
       {
         "id": "a",
         "text": "Use a short truthful sentence and let the child handle a similar safe object in play.",
-        "rationale": "Play and a short truth match a toddler. A lecture does not."
+        "rationale": "A short truthful sentence and a similar safe object in play match how a toddler prepares. A lecture does not."
       },
       {
         "id": "b",
-        "text": "Explain cellular fluid shifts for ten minutes.",
-        "rationale": "That explanation is for an adult."
+        "text": "Give one short truthful sentence, then hold the child still and finish before the child can look at the tubing.",
+        "rationale": "Holding still for the moment of the stick can be necessary. The preparation is still the short truth and a safe object, not a surprise finish before the child looks."
       },
       {
         "id": "c",
-        "text": "Tell the child the IV is a punishment for crying.",
-        "rationale": "An IV is not a punishment."
+        "text": "Tell the child it will hurt for a second, and explain the reason in the same detail used for the parent.",
+        "rationale": "Honest words about a brief hurt are right. A parent-level explanation is reasonable for the guardian. The toddler gets the short version and a similar safe object."
       },
       {
         "id": "d",
-        "text": "Ask the toddler to sign the consent.",
-        "rationale": "A toddler does not consent. The guardian does, unless it is an emergency with no guardian."
+        "text": "Have the parent explain it later, and place the intravenous line now without telling the child what is about to happen.",
+        "rationale": "A fuller talk with the parent afterward is reasonable. The child still hears a short truth first. Placing the line with no warning frightens the child."
       }
     ],
     "correct": "a"
@@ -567,29 +567,29 @@
     "tags": [
       "culture"
     ],
-    "stem": "The nurse is caring for a client who says a traditional food is part of healing. The food is not dangerous with the current plan. What should the nurse do?",
-    "rationale": "Ask first. If the practice is safe, support it. Forbid only what actually conflicts with the plan, and explain that part.",
+    "stem": "The nurse is caring for a client who says a traditional food is part of healing. The food is not dangerous with the current plan. What is the best action for the nurse?",
+    "rationale": "When a client says a traditional food is part of healing and the food does not conflict with the plan, the nurse asks how it is used and supports it. Stopping it for the hospital stay and resuming it at home adds a restriction the treatment does not require. Supporting the food and also adding a home herbal product without a medicine check can create an interaction. Charting the preference and leaving the tray and the conversation unchanged records the topic without answering it. Takeaway: Ask how a safe traditional food is used, and support it when it does not conflict with the plan.",
     "type": "multiple-choice",
     "options": [
       {
         "id": "a",
         "text": "Ask how the food is used and support it if it does not conflict with the treatment.",
-        "rationale": "Curiosity comes before a ban. A safe practice can stay."
+        "rationale": "Curiosity comes before a ban. A food that does not conflict with the treatment can stay, once the nurse knows how it is used."
       },
       {
         "id": "b",
-        "text": "Forbid every traditional food on principle.",
-        "rationale": "A blanket ban is not care."
+        "text": "Ask the client to stop the food during the hospital stay and resume it at home, even though it does not conflict with the plan.",
+        "rationale": "A pause is reasonable when a food conflicts with treatment. This food does not, so saving it for home is an extra restriction."
       },
       {
         "id": "c",
-        "text": "Laugh and tell the client the belief is silly.",
-        "rationale": "Mocking a belief breaks trust."
+        "text": "Support the food and also add the home herbal product without checking the current medicines.",
+        "rationale": "Supporting the food that does not conflict is right. An herbal product can be reasonable after a pharmacist or the provider has reviewed it. Adding it without that check can interact with the medicines."
       },
       {
         "id": "d",
-        "text": "Hide the usual hospital meal and say nothing.",
-        "rationale": "Silence is not a cultural assessment."
+        "text": "Note the preference in the chart and leave the tray and the conversation unchanged.",
+        "rationale": "Charting alone is reasonable for a preference the client did not ask to practice. Here the client brought the food up, so the nurse asks and supports it if it is safe."
       }
     ],
     "correct": "a"
@@ -603,29 +603,29 @@
     "tags": [
       "activity"
     ],
-    "stem": "The nurse is caring for an older client who takes a night sedative and has fallen once at home. Which teaching should the nurse include?",
-    "rationale": "A night sedative raises fall risk. The client calls for help before getting up, and the provider reviews the medicine. The client does not stop every drug alone or take a larger dose.",
+    "stem": "The nurse is caring for an older client who takes a night sedative and has fallen once at home. Which teaching is best for the nurse to include?",
+    "rationale": "An older client who takes a night sedative and has fallen once needs to call for help before getting up at night, and the provider should review the sedative. Skipping the sedative and the morning blood-pressure pill until the next scheduled visit stops a drug the provider has not held. A night-light helps, and saving the fall for the next routine visit delays the review. Standing up quickly to walk before the drowsy feeling starts is how a sedated client falls. Takeaway: Night sedation plus a fall means help before transfers and a prompt review of the sedative.",
     "type": "multiple-choice",
     "options": [
       {
         "id": "a",
         "text": "Call for help before getting up at night, and ask the provider to review the sedative.",
-        "rationale": "Night sedation plus a prior fall needs a medication review and help with transfers."
+        "rationale": "Night sedation plus a prior fall needs help before getting up and a provider review of the sedative. The client does not manage that change alone."
       },
       {
         "id": "b",
-        "text": "Stop every medicine at home without calling anyone.",
-        "rationale": "Stopping medicines alone can be harmful. The provider reviews them."
+        "text": "Skip the night sedative and the morning blood-pressure pill, then tell the provider at the next scheduled visit.",
+        "rationale": "Holding a sedative for one night and calling promptly can be reasonable. Also stopping the blood-pressure medicine, and waiting for a routine visit, is not the plan."
       },
       {
         "id": "c",
-        "text": "Double the sedative so sleep is deeper and falls stop.",
-        "rationale": "More sedation increases falls."
+        "text": "Keep the same sedative dose, add a night-light, and mention the fall at the next routine visit.",
+        "rationale": "A night-light plus calling for help before getting up is reasonable. The fall and the sedative need a prompt review, not the next routine visit."
       },
       {
         "id": "d",
-        "text": "Sleep on a bare floor so a fall is shorter.",
-        "rationale": "Sleeping on the floor is not the safety plan."
+        "text": "Stand up quickly and walk to the bathroom before the drowsy feeling starts.",
+        "rationale": "Moving before deep sleep can sound practical. Standing quickly is how a sedated client falls. Calling for help and sitting at the edge of the bed first is the safer night plan."
       }
     ],
     "correct": "a"
@@ -640,28 +640,28 @@
       "safety"
     ],
     "stem": "A nurse is teaching a parent to give a liquid medicine with an oral syringe. Place the steps in a safe order.",
-    "rationale": "Read, measure at eye level, give upright along the cheek, and store it out of reach. A syringe left full on a table is a poisoning.",
+    "rationale": "Liquid medicine is given by reading the label and the ordered dose, drawing to the line at eye level, giving it slowly along the side of the cheek with the child upright, and storing it where a child cannot reach. Drawing before reading the label can measure the wrong drug. A syringe that is not at eye level misreads the volume. Giving it while the child is flat raises choking risk. Leaving it in a cup that looks like juice is a poisoning setup. Takeaway: Read the label, measure at eye level, give upright along the cheek, and store the medicine out of reach.",
     "type": "ordered-response",
     "options": [
       {
         "id": "read",
         "text": "Read the label and the ordered dose.",
-        "rationale": "The right drug and dose come before the syringe is filled."
+        "rationale": "The label and the ordered dose are read before the syringe is filled. Measuring first can deliver the wrong drug or the wrong amount."
       },
       {
         "id": "draw",
         "text": "Draw the dose to the line, at eye level.",
-        "rationale": "Eye level avoids a wrong volume."
+        "rationale": "The dose is drawn to the line at eye level so the volume is not misread. A glance from above is how a wrong volume is given. This step follows the label check."
       },
       {
         "id": "child",
         "text": "Give it slowly along the side of the cheek, with the child upright.",
-        "rationale": "Upright and along the cheek lowers choking."
+        "rationale": "The dose is given slowly along the side of the cheek with the child upright so it is less likely to be choked on. This comes after the syringe is filled, not before the dose is measured."
       },
       {
         "id": "store",
         "text": "Recap and store it where a child cannot reach, not in a cup that looks like juice.",
-        "rationale": "Pretty liquids are a poisoning risk."
+        "rationale": "The medicine is recapped and stored where a child cannot reach it, not in a cup that looks like juice. A full syringe left on a table is a poisoning risk after the dose is given."
       }
     ],
     "correct": [
