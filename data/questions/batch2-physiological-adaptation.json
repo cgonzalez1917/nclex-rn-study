@@ -1278,16 +1278,16 @@
     "difficulty": 5,
     "specialty": "critical-care",
     "stem": "A monitored client becomes unresponsive. There is no pulse and no normal breathing, and the monitor shows ventricular fibrillation. Place the actions in order, first to last.",
-    "rationale": "No pulse and ventricular fibrillation is a shockable arrest. Help and the defibrillator are called, compressions start, and a shock is given as soon as the rhythm is confirmed and the device is ready. A pulse check of 30 seconds delays everything. The client is not given a drink.",
+    "rationale": "No pulse and ventricular fibrillation is a shockable arrest. Help is called and the defibrillator is sent for, the breathing and pulse check takes no more than 10 seconds, compressions start, and a shock is given as soon as the rhythm is confirmed and the device is ready. A pulse check of 30 seconds delays everything. The client is not given a drink.",
     "options": [
       {
         "id": "confirm",
-        "text": "Confirm unresponsiveness, no pulse, and no normal breathing.",
-        "rationale": "The monitor is not enough. A quick pulse check confirms arrest."
+        "text": "Check responsiveness, then check breathing and the pulse for no more than 10 seconds.",
+        "rationale": "The monitor is not enough. The breathing and pulse check takes no more than 10 seconds."
       },
       {
         "id": "call",
-        "text": "Call for help and the defibrillator.",
+        "text": "Shout for help and have someone bring the defibrillator.",
         "rationale": "A shockable rhythm needs a defibrillator and more hands."
       },
       {

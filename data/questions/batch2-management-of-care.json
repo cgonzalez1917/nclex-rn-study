@@ -1712,12 +1712,12 @@
     "subcategory": "management-of-care",
     "difficulty": 4,
     "specialty": "critical-care",
-    "stem": "A disaster has just been declared and the emergency department is receiving people. For each role, select every duty that applies to that person right now. More than one duty may apply.",
-    "rationale": "In a disaster, people do the work they are prepared for. The RN sorts and reassesses. The assistive person carries messages and transports stable walking people. Nobody ignores a person who stops breathing.",
+    "stem": "A disaster has just been declared and the emergency department is receiving people. An experienced RN is leading triage. For each person, select every duty that applies right now. More than one duty may apply.",
+    "rationale": "In a disaster, an experienced RN leads triage and reassesses people whose condition changes. Everyone else works under the facility disaster plan and the directions they are given. Nobody ignores a person who stops breathing.",
     "columns": [
       {
         "id": "sort",
-        "text": "Help with initial sorting using directions already given"
+        "text": "Triage arriving people, or help with it only as the triage RN directs"
       },
       {
         "id": "re",
@@ -1729,24 +1729,24 @@
       },
       {
         "id": "transport",
-        "text": "Transport a stable walking person along a directed route"
+        "text": "Carry out assigned tasks under the facility disaster plan"
       }
     ],
     "rows": [
       {
         "id": "rn",
         "text": "Experienced emergency RN",
-        "rationale": "The RN can sort and can reassess a breathing change. The RN does not ignore an arrest."
+        "rationale": "An experienced RN leads triage and reassesses people whose breathing changes. The RN does not ignore an arrest."
       },
       {
         "id": "uap",
-        "text": "Assistive person who has been told the route to the minor-care area",
-        "rationale": "Transport of a stable walking person and carrying out a directed task fit. Independent sorting and ignoring an arrest do not."
+        "text": "Assistive person assigned to the disaster response",
+        "rationale": "Assistive personnel do the tasks the facility disaster plan and the triage RN assign. They do not triage on their own."
       },
       {
         "id": "new",
         "text": "Nurse who arrived from home and has not been briefed",
-        "rationale": "An unbriefed nurse gets directions before an independent assignment, and still responds if someone stops breathing or breathing changes. That is two duties: get briefed, and reassess a breathing change rather than walk past it."
+        "rationale": "A nurse who has not been briefed gets directions under the disaster plan before working independently, and still responds if someone stops breathing or breathing changes."
       }
     ],
     "correct": {

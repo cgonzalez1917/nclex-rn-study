@@ -50,12 +50,12 @@
         [
           "Hemoglobin",
           "7.4 g/dL",
-          "13.0 to 17.0"
+          "14.0 to 18.0"
         ],
         [
           "BUN",
           "34 mg/dL",
-          "7 to 20"
+          "10 to 20"
         ],
         [
           "Platelets",
@@ -144,7 +144,7 @@
         },
         {
           "id": "r3",
-          "text": "Hemoglobin 7.4 g/dL on a report whose range starts at 13",
+          "text": "Hemoglobin 7.4 g/dL on a report whose range starts at 14",
           "rationale": "This hemoglobin is far below the range printed on the report."
         },
         {

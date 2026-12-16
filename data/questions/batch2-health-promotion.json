@@ -112,7 +112,7 @@
     "difficulty": 3,
     "specialty": "maternity",
     "stem": "At a 30-week prenatal visit, the fundal height measures 23 cm. The dates have been consistent with an early ultrasound. What should the nurse do?",
-    "rationale": "Between about 20 and 36 weeks, fundal height in centimeters is usually close to the weeks of gestation, often within about 3 cm. A gap this large needs follow-up for dating, fluid, or growth. The nurse does not ignore it because the client feels movement.",
+    "rationale": "Between about 18 and 30 weeks, fundal height in centimeters is usually close to the weeks of gestation, give or take about 2 cm. A gap this large needs follow-up for dating, fluid, or growth. The nurse does not ignore it because the client feels movement.",
     "options": [
       {
         "id": "a",
@@ -318,7 +318,7 @@
     "difficulty": 1,
     "specialty": "peds",
     "stem": "Which statement about an infant's fontanelles should the nurse teach?",
-    "rationale": "The posterior fontanelle closes in the first few months. The anterior fontanelle stays open through infancy and often closes in the second year. A bulging fontanelle when the infant is quiet, or a sunken one with poor feeding, needs a report. Exact closure months vary.",
+    "rationale": "The posterior fontanelle closes by about 2 to 3 months. The anterior fontanelle usually closes between about 12 and 18 months. A bulging fontanelle when the infant is quiet, or a sunken one with poor feeding, needs a report. Exact timing varies from infant to infant.",
     "options": [
       {
         "id": "a",
@@ -559,7 +559,7 @@
     "difficulty": 3,
     "specialty": "peds",
     "stem": "A parent describes a 9-month-old. Select the reports that should be evaluated further.",
-    "rationale": "By 9 months most infants sit without support, babble, and turn to sound. Not sitting even with support, and not responding to sound, need a closer look. Peekaboo and a raking grasp fit this age.",
+    "rationale": "By 9 months most infants sit without support, babble, and look when their name is called. Not sitting even with support, and not responding to sound, need a closer look. Peekaboo and a raking grasp fit this age.",
     "segments": [
       {
         "text": "The parent says the baby ",
@@ -573,9 +573,9 @@
       },
       {
         "id": "s2",
-        "text": "does not turn toward a loud sound or a parent's voice, ",
+        "text": "does not look up when a parent calls the baby's name, ",
         "selectable": true,
-        "rationale": "Not responding to sound needs a hearing check. It is not explained as shyness."
+        "rationale": "Not responding to their name by 9 months needs a closer look, including hearing. It is not explained as shyness."
       },
       {
         "id": "s3",
@@ -830,12 +830,12 @@
     "difficulty": 3,
     "specialty": "maternity",
     "stem": "A 38-year-old client who smokes cigarettes asks for a combined estrogen-progestin pill. Which response is best?",
-    "rationale": "Combined hormonal methods raise clot risk, and that risk is higher with age over 35 plus smoking. The nurse does not start that pill as if it were risk-free. A method without estrogen can be discussed, and condoms still matter if sexually transmitted infections are a concern.",
+    "rationale": "Combined hormonal methods raise clot risk, and that risk is higher in smokers aged 35 or older. The nurse does not start that pill as if it were risk-free. A method without estrogen can be discussed, and condoms still matter if sexually transmitted infections are a concern.",
     "options": [
       {
         "id": "a",
         "text": "Explain that a combined estrogen pill is a poor fit with smoking at this age, and ask the provider about a method without estrogen.",
-        "rationale": "Age over 35 plus smoking is a widely accepted reason to avoid combined estrogen methods. Another effective method can still be offered."
+        "rationale": "Smoking at age 35 or older is a widely accepted reason to avoid combined estrogen methods. Another effective method can still be offered."
       },
       {
         "id": "b",

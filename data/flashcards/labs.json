@@ -1,7 +1,7 @@
 [
   {"id": "lab-sodium", "deck": "labs", "title": "Sodium", "lines": [
     {"label": "Adult reference range", "text": "135 to 145 mEq/L. The report's range wins if it differs."},
-    {"label": "Nursing notes", "text": "Low sodium can cause confusion and seizures. High sodium goes with dehydration. For long-standing hyponatremia, a cautious ceiling is a rise of no more than 8 mEq/L in 24 hours, because faster correction can cause osmotic demyelination. Some guidance allows up to 10 mEq/L in the first day when that risk is lower. Follow the ordered rate."}
+    {"label": "Nursing notes", "text": "Low sodium can cause confusion and seizures. High sodium goes with dehydration. Sodium is raised slowly, generally by no more than 8 to 10 mEq/L in 24 hours, and by about 8 mEq/L or less in clients at high risk of osmotic demyelination, because a faster rise can injure the brain. Follow the ordered rate."}
   ]},
   {"id": "lab-potassium", "deck": "labs", "title": "Potassium", "lines": [
     {"label": "Adult reference range", "text": "3.5 to 5.0 mEq/L is the range used on this site. Some references use an upper limit of 5.1 or 5.2. Follow the printed range."},
@@ -12,7 +12,7 @@
     {"label": "Nursing notes", "text": "Chloride often moves with sodium and with acid-base balance. Interpret it with the full chemistry panel."}
   ]},
   {"id": "lab-bun", "deck": "labs", "title": "Blood urea nitrogen", "lines": [
-    {"label": "Adult reference range", "text": "About 7 to 20 mg/dL."},
+    {"label": "Adult reference range", "text": "10 to 20 mg/dL is the range used on this site. The report's range wins if it differs."},
     {"label": "Nursing notes", "text": "It rises with dehydration, high protein breakdown, and kidney trouble. Compare it with creatinine."}
   ]},
   {"id": "lab-creatinine", "deck": "labs", "title": "Creatinine", "lines": [
@@ -24,27 +24,27 @@
     {"label": "Nursing notes", "text": "Under about 70 is treated as low, especially if the client is shaky or confused. Very high glucose with ketones or dehydration is an emergency."}
   ]},
   {"id": "lab-calcium", "deck": "labs", "title": "Calcium", "lines": [
-    {"label": "Adult reference range", "text": "About 8.5 to 10.5 mg/dL for total calcium."},
+    {"label": "Adult reference range", "text": "9 to 10.5 mg/dL is the range used on this site for total calcium. The report's range wins if it differs."},
     {"label": "Nursing notes", "text": "Low calcium causes tingling, cramps, and a positive Chvostek or Trousseau sign. It is a risk after thyroid surgery and in pancreatitis."}
   ]},
   {"id": "lab-magnesium", "deck": "labs", "title": "Magnesium", "lines": [
-    {"label": "Adult reference range", "text": "1.5 to 2.5 mEq/L is a commonly taught adult range. Published ranges differ, and some laboratories report mg/dL instead. Follow the printed range and unit."},
+    {"label": "Adult reference range", "text": "1.8 to 2.6 mEq/L is the adult range used on this site. Published ranges differ, and some laboratories report mg/dL instead. Follow the printed range and unit."},
     {"label": "Nursing notes", "text": "Low magnesium worsens low potassium and irritability of the heart. High levels from a preeclampsia infusion are judged by reflexes, breathing, and urine, not by one number alone."}
   ]},
   {"id": "lab-phosphate", "deck": "labs", "title": "Phosphate", "lines": [
-    {"label": "Adult reference range", "text": "About 2.5 to 4.5 mg/dL."},
+    {"label": "Adult reference range", "text": "3.0 to 4.5 mg/dL is the adult range used on this site."},
     {"label": "Nursing notes", "text": "It often falls during refeeding. It rises in kidney failure. Phosphate binders are given with meals when ordered."}
   ]},
   {"id": "lab-wbc", "deck": "labs", "title": "White blood cells", "lines": [
-    {"label": "Adult reference range", "text": "About 4,500 to 11,000 per mm3."},
+    {"label": "Adult reference range", "text": "5,000 to 10,000 per mm3 is the adult range used on this site."},
     {"label": "Nursing notes", "text": "A high count can mean infection or stress. A very low count raises infection risk. Look at the neutrophil count, not only the total."}
   ]},
   {"id": "lab-hemoglobin", "deck": "labs", "title": "Hemoglobin", "lines": [
-    {"label": "Adult reference range", "text": "About 13.5 to 17.5 g/dL for men and 12.0 to 16.0 g/dL for women. Labs vary."},
+    {"label": "Adult reference range", "text": "14 to 18 g/dL for adult men and 12 to 16 g/dL for adult women. Labs vary, so the report wins."},
     {"label": "Nursing notes", "text": "Low hemoglobin causes fatigue, fast pulse, and shortness of breath. A sudden drop suggests bleeding."}
   ]},
   {"id": "lab-hematocrit", "deck": "labs", "title": "Hematocrit", "lines": [
-    {"label": "Adult reference range", "text": "Roughly 41 to 50 percent for men and 36 to 46 percent for women. It is about three times the hemoglobin."},
+    {"label": "Adult reference range", "text": "42 to 52 percent for adult men and 37 to 47 percent for adult women. It is about three times the hemoglobin."},
     {"label": "Nursing notes", "text": "It falls with bleeding and rises with dehydration. Interpret it with hemoglobin and the client's fluid status."}
   ]},
   {"id": "lab-platelets", "deck": "labs", "title": "Platelets", "lines": [
@@ -52,19 +52,13 @@
     {"label": "Nursing notes", "text": "Low platelets raise bleeding risk. Use a soft toothbrush and avoid unnecessary sticks. A sharp drop on heparin can be heparin-induced thrombocytopenia."}
   ]},
   {"id": "lab-inr", "deck": "labs", "title": "INR", "lines": [
-    {"label": "Adult reference range", "text": "About 0.8 to 1.1 when not on warfarin. A common warfarin target is 2 to 3."},
+    {"label": "Adult reference range", "text": "About 0.8 to 1.2 when not on warfarin. A common warfarin target is 2 to 3."},
     {"label": "Nursing notes", "text": "Some mechanical valves use a higher target. Compare the result with this client's goal, not with a universal number."}
   ]},
   {"id": "lab-aptt", "deck": "labs", "title": "aPTT", "lines": [
     {"label": "Adult reference range", "text": "Read an untreated aPTT per the lab reference range. On unfractionated heparin, a therapeutic aPTT is about 1.5 to 2.5 times the control, often around 60 to 80 seconds, and the seconds depend on the lab."},
     {"label": "Nursing notes", "text": "Bleeding is assessed in the client, not only on the slip. Follow the heparin protocol on the unit."}
-  ],
-    "sources": [
-      {
-        "label": "Saunders Q&A Review for the NCLEX-RN Examination, 9th ed. (ISBN 978-0323932530)",
-        "isbn": "978-0323932530"
-      }
-    ]},
+  ]},
   {"id": "lab-digoxin", "deck": "labs", "title": "Digoxin level", "lines": [
     {"label": "Adult reference range", "text": "The therapeutic serum level is 0.5 to 2.0 ng/mL. When digoxin is used for heart failure, the target is often kept at the lower end of that range."},
     {"label": "Nursing notes", "text": "Check the apical pulse for a full minute. Hold the dose and notify the provider if it is under 60 bpm in an adult. Draw the level at the time the lab requests, often just before a dose or at least 6 hours after one."}
@@ -73,34 +67,19 @@
       {
         "label": "DailyMed digoxin tablet label",
         "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5b2d10d0-6e9d-4c39-a025-6b2f30ff6243"
-      },
-      {
-        "label": "Saunders Q&A Review for the NCLEX-RN Examination, 9th ed. (ISBN 978-0323932530)",
-        "isbn": "978-0323932530"
       }
+      
     ]},
   {"id": "lab-lithium", "deck": "labs", "title": "Lithium level", "lines": [
     {"label": "Adult reference range", "text": "The maintenance therapeutic level is 0.6 to 1.2 mEq/L."},
     {"label": "Nursing notes", "text": "Draw the level about 12 hours after a dose. Coarse tremor, vomiting, and confusion suggest toxicity. Dehydration raises the level."}
-  ],
-    "sources": [
-      {
-        "label": "Saunders Q&A Review for the NCLEX-RN Examination, 9th ed. (ISBN 978-0323932530)",
-        "isbn": "978-0323932530"
-      }
-    ]},
+  ]},
   {"id": "lab-phenytoin", "deck": "labs", "title": "Phenytoin level", "lines": [
     {"label": "Adult reference range", "text": "The therapeutic level is 10 to 20 mcg/mL."},
     {"label": "Nursing notes", "text": "Low albumin changes how a total level should be read. Unsteady gait suggests a high level. A rash is reported at once."}
-  ],
-    "sources": [
-      {
-        "label": "Saunders Q&A Review for the NCLEX-RN Examination, 9th ed. (ISBN 978-0323932530)",
-        "isbn": "978-0323932530"
-      }
-    ]},
+  ]},
   {"id": "lab-abg", "deck": "labs", "title": "Arterial blood gas", "lines": [
-    {"label": "Adult reference range", "text": "pH 7.35 to 7.45, PaCO2 35 to 45 mm Hg, HCO3 22 to 26 mEq/L, PaO2 80 to 100 mm Hg."},
+    {"label": "Adult reference range", "text": "pH 7.35 to 7.45, PaCO2 35 to 45 mm Hg, HCO3 21 to 28 mEq/L, PaO2 80 to 100 mm Hg."},
     {"label": "Nursing notes", "text": "If the pH is low and the bicarbonate is low, think metabolic acidosis. If the pH is low and the carbon dioxide is high, think respiratory acidosis. The other gas value shows compensation."}
   ]},
   {"id": "lab-spo2", "deck": "labs", "title": "Oxygen saturation", "lines": [
@@ -112,7 +91,7 @@
     {"label": "Nursing notes", "text": "It reflects about 3 months. Many nonpregnant adults with diabetes aim under 7 percent unless hypoglycemia or frailty changes the goal."}
   ]},
   {"id": "lab-bnp", "deck": "labs", "title": "BNP", "lines": [
-    {"label": "Adult reference range", "text": "A higher BNP supports heart failure when the clinical picture supports it. Cutoffs differ by assay, age, and kidney function, so use the range on the report. Do not memorize one fixed cutoff."},
+    {"label": "Adult reference range", "text": "A BNP under 100 pg/mL makes heart failure unlikely, and a higher BNP supports heart failure when the clinical picture fits. Cutoffs can differ by assay, age, and kidney function, so use the range on the report."},
     {"label": "Nursing notes", "text": "Kidney failure can raise the value, and obesity can lower it. Use the result with the exam and the range printed on the report."}
   ]},
   {"id": "lab-troponin", "deck": "labs", "title": "Troponin", "lines": [
@@ -120,7 +99,7 @@
     {"label": "Nursing notes", "text": "A rising troponin means myocardial injury. Chest pain with a rising value needs urgent cardiac care. One normal value very early does not always rule out injury."}
   ]},
   {"id": "lab-lipids", "deck": "labs", "title": "Lipids", "lines": [
-    {"label": "Adult reference range", "text": "Total cholesterol under 200 mg/dL is the usual desirable figure. Triglycerides under 150 mg/dL are desirable. LDL goals depend on risk."},
+    {"label": "Adult reference range", "text": "Total cholesterol under 200 mg/dL is the usual desirable figure. A commonly used adult reference is 40 to 160 mg/dL for men and 35 to 135 mg/dL for women. LDL goals depend on risk."},
     {"label": "Nursing notes", "text": "A client with known heart disease often has a lower LDL goal than a low-risk adult. The provider sets that goal."}
   ]},
   {"id": "lab-usg", "deck": "labs", "title": "Urine specific gravity", "lines": [
@@ -144,7 +123,7 @@
     {"label": "Nursing notes", "text": "A high TSH with a low free T4 fits hypothyroidism. A low TSH with a high free T4 fits hyperthyroidism. Symptoms and the free hormone still matter."}
   ]},
   {"id": "lab-bilirubin", "deck": "labs", "title": "Total bilirubin", "lines": [
-    {"label": "Adult reference range", "text": "About 0.2 to 1.2 mg/dL."},
+    {"label": "Adult reference range", "text": "0.3 to 1.0 mg/dL is the adult range used on this site."},
     {"label": "Nursing notes", "text": "A high bilirubin causes jaundice. In newborns, follow the nursery curve rather than the adult range. Check the direct and indirect split when the cause is unclear."}
   ]}
 ]

@@ -277,7 +277,7 @@
     "difficulty": 3,
     "specialty": "maternity",
     "stem": "The nurse is caring for a client on terbutaline for preterm contractions who has an order to hold the drug if the pulse is above 120 or if chest pain or shortness of breath appears. The pulse is 136 and the client is short of breath. What should the nurse do?",
-    "rationale": "The order already gives the hold point. A pulse of 136 plus shortness of breath means the dose is held and the provider is told. Hold the dose when the written order's pulse limit or a new breathing problem is met. Terbutaline is not used for prolonged tocolysis beyond 48 to 72 hours, and it is not used as outpatient maintenance tocolysis. The nurse does not speed the infusion to stop contractions faster.",
+    "rationale": "The order already gives the hold point. A pulse of 136 plus shortness of breath means the dose is held and the provider is told. Hold the dose when the written order's pulse limit or a new breathing problem is met. A boxed warning says injectable terbutaline should not be used for tocolysis beyond 48 to 72 hours and oral terbutaline should not be used for tocolysis. Neither is used for maintenance tocolysis at home or as an outpatient. The nurse does not speed the infusion to stop contractions faster.",
     "options": [
       {
         "id": "a",
@@ -803,13 +803,7 @@
         "glu",
         "k"
       ]
-    },
-    "sources": [
-      {
-        "label": "Saunders Q&A Review for the NCLEX-RN Examination, 9th ed. (ISBN 978-0323932530)",
-        "isbn": "978-0323932530"
-      }
-    ]
+    }
   },
   {
     "id": "b2-pharm-21",
@@ -916,7 +910,7 @@
     "difficulty": 4,
     "specialty": "critical-care",
     "stem": "A dopamine infusion has infiltrated. The forearm is pale, cold, and swollen, and the client reports burning. Which actions, condition, and parameters should the nurse choose?",
-    "rationale": "A vasopressor leaking into tissue is extravasation. The infusion stops. The catheter is left in place so an antidote can be given into the site if the provider orders it. The nurse does not flush more dopamine through the swollen site.",
+    "rationale": "A vasopressor leaking into tissue is extravasation. The infusion stops. Do not flush the line. Aspirate any drug left in the catheter if possible, notify the provider, and follow the extravasation protocol. If an antidote is ordered, phentolamine is injected into the affected tissue, not through the catheter.",
     "actions": [
       {
         "id": "a1",
@@ -925,8 +919,8 @@
       },
       {
         "id": "a2",
-        "text": "Leave the catheter in place, notify the provider, and prepare for the ordered antidote into the site.",
-        "rationale": "The line is the route for the antidote, often phentolamine, if the provider orders it. Pulling the line first throws that route away."
+        "text": "Do not flush. Aspirate any drug left in the catheter if possible, notify the provider, and follow the extravasation protocol.",
+        "rationale": "Not flushing keeps more drug out of the tissue. The antidote for dopamine, phentolamine, is injected into the affected tissue, not given through the catheter."
       },
       {
         "id": "a3",

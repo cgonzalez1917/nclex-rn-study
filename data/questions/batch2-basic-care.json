@@ -274,12 +274,12 @@
     "subcategory": "basic-care",
     "difficulty": 2,
     "specialty": "med-surg",
-    "stem": "The nurse is teaching a client about a diabetic exchange plan. Complete the teaching.",
-    "rationale": "An exchange is a measured portion. One starch exchange can replace another starch on the plan. It does not freely replace a concentrated sweet or a large serving of fat. The plan's portions still count.",
+    "stem": "The nurse is teaching a client how to keep carbohydrate intake consistent. Complete the teaching.",
+    "rationale": "Counting carbohydrate and keeping portions consistent help keep glucose steady. One starch serving can replace another with about the same carbohydrate in the planned portion. It does not freely replace a concentrated sweet or a large serving of fat.",
     "parts": [
       {
         "kind": "text",
-        "text": "One starch exchange may be traded for "
+        "text": "One planned starch serving may be traded for "
       },
       {
         "kind": "blank",
@@ -288,13 +288,13 @@
         "options": [
           {
             "id": "starch",
-            "text": "a different starch on the plan, in the listed portion",
-            "rationale": "Exchanges work inside a group. The portion on the list is what keeps the carbohydrate similar."
+            "text": "a different starch food with about the same carbohydrate, in the planned portion",
+            "rationale": "Foods in the same group can be traded when the carbohydrate and the portion are about the same."
           },
           {
             "id": "cake",
             "text": "an unlimited slice of frosted cake",
-            "rationale": "Cake is not a free trade for a measured starch. The sugar and the portion both matter."
+            "rationale": "An unlimited slice of cake is not the same carbohydrate as a planned starch portion."
           },
           {
             "id": "skip",
@@ -314,18 +314,18 @@
         "options": [
           {
             "id": "measure",
-            "text": "keep using the listed portion sizes",
-            "rationale": "The exchange only works if the amount is the amount on the plan."
+            "text": "keep the portion sizes in the meal plan",
+            "rationale": "Carbohydrate stays consistent only if the portion is the planned amount."
           },
           {
             "id": "double",
             "text": "double every portion on days that feel stressful",
-            "rationale": "Doubling portions is not the exchange system. Stress does not cancel the carbohydrate count."
+            "rationale": "Doubling portions raises the carbohydrate. Stress does not cancel the carbohydrate count."
           },
           {
             "id": "guess",
             "text": "guess portions by hunger only and ignore the list",
-            "rationale": "Hunger is real, and the list is still what makes the exchanges match."
+            "rationale": "Hunger is real, and the planned portions are what keep carbohydrate consistent."
           }
         ]
       },

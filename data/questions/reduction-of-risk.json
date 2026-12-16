@@ -146,8 +146,8 @@
     "options": [
       {
         "id": "a",
-        "text": "Cover the site with a sterile occlusive dressing taped on three sides and call the provider.",
-        "rationale": "Three-sided taping lets air escape so a tension pneumothorax is less likely, while the opening is covered."
+        "text": "Cover the site promptly with a sterile occlusive dressing and call the provider.",
+        "rationale": "An occlusive dressing closes the opening so air is not pulled into the chest. Taping a dressing on three sides is for an open chest wound, not for a chest tube site."
       },
       {
         "id": "b",
@@ -166,7 +166,7 @@
       }
     ],
     "correct": "a",
-    "rationale": "If a chest tube comes out, cover the site with a sterile occlusive dressing taped on three sides and get help. If the drainage system cracks, place the end of the tube in sterile water. Keep the system below the chest. Gentle tidaling can be expected. Continuous bubbling in the water seal suggests a leak.",
+    "rationale": "If a chest tube comes out, cover the site with a sterile occlusive dressing and get help. Taping a dressing on three sides is used for an open chest wound, not for a chest tube that has come out. If the drainage system cracks, place the end of the tube in sterile water. Keep the system below the chest. Gentle tidaling can be expected. Continuous bubbling in the water seal suggests a leak.",
     "specialty": "med-surg"
   },
   {
@@ -300,7 +300,7 @@
       }
     ],
     "correct": "a",
-    "rationale": "A low pH with a low bicarbonate and a normal carbon dioxide is uncompensated metabolic acidosis. Usual adult ranges are pH 7.35 to 7.45, PaCO2 35 to 45 mm Hg, and HCO3 22 to 26 mEq/L.",
+    "rationale": "A low pH with a low bicarbonate and a normal carbon dioxide is uncompensated metabolic acidosis. Usual adult ranges are pH 7.35 to 7.45, PaCO2 35 to 45 mm Hg, and HCO3 21 to 28 mEq/L.",
     "specialty": "med-surg"
   },
   {

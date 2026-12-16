@@ -10,7 +10,7 @@
     "paragraphs": [
       "A lab value is a priority when it can hurt the client before the next routine round. Potassium is the classic. A very high or very low potassium changes the heart. Peaked T waves with a high potassium are not a result you file for later. Sodium extremes change the brain. A falling hemoglobin with a fast heart rate and dizziness is bleeding until proven otherwise, even if the number is not the lowest you have ever seen. Platelets that are very low mean you protect the client from injury and you question intramuscular injections and automatic blood pressures that bruise.",
       "Creatinine that is rising, especially after a new drug or contrast, means the kidneys are in trouble and some doses must change. You do not wait for the client to stop making urine before you tell someone. Glucose that is very low is treated now if the client is sweaty, shaky, or confused. Glucose that is very high is urgent when breathing is deep and the client is dehydrated, not merely because the number looks dramatic on a stable person who just ate.",
-      "On unfractionated heparin, a therapeutic aPTT is about 1.5 to 2.5 times the control, often around 60 to 80 seconds, and the seconds depend on the lab. An untreated aPTT is read per the lab reference range. This site does not teach one troponin cutoff or one vancomycin trough. Those depend on the assay and the protocol. Read the flag on the report and the order. An INR is interpreted against the goal the prescriber set for that warfarin client. A \"critical\" call from the lab is read back, written down, and acted on. The slip in your pocket is not action.",
+      "On unfractionated heparin, a therapeutic aPTT is about 1.5 to 2.5 times the control, often around 60 to 80 seconds, and the seconds depend on the lab. An untreated aPTT is read per the lab reference range. This site does not teach one troponin cutoff. Vancomycin is monitored with the AUC/MIC, target 400 to 600 for serious MRSA infections, per protocol. Read the flag on the report and the order. An INR is interpreted against the goal the prescriber set for that warfarin client. A \"critical\" call from the lab is read back, written down, and acted on. The slip in your pocket is not action.",
       "Traps: treating a hemolyzed potassium as real without a redraw when the client looks fine and the number is impossible, and ignoring a real potassium because you hope it was hemolyzed. If the client has peaked T waves, believe the combination. Also do not compare today's creatinine with a number from two years ago and miss the jump since yesterday."
     ],
     "practice": [
@@ -27,11 +27,8 @@
       {
         "label": "NCSBN public examination outline (2026)",
         "url": "https://www.nclex.com/test-plans"
-      },
-      {
-        "label": "Saunders Q&A Review for the NCLEX-RN Examination, 9th ed. (ISBN 978-0323932530)",
-        "isbn": "978-0323932530"
       }
+      
     ]
   },
   {
@@ -42,7 +39,7 @@
       "abg"
     ],
     "paragraphs": [
-      "Read an arterial blood gas in the same order every time so you do not get lost. Look at the pH first. A low pH is acidosis. A high pH is alkalosis. The ranges most programs teach are a pH of about 7.35 to 7.45, a PaCO2 of about 35 to 45 mm Hg, and a bicarbonate of about 22 to 26 mEq/L. If the report prints different ranges, use those. Then ask which side matches the pH. If the carbon dioxide is the one that explains the pH, the problem is respiratory. If the bicarbonate explains it, the problem is metabolic.",
+      "Read an arterial blood gas in the same order every time so you do not get lost. Look at the pH first. A low pH is acidosis. A high pH is alkalosis. The ranges most programs teach are a pH of about 7.35 to 7.45, a PaCO2 of about 35 to 45 mm Hg, and a bicarbonate of about 21 to 28 mEq/L. If the report prints different ranges, use those. Then ask which side matches the pH. If the carbon dioxide is the one that explains the pH, the problem is respiratory. If the bicarbonate explains it, the problem is metabolic.",
       "Respiratory acidosis is a low pH with a high carbon dioxide: the client is not blowing off CO2. Think slow breathing, opioids, or severe COPD. Respiratory alkalosis is a high pH with a low carbon dioxide: they are blowing off too much, often from pain, anxiety, or hypoxia. Metabolic acidosis is a low pH with a low bicarbonate: ketoacidosis, kidney failure, or diarrhea that loses bicarbonate. Metabolic alkalosis is a high pH with a high bicarbonate: vomiting or too much diuretic, losing acid.",
       "Compensation is the other system trying to help. If the pH is still outside the range, compensation is only partial. If the pH has returned to the range and the other two numbers are abnormal, compensation is full. You do not need a perfect label to act. A client who is tiring, with a rising carbon dioxide and a falling pH, needs a provider now, not another paragraph of vocabulary.",
       "Oxygen is reported too. A low PaO2 or a low saturation is hypoxia, which can sit on top of any acid-base picture. Traps: calling every COPD client a chronic retainer and withholding oxygen they need, and memorizing the numbers while missing that the client is becoming sleepy. Sleepiness with a high CO2 is impending failure."
