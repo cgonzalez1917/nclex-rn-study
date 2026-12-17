@@ -25,15 +25,40 @@ function insertedRowId(result) {
   return null;
 }
 
+function bytesToHex(buffer) {
+  const bytes = new Uint8Array(buffer);
+  let hex = "";
+  for (let i = 0; i < bytes.length; i += 1) {
+    hex += bytes[i].toString(16).padStart(2, "0");
+  }
+  return hex;
+}
+
+async function signSuggestionBody(secret, timestamp, body) {
+  const encoder = new TextEncoder();
+  const key = await crypto.subtle.importKey(
+    "raw",
+    encoder.encode(secret),
+    { name: "HMAC", hash: "SHA-256" },
+    false,
+    ["sign"]
+  );
+  const mac = await crypto.subtle.sign("HMAC", key, encoder.encode(timestamp + "." + body));
+  return bytesToHex(mac);
+}
+
 async function postSuggestionNotice(url, secret, payload) {
   try {
+    const body = JSON.stringify(payload);
+    const timestamp = Math.floor(Date.now() / 1000);
+    const signature = await signSuggestionBody(secret, timestamp, body);
     const response = await fetch(url, {
       method: "POST",
       headers: {
         "Content-Type": "application/json",
-        "Authorization": "Bearer " + secret
+        "X-Nclex-Signature": "t=" + timestamp + ",v1=" + signature
       },
-      body: JSON.stringify(payload)
+      body: body
     });
     if (!response.ok) console.error("Suggestion notification failed", response.status);
   } catch (err) {
@@ -43,7 +68,7 @@ async function postSuggestionNotice(url, secret, payload) {
 
 function notifySavedSuggestion(context, env, payload) {
   const url = env.ROUTINE_WEBHOOK_URL;
-  const secret = env.ROUTINE_WEBHOOK_SECRET;
+  const secret = env.ROUTINE_WEBHOOK_SIGNING_SECRET;
   if (!url || !secret || !context || typeof context.waitUntil !== "function") return;
   try {
     context.waitUntil(postSuggestionNotice(url, secret, payload));
