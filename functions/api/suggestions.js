@@ -17,6 +17,41 @@ function honeypotFilled(value) {
   return value != null && value !== false;
 }
 
+function insertedRowId(result) {
+  if (!result || !result.meta || result.meta.last_row_id == null) return null;
+  const id = result.meta.last_row_id;
+  if (typeof id === "number" && Number.isFinite(id)) return id;
+  if (typeof id === "string" && id.trim()) return id.trim();
+  return null;
+}
+
+async function postSuggestionNotice(url, secret, payload) {
+  try {
+    const response = await fetch(url, {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+        "Authorization": "Bearer " + secret
+      },
+      body: JSON.stringify(payload)
+    });
+    if (!response.ok) console.error("Suggestion notification failed", response.status);
+  } catch (err) {
+    console.error("Suggestion notification failed");
+  }
+}
+
+function notifySavedSuggestion(context, env, payload) {
+  const url = env.ROUTINE_WEBHOOK_URL;
+  const secret = env.ROUTINE_WEBHOOK_SECRET;
+  if (!url || !secret || !context || typeof context.waitUntil !== "function") return;
+  try {
+    context.waitUntil(postSuggestionNotice(url, secret, payload));
+  } catch (err) {
+    console.error("Suggestion notification failed");
+  }
+}
+
 export async function onRequest(context) {
   const request = context.request;
   if (request.method !== "POST") {
@@ -62,13 +97,24 @@ export async function onRequest(context) {
 
   const userAgent = textValue(request.headers.get("user-agent")).slice(0, 300);
 
+  let inserted;
   try {
-    await env.DB.prepare(
+    inserted = await env.DB.prepare(
       "INSERT INTO suggestions (name, page, question_id, message, user_agent) VALUES (?, ?, ?, ?, ?)"
     ).bind(name || null, page || null, questionId || null, message, userAgent || null).run();
   } catch (err) {
     return json({ error: "Could not save the suggestion." }, 500);
   }
+
+  notifySavedSuggestion(context, env, {
+    source: "nclex-rn-study suggestions",
+    id: insertedRowId(inserted),
+    created_at: new Date().toISOString(),
+    name: name,
+    page: page,
+    question_id: questionId,
+    message: message
+  });
 
   return json({ ok: true }, 200);
 }
