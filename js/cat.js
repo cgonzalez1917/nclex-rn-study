@@ -154,16 +154,13 @@
     });
     const pool = available.filter(function (item) { return item.subcategory === bestSub; });
     const diffCounts = opts.diffCounts || {};
-    let bestDiff = pool[0].difficulty;
-    let bestN = Infinity;
-    pool.forEach(function (item) {
-      const n = diffCounts[item.difficulty] || 0;
-      if (n < bestN) {
-        bestN = n;
-        bestDiff = item.difficulty;
-      }
+    const easySoFar = (diffCounts[1] || 0) + (diffCounts[2] || 0);
+    const wantEasy = answered > 0 && answered % 10 === 9 && easySoFar < Math.round((answered + 1) * 0.1);
+    const preferred = pool.filter(function (item) {
+      return wantEasy ? Number(item.difficulty) <= 2 : Number(item.difficulty) >= 3;
     });
-    const band = pool.filter(function (item) { return item.difficulty === bestDiff; });
+    const bandSource = preferred.length ? preferred : pool;
+    const band = bandSource;
     const seen = new Set(opts.seenIds || []);
     const unseen = band.filter(function (item) { return !seen.has(item.id); });
     let choices = unseen;

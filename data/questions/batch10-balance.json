@@ -862,7 +862,7 @@
       },
       {
         "id": "c",
-        "text": "Give this infusion with the usual gloves, then ask occupational health afterward.",
+        "text": "Give this infusion with the usual gloves, then ask occupational health afterward for this client.",
         "rationale": "Asking afterward leaves the exposure already done. The ask comes first."
       },
       {
@@ -1111,7 +1111,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Blue hands and feet with a pink body can be normal early. A blue trunk should be reported.",
+        "text": "Blue hands and feet with a pink body can be normal early.",
         "rationale": "That is the color distinction used in the first hours."
       },
       {

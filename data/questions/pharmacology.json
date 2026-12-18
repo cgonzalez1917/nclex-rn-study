@@ -668,11 +668,11 @@
     "type": "matrix-mc",
     "category": "physiological",
     "subcategory": "pharmacology",
-    "difficulty": 2,
+    "difficulty": 3,
     "tags": [
       "insulin"
     ],
-    "stem": "For each insulin, choose the timing point the nurse uses for safety.",
+    "stem": "For each insulin, choose the timing point the nurse uses for safety. What should the nurse prioritize?",
     "columns": [
       {
         "id": "meal",

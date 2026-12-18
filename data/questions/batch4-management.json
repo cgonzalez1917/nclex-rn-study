@@ -4,13 +4,13 @@
     "type": "multiple-choice",
     "category": "safe-effective-care",
     "subcategory": "management-of-care",
-    "difficulty": 2,
+    "difficulty": 3,
     "specialty": "fundamentals",
     "tags": [
       "discharge"
     ],
-    "stem": "The nurse is caring for a client who is admitted for a planned surgery and will need help at home afterward. When should the nurse start discharge planning?",
-    "rationale": "Discharge planning for a client admitted for planned surgery who will need help at home starts early, at admission or shortly after, so home needs are known before the discharge day. Starting on the morning the provider writes the discharge order leaves too little time for help, equipment, and teaching. Waiting for case-management rounds the day before discharge, or for the postoperative course to be clear that same day, delays the start. The course can change the details, and the plan is updated as it becomes clear. Planning after the client is already home is too late. Takeaway: Start discharge planning at admission or shortly after, and update it as the course becomes clear.",
+    "stem": "The nurse is caring for a client admitted this morning for planned surgery who will need help at home afterward. The family asks the nurse to wait until the morning of discharge to talk about those needs. What should the nurse do first?",
+    "rationale": "Discharge planning starts early, at admission or shortly after, so home needs are known before the discharge day. Waiting for the discharge order, for the day-before case-management round, or for the postoperative course to be fully clear leaves the ride and the help too late. Takeaway: Start discharge planning at admission when home help will be needed.",
     "sources": [
       {
         "label": "CMS hospital discharge-planning condition of participation",
@@ -20,23 +20,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Early in the stay, beginning at admission or shortly after, so home needs are known before the discharge day.",
-        "rationale": "Home needs are identified early, at admission or shortly after, so help, equipment, and teaching are ready before the discharge day."
+        "text": "Start the home-help plan now, at admission, before the discharge day.",
+        "rationale": "Home needs are identified early so they are ready before discharge morning."
       },
       {
         "id": "b",
-        "text": "On the morning of discharge, once the provider writes the discharge order.",
-        "rationale": "The discharge order is the moment the leave becomes official. Home help, equipment, and teaching need more time than that morning. Planning starts at admission or shortly after."
+        "text": "Wait until the morning of discharge, once the provider writes the order.",
+        "rationale": "The morning of discharge is too late to arrange help that is already known to be needed."
       },
       {
         "id": "c",
-        "text": "When case management rounds, which on this unit is the day before the expected discharge.",
-        "rationale": "Case management is a partner. Waiting for the day before discharge leaves little time if a ride, equipment, or home support is missing. The nurse starts the plan early and involves case management then."
+        "text": "Wait for case-management rounds on the day before the expected discharge.",
+        "rationale": "A day-before round is later than admission for a planned surgery with known home needs."
       },
       {
         "id": "d",
-        "text": "After the postoperative course is clear, which is usually the day before the expected discharge.",
-        "rationale": "The postoperative course can change the details of the plan. It does not delay the start. Needs are identified early and updated as the course becomes clear."
+        "text": "Wait until the postoperative course is clear, usually the day before discharge.",
+        "rationale": "The need for help is already known. Planning does not wait for the last day."
       }
     ],
     "correct": "a"

@@ -37,30 +37,30 @@
     "type": "multiple-choice",
     "category": "physiological",
     "subcategory": "reduction-of-risk",
-    "difficulty": 2,
+    "difficulty": 4,
     "specialty": "med-surg",
-    "stem": "The nurse is caring for a client with kidney disease who has been taking large amounts of a magnesium laxative. Which finding requires follow-up for hypermagnesemia?",
-    "rationale": "Weakness, flushed skin, blood pressure of 88/54, and reflexes that are hard to obtain are the picture of hypermagnesemia after large amounts of a magnesium laxative. High magnesium slows reflexes and muscles and can drop the blood pressure. Tetany, a positive Chvostek sign, and hyperactive reflexes fit low calcium or low magnesium, the opposite problem. A fine tremor, anxiety, and reflexes that are brisk are not magnesium excess. Flushing and a feeling of warmth during a magnesium infusion, with reflexes that are still easy to obtain, can occur during an infusion and do not, alone, mean toxicity. Takeaway: Follow up on weakness, low blood pressure, and reflexes that are hard to obtain; brisk reflexes point the other way.",
+    "stem": "The nurse is caring for a client with kidney disease who has been taking large amounts of a magnesium laxative and now feels weak. Blood pressure is 88/54, the skin is flushed, and reflexes are hard to obtain. What should the nurse follow up first?",
+    "rationale": "Weakness, flushed skin, a pressure of 88/54, and reflexes that are hard to obtain fit hypermagnesemia in a client who cannot clear magnesium. Tetany and a positive Chvostek sign point the other way, toward low calcium. A fine tremor with brisk reflexes is not this picture. Warmth during an infusion with reflexes still easy to obtain can be an expected infusion sensation. Takeaway: Follow weakness, flushing, hypotension, and hard-to-obtain reflexes after heavy magnesium use in kidney disease.",
     "options": [
       {
         "id": "a",
-        "text": "Weakness, flushed skin, blood pressure 88/54, and reflexes that are hard to obtain.",
-        "rationale": "Magnesium excess relaxes muscle and drops the pressure. Loss of reflexes is a warning."
+        "text": "Weakness, flushed skin, pressure 88/54, and reflexes that are hard to obtain.",
+        "rationale": "Those findings match too much magnesium in a client whose kidneys cannot clear it."
       },
       {
         "id": "b",
-        "text": "Tetany, a positive Chvostek sign, and hyperactive reflexes.",
-        "rationale": "Those findings fit low calcium or low magnesium, the opposite problem. Tetany, Chvostek's sign, and hyperactive reflexes are the picture of low calcium or low magnesium. They are the opposite of magnesium excess."
+        "text": "Tetany, a positive Chvostek sign, and reflexes that are hyperactive.",
+        "rationale": "Tetany and a Chvostek sign point toward low calcium, not this magnesium picture."
       },
       {
         "id": "c",
-        "text": "A fine tremor, anxiety, and reflexes that are brisk.",
-        "rationale": "Brisk reflexes are not the picture of magnesium excess. A fine tremor, anxiety, and brisk reflexes are not magnesium excess. Loss of reflexes is the warning sign for a high level."
+        "text": "A fine tremor, anxiety, and reflexes that stay brisk on examination.",
+        "rationale": "Brisk reflexes and tremor are not the pattern of high magnesium."
       },
       {
         "id": "d",
-        "text": "Flushing and a feeling of warmth during a magnesium infusion, with reflexes that are still easy to obtain.",
-        "rationale": "Warmth and flushing can occur while magnesium is infusing and do not, alone, mean toxicity when reflexes are easy to obtain. Loss of reflexes, weakness, and low blood pressure are the findings that need follow-up."
+        "text": "Warmth during a magnesium infusion, with reflexes still easy to obtain.",
+        "rationale": "Warmth with reflexes that are still easy to obtain can happen during an infusion and is not this emergency."
       }
     ],
     "correct": "a"
@@ -162,9 +162,9 @@
     "type": "sata",
     "category": "physiological",
     "subcategory": "reduction-of-risk",
-    "difficulty": 2,
+    "difficulty": 3,
     "specialty": "critical-care",
-    "stem": "The nurse is reviewing the client record. Which conditions make third-spacing of fluid likely? Select all that apply.",
+    "stem": "The nurse is reviewing two clients: one with ankle swelling from chronic venous disease, and one with a large burn. Which conditions make third-spacing of fluid likely? Select all that apply.",
     "rationale": "Third-spacing is likely with a large burn, acute pancreatitis, and sepsis with a low blood pressure and generalized swelling, because fluid leaves the vessels and sits where it does not perfuse. Heart failure with ankle swelling and shortness of breath when lying flat is fluid backed up in the vessels and the lungs, and the plan is to treat congestion. Brown skin changes and ankle swelling that worsen by evening from chronic venous disease are a local circulation problem; elevation is the usual comfort measure, not the plan for burns, pancreatitis, or sepsis. Takeaway: Burns, pancreatitis, and septic leak pull fluid out of the vessels; heart-failure congestion and chronic venous swelling are different problems.",
     "options": [
       {
@@ -375,7 +375,7 @@
       },
       {
         "id": "b",
-        "text": "The concentrated blood was diluted as volume returned. The fall toward a typical hematocrit shows resuscitation that is working.",
+        "text": "The concentrated blood was diluted as volume returned.",
         "rationale": "A hematocrit of 58 percent in a dry client is hemoconcentration. Fluids bring it down while perfusion gets better."
       },
       {
@@ -416,30 +416,30 @@
     "type": "multiple-choice",
     "category": "physiological",
     "subcategory": "reduction-of-risk",
-    "difficulty": 2,
+    "difficulty": 4,
     "specialty": "med-surg",
-    "stem": "The nurse is caring for a client who has pain at the point one-third of the way from the right anterior superior iliac spine to the umbilicus, plus a low fever and pain that worsened after a bumpy ride. Which problem does that location suggest?",
-    "rationale": "Pain at the point one-third of the way from the right anterior superior iliac spine to the umbilicus, plus a low fever and pain that worsened after a bumpy ride, is McBurney's point and suggests appendicitis. The client stays nothing by mouth, the provider is told, and a laxative is not given. A right-sided kidney stone is suggested by pain that starts in the flank and moves toward the groin; fluids and a short walk are reasonable when a stone is confirmed. Gastroenteritis is diffuse cramping with diarrhea; a next-day check is reasonable for mild diffuse symptoms without fever or focal pain. An ovarian cyst can cause pelvic pain and is considered after appendicitis is addressed; analgesia is reasonable once a provider has evaluated the abdomen, and four hours of analgesic alone misses a surgical abdomen. Takeaway: Focal pain at McBurney's point with fever is appendicitis until proven otherwise: nothing by mouth, no laxative, and a call to the provider.",
+    "stem": "The nurse is caring for a client with pain one-third of the way from the right anterior superior iliac spine to the umbilicus, a low fever, and pain that worsened after a bumpy ride. The client asks for a laxative for constipation. What should the nurse do first?",
+    "rationale": "That location plus fever and pain after a bumpy ride suggests appendicitis. The client stays nothing by mouth, the provider is told, and a laxative is not given. Fluids and a walk treat a stone story this pain location does not show. Clear liquids until tomorrow delay an acute abdomen. An analgesic with a four-hour wait treats a different pelvic problem. Takeaway: Suspect appendicitis, keep the client nothing by mouth, tell the provider, and hold the laxative.",
     "options": [
       {
         "id": "a",
-        "text": "Appendicitis. Keep the client nothing by mouth and tell the provider. Do not give a laxative.",
-        "rationale": "McBurney's point is the classic location. Stimulation of the bowel is avoided."
+        "text": "Keep the client nothing by mouth, tell the provider, and hold the laxative.",
+        "rationale": "This pain pattern is treated as appendicitis until the provider says otherwise."
       },
       {
         "id": "b",
-        "text": "A right-sided kidney stone. Encourage oral fluids and a short walk to help the stone pass.",
-        "rationale": "Pain that starts in the flank and moves toward the groin suggests a stone. Pain at the described right-lower spot with fever is treated as appendicitis, and the client stays nothing by mouth. Fluids and walking are reasonable when a stone is confirmed."
+        "text": "Encourage oral fluids and a short walk to help a kidney stone pass.",
+        "rationale": "The pain site is not the flank story of a stone, and a walk is the wrong first plan."
       },
       {
         "id": "c",
-        "text": "Gastroenteritis. Offer clear liquids and recheck tomorrow if the pain is still present.",
-        "rationale": "Diffuse cramping with diarrhea can be gastroenteritis. Fever plus localized pain after a bumpy ride is not sent out on liquids. A next-day check is reasonable for mild diffuse symptoms without fever or focal pain."
+        "text": "Offer clear liquids and recheck tomorrow if the pain is still present.",
+        "rationale": "Waiting until tomorrow with clear liquids delays care for this acute pain."
       },
       {
         "id": "d",
-        "text": "An ovarian cyst. Give the ordered analgesic and recheck the abdomen in four hours.",
-        "rationale": "Ovarian pain can be pelvic, and a cyst is considered after appendicitis is addressed. Four hours of analgesic alone misses a surgical abdomen. Analgesia is reasonable once a provider has evaluated the abdomen."
+        "text": "Give the ordered analgesic and recheck the abdomen in four hours.",
+        "rationale": "Pain medicine and a four-hour wait do not replace telling the provider now."
       }
     ],
     "correct": "a"
@@ -449,30 +449,30 @@
     "type": "multiple-choice",
     "category": "physiological",
     "subcategory": "reduction-of-risk",
-    "difficulty": 2,
+    "difficulty": 3,
     "specialty": "med-surg",
-    "stem": "How should the nurse position an adult client during a lumbar puncture?",
-    "rationale": "During a lumbar puncture an adult lies on the side with the knees pulled toward the chest, or sits and flexes forward, so the spaces between the vertebrae open. Prone, with the back extended and the head thrown back, closes those spaces. Side-lying with the back kept straight and the head raised on two pillows narrows the spaces; supporting the head is reasonable only if the knees and chin are still flexed, or after the procedure is done. Sitting on the side of the bed with the back arched and the shoulders pulled back closes the spaces; sitting is correct only when the client flexes forward. Afterward the nurse watches for headache, bleeding, and nerve symptoms and follows the activity order. A single required number of hours lying flat is not universal. Takeaway: Open the spine by flexing: knees to chest on the side, or sitting and leaning forward.",
+    "stem": "The nurse is preparing an adult for a lumbar puncture. The client wants to lie on the stomach with the head thrown back because that feels easier. What position should the nurse use first?",
+    "rationale": "The back is flexed: side-lying with the knees toward the chest, or sitting and flexed forward. Prone with the head back, a straight back on two pillows, and sitting with the shoulders pulled back all close the spaces the procedure needs. Takeaway: Flex the spine for a lumbar puncture, side-lying or sitting forward, rather than extending the back.",
     "options": [
       {
         "id": "a",
         "text": "Prone, with the back extended and the head thrown back.",
-        "rationale": "Extension closes the spaces the needle must enter. A prone position with the back extended and the head thrown back closes the spaces the needle must enter. Flexion opens them."
+        "rationale": "Extending the back and the head closes the lumbar spaces."
       },
       {
         "id": "b",
-        "text": "Side-lying with the back kept straight and the head raised on two pillows.",
-        "rationale": "A straight spine narrows the spaces the needle must enter. Supporting the head is reasonable during the procedure only if the knees and chin are still flexed, or after the procedure is done."
+        "text": "Side-lying with the back kept straight and the head on two pillows.",
+        "rationale": "A straight back does not open the spaces the way flexion does."
       },
       {
         "id": "c",
-        "text": "Side-lying with the knees pulled toward the chest, or sitting and flexed forward.",
-        "rationale": "Flexion opens the vertebral spaces. The provider chooses which of these two positions to use."
+        "text": "Side-lying with the knees toward the chest, or sitting and flexed forward.",
+        "rationale": "Flexing the spine, lying or sitting, is the position used for the puncture."
       },
       {
         "id": "d",
-        "text": "Sitting on the side of the bed with the back arched and the shoulders pulled back.",
-        "rationale": "An arched back closes the spaces between the vertebrae. Sitting is one correct position only when the client flexes forward, with the chin toward the knees."
+        "text": "Sitting on the bed edge with the back arched and the shoulders pulled back.",
+        "rationale": "Arching the back and pulling the shoulders back is the opposite of flexion."
       }
     ],
     "correct": "c"
@@ -1112,30 +1112,30 @@
     "type": "multiple-choice",
     "category": "physiological",
     "subcategory": "reduction-of-risk",
-    "difficulty": 2,
+    "difficulty": 4,
     "specialty": "med-surg",
-    "stem": "The nurse is reviewing the Glasgow Coma Scale score of a client with a head injury. It was 14 an hour ago and is now 10. The eyes open to speech, the only sounds are moans, and the client localizes pain. What should the nurse do?",
-    "rationale": "A Glasgow Coma Scale score that falls from 14 to 10, with eyes opening to speech, only moans, and localization of pain, is a real change. The nurse assesses the airway and breathing and notifies the provider of the drop. The scale runs from 3 to 15, and the score is not rounded up. Documenting the score of 10 and asking the provider to review it during morning rounds waits too long; a morning review is reasonable for a score that is unchanged in a stable client. Raising the head of the bed, dimming the lights, and repeating the score after an hour of rest does not replace the call; an hour-later score is reasonable after the provider knows and the airway is stable. Telling the oncoming nurse to call if the next score is lower than 10 leaves a drop that has already happened for a further fall. Takeaway: A drop from 14 to 10 is reported now, and the airway and breathing are checked while the provider is called.",
+    "stem": "The nurse is caring for a client with a head injury whose Glasgow Coma Scale score was 14 an hour ago and is 10 now. The eyes open to speech, the only sounds are moans, and the client localizes pain. Morning rounds are in three hours. What should the nurse do first?",
+    "rationale": "A drop from 14 to 10 is reported now, after the airway and breathing are assessed. Waiting for morning rounds, repeating the score after an hour of rest, or leaving the call for the next nurse if the score falls further all delay that report. Takeaway: Assess airway and breathing and notify the provider when the Glasgow score falls from 14 to 10.",
     "options": [
       {
         "id": "a",
-        "text": "Document the score of 10 and ask the provider to review it during morning rounds.",
-        "rationale": "The new score should be documented honestly, but a drop from 14 to 10 cannot wait for rounds. A morning review is reasonable for a score that is unchanged in a stable client."
+        "text": "Document the score of 10 and ask for a review during morning rounds.",
+        "rationale": "A four-point drop should not wait three hours for morning rounds."
       },
       {
         "id": "b",
-        "text": "Assess the airway and breathing and notify the provider of the drop from 14 to 10.",
-        "rationale": "A four-point drop is a change in condition. The airway is checked while the provider is called."
+        "text": "Assess the airway and breathing, and notify the provider of the drop.",
+        "rationale": "Airway and breathing come with the call when the score falls from 14 to 10."
       },
       {
         "id": "c",
-        "text": "Raise the head of the bed, dim the lights, and repeat the score after the client rests for an hour.",
-        "rationale": "Position and a quiet room do not replace notifying the provider. An hour-later score is reasonable after the provider knows about the drop and the airway is stable."
+        "text": "Raise the head, dim the lights, and repeat the score after an hour of rest.",
+        "rationale": "Rest and a repeat in an hour delay the report of this drop."
       },
       {
         "id": "d",
-        "text": "Tell the oncoming nurse to call the provider if the next score is lower than 10.",
-        "rationale": "The drop has already happened, so the call is not left for a further fall. The oncoming nurse should hear the trend. The provider is told now."
+        "text": "Ask the oncoming nurse to call if the next score is lower than 10.",
+        "rationale": "The drop has already happened. The call is not left for the next shift."
       }
     ],
     "correct": "b"

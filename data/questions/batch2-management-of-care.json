@@ -26,7 +26,7 @@
       },
       {
         "id": "d",
-        "text": "Ask the provider to stay and coach the insertion, since supervision places the task inside this nurse's scope.",
+        "text": "Ask the provider to stay and coach the insertion, since supervision places the task inside this nurse's scope for this client.",
         "rationale": "Supervision does not add a task the practice act reserves for someone else. Coaching is reasonable when the nurse is already credentialed for the skill and is refining it."
       }
     ],
@@ -70,9 +70,9 @@
     "type": "matrix-mc",
     "category": "safe-effective-care",
     "subcategory": "management-of-care",
-    "difficulty": 2,
+    "difficulty": 3,
     "specialty": "fundamentals",
-    "stem": "The nurse is reviewing the client record. For each nursing action, choose the ethical principle it best supports.",
+    "stem": "A family member wants the nurse to override an informed refusal. The nurse is reviewing the client record. For each nursing action, choose the ethical principle it best supports.",
     "rationale": "Honoring a capacitated client's informed refusal of a recommended medicine is autonomy. Offering ordered pain relief before a painful dressing change is beneficence, acting to relieve suffering. Holding a dose after realizing it is twice the ordered amount is nonmaleficence, stopping a harmful dose. Telling a client the test result is not back yet instead of guessing that it is normal is veracity. Fidelity, keeping a promise, is a real principle and is not the best match for these four actions. Takeaway: Match the principle to the action: the client's choice, doing good, avoiding harm, or telling the truth.",
     "columns": [
       {
@@ -229,9 +229,9 @@
     "type": "sata",
     "category": "safe-effective-care",
     "subcategory": "management-of-care",
-    "difficulty": 2,
+    "difficulty": 3,
     "specialty": "fundamentals",
-    "stem": "The nurse is reviewing the client record. Which actions protect a client's privacy? Select all that apply.",
+    "stem": "The nurse is caring for a client with a new diagnosis. A roommate asks what is wrong, and the computer is still open. Which actions protect privacy? Select all that apply.",
     "rationale": "Privacy is protected by closing the curtain and speaking quietly about a new diagnosis, logging out of the chart before walking away, and sharing today's procedure plan with the assigned nurse who is taking over care. Telling a curious roommate the diagnosis so the roommate can be supportive gives another client's information to someone who is not on the care team. Giving shift report in the hallway, using the room number and no name, with the client's curtain open, can still be overheard; a quiet report behind a closed door is appropriate when it is given to the nurse taking over. Takeaway: Share only what the next nurse needs, in a private space, and close the chart when you walk away.",
     "options": [
       {
@@ -271,9 +271,9 @@
     "type": "ordered-response",
     "category": "safe-effective-care",
     "subcategory": "management-of-care",
-    "difficulty": 2,
+    "difficulty": 3,
     "specialty": "fundamentals",
-    "stem": "A nurse is calling a provider about a client with new chest pain. Place the handoff pieces in SBAR order, first to last.",
+    "stem": "The provider asks for the request before hearing the situation. A nurse is calling a provider about a client with new chest pain. Place the handoff pieces in SBAR order, first to last.",
     "rationale": "SBAR order is situation, then background, then assessment, then recommendation. The situation is new crushing chest pain that started 10 minutes ago, stated first so the listener knows why the nurse is calling. The background is admission yesterday after a fall and a history of coronary disease. The assessment is pain of 8 out of 10, sweaty skin, and a pulse of 110. The recommendation, asking the provider to see the client now and to order an immediate cardiac evaluation, comes last. Leading with the request, or giving the history before the current pain, makes the listener wait to learn why the call is happening. Takeaway: Say what is happening now, then the relevant history, then what you found, then what you are asking for.",
     "options": [
       {
@@ -342,9 +342,9 @@
     "type": "dropdown-cloze",
     "category": "safe-effective-care",
     "subcategory": "management-of-care",
-    "difficulty": 2,
+    "difficulty": 3,
     "specialty": "fundamentals",
-    "stem": "The nurse is teaching a client about advance directives. Complete the statement the nurse should include.",
+    "stem": "The nurse is teaching a client about advance directives. Complete the statement the nurse should include. What should the nurse prioritize?",
     "rationale": "A living will records the person's wishes about treatment, and a health care proxy makes health decisions only when the person cannot make them. Naming the person who will decide after the client cannot decide is the health care proxy, not the living will. A living will does not take effect the day it is signed while the person can still decide; a signed form can take effect immediately when it is consent for today's procedure, which is a different document. A proxy does not override the client even when the client is awake and refusing; a capacitated client's own decision leads. The nurse does not choose the treatment if the proxy and the awake client disagree. Takeaway: A living will states wishes, and a proxy decides only after the person cannot decide.",
     "parts": [
       {
@@ -746,9 +746,9 @@
     "type": "sata",
     "category": "safe-effective-care",
     "subcategory": "management-of-care",
-    "difficulty": 2,
+    "difficulty": 3,
     "specialty": "fundamentals",
-    "stem": "A charge nurse is dividing today's work. Which of these tasks stay with the RN? Select all that apply.",
+    "stem": "A charge nurse is dividing work. An LPN offers to titrate a vasoactive infusion and to evaluate a new insulin-teaching session. Which tasks stay with the RN? Select all that apply.",
     "rationale": "The RN keeps writing the nursing plan of care for a new admission, evaluating whether a client who just learned insulin injections can demonstrate them safely, and titrating a vasoactive infusion based on blood pressure. Collecting a clean-catch urine specimen from a stable client who can follow instructions may be done by a trained assistive person; collection stays with the nurse when the client is unstable or the task is sterile catheter insertion. Feeding lunch to a stable client who passed a swallow screen and is not coughing can be delegated; the RN keeps feeding when the client has trouble swallowing and the assistive person has not been trained for that technique. Takeaway: The RN keeps the care plan, evaluation of new teaching, and titration of a vasoactive drip; stable specimen collection and feeding after a passed swallow screen can be delegated.",
     "options": [
       {
@@ -1335,9 +1335,9 @@
     "type": "drag-cloze",
     "category": "safe-effective-care",
     "subcategory": "management-of-care",
-    "difficulty": 2,
+    "difficulty": 3,
     "specialty": "fundamentals",
-    "stem": "A nurse has not assessed a newly admitted client who is grimacing. An analgesic is ordered. Which step of the nursing process should the nurse take next?",
+    "stem": "The family wants the analgesic given before anyone looks at the client. A nurse has not assessed a newly admitted client who is grimacing. An analgesic is ordered. Which step of the nursing process should the nurse take next?",
     "rationale": "The nurse has not assessed a newly admitted client who is grimacing, so the nurse first assesses pain, vital signs, and any reason to hold the medicine, and then gives the ordered analgesic if the assessment supports it. Asking the assistive person whether the client looks comfortable enough for the dose leaves that judgment to someone else; that person can report what they saw after the nurse has assessed the client. Writing a goal that pain will be at or below 3 before seeing the client is planning before assessment; the goal is reasonable once the nurse knows the pain, the vital signs, and the incision. Recording that the pain is already relieved because an analgesic is ordered treats an order as an outcome; charting the response is reasonable after the dose is given. Takeaway: Assess the new client before giving the analgesic, then give it if the assessment supports it.",
     "sentence": [
       {
@@ -1400,9 +1400,9 @@
     "type": "matrix-mc",
     "category": "safe-effective-care",
     "subcategory": "management-of-care",
-    "difficulty": 1,
+    "difficulty": 3,
     "specialty": "fundamentals",
-    "stem": "The nurse is reviewing the client record. For each sentence, choose the part of the nursing process it shows.",
+    "stem": "The nurse is reviewing the client record. For each sentence, choose the part of the nursing process it shows. What should the nurse prioritize?",
     "rationale": "Asking the client to rate pain and watching the incision while the client turns is assessment, collecting data. Writing acute pain related to the incision, as evidenced by guarding and a pain rating of 8, is a nursing diagnosis. Setting a goal that pain will be at or below 3 during turning by the end of the shift is planning. An hour after the analgesic and a position change, a pain rating of 2 while turning is evaluation, comparing the result with the goal. Implementation is carrying out the analgesic or the position change, and none of these four sentences is that action by itself. Takeaway: Sort the sentence by what it does: collect data, name the response, set the goal, or compare the result with the goal.",
     "columns": [
       {
@@ -1517,7 +1517,7 @@
       },
       {
         "id": "b",
-        "text": "Medicare is a federal program mainly for people 65 and older and some people with disabilities. Medicaid is a joint program, and eligibility rules vary by state.",
+        "text": "Medicare is a federal program mainly for people 65 and older and some people with disabilities.",
         "rationale": "This is the basic split. Coverage details and cost rules are more specific than this sentence, but the split is right."
       },
       {
@@ -1538,9 +1538,9 @@
     "type": "sata",
     "category": "safe-effective-care",
     "subcategory": "management-of-care",
-    "difficulty": 2,
+    "difficulty": 3,
     "specialty": "maternity",
-    "stem": "The nurse is caring for a client on the maternity unit who wants family included in care. Which actions should the nurse include for family-centered care? Select all that apply.",
+    "stem": "The nurse is caring for a client on the maternity unit who wants family included in care. Which actions should the nurse include for family-centered care? Select all that apply. What should the nurse prioritize?",
     "rationale": "Family-centered care asks the client who should be in the room for discharge teaching, teaches the support person a newborn diaper change if the client wants that, and offers the same safety teaching to the person the client chooses. Letting the partner refuse a medicine the awake client has already agreed to take lets someone else overrule the client. Teaching only the client, even after the client asks for the partner to learn the same newborn care, excludes a person the client asked to include; teaching the client alone is reasonable when the client wants privacy. Takeaway: Follow the client's wishes about who is family, teach that person, and leave the awake client as the decision-maker.",
     "options": [
       {

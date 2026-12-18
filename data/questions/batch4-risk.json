@@ -156,13 +156,13 @@
     "type": "multiple-choice",
     "category": "physiological",
     "subcategory": "reduction-of-risk",
-    "difficulty": 2,
+    "difficulty": 3,
     "specialty": "med-surg",
     "tags": [
       "contrast"
     ],
-    "stem": "The nurse is caring for a client who is about to have a CT scan with intravenous contrast. Which teaching is best?",
-    "rationale": "Before a CT scan with intravenous contrast, the nurse teaches that a warm feeling can happen as the contrast goes in, and that hives, swelling, or trouble breathing are called out right away. Stopping the scan for every client who feels warm treats a known sensation as an overdose. Kidney history checked at registration does not replace the nurse's question about kidney disease or metformin. Extra fluids after the scan are not harmful for every client. A home fluid limit, such as in heart failure, is still followed when one is ordered. The item does not give one kidney cutoff. Takeaway: Warmth can be expected. Hives, swelling, or trouble breathing are reported immediately, and kidney history is still checked.",
+    "stem": "The nurse is caring for a client about to have a CT scan with intravenous contrast. The client takes metformin and has a history of kidney disease that was noted at registration. The client asks what the contrast will feel like. What should the nurse teach first?",
+    "rationale": "A warm feeling can happen as the contrast goes in, and the client calls out right away for hives, swelling, or trouble breathing. Warmth alone is not a reason to stop every scan. Kidney history and metformin are confirmed again by the nurse, not left at registration. Extra fluids after the scan are often encouraged, not treated as harmful. Takeaway: Warn about warmth, and have the client call out for hives, swelling, or trouble breathing.",
     "sources": [
       {
         "label": "MedlinePlus: CT scans",
@@ -172,23 +172,23 @@
     "options": [
       {
         "id": "a",
-        "text": "A warm feeling can happen as the contrast goes in. Call out right away for hives, swelling, or trouble breathing.",
-        "rationale": "Warmth is a known sensation with some contrast injections. Hives, swelling, or trouble breathing are not a normal flush and are reported at once."
+        "text": "A warm feeling can happen. Call out right away for hives, swelling, or trouble breathing.",
+        "rationale": "Warmth can be expected. Hives, swelling, or trouble breathing are called out immediately."
       },
       {
         "id": "b",
-        "text": "Stop the scan for every client who feels warm, because warmth means the dose was too high.",
-        "rationale": "Warmth can be a known sensation as contrast goes in. Stopping every scan for warmth alone treats a normal sensation as an overdose. Allergic signs are the reason to call out immediately."
+        "text": "Stop the scan for every client who feels warm, because warmth means the dose was high.",
+        "rationale": "Warmth alone is not treated as a high dose that stops every scan."
       },
       {
         "id": "c",
-        "text": "Kidney history was checked at registration, so the nurse does not ask again about kidney disease or metformin.",
-        "rationale": "Registration screening does not replace the nurse's check when contrast is about to be given. Kidney history and the metformin plan still matter. This scan uses intravenous contrast."
+        "text": "Skip another question about kidney disease or metformin, since registration asked.",
+        "rationale": "The nurse still confirms kidney disease and metformin before contrast."
       },
       {
         "id": "d",
-        "text": "Extra fluids after the scan are harmful, so continue any home fluid limit even if the team encouraged drinking.",
-        "rationale": "A fluid limit is followed when one is ordered, such as in heart failure. Many clients are asked to drink after contrast unless that limit exists. A blanket ban on extra fluids is not the teaching."
+        "text": "Avoid extra fluids after the scan, and keep any home fluid limit even if drinking was encouraged.",
+        "rationale": "Fluids after contrast are often encouraged. They are not treated as harmful by default."
       }
     ],
     "correct": "a"
@@ -215,7 +215,7 @@
     "options": [
       {
         "id": "a",
-        "text": "A low albumin can go with longer poor intake, liver disease, inflammation, or losses. It is not explained by skipping one meal.",
+        "text": "A low albumin can go with longer poor intake, liver disease, inflammation, or losses.",
         "rationale": "Albumin changes slowly. A low result can go with longer poor intake, liver disease, inflammation, or losses. One breakfast does not set the level. The adult reference is the one already printed in the stem."
       },
       {
@@ -241,13 +241,13 @@
     "type": "multiple-choice",
     "category": "physiological",
     "subcategory": "reduction-of-risk",
-    "difficulty": 2,
+    "difficulty": 3,
     "specialty": "med-surg",
     "tags": [
       "gallbladder"
     ],
-    "stem": "The nurse is caring for a client who has episodes of right upper abdominal pain after fatty meals. Which test does the nurse expect as the usual first imaging?",
-    "rationale": "Right upper abdominal pain after fatty meals is a story for which the usual first imaging is an ultrasound of the gallbladder. An intravenous cholangiogram is not the routine first test now. Abdominal CT is sometimes used when ultrasound is inconclusive or another diagnosis is likely, and it is not the usual first picture for suspected gallstones. Antacids for a month before any imaging can suit burning pain without a biliary pattern, and this story is not delayed a month. Takeaway: Suspect gallstones, and expect ultrasound as the usual first imaging test.",
+    "stem": "The nurse is caring for a client with episodes of right upper abdominal pain after fatty meals. The client asks whether antacids for a month should come before any pictures. What test should the nurse expect first?",
+    "rationale": "Ultrasound of the gallbladder is the usual first imaging for this pain pattern. An intravenous cholangiogram and CT are not the routine first pictures. A month of antacids delays imaging. Takeaway: Expect a gallbladder ultrasound first for right upper abdominal pain after fatty meals.",
     "sources": [
       {
         "label": "MedlinePlus: gallstones",
@@ -257,23 +257,23 @@
     "options": [
       {
         "id": "a",
-        "text": "An ultrasound of the gallbladder.",
-        "rationale": "Ultrasound is the usual first picture for suspected gallstones when the pain is in the right upper abdomen after fatty meals."
+        "text": "An ultrasound of the gallbladder as the usual first imaging.",
+        "rationale": "Ultrasound is the usual first picture for pain after fatty meals in this location."
       },
       {
         "id": "b",
         "text": "An intravenous cholangiogram as the routine first test.",
-        "rationale": "An intravenous cholangiogram is an older test and is not the usual first step now. Ultrasound is the expected first imaging."
+        "rationale": "An intravenous cholangiogram is not the routine first imaging for this pain."
       },
       {
         "id": "c",
-        "text": "Abdominal CT as the first imaging test.",
-        "rationale": "CT is sometimes used when ultrasound is inconclusive or another diagnosis is likely. It is not the usual first picture for suspected gallstones."
+        "text": "Abdominal CT as the first imaging test before ultrasound for this client.",
+        "rationale": "CT is not the usual first imaging test for this fatty-meal pain."
       },
       {
         "id": "d",
-        "text": "Antacids for a month before any imaging.",
-        "rationale": "A short antacid trial can suit burning pain without a biliary pattern. Right-upper pain after fatty meals is not delayed for a month. Ultrasound is the usual first test."
+        "text": "Antacids for a month before any imaging is ordered.",
+        "rationale": "A month of antacids delays the ultrasound this pain pattern usually gets first."
       }
     ],
     "correct": "a"

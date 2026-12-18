@@ -277,14 +277,14 @@
     "type": "multiple-choice",
     "category": "safe-effective-care",
     "subcategory": "management-of-care",
-    "difficulty": 2,
+    "difficulty": 3,
     "specialty": "med-surg",
     "tags": [
       "advance-directive",
       "dnr"
     ],
-    "stem": "A capacitated client has an old do-not-resuscitate paper and now says, 'I changed my mind. If I stop breathing, I want resuscitation.' What should the nurse do?",
-    "rationale": "A capacitated client can revoke an old do-not-resuscitate paper. The nurse documents the current wish to be resuscitated and notifies the provider so the plan matches it. Following the old paper, asking a relative to decide, or leaving the old order until the next care conference ignores what the client is saying now. Takeaway: Document a capacitated client's current wish and notify the provider, because an old paper does not override it.",
+    "stem": "The nurse is caring for a capacitated client who has an old do-not-resuscitate paper and now says, 'I changed my mind. If I stop breathing, I want resuscitation.' A relative asks the nurse to keep the old paper for this shift. What should the nurse do first?",
+    "rationale": "The current wish of a capacitated client is documented and the provider is notified so the plan matches it. The old paper does not override what the client just said. A relative does not choose which paper to follow. Leaving the old order until the next conference delays the change. Takeaway: Document the current wish and notify the provider so resuscitation matches it.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -300,22 +300,22 @@
       {
         "id": "now",
         "text": "Document the current wish and notify the provider so the plan matches it.",
-        "rationale": "Capacity means the client can revoke the earlier choice. The team needs the new decision in the record."
+        "rationale": "A capacitated client's current wish is recorded and the provider is told."
       },
       {
         "id": "old",
-        "text": "Follow the old paper and ignore what the client just said.",
-        "rationale": "An old document does not override what a capacitated client is saying now. Following the existing order is reasonable when the client still agrees with it."
+        "text": "Follow the old paper and set aside what the client just said.",
+        "rationale": "The old paper does not outrank the wish the client is stating now."
       },
       {
         "id": "family",
-        "text": "Ask a relative to decide which paper to follow, because a bedside comment should not change the chart.",
-        "rationale": "A capacitated client's current decision changes the plan, and a relative does not choose for them. Asking family is reasonable when the client lacks capacity and no current decision can be obtained."
+        "text": "Ask a relative to decide which paper to follow for this shift.",
+        "rationale": "A relative does not choose over a capacitated client's current statement."
       },
       {
         "id": "secret",
-        "text": "Leave the old order in place for this shift and mention the comment at the next care conference.",
-        "rationale": "A wish to be resuscitated cannot wait for a later conference. A care conference is reasonable for goals that are not an immediate code-status change."
+        "text": "Leave the old order for this shift and mention the comment at the next conference.",
+        "rationale": "The change should not wait for the next care conference."
       }
     ]
   },

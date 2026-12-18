@@ -406,13 +406,13 @@
     "type": "multiple-choice",
     "category": "safe-effective-care",
     "subcategory": "safety-infection",
-    "difficulty": 2,
+    "difficulty": 4,
     "specialty": "fundamentals",
     "tags": [
       "falls"
     ],
-    "stem": "The nurse sees a large puddle of water on the bathroom floor. A client is walking toward it. Which action should the nurse take first?",
-    "rationale": "A client walking toward a large puddle is stopped, people are kept off the wet floor, and the spill is cleaned. Walking beside the client and pointing out a dry edge still risks a fall. Guiding someone around a dry, blocked area is reasonable after the spill is being cleaned. Setting a wet-floor sign and finishing the current task before calling for cleanup leaves the hazard in use. The sign is added while people are kept off the floor and cleanup starts. Laying a bath towel over the puddle and walking the client across it can slip. A dry towel is useful after the floor is dry and the area is safe to cross. Takeaway: Stop the person, keep traffic off the water, and get the spill cleaned before anyone walks through it.",
+    "stem": "The nurse sees a large puddle on the bathroom floor as a client with an unsteady gait walks toward it. The nurse is midway through a medication pass for another client. What should the nurse do first?",
+    "rationale": "The walking client is stopped, people are kept off the wet floor, and the spill is cleaned. Walking the client along a dry edge, finishing the medication pass before cleanup, and covering the puddle with a towel to walk across all leave the fall risk. Takeaway: Stop the client, keep people off the wet floor, and get the spill cleaned before other tasks.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -428,22 +428,22 @@
       {
         "id": "stop",
         "text": "Stop the client, keep people off the wet floor, and get the spill cleaned.",
-        "rationale": "Stopping the client, keeping people off the wet floor, and getting the spill cleaned removes both the person and the hazard. A sign, a dry edge, or a towel on the water does not do that."
+        "rationale": "The unsteady client is stopped and the spill is dealt with before other work."
       },
       {
         "id": "walk",
-        "text": "Walk beside the client and point out the dry edge of the floor to step on.",
-        "rationale": "Stepping beside the water still risks a fall. Guiding someone around a dry, blocked area is reasonable after the spill is being cleaned."
+        "text": "Walk beside the client and point out a dry edge of the floor to step on.",
+        "rationale": "Guiding the client along the puddle still leaves the wet floor in use."
       },
       {
         "id": "later",
-        "text": "Set a wet-floor sign and finish the current task before calling for cleanup.",
-        "rationale": "A sign without stopping traffic leaves the hazard in use. The sign is added while people are kept off the floor and cleanup starts."
+        "text": "Set a wet-floor sign and finish the current medication pass before cleanup.",
+        "rationale": "A sign alone does not stop the client who is already walking toward the water."
       },
       {
         "id": "rug",
         "text": "Lay a bath towel over the puddle and walk the client across the towel.",
-        "rationale": "A towel on water can slip. It is not a cleanup. A dry towel is useful after the floor is dry and the area is safe to cross."
+        "rationale": "A towel over water is still a slipping surface."
       }
     ]
   },
@@ -452,13 +452,13 @@
     "type": "multiple-choice",
     "category": "safe-effective-care",
     "subcategory": "safety-infection",
-    "difficulty": 2,
+    "difficulty": 3,
     "specialty": "fundamentals",
     "tags": [
       "standard-precautions"
     ],
-    "stem": "A student says, 'I can skip hand hygiene if the chart does not list an infection.' Which statement should the nurse make?",
-    "rationale": "Hand hygiene is used with every client because an infection is not always written on the chart. Skipping hand hygiene unless the diagnosis says the client is infectious waits for a label and misses unrecognized infection. Gloves only if the client looks ill, even for a blood draw, skips gloves for blood. A blood draw needs gloves regardless of appearance. Saying standard precautions replace airborne precautions for measles drops the respirator and the negative-pressure room. Airborne precautions are added for measles. They are not replaced by standard precautions. Takeaway: Standard precautions, including hand hygiene, are used with every client, and they do not replace airborne precautions when those are needed.",
+    "stem": "A student is about to draw blood and says hand hygiene can be skipped because the chart lists no infection, and that gloves are only for clients who look ill. What should the nurse say first?",
+    "rationale": "Hand hygiene is used with every client because an infection is not always on the chart. Gloves are still used for a blood draw when the client looks well. Standard precautions do not replace airborne precautions for measles. Takeaway: Use hand hygiene with every client, and wear gloves for a blood draw.",
     "sources": [
       {
         "label": "CDC isolation precautions",
@@ -473,23 +473,23 @@
     "options": [
       {
         "id": "every",
-        "text": "Use hand hygiene with every client. An infection is not always written on the chart.",
-        "rationale": "Hand hygiene is used with every client because an infection is not always written on the chart. Standard precautions are not limited to clients who look ill, and they do not replace airborne precautions."
+        "text": "Use hand hygiene with every client. An infection is not always on the chart.",
+        "rationale": "Hand hygiene does not depend on an infection being written in the chart."
       },
       {
         "id": "known",
         "text": "Skip hand hygiene unless the diagnosis says the client is infectious.",
-        "rationale": "Skipping hand hygiene unless the diagnosis says the client is infectious waits for a label and misses unrecognized infection. Hand hygiene is used at every encounter."
+        "rationale": "A missing infection label is not a reason to skip hand hygiene."
       },
       {
         "id": "look",
-        "text": "Gloves are needed only if the client looks ill, even for a blood draw.",
-        "rationale": "A blood draw needs gloves whether or not the client looks ill. Appearance is not the trigger for gloves when blood is expected."
+        "text": "Wear gloves only if the client looks ill, including for a blood draw.",
+        "rationale": "A blood draw needs gloves even when the client looks well."
       },
       {
         "id": "measles",
         "text": "Standard precautions replace airborne precautions for measles.",
-        "rationale": "Airborne precautions, including a respirator and a negative-pressure room, are added for measles. Standard precautions do not replace them."
+        "rationale": "Measles still needs airborne precautions in addition to standard precautions."
       }
     ]
   },

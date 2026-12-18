@@ -4,35 +4,35 @@
     "type": "multiple-choice",
     "category": "safe-effective-care",
     "subcategory": "safety-infection",
-    "difficulty": 2,
+    "difficulty": 4,
     "tags": [
       "isolation"
     ],
-    "stem": "The nurse is caring for a client with suspected pulmonary tuberculosis who is admitted. Which room and protection should the nurse plan?",
+    "stem": "The nurse is caring for a client with suspected pulmonary tuberculosis. A private room is free, and a colleague says a surgical mask on the client in a shared room is enough until the test returns. What room and protection should the nurse plan first?",
     "options": [
       {
         "id": "a",
-        "text": "A private room with the door closed, surgical masks for staff, and a surgical mask on the client during transport.",
-        "rationale": "A private room and a mask for transport are used, and a surgical mask does not replace a respirator or negative pressure. Surgical masks are reasonable for droplet illnesses such as influenza."
+        "text": "A shared room, with a surgical mask on the client until the test returns.",
+        "rationale": "A shared room and a surgical mask are not the plan for suspected pulmonary tuberculosis."
       },
       {
         "id": "b",
         "text": "A private negative-pressure room and a fit-tested respirator for anyone who enters.",
-        "rationale": "Airborne precautions for tuberculosis use a negative-pressure room, a closed door, and a fit-tested respirator such as an N95 for anyone who enters."
+        "rationale": "Airborne precautions for this illness are negative pressure and a fit-tested respirator."
       },
       {
         "id": "c",
-        "text": "A positive-pressure protective room and no mask, because the client is the one at risk.",
-        "rationale": "Positive pressure protects a severely immunocompromised client, such as after a stem-cell transplant. It is not the room that contains tuberculosis. That room is reasonable for protective isolation, not for this admission."
+        "text": "Droplet precautions in a private room, with a surgical mask for staff.",
+        "rationale": "Droplet precautions and a surgical mask do not replace airborne precautions here."
       },
       {
         "id": "d",
-        "text": "Standard precautions only until a sputum smear is positive, then a negative-pressure room and respirators.",
-        "rationale": "Airborne precautions start when pulmonary tuberculosis is suspected, not after the smear turns positive. Standard precautions continue with airborne precautions. Waiting for a result is reasonable only for an illness that does not spread through the air while the test is pending."
+        "text": "A regular private room with the door open and gloves as the only added protection for this client.",
+        "rationale": "An open door and gloves alone do not contain suspected pulmonary tuberculosis."
       }
     ],
     "correct": "b",
-    "rationale": "Suspected pulmonary tuberculosis needs a private negative-pressure room and a fit-tested respirator for anyone who enters. A private room with surgical masks for staff is droplet protection and does not filter tuberculosis nuclei. Positive pressure protects a severely immunocompromised client from outside air and does not contain tuberculosis. Waiting for a positive sputum smear before starting airborne precautions leaves other people exposed. The door stays shut, and precautions continue until the infection team stops them. Standard precautions continue along with airborne precautions. Takeaway: Suspected pulmonary tuberculosis gets a negative-pressure room and a respirator now, not a surgical mask and not a wait for the final smear.",
+    "rationale": "Suspected pulmonary tuberculosis needs a private negative-pressure room and a fit-tested respirator for anyone who enters. A surgical mask in a shared room, droplet precautions, and a regular room with the door open are not that plan. Takeaway: Use a negative-pressure room and a fit-tested respirator for suspected pulmonary tuberculosis.",
     "specialty": "fundamentals"
   },
   {
@@ -40,35 +40,35 @@
     "type": "multiple-choice",
     "category": "safe-effective-care",
     "subcategory": "safety-infection",
-    "difficulty": 1,
+    "difficulty": 3,
     "tags": [
       "isolation"
     ],
-    "stem": "The nurse is caring for a client who has confirmed Clostridioides difficile diarrhea. Which hand-hygiene step is required after removing gloves?",
+    "stem": "The nurse is caring for a client with confirmed Clostridioides difficile diarrhea. Alcohol gel is at the door, and a student reaches for it after removing gloves. What hand-hygiene step is required first?",
     "options": [
       {
         "id": "a",
-        "text": "Alcohol gel alone is enough because it kills spores quickly.",
-        "rationale": "Alcohol gel does not reliably kill C. difficile spores, even though it is fast. Gel is reasonable for many other organisms when the hands are not visibly soiled."
+        "text": "Use the alcohol gel at the door, because it is faster than a soap-and-water wash.",
+        "rationale": "Alcohol gel does not replace soap and water for C. difficile."
       },
       {
         "id": "b",
         "text": "Wash with soap and water.",
-        "rationale": "Soap and water physically remove C. difficile spores. That is the hand hygiene after the gloves come off."
+        "rationale": "Soap and water is the hand hygiene required after glove removal for this diarrhea."
       },
       {
         "id": "c",
-        "text": "Use alcohol gel when the hands are not visibly soiled, and soap and water only if stool is seen on the skin.",
-        "rationale": "Spores are not reliably killed by gel, even when the hands look clean. Soap and water are used after glove removal for this organism. Gel for hands that look clean is reasonable for organisms that gel can kill."
+        "text": "Keep the gloves on until the next client so a wash can be skipped.",
+        "rationale": "Gloves are removed, and the hands are washed. They are not worn to the next client."
       },
       {
         "id": "d",
-        "text": "Wash with soap and water before putting gloves on, then use alcohol gel after the gloves come off.",
-        "rationale": "Washing before gloves is fine, and gel after removal does not finish C. difficile care. Soap and water are required after the gloves come off. Gel after gloves is reasonable for organisms that alcohol can kill."
+        "text": "Skip hand hygiene if the gloves looked clean when they came off.",
+        "rationale": "Clean-looking gloves do not remove the need to wash."
       }
     ],
     "correct": "b",
-    "rationale": "After glove removal the nurse washes with soap and water. Alcohol gel does not reliably kill C. difficile spores. Gel only when the hands look clean, with soap reserved for visible stool, misses spores on hands that look clean. Washing before gloves and then using gel after removal does the wrong step at the end. The room also needs a sporicidal cleaner the facility lists, and contact precautions stay in place. Takeaway: For C. difficile, soap and water after the gloves come off. Alcohol gel does not replace that wash.",
+    "rationale": "Hands are washed with soap and water after glove removal for C. difficile. Alcohol gel does not replace that wash. Gloves alone, or skipping hygiene because the gloves were worn, leave spores on the hands. Takeaway: Wash with soap and water after caring for C. difficile. Alcohol gel is not enough.",
     "specialty": "fundamentals"
   },
   {
@@ -193,11 +193,11 @@
     "type": "ordered-response",
     "category": "safe-effective-care",
     "subcategory": "safety-infection",
-    "difficulty": 2,
+    "difficulty": 3,
     "tags": [
       "ppe"
     ],
-    "stem": "The nurse is about to enter a room that needs a gown, mask, eye protection, and gloves. Place the steps in the order they should be done.",
+    "stem": "The nurse is about to enter a room that needs a gown, mask, eye protection, and gloves. Place the steps in the order they should be done. What should the nurse prioritize?",
     "options": [
       {
         "id": "a",
@@ -240,35 +240,35 @@
     "type": "multiple-choice",
     "category": "safe-effective-care",
     "subcategory": "safety-infection",
-    "difficulty": 1,
+    "difficulty": 3,
     "tags": [
       "ppe"
     ],
-    "stem": "A nurse is leaving a droplet-precaution room and wore gloves, goggles, a gown, and a surgical mask. Which item should the nurse remove first?",
+    "stem": "The nurse is leaving a droplet-precaution room and wore gloves, goggles, a gown, and a surgical mask. The hallway is busy. Which item should the nurse remove first?",
     "options": [
       {
         "id": "a",
-        "text": "The surgical mask, by the ear loops, before the gloves.",
-        "rationale": "The mask is removed after the gloves, eye protection, and gown. Taking it off first puts contaminated gloves near the face. Removing the mask by the loops is reasonable at its own step, later in the sequence, inside the room for a surgical mask."
+        "text": "The surgical mask, so the nurse can speak clearly in the busy hallway.",
+        "rationale": "The mask is not the first item removed."
       },
       {
         "id": "b",
         "text": "The gloves.",
-        "rationale": "The outsides of the gloves are the most contaminated, so they come off first, inside the room. Hands are cleaned if they get dirty during the rest of the removal."
+        "rationale": "Gloves come off first, before the goggles, gown, and mask."
       },
       {
         "id": "c",
-        "text": "The gown, rolled inward, with the gloves left on until the hallway sink.",
-        "rationale": "Walking into the hall still gloved spreads organisms. The gown can come off after the gloves, or together with them, inside the room. A hallway sink is reasonable for hand hygiene after the gloves are already off."
+        "text": "The gown, so the gloves can be used to untie it afterward.",
+        "rationale": "The gown is not removed before the gloves."
       },
       {
         "id": "d",
-        "text": "The goggles, by grasping the front of the lens, before the gloves.",
-        "rationale": "Eye protection is removed after the gloves, by the clean headband or ear pieces, not by the front lens. Touching the band is reasonable at that later step. Doing it first, by the front, contaminates the hands and the face."
+        "text": "All four items together, after stepping into the hallway.",
+        "rationale": "The equipment is removed in order before the nurse is out in the hallway."
       }
     ],
     "correct": "b",
-    "rationale": "Gloves come off first because the outsides are the most contaminated. The mask is not removed first so the nurse can talk on the way out. Untying the gown and then walking to the hallway sink still wearing the gloves spreads organisms. Grabbing the front of the goggles before the gloves touches a dirty surface with a contaminated glove in the wrong order and handles the dirty lens. In the usual sequence, gloves come off first, then eye protection by the clean band, then the gown turned inward, then the mask, then hand hygiene. A respirator is removed after leaving the room and closing the door. Gown and gloves are sometimes removed together, and gloves are still not worn into the hallway. Takeaway: In a droplet room, gloves come off first, inside the room. The mask is not the first item off.",
+    "rationale": "Gloves are removed first, while still in the room, before goggles, gown, and mask. Removing the mask first, the gown first, or everything in the hallway changes the order and spreads contamination. Takeaway: Remove the gloves first when leaving a droplet-precaution room.",
     "specialty": "fundamentals"
   },
   {
@@ -276,11 +276,11 @@
     "type": "sata",
     "category": "safe-effective-care",
     "subcategory": "safety-infection",
-    "difficulty": 2,
+    "difficulty": 3,
     "tags": [
       "oxygen"
     ],
-    "stem": "The nurse is caring for a client who uses oxygen by nasal cannula at home. Which teaching should the nurse include? Select all that apply.",
+    "stem": "The nurse is caring for a client who uses oxygen by nasal cannula at home, stores cylinders loosely, and uses petroleum jelly for dry nostrils. Which teaching should the nurse include? Select all that apply.",
     "options": [
       {
         "id": "a",
@@ -321,35 +321,35 @@
     "type": "multiple-choice",
     "category": "safe-effective-care",
     "subcategory": "safety-infection",
-    "difficulty": 2,
+    "difficulty": 4,
     "tags": [
       "fire"
     ],
-    "stem": "The nurse smells smoke and sees flames in a client's wastebasket. What is the nurse's first action?",
+    "stem": "The nurse smells smoke and sees flames in a client's wastebasket. The client can walk. A coworker starts to look for a fire extinguisher in the hall. What is the nurse's first action?",
     "options": [
       {
         "id": "a",
-        "text": "Go to the nurses' station and activate the alarm before moving the client.",
-        "rationale": "The alarm is the step after rescue, not before it. Activating the alarm first is reasonable only when no person is still in the room with the fire."
+        "text": "Search the hall for the extinguisher before moving the client.",
+        "rationale": "The extinguisher wait leaves the client in the room with the flames."
       },
       {
         "id": "b",
         "text": "Move the client out of the room, away from the fire.",
-        "rationale": "The client is moved out of the room first. Rescue comes before alarm, contain, and extinguish."
+        "rationale": "Rescue is the first step. The walking client leaves the room."
       },
       {
         "id": "c",
-        "text": "Close the door from the hallway before moving the client, so the smoke stays in one room.",
-        "rationale": "Closing doors is reasonable after the people are out, to contain the fire. Closing this door while the client is still inside traps the client with the fire."
+        "text": "Close the door with the client inside so smoke stays in that room.",
+        "rationale": "The door is not closed on the client who can leave."
       },
       {
         "id": "d",
-        "text": "Pull the pin and sweep an extinguisher at the wastebasket while the client remains in the chair beside it.",
-        "rationale": "The extinguisher is used only after the client is away and help is coming, and only if the fire is small enough to fight safely. Sweeping at the base is reasonable at that later step, not while the client is still beside the flames."
+        "text": "Stay and smother the wastebasket while the client remains in the bed.",
+        "rationale": "Fighting the fire comes after the client is out of the room."
       }
     ],
     "correct": "b",
-    "rationale": "The nurse moves the client out of the room, away from the fire. Rescue comes before the alarm, before containing the room, and before the extinguisher. Going to the nurses' station to pull the alarm first leaves the client next to the flames. Closing the door from the hallway before anyone moves the client contains smoke and traps the person inside. Pulling the pin and sweeping while the client is still in the chair fights the fire before the rescue. Opening windows can feed the fire. After the client is out, the nurse activates the alarm, closes doors, and extinguishes only if that can be done safely. Takeaway: Rescue the person in immediate danger first. Then alarm, contain, and extinguish.",
+    "rationale": "The client is moved out of the room, away from the fire, before the extinguisher is fetched. Closing the door on the client, pulling the alarm before the client is moved, or staying to smother the basket while the client remains all delay the rescue. Takeaway: Move the client away from the fire first.",
     "specialty": "fundamentals"
   },
   {
@@ -357,11 +357,11 @@
     "type": "ordered-response",
     "category": "safe-effective-care",
     "subcategory": "safety-infection",
-    "difficulty": 1,
+    "difficulty": 3,
     "tags": [
       "fire"
     ],
-    "stem": "The nurse finds a small fire that is safe to put out with an extinguisher after the client is away and the alarm is going. Place the extinguisher steps in order.",
+    "stem": "The nurse finds a small fire that is safe to put out with an extinguisher after the client is away and the alarm is going. Place the extinguisher steps in order. What should the nurse prioritize?",
     "options": [
       {
         "id": "a",
@@ -496,35 +496,35 @@
     "type": "multiple-choice",
     "category": "safe-effective-care",
     "subcategory": "safety-infection",
-    "difficulty": 2,
+    "difficulty": 3,
     "tags": [
       "needlestick"
     ],
-    "stem": "A cleaning chemical splashes into the nurse's eye. What should the nurse do first?",
+    "stem": "A cleaning chemical splashes into the nurse's eye during a room cleanup. The eyewash station is down the hall, and a colleague offers a paper towel. What should the nurse do first?",
     "options": [
       {
         "id": "a",
         "text": "Flush the eye with water at the eyewash station, then report the exposure.",
-        "rationale": "Flushing starts immediately at the eyewash station. The exposure report follows. That order removes the chemical before paperwork or the rest of the assignment."
+        "rationale": "Water at the eyewash station is the first step, and the exposure is reported after."
       },
       {
         "id": "b",
-        "text": "Finish the current medication pass, then flush the eye if it is still stinging.",
-        "rationale": "The medication pass waits. A chemical stays on the eye during that delay. Finishing a task first is reasonable only when no exposure is on the skin or the eye."
+        "text": "Blot the eye with a paper towel and return to finish the room cleanup.",
+        "rationale": "Blotting and finishing the room delay the water flush."
       },
       {
         "id": "c",
-        "text": "Cover the eye with a dry patch and complete the current client's care before using the eyewash.",
-        "rationale": "A dry cover does not remove the chemical, and the eyewash should not wait. A patch is reasonable later if a provider orders protection after the eye has been flushed."
+        "text": "Wait until the end of the shift to report the splash if the eye still stings.",
+        "rationale": "The flush and the report do not wait until the end of the shift."
       },
       {
         "id": "d",
-        "text": "Rinse the eye for a few seconds and return to the medication pass if the pain lessens.",
-        "rationale": "A brief rinse that stops when the pain eases can leave chemical behind, and the exposure still needs a report. Returning to work is reasonable after a full flush and the report, if the employee health plan says the nurse may continue."
+        "text": "Rinse the eye with a second cleaning chemical to neutralize the first.",
+        "rationale": "Another chemical is not used to neutralize a splash in the eye."
       }
     ],
     "correct": "a",
-    "rationale": "The nurse flushes the eye with water at the eyewash station immediately, then reports the exposure. Finishing the medication pass first leaves the chemical on the eye. A dry patch does not remove it. A few seconds of rinsing, then returning to the medication pass if the pain lessens, is too short a flush and skips the report. Rubbing spreads the chemical. Takeaway: Flush a chemical splash at the eyewash station now, then report it. Do not finish the medication pass first.",
+    "rationale": "The eye is flushed with water at the eyewash station, then the exposure is reported. A paper towel, waiting to finish the room, or neutralizing the chemical with another cleaner delay the flush. Takeaway: Flush the eye at the eyewash station first, then report the exposure.",
     "specialty": "fundamentals"
   },
   {
@@ -861,11 +861,11 @@
     "type": "dropdown-cloze",
     "category": "safe-effective-care",
     "subcategory": "safety-infection",
-    "difficulty": 2,
+    "difficulty": 3,
     "tags": [
       "restraints"
     ],
-    "stem": "The nurse is reviewing the client record. Complete the statements about applying a wrist restraint safely.",
+    "stem": "The nurse is reviewing the client record. Complete the statements about applying a wrist restraint safely. What should the nurse prioritize?",
     "parts": [
       {
         "kind": "text",
@@ -1004,11 +1004,11 @@
     "type": "ordered-response",
     "category": "safe-effective-care",
     "subcategory": "safety-infection",
-    "difficulty": 2,
+    "difficulty": 3,
     "tags": [
       "ppe"
     ],
-    "stem": "A nurse is leaving a room and wore gloves, goggles, a gown, and a mask. Place removal in the usual order, first to last.",
+    "stem": "The hallway is crowded and the nurse is tempted to take the mask off first. A nurse is leaving a room and wore gloves, goggles, a gown, and a mask. Place removal in the usual order, first to last.",
     "options": [
       {
         "id": "gloves",

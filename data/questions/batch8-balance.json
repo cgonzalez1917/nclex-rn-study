@@ -41,12 +41,12 @@
     "type": "multiple-choice",
     "category": "safe-effective-care",
     "subcategory": "management-of-care",
-    "difficulty": 2,
+    "difficulty": 3,
     "specialty": "fundamentals",
     "tags": [
       "confidentiality"
     ],
-    "stem": "A coworker asks for the diagnosis of a neighbor who is a client on the unit. The neighbor has not given permission. What should the nurse say?",
+    "stem": "A coworker who also works on the unit asks for the diagnosis of a neighbor who is a client and has not given permission. The coworker offers to look it up so the nurse does not have to say it. What should the nurse say first?",
     "rationale": "A coworker who is not caring for the client, and who has no permission, does not receive the neighbor's diagnosis. The nurse says the information cannot be shared. Offering the general reason for the admission but not the test results still discloses private information. Details are shared with staff who are assigned to the client's care. Telling the coworker to look it up so the nurse is not the one who said it points someone into the record. A coworker opens the chart only when assigned to the client's care. Asking the charge nurse to allow it because both people work on the unit treats employment on the unit as permission. The charge nurse does not open a chart for curiosity. The charge nurse is involved when there is a real care need. Takeaway: Without permission, a coworker who is not part of the care gets no diagnosis, no partial update, and no workaround into the chart.",
     "options": [
       {
@@ -833,13 +833,13 @@
     "type": "multiple-choice",
     "category": "safe-effective-care",
     "subcategory": "safety-infection",
-    "difficulty": 2,
+    "difficulty": 3,
     "specialty": "fundamentals",
     "tags": [
       "contact",
       "equipment"
     ],
-    "stem": "The nurse sees a colleague carry a blood-pressure cuff from a contact-precaution room toward the next client's room. What should the nurse do?",
+    "stem": "The nurse sees a colleague carry a blood-pressure cuff from a contact-precaution room toward the next client and reach for a quick disinfectant wipe. What should the nurse do first?",
     "rationale": "A blood-pressure cuff from a contact-precaution room stays in that room or is cleaned by the facility method before another client uses it. The nurse stops the transfer. Wiping the cuff with a disinfectant cloth and using it on the next client right away skips the facility's full method. Reuse is reasonable only after that method is completed. Until then the cuff stays in the contact room. Taking the next client's vital signs with this cuff and then sending it for cleaning uses the cuff before it is clean. Cleaning comes before that use. The vital signs can be taken with equipment that is already clean. Placing the cuff in a labeled bag on the nurses' station counter until housekeeping arrives stores it on a shared counter. Bagging can be a step on the way to the designated cleaning area, not storage at the station. Takeaway: Equipment from a contact-precaution room stays in the room or is cleaned by the facility method before the next client.",
     "options": [
       {
@@ -1440,7 +1440,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Separate it from antacids and from iron, calcium, and magnesium supplements. Food and milk affect this drug much less than they affect tetracycline.",
+        "text": "Separate it from antacids and from iron, calcium, and magnesium supplements.",
         "rationale": "Minerals and antacids are the separation. Dairy is not treated the same way as it is for tetracycline."
       },
       {
@@ -1762,7 +1762,7 @@
     "options": [
       {
         "id": "a",
-        "text": "This client is inside the 4.5-hour window. Blood pressure is brought to 185/110 mm Hg or lower before thrombolysis if that treatment is planned, and the client stays nothing by mouth until swallowing is cleared.",
+        "text": "This client is inside the 4.5-hour window.",
         "rationale": "Time, blood pressure, and nothing by mouth are the priorities while imaging and the protocol proceed."
       },
       {
@@ -2158,12 +2158,12 @@
     "type": "multiple-choice",
     "category": "health-promotion",
     "subcategory": "health-promotion",
-    "difficulty": 2,
+    "difficulty": 3,
     "specialty": "maternity",
     "tags": [
       "folic-acid"
     ],
-    "stem": "The nurse is caring for a client who may become pregnant and asks which supplement to start now. Which response is best?",
+    "stem": "The nurse is caring for a client who may become pregnant and was told to skip supplements until the second trimester and to take a large dose of vitamin A instead. Which response is best?",
     "rationale": "A client who may become pregnant is usually taught 400 micrograms of folic acid daily, unless a prescriber has ordered a higher dose. Skipping supplements until the second trimester misses the reason to start folic acid before conception and in early pregnancy. Taking a large dose of vitamin A each day instead avoids the teaching and uses a vitamin that is not the substitute. Large doses of vitamin A are avoided. Saying folic acid replaces vitamin B12, so no other vitamin is ever needed, confuses folic acid with treatment of vitamin B12 deficiency. Folic acid is not a reason to ignore other prescribed vitamins. Takeaway: Start 400 micrograms of folic acid daily before conception unless a prescriber has ordered a different dose, and do not substitute a large dose of vitamin A.",
     "options": [
       {
@@ -2194,12 +2194,12 @@
     "type": "sata",
     "category": "health-promotion",
     "subcategory": "health-promotion",
-    "difficulty": 2,
+    "difficulty": 3,
     "specialty": "maternity",
     "tags": [
       "safe-sleep"
     ],
-    "stem": "The nurse is teaching a parent about sleep for a healthy newborn. Which statements should the nurse include? Select all that apply.",
+    "stem": "The nurse is teaching sleep for a healthy newborn. The parent wants padded bumpers and a weighted blanket, and the baby is starting to roll. Which statements should the nurse include? Select all that apply.",
     "rationale": "A healthy newborn sleeps on the back on a firm mattress, shares the parents' room and not the adult bed, and is not swaddled for sleep once signs of rolling appear. Padded bumpers so the baby cannot touch the slats are not part of a safe crib. A weighted blanket over the baby all night is not used for infant sleep. Back sleeping, room-sharing without bed-sharing, and stopping the swaddle at the first signs of rolling are the statements to include. Takeaway: Safe newborn sleep is on the back, on a firm surface, in the parents' room and not in the adult bed, without bumpers, weighted products, or a swaddle once rolling starts.",
     "options": [
       {
@@ -2249,7 +2249,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Poor head control at 6 months should be evaluated now. It should not wait until age 3.",
+        "text": "Poor head control at 6 months should be evaluated now.",
         "rationale": "Head control is expected by about 4 months. A 6-month-old who cannot hold the head up needs a closer look."
       },
       {
@@ -2275,17 +2275,17 @@
     "type": "multiple-choice",
     "category": "psychosocial",
     "subcategory": "psychosocial",
-    "difficulty": 2,
+    "difficulty": 3,
     "specialty": "psych",
     "tags": [
       "grief"
     ],
-    "stem": "The nurse is caring for a client whose parent died 10 days ago. The client says, 'I should have been there. I cannot forgive myself.' What is the best response?",
+    "stem": "The nurse is caring for a client whose parent died 10 days ago and who says, 'I should have been there. I cannot forgive myself.' A colleague says to change the subject to the funeral arrangements. What is the best response?",
     "rationale": "Guilt ten days after a parent's death is a common part of early grief. The response that names the guilt and asks whether the client would like to tell more about the parent invites talk without rushing it. Saying ten days is still early, so try not to keep describing that guilt, uses the early timing as a reason to limit the story. Ten days is a reason to listen. Saying the client could not have changed it and switching to the arrangements tells the client the guilt is unnecessary and leaves the feeling. Practical plans can be discussed when the client asks. The offer now is to say more about the parent. Saying many people feel this at first, so the client does not need to go over it again, names that guilt is common and then removes the invitation to talk. Takeaway: Name early grief and invite the client to say more, and do not limit the story, switch to arrangements, or close the subject.",
     "options": [
       {
         "id": "a",
-        "text": "'That guilt is a common part of early grief. Would you like to tell me more about your parent?'",
+        "text": "'That guilt is a common part of early grief.",
         "rationale": "The response names the feeling without rushing it and offers time to talk."
       },
       {
@@ -2392,13 +2392,13 @@
     "type": "multiple-choice",
     "category": "physiological",
     "subcategory": "basic-care",
-    "difficulty": 2,
+    "difficulty": 3,
     "specialty": "med-surg",
     "tags": [
       "adl",
       "hemiparesis"
     ],
-    "stem": "The nurse is helping a client who has a weak right arm and a strong left arm put on a button-front shirt. Which method should the nurse use?",
+    "stem": "The nurse is helping a client with a weak right arm and a strong left arm put on a button-front shirt. The client wants the strong arm dressed first so the buttons are easier. Which method should the nurse use?",
     "rationale": "A button-front shirt goes onto the weak right arm first, then the strong left arm, so the strong arm can finish the task. Putting the shirt on the strong left arm first, then the weak right arm, is the order for taking a shirt off, not for putting one on. Having the client lie flat and pull both sleeves on at the same time strains the weak shoulder. The client sits up as able, and the weak arm goes into the sleeve first. Waiting to dress the client until the weak arm is strong enough to manage the buttons delays dressing that can be done with help today. Therapy may coach the method. The nurse still dresses the weak arm first. Takeaway: Dress the weak arm first and the strong arm second, and undress in the reverse order.",
     "options": [
       {

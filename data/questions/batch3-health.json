@@ -3,34 +3,34 @@
     "id": "b3-hpm-01",
     "category": "health-promotion",
     "subcategory": "health-promotion",
-    "difficulty": 2,
+    "difficulty": 3,
     "specialty": "maternity",
     "tags": [
       "newborn"
     ],
-    "stem": "The nurse is caring for this client. A parent asks why a newborn is given eye ointment and a vitamin K injection before going home. Which explanation is best?",
-    "rationale": "Eye ointment and vitamin K are routine ordered protections: the ointment against certain infections from the birth canal, and vitamin K because newborn clotting is not mature yet. They do not replace later checkups or other newborn vaccines. A preference for fewer medicines is heard, and skipping both without counseling leaves infection and bleeding risks unaddressed. Vitamin K does not protect the eyes, and the ointment does not replace the clotting factor. Takeaway: Explain each newborn medicine's own job, and do not treat a silent skip as informed refusal.",
+    "stem": "The nurse is caring for a 2-hour-old newborn. A parent refuses the vitamin K injection because a relative said it is unnecessary, and also asks to skip the eye ointment. Neither risk has been discussed. What should the nurse do first?",
+    "rationale": "The ordered eye ointment and vitamin K are given after the nurse explains the birth-canal infection risk and the newborn's immature clotting. Delaying both until the clinic visit leaves those risks uncovered tonight. Charting vitamin K as declined before any discussion skips the teaching the parent has not heard. An oral product from home does not replace the ordered injection or the eye ointment. Takeaway: Explain the infection and bleeding risks, then give the ordered newborn protections.",
     "type": "multiple-choice",
     "options": [
       {
         "id": "a",
-        "text": "They are routine ordered protections: the ointment against certain infections from the birth canal, and vitamin K because the newborn's clotting is not mature yet.",
-        "rationale": "The ointment is for certain birth-canal eye infections, and vitamin K is for immature clotting. The nurse explains those purposes and does not invent a dose."
+        "text": "Explain the infection and bleeding risks, then give both ordered protections.",
+        "rationale": "The eye ointment and vitamin K are ordered protections. Teaching comes with giving them, not instead of a silent skip."
       },
       {
         "id": "b",
-        "text": "They replace later checkups and other newborn vaccines, so the family can skip the next visit once these two have been given.",
-        "rationale": "These two medicines do not replace newborn follow-up or later vaccines. Skipping a visit is reasonable only when the provider has already set a different plan."
+        "text": "Delay both protections until the first clinic visit so the parent can decide at home.",
+        "rationale": "Waiting until the clinic visit leaves the infection and bleeding risks uncovered during the hospital stay."
       },
       {
         "id": "c",
-        "text": "They can be skipped if the parents want fewer medicines, even when nobody has explained the infection and bleeding risks.",
-        "rationale": "A counseled refusal is a real conversation. Skipping the medicines with no explanation of the infection and bleeding risks is not that conversation."
+        "text": "Give the eye ointment and chart vitamin K as declined before teaching.",
+        "rationale": "Charting a decline before the risk discussion skips the teaching the parent has not heard."
       },
       {
         "id": "d",
-        "text": "Vitamin K protects the eyes from infection picked up in the birth canal, and the eye ointment replaces the clotting factor the newborn lacks.",
-        "rationale": "Vitamin K supports clotting, and the ointment is for certain eye infections. Each product is reasonable for its own job. Neither one does the other job."
+        "text": "Use the parent's oral vitamin and skip the eye ointment tonight.",
+        "rationale": "A home oral vitamin does not replace the ordered injection, and the eye ointment is a separate protection."
       }
     ],
     "correct": "a"
@@ -122,7 +122,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Keep emptying that breast and be seen promptly. Stopping milk removal usually makes the problem worse.",
+        "text": "Keep emptying that breast and be seen promptly.",
         "rationale": "Emptying continues unless a provider says otherwise, and a red painful wedge with fever is assessed promptly. Stopping milk removal usually makes the problem worse."
       },
       {
@@ -158,7 +158,7 @@
     "options": [
       {
         "id": "a",
-        "text": "It takes a sample of fluid so tests can be done. It does not treat the fetus.",
+        "text": "It takes a sample of fluid so tests can be done.",
         "rationale": "Amniocentesis samples fluid for tests. It is diagnostic. It does not treat the fetus, and the nurse does not describe it as a repair."
       },
       {
@@ -183,34 +183,34 @@
     "id": "b3-hpm-06",
     "category": "health-promotion",
     "subcategory": "health-promotion",
-    "difficulty": 2,
+    "difficulty": 3,
     "specialty": "maternity",
     "tags": [
       "nutrition"
     ],
-    "stem": "The nurse is caring for a client in early pregnancy who asks about food. Which teaching is best?",
-    "rationale": "Early pregnancy teaching includes folic acid and skipping unpasteurized soft cheeses and deli meat that has not been heated. Avoiding all fish, including cooked fish, and stopping all dairy removes useful food. Some fish is limited for mercury, and dairy the client can tolerate can stay. One weight-gain number for every client ignores the starting weight and the course of the pregnancy. Larger portions of protein and juice are a common myth, not the balanced plate plus folic acid. Takeaway: Folic acid and the unpasteurized-cheese and unheated-deli-meat cautions are the practical early-pregnancy food teaching.",
+    "stem": "The nurse is caring for a client at 8 weeks of pregnancy who is nauseated and wants to stop the prenatal vitamin. Lunch is often an unpasteurized soft cheese and a cold deli sandwich. What should the nurse teach first?",
+    "rationale": "Folic acid still matters in early pregnancy, so the prenatal vitamin or a folic-acid plan stays, and deli meat is heated while unpasteurized soft cheese is skipped. Stopping all fish and dairy is broader than the risk. One weight-gain number does not fit every client. Larger portions of juice do not replace folic acid or food safety. Takeaway: Keep folic acid, heat deli meat, and skip unpasteurized soft cheese.",
     "type": "multiple-choice",
     "options": [
       {
         "id": "a",
-        "text": "Take folic acid, and skip unpasteurized soft cheeses and deli meat that has not been heated.",
-        "rationale": "Folic acid and avoiding unpasteurized soft cheeses and deli meat that has not been heated are standard early-pregnancy teaching."
+        "text": "Keep folic acid, heat deli meat, and skip unpasteurized soft cheese.",
+        "rationale": "Folic acid stays in early pregnancy, and those two foods are the specific risks in this lunch."
       },
       {
         "id": "b",
-        "text": "Avoid all fish, including cooked fish, and stop dairy until the nausea of early pregnancy passes.",
-        "rationale": "Lower-mercury cooked fish and dairy the client can tolerate are reasonable. Cutting out all fish and all dairy because of nausea or mercury limits removes useful food."
+        "text": "Stop all fish and all dairy until the nausea of early pregnancy passes.",
+        "rationale": "Cooked fish and pasteurized dairy are not the foods this lunch needs to drop."
       },
       {
         "id": "c",
-        "text": "Use one weight-gain target for every client so the teaching stays simple.",
-        "rationale": "A target from the provider for this client is reasonable. One weight-gain number for every body ignores the starting weight and the course of the pregnancy."
+        "text": "Use one weight-gain target for every pregnant client to keep teaching simple.",
+        "rationale": "Weight-gain teaching is individualized. It does not answer the vitamin and food question."
       },
       {
         "id": "d",
-        "text": "Eat larger portions of protein and juice so the fetus is sure to get enough.",
-        "rationale": "Protein foods matter. Juice adds sugar without much else, and larger portions are not the teaching. An extra protein snack is reasonable when a dietitian built it in."
+        "text": "Eat larger portions of protein and juice so the fetus gets enough.",
+        "rationale": "Bigger portions do not replace folic acid or change the cheese and deli-meat risk."
       }
     ],
     "correct": "a"
@@ -301,34 +301,34 @@
     "id": "b3-hpm-09",
     "category": "health-promotion",
     "subcategory": "health-promotion",
-    "difficulty": 2,
+    "difficulty": 3,
     "specialty": "peds",
     "tags": [
       "obesity"
     ],
-    "stem": "The nurse is caring for this client. A school-age child has a rising weight for height. The parent asks for a crash diet. Which teaching is best?",
-    "rationale": "A rising weight for height in a school-age child is addressed with family activity and swapping sugary drinks for water, not a crash diet. Skipping breakfast to lower the day's intake removes a meal the child needs. A family activity goal is useful, and discussing the child's weight at the dinner table shames the child. Changing only the child's plate, while the family keeps the usual drinks, is harder to keep than a household change. Takeaway: Childhood weight work is a family pattern of activity, drinks, and meals, not a crash diet.",
+    "stem": "The nurse is caring for a school-age child whose weight for height is rising. The parent wants a crash diet and plans to announce the child's weight at dinner each night. What should the nurse teach first?",
+    "rationale": "Family activity and water instead of sugary drinks are the first plan, and a crash diet is not used for a child. Skipping breakfast cuts intake in a way that backfires. Weighing the child at dinner adds shame without a clinical plan. Changing only the child's plate leaves the family's drinks in place. Takeaway: Build family activity, swap sugary drinks for water, and do not use a crash diet.",
     "type": "multiple-choice",
     "options": [
       {
         "id": "a",
-        "text": "Build family activity and swap sugary drinks for water. Do not put a child on a crash diet.",
-        "rationale": "The useful change is household activity and drinks, not a crash diet. The child is not put on a starvation plan."
+        "text": "Add family activity, swap sugary drinks for water, and skip a crash diet.",
+        "rationale": "Activity and the drink swap are the plan. A crash diet is not used for this child."
       },
       {
         "id": "b",
-        "text": "Switch sugary drinks to water and skip breakfast so the day's intake is lower.",
-        "rationale": "Water instead of sugary drinks is part of the right plan. A regular breakfast is reasonable. Skipping breakfast to force the scale down is not."
+        "text": "Swap sugary drinks for water and skip breakfast to lower the day's intake.",
+        "rationale": "Skipping breakfast is not a safe way to lower intake for a school-age child."
       },
       {
         "id": "c",
-        "text": "Set a family activity goal and discuss the child's weight at dinner so everyone can help track the number.",
-        "rationale": "A family activity goal is useful. A private check-in with the parent is reasonable. Discussing the child's weight number at dinner shames the child."
+        "text": "Start the crash diet and review the child's weight at dinner each night.",
+        "rationale": "A crash diet and public weigh-ins are not the teaching for a rising weight for height."
       },
       {
         "id": "d",
-        "text": "Keep the family's usual drinks and change only the child's plate.",
-        "rationale": "A different portion for a smaller child can be reasonable. The drink change works better as a household change than as a rule for the child's plate only."
+        "text": "Keep the usual family drinks and change only what is on the child's plate.",
+        "rationale": "Leaving sugary drinks in place misses a main source of extra intake."
       }
     ],
     "correct": "a"
@@ -409,34 +409,34 @@
     "id": "b3-hpm-12",
     "category": "health-promotion",
     "subcategory": "health-promotion",
-    "difficulty": 2,
+    "difficulty": 3,
     "specialty": "peds",
     "tags": [
       "sleep"
     ],
-    "stem": "The nurse is caring for this client. A parent asks how a new baby should sleep at home. Which answer is best?",
-    "rationale": "A new baby sleeps on the back, in a bare crib, in the parent's room, with no pillows or loose blankets. Stomach sleep because the baby likes it raises risk. An adult bed with a quilt is a soft surface with loose bedding. A car seat is for travel, not the surface for all overnight sleep. Takeaway: Safe sleep is on the back, on a bare firm surface, for every sleep.",
+    "stem": "The nurse is caring for a newborn going home today. The parent says the baby sleeps better on the stomach, in the adult bed, under a quilt, and that the car seat is the only quiet place overnight. What should the nurse teach first?",
+    "rationale": "Safe sleep is on the back, in a bare crib, in the parent's room, without pillows or loose blankets. The stomach, an adult bed with a quilt, and overnight sleep in a car seat are the hazards the parent just described. Takeaway: Teach back to sleep in a bare crib in the parent's room, not the stomach, the adult bed, or the car seat.",
     "type": "multiple-choice",
     "options": [
       {
         "id": "a",
-        "text": "On the back, in a bare crib, in the parent's room, with no pillows or loose blankets.",
-        "rationale": "Back sleeping, a bare crib, and the parent's room, with no pillows or loose blankets, is the safe-sleep teaching."
+        "text": "Use the back, a bare crib, and the parent's room, with no loose bedding.",
+        "rationale": "Back sleeping in a bare crib in the parent's room is the safe-sleep teaching."
       },
       {
         "id": "b",
-        "text": "On the stomach, because babies like it.",
-        "rationale": "Stomach sleep raises the risk of sleep-related death. A baby who seems to prefer the stomach is still placed on the back for sleep."
+        "text": "Use the stomach if that is the only position the baby will settle in.",
+        "rationale": "Stomach sleeping is the position this teaching is meant to replace."
       },
       {
         "id": "c",
-        "text": "In the parents' bed with a quilt every night.",
-        "rationale": "A soft adult bed with a quilt is not the safe sleep place. Room-sharing without bed-sharing is the teaching."
+        "text": "Share the adult bed with a quilt if a parent is awake nearby all night.",
+        "rationale": "An adult bed and loose bedding stay unsafe even if a parent is nearby."
       },
       {
         "id": "d",
-        "text": "In a car seat for all overnight sleep.",
-        "rationale": "A car seat is for travel. It is not the surface for all overnight sleep. A short supervised ride is a different situation."
+        "text": "Use the car seat for all overnight sleep if the crib is in another room.",
+        "rationale": "A car seat is not a place for routine overnight sleep."
       }
     ],
     "correct": "a"
@@ -562,34 +562,34 @@
     "id": "b3-hpm-16",
     "category": "health-promotion",
     "subcategory": "health-promotion",
-    "difficulty": 2,
+    "difficulty": 3,
     "specialty": "community",
     "tags": [
       "culture"
     ],
-    "stem": "The nurse is caring for a client who says a traditional food is part of healing. The food is not dangerous with the current plan. What is the best action for the nurse?",
-    "rationale": "When a client says a traditional food is part of healing and the food does not conflict with the plan, the nurse asks how it is used and supports it. Stopping it for the hospital stay and resuming it at home adds a restriction the treatment does not require. Supporting the food and also adding a home herbal product without a medicine check can create an interaction. Charting the preference and leaving the tray and the conversation unchanged records the topic without answering it. Takeaway: Ask how a safe traditional food is used, and support it when it does not conflict with the plan.",
+    "stem": "The nurse is caring for a client who says a traditional food is part of healing. The food does not conflict with the current plan. The meal tray is late and the client is upset. What should the nurse do first?",
+    "rationale": "The nurse asks how the food is used and supports it because it does not conflict with the plan, and the late tray is a separate comfort problem. Stopping a safe food for the hospital stay is unnecessary. Adding an unchecked herbal product can interact with medicines. Charting the preference and leaving the conversation unchanged misses the support the client asked for. Takeaway: Support a traditional food that does not conflict with the plan, and do not add an unchecked herb.",
     "type": "multiple-choice",
     "options": [
       {
         "id": "a",
-        "text": "Ask how the food is used and support it if it does not conflict with the treatment.",
-        "rationale": "Curiosity comes before a ban. A food that does not conflict with the treatment can stay, once the nurse knows how it is used."
+        "text": "Ask how the food is used and support it, since the plan allows it.",
+        "rationale": "A food that does not conflict with treatment can stay, after the nurse learns how it is used."
       },
       {
         "id": "b",
-        "text": "Ask the client to stop the food during the hospital stay and resume it at home, even though it does not conflict with the plan.",
-        "rationale": "A pause is reasonable when a food conflicts with treatment. This food does not, so saving it for home is an extra restriction."
+        "text": "Ask the client to stop the food until discharge, then resume it at home.",
+        "rationale": "Stopping a food that does not conflict with the plan is not required."
       },
       {
         "id": "c",
-        "text": "Support the food and also add the home herbal product without checking the current medicines.",
-        "rationale": "Supporting the food that does not conflict is right. An herbal product can be reasonable after a pharmacist or the provider has reviewed it. Adding it without that check can interact with the medicines."
+        "text": "Support the food and add the home herbal product without a medicine check.",
+        "rationale": "An herbal product can interact with medicines and is not added without a check."
       },
       {
         "id": "d",
-        "text": "Note the preference in the chart and leave the tray and the conversation unchanged.",
-        "rationale": "Charting alone is reasonable for a preference the client did not ask to practice. Here the client brought the food up, so the nurse asks and supports it if it is safe."
+        "text": "Chart the preference and leave the tray and the conversation unchanged.",
+        "rationale": "Charting alone does not answer the client who is asking for support with the food."
       }
     ],
     "correct": "a"

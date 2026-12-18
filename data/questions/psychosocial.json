@@ -4,35 +4,35 @@
     "type": "multiple-choice",
     "category": "psychosocial",
     "subcategory": "psychosocial",
-    "difficulty": 1,
+    "difficulty": 3,
     "tags": [
       "communication"
     ],
-    "stem": "The nurse is caring for a client who says, 'I do not think I will ever get better.' Which response is most therapeutic?",
+    "stem": "The nurse is caring for a client who was just told the treatment may not work and says, 'I do not think I will ever get better.' A colleague suggests changing the subject to the lunch menu. What should the nurse say first?",
     "options": [
       {
         "id": "a",
         "text": "'You are worried this illness will not improve.'",
-        "rationale": "Reflection names the worry and invites the client to say more. It stays with the words the client just used."
+        "rationale": "Reflecting the worry keeps the conversation on what the client just said."
       },
       {
         "id": "b",
-        "text": "'Don't worry. Everything will be fine.'",
-        "rationale": "Saying everything will be fine is false reassurance and closes the worry. A hopeful comment is reasonable later, when it is honest and the client has already been heard."
+        "text": "'Don't worry. Everything will be fine by the next visit.'",
+        "rationale": "A promise that everything will be fine closes the worry instead of hearing it."
       },
       {
         "id": "c",
-        "text": "'Why would you think something so negative?'",
-        "rationale": "A 'why' question often sounds like judgment and pushes the client to defend the feeling. Asking why can be useful later in problem solving, after the feeling has been accepted."
+        "text": "'Why would you think something so negative right now?'",
+        "rationale": "Asking why the thought is negative puts the client on the defensive."
       },
       {
         "id": "d",
-        "text": "'Let's talk about the lunch menu instead.'",
-        "rationale": "Switching to the lunch menu tells the client the feeling is not welcome. Lunch is a reasonable topic after the concern has been heard, or if the client asks to change the subject."
+        "text": "'Let's talk about the lunch menu instead of this illness.'",
+        "rationale": "Changing the subject to lunch leaves the statement unheard."
       }
     ],
     "correct": "a",
-    "rationale": "The most therapeutic response reflects the worry that the illness will not improve. False reassurance that everything will be fine, asking why the client would think that, and changing the subject to the lunch menu leave the worry unheard. Takeaway: Reflect the feeling and invite more, instead of reassuring or changing the subject.",
+    "rationale": "The nurse reflects the worry: the client is afraid the illness will not improve. Reassurance that everything will be fine, asking why the thought is so negative, and switching to the lunch menu shut the feeling down. Takeaway: Reflect the worry about not getting better before offering reassurance or a new topic.",
     "specialty": "psych"
   },
   {
@@ -156,7 +156,7 @@
     "options": [
       {
         "id": "a",
-        "text": "'I do not hear an order from the television. You are safe here, and I need to know if you feel like hurting yourself.'",
+        "text": "'I do not hear an order from the television.",
         "rationale": "The nurse does not agree that the television gave an order, states that the client is safe, and asks directly about hurting themselves. A long argument is avoided, and the stimulus can be reduced."
       },
       {
@@ -589,35 +589,35 @@
     "type": "multiple-choice",
     "category": "psychosocial",
     "subcategory": "psychosocial",
-    "difficulty": 2,
+    "difficulty": 3,
     "tags": [
       "grief"
     ],
-    "stem": "The nurse is caring for a client whose partner died 2 weeks ago. The client says, 'I still expect them to walk in.' What is the best response?",
+    "stem": "The nurse is caring for a client whose partner died 2 weeks ago. The client says, 'I still expect them to walk in,' and a colleague says it is time to pack the belongings so the feeling stops. What should the nurse say first?",
     "options": [
       {
         "id": "a",
-        "text": "Two weeks is long enough. Pack their belongings this week so you stop expecting them to walk in.",
-        "rationale": "Two weeks is early grief, and packing belongings on a deadline is not required. Helping sort belongings is reasonable later, when the client asks for practical help, not as a way to finish the feeling."
+        "text": "Two weeks is long enough. Pack the belongings this week so the expectation stops.",
+        "rationale": "Two weeks is not a deadline for packing belongings or ending the expectation."
       },
       {
         "id": "b",
-        "text": "'That sense of expecting them is a common part of early grief. Would you like to tell me about them?'",
-        "rationale": "Expecting the person to walk in is a common part of early grief. The nurse names that without rushing and offers a chance to talk about the person who died."
+        "text": "Expecting them to walk in can be part of early grief.",
+        "rationale": "The nurse names the feeling as common in early grief and invites the client to talk."
       },
       {
         "id": "c",
-        "text": "That expectation means complicated grief, so avoid saying their name or talking about them for now.",
-        "rationale": "Expecting the person at two weeks is ordinary, not a reason to avoid their name. Avoiding the name blocks mourning. Referral for grief that freezes life is reasonable later, not from this one sentence."
+        "text": "That expectation means complicated grief, so avoid saying their name for now.",
+        "rationale": "Expecting the person at two weeks is not, by itself, a reason to avoid the name."
       },
       {
         "id": "d",
         "text": "Tell me three goals that will have you past this feeling by the end of the month.",
-        "rationale": "A goal list with an end-of-month deadline puts a due date on grief. Asking what would help today is the better question. Goals are reasonable for a practical problem the client wants to solve after being heard."
+        "rationale": "A month-end goal list treats grief as a task with a due date."
       }
     ],
     "correct": "b",
-    "rationale": "Expecting a partner who died two weeks ago to walk in is a common part of early grief, and the nurse offers a chance to talk about them. Packing their belongings on a one-week deadline, avoiding their name, and setting goals to be finished by the end of the month all rush the client. Takeaway: Early grief often includes expecting the person to walk in, and the nurse listens without a schedule.",
+    "rationale": "Expecting the person to walk in is a common part of early grief, and the nurse invites the client to talk about them. Two weeks is not a deadline to pack belongings. Avoiding the name is not the response to ordinary early grief. A goal list to be finished with the feeling by month's end sets a false deadline. Takeaway: Early grief can include expecting the person to walk in. Invite the client to talk.",
     "specialty": "psych"
   },
   {

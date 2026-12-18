@@ -391,7 +391,7 @@
     "options": [
       {
         "id": "a",
-        "text": "A pulse that stays below the set rate is a reason to call. Ordinary microwave use is not forbidden unless the card says so.",
+        "text": "A pulse that stays below the set rate is a reason to call.",
         "rationale": "Failure to pace shows up as a rate below the setting. Microwave rules are device-specific."
       },
       {
@@ -514,13 +514,13 @@
     "type": "multiple-choice",
     "category": "physiological",
     "subcategory": "reduction-of-risk",
-    "difficulty": 2,
+    "difficulty": 3,
     "specialty": "med-surg",
     "tags": [
       "cath"
     ],
-    "stem": "The nurse is caring for a client who asks what a cardiac catheterization will feel like. Which description is accurate?",
-    "rationale": "A cardiac catheterization is usually done with the skin numbed, on a firm table, and many people feel tired afterward. The client should speak up for chest pain. General anesthesia for the whole test is not the usual plan, so the client can still speak. The length varies, so the nurse does not promise the team will be done in one hour. The pictures are taken while the client is lying on the table, not while walking on a treadmill. Takeaway: Teach local anesthetic, a firm table, tiredness afterward, and to speak up for chest pain, without promising a fixed duration.",
+    "stem": "The nurse is caring for a client scheduled for cardiac catheterization who is afraid of being fully asleep and unable to report chest pain. The client also asks if the test is a treadmill. What should the nurse explain first?",
+    "rationale": "The skin is numbed, the table is firm, many people feel tired afterward, and the client should speak up for chest pain. General anesthesia for the whole test, a promise that pictures take one hour, and a treadmill during the pictures are not this procedure. Takeaway: Explain numbing, a firm table, tiredness afterward, and speaking up for chest pain.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -534,23 +534,23 @@
     "options": [
       {
         "id": "a",
-        "text": "The skin is numbed, the table is firm, and many people feel tired afterward. Speak up for chest pain.",
-        "rationale": "That matches what clients are usually told, plus the pain warning."
+        "text": "The skin is numbed, the table is firm, and chest pain should be spoken aloud.",
+        "rationale": "The client stays able to speak, the table is firm, and chest pain is reported."
       },
       {
         "id": "b",
-        "text": "You will be under general anesthesia for the whole test, so you cannot speak.",
-        "rationale": "Most diagnostic catheterizations use local anesthetic and moderate sedation, not a general anesthetic that prevents speech. General anesthesia is reasonable for a different operation when the anesthesia team has planned it."
+        "text": "General anesthesia is used for the whole test, so speaking will not be possible.",
+        "rationale": "The client is not under general anesthesia for the whole catheterization."
       },
       {
         "id": "c",
-        "text": "Plan on the pictures taking one hour, and tell the client the team will be done by then.",
-        "rationale": "Length varies, so a promise that the team will be done in one hour is not accurate. Giving a typical range is reasonable when the nurse also says the time can change and chest pain must be reported."
+        "text": "The pictures take one hour, and the team will be finished by that clock.",
+        "rationale": "A one-hour promise is not a reliable description of the procedure."
       },
       {
         "id": "d",
-        "text": "You will walk on a treadmill while the pictures of the heart are taken.",
-        "rationale": "A catheterization is done lying on a table, not on a treadmill. Walking on a treadmill is the setup for an exercise stress test, which is a different exam."
+        "text": "The client will walk on a treadmill while the heart pictures are taken.",
+        "rationale": "A treadmill is a different test. It is not how these pictures are taken."
       }
     ],
     "correct": "a"
@@ -681,13 +681,13 @@
     "type": "multiple-choice",
     "category": "physiological",
     "subcategory": "reduction-of-risk",
-    "difficulty": 2,
+    "difficulty": 3,
     "specialty": "med-surg",
     "tags": [
       "stockings"
     ],
-    "stem": "The nurse is caring for a client who has antiembolism stockings ordered after heart surgery. Which action is correct?",
-    "rationale": "Antiembolism stockings go on before the client gets out of bed, with wrinkles smoothed and seams straight, so they support flow without acting as a band. Rolling the tops into a cuff can impede venous return. Leaving them off all day and putting them on only at bedtime misses the hours the client is up. Using the stockings instead of walking leaves out ambulation, which is still part of preventing clots unless it is contraindicated. Takeaway: Put antiembolism stockings on before the client is up, keep them smooth, and do not let them replace walking.",
+    "stem": "The nurse is caring for a client after heart surgery with antiembolism stockings ordered. The client is about to get out of bed and asks to roll the tops down so they stay up. What should the nurse do first?",
+    "rationale": "Stockings go on before the client gets out of bed, wrinkles are smoothed, and seams are kept from twisting. Rolling the tops into a cuff, leaving them off until bedtime, and using them instead of walking are not the plan. Takeaway: Apply the stockings before getting up, keep them smooth, and still walk.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -701,23 +701,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Put them on before the client gets out of bed, smooth out wrinkles, and keep seams from twisting.",
-        "rationale": "That is how the stockings work without cutting off flow."
+        "text": "Put them on before the client gets up, and smooth wrinkles and seams.",
+        "rationale": "They are on before the legs are dependent, without wrinkles or twisted seams."
       },
       {
         "id": "b",
-        "text": "Roll the tops down into a cuff so the stockings stay up better during the day.",
-        "rationale": "A rolled top acts like a band and can impede venous return. Smoothing the top so the stocking stays up is reasonable. Folding it into a cuff is not."
+        "text": "Roll the tops down into a cuff so the stockings stay up during the day.",
+        "rationale": "A rolled cuff can tourniquet the leg. The tops stay flat."
       },
       {
         "id": "c",
-        "text": "Leave them off all day if the client prefers bare legs, then put them on at bedtime.",
-        "rationale": "Stockings are worn when the client is up. Waiting until bedtime misses that. Taking them off for a skin check or a bath, then putting them back on before the client gets up, is reasonable."
+        "text": "Leave them off while the client is up, and put them on only at bedtime.",
+        "rationale": "The ordered stockings are for when the client is up, not only at bedtime."
       },
       {
         "id": "d",
-        "text": "Use the stockings instead of walking, because the stockings alone prevent clots.",
-        "rationale": "Walking is still part of preventing clots unless it is contraindicated. Stockings alone are reasonable only when walking is not allowed and the rest of the clot-prevention plan is still in place."
+        "text": "Use the stockings instead of walking, because the stockings prevent clots alone.",
+        "rationale": "Stockings do not replace walking after heart surgery."
       }
     ],
     "correct": "a"
@@ -907,7 +907,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Have the client sit, and give ordered nitroglycerin if the client has it. Do not start oxygen while the saturation stays normal.",
+        "text": "Have the client sit, and give ordered nitroglycerin if the client has it.",
         "rationale": "Rest and nitroglycerin treat typical angina. Oxygen is for low saturation or distress, not a normal reading."
       },
       {
@@ -1569,7 +1569,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Straining raised vagal tone and slowed the heart. Assess the client and help prevent another hard strain.",
+        "text": "Straining raised vagal tone and slowed the heart.",
         "rationale": "The Valsalva maneuver can drop the rate. The client is checked and the cause of straining is addressed."
       },
       {
@@ -1615,7 +1615,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Confirm sync is on, move oxygen away from the chest for the shock, and follow the order about any medicines. Do not memorize one energy number.",
+        "text": "Confirm sync is on, move oxygen away from the chest for the shock, and follow the order about any medicines.",
         "rationale": "Sync, fire safety, and an individualized energy are the preparation. A fixed joule or a fixed digoxin hold is not."
       },
       {

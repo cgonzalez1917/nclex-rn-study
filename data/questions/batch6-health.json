@@ -152,13 +152,13 @@
     "type": "multiple-choice",
     "category": "health-promotion",
     "subcategory": "health-promotion",
-    "difficulty": 2,
+    "difficulty": 3,
     "specialty": "peds",
     "tags": [
       "development"
     ],
-    "stem": "The nurse is caring for this client. A parent of a 6-month-old asks which finding needs an evaluation. Which answer is best?",
-    "rationale": "A 6-month-old who cannot hold the head up when pulled to sit needs evaluation. Not walking yet is expected at this age. Not pulling to a stand yet is also expected, so therapy this week for that skill is not the finding that needs evaluation. Rechecking head control at the 9-month visit delays a problem that is already present. Waiting for a 12-month gross-motor screen misses head control that is expected well before the first birthday. Takeaway: Head lag at 6 months needs evaluation, while walking and pulling to a stand are later skills.",
+    "stem": "The nurse is caring for a 6-month-old whose parent asks which finding needs an evaluation. The infant does not hold the head up when pulled to sit, and is not walking yet. What should the nurse say first?",
+    "rationale": "Failure to hold the head up when pulled to sit at 6 months needs evaluation. Not walking yet is expected. Not pulling to a stand is also expected at this age and is not a reason to start therapy this week. Head control should not wait for the 9-month or 12-month visit. Takeaway: At 6 months, poor head control when pulled to sit needs evaluation. Walking is not expected yet.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -173,23 +173,23 @@
     "options": [
       {
         "id": "head",
-        "text": "The infant cannot hold the head up when pulled to sit. Not walking yet is expected.",
-        "rationale": "Head lag at 6 months is the concern. Walking comes much later."
+        "text": "Head control is missing when pulled to sit. Not walking yet is expected.",
+        "rationale": "A 6-month-old who cannot hold the head up when pulled to sit needs evaluation."
       },
       {
         "id": "walk",
         "text": "The infant does not pull to a stand yet, so therapy should start this week.",
-        "rationale": "Pulling to a stand is a later skill, so its absence at 6 months is expected. Therapy for that skill is reasonable later if the child is not pulling to stand when that milestone is due."
+        "rationale": "Pulling to a stand is not expected at 6 months."
       },
       {
         "id": "both",
-        "text": "Head control can be rechecked at the 9-month visit, because walking is not expected yet.",
-        "rationale": "Walking can wait. Head lag at 6 months should not wait until 9 months. A later recheck is reasonable for a skill that is not expected yet, such as walking."
+        "text": "Recheck head control at the 9-month visit, because walking is not expected yet.",
+        "rationale": "Missing head control should not wait until the 9-month visit."
       },
       {
         "id": "none",
-        "text": "Gross-motor screening starts at the 12-month visit, so head control does not need a referral today.",
-        "rationale": "Head control is expected well before the first birthday. A 12-month screen is reasonable for skills that emerge around walking, not for head lag at 6 months."
+        "text": "Gross-motor screening starts at 12 months, so head control can wait.",
+        "rationale": "Head control is assessed well before the 12-month visit."
       }
     ]
   },
@@ -230,7 +230,7 @@
       },
       {
         "id": "yearly",
-        "text": "Repeat the ultrasound every year from age 65, even after a normal one-time result.",
+        "text": "Repeat the ultrasound every year from age 65, even after a normal one-time result for this client.",
         "rationale": "The usual recommendation is one ultrasound, not a yearly test. Repeat imaging is reasonable if a previous study was abnormal and the provider orders follow-up."
       },
       {

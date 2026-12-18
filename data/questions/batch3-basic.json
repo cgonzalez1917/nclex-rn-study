@@ -75,34 +75,34 @@
     "id": "b3-bcc-03",
     "category": "physiological",
     "subcategory": "basic-care",
-    "difficulty": 2,
+    "difficulty": 3,
     "specialty": "community",
     "tags": [
       "incontinence"
     ],
-    "stem": "The nurse is caring for an older client at home leaks urine on the way to the bathroom. Which plan is best?",
-    "rationale": "Leaking on the way to the bathroom is addressed first with prompted voiding, a clear path, and clothing that is easy to open. Limiting fluids after dinner can help nighttime leaking once daytime intake is adequate, but a fluid cut is not the opening plan for leaks on the way to the toilet. A voiding schedule is useful, and an indwelling catheter is not justified by one leak. Pelvic-floor exercises can help some leakage, yet they miss the schedule, the path, and the clothing when the client cannot get there in time. Takeaway: Urgency leaks are managed first by a schedule, a clear path, and clothing that opens easily.",
+    "stem": "The nurse is caring for an older client with heart failure and a prescribed fluid limit who leaks urine on the way to the bathroom. A throw rug is on the path. What should the nurse plan first?",
+    "rationale": "Prompted voiding, a clear path, and clothing that opens easily address the leak on the way to the bathroom. Cutting fluids below the prescribed limit is not the first fix. An indwelling catheter for one leak adds infection risk. Pelvic-floor exercises can help later and do not replace a toileting schedule. Takeaway: Schedule toileting, clear the path, and use easy clothing before cutting fluids further or placing a catheter.",
     "type": "multiple-choice",
     "options": [
       {
         "id": "a",
-        "text": "Prompted voiding on a schedule, a clear path, and clothing that is easy to open.",
-        "rationale": "A schedule, a clear path, and clothing that is easy to open prevent the rush that causes leaks on the way to the bathroom."
+        "text": "Use prompted voiding, a clear path, and clothing that opens easily.",
+        "rationale": "A schedule, a clear path, and simple clothing match leaks that happen on the way to the bathroom."
       },
       {
         "id": "b",
-        "text": "Limit fluids after dinner and keep the daytime amount the same, so nights are drier.",
-        "rationale": "A modest evening fluid limit is sometimes used for nighttime leaking after daytime intake is adequate. It is not the first plan for leaking on the way to the toilet."
+        "text": "Cut fluids below the prescribed limit so the nighttime trips decrease.",
+        "rationale": "The fluid limit is already prescribed. Cutting it further is not the first plan for this leak."
       },
       {
         "id": "c",
-        "text": "Start a voiding schedule and insert an indwelling catheter if the client leaks on the way once.",
-        "rationale": "A schedule is part of the right plan. An indwelling catheter is reasonable for retention or a wound that must stay dry, not for one leak on the way to the bathroom."
+        "text": "Start a voiding schedule and place a catheter after one leak on the way.",
+        "rationale": "One leak on the way to the bathroom does not call for an indwelling catheter."
       },
       {
         "id": "d",
-        "text": "Teach pelvic-floor exercises as the only step, and skip a toileting schedule because the client can feel the urge.",
-        "rationale": "Pelvic-floor work can help some leakage and is more reasonable when the path to the toilet is already clear and quick. Leaking on the way also needs the schedule, the path, and the clothing."
+        "text": "Teach pelvic-floor exercises only, and skip a toileting schedule.",
+        "rationale": "Exercises may help later. They do not replace a schedule when the client is leaking on the way."
       }
     ],
     "correct": "a"
@@ -122,7 +122,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Hold the regular tray and follow the ordered diet advance. Do not push food on a nauseated client whose gut is not working.",
+        "text": "Hold the regular tray and follow the ordered diet advance.",
         "rationale": "Diet advance follows the gut and the order. A nauseated client with no bowel sounds is not pushed to eat the tray that happened to arrive."
       },
       {
@@ -147,34 +147,34 @@
     "id": "b3-bcc-05",
     "category": "physiological",
     "subcategory": "basic-care",
-    "difficulty": 2,
+    "difficulty": 3,
     "specialty": "maternity",
     "tags": [
       "hemorrhoid"
     ],
-    "stem": "The nurse is caring for a client on the first postpartum day who has hemorrhoid pain. Which teaching is best?",
-    "rationale": "Hemorrhoid pain on the first postpartum day is eased by fiber, fluids, a sitz soak if it helps, and not straining. A daily stimulant laxative can be added later if the provider orders it after fiber and fluids are not enough. Delaying the first bowel movement for several days makes the next stool harder, even if a soft seat helps for short periods. Witch-hazel pads and a warm soak are fair comfort measures, and straining to finish in one try worsens the hemorrhoids. Takeaway: Soft stool and less straining are the first comfort plan for postpartum hemorrhoids.",
+    "stem": "The nurse is caring for a client on the first postpartum day who has hemorrhoid pain and hard stool after starting iron. The client wants a daily stimulant laxative from home. What should the nurse teach first?",
+    "rationale": "Fiber, fluids, a sitz soak if it helps, and avoiding strain are the first measures. A daily stimulant from home is not started as the opening plan. Delaying the first bowel movement for days makes the hard stool worse. Straining to finish in one try is the opposite of the hemorrhoid teaching. Takeaway: Use fiber, fluids, and a sitz soak, and avoid straining or a daily home stimulant as the first plan.",
     "type": "multiple-choice",
     "options": [
       {
         "id": "a",
-        "text": "Fiber, fluids, a sitz soak if it helps, and do not strain on the toilet.",
-        "rationale": "Fiber, fluids, a sitz soak, and not straining keep the stool soft and reduce the pressure that worsens hemorrhoid pain."
+        "text": "Use fiber, fluids, and a sitz soak, and avoid straining to pass stool.",
+        "rationale": "Fiber, fluids, a soak, and avoiding strain are the first measures for this hemorrhoid pain."
       },
       {
         "id": "b",
-        "text": "Take a daily stimulant laxative so the bowel empties quickly and straining is not needed.",
-        "rationale": "A laxative can be part of a provider's plan when fiber and fluids are not enough. The client should not start one to force a fast emptying."
+        "text": "Take the home stimulant laxative daily so straining is unnecessary.",
+        "rationale": "A daily stimulant from home is not the first step on postpartum day one."
       },
       {
         "id": "c",
-        "text": "Delay the first bowel movement for several days and sit on a soft ring for most of the day.",
-        "rationale": "A brief rest on a soft seat is reasonable. Delaying the bowel movement for several days makes the next stool harder and is not the comfort plan."
+        "text": "Delay the first bowel movement for several days and sit on a ring.",
+        "rationale": "Delaying stool and sitting on a ring most of the day does not treat the hard stool."
       },
       {
         "id": "d",
-        "text": "Use witch-hazel pads and a warm sitz soak, and strain a little so the stool passes in one try.",
-        "rationale": "Witch hazel and a sitz soak are reasonable comfort measures. Straining, even a little, worsens hemorrhoids and is not added so the stool finishes faster."
+        "text": "Use witch-hazel pads and strain a little so the stool passes in one try.",
+        "rationale": "Straining to finish in one try works against hemorrhoid comfort."
       }
     ],
     "correct": "a"
@@ -219,34 +219,34 @@
     "id": "b3-bcc-07",
     "category": "physiological",
     "subcategory": "basic-care",
-    "difficulty": 2,
+    "difficulty": 3,
     "specialty": "community",
     "tags": [
       "hydration"
     ],
-    "stem": "The nurse is caring for a client who asks how to watch hydration at home. Which teaching is best?",
-    "rationale": "Home hydration teaching uses thirst, a dry mouth, darker urine, and dizziness on standing, and the client drinks unless a fluid limit was ordered. On a fluid limit, soup, ice, and juice count, so tracking water only underestimates intake. Drinking extra on a hot day and skipping fluids the next morning does not undo today's extra fluid. Clinic weights are useful, and a home weight gain the client was taught to report should not wait for the next visit just because the client is thirsty. Takeaway: Use thirst, urine color, and dizziness at home, and follow a fluid limit when one was ordered.",
+    "stem": "The nurse is caring for a client going home without a fluid limit who was dizzy once while standing and whose urine has been darker today. What should the nurse teach first?",
+    "rationale": "Thirst, a dry mouth, darker urine, and dizziness on standing are the home cues, and the client drinks because no fluid limit was ordered. Counting only water would matter on a limit this client does not have. Skipping the next morning after extra heat-day fluid does not answer today's darker urine. Waiting for a clinic weight misses the dizzy spell. Takeaway: Teach thirst, dry mouth, darker urine, and standing dizziness, and drink when no fluid limit was ordered.",
     "type": "multiple-choice",
     "options": [
       {
         "id": "a",
-        "text": "Notice thirst, a dry mouth, darker urine, and dizziness on standing, and drink unless a fluid limit was ordered.",
-        "rationale": "Thirst, a dry mouth, darker urine, and dizziness on standing are practical home signs. A fluid limit, if one was ordered, still wins over drinking to thirst."
+        "text": "Watch thirst, dry mouth, darker urine, and standing dizziness, and drink.",
+        "rationale": "Those cues match today's darker urine and the dizzy spell, and no fluid limit was ordered."
       },
       {
         "id": "b",
-        "text": "On a fluid limit, count water only, and leave soup, ice, and juice out of the daily total.",
-        "rationale": "Tracking the largest drink is a start. A fluid limit includes soup, ice, and juice, so counting only plain water underestimates the daily total."
+        "text": "If a fluid limit is added later, count water only and leave out soup and ice.",
+        "rationale": "This client has no fluid limit, and soup, ice, and juice would count if one were ordered."
       },
       {
         "id": "c",
-        "text": "If a fluid limit was ordered, drink extra on a hot day and skip fluids the next morning to make up for it.",
-        "rationale": "A hot day can be a reason to ask whether the limit should change. It is not a reason to ignore the limit and skip fluids the next morning to make up for it."
+        "text": "Drink extra on a hot day and skip the next morning to balance it.",
+        "rationale": "Skipping the next morning is not how this client should answer darker urine and dizziness."
       },
       {
         "id": "d",
-        "text": "Weigh at clinic visits only, and wait to report a home weight gain if the client is thirsty.",
-        "rationale": "Clinic weights are a useful check. Thirst can mean the client needs fluid, and a sudden weight gain can mean retained fluid that should be reported before the next visit."
+        "text": "Weigh only at clinic visits and wait to report a gain if thirsty.",
+        "rationale": "Thirst plus darker urine and a dizzy spell should not wait for the next clinic weight."
       }
     ],
     "correct": "a"
@@ -372,34 +372,34 @@
     "id": "b3-bcc-11",
     "category": "physiological",
     "subcategory": "basic-care",
-    "difficulty": 2,
+    "difficulty": 3,
     "specialty": "peds",
     "tags": [
       "sleep-comfort"
     ],
-    "stem": "A hospitalized toddler will not settle at bedtime. Which action is best for the nurse to take?",
-    "rationale": "A hospitalized toddler who will not settle is offered a familiar blanket or a short parent routine if infection rules allow it. A new toy and a long story from the nurse can be an extra, and they do not replace the home routine that already settles the child. The intravenous site is checked on the ordered schedule, not by waking the child every hour through the night. Sending the parent away so the child practices settling alone removes the familiar person when that person may stay. Takeaway: A hospitalized toddler settles with a familiar object and a short parent routine, not a new nighttime program.",
+    "stem": "The nurse is caring for a hospitalized toddler who will not settle at bedtime. Droplet precautions are in place, a parent is at the bedside, and the intravenous site is due for one check at midnight. What should the nurse do first?",
+    "rationale": "A familiar blanket or a short parent routine is offered when infection rules allow it. A new toy and a long story from the nurse replace the home routine. Waking the child every hour is more than the midnight site check. Sending the parent away is not the first plan. Takeaway: Keep a familiar bedtime routine the precautions allow, rather than hourly waking or sending the parent away.",
     "type": "multiple-choice",
     "options": [
       {
         "id": "a",
-        "text": "Offer a familiar blanket or a short parent routine if infection rules allow it.",
-        "rationale": "A familiar blanket or a short parent routine, when infection rules allow it, matches how a toddler settles. A new explanation does not."
+        "text": "Offer a familiar blanket or a short parent routine if precautions allow.",
+        "rationale": "A known blanket or a short parent routine is the first settling step when the rules allow it."
       },
       {
         "id": "b",
-        "text": "Offer a new toy and a long story from the nurse in place of the home bedtime routine.",
-        "rationale": "A story and a comfort object can help, and a new toy is reasonable as an extra. A brand-new routine does not replace the parent's short routine when the parent may stay."
+        "text": "Offer a new toy and a long story from the nurse instead of the home routine.",
+        "rationale": "A new toy and a long nurse story replace the routine the child already knows."
       },
       {
         "id": "c",
         "text": "Wake the child every hour through the night to inspect the intravenous site.",
-        "rationale": "More frequent intravenous checks are reasonable if the site is suspect. Waking the child every hour through the night is not the bedtime plan and prevents sleep."
+        "rationale": "The site is due once at midnight, not every hour through the night."
       },
       {
         "id": "d",
-        "text": "Ask the parent to leave for the night so the child can practice settling alone in the hospital.",
-        "rationale": "A parent stepping out briefly is reasonable. Sending the parent away for the night so the child practices settling alone is not the plan for a hospitalized toddler."
+        "text": "Ask the parent to leave so the child can practice settling alone.",
+        "rationale": "Sending the parent away is not the first plan for a toddler who will not settle."
       }
     ],
     "correct": "a"
@@ -455,7 +455,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Check the latch, keep emptying the breast, and use comfort measures. Stopping that side will make engorgement worse.",
+        "text": "Check the latch, keep emptying the breast, and use comfort measures.",
         "rationale": "A painful latch is corrected and the breast keeps being emptied when there is no fever and no red wedge. Stopping that side makes engorgement worse."
       },
       {

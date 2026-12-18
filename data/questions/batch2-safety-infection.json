@@ -70,9 +70,9 @@
     "type": "matrix-mc",
     "category": "safe-effective-care",
     "subcategory": "safety-infection",
-    "difficulty": 2,
+    "difficulty": 3,
     "specialty": "med-surg",
-    "stem": "The nurse is reviewing the client record. For each hepatitis virus, choose the usual way it spreads.",
+    "stem": "The nurse is reviewing the client record. For each hepatitis virus, choose the usual way it spreads. What should the nurse prioritize?",
     "rationale": "Hepatitis A spreads by the fecal-oral route, including contaminated food or hands. Hepatitis B spreads by blood and body fluids, including sex and from a pregnant person to the baby. It is not a foodborne virus. Hepatitis C spreads by blood and body fluids, mainly blood, including shared needles. Hepatitis E spreads by the fecal-oral route, often through contaminated water. Calling hepatitis A a bloodborne virus, or hepatitis B a foodborne virus, reverses the route. Takeaway: Hepatitis A and E are fecal-oral; hepatitis B and C are blood and body fluids.",
     "columns": [
       {
@@ -160,9 +160,9 @@
     "type": "ordered-response",
     "category": "safe-effective-care",
     "subcategory": "safety-infection",
-    "difficulty": 2,
+    "difficulty": 3,
     "specialty": "fundamentals",
-    "stem": "The nurse is opening a sterile kit on a dry table. Place the package steps in order after hand hygiene, first to last.",
+    "stem": "A coworker says to touch the inside of the package and start from the center. The nurse is opening a sterile kit on a dry table. Place the package steps in order after hand hygiene, first to last.",
     "rationale": "After hand hygiene, the nurse opens the flap that folds away first, then the side flaps outward without leaning over the center, then the near flap last while stepping back, and then drops a sterile item onto the field from a short height without touching the one-inch border. Opening the near flap first, or reaching across the center to open a side, contaminates the field before it is fully open. Dropping supplies before the flaps are open, or dragging them across the outer inch, treats the border as sterile. Takeaway: Open the far flap, then the sides, then the near flap, and drop sterile items onto the field without touching the one-inch border.",
     "options": [
       {
@@ -198,9 +198,9 @@
     "type": "sata",
     "category": "safe-effective-care",
     "subcategory": "safety-infection",
-    "difficulty": 2,
+    "difficulty": 3,
     "specialty": "med-surg",
-    "stem": "The nurse is reviewing the client record. Which actions help prevent a catheter-associated urinary tract infection? Select all that apply.",
+    "stem": "The nurse is caring for a client with an indwelling urinary catheter. A colleague wants the bag on the side rail and a new catheter every day. Which actions help prevent infection? Select all that apply.",
     "rationale": "Catheter-associated infection is reduced by keeping the drainage bag below the level of the bladder and off the floor, asking every day whether the catheter is still needed, and securing the tubing to the leg so it does not pull. Changing the indwelling catheter and the drainage bag every day opens the system; changing the catheter is reasonable when it is obstructed or leaking, or when it is no longer needed. Hanging the bag on the side rail above the bladder so it is easier to see lets urine run backward. Takeaway: Keep the bag below the bladder, ask daily whether the catheter is still needed, and secure the tubing; do not change a working system every day.",
     "options": [
       {
@@ -645,9 +645,9 @@
     "type": "sata",
     "category": "safe-effective-care",
     "subcategory": "safety-infection",
-    "difficulty": 2,
+    "difficulty": 3,
     "specialty": "community",
-    "stem": "The nurse is reviewing the client record. Which home changes help an older client who has fallen once avoid another fall? Select all that apply.",
+    "stem": "The nurse is caring for an older client who fell once. The family wants a rug beside the bed and a night light only in the bathroom. Which home changes help prevent another fall? Select all that apply.",
     "rationale": "Home fall prevention includes removing throw rugs and coiling electrical cords away from the walking path, installing a grab bar by the toilet and a nonslip surface in the shower, and putting a night light on the path from the bed to the bathroom. Using a night light in the bathroom only, and keeping the bedroom and the hallway dark, leaves the path dark; a bathroom light helps once the client is there, and the path itself needs light too. Placing a small rug beside the bed so bare feet are not on a cold floor adds a trip hazard; warm socks or firm-soled slippers meet the same need. Takeaway: Clear the path, light the way from bed to bathroom, and add a grab bar and a nonslip shower surface.",
     "options": [
       {
@@ -687,9 +687,9 @@
     "type": "matrix-mc",
     "category": "safe-effective-care",
     "subcategory": "safety-infection",
-    "difficulty": 1,
+    "difficulty": 3,
     "specialty": "fundamentals",
-    "stem": "The nurse is reviewing the client record. For each nursing action, choose the link in the chain of infection it most directly interrupts.",
+    "stem": "A student matches hand hygiene to the host and a vaccine to a break in transmission. The nurse is reviewing the client record. For each nursing action, choose the link in the chain of infection it most directly interrupts.",
     "rationale": "Giving a recommended vaccine before exposure changes the susceptible host. Cleaning hands before and after client contact interrupts the mode of transmission. Covering a draining wound with a dry intact dressing blocks a portal of exit or entry. Giving the antibiotic that actually kills the organism attacks the infectious agent. Calling hand hygiene a change in the host, or a vaccine a break in transmission, mismatches the link the action touches. Takeaway: Match the action to the link it breaks: the host, transmission, a portal, or the organism itself.",
     "columns": [
       {
@@ -765,7 +765,7 @@
       },
       {
         "id": "d",
-        "text": "Drop it into a sharps container that is filled past the full line, because the next container is down the hall.",
+        "text": "Drop it into a sharps container that is filled past the full line, because the next container is down the hall for this client.",
         "rationale": "Forcing a needle into an overfilled container causes sticks. A new container is brought to the point of use. Walking away is reasonable only to fetch that container, not to push one more needle in."
       }
     ],
@@ -938,9 +938,9 @@
     "type": "highlight-text",
     "category": "safe-effective-care",
     "subcategory": "safety-infection",
-    "difficulty": 2,
+    "difficulty": 3,
     "specialty": "fundamentals",
-    "stem": "The nurse is reviewing the client record. Select the actions that contaminate a sterile field.",
+    "stem": "The nurse is reviewing the client record. Select the actions that contaminate a sterile field. What should the nurse prioritize?",
     "rationale": "Turning away from the field to answer a question, spilling sterile saline so the drape is soaked through, and reaching an ungloved arm across the instruments contaminate a sterile field. Keeping sterile gloves above the waist and in view is the correct sterile position and is not selected. Takeaway: A turned back, a soaked drape, and an arm reaching across the field contaminate it; hands above the waist and in sight do not.",
     "segments": [
       {

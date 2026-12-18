@@ -150,13 +150,13 @@
     "type": "multiple-choice",
     "category": "safe-effective-care",
     "subcategory": "safety-infection",
-    "difficulty": 2,
+    "difficulty": 4,
     "specialty": "peds",
     "tags": [
       "poison"
     ],
-    "stem": "A parent calls and says a toddler just swallowed a household cleaner and is awake and crying. What should the nurse say to do first?",
-    "rationale": "A toddler who swallowed a household cleaner and is awake and crying is helped first by calling Poison Help at 1-800-222-1222. The child is not made to vomit. A small amount of milk is sometimes what Poison Help recommends for a specific product, and it is not a home rule before the call. Mixing water into the cup to weaken stomach contents can spread a burn if it is done before the product is identified. Watching for an hour and calling only if the child will not drink or mouth burns appear postpones the call. If the child collapses or stops breathing, emergency services are called. Takeaway: Call Poison Help before giving anything, and do not induce vomiting.",
+    "stem": "A parent calls and says a toddler just swallowed a household cleaner, is awake and crying, and the parent already started to mix a vomit-inducing dose. What should the nurse say to do first?",
+    "rationale": "Poison Help is 1-800-222-1222, and the child should not be made to vomit. Milk to dilute, mixing water into the cup, and watching for an hour before calling all delay the call the parent needs now. Takeaway: Call Poison Help and do not make the child vomit.",
     "sources": [
       {
         "label": "MedlinePlus: poisoning first aid",
@@ -171,22 +171,22 @@
       {
         "id": "a",
         "text": "Call Poison Help at 1-800-222-1222 and do not make the child vomit.",
-        "rationale": "Poison Help at 1-800-222-1222 gives directions for that product. Vomiting can burn the throat again on the way up and is not induced."
+        "rationale": "The poison center is called now, and vomiting is not induced for this cleaner."
       },
       {
         "id": "b",
-        "text": "Give a small amount of milk to dilute the cleaner, then watch the child at home.",
-        "rationale": "Milk or water is sometimes what Poison Help recommends for a specific product. It is not a home rule for every cleaner, and the call comes before any dilution."
+        "text": "Give a small amount of milk to dilute the cleaner, then watch at home.",
+        "rationale": "Milk and home watching are not the first step before Poison Help."
       },
       {
         "id": "c",
-        "text": "Mix water into what is left in the cup so the stomach contents are weaker, without calling first.",
-        "rationale": "Dilution is sometimes advised by Poison Help after the product is identified. Mixing water in first, for an unknown cleaner, can spread a burn. The call is the first step."
+        "text": "Mix water into the cup so the stomach contents are weaker, then call.",
+        "rationale": "Diluting what is left in the cup is not the first action. The call comes now."
       },
       {
         "id": "d",
-        "text": "Watch for an hour, and call Poison Help only if the child will not drink or mouth burns appear.",
-        "rationale": "The call comes right after a known ingestion while the child is awake. Waiting an hour for burns or refusal to drink postpones it. Emergency services are used if the child collapses or stops breathing."
+        "text": "Watch for an hour, and call only if the child will not drink.",
+        "rationale": "An awake child who swallowed cleaner is not watched for an hour before the call."
       }
     ],
     "correct": "a"
