@@ -40,6 +40,35 @@
     return copy;
   }
 
+  function isEasierItem(item) {
+    return Number(item && item.difficulty) <= 2;
+  }
+
+  // About 1 in 10 from levels 1–2 and the rest from 3–5, then shuffled so an easier item is not parked first.
+  function composePracticeOrder(pool, wanted, seenIds, missedIds) {
+    const seen = new Set(seenIds || []);
+    const missed = new Set(missedIds || []);
+    const unseen = pool.filter(function (item) { return !seen.has(item.id); });
+    const source = unseen.length ? unseen : pool;
+    function rank(list) {
+      const missedFirst = shuffle(list.filter(function (item) { return missed.has(item.id); }));
+      const rest = shuffle(list.filter(function (item) { return !missed.has(item.id); }));
+      return missedFirst.concat(rest);
+    }
+    const easyPool = rank(source.filter(isEasierItem));
+    const hardPool = rank(source.filter(function (item) { return !isEasierItem(item); }));
+    const easyN = Math.min(easyPool.length, Math.round((wanted || 0) * 0.1));
+    const hardN = Math.min(hardPool.length, Math.max(0, (wanted || 0) - easyN));
+    const used = {};
+    const chosen = easyPool.slice(0, easyN).concat(hardPool.slice(0, hardN));
+    chosen.forEach(function (item) { used[item.id] = true; });
+    if (chosen.length < wanted) {
+      const leftover = rank(source.filter(function (item) { return !used[item.id]; }));
+      leftover.slice(0, wanted - chosen.length).forEach(function (item) { chosen.push(item); });
+    }
+    return { fresh: unseen.length > 0, items: shuffle(chosen) };
+  }
+
   function pointsLabel(earned, possible) {
     if (!possible) return "No points yet";
     const pct = Math.round((earned / possible) * 100);
@@ -77,6 +106,8 @@
   Harbor.h = h;
   Harbor.clear = clear;
   Harbor.shuffle = shuffle;
+  Harbor.isEasierItem = isEasierItem;
+  Harbor.composePracticeOrder = composePracticeOrder;
   Harbor.pointsLabel = pointsLabel;
   Harbor.appendBars = appendBars;
   Harbor.setStatus = setStatus;

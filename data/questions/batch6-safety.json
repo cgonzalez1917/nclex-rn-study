@@ -37,7 +37,7 @@
       },
       {
         "id": "none",
-        "text": "A surgical mask on the transporting staff is enough, and the client may go without a mask if the trip is short.",
+        "text": "A surgical mask on the transporting staff is enough, and the client may go without a mask if the trip is short for this client.",
         "rationale": "A staff mask does not replace source control on the client. A surgical mask on staff is reasonable for some droplet trips. Tuberculosis transport still masks the client, and staff use a respirator in the airborne room."
       },
       {
@@ -208,14 +208,14 @@
     "type": "multiple-choice",
     "category": "safe-effective-care",
     "subcategory": "safety-infection",
-    "difficulty": 2,
+    "difficulty": 3,
     "specialty": "community",
     "tags": [
       "home-safety",
       "fire"
     ],
-    "stem": "The nurse is caring for this client. A home visit shows a space heater pushed against the curtains and an extension cord running under a rug. What teaching is best?",
-    "rationale": "A space heater pushed against the curtains is moved away from the fabric, and an extension cord under a rug is taken out so it is visible and cannot overheat. Pushing the heater closer so the room warms faster raises the fire risk. Taping the rug tighter over the cord hides heat buildup. Leaving both as they are and reminding the client to stay in the room does not fix either hazard. Takeaway: Keep heaters away from fabric, and do not run cords under rugs.",
+    "stem": "The nurse is on a home visit. A space heater is pushed against the curtains, an extension cord runs under a rug, and the client says the room warms faster that way. What should the nurse teach first?",
+    "rationale": "The heater is moved away from the curtains and the cord comes out from under the rug. Pushing the heater closer, taping the rug tighter over the cord, and leaving both in place while staying in the room keep the fire hazards. Takeaway: Move the heater off the curtains and take the cord out from under the rug.",
     "sources": [
       {
         "label": "OpenStax Clinical Nursing Skills",
@@ -231,22 +231,22 @@
       {
         "id": "move",
         "text": "Move the heater away from the curtains and take the cord out from under the rug.",
-        "rationale": "Distance from fabric and a visible cord reduce the fire risk."
+        "rationale": "Those two changes remove the curtain contact and the hidden cord."
       },
       {
         "id": "closer",
-        "text": "Push the heater closer so the room warms faster.",
-        "rationale": "Closer to curtains raises the chance of a fire. Moving a heater closer is not a warming plan. A heater in an open area, away from fabric, is the setup that is reasonable."
+        "text": "Push the heater closer to the curtains so the room warms faster.",
+        "rationale": "Closer to the curtains increases the fire risk."
       },
       {
         "id": "tape",
-        "text": "Tape the rug down tighter over the cord so nobody trips.",
-        "rationale": "Covering the cord hides heat buildup. The cord should come out. Taping a rug edge is reasonable to prevent a trip when no cord is underneath it."
+        "text": "Tape the rug down tighter over the cord so nobody trips on it.",
+        "rationale": "Covering the cord more tightly leaves it under the rug."
       },
       {
         "id": "ok",
-        "text": "Leave the heater and the cord as they are, and remind the client to stay in the room while the heater is on.",
-        "rationale": "Staying nearby does not fix a heater against curtains or a cord under a rug. Supervision is an extra habit after the heater is away from fabric and the cord is out in the open."
+        "text": "Leave both as they are, and stay in the room whenever the heater is on.",
+        "rationale": "Staying in the room does not fix the curtain contact or the cord under the rug."
       }
     ]
   },
@@ -530,13 +530,13 @@
     "type": "multiple-choice",
     "category": "safe-effective-care",
     "subcategory": "safety-infection",
-    "difficulty": 2,
+    "difficulty": 3,
     "specialty": "fundamentals",
     "tags": [
       "standard-precautions"
     ],
-    "stem": "A student says, 'Standard precautions are only for clients who already have a known infection.' What should the nurse teach?",
-    "rationale": "Standard precautions are used with every client, because infection status is not always known. Skipping hand hygiene unless the chart says the client is infectious, wearing gloves for a blood draw only if the client looks ill, and treating standard precautions as a replacement for airborne precautions in measles are all wrong. Measles still needs airborne precautions added. Takeaway: Use standard precautions with every client, and add transmission-based precautions when the illness requires them.",
+    "stem": "A student is about to draw blood and says standard precautions are only for clients with a known infection, and that they replace airborne precautions for measles. What should the nurse teach first?",
+    "rationale": "Standard precautions are used with every client because infection status is not always known. Hand hygiene is not skipped when the chart is silent. Gloves are used for a blood draw even if the client looks well. Standard precautions do not replace airborne precautions for measles. Takeaway: Use standard precautions with every client. They do not replace airborne precautions.",
     "sources": [
       {
         "label": "CDC isolation precautions",
@@ -551,23 +551,23 @@
     "options": [
       {
         "id": "every",
-        "text": "Use standard precautions with every client. Infection status is not always known.",
-        "rationale": "The precautions are universal. Waiting for a label misses unrecognized infection."
+        "text": "Use standard precautions with every client.",
+        "rationale": "Every client gets standard precautions, including when no infection is listed."
       },
       {
         "id": "known",
         "text": "Skip hand hygiene unless the chart says the client is infectious.",
-        "rationale": "Hand hygiene is for every client, not only labeled ones. Extra precautions are added when a specific illness requires them, on top of standard precautions."
+        "rationale": "Hand hygiene is not limited to a charted infection."
       },
       {
         "id": "blood",
         "text": "Gloves are needed only if the client looks ill, even for a blood draw.",
-        "rationale": "Blood draws need gloves regardless of how the client looks. Gloves for anticipated blood contact are part of standard precautions for every client."
+        "rationale": "A blood draw needs gloves whether or not the client looks ill."
       },
       {
         "id": "never",
-        "text": "Standard precautions replace transmission-based precautions for measles.",
-        "rationale": "Airborne precautions are added for measles. They are not replaced by standard precautions. Standard precautions continue underneath those added precautions."
+        "text": "Standard precautions replace airborne precautions for measles.",
+        "rationale": "Measles still needs airborne precautions. Standard precautions do not replace them."
       }
     ]
   },

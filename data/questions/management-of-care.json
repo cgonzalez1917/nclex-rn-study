@@ -4,35 +4,35 @@
     "type": "multiple-choice",
     "category": "safe-effective-care",
     "subcategory": "management-of-care",
-    "difficulty": 2,
+    "difficulty": 3,
     "tags": [
       "delegation"
     ],
-    "stem": "A nurse is assigning tasks on a medical unit staffed with an RN, an LPN, and an unlicensed assistive person. Which client is the best assignment for the assistive person?",
+    "stem": "The nurse is assigning tasks on a unit with an RN, an LPN, and an assistive person. A new client has chest pain, and a stable client with heart failure who walked yesterday now needs help to the bathroom and a linen change. Which client is the best assignment for the assistive person?",
     "options": [
       {
         "id": "a",
-        "text": "A client who failed a swallow screen this morning after a new stroke and is asking for help to eat breakfast.",
-        "rationale": "A failed swallow screen means nothing by mouth. Feeding that client is not a routine assistive task. That help is reasonable when a client has passed a swallow screen and has no dysphagia."
+        "text": "The new client with chest pain, because the assistive person can take the first set of vital signs.",
+        "rationale": "New chest pain needs an RN assessment, not an assistive-person first look."
       },
       {
         "id": "b",
-        "text": "A stable client with heart failure who walked in the hall yesterday and now needs help to the bathroom and a linen change.",
-        "rationale": "This client walked safely yesterday and now needs hygiene and a bathroom escort. Those are routine tasks an assistive person can do while the RN remains accountable."
+        "text": "The stable client with heart failure who needs help to the bathroom and a linen change.",
+        "rationale": "Bathroom help and linen for a client who walked yesterday fit the assistive person."
       },
       {
         "id": "c",
-        "text": "A stable client who cannot void and needs a urine specimen collected by inserting a straight catheter.",
-        "rationale": "Inserting a catheter is a sterile nursing procedure, even when the purpose is a specimen. Collecting urine without inserting a catheter is reasonable when the client can void, or when a catheter is already in place and facility policy allows the assistive person to collect it."
+        "text": "A client receiving a new intravenous medication that must be watched for the first dose.",
+        "rationale": "A first dose of an intravenous medication stays with a nurse."
       },
       {
         "id": "d",
-        "text": "A client going home today who can walk and needs the first teaching about a new warfarin prescription during the walk to the bathroom.",
-        "rationale": "The walk itself can be delegated, but the first teaching about warfarin cannot. Reinforcement is reasonable later, after the RN has taught the bleeding precautions and checked what the client understood."
+        "text": "A client whose blood pressure just fell and who is dizzy when sitting up.",
+        "rationale": "A new drop in blood pressure with dizziness needs a nurse, not assistive personnel alone."
       }
     ],
     "correct": "b",
-    "rationale": "The best assistive-person assignment is the stable client with heart failure who already walked in the hall yesterday and now needs help to the bathroom and a linen change. Those are routine hygiene and ambulation tasks with a known, safe pattern. Feeding a client who failed a swallow screen this morning is not a routine meal, because that client stays nothing by mouth until swallowing is cleared. Inserting a straight catheter to collect urine is a sterile nursing procedure, not specimen pickup from a container. Walking a client while giving the first teaching about warfarin mixes a simple escort with initial medication teaching, which stays with the RN. Takeaway: Delegate the stable, repeatable task, and keep new assessments, sterile procedures, and first teaching with the nurse.",
+    "rationale": "The assistive person can help the stable client who walked yesterday with the bathroom and linen change. The new client with chest pain needs an RN assessment first. An LPN task and an unstable client are not this assignment. Takeaway: Assign the assistive person the stable client who needs hygiene help, not the client with new chest pain.",
     "specialty": "fundamentals"
   },
   {
@@ -148,35 +148,35 @@
     "type": "multiple-choice",
     "category": "safe-effective-care",
     "subcategory": "management-of-care",
-    "difficulty": 2,
+    "difficulty": 3,
     "tags": [
       "documentation"
     ],
-    "stem": "A client refuses a scheduled oral medication after the nurse explains its purpose. Which documentation is most appropriate?",
+    "stem": "The nurse explained the purpose of a scheduled oral medication. The capacitated client refuses it and can repeat the purpose. The family asks the nurse to document that the dose was given so the record looks complete. What should the nurse document first?",
     "options": [
       {
         "id": "a",
-        "text": "In the clinical note, record the refusal, the teaching, the client's words, and the provider notice if policy requires it.",
-        "rationale": "The note needs the refusal, the teaching, the client's words, and any provider notice the policy requires. That record is what later clinicians use."
+        "text": "Record the refusal, the teaching, the client's words, and any required provider notice.",
+        "rationale": "The record shows what was taught, what the client said, and that the dose was refused."
       },
       {
         "id": "b",
-        "text": "Chart that an incident report was filed, and leave the refusal, the teaching, and the client's words out of the clinical note.",
-        "rationale": "Naming a report does not replace the clinical facts. An incident report can be filed in addition to the note. It is reasonable as a safety-system record, not as the only documentation."
+        "text": "Record the dose as given, because the family asked for a complete-looking chart.",
+        "rationale": "Charting a refused dose as given falsifies the record."
       },
       {
         "id": "c",
-        "text": "Document the teaching and the time the next dose is due, and omit the refusal because the client was not injured.",
-        "rationale": "Teaching without the refusal hides that the dose was not given. Omitting a harmless event is not the standard. A short note is reasonable when the dose was actually taken and there is nothing else to report."
+        "text": "Record only that the client was noncompliant, with no teaching and no client words.",
+        "rationale": "A single label misses the teaching and the words the client used."
       },
       {
         "id": "d",
-        "text": "Ask the assistive person to enter the note and to notify the provider of the refusal.",
-        "rationale": "The nurse who heard the refusal documents it and makes the provider notification. An assistive person may report an observation to the nurse. That report is reasonable when the nurse then assesses and writes the note."
+        "text": "Leave the medication record blank until the next shift decides what to write.",
+        "rationale": "The refusal is documented now, not left blank for the next shift."
       }
     ],
     "correct": "a",
-    "rationale": "The clinical note should record the refusal, the teaching, the client's words, and the provider notice if policy requires it. Writing only that a report was filed leaves the facts out of the record. Charting the teaching and the next scheduled time, without the refusal, makes it look as if the dose was addressed when it was not. Asking the assistive person to enter the note and call the provider hands off both the assessment and the notification. Takeaway: A refusal belongs in the clinical note with what the client understood, not only in a side report.",
+    "rationale": "The note records the refusal, the teaching, the client's words, and the provider notice if policy requires it. Documenting the dose as given would falsify the record. Takeaway: Document the refusal, the teaching, and the client's words. Do not chart the dose as given.",
     "specialty": "fundamentals"
   },
   {
@@ -337,35 +337,35 @@
     "type": "multiple-choice",
     "category": "safe-effective-care",
     "subcategory": "management-of-care",
-    "difficulty": 1,
+    "difficulty": 3,
     "tags": [
       "confidentiality"
     ],
-    "stem": "A 16-year-old client asks the nurse not to tell a parent the result of a pregnancy test. Which action should the nurse take first?",
+    "stem": "A 16-year-old asks the nurse not to tell a parent the result of a pregnancy test. The parent is in the hall and asks for the result right now. What should the nurse do first?",
     "options": [
       {
         "id": "a",
-        "text": "Tell the parent immediately because parents are always entitled to every result.",
-        "rationale": "Parents are not automatically entitled to every result. Telling a parent is reasonable when the policy, the law that applies, or a safety exception says to disclose, not because of a blanket rule."
+        "text": "Tell the parent the result now, because a parent in the hall has a right to hear it.",
+        "rationale": "A parent at the door does not automatically receive the result."
       },
       {
         "id": "b",
-        "text": "Follow the facility policy on adolescent confidentiality before any disclosure, and do not tell the parent on the spot.",
-        "rationale": "The nurse checks the facility policy before any disclosure and does not tell the parent on the spot. Confidentiality for this service is not a guess made at the bedside."
+        "text": "Follow the facility policy on adolescent confidentiality before any disclosure.",
+        "rationale": "Policy is checked before the nurse tells the parent who is asking right now."
       },
       {
         "id": "c",
-        "text": "Ask the client to tell the parent now, and stay in the room so the result is shared with both of them.",
-        "rationale": "Staying while the result is said still discloses it. Being present for a conversation is reasonable when the client asks the nurse to help tell the parent."
+        "text": "Promise the adolescent total secrecy, without checking what the policy allows.",
+        "rationale": "A promise of total secrecy can outrun what the facility policy allows."
       },
       {
         "id": "d",
-        "text": "Put the result in the packet the parent can pick up at the desk, and do not say the words out loud.",
-        "rationale": "A written result the parent can collect is still a disclosure. Written results are reasonable when the policy allows that person to receive them."
+        "text": "Ask the parent to decide whether the adolescent may hear the result first.",
+        "rationale": "The parent does not get to reorder who hears the result."
       }
     ],
     "correct": "b",
-    "rationale": "The nurse follows the facility policy on adolescent confidentiality and does not tell the parent on the spot. A blanket promise that parents always hear every result is not accurate, because the rule depends on the service and the setting. Asking the client to tell the parent now, with the nurse staying so the result is said aloud, is still a disclosure the client refused. Entering the result where a parent can pick it up at the desk, without saying it, is still a disclosure. Calling the parent because a minor's pregnancy test is never confidential skips the policy that actually applies. Takeaway: Do not disclose an adolescent's pregnancy-test result until the facility confidentiality policy is checked.",
+    "rationale": "The nurse follows the facility policy on adolescent confidentiality before any disclosure and does not tell the parent on the spot. Guessing the result, promising secrecy without checking policy, and asking the parent to decide all skip that step. Takeaway: Follow the facility policy on adolescent confidentiality before telling the parent.",
     "specialty": "fundamentals"
   },
   {
@@ -450,35 +450,35 @@
     "type": "multiple-choice",
     "category": "safe-effective-care",
     "subcategory": "management-of-care",
-    "difficulty": 1,
+    "difficulty": 4,
     "tags": [
       "ethics"
     ],
-    "stem": "A capacitated client declines a recommended transfusion after the provider explains that the bleeding risk is higher without it. Which principle is the nurse supporting most directly by honoring the refusal?",
+    "stem": "A capacitated client declines a recommended transfusion after the provider explains a higher bleeding risk without it. The family asks the nurse to support them in overriding the client. Which principle should the nurse support first?",
     "options": [
       {
         "id": "a",
-        "text": "Autonomy",
-        "rationale": "Autonomy is the client's right to make an informed decision about their own body. Honoring this refusal is that principle."
+        "text": "Autonomy, because the client understood the risk and declined the transfusion.",
+        "rationale": "A capacitated informed refusal is the client exercising autonomy."
       },
       {
         "id": "b",
-        "text": "Justice",
-        "rationale": "Justice concerns fair treatment and fair use of resources among clients. Naming justice is reasonable when the question is allocation, not a single capacitated refusal."
+        "text": "Beneficence, because giving the transfusion would do more good than refusing.",
+        "rationale": "Doing good does not override this informed refusal."
       },
       {
         "id": "c",
-        "text": "Fidelity",
-        "rationale": "Fidelity means keeping commitments. Naming fidelity is reasonable when the issue is a broken promise, not when the client is refusing a treatment they understand."
+        "text": "Nonmaleficence, because withholding blood avoids the harm of a transfusion reaction.",
+        "rationale": "Avoiding a reaction is not the principle the refusal is exercising."
       },
       {
         "id": "d",
-        "text": "Beneficence",
-        "rationale": "Beneficence is acting for the client's good. It guides a recommendation. Overriding a refusal in the name of beneficence is not reasonable when the client has capacity and understands the choice."
+        "text": "Justice, because the blood should be saved for a client who will accept it.",
+        "rationale": "Allocating the unit is not the principle that answers this refusal."
       }
     ],
     "correct": "a",
-    "rationale": "Honoring this informed refusal supports autonomy, the client's right to decide about their own body. Justice is about fair treatment and fair use of resources across clients, which is not the conflict here. Fidelity is keeping promises to the client, and it does not mean overriding the refusal. Beneficence is doing good as the clinician sees it, and it does not replace a capacitated client's choice. The nurse still explains, documents, and keeps the client safe inside the decision. Takeaway: An informed refusal by a client with capacity is autonomy, even when the team believes transfusion would help.",
+    "rationale": "Honoring a capacitated client's informed refusal is autonomy. Beneficence, nonmaleficence, and justice are real principles and are not the one the refusal itself exercises. Takeaway: Support autonomy when a capacitated client refuses a transfusion after understanding the risk.",
     "specialty": "fundamentals"
   },
   {
@@ -908,35 +908,35 @@
     "type": "multiple-choice",
     "category": "safe-effective-care",
     "subcategory": "management-of-care",
-    "difficulty": 2,
+    "difficulty": 4,
     "tags": [
       "quality"
     ],
-    "stem": "A nurse notices the medication record lists a dose about ten times the usual amount for that drug. The dose has not been given. What should the nurse do first?",
+    "stem": "The nurse is caring for a client whose medication record lists a dose about ten times the usual amount. The dose has not been given. The pharmacy window is closed and the client is asking why the medicine is late. What should the nurse do first?",
     "options": [
       {
         "id": "a",
-        "text": "Give the dose, and file a safety report only if the client becomes unstable afterward.",
-        "rationale": "The unsafe dose is not given to see what happens. Watching after a correct dose is reasonable. A tenfold dose is clarified before it is given."
+        "text": "Give the listed dose now so the client is not left waiting any longer.",
+        "rationale": "A dose about ten times the usual amount is not given to avoid a wait."
       },
       {
         "id": "b",
-        "text": "Do not give the dose. Clarify it with the provider and report it through the facility safety process.",
-        "rationale": "The nurse holds the dose, clarifies it with the provider, and reports the near miss through the facility safety process."
+        "text": "Hold the dose, clarify it with the provider, and report it through the safety process.",
+        "rationale": "The unsafe dose is held, clarified, and reported before anyone gives it."
       },
       {
         "id": "c",
-        "text": "Ask a colleague to watch the client after the dose and to keep the order between the two nurses.",
-        "rationale": "A private agreement is not a safety report, and the dose is still unsafe. A second nurse checking a high-alert dose is reasonable when the order itself is correct."
+        "text": "Give one-tenth of the listed dose, which is closer to the usual amount.",
+        "rationale": "The nurse does not invent a smaller dose without an order."
       },
       {
         "id": "d",
-        "text": "Document only that a report was filed, with no facts about the order.",
-        "rationale": "The clinical note needs the facts of the order, not only the words that a report was filed. A report is reasonable in addition to the note, not instead of the facts."
+        "text": "Leave the dose for the next shift and tell the client it will come later.",
+        "rationale": "An unsafe dose is not passed to the next shift unresolved."
       }
     ],
     "correct": "b",
-    "rationale": "The nurse does not give the dose, clarifies it with the provider, and reports it through the facility safety process. A tenfold dose is not given just because it has not reached the client yet. Giving it and filing a report only if the client becomes unstable waits for harm. Asking a colleague to watch the client and keep the order off the safety report hides a near miss. Documenting only that a report was filed, with no facts about the order, leaves the record empty. Takeaway: A caught unsafe order is clarified and reported even when no dose was given.",
+    "rationale": "The nurse does not give the dose, clarifies it with the provider, and reports it through the facility safety process. Giving it because the client is waiting, cutting it to a usual amount without an order, or leaving it for the next shift all miss the unsafe dose. Takeaway: Hold the ten-times dose, clarify it, and report it. Do not give it or invent a smaller dose.",
     "specialty": "fundamentals"
   },
   {
@@ -957,7 +957,7 @@
       },
       {
         "id": "b",
-        "text": "I will stay with you and answer questions about your family member's care. The donation team explains donation. I will not push a decision.",
+        "text": "I will stay with you and answer questions about your family member's care.",
         "rationale": "Presence, answers about the client's care, and no pressure are the bedside role. The donation team explains donation."
       },
       {
@@ -1061,35 +1061,35 @@
     "type": "multiple-choice",
     "category": "safe-effective-care",
     "subcategory": "management-of-care",
-    "difficulty": 2,
+    "difficulty": 3,
     "tags": [
       "documentation"
     ],
-    "stem": "A capacitated client refuses a morning antibiotic dose and can state that the medicine treats infection. What should the nurse document?",
+    "stem": "A capacitated client refuses a morning antibiotic and can state that the medicine treats infection. The client is stable. A colleague says to chart the dose as given and note the refusal only if the client becomes febrile. What should the nurse document?",
     "options": [
       {
         "id": "a",
-        "text": "That the client refused, what the client understood, that the provider was notified, and the client's current status.",
-        "rationale": "The note shows the refusal, what the client understood about the antibiotic, the provider notification, and the current status."
+        "text": "The refusal, what the client understood, the provider notice, and the current status.",
+        "rationale": "Those four facts are the record of an informed refusal while the client is stable."
       },
       {
         "id": "b",
-        "text": "Only the word 'refused,' with no other detail.",
-        "rationale": "The single word refused does not show understanding, notification, or condition. A one-word entry is not enough for a refused dose. A brief note is reasonable when those facts are included."
+        "text": "That the dose was given, with the refusal added only if a fever appears.",
+        "rationale": "Charting the dose as given is false, and the refusal is documented now."
       },
       {
         "id": "c",
-        "text": "That the dose was held because the apical pulse was under 60, so the record shows a clinical reason.",
-        "rationale": "The client refused an antibiotic and could explain why. Charting a pulse hold that did not happen is false. Holding for a pulse under 60 is reasonable when that is the actual parameter and the actual finding, as with digoxin."
+        "text": "Only the words 'client refused,' with no understanding and no provider notice.",
+        "rationale": "A two-word note misses understanding, notice, and current status."
       },
       {
         "id": "d",
-        "text": "Nothing until the client agrees to take a later dose, so the refusal does not clutter the record.",
-        "rationale": "Refusals are recorded when they happen because they change the plan. Documenting a later dose is reasonable in addition to the refusal if the client then accepts it, not instead of the refusal."
+        "text": "Nothing until the next dose, so the record shows one entry for the whole day.",
+        "rationale": "The morning refusal is documented at the time it happens."
       }
     ],
     "correct": "a",
-    "rationale": "The note should say that the client refused, what the client understood, that the provider was notified, and the client's current status. Charting only the word refused leaves out understanding, notification, and how the client is doing. Charting the dose as held for a low pulse records a reason that did not happen. Waiting to document until the client later accepts a dose drops the refusal out of the record. Takeaway: Document a refusal with the client's understanding, the provider notification, and the current assessment, and never chart a dose as given or held for a reason that is not true.",
+    "rationale": "The record includes the refusal, what the client understood, that the provider was notified, and the client's current status. Charting the dose as given is false. A fever-only note misses the refusal that already happened. Takeaway: Document the refusal, the understanding, the provider notice, and the current status.",
     "specialty": "fundamentals"
   },
   {
@@ -1097,7 +1097,7 @@
     "type": "ordered-response",
     "category": "safe-effective-care",
     "subcategory": "management-of-care",
-    "difficulty": 2,
+    "difficulty": 3,
     "tags": [
       "orders"
     ],
@@ -1196,35 +1196,35 @@
     "type": "multiple-choice",
     "category": "safe-effective-care",
     "subcategory": "management-of-care",
-    "difficulty": 2,
+    "difficulty": 3,
     "tags": [
       "triage"
     ],
-    "stem": "During a mass-casualty drill, which assignment is the best one for a medical-surgical nurse who has never worked in the emergency department?",
+    "stem": "During a mass-casualty drill, a medical-surgical nurse who has never worked in the emergency department is available. Delayed clients are stable and can wait. Immediate clients need experienced emergency nurses. What is the best assignment?",
     "options": [
       {
         "id": "a",
-        "text": "Pair the nurse with an emergency nurse to care for delayed clients who are stable and can wait.",
-        "rationale": "Pairing the nurse with an emergency nurse and assigning stable delayed clients keeps the work inside the nurse's training, with support nearby."
+        "text": "Pair with an emergency nurse to care for delayed clients who are stable and can wait.",
+        "rationale": "Stable delayed clients fit a medical-surgical nurse working with an emergency nurse."
       },
       {
         "id": "b",
-        "text": "Send the nurse alone to the immediate area to start intravenous lines and give the first emergency drugs.",
-        "rationale": "Intravenous lines may be a familiar skill, but the immediate group and emergency drugs are not a solo assignment for a nurse who has never worked there. Helping with lines is reasonable when the nurse is paired with an emergency nurse."
+        "text": "Take the immediate clients alone so the emergency nurses can cover triage.",
+        "rationale": "Immediate clients need experienced emergency nurses, not a solo new assignment."
       },
       {
         "id": "c",
-        "text": "Ask the nurse to re-triage the expectant group and decide which of those clients should now receive treatment.",
-        "rationale": "Changing an expectant decision is triage leadership, not a first assignment in an unfamiliar department. Reassessing a client whose condition changes is reasonable for the experienced nurse who is leading triage."
+        "text": "Run the triage desk alone because the medical-surgical nurse is an extra pair of hands.",
+        "rationale": "Triage in this drill is not assigned alone to a nurse new to the emergency department."
       },
       {
         "id": "d",
-        "text": "Have the nurse take four delayed clients with no partner, including one whose breathing has just become labored.",
-        "rationale": "Labored breathing is no longer a delayed, stable assignment, and four clients with no partner is too thin a support. Delayed clients who remain stable are reasonable when an experienced nurse is paired with this nurse."
+        "text": "Stay in the staff room until the drill ends, to avoid an unfamiliar department.",
+        "rationale": "An available nurse is assigned, not left out of the drill."
       }
     ],
     "correct": "a",
-    "rationale": "The charge nurse pairs that nurse with an emergency nurse to care for delayed clients who are stable and can wait. The assignment stays inside the nurse's training and keeps help nearby. Sending the nurse alone to start intravenous lines and give the first emergency drugs in the immediate area puts an unfamiliar nurse in the highest-acuity group without a partner. Asking the nurse to re-triage the expectant group and decide who should now be treated is a triage decision for an experienced leader. Taking four delayed clients alone, including one whose breathing has just become labored, ignores both the lack of backup and the change in condition. Takeaway: In a disaster drill, a nurse new to that setting is paired with someone who knows it and is given stable, delayed clients.",
+    "rationale": "The medical-surgical nurse is paired with an emergency nurse to care for delayed clients who are stable and can wait. Taking immediate clients alone, running triage with no drill orientation, or staying in the staff room until the drill ends waste the available nurse. Takeaway: Pair the medical-surgical nurse with an emergency nurse for stable delayed clients.",
     "specialty": "community"
   },
   {
@@ -1232,36 +1232,36 @@
     "type": "multiple-choice",
     "category": "safe-effective-care",
     "subcategory": "management-of-care",
-    "difficulty": 2,
+    "difficulty": 3,
     "specialty": "community",
     "tags": [
       "hospice"
     ],
-    "stem": "The nurse is caring for a client who enrolled in hospice and is still living 8 months later. The client asks whether the benefit has to stop. Which statement is the best response?",
+    "stem": "The nurse is caring for a client who enrolled in hospice and is still living 8 months later. The illness still meets the criteria, and the certification can be renewed. The client asks whether the benefit has to stop. What should the nurse say first?",
     "options": [
       {
         "id": "a",
-        "text": "Living past the initial prognosis does not by itself end hospice if the illness still meets the criteria and the certification is renewed as required.",
-        "rationale": "Eligibility can be recertified. The calendar alone does not discharge a client whose illness still meets the criteria."
+        "text": "Living longer does not by itself end hospice if criteria are still met and certification is renewed.",
+        "rationale": "The benefit continues when criteria are still met and certification is renewed."
       },
       {
         "id": "b",
-        "text": "Hospice must stop on day 180 no matter how the illness is progressing.",
-        "rationale": "There is no automatic stop on day 180 when the criteria are still met and certification is renewed. Ending the benefit is reasonable when the illness no longer meets the criteria, not because a calendar day arrived."
+        "text": "The benefit stops at six months, so eight months means coverage has already ended.",
+        "rationale": "Six months is not an automatic end when the illness still qualifies."
       },
       {
         "id": "c",
-        "text": "The client must leave hospice for home health, because living past 6 months proves the illness is chronic rather than terminal.",
-        "rationale": "Length of stay alone does not cancel hospice when the illness still meets the criteria. Home health is reasonable when the prognosis no longer qualifies and the goals of care have changed."
+        "text": "The nurse can end the benefit today if the client looks stronger than at admission.",
+        "rationale": "A nurse does not cancel hospice because the client looks stronger."
       },
       {
         "id": "d",
-        "text": "The hospice nurse recertifies the benefit alone if the note says the client is still declining.",
-        "rationale": "A nursing note does not replace physician certification. The nurse's assessment is reasonable as part of the record the certifying clinician uses."
+        "text": "The client must leave hospice to receive any further symptom treatment.",
+        "rationale": "Symptom treatment is part of hospice. Leaving is not required to receive it."
       }
     ],
     "correct": "a",
-    "rationale": "Living past the initial prognosis does not by itself end hospice if the illness still meets the criteria and the certification is renewed as required. A fixed stop on day 180, regardless of how the illness is progressing, is not the rule. Sending the client to home health because 8 months proves the illness is chronic, even when the criteria are still met, confuses length of stay with loss of eligibility. A hospice nurse's note that the client is declining does not recertify the benefit by itself. Physician certification is still required. Takeaway: Hospice can continue past the first prognosis when the illness still qualifies and the required certification is renewed.",
+    "rationale": "Living past the initial prognosis does not by itself end hospice if the illness still meets the criteria and the certification is renewed as required. Eight months is not an automatic stop. A nurse does not cancel the benefit, and the client is not told to leave hospice to keep other care. Takeaway: Hospice does not stop only because the client lived past the first prognosis.",
     "sources": [
       {
         "label": "CMS Medicare hospice benefit",

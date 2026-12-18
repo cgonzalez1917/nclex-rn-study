@@ -116,34 +116,34 @@
     "id": "b3-saf-04",
     "category": "safe-effective-care",
     "subcategory": "safety-infection",
-    "difficulty": 2,
+    "difficulty": 3,
     "specialty": "fundamentals",
     "tags": [
       "sterile"
     ],
-    "stem": "The nurse is reviewing the client record. Which statement correctly separates sterilization from disinfection?",
-    "rationale": "Sterilization destroys all microbial life on an object and is what instruments that enter sterile tissue require. Disinfection reduces organisms on a surface and does not claim that same level. A high-level disinfectant, even for the full wet time, does not sterilize an instrument that will enter sterile tissue. Boiling for ten minutes lowers the count and is not a packaged sterilization cycle. A torn sterile package is not used, even if the item was sterilized earlier the same day. Takeaway: Instruments entering sterile tissue are sterilized, and a full wet time, boiling, or a torn package does not meet that bar.",
+    "stem": "The nurse is preparing an instrument that will enter sterile tissue. A colleague says a high-level disinfectant, left on for the full wet time, is enough. What should the nurse do first?",
+    "rationale": "An instrument that enters sterile tissue needs sterilization, which destroys all microbial life. A full wet time with a high-level disinfectant does not replace that cycle. Boiling for ten minutes is not a packaged sterilization cycle. A torn package is not kept because the cycle was earlier the same day. Takeaway: Sterilize instruments that enter sterile tissue. A high-level disinfectant wet time is not that step.",
     "type": "multiple-choice",
     "options": [
       {
         "id": "a",
-        "text": "Sterilization destroys all microbial life on an object. Disinfection reduces organisms on a surface but does not claim that same level.",
-        "rationale": "Sterilization destroys all microbial life. Disinfection reduces organisms and does not claim that same level. Surgical instruments that enter sterile tissue are sterilized."
+        "text": "Send the instrument through a sterilization cycle before it enters tissue.",
+        "rationale": "Sterilization is required for an item that will enter sterile tissue."
       },
       {
         "id": "b",
-        "text": "A high-level disinfectant, left on for the full wet time, sterilizes an instrument that will enter sterile tissue.",
-        "rationale": "Full wet time is what makes a disinfectant work at its labeled level. It still does not sterilize. Instruments that enter sterile tissue go through a sterilization process."
+        "text": "Use the instrument after the high-level disinfectant finishes its wet time.",
+        "rationale": "A wet time with a high-level disinfectant does not sterilize an instrument for tissue entry."
       },
       {
         "id": "c",
-        "text": "Boiling a surgical instrument for ten minutes produces the same result as a packaged sterilization cycle.",
-        "rationale": "Boiling lowers the number of organisms and has been used as disinfection. It is not the packaged sterilization process used for surgical instruments."
+        "text": "Boil the instrument for ten minutes and treat that as the sterilization cycle.",
+        "rationale": "Ten minutes of boiling is not a packaged sterilization cycle."
       },
       {
         "id": "d",
-        "text": "An item may stay in a torn sterile package if it was sterilized earlier the same day.",
-        "rationale": "A package that is intact and in date can be considered sterile. A tear breaks that condition the moment it is seen. The item is not used as sterile."
+        "text": "Keep the instrument from a torn sterile package if it was processed today.",
+        "rationale": "A torn package is not used, even if the cycle was earlier the same day."
       }
     ],
     "correct": "a"
@@ -388,34 +388,34 @@
     "id": "b3-saf-11",
     "category": "safe-effective-care",
     "subcategory": "safety-infection",
-    "difficulty": 2,
+    "difficulty": 3,
     "specialty": "fundamentals",
     "tags": [
       "hand"
     ],
-    "stem": "The nurse is cleaning the room of a client with Clostridioides difficile after discharge. Which product should the nurse use on the high-touch surfaces?",
-    "rationale": "High-touch surfaces in a room after Clostridioides difficile are cleaned with a sporicidal product the facility lists for that organism, such as a bleach solution made for that use. Alcohol gel on the mattress and bed rails does not kill the spores. The quaternary ammonium wipe used for everyday cleaning is appropriate for many routine organisms and not for these spores. The alcohol surface wipe used after MRSA is a different organism's product. Takeaway: C. difficile spores need the facility's sporicidal cleaner, not alcohol or a routine quaternary ammonium wipe.",
+    "stem": "The nurse has just discharged a client with Clostridioides difficile. Environmental services offers the everyday quaternary ammonium wipes and alcohol surface wipes. What should the nurse request first for the high-touch surfaces?",
+    "rationale": "C. difficile spores need a sporicidal product the facility lists for that organism, such as a bleach solution made for that use. Alcohol gel and everyday quaternary ammonium wipes do not do that job. The alcohol wipe used after MRSA is for a different organism. Takeaway: Request the facility's sporicidal product for C. difficile, not alcohol or the everyday quat wipe.",
     "type": "multiple-choice",
     "options": [
       {
         "id": "a",
-        "text": "A sporicidal product the facility lists for C. difficile, such as a bleach solution made for that use.",
-        "rationale": "Spores need a sporicidal cleaner the facility lists, such as a bleach solution made for that use. Alcohol on a surface is not enough."
+        "text": "The sporicidal product the facility lists for C. difficile, such as bleach.",
+        "rationale": "Spores need the sporicidal product on the facility list, often a bleach solution made for that use."
       },
       {
         "id": "b",
-        "text": "Alcohol gel wiped on the mattress, bed rails, and other high-touch surfaces only.",
-        "rationale": "Alcohol gel is used on hands for other organisms and on some surfaces. It does not kill C. difficile spores. Hands after this organism are washed with soap and water, and the surfaces still need the sporicidal product."
+        "text": "Alcohol gel wiped on the mattress, the bed rails, and the other high-touch surfaces.",
+        "rationale": "Alcohol gel does not replace the sporicidal product for C. difficile surfaces."
       },
       {
         "id": "c",
         "text": "The quaternary ammonium wipe the unit uses for everyday room cleaning.",
-        "rationale": "The everyday quaternary ammonium wipe is appropriate for many routine organisms. C. difficile spores need a sporicidal product the facility lists."
+        "rationale": "The everyday quat wipe is not the product listed for C. difficile spores."
       },
       {
         "id": "d",
-        "text": "The same alcohol surface wipe used after a client with MRSA, because discharge cleaning is one process.",
-        "rationale": "An alcohol wipe may be the product for some other organisms, including some MRSA room cleaning. It does not kill C. difficile spores. The room is cleaned with the sporicidal product before the next client."
+        "text": "The alcohol surface wipe used after a client with MRSA.",
+        "rationale": "MRSA discharge cleaning is a different process and does not cover C. difficile spores."
       }
     ],
     "correct": "a"
@@ -619,34 +619,34 @@
     "id": "b3-saf-17",
     "category": "safe-effective-care",
     "subcategory": "safety-infection",
-    "difficulty": 2,
+    "difficulty": 3,
     "specialty": "community",
     "tags": [
       "isolation"
     ],
-    "stem": "The nurse is caring for this client. The fire alarm sounds on another floor. Which action is appropriate on this unit?",
-    "rationale": "When the fire alarm sounds on another floor, this unit closes doors, accounts for assigned clients, and awaits direction. The elevator is not used. Propping the stairwell doors open can move smoke between floors. Sending every stable client down the elevator immediately uses the elevator during an alarm. Ignoring the alarm because it is not this floor skips the door closure and the head count. Takeaway: Close doors, account for clients, wait for direction, and do not use the elevator.",
+    "stem": "The nurse is caring for assigned clients when the fire alarm sounds on another floor. A stable client asks to leave by elevator, and a visitor starts to prop a stairwell door open. What should the nurse do first?",
+    "rationale": "The nurse closes doors, accounts for assigned clients, and waits for direction, and the elevator is not used. Propping the stairwell door lets smoke move. Sending stable clients down the elevator is the wrong exit. Ignoring the alarm because it is another floor leaves the unit unprepared. Takeaway: Close doors, account for assigned clients, await direction, and keep the elevator unused.",
     "type": "multiple-choice",
     "options": [
       {
         "id": "a",
-        "text": "Close doors, account for assigned clients, and await direction. Do not use the elevator.",
-        "rationale": "Closing doors, accounting for assigned clients, and awaiting direction protects this unit while the fire response happens elsewhere. The elevator is not used."
+        "text": "Close doors, account for assigned clients, await direction, and avoid the elevator.",
+        "rationale": "Doors, a head count, and direction come first. The elevator is not the exit."
       },
       {
         "id": "b",
-        "text": "Prop the stairwell doors open so air can move between floors.",
-        "rationale": "Open stairwell doors can move smoke between floors. They are not propped open to improve airflow during an alarm."
+        "text": "Prop the stairwell door open so air can move while the assigned clients wait for news.",
+        "rationale": "An open stairwell door lets smoke move between floors."
       },
       {
         "id": "c",
-        "text": "Send every stable client down the elevator immediately.",
-        "rationale": "Elevators are not used during a fire alarm. Sending stable clients down immediately uses the elevator. Evacuation, if ordered, uses the stairs under direction."
+        "text": "Send every stable client down the elevator before the alarm is explained.",
+        "rationale": "The elevator is not used for this alarm, including for stable clients."
       },
       {
         "id": "d",
-        "text": "Ignore the alarm because it is not this floor.",
-        "rationale": "The alarm is not ignored because it is on another floor. This unit still closes doors and accounts for clients while awaiting direction."
+        "text": "Continue the current care because the alarm is sounding on another floor.",
+        "rationale": "An alarm on another floor still requires doors, a count, and direction on this unit."
       }
     ],
     "correct": "a"

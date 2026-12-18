@@ -312,7 +312,7 @@
       },
       {
         "id": "c",
-        "text": "Skip today's doses if you feel better, and finish the bottle only if the sore throat returns.",
+        "text": "Skip today's doses if you feel better, and finish the bottle only if the sore throat returns for this client.",
         "rationale": "A pause is a prescriber decision. Skipping today's doses because the day feels better, and restarting only if the sore throat returns, is not the plan."
       },
       {
@@ -338,7 +338,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Stop bearing weight on that leg and contact the prescriber today. Tendon injury is a known risk.",
+        "text": "Stop bearing weight on that leg and contact the prescriber today.",
         "rationale": "Achilles pain on a fluoroquinolone is a stop-and-call today. The limb is not loaded, and the nurse does not wait for a routine visit."
       },
       {
@@ -554,7 +554,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Do not give it until the reason is confirmed. Misoprostol can start contractions and is not a casual stomach drug in pregnancy.",
+        "text": "Do not give it until the reason is confirmed.",
         "rationale": "The indication has to match the client. Misoprostol can start contractions and is not given as a casual stomach drug in pregnancy."
       },
       {
@@ -626,7 +626,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Stop the infusion and follow the extravasation plan. Vincristine is a vesicant and is never given into the spinal fluid.",
+        "text": "Stop the infusion and follow the extravasation plan.",
         "rationale": "Burning at a vincristine site means stop and follow the extravasation plan. The drug is intravenous only and is never given into the spinal fluid."
       },
       {
@@ -743,7 +743,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Treat the daily dosing as an emergency and get the child seen now. The schedule is weekly, not daily.",
+        "text": "Treat the daily dosing as an emergency and get the child seen now.",
         "rationale": "Three daily doses of a weekly drug are toxicity until proven otherwise. The child is seen now. The schedule is weekly, not daily."
       },
       {
@@ -779,7 +779,7 @@
     "options": [
       {
         "id": "a",
-        "text": "Weight, thirst, and urination can change because glucose and weight may rise. Report high fever and severe stiffness.",
+        "text": "Weight, thirst, and urination can change because glucose and weight may rise.",
         "rationale": "Metabolic effects can change weight, thirst, and urination. High fever with severe stiffness can be neuroleptic malignant syndrome and is reported. Both belong in the teaching."
       },
       {

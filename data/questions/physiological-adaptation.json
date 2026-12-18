@@ -292,35 +292,35 @@
     "type": "multiple-choice",
     "category": "physiological",
     "subcategory": "physiological-adaptation",
-    "difficulty": 2,
+    "difficulty": 4,
     "tags": [
       "ckd"
     ],
-    "stem": "The nurse is caring for a client who has an arteriovenous fistula in the left arm for hemodialysis. Which action is correct?",
+    "stem": "The nurse is caring for a client with a left-arm arteriovenous fistula who needs a blood pressure and a lab draw. The right arm has no access. The fistula thrill was easy to feel yesterday. What should the nurse do first?",
     "options": [
       {
         "id": "a",
-        "text": "Feel for a thrill and listen for a bruit, and do not take blood pressure or draw blood on that arm.",
-        "rationale": "A thrill and a bruit mean the fistula is open. Blood pressures and blood draws stay off that arm."
+        "text": "Feel for a thrill, listen for a bruit, and use the right arm for the pressure and the draw.",
+        "rationale": "The fistula is checked, and the pressure and the draw stay off that arm."
       },
       {
         "id": "b",
-        "text": "Use the fistula arm for every blood pressure so the other arm can rest.",
-        "rationale": "The fistula arm is not used for blood pressures so the other arm can rest. Using the opposite arm is the protection. A blood pressure on an arm is reasonable when that arm has no fistula and no other restriction."
+        "text": "Use the fistula arm for the blood pressure so the right arm can rest.",
+        "rationale": "Blood pressure on the fistula arm is avoided."
       },
       {
         "id": "c",
-        "text": "Apply a tight sleeve so the arm looks smaller.",
-        "rationale": "A tight sleeve can slow or stop fistula flow. A loose sleeve is reasonable. Compression on that arm is not."
+        "text": "Apply a tight sleeve so the fistula arm looks smaller under clothing.",
+        "rationale": "A tight sleeve can compress the access."
       },
       {
         "id": "d",
-        "text": "Ignore the absence of a thrill until the next dialysis day.",
-        "rationale": "A missing thrill or bruit can mean the access has clotted and is reported immediately, not at the next dialysis day. Waiting is reasonable only for a routine appointment when the thrill and bruit are present."
+        "text": "Skip the thrill check today and wait until the next dialysis session.",
+        "rationale": "A missing thrill should not wait until the next dialysis day."
       }
     ],
     "correct": "a",
-    "rationale": "The nurse feels for a thrill and listens for a bruit, and does not take blood pressure or draw blood on the fistula arm. The thrill and bruit show the access is patent. Using that arm for every blood pressure so the other arm can rest can clot or damage the fistula. A tight sleeve can obstruct flow. Ignoring a missing thrill until the next dialysis day delays a report of possible clotting. Report a lost thrill or bruit immediately. Diet limits follow the renal plan. Takeaway: Protect the fistula arm from blood pressures, sticks, and tight clothes, and report a missing thrill or bruit now.",
+    "rationale": "The nurse feels for a thrill and listens for a bruit, and does not take blood pressure or draw blood on the fistula arm. Using that arm so the other can rest, a tight sleeve, and ignoring a missing thrill until the next dialysis day all risk the access. Takeaway: Check the thrill and bruit, and keep blood pressure and blood draws off the fistula arm.",
     "specialty": "med-surg"
   },
   {

@@ -12,6 +12,7 @@
       sub: document.getElementById("filter-sub").value,
       type: document.getElementById("filter-type").value,
       specialty: document.getElementById("filter-specialty").value,
+      difficulty: document.getElementById("filter-difficulty").value,
       n: Number(document.getElementById("filter-count").value) || 10
     };
   }
@@ -24,6 +25,7 @@
       subs: (query.get("subs") || "").split(",").filter(Boolean),
       type: query.get("type") || "",
       specialty: query.get("specialty") || "",
+      difficulty: query.get("difficulty") || "",
       tag: query.get("tag") || "",
       n: Number(query.get("n")) || 10,
       focus: query.get("focus") || "",
@@ -125,6 +127,7 @@
     }
     if (params.type) pool = pool.filter(function (item) { return item.type === params.type; });
     if (params.specialty) pool = pool.filter(function (item) { return item.specialty === params.specialty; });
+    if (params.difficulty) pool = pool.filter(function (item) { return String(item.difficulty) === String(params.difficulty); });
     if (params.tag) {
       pool = pool.filter(function (item) {
         return Array.isArray(item.tags) && item.tags.indexOf(params.tag) !== -1;
@@ -132,9 +135,10 @@
     }
     if (!pool.length) return { error: "No questions match those filters." };
     const wanted = params.n || 10;
-    const ordered = orderUnseenFirst(pool);
+    const ordered = params.difficulty ? orderUnseenFirst(pool) : Harbor.composePracticeOrder(pool, wanted, Harbor.loadSeen(), Harbor.missedItems(Harbor.loadAttempts()).map(function (item) { return item.itemId; }));
     const noteParts = [];
-    if (!ordered.fresh) noteParts.push("You have seen every question in this filter. Missed ones come first, then the rest.");
+    if (!params.difficulty) noteParts.push("About one item in ten is easier. The rest are passing level or harder, in a shuffled order.");
+    if (!ordered.fresh) noteParts.push("You have seen every question in this filter. Missed ones are preferred inside the mix.");
     const chosen = ordered.items.slice(0, wanted);
     if (chosen.length < wanted) {
       noteParts.push(ordered.fresh
@@ -180,6 +184,7 @@
     }
     if (params.type) pool = pool.filter(function (item) { return item.type === params.type; });
     if (params.specialty) pool = pool.filter(function (item) { return item.specialty === params.specialty; });
+    if (params.difficulty) pool = pool.filter(function (item) { return String(item.difficulty) === String(params.difficulty); });
     if (params.tag) {
       pool = pool.filter(function (item) {
         return Array.isArray(item.tags) && item.tags.indexOf(params.tag) !== -1;
@@ -377,13 +382,16 @@
     if (query.sub) document.getElementById("filter-sub").value = query.sub;
     if (query.type) document.getElementById("filter-type").value = query.type;
     if (query.specialty) document.getElementById("filter-specialty").value = query.specialty;
+    if (query.difficulty && document.getElementById("filter-difficulty")) {
+      document.getElementById("filter-difficulty").value = query.difficulty;
+    }
     if (query.n) document.getElementById("filter-count").value = String([5, 10, 20, 30].indexOf(query.n) === -1 ? 10 : query.n);
     form.addEventListener("submit", function (event) {
       event.preventDefault();
       Harbor.setStatus("");
       startSession(bank, paramsFromForm());
     });
-    ["filter-category", "filter-sub", "filter-type", "filter-specialty"].forEach(function (id) {
+    ["filter-category", "filter-sub", "filter-type", "filter-specialty", "filter-difficulty"].forEach(function (id) {
       document.getElementById(id).addEventListener("change", function () { updateSeenLine(bank); });
     });
     document.getElementById("reset-seen").addEventListener("click", function () {

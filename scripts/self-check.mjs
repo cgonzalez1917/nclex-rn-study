@@ -3,6 +3,7 @@ import path from "node:path";
 import { createRequire } from "node:module";
 
 const require = createRequire(import.meta.url);
+require("../js/util.js");
 require("../js/labels.js");
 require("../js/score.js");
 require("../js/rhythm.js");
@@ -176,6 +177,17 @@ Object.keys(Harbor.WEIGHTS).forEach(function (sub) {
   const target = Harbor.WEIGHTS[sub];
   assert(Math.abs((counts[sub] || 0) - target) <= 2, sub + " mix " + counts[sub] + " vs " + target);
 });
+
+const mixPool = [];
+for (let i = 0; i < 40; i += 1) mixPool.push({ id: "easy-" + i, difficulty: i % 2 === 0 ? 1 : 2 });
+for (let i = 0; i < 200; i += 1) mixPool.push({ id: "hard-" + i, difficulty: (i % 3) + 3 });
+const mixed = Harbor.composePracticeOrder(mixPool, 20, [], []);
+assert(mixed.items.length === 20, "practice mix length");
+assert(mixed.fresh === true, "practice mix is unseen");
+const mixedEasy = mixed.items.filter(function (item) { return item.difficulty <= 2; }).length;
+assert(mixedEasy === 2, "practice mix keeps about one easier item in ten, got " + mixedEasy);
+const onlyHard = Harbor.composePracticeOrder(mixPool.filter(function (item) { return item.difficulty >= 3; }), 10, [], []);
+assert(onlyHard.items.length === 10 && onlyHard.items.every(function (item) { return item.difficulty >= 3; }), "practice mix fills from what the filter has");
 
 const root = path.resolve(path.dirname(new URL(import.meta.url).pathname), "..");
 const manifest = JSON.parse(await fs.readFile(path.join(root, "data/manifest.json"), "utf8"));

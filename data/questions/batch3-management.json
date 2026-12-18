@@ -296,34 +296,34 @@
     "id": "b3-moc-09",
     "category": "safe-effective-care",
     "subcategory": "management-of-care",
-    "difficulty": 2,
+    "difficulty": 3,
     "specialty": "community",
     "tags": [
       "case-management"
     ],
-    "stem": "A home-health client needs a ride to dialysis and a new walker. The nurse has not assessed the lungs today. What is the nurse's own job?",
-    "rationale": "The nurse's own job is to assess the client, including the lungs that have not been assessed today, and then tell case management what services are needed. Arranging the dialysis ride and the walker first, and leaving the lung assessment for the next visit, skips today's assessment. Asking the client to call the dialysis center and the equipment company, and documenting that the client will arrange both, leaves the nurse's assessment and referral undone. Completing the assessment and waiting for the next team meeting to mention the ride and the walker delays services the client already needs. Takeaway: Assess first, including the lungs, then tell case management what the client needs.",
+    "stem": "The nurse is caring for a home-health client who is short of breath today, needs a ride to dialysis this afternoon, and needs a walker. The lungs have not been assessed. What should the nurse do first?",
+    "rationale": "The nurse assesses the short-of-breath client first, then tells case management what ride and equipment are needed. Arranging the ride before the lung assessment can miss why the client is short of breath. Handing both calls to the client skips the nursing assessment. Waiting for the next team meeting leaves this afternoon's ride unaddressed after the assessment. Takeaway: Assess the short-of-breath client first, then tell case management what services are needed.",
     "type": "multiple-choice",
     "options": [
       {
         "id": "a",
-        "text": "Assess the client, then tell case management what services are needed.",
-        "rationale": "The nurse assesses, including the lungs, and then tells case management what services are needed. Case management arranges the ride and the equipment."
+        "text": "Assess the client, then tell case management which services are needed.",
+        "rationale": "Shortness of breath is assessed before the ride and the walker are handed off."
       },
       {
         "id": "b",
-        "text": "Arrange the dialysis ride and the walker first, and complete the lung assessment on the next visit if time runs out.",
-        "rationale": "The ride and the walker are real needs. They are reported after today's assessment. They do not replace the lung assessment if time runs short."
+        "text": "Arrange the dialysis ride and walker, and assess the lungs next visit.",
+        "rationale": "Leaving the lungs until the next visit skips today's shortness of breath."
       },
       {
         "id": "c",
-        "text": "Ask the client to call the dialysis center and a medical-equipment company, and document that the client will arrange both.",
-        "rationale": "A client who is able can make some calls. The nurse still assesses and tells case management what services are needed rather than leaving both arrangements entirely to the client."
+        "text": "Ask the client to call dialysis and the equipment company for both needs.",
+        "rationale": "Those calls do not replace the assessment of a client who is short of breath."
       },
       {
         "id": "d",
-        "text": "Complete the full assessment today and wait for the next team meeting to mention the ride and the walker.",
-        "rationale": "The assessment is the nurse's work. The referral should not wait for a later meeting when the client already needs a ride and a walker."
+        "text": "Finish the assessment and wait for the next meeting to mention the ride.",
+        "rationale": "The assessment comes first, and this afternoon's ride should not wait for a later meeting."
       }
     ],
     "correct": "a"
@@ -490,13 +490,13 @@
     "id": "b3-moc-14",
     "category": "safe-effective-care",
     "subcategory": "management-of-care",
-    "difficulty": 2,
+    "difficulty": 3,
     "specialty": "community",
     "tags": [
       "hospice"
     ],
-    "stem": "The nurse is caring for this client. A home-hospice client asks whether living past the expected time means the benefit must stop. Which answer is best?",
-    "rationale": "Living longer than expected does not, by itself, end the hospice benefit. The physician still reviews the course. The benefit does not end on an exact day six months from admission no matter how the client is. A nurse cannot recertify the prognosis without a physician. The client may revoke hospice later than the first benefit period. The periods are a certification schedule, not a deadline after which the choice is lost. Takeaway: Hospice is a prognosis that a physician reviews, not a date that automatically ends the benefit or the client's choice.",
+    "stem": "The nurse is caring for a home-hospice client on day 190 who is weaker than last week. The family believes the benefit must stop today because six months have passed. No physician review has happened. What should the nurse say first?",
+    "rationale": "Living longer than expected does not, by itself, end the hospice benefit. The physician still reviews the course. The benefit does not end on a calendar day regardless of how the client is. A nurse does not recertify the prognosis without a physician. Revocation is not limited to the first benefit period. Takeaway: A longer course does not by itself end hospice. The physician still reviews it.",
     "sources": [
       {
         "label": "CMS Medicare hospice benefit",
@@ -507,23 +507,23 @@
     "options": [
       {
         "id": "a",
-        "text": "Living longer than expected does not, by itself, end the benefit. The physician still reviews the course.",
-        "rationale": "Medicare hospice is a prognosis, not a promise of a date. Outliving the expected time does not by itself end the benefit. The physician still reviews the course."
+        "text": "A longer course does not by itself end the benefit. The physician still reviews it.",
+        "rationale": "The benefit is not cut off on a date alone. The physician reviews the course."
       },
       {
         "id": "b",
-        "text": "The benefit ends on the exact day six months from admission, no matter how the client is.",
-        "rationale": "The six-month figure is a prognosis if the illness runs its usual course, not a hard stop on day 180 no matter how the client is."
+        "text": "The benefit ends on day 180 from admission, whatever the client's course.",
+        "rationale": "A calendar date alone does not end the benefit when the physician still needs to review."
       },
       {
         "id": "c",
-        "text": "A nurse can recertify the prognosis without a physician.",
-        "rationale": "A physician certifies the terminal illness. A nursing note does not recertify the prognosis."
+        "text": "A nurse can recertify the six-month prognosis without a physician.",
+        "rationale": "Recertification of the prognosis is not a nurse-only act."
       },
       {
         "id": "d",
-        "text": "The client may revoke hospice only during the first benefit period, so a later change of mind is not allowed.",
-        "rationale": "The client can revoke the hospice choice. The benefit periods are a certification schedule, not a deadline after which a later change of mind is forbidden."
+        "text": "The client may revoke hospice only during the first period, so a later change is closed.",
+        "rationale": "Revocation is not limited to the first benefit period."
       }
     ],
     "correct": "a"
@@ -698,34 +698,34 @@
     "id": "b3-moc-19",
     "category": "safe-effective-care",
     "subcategory": "management-of-care",
-    "difficulty": 2,
+    "difficulty": 3,
     "specialty": "community",
     "tags": [
       "triage"
     ],
-    "stem": "The nurse is caring for this client. A community drill uses START. The legend on the card says red is immediate, yellow is delayed, green is minor, and black is expectant or dead. Which tag applies to a person who walks over with a small scrape?",
-    "rationale": "Using the drill legend, a person who walks over with a small scrape is green, the minor group. Red is for a life-threatening problem that can still be helped, not for any visible bleeding. Yellow is the delayed group, and a walking person with a minor injury is not kept out of green. Waiting for vital signs before any tag skips the first sort, which is whether the person can walk. Takeaway: In this START legend, a walking person with a minor injury is tagged green.",
+    "stem": "The nurse is triaging at a community drill that uses START. Red is immediate, yellow is delayed, green is minor, and black is expectant or dead. A person walks over with a small scrape and says they feel dizzy. Which tag should the nurse apply first?",
+    "rationale": "A person who walks over with a small scrape is tagged green, minor, under START. Dizziness in someone who could walk does not move them to immediate. Any scrape is not automatically delayed, and walking is the sorting step that comes before a full set of vital signs. Takeaway: Under START, a walking person with a minor scrape is tagged green.",
     "type": "multiple-choice",
     "options": [
       {
         "id": "a",
-        "text": "Green, because the person can walk and the injury is minor.",
-        "rationale": "Walking wounded with a small scrape are sorted to minor, which this legend calls green."
+        "text": "Green. The person walked over and the visible injury is a small scrape.",
+        "rationale": "Walking with a minor injury is the green, minor group in this drill."
       },
       {
         "id": "b",
-        "text": "Red, because any visible bleeding places a person in the immediate group.",
-        "rationale": "Immediate, or red, is for a life-threatening problem in someone who can still be helped. A small scrape in a person who walks is not that group."
+        "text": "Red. The person reports dizziness along with visible bleeding from the scrape.",
+        "rationale": "Dizziness plus a scrape in a person who walked over is not the immediate group."
       },
       {
         "id": "c",
-        "text": "Yellow, because any scrape needs treatment and a walking person is never tagged minor.",
-        "rationale": "Yellow is the delayed group, for people who need care and can wait. Walking with a minor injury is green under the legend in the stem."
+        "text": "Yellow. Any scrape needs treatment, and a walking person is never minor.",
+        "rationale": "A walking person with a small scrape is not held in the delayed group."
       },
       {
         "id": "d",
-        "text": "No tag until vital signs are measured, because walking alone does not place the person.",
-        "rationale": "The first sort in this system is whether the person can walk. Vital signs matter when the person cannot walk or later worsens. A walking person with a minor injury is tagged green."
+        "text": "No tag yet. Walking does not sort the person until vital signs are measured.",
+        "rationale": "Walking is the first sorting step. The tag is not held for a full vital-sign set."
       }
     ],
     "correct": "a"
